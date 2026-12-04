@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "QA61: SITE_HANDLER_API_KEY runtime availability only",
+  "workers": 1,
+  "timeout_seconds": 30,
+  "tasks": [
+    {
+      "id": "qa61-site-key-env-only-8f223bb1",
+      "name": "Report only whether the runner receives a non-empty SITE_HANDLER_API_KEY",
+      "code": "import json\nimport os\nfrom pathlib import Path\n\nresult = {\n    \"name\": \"SITE_HANDLER_API_KEY\",\n    \"configured\": bool(os.environ.get(\"SITE_HANDLER_API_KEY\", \"\")),\n    \"no_site_writes\": True,\n}\nencoded = json.dumps(result, ensure_ascii=False, sort_keys=True)\noutput = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\noutput.mkdir(parents=True, exist_ok=True)\n(output / \"site-key-env-availability.json\").write_text(encoded + \"\\n\", encoding=\"utf-8\")\nprint(encoded)\n",
+      "timeout_seconds": 30,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "qa63-wsl-boot",
+  "name": "Verify official rootfs and boot an isolated WSL1 distribution",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 91.722,
+  "started_at_utc": "2026-12-04T22:29:03.806975+00:00",
+  "finished_at_utc": "2026-12-04T22:30:35.528933+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa63-wsl-boot\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/qa63-wsl-boot/workspace",
+  "stdout": "tasks/qa63-wsl-boot/stdout.log",
+  "stderr": "tasks/qa63-wsl-boot/stderr.log",
+  "artifacts": [
+    "tasks/qa63-wsl-boot/artifacts/qa63-wsl-boot.json"
+  ],
+  "error": null
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "VikSale QA63 runner capability for native Board HTTP",
+  "workers": 1,
+  "timeout_seconds": 120,
+  "tasks": [
+    {
+      "id": "qa63-runner-capability",
+      "name": "Read installed PHP MySQL and POSIX runtime availability only",
+      "code": "\"\"\"QA63: inspect the disposable Actions runner; no site calls or database access.\"\"\"\nimport json\nimport os\nimport platform\nimport re\nimport shutil\nimport subprocess\nfrom pathlib import Path\n\ndef command(args, encoding='utf-8'):\n    try:\n        run = subprocess.run(args, stdin=subprocess.DEVNULL, capture_output=True, timeout=30)\n        out = run.stdout.decode(encoding, errors='replace').replace('\\x00', '').strip()\n        err = run.stderr.decode(encoding, errors='replace').replace('\\x00', '').strip()\n        return {'exit_code':run.returncode,'stdout':out[:2500],'stderr':err[:1500]}\n    except (OSError,subprocess.TimeoutExpired) as exc:\n        return {'error_type':type(exc).__name__}\n\nresult = {'scope':'Disposable GitHub runner capability inspection only',\n          'os':platform.system(),'python':platform.python_version(),\n          'site_requests':0,'database_connections':0,'software_installed':False,\n          'business_http_test_executed':False,'tools':{}}\nfor name in ('php','mysql','mysqld','wsl.exe'):\n    exe = shutil.which(name)\n    entry = {'found':exe is not None}\n    if exe:\n        entry['path'] = exe\n        if name == 'php':\n            entry['version'] = command([exe,'-n','-r','echo PHP_VERSION;'])\n        elif name == 'wsl.exe':\n            entry['distributions'] = command([exe,'--list','--quiet'],'utf-16-le')\n            entry['status'] = command([exe,'--status'],'utf-16-le')\n        else:\n            entry['version'] = command([exe,'--version'])\n    result['tools'][name] = entry\nout = Path(os.environ['CLOUD_TASK_ARTIFACTS']) / 'runner-capability.json'\nout.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\\n',encoding='utf-8')\nprint('QA63_RUNNER_CAPABILITY_OBSERVED; BUSINESS_HTTP_NOT_RUN')\n",
+      "timeout_seconds": 120,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T22:07:41.137488+00:00",
+  "finished_at_utc": "2026-12-04T22:07:57.605515+00:00",
+  "total_duration_seconds": 16.469,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "qa63-runner-capability",
+      "name": "Read installed PHP MySQL and POSIX runtime availability only",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 16.459,
+      "started_at_utc": "2026-12-04T22:07:41.145303+00:00",
+      "finished_at_utc": "2026-12-04T22:07:57.603751+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa63-runner-capability\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/qa63-runner-capability/workspace",
+      "stdout": "tasks/qa63-runner-capability/stdout.log",
+      "stderr": "tasks/qa63-runner-capability/stderr.log",
+      "artifacts": [
+        "tasks/qa63-runner-capability/artifacts/runner-capability.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "scope": "Disposable GitHub runner capability inspection only",
+  "os": "Windows",
+  "python": "3.12.10",
+  "site_requests": 0,
+  "database_connections": 0,
+  "software_installed": false,
+  "business_http_test_executed": false,
+  "tools": {
+    "php": {
+      "found": true,
+      "path": "c:\\tools\\php\\php.EXE",
+      "version": {
+        "exit_code": 0,
+        "stdout": "8.5.13",
+        "stderr": ""
+      }
+    },
+    "mysql": {
+      "found": true,
+      "path": "C:\\Program Files\\MySQL\\MySQL Server 8.4\\bin\\mysql.EXE",
+      "version": {
+        "exit_code": 0,
+        "stdout": "C:\\Program Files\\MySQL\\MySQL Server 8.4\\bin\\mysql.EXE  Ver 8.4.13 for Win64 on x86_64 (MySQL Community Server - GPL)",
+        "stderr": ""
+      }
+    },
+    "mysqld": {
+      "found": true,
+      "path": "C:\\Program Files\\MySQL\\MySQL Server 8.4\\bin\\mysqld.EXE",
+      "version": {
+        "exit_code": 0,
+        "stdout": "C:\\Program Files\\MySQL\\MySQL Server 8.4\\bin\\mysqld.EXE  Ver 8.4.13 for Win64 on x86_64 (MySQL Community Server - GPL)",
+        "stderr": ""
+      }
+    },
+    "wsl.exe": {
+      "found": true,
+      "path": "C:\\Windows\\system32\\wsl.exe",
+      "distributions": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "status": {
+        "exit_code": 0,
+        "stdout": "Default Version: 2",
+        "stderr": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "schema": "viksale.qa63.native-http-results/v1",
+  "status": "PASS",
+  "phase": "FINISHED",
+  "profile": "synthetic-ready",
+  "modeled_schema_and_rights": true,
+  "live_timeweb_acceptance": "PENDING",
+  "site_service_started": true,
+  "business_cases_completed": true,
+  "secrets_emitted": false,
+  "http": {
+    "status": "PASS",
+    "scope": "native-code-modeled-schema-and-rights",
+    "live_timeweb_acceptance": "PENDING",
+    "http_target": "127.0.0.1-only",
+    "source_before_sha256": "a65145b48bd1a88c3492a0c91678fd8dd0881d82e442edd6d04fbb854f0cf826",
+    "source_candidate_sha256": "83c8ae624d50a6984b5b726b22808cab8d29e0cfad1809855c1dfa156781ee31",
+    "cases": {
+      "baseline": {
+        "A": {
+          "http": 200,
+          "ads_total": 2,
+          "ads_fix": 1,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "B": {
+          "http": 200,
+          "ads_total": 3,
+          "ads_fix": 2,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "C": {
+          "http": 200,
+          "ads_total": 0,
+          "ads_fix": 0,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "owner_override": {
+          "A": {
+            "http": 200,
+            "ads_total": 2,
+            "ads_fix": 1,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": true
+          },
+          "B": {
+            "http": 200,
+            "ads_total": 3,
+            "ads_fix": 2,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": true
+          },
+          "C": {
+            "http": 200,
+            "ads_total": 0,
+            "ads_fix": 0,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": true
+          }
+        },
+        "A_after_B_C": {
+          "http": 200,
+          "ads_total": 2,
+          "ads_fix": 1,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "guest": {
+          "get": {
+            "http": 503,
+            "owner_data_absent": true,
+            "empty_body": false
+          },
+          "head": {
+            "http": 503,
+            "owner_data_absent": true,
+            "empty_body": true
+          },
+          "foreign_id": {
+            "http": 503,
+            "owner_data_absent": true,
+            "empty_body": false
+          }
+        }
+      },
+      "candidate": {
+        "A": {
+          "http": 200,
+          "ads_total": 2,
+          "ads_fix": 1,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "B": {
+          "http": 200,
+          "ads_total": 3,
+          "ads_fix": 2,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "C": {
+          "http": 200,
+          "ads_total": 0,
+          "ads_fix": 0,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "owner_override": {
+          "A": {
+            "http": 200,
+            "ads_total": 2,
+            "ads_fix": 1,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": true
+          },
+          "B": {
+            "http": 200,
+            "ads_total": 3,
+            "ads_fix": 2,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": true
+          },
+          "C": {
+            "http": 200,
+            "ads_total": 0,
+            "ads_fix": 0,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": true
+          }
+        },
+        "guest": {
+          "get": {
+            "http": 401,
+            "owner_data_absent": true,
+            "empty_body": false
+          },
+          "head": {
+            "http": 401,
+            "owner_data_absent": true,
+            "empty_body": true
+          },
+          "foreign_id": {
+            "http": 401,
+            "owner_data_absent": true,
+            "empty_body": false
+          }
+        }
+      },
+      "modeled_disabled_feature": {
+        "profile": "modeled-disabled-feature",
+        "http": 503,
+        "counts_absent": true,
+        "same_native_login_session": true,
+        "synthetic_config_only": true,
+        "original_config_bytes_restored": true,
+        "recovered": {
+          "http": 200,
+          "ads_total": 2,
+          "ads_fix": 1,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "live_timeweb_http": false
+      },
+      "status_change": {
+        "A": {
+          "http": 200,
+          "ads_total": 2,
+          "ads_fix": 0,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "B": {
+          "http": 200,
+          "ads_total": 3,
+          "ads_fix": 2,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "C": {
+          "http": 200,
+          "ads_total": 0,
+          "ads_fix": 0,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        }
+      },
+      "source_failure": {
+        "native_probe": {
+          "native_factory": true,
+          "ok": false,
+          "rows_zero": null,
+          "sqlstate": "42000",
+          "driver_code": 1143
+        },
+        "http": 503,
+        "counts_absent": true,
+        "fixture_grant_only": true
+      },
+      "source_recovered": {
+        "http": 200,
+        "ads_total": 2,
+        "ads_fix": 0,
+        "own_bound_refs_match": true,
+        "owner_session_match": true,
+        "foreign_id_parameters": false
+      },
+      "rollback": {
+        "A": {
+          "http": 200,
+          "ads_total": 2,
+          "ads_fix": 0,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "B": {
+          "http": 200,
+          "ads_total": 3,
+          "ads_fix": 2,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "C": {
+          "http": 200,
+          "ads_total": 0,
+          "ads_fix": 0,
+          "own_bound_refs_match": true,
+          "owner_session_match": true,
+          "foreign_id_parameters": false
+        },
+        "guest": {
+          "get": {
+            "http": 503,
+            "owner_data_absent": true,
+            "empty_body": false
+          },
+          "head": {
+            "http": 503,
+            "owner_data_absent": true,
+            "empty_body": true
+          },
+          "foreign_id": {
+            "http": 503,
+            "owner_data_absent": true,
+            "empty_body": false
+          }
+        }
+      }
+    },
+    "phase": "FINISHED",
+    "login": {
+      "A": {
+        "form": 200,
+        "send": 200,
+        "check": 200,
+        "native_csrf": true,
+        "server_cookies_only": true,
+        "local_smtp_delivery": true,
+        "manual_session_seed": false
+      },
+      "B": {
+        "form": 200,
+        "send": 200,
+        "check": 200,
+        "native_csrf": true,
+        "server_cookies_only": true,
+        "local_smtp_delivery": true,
+        "manual_session_seed": false
+      },
+      "C": {
+        "form": 200,
+        "send": 200,
+        "check": 200,
+        "native_csrf": true,
+        "server_cookies_only": true,
+        "local_smtp_delivery": true,
+        "manual_session_seed": false
+      }
+    },
+    "native_security_hook_records": true,
+    "dispatcher_restored": true,
+    "fixture_status_grant_restored": true,
+    "synthetic_feature_config_restored": true,
+    "cookie_jars_cleared": true
+  },
+  "source_manifest_sha256": "1ba6bc8e3141c93592bfa8b63c848f4cb03e09aa32196ab17cf370b53044c4f1",
+  "environment": {
+    "php": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+    "tls_verification": true,
+    "php_linted_files": 23,
+    "matches_timeweb_php_version": false,
+    "timeweb_php_observed": "8.4.28",
+    "connections": "LOOPBACK_ONLY",
+    "mysql_datadir": "FRESH_EMPTY",
+    "mysql_native_aio": false,
+    "profile": "WSL1_SYNTHETIC"
+  },
+  "bootstrap": {
+    "status": "COMPLETE",
+    "profile": "synthetic-ready",
+    "source": "fresh-reviewed-ddl",
+    "modeled_schema_and_rights": true,
+    "live_timeweb_acceptance": "PENDING",
+    "initial_owners": 3,
+    "initial_ads": 5,
+    "initial_bound_refs": 2,
+    "initial_service_tables_empty": true,
+    "native_security_hook_enabled": true,
+    "datadir_private": true,
+    "credentials_emitted": false,
+    "ddl_sha256": {
+      "schema.local.sql": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "client-security-history.local.sql": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d"
+    },
+    "expected_counts": {
+      "A": [
+        2,
+        1
+      ],
+      "B": [
+        3,
+        2
+      ],
+      "C": [
+        0,
+        0
+      ]
+    }
+  },
+  "runtime_phase": "CGI_TLS_READY",
+  "cleanup": {
+    "processes_stopped": true,
+    "private_tree_removed": true,
+    "otp_ram_cleared": true
+  }
+}

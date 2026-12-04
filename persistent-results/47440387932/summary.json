@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T22:41:51.213980+00:00",
+  "finished_at_utc": "2026-12-04T22:44:36.874753+00:00",
+  "total_duration_seconds": 165.658,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "qa63-board-http",
+      "name": "Run native isolated PHP CGI and MySQL acceptance with synthetic-only fixtures",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 165.648,
+      "started_at_utc": "2026-12-04T22:41:51.222641+00:00",
+      "finished_at_utc": "2026-12-04T22:44:36.872732+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa63-board-http\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/qa63-board-http/workspace",
+      "stdout": "tasks/qa63-board-http/stdout.log",
+      "stderr": "tasks/qa63-board-http/stderr.log",
+      "artifacts": [
+        "tasks/qa63-board-http/artifacts/qa63-board-http.json",
+        "tasks/qa63-board-http/artifacts/qa63-windows-http-bridge.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

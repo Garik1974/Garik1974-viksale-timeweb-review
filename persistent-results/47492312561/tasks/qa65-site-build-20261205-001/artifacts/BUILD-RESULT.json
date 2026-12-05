@@ -1,0 +1,85 @@
+{
+  "schema": "viksale.qa65.site-build-result.v1",
+  "status": "ASSEMBLED_WITH_OPEN_REQUIREMENTS",
+  "source_snapshot_commit": "46105bb9a701213448588f85b8f21bbd7f4aa0e3",
+  "workflow_commit": "04484e3b8689f503e79e6a6c30e9fe5f914a2ee8",
+  "archives": {
+    "public": {
+      "name": "VikSale-Timeweb-source-reviewed.zip",
+      "bytes": 38439050,
+      "sha256": "655db506f707bddb45641f4e4dabe728b3a99dc0ba9d5d33936cfb1f99d0e4ef"
+    },
+    "server": {
+      "name": "VikSale-Timeweb-server-code-2026-12-04.zip",
+      "bytes": 47075,
+      "sha256": "942616a74420694c3eb9449b5c3542481c7291fb91da11d92d6ab5428933a4af"
+    },
+    "qa58": {
+      "name": "VikSale-QA58-P55-P59.zip",
+      "bytes": 139493,
+      "sha256": "485ff80c5f38f3be37cc902fd23bd1ed1997e3ac4be2a6b9dc0abb3e7e242277"
+    }
+  },
+  "inputs_sha256": "447f2bf65de38237aa0abdb8aeb879ef6f37221a26e94cc5991ac2ba50189e64",
+  "assembler_source_sha256": "c344f070ad6db5e5bbb47deab1d210d7a1e08d51e1b78018a41a93e17d759e50",
+  "public_archive_files": 2631,
+  "server_archive_files": 13,
+  "pinned_board_sources": 23,
+  "baseline_unique_files": 2651,
+  "same_byte_duplicate_count": 16,
+  "site_files": 2891,
+  "guest_patch": {
+    "changed_paths": [
+      "public_html/__viksale_dispatch.php"
+    ],
+    "before_sha256": "a65145b48bd1a88c3492a0c91678fd8dd0881d82e442edd6d04fbb854f0cf826",
+    "after_sha256": "83c8ae624d50a6984b5b726b22808cab8d29e0cfad1809855c1dfa156781ee31",
+    "reverse_exact": true
+  },
+  "private_web": {
+    "manifest_bytes": 68591,
+    "manifest_sha256": "d2dfdeda3d7c71061b24de631b24ee74517d247b33a115e1632069033b2c715c",
+    "expected": 345,
+    "recovered": 239,
+    "missing": 106,
+    "reader_unchanged": true,
+    "new_resources_outside_webroot": true
+  },
+  "private_dependency_targets_missing": 41,
+  "private_dependency_targets_recovered": 0,
+  "qa58": {
+    "included_as_component": true,
+    "active_webroot_overlay": false,
+    "sql_executed": false
+  },
+  "protected_or_host_only_omissions": [],
+  "nested_archive_scans": 0,
+  "nested_skipped": [],
+  "secret_scan": {
+    "definite_pattern_findings": [],
+    "scope": "bounded text-pattern scan plus approved snapshot and reviewed exact inputs; not proof about all possible personal data"
+  },
+  "runtime": {
+    "application_executed": false,
+    "database_connections": 0,
+    "site_http_calls": 0,
+    "mail_or_external_messages": 0,
+    "deployed": false,
+    "host_credential_files_added": false,
+    "configuration_values_generated": false
+  },
+  "historical_http": {
+    "run_id": 47440387932,
+    "head_sha": "ee9ebff2e6bd65092260cda64d95d589817ffaa2",
+    "result": "PASS_ISOLATED_SYNTHETIC_ENVIRONMENT",
+    "rerun": false
+  },
+  "production_ready": false,
+  "open_requirements": [
+    "Complete remaining enabled-route source dependencies",
+    "Validate full private resource coverage and routing",
+    "Host-only configuration and mail/security readiness",
+    "Full source-pins manifest and schema compatibility",
+    "Separately authorized server deployment and acceptance"
+  ]
+}

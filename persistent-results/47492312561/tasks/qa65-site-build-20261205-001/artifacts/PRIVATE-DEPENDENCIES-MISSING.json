@@ -1,0 +1,1063 @@
+[
+  {
+    "path": "private/board-messages/BoardAgreements.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-agreements-api.php",
+        "line": 6,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "d929b3450669ea62f241920a976c7dd5f1d50a007bfd2cc4057ebb818ea8a2fe"
+      },
+      {
+        "source": "public_html/client-entry.php",
+        "line": 337,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 15732,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/board-messages/OfflineChatText.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-messages-api.php",
+        "line": 60,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "fb29e10aaf9edf1ceff3dc44c653f61dfdbe256c2ebb299ca34b03a603aea982"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 2244,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/board-reviews/BoardReviews.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-reviews-entry.php",
+        "line": 25,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "saved_public_archive_tail_member_crc_verified",
+        "source_sha256": "af104612de68a11a59e6158d4dc6cacc302a9058ea117eb7a5b59b38a8585510"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 13734,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/board-reviews/ReviewWriteRuntime.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "client-reviews-entry:24–26 подключает и для read маршрутов отзывов после guards; имя WriteRuntime не делает импорт только записью.",
+    "evidence": [
+      {
+        "source": "public_html/client-reviews-entry.php",
+        "line": 26,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "saved_public_archive_tail_member_crc_verified",
+        "source_sha256": "af104612de68a11a59e6158d4dc6cacc302a9058ea117eb7a5b59b38a8585510"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 2499,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/board-reviews/ReviewWrites.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "WRITE_ROUTE_CONDITIONAL_REQUIRED",
+    "condition": "client-reviews-entry:48–54 — только writeRoute; файл требуется до проверки flags в 60.",
+    "evidence": [
+      {
+        "source": "public_html/client-reviews-entry.php",
+        "line": 54,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "saved_public_archive_tail_member_crc_verified",
+        "source_sha256": "af104612de68a11a59e6158d4dc6cacc302a9058ea117eb7a5b59b38a8585510"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 9840,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/core-identity/CoreIdentityResolver.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_SSO_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "FEATURE_CONDITIONAL_REQUIRED",
+    "condition": "FullBoardSso:35–40, после customer_enabled/customer_bindings.",
+    "evidence": [
+      {
+        "source": "private/hosting/FullBoardSso.php",
+        "line": 39,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "a1ffb121d6918996d3fbc87646d3c50201f788b1a4a9947ab97cac37ae156e43"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 2572,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/core-identity/ShopCustomerSsoIssuer.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_SSO_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "FEATURE_CONDITIONAL_REQUIRED",
+    "condition": "FullBoardSso:35–40, после customer_enabled/customer_bindings.",
+    "evidence": [
+      {
+        "source": "private/hosting/FullBoardSso.php",
+        "line": 40,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "a1ffb121d6918996d3fbc87646d3c50201f788b1a4a9947ab97cac37ae156e43"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 2419,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/customer-security/ClientSecurityHistory.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-entry.php",
+        "line": 442,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 6335,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/draft-snapshot-v3/base/DraftRevision.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "REQUIRED_ON_MODULE_LOAD_AND_ROUTE",
+    "condition": "BoardHostedDrafts.php:8 — безусловный импорт; первая отсутствующая цель именно в цепочке Auth:17→Drafts:8. Также client-submit-entry:13.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedDrafts.php",
+        "line": 8,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "09051ad28e7ec1954527b5baf18f03a7b92f690dec1ac1b9e7b909de7e926d94"
+      },
+      {
+        "source": "public_html/client-submit-entry.php",
+        "line": 13,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "saved_public_archive_tail_member_crc_verified",
+        "source_sha256": "93ef176247d541a90a22d7078fab1ff4f8886a3f04835e9ae32844ef5ea0d435"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 1781,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/draft-snapshot-v3/loader.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-draft-recover-entry.php",
+        "line": 37,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "0d227c727b096d8e57c65736cf3fe5d6977adce9a904e533b03d62ba218b7506"
+      },
+      {
+        "source": "public_html/client-draft-v3-entry.php",
+        "line": 76,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "saved_public_archive_tail_member_crc_verified",
+        "source_sha256": "5aa799400948790a12193b7c13d9ab8552cf2997a2c2696379177846bb2776bf"
+      },
+      {
+        "source": "public_html/client-snapshot-entry.php",
+        "line": 18,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "saved_public_archive_tail_member_crc_verified",
+        "source_sha256": "54d969a991edf24fc238f7203aa2dfbb00e39c070c28cda83e18801421243e93"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 889,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/favorites/Favorites.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-entry.php",
+        "line": 281,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+      },
+      {
+        "source": "public_html/favorites-customer-entry.php",
+        "line": 13,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "35343f5238622ea9aef4af8e27e95af9025dcd11e00964cbd8df1e99e4548063"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 19917,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/favorites/ViewedListings.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-entry.php",
+        "line": 263,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+      },
+      {
+        "source": "public_html/client-entry.php",
+        "line": 294,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+      },
+      {
+        "source": "public_html/favorites-customer-entry.php",
+        "line": 88,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "35343f5238622ea9aef4af8e27e95af9025dcd11e00964cbd8df1e99e4548063"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 4543,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedDraftCategories.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Auth:658,701,728,983: формы/создание/смена категории.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 658,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 701,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 728,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 983,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedDraftFields.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_AND_FEATURE_CONDITIONAL_REQUIRED",
+    "condition": "Auth:653,855,918,984: форма, upload, features-save, смена категории.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 653,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 855,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 918,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 984,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedDraftPublication.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_AND_FEATURE_CONDITIONAL_REQUIRED",
+    "condition": "Auth:534,673,834: correction, дополнительная доступность публикации и сама публикация; разные условия, не глобальная обязательность.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 534,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 673,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 834,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedDraftSettlement.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Auth:954/1046: suggest и сохранение населённого пункта после guards.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 1046,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 954,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedDraftUpload.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Auth:652 и 854: чтение полной формы черновика и upload; require до available(). Отсутствие не закрывается флагом доступности.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 652,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 854,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedFavorites.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "REQUIRED_ON_MODULE_LOAD",
+    "condition": "Auth:19 подключает файл независимо от активного маршрута избранного.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 19,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedServicePurchases.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "REQUIRED_ON_MODULE_LOAD",
+    "condition": "Auth:20 подключает файл независимо от available() функции заказов/сделок.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 20,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/local-adapter.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "REQUIRED_ON_BOOTSTRAP",
+    "condition": "bootstrap.php:7: staff bootstrap, после lib/dash/config59.php.",
+    "evidence": [
+      {
+        "source": "public_html/bootstrap.php",
+        "line": 7,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "saved_public_archive_tail_member_crc_verified",
+        "source_sha256": "1527010ffbff84c211bdcd395ba862bcfbaa5d2771f8fc60737c47be3b840aa0"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 399,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/owner-ad-correction/OwnerAdCorrectionRuntime.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-correction-entry.php",
+        "line": 13,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "saved_public_archive_tail_member_crc_verified",
+        "source_sha256": "b7d579a5b9909f6f36316fcfcfc381b055020ff8d3083e380536391aedea9f9b"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 1123,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/owner-ad-withdrawal/OwnerAdReactivationRuntime.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-entry.php",
+        "line": 198,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+      },
+      {
+        "source": "public_html/client-entry.php",
+        "line": 246,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 530,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/owner-ad-withdrawal/OwnerAdWithdrawalRuntime.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-entry.php",
+        "line": 197,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+      },
+      {
+        "source": "public_html/client-entry.php",
+        "line": 238,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 522,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/owner-ad-withdrawal/handler.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-entry.php",
+        "line": 200,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 5656,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/pending-test-v1/LocalBoardTestSubmission.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "LOOPBACK_TEST_ROUTE_EXCLUDED_FROM_NORMAL_HOSTED_DISPATCH",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "OPTIONAL_LOCAL_TEST_ROUTE",
+    "condition": "client-test-pending-entry:7–8 требует loopback host 127.0.0.1:18081 и REMOTE_ADDR 127.0.0.1; hosted dispatcher исключает test-* в __viksale_dispatch:15–19. Не условие обычного hosted входа.",
+    "evidence": [
+      {
+        "source": "public_html/client-test-pending-entry.php",
+        "line": 16,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "f1c59158017e80c2ef7182906895512d6097840685d3413dc46f267c5a1b3171"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 13808,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/photo-http-v1/PhotoHttpRequest.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_DIRECT_REFERENCE_NATIVE_LOADER_TRANSITIVE_UNKNOWN",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Auth:853: upload-метод требует до проверки customer в 856.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 853,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 4566,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/photo-http-v1/loader.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-photo-http-entry.php",
+        "line": 15,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "1d283eb7e38bf0632db982591d92d86b265534ce4153c4ed91beaed4e84fc3b3"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 348,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/photo-ui-v1/loader.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-photo-recover-entry.php",
+        "line": 34,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "saved_public_archive_tail_member_crc_verified",
+        "source_sha256": "b360e297ec6075d13afc8071aad1e351140fa4b213ca9e2733a09c7b1c478559"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 252,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/settlement-identity/SettlementSuggestions.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/client-settlement-suggest-entry.php",
+        "line": 34,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "0dbf7e2857a02c06cd6c0418328b0de910e5b12dc3ef9215ac3a195570df103e"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 2717,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/shop-sso/ShopSsoIssuer.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_SSO_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "FEATURE_CONDITIONAL_REQUIRED",
+    "condition": "FullBoardSso:49–53, после staff_enabled/staff_bindings.",
+    "evidence": [
+      {
+        "source": "private/hosting/FullBoardSso.php",
+        "line": 53,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "a1ffb121d6918996d3fbc87646d3c50201f788b1a4a9947ab97cac37ae156e43"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 2673,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/shop-strip/BoardShopStrip.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_CONDITIONAL_AND_PARTIAL_EVIDENCE",
+    "condition": "Подтверждена ветка media /shop-strip/media в router:148–151; источники board-dispatch/index только QA59.",
+    "evidence": [
+      {
+        "source": "public_html/board-dispatch.php",
+        "line": 159,
+        "verification": "QA59_REFERENCE_ONLY_NOT_REREAD",
+        "source_provenance": "unavailable_content"
+      },
+      {
+        "source": "public_html/index.php",
+        "line": 49,
+        "verification": "QA59_REFERENCE_ONLY_NOT_REREAD",
+        "source_provenance": "unavailable_content"
+      },
+      {
+        "source": "public_html/router.php",
+        "line": 151,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "fb9243a2cc362bdb157a1dccd212735eaf00ef220083c187e849f0691e8bb952"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 4872,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/staff-categories-v1/loader.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/admin-categories-readonly-entry.php",
+        "line": 32,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "6a231a85320057eba36a377251a6b5a08d2d34cbdd50db4a26df60a286d6449f"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 3146,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/staff-fields-v1/loader.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/admin-fields-readonly-entry.php",
+        "line": 32,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "local_code_matches_pinned_archive_member_size_crc_only",
+        "source_sha256": "3d2ffebb3434ec76b48ccda4b74066fbc6c113048e1299667fe811880fe1ad03"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 4290,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/staff-pending-v1/loader.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/admin-staff-pending-entry.php",
+        "line": 33,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "saved_public_archive_tail_member_crc_verified",
+        "source_sha256": "abe713cbfedbc3b2c33be1c1e1980099b948efdd2d725232a29c87042840040c"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 5166,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/travel/BoardTravelHome.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_HOME_REFERENCE_QA59_ONLY_NOT_RECONFIRMED",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "QA59_REFERENCE_ONLY",
+    "condition": "Единственный источник index.php:60 не перечитан; включение на главной сейчас не подтверждено.",
+    "evidence": [
+      {
+        "source": "public_html/index.php",
+        "line": 60,
+        "verification": "QA59_REFERENCE_ONLY_NOT_REREAD",
+        "source_provenance": "unavailable_content"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 1202,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/travel/TravelPublicEnvironment.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/travel-api-entry.php",
+        "line": 19,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "saved_public_archive_tail_member_crc_verified",
+        "source_sha256": "4238d8a2b2803a028132843fae8a13e99c6b54535dda9b5eb2d63f7802a68c9c"
+      },
+      {
+        "source": "public_html/travel-entry.php",
+        "line": 12,
+        "verification": "QA59_REFERENCE_ONLY_NOT_REREAD",
+        "source_provenance": "unavailable_content"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 1669,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/travel/native/travel_api.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_ROUTE_OR_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Требуется при выполнении указанной ветки/entrypoint. Это не безусловный импорт всех маршрутов; guards находятся в вызывающем файле.",
+    "evidence": [
+      {
+        "source": "public_html/travel-api-entry.php",
+        "line": 20,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "saved_public_archive_tail_member_crc_verified",
+        "source_sha256": "4238d8a2b2803a028132843fae8a13e99c6b54535dda9b5eb2d63f7802a68c9c"
+      }
+    ],
+    "historical_timeweb_status": "OBSERVED",
+    "historical_timeweb_bytes": 6870,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/customer-security/ClientSecurityDeviceActions.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "condition": "customer_security.device_actions=true when deviceActions() is called, or effective login_review=true in recordEmailLogin(). Not reached by the narrow profile.",
+    "evidence": [
+      {
+        "source": "private/customer-security/ClientSecurityLocal.php",
+        "lines": [
+          89,
+          94
+        ],
+        "source_sha256": "fb914fff3c5e27f81aac607c59079a77d3e44f59a87246652783c7841c11f86b",
+        "provenance": "QA63_PINNED_SOURCE_REREAD_LOCALLY_QA65"
+      },
+      {
+        "source": "private/customer-security/ClientSecurityWriter.php",
+        "lines": [
+          30,
+          39
+        ],
+        "source_sha256": "2ce8d43c52a753d7dca68b4971ed541098cef72bd6583c55d7b2395717a632e9",
+        "provenance": "QA63_PINNED_SOURCE_REREAD_LOCALLY_QA65"
+      }
+    ],
+    "historical_timeweb_status": "NOT_IN_80_PATH_ALLOWLIST",
+    "current_host_verified": false,
+    "missing_scope": "Not in server13 or pinned23; existing copies in public snapshot/packages need index matching.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/placement-quota/PlacementDevice.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "condition": "PlacementRuntime::device(); native login reaches it only after placement.enabled=true.",
+    "evidence": [
+      {
+        "source": "private/placement-quota/PlacementRuntime.php",
+        "lines": [
+          16,
+          26
+        ],
+        "source_sha256": "43a7db3a9e8b3245ac1b3307cffb2b15e5d297a2d53b0260ad5cb6191c602011",
+        "provenance": "QA63_PINNED_SOURCE_REREAD_LOCALLY_QA65"
+      }
+    ],
+    "historical_timeweb_status": "NOT_IN_80_PATH_ALLOWLIST",
+    "current_host_verified": false,
+    "missing_scope": "Not in server13 or pinned23; existing copies in public snapshot/packages need index matching.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/placement-quota/LaunchWindowPolicy.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "condition": "PlacementRuntime::publicationPolicy() with non-null array placement.policy; this static method is not guarded by placement.enabled.",
+    "evidence": [
+      {
+        "source": "private/placement-quota/PlacementRuntime.php",
+        "lines": [
+          29,
+          35
+        ],
+        "source_sha256": "43a7db3a9e8b3245ac1b3307cffb2b15e5d297a2d53b0260ad5cb6191c602011",
+        "provenance": "QA63_PINNED_SOURCE_REREAD_LOCALLY_QA65"
+      }
+    ],
+    "historical_timeweb_status": "NOT_IN_80_PATH_ALLOWLIST",
+    "current_host_verified": false,
+    "missing_scope": "Not in server13 or pinned23; existing copies in public snapshot/packages need index matching.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/placement-quota/PrivateGoodsSubmission.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "FULLBOARD_FEATURE_CONDITIONAL",
+    "required_in_narrow_qa63_contract": false,
+    "condition": "PlacementRuntime::submission() or correctionReservation(); caller-specific feature/route conditions still apply.",
+    "evidence": [
+      {
+        "source": "private/placement-quota/PlacementRuntime.php",
+        "lines": [
+          38,
+          48
+        ],
+        "source_sha256": "43a7db3a9e8b3245ac1b3307cffb2b15e5d297a2d53b0260ad5cb6191c602011",
+        "provenance": "QA63_PINNED_SOURCE_REREAD_LOCALLY_QA65"
+      }
+    ],
+    "historical_timeweb_status": "NOT_IN_80_PATH_ALLOWLIST",
+    "current_host_verified": false,
+    "missing_scope": "Not in server13 or pinned23; existing copies in public snapshot/packages need index matching.",
+    "same_basename_candidates_not_applied": []
+  }
+]

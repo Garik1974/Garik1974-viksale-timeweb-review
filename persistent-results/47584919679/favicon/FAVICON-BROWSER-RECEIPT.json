@@ -1,0 +1,212 @@
+{
+  "schema": "viksale.qa7410.favicon-browser-receipt/v1",
+  "started_at_utc": "2026-12-05T23:55:19.067421+00:00",
+  "status": "PASS",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "mode": "FRESH_GUEST_HEADLESS_CHROME_EXISTING_QA748_STDLIB_WEBDRIVER",
+  "native_document_path": "/market/",
+  "canonical_icon_path": "/assets/img/favicon/favicon.ico",
+  "automatic_load_claim": true,
+  "diagnostic_browser_fetch_performed": false,
+  "root_favicon_alias_created": false,
+  "raw_HTML_or_response_body_persisted": false,
+  "probe_navigation_count": 1,
+  "probe_login_or_OTP_actions": 0,
+  "probe_DOM_or_link_mutations": 0,
+  "expected_asset": {
+    "bytes": 7522,
+    "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684"
+  },
+  "steps": [
+    {
+      "step": "FAVICON_NATIVE_HTML_LINK",
+      "status": "PASS",
+      "reason": "NATIVE_HTML_200_AND_SAME_DOM_LINK"
+    },
+    {
+      "step": "FAVICON_AUTOMATIC_BROWSER_REQUEST",
+      "status": "PASS",
+      "reason": "AUTOMATIC_LINKED_ICON_NETWORK_COMPLETE"
+    },
+    {
+      "step": "FAVICON_BROWSER_RESPONSE_BYTES",
+      "status": "PASS",
+      "reason": "AUTOMATIC_REQUEST_CDP_BYTES_EXACT"
+    },
+    {
+      "step": "FAVICON_GATEWAY_CORRELATION",
+      "status": "PASS",
+      "reason": "GATEWAY_PINNED_STATIC_BYTES_AND_MIME_EXACT"
+    }
+  ],
+  "initial_events_discarded_before_navigation": 188,
+  "native_document_response": {
+    "request_id": "2BCB1B606DD034225F2F3629E70113E3",
+    "path": "/market/",
+    "method": "GET",
+    "phase": "NATIVE_BEFORE_DIAGNOSTIC_FETCH",
+    "request_t": 69.130501,
+    "resource_type": "Document",
+    "initiator_type": "other",
+    "document_url_matches": true,
+    "redirect_observed": false,
+    "status": 200,
+    "response_t": 69.290466,
+    "response_url_matches": true,
+    "mime_type": "text/html",
+    "content_type": "text/html; charset=utf-8",
+    "from_disk_cache": false,
+    "from_service_worker": false,
+    "from_prefetch_cache": false,
+    "finished_t": 69.255325,
+    "encoded_data_length": 21447
+  },
+  "native_DOM_link": {
+    "fragment_empty": true,
+    "icon_link_count": 1,
+    "links": [
+      {
+        "canonical": true,
+        "href": "/assets/img/favicon/favicon.ico",
+        "resolved_path": "/assets/img/favicon/favicon.ico",
+        "sizes": "48x48"
+      }
+    ],
+    "native_root": true,
+    "origin_matches": true,
+    "path_matches": true,
+    "query_empty": true,
+    "ready": "complete"
+  },
+  "native_HTML_body": {
+    "request_id": "2BCB1B606DD034225F2F3629E70113E3",
+    "path": "/market/",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "mime_type": "text/html",
+    "body_bytes": 21028,
+    "body_sha256": "32f9c82db0a848083d68e994f85748add58565755257540950969cdcfe5cba69",
+    "capture": "CDP_NETWORK_GET_RESPONSE_BODY",
+    "base64_encoded_in_CDP": false,
+    "head_icon_links": [
+      {
+        "canonical": true,
+        "href": "/assets/img/favicon/favicon.ico",
+        "resolved_path": "/assets/img/favicon/favicon.ico",
+        "sizes": "48x48"
+      }
+    ],
+    "base_tag_present": false
+  },
+  "automatic_request": {
+    "request_id": "2445.87",
+    "path": "/assets/img/favicon/favicon.ico",
+    "method": "GET",
+    "phase": "NATIVE_BEFORE_DIAGNOSTIC_FETCH",
+    "request_t": 69.760898,
+    "resource_type": "Other",
+    "initiator_type": "other",
+    "document_url_matches": true,
+    "redirect_observed": false,
+    "status": 200,
+    "response_t": 69.765271,
+    "response_url_matches": true,
+    "mime_type": "image/vnd.microsoft.icon",
+    "content_type": "image/vnd.microsoft.icon",
+    "from_disk_cache": false,
+    "from_service_worker": false,
+    "from_prefetch_cache": false,
+    "finished_t": 69.765711,
+    "encoded_data_length": 7695
+  },
+  "automatic_wait_bound_seconds": 8,
+  "automatic_request_definition": "Exact canonical GET, Other/Image, initiator other/parser, captured before any diagnostic fetch; status/MIME/finished checked. No claim about browser-chrome UI pixels.",
+  "automatic_response_body": {
+    "request_id": "2445.87",
+    "path": "/assets/img/favicon/favicon.ico",
+    "status": 200,
+    "content_type": "image/vnd.microsoft.icon",
+    "mime_type": "image/vnd.microsoft.icon",
+    "body_bytes": 7522,
+    "body_sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+    "capture": "CDP_NETWORK_GET_RESPONSE_BODY",
+    "base64_encoded_in_CDP": true
+  },
+  "automatic_response_body_status": "PASS",
+  "gateway_target_rows": [
+    {
+      "path": "/market/",
+      "method": "GET",
+      "status": 200,
+      "dispatch": "NATIVE_INDEX",
+      "static": null
+    },
+    {
+      "path": "/assets/img/favicon/favicon.ico",
+      "method": "GET",
+      "status": 200,
+      "dispatch": "PINNED_STATIC",
+      "static": {
+        "bytes": 7522,
+        "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+        "content_type": "image/vnd.microsoft.icon"
+      }
+    }
+  ],
+  "gateway_target_rows_truncated": false,
+  "first_missing_step": null,
+  "target_network_trace": [
+    {
+      "request_id": "2BCB1B606DD034225F2F3629E70113E3",
+      "path": "/market/",
+      "method": "GET",
+      "phase": "NATIVE_BEFORE_DIAGNOSTIC_FETCH",
+      "request_t": 69.130501,
+      "resource_type": "Document",
+      "initiator_type": "other",
+      "document_url_matches": true,
+      "redirect_observed": false,
+      "status": 200,
+      "response_t": 69.290466,
+      "response_url_matches": true,
+      "mime_type": "text/html",
+      "content_type": "text/html; charset=utf-8",
+      "from_disk_cache": false,
+      "from_service_worker": false,
+      "from_prefetch_cache": false,
+      "finished_t": 69.255325,
+      "encoded_data_length": 21447
+    },
+    {
+      "request_id": "2445.87",
+      "path": "/assets/img/favicon/favicon.ico",
+      "method": "GET",
+      "phase": "NATIVE_BEFORE_DIAGNOSTIC_FETCH",
+      "request_t": 69.760898,
+      "resource_type": "Other",
+      "initiator_type": "other",
+      "document_url_matches": true,
+      "redirect_observed": false,
+      "status": 200,
+      "response_t": 69.765271,
+      "response_url_matches": true,
+      "mime_type": "image/vnd.microsoft.icon",
+      "content_type": "image/vnd.microsoft.icon",
+      "from_disk_cache": false,
+      "from_service_worker": false,
+      "from_prefetch_cache": false,
+      "finished_t": 69.765711,
+      "encoded_data_length": 7695
+    }
+  ],
+  "network_capture": {
+    "events_seen": 363,
+    "batches": 3,
+    "target_rows": 2,
+    "other_request_count": 47,
+    "non_GET_request_count": 0,
+    "raw_logs_persisted": false,
+    "sole_performance_consumer_during_probe": true
+  },
+  "finished_at_utc": "2026-12-05T23:55:19.778741+00:00"
+}

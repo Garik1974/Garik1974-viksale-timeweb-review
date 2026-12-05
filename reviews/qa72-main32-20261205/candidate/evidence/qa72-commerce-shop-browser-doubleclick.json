@@ -1,0 +1,22 @@
+{
+  "browser": "131.0.6778.204",
+  "scope": "Exact UI JavaScript and CSS with isolated fixture cart/API responses. No PHP, SQL, Timeweb, payment or mail. Browser double-click sends requests; database idempotency is a separate test.",
+  "checkout_post_requests": 2,
+  "distinct_idempotency_keys": 1,
+  "identical_checkout_bodies": true,
+  "request_key_valid": true,
+  "expected_amount": true,
+  "source_sha256": {
+    "/assets/vs-ui.min.js": "ccba333234542ae3f46b674a817488724e29b0ad3cc4abece796018824e05864",
+    "/js/vs-lk-core.min.js": "d9429c3df11796991ba9006185144557c99ae9ef132a90fd59a2be06fca77848",
+    "/js/vs-shop.min.js": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+    "/css/vs-lk-core.min.css": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5",
+    "/css/vs-shop.min.css": "0f25255962dfaa7fff9c74e5273b20dd6b301f3798ef4be0028cd474c1f4fae2"
+  },
+  "blocked_unexpected": [],
+  "browser_page_errors": [],
+  "timeweb_requests": 0,
+  "real_payment_requested": false,
+  "mail_requests": 0,
+  "status": "PASS_UI_SAME_IDEMPOTENCY_KEY"
+}

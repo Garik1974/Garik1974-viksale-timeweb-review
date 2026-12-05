@@ -1,0 +1,23 @@
+{
+  "schema": "viksale.qa72.qa68-local-mta-mode-proof/v1",
+  "status": "PASS",
+  "unchanged_qa68_sendmail_source": true,
+  "loopback_only": true,
+  "receiver_counts": [
+    {
+      "mode": "0o711",
+      "exit": 69,
+      "smtp_attempts": 0,
+      "smtp_accepted": 0
+    },
+    {
+      "mode": "0o700",
+      "exit": 0,
+      "smtp_attempts": 1,
+      "smtp_accepted": 1
+    }
+  ],
+  "timeweb_requests": 0,
+  "external_messages": 0,
+  "scope": "standalone exact MTA mode regression reproduction; not integrated browser result"
+}

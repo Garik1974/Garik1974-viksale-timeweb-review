@@ -1,0 +1,16 @@
+{
+  "schema": "viksale.qa72.timeweb-shop-entry-readonly/v1",
+  "observed_utc": "2026-12-05T14:21:26.214Z",
+  "source": "Authorized Timeweb WebConsole, exact test shop entrypoint from QA63",
+  "status": "OBSERVED",
+  "relative_path": "public_html/shop/index.php",
+  "bytes": 16843,
+  "sha256": "c86248e3213d05a677b740669913911c77478013d09eedf8810871ec01ccf5db",
+  "matches_QA63": true,
+  "literal_shop_config_dependency_present": true,
+  "shop_config_read": false,
+  "php_executed": false,
+  "database_accessed": false,
+  "effective_database_binding_and_grants_observed": false,
+  "next_evidence": "Owner-authorized redacted metadata linking the effective web-PHP shop factory from config/shop.php to DB identity and SHOW GRANTS on its actual principal"
+}

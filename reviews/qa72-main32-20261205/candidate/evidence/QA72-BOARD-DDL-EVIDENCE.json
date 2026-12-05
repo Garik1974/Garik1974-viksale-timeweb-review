@@ -1,0 +1,42 @@
+{
+  "schema": "viksale.qa72.board-ddl-source-recovery/v1",
+  "status": "BLOCKED_DDL_CLOSURE",
+  "base_missing_relations": 12,
+  "exact_source_definitions_found": 1,
+  "source": {
+    "relation": "geo_settlements",
+    "copy_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "local_commit": "126558f5ec20c540fae5b44317134a5abe8c0aa5",
+    "git_blob": "2d98c7ff718976aa1e97031db76f4973b309a5ca",
+    "sha256": "0210509146ad50d4ed5287721bbe51123ea5f9a1f5d647f12c93dc355f454f4f",
+    "bytes": 6654,
+    "copy_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/settlements_install.sql",
+    "local_url": "https://github.com/Garik1974/Local-site/blob/126558f5ec20c540fae5b44317134a5abe8c0aa5/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20(GPT)/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/settlements_install.sql",
+    "scope": "historical installer; no effective hosting DDL claim"
+  },
+  "pending_relations": [
+    "vs_ad_review_photos",
+    "vs_device",
+    "vs_device_users",
+    "vs_listing_ext",
+    "vs_notifications",
+    "vs_placement_quota",
+    "vs_public_ad_settlements",
+    "vs_public_ads",
+    "vs_public_bound_photos",
+    "vs_public_categories",
+    "vs_settings"
+  ],
+  "remaining_runtime": "GD with WebP in an isolated runtime and exact synthetic eligibility/category/location data",
+  "verified_metadata_reports": [
+    "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/schema_columns/runtime/AP008_SCHEMA_COLUMNS.json",
+    "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/schema_targeted/runtime/AP008_SCHEMA_TARGETED.json"
+  ],
+  "source_closure_ready": false,
+  "native_board_run": false,
+  "actions_manifest_sealed": false,
+  "actions_published": false,
+  "timeweb_requests": 0,
+  "mail_calls": 0,
+  "sql_calls": 0
+}

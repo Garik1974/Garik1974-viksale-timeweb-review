@@ -1,0 +1,42 @@
+{
+  "schema": "viksale.qa72.timeweb-mail-readiness-source-review/v1",
+  "status": "BLOCKED",
+  "blocker": "CLOSED_MAIL_ROUTE",
+  "origin": "https://viksale-review-cc131013.tw1.ru",
+  "repository_head": "d0fa12b5cb69178c87c003ee6bfc19d840bd4787",
+  "observed_readback_utc": "2026-12-05T14:06:43.200Z",
+  "evidence": {
+    "after_pins_match": true,
+    "callback_matches_manifest": true,
+    "source_readback": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/d0fa12b5cb69178c87c003ee6bfc19d840bd4787/reviews/qa72-main32-20261205/follow-up/QA72-TIMEWEB-ROUTE-SOURCE-READBACK.json",
+    "after_plan": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/d0fa12b5cb69178c87c003ee6bfc19d840bd4787/reviews/qa68-native-mail-20261205/host-change-plan/TIMEWEB-HOST-CHANGE-PLAN.json",
+    "callback": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/d0fa12b5cb69178c87c003ee6bfc19d840bd4787/reviews/qa68-native-mail-20261205/candidate/private/customer-mail/CustomerLoginMail.php",
+    "guard": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/d0fa12b5cb69178c87c003ee6bfc19d840bd4787/reviews/qa72-main32-20261205/evidence/QA72-PHP-GUARD-DECISION.json",
+    "sandbox_mail_acceptance_run": 47505330363
+  },
+  "confirmed": {
+    "static_after_loader_binds_customer_login_callback": true,
+    "callback_calls_php_mail": true,
+    "callback_rejects_staff_login_kind": true,
+    "callback_filters_mailbox_syntax": true,
+    "callback_enforces_test_recipient_allowlist": false
+  },
+  "runtime": {
+    "effective_web_php_config_observed": false,
+    "effective_mta_config_observed": false,
+    "existing_private_sink_locator_or_recipient_alias_confirmed": false,
+    "external_relay_and_fallback_absent": null,
+    "staff_login_private_route_confirmed": false,
+    "delivery_observed": false
+  },
+  "reason": "No confirmed authoritative locator or private sink recipient alias. Current source evidence stops at PHP mail().",
+  "actions": {
+    "new_host_command_run": false,
+    "form_called": false,
+    "mail_called": false,
+    "sql_run": false,
+    "host_written": false,
+    "credentials_read_or_exported": false
+  },
+  "next": "Obtain redacted authoritative effective web and MTA metadata for the exact review domain, including the private sink, test-recipient enforcement and no external relay, forwarding or fallback."
+}

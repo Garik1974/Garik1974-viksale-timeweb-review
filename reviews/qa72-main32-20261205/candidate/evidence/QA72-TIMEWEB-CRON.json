@@ -1,0 +1,23 @@
+{
+  "schema": "viksale.qa72.timeweb-account-cron-readonly/v1",
+  "observed_utc": "2026-12-05T14:13:13.704Z",
+  "source": "Authorized test account WebConsole, crontab -l, no raw command lines exported",
+  "exit_code": 0,
+  "account_schedule_only": true,
+  "parsed_job_rows": 0,
+  "parsed_environment_assignments": 0,
+  "unclassified_lines": 1,
+  "direct_test_board_root_references_in_parsed_job_rows": 0,
+  "direct_test_shop_root_references_in_parsed_job_rows": 0,
+  "no_active_jobs_proven": false,
+  "effective_database_binding_observed": false,
+  "scheduled_commands_executed": false,
+  "next_evidence": "Authoritative coverage of producer and scheduler identities outside the empty account panel, classification of the console line, and actual DB binding of any remaining jobs",
+  "panel_readback": {
+    "path": "https://hosting.timeweb.ru/crontab",
+    "title": "Crontab",
+    "visible_scheduled_jobs": 0,
+    "display_state": "В списке нет ни одной задачи планировщика Cron.",
+    "operation": "read-only UI"
+  }
+}

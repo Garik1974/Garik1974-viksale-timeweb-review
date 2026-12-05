@@ -1,0 +1,54 @@
+{
+  "scope": "Offline inspection of SHA-pinned P55/P59 component and frozen QA65 site archive",
+  "first_job": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47529459722",
+  "component_index_sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a",
+  "browse_router_sha256": "cd2ee989336725dc9f544668ff57da34c0c76760af2a9905d70beb8d0ae7b37c",
+  "component_index_dispatches_p55_via_VsPublicBrowse": true,
+  "native_local_cgi_without_database_or_shop_enabled": [
+    {
+      "script": "index.php",
+      "method": "POST",
+      "url": "/api/v7/shop/cart-set",
+      "status": 404,
+      "code": "SHOP_OFF"
+    },
+    {
+      "script": "index.php",
+      "method": "GET",
+      "url": "/api/v7/shop/cart-set",
+      "status": 405,
+      "code": "METHOD"
+    },
+    {
+      "script": "index.php",
+      "method": "GET",
+      "url": "/api/v7/shop/checkout",
+      "status": 405,
+      "code": "METHOD"
+    },
+    {
+      "script": "index.php",
+      "method": "POST",
+      "url": "/api/v7/shop/orders",
+      "status": 405,
+      "code": "METHOD"
+    },
+    {
+      "script": "__viksale_dispatch.php",
+      "method": "POST",
+      "url": "/api/v7/shop/cart-set",
+      "status": 404,
+      "code": "SHOP_OFF"
+    }
+  ],
+  "p55_handler_sha256": "70b3c9e9c57b7c518bbc6ecb3e9ccdf834b7111d11d414b28b830325bd888887",
+  "p59_handler_sha256": "341291d490acdd2ba44ed02ee90aa63e846169be97b975f2f847538bb10d52af",
+  "qa65_public_htaccess_sha256": "152b0b813a2442fdc7b397e9e9c02c17b3db62b60946daa9c24e0ed4e3751a57",
+  "qa65_public_htaccess_explicit_p55_rule": false,
+  "qa65_public_htaccess_remaining_requests": "__viksale_reference.php",
+  "p55_cart_set_http_first_run": 404,
+  "first_run_404_reason_not_captured": true,
+  "timeweb_checked": false,
+  "fixture_retry_intent": "Dispatch three P55 paths to the exact handler inside the WSL test only; P59 uses pinned index.php",
+  "production_or_candidate_modified": false
+}

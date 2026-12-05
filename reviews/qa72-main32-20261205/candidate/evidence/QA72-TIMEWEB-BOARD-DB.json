@@ -1,0 +1,51 @@
+{
+  "schema": "viksale.qa72.current-board-db-metadata-receipt/v1",
+  "observed_utc": "2026-12-05T14:19:33.258Z",
+  "authority": "Authorized Timeweb WebConsole in cloud sandbox, test root and PHP CLI only",
+  "observer_source_sha256": "935163ba0b20ec4d50c122e7127c652fa607ba670103768408f4686aa3737aab",
+  "verified_transport_sha256": "ad2706d9610b397503ab41b637a1639a4abf3f4eeffef1e79a11916c196bac9a",
+  "source_verified_before_execution": true,
+  "observation": {
+    "status": "COMPLETE_METADATA_OBSERVATION",
+    "schema_alias": "BOARD_CLIENT_CURRENT",
+    "configured_schema_matches_connected": true,
+    "writer_mapping_equals_client": true,
+    "php_sapi": "cli",
+    "historical_DB_2_alias_match": null,
+    "native_factory_called": true,
+    "factory_identity_selects_completed": 1,
+    "factory_session_timezone_sets_completed": 1,
+    "fixed_files_checked": 9,
+    "pure_data_dependency_closure_verified": true,
+    "source_and_config_bytes_unchanged": true,
+    "outer_anchors_and_files_unchanged": true,
+    "metadata_queries": {"tables": "READ", "columns": "READ", "indexes": "READ", "grants": "READ"},
+    "direct_table_operation_coverage": {
+      "vs_login_log": {"SELECT": true, "INSERT": true},
+      "vs_user_sessions": {"SELECT": true, "INSERT": true, "UPDATE": true}
+    },
+    "native_security_metadata_requirements_match": true,
+    "direct_grants_scope": {
+      "fixed_scope_only": null,
+      "global_privileges_seen": false,
+      "grant_option_seen": false,
+      "other_schema_scope_seen": false,
+      "schema_pattern_seen": true,
+      "unresolved_grant_forms": false
+    },
+    "partial_revokes_seen_in_show_grants_output": false,
+    "role_assignments_seen_in_show_grants_output": false,
+    "customer_mail_callback_loaded_from_expected_source_in_cli": true,
+    "mail_callback_invoked": false,
+    "business_records_read": false,
+    "protected_config_db_accessed": false,
+    "persistent_write_requested": false,
+    "credentials_or_db_identity_exported": false,
+    "raw_grants_exported": false,
+    "shop_metadata_observed": false,
+    "cron_bindings_observed": false,
+    "production_binding_observed": false,
+    "web_sapi_observed": false,
+    "database_isolation_verified": false
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "schema": "viksale.qa72.native-candidate-workflow/v1",
+  "status": "FAIL",
+  "phase": "COMPLETE",
+  "task_id": "qa72-candidate-native-20261205-005",
+  "workflow_commit": "c524a215b3f031a803eb875f35098c7dbef7ee6c",
+  "archive_sha256": "68f2c64ff6504631c62a8a4531081d6654a66fe1cbe7f12236be1a8fe6c4d39e",
+  "timeweb_requests": 0,
+  "external_messages": 0,
+  "production_config_used": false,
+  "fixture_secret_output": false,
+  "windows_features_changed": false,
+  "input_file_count": 405,
+  "provision": {
+    "application_executed": false,
+    "daemon_autostart_suppressed": true,
+    "kind": "QA63_LINUX_PROVISION",
+    "packages": {
+      "apache2-bin": "2.4.58-1ubuntu8.20",
+      "ca-certificates": "20261130ubuntu0.24.04.1",
+      "lighttpd": "1.4.74-1ubuntu3",
+      "lighttpd-mod-openssl": "1.4.74-1ubuntu3",
+      "mysql-client-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "mysql-server-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "openssl": "3.0.13-0ubuntu3.18",
+      "php8.3-cgi": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-cli": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mbstring": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mysql": "8.3.6-0ubuntu0.24.04.14"
+    },
+    "packages_from": "OFFICIAL_UBUNTU_2404",
+    "phase": "OFFICIAL_RUNTIME_INSTALLED",
+    "php_profile": "8.3_CGI",
+    "site_http": false,
+    "status": "PASS",
+    "timeweb_php_version_matched": false,
+    "tool_exit": 0
+  },
+  "chrome": {
+    "schema": "viksale.qa72.chrome-native-candidate/v1",
+    "status": "FAIL",
+    "phase": "NATIVE_ACCOUNT_WIDGET",
+    "fixture_only": true,
+    "actual_home_dom": true,
+    "stateful_actions_local_only": true,
+    "browser_tls_to_owned_apache": true,
+    "network_transport": "CONNECT_TO_FIXED_OWNED_IPV4_LOOPBACK_ONLY",
+    "secrets_logged": false,
+    "sentinel_pages": false,
+    "timeweb_requests": 0,
+    "chrome_version": "158.0.8127.89",
+    "actual_home_sha256": "9fd61576f1a76ff5c8a3dcc5fe7c2c30e62f21659d755de7fd6dfa9f6644ad86",
+    "native_form_diagnostic": {
+      "status": 200,
+      "mime": "text/html; charset=UTF-8",
+      "body_bytes": 3659,
+      "html_document": true,
+      "native_shell_in_response": true,
+      "native_widget_in_response": true,
+      "csrf_meta_tag_in_response": true,
+      "native_script_in_response": true,
+      "demo_login_title_in_response": false,
+      "title_class": "VIKSALE_NATIVE_LOGIN",
+      "csrf_meta_dom_count": 1,
+      "native_widget_dom_count": 1
+    },
+    "native_form_status": 200,
+    "native_send_diagnostic": {
+      "status": 200,
+      "mime": "application/json",
+      "body_bytes": 156,
+      "allowlisted_error": null,
+      "same_origin": true,
+      "csrf_header_present": true,
+      "session_cookie_header_present": true,
+      "synthetic_email_match": true,
+      "privacy_true": true,
+      "path_exact": true
+    },
+    "native_send_status": 200,
+    "native_check_status": 200,
+    "account_url_exact": true,
+    "owned_loopback_tunnels": 102,
+    "denied_other_tunnels": 4,
+    "tunnel_cleanup_ok": true,
+    "reason": "CHROME_ACTION_OR_ASSERTION_FAILED",
+    "exception_type": "Error"
+  },
+  "native": {
+    "schema": "viksale.qa72.candidate-native-app/v1",
+    "status": "PARTIAL",
+    "phase": "COMPLETE",
+    "fixture_db_only": true,
+    "fixture_mail_receiver_only": true,
+    "timeweb_requests": 0,
+    "native_php": true,
+    "simulated_auth_or_session": false,
+    "sentinel_pages": false,
+    "reference_reader_fixture_delta": "exact private-root binding only",
+    "apache_tls": true,
+    "historical_qa72_suites_repeated": false,
+    "versions": {
+      "php": "8.3.6",
+      "mysql": "8.0.46-0ubuntu0.24.04.5",
+      "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+      "tls_verification": true,
+      "php_linted_files": 255,
+      "matches_timeweb_php_version": false,
+      "timeweb_php_observed": "8.4.28",
+      "connections": "LOOPBACK_ONLY",
+      "mysql_datadir": "FRESH_EMPTY",
+      "mysql_native_aio": false,
+      "profile": "WSL1_SYNTHETIC",
+      "mail_transport": "PHP_MAIL_TO_OWNED_PROCESS_TO_LOOPBACK_SMTP",
+      "mail_capture": "RAM_ONLY",
+      "mta_success_exit": 0,
+      "mta_permanent_failure_exit": 69,
+      "external_delivery": false
+    },
+    "bootstrap": {
+      "status": "COMPLETE",
+      "profile": "synthetic-ready",
+      "source": "fresh-reviewed-ddl",
+      "modeled_schema_and_rights": true,
+      "live_timeweb_acceptance": "PENDING",
+      "initial_owners": 3,
+      "initial_ads": 5,
+      "initial_bound_refs": 2,
+      "initial_service_tables_empty": true,
+      "native_security_hook_enabled": true,
+      "datadir_private": true,
+      "credentials_emitted": false,
+      "ddl_sha256": {
+        "schema.local.sql": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+        "client-security-history.local.sql": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d"
+      },
+      "expected_counts": {
+        "A": [
+          2,
+          1
+        ],
+        "B": [
+          3,
+          2
+        ],
+        "C": [
+          0,
+          0
+        ]
+      }
+    },
+    "transport_settings": {
+      "status": "PASS",
+      "php_mail_builtin": true,
+      "owned_sendmail_path": true,
+      "extra_mta_parameters_absent": true,
+      "additional_sender_unconfigured": true,
+      "x_php_header_disabled": true,
+      "mail_called_by_probe": false
+    },
+    "candidate_pins": {
+      "htaccess_sha256": "8f4e3b5688abd8dfc1e8dfabbb952a5c489d36f4011b8cc2a26fd2bc14ad6547",
+      "source_pins_sha256": "dc3408f57a576d7d405ff6d37f1e9bc362a49cbeb3f4e19ca92c607d71192b5d"
+    },
+    "private_mta_root_mode": "0o700",
+    "apache_source_copy_exact": true,
+    "php_cgi_open_basedir_fixture_only": true,
+    "accepted_targeted_http_artifact": {
+      "run_id": 47529459722,
+      "sha256": "527d41708e3161830a6cb347e299493b202c670d5781a0c78ca7c91482596fbd",
+      "old_candidate_logout_post_status": 405,
+      "matching_real_php_get_head": 18,
+      "dedicated_http_checks_repeated": false
+    },
+    "native_browser_requested_otp": true,
+    "http_only_probe_repeated": false,
+    "mail_observation": {
+      "native_mta_attempts": 1,
+      "native_mta_accepted": 1,
+      "controlled_queue_refusals": 0,
+      "invalid_messages": 0,
+      "legacy_callback_accepted": 0,
+      "mime_header_matches": 1,
+      "mime_subject_matches": 1,
+      "mime_body_matches": 1,
+      "accepted_codes": 1,
+      "rejected_messages": 0,
+      "capture": "RAM_ONLY",
+      "external_delivery": false
+    },
+    "gateway_errors": [],
+    "native_successful_login_events": 1,
+    "synthetic_security_sessions_after_browser": {
+      "active": 1,
+      "revoked": 0
+    },
+    "generated_callback_state_restored": true,
+    "cleanup": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true,
+      "gateway_stopped": true,
+      "apache_sibling_tree_removed": true
+    }
+  },
+  "browser_exit_code": 2,
+  "native_exit_code": 2,
+  "chrome_job_cleanup_ok": true,
+  "wsl_cleanup_ok": true
+}

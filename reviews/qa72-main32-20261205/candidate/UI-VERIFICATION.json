@@ -1,0 +1,910 @@
+{
+  "schema": "viksale.qa72.ui-candidate-offline/v1",
+  "baseline_commit": "d0fa12b5cb69178c87c003ee6bfc19d840bd4787",
+  "garik_commit": "eefdd2dc820ab5a09491d8e0326d07dabd1f482d",
+  "files": {
+    "www/client-entry.php": {
+      "path": "public_html/client-entry.php",
+      "before": {
+        "bytes": 27017,
+        "sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+      },
+      "after": {
+        "bytes": 27035,
+        "sha256": "cf0a872c7e633bdf07a6071ba8896fb23bbc9afe345f869b9de63234bd2aeffc"
+      }
+    },
+    "www/lib/ClientPage.php": {
+      "path": "public_html/lib/ClientPage.php",
+      "before": {
+        "bytes": 1796,
+        "sha256": "a77d580f4bedb69833446eca882cf4475825662960cac5f64c00234e63f021ab"
+      },
+      "after": {
+        "bytes": 6057,
+        "sha256": "29ae87a4d70fa37e9d5f2d9632b9958bdf4cbad1eb17e5ce74abb07e3bfedbf1"
+      }
+    }
+  },
+  "source_asset_unchanged_count": 16,
+  "php_template_lint": "PASS",
+  "controls": "Presentation-only PHP fixtures and pinned native assets. No application bootstrap, session, authentication submission, FTP, site configuration, external browser traffic, database or mail.",
+  "generic_shell_and_login_form_byte_identical": true,
+  "chrome": "131.0.6778.204",
+  "screens": {
+    "desktop": {
+      "login": {
+        "before": {
+          "viewport": [
+            1280,
+            900
+          ],
+          "width": 1280,
+          "body": "rgb(245, 247, 245)",
+          "theme": null,
+          "header": [
+            0,
+            0,
+            1280,
+            67.5
+          ],
+          "login_window": [
+            420,
+            95.5,
+            440,
+            433
+          ],
+          "overview_heading": null,
+          "number_of_visible_header_logos": 0,
+          "stylesheet_count": 3,
+          "png_sha256": "f977068293fa9f89bd89191eae13b024d26bc129275468bfbd3922bdbf225af9",
+          "replayed_requests": [
+            [
+              "GET",
+              "/account/login"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.css"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.css"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.js"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.js"
+            ]
+          ],
+          "blocked_request_count": 0,
+          "errors": []
+        },
+        "after": {
+          "viewport": [
+            1280,
+            900
+          ],
+          "width": 1280,
+          "body": "rgb(21, 21, 42)",
+          "theme": "dark",
+          "header": [
+            0,
+            0,
+            1280,
+            61
+          ],
+          "login_window": [
+            420,
+            89,
+            440,
+            433
+          ],
+          "overview_heading": null,
+          "number_of_visible_header_logos": 1,
+          "stylesheet_count": 4,
+          "png_sha256": "4c370dcbc40973ea83140ea72d8895b8961ea717f257bd5470875ec8785b7671",
+          "light_dark_reload_cross_page": "PASS",
+          "replayed_requests": [
+            [
+              "GET",
+              "/account/login"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.css"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.css"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text.webp"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text-light.webp"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.js"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.js"
+            ],
+            [
+              "GET",
+              "/account/login"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.css"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.css"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text.webp"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text-light.webp"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.js"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.js"
+            ],
+            [
+              "GET",
+              "/account/"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-core.min.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.css"
+            ],
+            [
+              "GET",
+              "/assets/account-cabinet.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-overview.min.css"
+            ],
+            [
+              "GET",
+              "/assets/account-cabinet.js"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text.webp"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text-light.webp"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-core.min.js"
+            ],
+            [
+              "GET",
+              "/account/assets/submit/draft-v3-transport.classic.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-overview.min.js"
+            ],
+            [
+              "GET",
+              "/account/api/overview"
+            ],
+            [
+              "GET",
+              "/account/login"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.css"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.css"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text.webp"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text-light.webp"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.js"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.js"
+            ]
+          ],
+          "blocked_request_count": 0,
+          "errors": []
+        },
+        "pair": {
+          "png": "screenshots/desktop-login-before-after.png",
+          "sha256": "6f0b2f2ae3bfde673e1a6543b0e08cda2f75e9805e4e057ca9054b42fa5abc59",
+          "pixels_identical": false
+        }
+      },
+      "overview": {
+        "before": {
+          "viewport": [
+            1280,
+            900
+          ],
+          "width": 1280,
+          "body": "rgb(28, 28, 51)",
+          "theme": "dark",
+          "header": [
+            0,
+            0,
+            1280,
+            65
+          ],
+          "login_window": null,
+          "overview_heading": [
+            290,
+            85,
+            395.0625,
+            25.1875
+          ],
+          "number_of_visible_header_logos": 1,
+          "stylesheet_count": 5,
+          "png_sha256": "2dd9e359470fcc35d3f13e58b5182288d36c9c9fd4dd740e9d0cea32b9e81d79",
+          "overview_fixture_get_count": 1,
+          "replayed_requests": [
+            [
+              "GET",
+              "/account/"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-core.min.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.css"
+            ],
+            [
+              "GET",
+              "/assets/account-cabinet.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-overview.min.css"
+            ],
+            [
+              "GET",
+              "/assets/account-cabinet.js"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text.webp"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text-light.webp"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-core.min.js"
+            ],
+            [
+              "GET",
+              "/account/assets/submit/draft-v3-transport.classic.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-overview.min.js"
+            ],
+            [
+              "GET",
+              "/account/api/overview"
+            ]
+          ],
+          "blocked_request_count": 0,
+          "errors": []
+        },
+        "after": {
+          "viewport": [
+            1280,
+            900
+          ],
+          "width": 1280,
+          "body": "rgb(28, 28, 51)",
+          "theme": "dark",
+          "header": [
+            0,
+            0,
+            1280,
+            65
+          ],
+          "login_window": null,
+          "overview_heading": [
+            290,
+            85,
+            395.0625,
+            25.1875
+          ],
+          "number_of_visible_header_logos": 1,
+          "stylesheet_count": 6,
+          "png_sha256": "2dd9e359470fcc35d3f13e58b5182288d36c9c9fd4dd740e9d0cea32b9e81d79",
+          "overview_fixture_get_count": 1,
+          "replayed_requests": [
+            [
+              "GET",
+              "/account/"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-core.min.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.css"
+            ],
+            [
+              "GET",
+              "/assets/account-cabinet.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-overview.min.css"
+            ],
+            [
+              "GET",
+              "/assets/account-cabinet.js"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text.webp"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text-light.webp"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-core.min.js"
+            ],
+            [
+              "GET",
+              "/account/assets/submit/draft-v3-transport.classic.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-overview.min.js"
+            ],
+            [
+              "GET",
+              "/account/api/overview"
+            ]
+          ],
+          "blocked_request_count": 0,
+          "errors": []
+        },
+        "pair": {
+          "png": "screenshots/desktop-overview-before-after.png",
+          "sha256": "61a48b780e7b385b66db1e1cdaf54ab00975ce2b2facf9d7e53b6d4b03dbec84",
+          "pixels_identical": true
+        }
+      }
+    },
+    "mobile": {
+      "login": {
+        "before": {
+          "viewport": [
+            390,
+            844
+          ],
+          "width": 390,
+          "body": "rgb(245, 247, 245)",
+          "theme": null,
+          "header": [
+            0,
+            0,
+            390,
+            59.5
+          ],
+          "login_window": [
+            16,
+            87.5,
+            358,
+            480
+          ],
+          "overview_heading": null,
+          "number_of_visible_header_logos": 0,
+          "stylesheet_count": 3,
+          "png_sha256": "73ac8ab21d77f24aada9e5f96e3ebf8ca784b1a643db3590ac80fd0375d61a18",
+          "replayed_requests": [
+            [
+              "GET",
+              "/account/login"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.css"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.css"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.js"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.js"
+            ]
+          ],
+          "blocked_request_count": 0,
+          "errors": []
+        },
+        "after": {
+          "viewport": [
+            390,
+            844
+          ],
+          "width": 390,
+          "body": "rgb(21, 21, 42)",
+          "theme": "dark",
+          "header": [
+            0,
+            0,
+            390,
+            61
+          ],
+          "login_window": [
+            16,
+            89,
+            358,
+            480
+          ],
+          "overview_heading": null,
+          "number_of_visible_header_logos": 1,
+          "stylesheet_count": 4,
+          "png_sha256": "9a519a41c6f7b4c83ab39051ab3b6f52090c9f962d91f4bcb3299317cad38f38",
+          "light_dark_reload_cross_page": "PASS",
+          "replayed_requests": [
+            [
+              "GET",
+              "/account/login"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.css"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.css"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text.webp"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text-light.webp"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.js"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.js"
+            ],
+            [
+              "GET",
+              "/account/login"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.css"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.css"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text.webp"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text-light.webp"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.js"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.js"
+            ],
+            [
+              "GET",
+              "/account/"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-core.min.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.css"
+            ],
+            [
+              "GET",
+              "/assets/account-cabinet.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-overview.min.css"
+            ],
+            [
+              "GET",
+              "/assets/account-cabinet.js"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text.webp"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text-light.webp"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-core.min.js"
+            ],
+            [
+              "GET",
+              "/account/assets/submit/draft-v3-transport.classic.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-overview.min.js"
+            ],
+            [
+              "GET",
+              "/account/api/overview"
+            ],
+            [
+              "GET",
+              "/account/login"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.css"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.css"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text.webp"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text-light.webp"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-enter.min.js"
+            ],
+            [
+              "GET",
+              "/assets/password-visibility.js"
+            ]
+          ],
+          "blocked_request_count": 0,
+          "errors": []
+        },
+        "pair": {
+          "png": "screenshots/mobile-login-before-after.png",
+          "sha256": "82d9681401fcd3f2782e5679d6759acfa3fd874c93c0cd183f7d700b535117f4",
+          "pixels_identical": false
+        }
+      },
+      "overview": {
+        "before": {
+          "viewport": [
+            390,
+            844
+          ],
+          "width": 390,
+          "body": "rgb(28, 28, 51)",
+          "theme": "dark",
+          "header": [
+            0,
+            0,
+            390,
+            169
+          ],
+          "login_window": null,
+          "overview_heading": [
+            16,
+            226,
+            358,
+            21.59375
+          ],
+          "number_of_visible_header_logos": 1,
+          "stylesheet_count": 5,
+          "png_sha256": "ef81f4fba0d5856ea8c2fe077cacb4be439884516d803eccefd24b0b39f48ce4",
+          "mobile_native_disclosure": "PASS",
+          "overview_fixture_get_count": 1,
+          "replayed_requests": [
+            [
+              "GET",
+              "/account/"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-core.min.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.css"
+            ],
+            [
+              "GET",
+              "/assets/account-cabinet.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-overview.min.css"
+            ],
+            [
+              "GET",
+              "/assets/account-cabinet.js"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text.webp"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text-light.webp"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-core.min.js"
+            ],
+            [
+              "GET",
+              "/account/assets/submit/draft-v3-transport.classic.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-overview.min.js"
+            ],
+            [
+              "GET",
+              "/account/api/overview"
+            ]
+          ],
+          "blocked_request_count": 0,
+          "errors": []
+        },
+        "after": {
+          "viewport": [
+            390,
+            844
+          ],
+          "width": 390,
+          "body": "rgb(28, 28, 51)",
+          "theme": "dark",
+          "header": [
+            0,
+            0,
+            390,
+            61
+          ],
+          "login_window": null,
+          "overview_heading": [
+            16,
+            137,
+            358,
+            21.59375
+          ],
+          "number_of_visible_header_logos": 1,
+          "stylesheet_count": 6,
+          "png_sha256": "6a76ded7c9784cc630024e83d95fcb3339c9c03a8580f13a933f142156744342",
+          "mobile_native_disclosure": "PASS",
+          "overview_fixture_get_count": 1,
+          "replayed_requests": [
+            [
+              "GET",
+              "/account/"
+            ],
+            [
+              "GET",
+              "/account/assets/client-shell.css"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-core.min.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.css"
+            ],
+            [
+              "GET",
+              "/assets/account-cabinet.css"
+            ],
+            [
+              "GET",
+              "/assets/client-overview-theme.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-overview.min.css"
+            ],
+            [
+              "GET",
+              "/assets/account-cabinet.js"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text.webp"
+            ],
+            [
+              "GET",
+              "/assets/home/img/logo-text-light.webp"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-core.min.js"
+            ],
+            [
+              "GET",
+              "/account/assets/submit/draft-v3-transport.classic.js"
+            ],
+            [
+              "GET",
+              "/account/assets/vs-lk-overview.min.js"
+            ],
+            [
+              "GET",
+              "/account/api/overview"
+            ]
+          ],
+          "blocked_request_count": 0,
+          "errors": []
+        },
+        "pair": {
+          "png": "screenshots/mobile-overview-before-after.png",
+          "sha256": "290ac9f6dad98e7efa3b8b3372df6a697a417fd61bb4894f7999e2acce6d1179",
+          "pixels_identical": false
+        }
+      }
+    }
+  },
+  "mobile_navigation_no_javascript_fallback": "PASS",
+  "verdict": "PASS_OFFLINE_UI_CANDIDATE"
+}

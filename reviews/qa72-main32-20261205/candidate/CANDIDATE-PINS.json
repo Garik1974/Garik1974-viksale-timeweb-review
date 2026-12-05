@@ -1,0 +1,78 @@
+{
+  "schema": "viksale.qa72.native-route-ui-test-candidate/v1",
+  "deployment_admitted": false,
+  "baseline_commit": "d0fa12b5cb69178c87c003ee6bfc19d840bd4787",
+  "baseline_route_archive_sha256": "cc6c8f4fa904b086b3a08c65f38a6b541656361ea1ecc48f8954aee053777471",
+  "baseline_route_archive_git_blob": "70f6f48d566046faafe09d692534d92fdf2c6406",
+  "files": [
+    {
+      "path": "public_html/lib/ClientPage.php",
+      "scope": "PRESENTATION",
+      "before": {
+        "bytes": 1796,
+        "sha256": "a77d580f4bedb69833446eca882cf4475825662960cac5f64c00234e63f021ab"
+      },
+      "after": {
+        "bytes": 6057,
+        "sha256": "29ae87a4d70fa37e9d5f2d9632b9958bdf4cbad1eb17e5ce74abb07e3bfedbf1"
+      }
+    },
+    {
+      "path": "public_html/client-entry.php",
+      "scope": "PRESENTATION",
+      "before": {
+        "bytes": 27017,
+        "sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+      },
+      "after": {
+        "bytes": 27035,
+        "sha256": "cf0a872c7e633bdf07a6071ba8896fb23bbc9afe345f869b9de63234bd2aeffc"
+      }
+    },
+    {
+      "path": "config/source-pins.json",
+      "scope": "SHARED_PINS",
+      "before": {
+        "bytes": 73962,
+        "sha256": "336ce7462b4fad27ff1569c54ff85eacfc951f22ed6e1290f3d1d8f1fbbf4334"
+      },
+      "after": {
+        "bytes": 73962,
+        "sha256": "dc3408f57a576d7d405ff6d37f1e9bc362a49cbeb3f4e19ca92c607d71192b5d"
+      }
+    },
+    {
+      "path": "public_html/.htaccess",
+      "scope": "ROUTING",
+      "before": {
+        "bytes": 5293,
+        "sha256": "7905f296dfb067b2444611ea02acf1836b83fd51dc3710ac58776ecd83181dab"
+      },
+      "after": {
+        "bytes": 6704,
+        "sha256": "8f4e3b5688abd8dfc1e8dfabbb952a5c489d36f4011b8cc2a26fd2bc14ad6547"
+      }
+    }
+  ],
+  "apply_order": [
+    "public_html/lib/ClientPage.php",
+    "public_html/client-entry.php",
+    "config/source-pins.json",
+    "public_html/.htaccess"
+  ],
+  "rollback_order": [
+    "public_html/.htaccess",
+    "config/source-pins.json",
+    "public_html/client-entry.php",
+    "public_html/lib/ClientPage.php"
+  ],
+  "source_manifest_changed_keys": {
+    "www/.htaccess": "8f4e3b5688abd8dfc1e8dfabbb952a5c489d36f4011b8cc2a26fd2bc14ad6547",
+    "www/lib/ClientPage.php": "29ae87a4d70fa37e9d5f2d9632b9958bdf4cbad1eb17e5ce74abb07e3bfedbf1",
+    "www/client-entry.php": "cf0a872c7e633bdf07a6071ba8896fb23bbc9afe345f869b9de63234bd2aeffc"
+  },
+  "source_manifest_unchanged_entries": 615,
+  "private_web_manifest_or_guard_changed": false,
+  "fixture_only_installer": true,
+  "timeweb_changes": 0
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "viksale.qa72.source-pin-guard-fixture/v1",
+  "php": "8.4.28 CLI with -n",
+  "source_anchors_sha256": {
+    "private/hosting/FullBoardEnvironment.php": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+    "private/hosting/PrivateWebFiles.php": "13a12bad016f8096308a5f89e20eb2c12e4597885a8b09ddbd90173c47372d5b",
+    "private/board-database.php": "0f37d0c26d8eb747951f82bf3bbceb0166a0914c651b14ad8d3a11a108b008fc",
+    "config/private-web-files.json": "d2dfdeda3d7c71061b24de631b24ee74517d247b33a115e1632069033b2c715c",
+    "private/web-files/assets/client-overview-theme.js": "812c2eb2193c3617bdcda8073986878f25bdc6b6290fdaa8c5dce11dd0f8b5f4"
+  },
+  "observations": {
+    "before": {
+      "www/.htaccess": "PASS",
+      "www/client-entry.php": "PASS",
+      "www/lib/ClientPage.php": "PASS",
+      "asset": "PASS",
+      "profile_login_theme_default_false": false
+    },
+    "mixed_ui_only": {
+      "www/.htaccess": "PASS",
+      "www/client-entry.php": "PASS",
+      "www/lib/ClientPage.php": "HOSTED_SOURCE_PIN_MISMATCH",
+      "asset": "PASS",
+      "profile_login_theme_default_false": true
+    },
+    "after": {
+      "www/.htaccess": "PASS",
+      "www/client-entry.php": "PASS",
+      "www/lib/ClientPage.php": "PASS",
+      "asset": "PASS",
+      "profile_login_theme_default_false": true
+    }
+  },
+  "php_lint_all_ui_versions": true,
+  "executed_scope": "exact source pin checks, private asset lookup, PHP reflection, lint; no connection, website request, mail or app runtime",
+  "timeweb_changes": 0
+}

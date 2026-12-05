@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T08:05:11.516548+00:00",
+  "finished_at_utc": "2026-12-05T08:05:13.191369+00:00",
+  "total_duration_seconds": 1.673,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "qa66-guest-http-20261205-001",
+      "name": "One HTTPS GET and HEAD; baseline observation only, no readiness claim",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 1.663,
+      "started_at_utc": "2026-12-05T08:05:11.526355+00:00",
+      "finished_at_utc": "2026-12-05T08:05:13.189298+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa66-guest-http-20261205-001\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/qa66-guest-http-20261205-001/workspace",
+      "stdout": "tasks/qa66-guest-http-20261205-001/stdout.log",
+      "stderr": "tasks/qa66-guest-http-20261205-001/stderr.log",
+      "artifacts": [
+        "tasks/qa66-guest-http-20261205-001/artifacts/QA66-ARTIFACT-MANIFEST.json",
+        "tasks/qa66-guest-http-20261205-001/artifacts/QA66-GUEST-HTTP-REPORT.md",
+        "tasks/qa66-guest-http-20261205-001/artifacts/QA66-GUEST-HTTP-RESULT.json",
+        "tasks/qa66-guest-http-20261205-001/artifacts/QA66-GUEST-HTTP-SOURCE.py"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

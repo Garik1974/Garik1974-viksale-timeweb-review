@@ -1,0 +1,38 @@
+{
+  "schema": "viksale.qa748.regression-scope/v1",
+  "cases": [
+    {
+      "name": "p59",
+      "candidate": "same QA748140files",
+      "writes": "ordinary native staff login only",
+      "browser_assertions": "Orders ready,18CSS complete,finite animation finished,stable desktop/mobile geometry and masked PNG; one native Today read retaining unavailable",
+      "db": "separate fresh isolated instance/database"
+    }
+  ],
+  "all_cases_order_counts_required": {
+    "orders": 0,
+    "items": 0,
+    "checkouts": 0,
+    "reserved_units": 0
+  },
+  "historical_qa747_003": "Original16PASS evidence immutable; not repeated or promoted to new candidate order PASS",
+  "software_installations": 0,
+  "existing_image_components_only": true,
+  "original_access_policy_changes": false,
+  "original_device_policy_deployment": false,
+  "timeweb": "HOLD_UNCHANGED",
+  "external_mail": false,
+  "real_payments": false,
+  "followup_sequence": "003",
+  "selected_cases": [
+    "p59"
+  ],
+  "minimum_repeat_reason": "P59 functional steps passed in002, but one gateway response-write failure left the strict case postcondition BLOCKED. Repeat only P59 after avoiding an unnecessary same-document reload; retain all functional and strict error/cleanup gates.",
+  "preserved_without_repeat": [
+    "002 baseline-race6PASS expected defect reproduction",
+    "002 candidate-race6PASS",
+    "002 summary11PASS",
+    "QA747003 full order PASS"
+  ],
+  "case_selection_source": "SHA-pinned MANIFEST.json selected_cases, finite allowlist of complete original four or P59 only"
+}

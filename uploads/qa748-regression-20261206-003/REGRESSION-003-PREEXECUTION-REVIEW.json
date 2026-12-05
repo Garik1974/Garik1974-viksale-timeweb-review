@@ -1,0 +1,175 @@
+{
+  "schema": "viksale.qa748.regression003-preexecution-independent-review/v1",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T22:33:42.564685+00:00",
+  "checked_at_moscow": "2026-12-06T01:33:42.564685+03:00",
+  "decision": "PASS_EXACT_P59_ONLY_TEST_HARNESS_DELTA_AFTER_PUBLICATION_READBACK",
+  "baseline_gate": "REGRESSION-002-PREEXECUTION-REVIEW.json",
+  "baseline_bundle_sha256": "d189a54e0a8e49a18fdba63b5a3201bc113c9251a1c1ab7ec5f5ba9258dac2b1",
+  "bundle": {
+    "bytes": 255602,
+    "sha256": "1dbe6958bae02c346c01fc55640a801005e927c509c93972162c328d0ed67255"
+  },
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "selected_cases": [
+    "p59"
+  ],
+  "changed_archive_entries": [
+    "appearance_probe.py",
+    "environment/linux_flow.py",
+    "MANIFEST.json"
+  ],
+  "unchanged_payload_files": 27,
+  "all_current_manifest_pins_exact": true,
+  "freeze_files": [
+    {
+      "path": "runtime/qa748-no-install.yml",
+      "bytes": 1207,
+      "sha256": "1e4afc850673931186f5ebb8bfda098b2458c37b73bde5148e0df3e4bd67e43f"
+    },
+    {
+      "path": "runtime/dispatch.py",
+      "bytes": 7376,
+      "sha256": "e92f36ecb3e4e928ff814a8934d4a25e9615eae4c1245179ae41baaf29c0116f"
+    },
+    {
+      "path": "runtime/run_cases.py",
+      "bytes": 7096,
+      "sha256": "39a64a59315828b8489438d2b57768f398663ab68e0ac740fc0f913da177423d"
+    },
+    {
+      "path": "runtime/REGRESSION-SCOPE.json",
+      "bytes": 1557,
+      "sha256": "28c19c42deab9bcf230eefbec0cc964fa0e7856fc3cea61793d1cbd3d571f413"
+    },
+    {
+      "path": "runtime/qa748-input.zip",
+      "bytes": 255602,
+      "sha256": "1dbe6958bae02c346c01fc55640a801005e927c509c93972162c328d0ed67255"
+    },
+    {
+      "path": "runtime/INPUT-MANIFEST.json",
+      "bytes": 5144,
+      "sha256": "dca01294102d400979fe837a58375a0d2424b6a5301aa185f20e5e4c8c5937cc"
+    }
+  ],
+  "checks": [
+    {
+      "id": "D01_SCOPE",
+      "status": "PASS",
+      "finding": "Only P59 selected by SHA-pinned bundle manifest; finite list accepts the complete original four or P59 alone. Eight pure selection models pass. Three successful002 cases are preserved without repeat."
+    },
+    {
+      "id": "D02_NATIVE_UNCHANGED",
+      "status": "PASS",
+      "finding": "140-file candidate pins/payload, case_worker, webdriver, race probe, auth SQL, receiver, policy fixture and mail guards are exact002 bytes."
+    },
+    {
+      "id": "D03_NAVIGATION",
+      "status": "PASS",
+      "finding": "Exact origin, native non-login root, /admin2/ path, ?s=shop_orders and empty fragment permit reuse. Otherwise native GET is retained. Four pure source-JS guard models pass; no resource timeline clearing."
+    },
+    {
+      "id": "D04_READINESS",
+      "status": "PASS",
+      "finding": "SHARED_JS/SETTLE_JS/SNAPSHOT_JS definitions, masking and geometry-comparison ASTs exact002. Completed native Orders resource,18 CSS, finite animations,4 stable frames and pre/post screenshot checks remain required."
+    },
+    {
+      "id": "D05_DIAGNOSTICS",
+      "status": "PASS",
+      "finding": "Only fixed SSL exception/reason enums, UTC request/error timestamps and numeric native status before write are added. Raw exception messages excluded. Existing gateway-error BLOCKED gate is unchanged."
+    },
+    {
+      "id": "D06_NO_INSTALL_CLEANUP",
+      "status": "PASS",
+      "finding": "No-install dispatcher/workflow, bounded owned processes, separate fresh P59 database, local receiver, zero orders, source post-pins and measured cleanup requirements remain unchanged."
+    }
+  ],
+  "case_selection_models": [
+    {
+      "input": [
+        "p59"
+      ],
+      "accepted": true
+    },
+    {
+      "input": [
+        "baseline-race",
+        "candidate-race",
+        "summary",
+        "p59"
+      ],
+      "accepted": true
+    },
+    {
+      "input": [],
+      "accepted": false
+    },
+    {
+      "input": [
+        "p59",
+        "p59"
+      ],
+      "accepted": false
+    },
+    {
+      "input": [
+        "summary"
+      ],
+      "accepted": false
+    },
+    {
+      "input": [
+        "p59",
+        "baseline-race"
+      ],
+      "accepted": false
+    },
+    {
+      "input": "p59",
+      "accepted": false
+    },
+    {
+      "input": {
+        "p59": true
+      },
+      "accepted": false
+    }
+  ],
+  "navigation_guard_models": [
+    {
+      "origin": "https://qa746-shop.example.test",
+      "root": true,
+      "orders_location": true
+    },
+    {
+      "origin": "https://qa746-shop.example.test",
+      "root": true,
+      "orders_location": false
+    },
+    {
+      "origin": "https://qa746-shop.example.test",
+      "root": true,
+      "orders_location": false
+    },
+    {
+      "origin": "https://qa746-shop.example.test",
+      "root": false,
+      "orders_location": true
+    }
+  ],
+  "original002_gateway_cause": "Cancellation supported by unfinished old-document requests and redundant reload, but exact SSL class/timestamp were not captured; not retrospectively proven.",
+  "actual_browser_results": "NOT_YET_RUN",
+  "required_before_request": "Exact published ZIP, coordinator and runtime readback; execute only this pinned P59-only package.",
+  "full_admission": "BLOCKED",
+  "Timeweb": "HOLD_UNCHANGED",
+  "reviewer_actions": {
+    "real_browser_application_or_database_runs": 0,
+    "installations": 0,
+    "Timeweb_requests": 0,
+    "external_mail_or_payments": 0,
+    "publication_or_dispatch": 0,
+    "authored_runtime_files_edited": 0
+  }
+}

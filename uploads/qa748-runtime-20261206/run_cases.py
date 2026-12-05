@@ -39,6 +39,9 @@ def main():
             need(0<len(rows)<=100 and len(names)==len(set(names)) and sum(x.file_size for x in rows)<6000000,'BUNDLE_BOUNDS')
             manifest=json.loads(z.read('MANIFEST.json'));expected={x['path']:x for x in manifest['files']}
             need(manifest['schema']=='viksale.qa748.no-install-input/v1' and set(names)==set(expected)|{'MANIFEST.json'},'BUNDLE_MANIFEST')
+            cases=manifest.get('selected_cases',['baseline-race','candidate-race','summary','p59'])
+            need(cases in (['baseline-race','candidate-race','summary','p59'],['p59']),'FINITE_CASE_SELECTION')
+            report['selected_cases']=cases
             for i in rows:
                 path=PurePosixPath(i.filename)
                 need(not path.is_absolute() and path.parts and '..' not in path.parts and path.as_posix()==i.filename and '\\' not in i.filename and not i.is_dir() and not stat.S_ISLNK(i.external_attr>>16) and not i.flag_bits&1,'BUNDLE_PATH')
@@ -51,7 +54,7 @@ def main():
             b=path.read_bytes();need(len(b)==size and sha(b)==pin,'BASELINE_ARCHIVE_PIN')
         report['candidate_tree_sha256']=json.loads((owned/'template/candidate/CANDIDATE-PINS.json').read_bytes())['candidate_tree_sha256']
         report['baseline_tree_sha256']=json.loads((owned/'template/baseline-candidate/CANDIDATE-PINS.json').read_bytes())['candidate_tree_sha256']
-        for case in ['baseline-race','candidate-race','summary','p59']:
+        for case in cases:
             case_root=owned/case;shutil.copytree(owned/'template',case_root)
             if case=='baseline-race':
                 shutil.rmtree(case_root/'candidate');shutil.copytree(case_root/'baseline-candidate',case_root/'candidate')

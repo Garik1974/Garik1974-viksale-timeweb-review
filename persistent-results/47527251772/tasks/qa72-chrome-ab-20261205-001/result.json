@@ -1,0 +1,28 @@
+{
+  "id": "qa72-chrome-ab-20261205-001",
+  "name": "Chrome route A/B, no prior HTTP matrix, application, database, mail or Timeweb",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 182.563,
+  "started_at_utc": "2026-12-05T13:51:45.222888+00:00",
+  "finished_at_utc": "2026-12-05T13:54:47.791130+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa72-chrome-ab-20261205-001\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/qa72-chrome-ab-20261205-001/workspace",
+  "stdout": "tasks/qa72-chrome-ab-20261205-001/stdout.log",
+  "stderr": "tasks/qa72-chrome-ab-20261205-001/stderr.log",
+  "artifacts": [
+    "tasks/qa72-chrome-ab-20261205-001/artifacts/QA72-APACHE-SERVICE.json",
+    "tasks/qa72-chrome-ab-20261205-001/artifacts/QA72-CHROME-AB.json",
+    "tasks/qa72-chrome-ab-20261205-001/artifacts/QA72-INPUT-MANIFEST.json",
+    "tasks/qa72-chrome-ab-20261205-001/artifacts/QA72-ROUTE-RESULT.json",
+    "tasks/qa72-chrome-ab-20261205-001/artifacts/QA72-WINDOWS-ROUTE-BRIDGE.json"
+  ],
+  "error": null
+}

@@ -1,0 +1,379 @@
+{
+  "schema": "viksale.qa72.chrome-ab/v1",
+  "status": "PASS_BROWSER_ROUTE_ONLY",
+  "variants": [
+    {
+      "schema": "viksale.qa72.chrome-route-only/v1",
+      "status": "FAIL_INTERCEPTION_COVERAGE",
+      "phase": "FINISHED",
+      "channel": "chrome",
+      "browser_installed_by_task": false,
+      "php_or_application_executed": false,
+      "database_started": false,
+      "mail_called": false,
+      "native_auth_acceptance": false,
+      "actual_home_dom_tested": false,
+      "whole_page_visual_acceptance": false,
+      "browser_tls_to_logical_site": false,
+      "bridge_tls_to_loopback_private_ca_verified": true,
+      "timeweb_requests": 0,
+      "cdp_fetch_request_stage_per_hop": true,
+      "network_claim": "page requests fulfilled only through fixed TLS loopback; deny proxy and DNS/background controls, not OS-wide firewall isolation",
+      "cleanup_ok": true,
+      "cases": [
+        {
+          "case": "synthetic_root_to_hosted_login",
+          "pass": true,
+          "synthetic_home_dom": true,
+          "native_view_is_sentinel": true,
+          "fresh_disposable_profile": true,
+          "navigation_api_available": true,
+          "demo_router_active": true,
+          "demo_boot_active": true,
+          "click_exact_href": true,
+          "redirect_hops_intercepted": 3,
+          "network_requests": 16,
+          "network_bytes": 73259,
+          "blocked_requests": 0,
+          "navigation_events": [
+            {
+              "target": "EXACT_DEMO_LOGIN",
+              "cancelable": true,
+              "hash": false
+            },
+            {
+              "target": "ACCOUNT_SENTINEL",
+              "cancelable": true,
+              "hash": false
+            }
+          ],
+          "document_requests": [
+            {
+              "target": "FIXTURE_ROOT",
+              "status": 302,
+              "handler": "REFERENCE",
+              "query_present": false,
+              "redirect": false
+            },
+            {
+              "target": "HOSTED_HOME_INDEX",
+              "status": 302,
+              "handler": null,
+              "query_present": false,
+              "redirect": true
+            },
+            {
+              "target": "HOSTED_HOME_VIEW",
+              "status": 200,
+              "handler": "REFERENCE",
+              "query_present": false,
+              "redirect": true
+            },
+            {
+              "target": "EXACT_DEMO_LOGIN",
+              "status": 303,
+              "handler": null,
+              "query_present": false,
+              "redirect": false
+            },
+            {
+              "target": "NATIVE_CANONICAL",
+              "status": 200,
+              "handler": "DISPATCH",
+              "query_present": false,
+              "redirect": true
+            },
+            {
+              "target": "ACCOUNT_SENTINEL",
+              "status": 200,
+              "handler": "DISPATCH",
+              "query_present": false,
+              "redirect": false
+            }
+          ],
+          "omitted_ui_dependencies_404": 8,
+          "native_auth_attempted": false,
+          "external_page_requests_forwarded": 0,
+          "context_cleanup_ok": true,
+          "canonical_login_sentinel_reached": true,
+          "synthesized_account_navigation": true,
+          "final_target": "ACCOUNT_SENTINEL",
+          "final_query_absent": true,
+          "all_fetch_tasks_drained": true,
+          "network_prediction_preference_observed": 1
+        },
+        {
+          "case": "direct_synthetic_hosted_login",
+          "pass": true,
+          "synthetic_home_dom": true,
+          "native_view_is_sentinel": true,
+          "fresh_disposable_profile": true,
+          "navigation_api_available": true,
+          "demo_router_active": true,
+          "demo_boot_active": true,
+          "click_exact_href": true,
+          "redirect_hops_intercepted": 2,
+          "network_requests": 15,
+          "network_bytes": 73259,
+          "blocked_requests": 0,
+          "navigation_events": [
+            {
+              "target": "EXACT_DEMO_LOGIN",
+              "cancelable": true,
+              "hash": false
+            },
+            {
+              "target": "ACCOUNT_SENTINEL",
+              "cancelable": true,
+              "hash": false
+            }
+          ],
+          "document_requests": [
+            {
+              "target": "HOSTED_HOME_INDEX",
+              "status": 302,
+              "handler": null,
+              "query_present": false,
+              "redirect": false
+            },
+            {
+              "target": "HOSTED_HOME_VIEW",
+              "status": 200,
+              "handler": "REFERENCE",
+              "query_present": false,
+              "redirect": true
+            },
+            {
+              "target": "EXACT_DEMO_LOGIN",
+              "status": 303,
+              "handler": null,
+              "query_present": false,
+              "redirect": false
+            },
+            {
+              "target": "NATIVE_CANONICAL",
+              "status": 200,
+              "handler": "DISPATCH",
+              "query_present": false,
+              "redirect": true
+            },
+            {
+              "target": "ACCOUNT_SENTINEL",
+              "status": 200,
+              "handler": "DISPATCH",
+              "query_present": false,
+              "redirect": false
+            }
+          ],
+          "omitted_ui_dependencies_404": 8,
+          "native_auth_attempted": false,
+          "external_page_requests_forwarded": 0,
+          "context_cleanup_ok": true,
+          "canonical_login_sentinel_reached": true,
+          "synthesized_account_navigation": true,
+          "final_target": "ACCOUNT_SENTINEL",
+          "final_query_absent": true,
+          "all_fetch_tasks_drained": true,
+          "network_prediction_preference_observed": 1
+        }
+      ],
+      "variant": "A_STOCK",
+      "network_prediction_preference_requested": null,
+      "playwright_version": "1.65.3",
+      "chrome_version": "158.0.8127.89",
+      "deny_proxy_connections": 45,
+      "logical_origin_reached_deny_proxy": true,
+      "reason": "LOGICAL_ORIGIN_REQUEST_NOT_INTERCEPTED"
+    },
+    {
+      "schema": "viksale.qa72.chrome-route-only/v1",
+      "status": "PASS_BROWSER_ROUTE_ONLY",
+      "phase": "FINISHED",
+      "channel": "chrome",
+      "browser_installed_by_task": false,
+      "php_or_application_executed": false,
+      "database_started": false,
+      "mail_called": false,
+      "native_auth_acceptance": false,
+      "actual_home_dom_tested": false,
+      "whole_page_visual_acceptance": false,
+      "browser_tls_to_logical_site": false,
+      "bridge_tls_to_loopback_private_ca_verified": true,
+      "timeweb_requests": 0,
+      "cdp_fetch_request_stage_per_hop": true,
+      "network_claim": "page requests fulfilled only through fixed TLS loopback; deny proxy and DNS/background controls, not OS-wide firewall isolation",
+      "cleanup_ok": true,
+      "cases": [
+        {
+          "case": "synthetic_root_to_hosted_login",
+          "pass": true,
+          "synthetic_home_dom": true,
+          "native_view_is_sentinel": true,
+          "fresh_disposable_profile": true,
+          "navigation_api_available": true,
+          "demo_router_active": true,
+          "demo_boot_active": true,
+          "click_exact_href": true,
+          "redirect_hops_intercepted": 3,
+          "network_requests": 16,
+          "network_bytes": 73259,
+          "blocked_requests": 0,
+          "navigation_events": [
+            {
+              "target": "EXACT_DEMO_LOGIN",
+              "cancelable": true,
+              "hash": false
+            },
+            {
+              "target": "ACCOUNT_SENTINEL",
+              "cancelable": true,
+              "hash": false
+            }
+          ],
+          "document_requests": [
+            {
+              "target": "FIXTURE_ROOT",
+              "status": 302,
+              "handler": "REFERENCE",
+              "query_present": false,
+              "redirect": false
+            },
+            {
+              "target": "HOSTED_HOME_INDEX",
+              "status": 302,
+              "handler": null,
+              "query_present": false,
+              "redirect": true
+            },
+            {
+              "target": "HOSTED_HOME_VIEW",
+              "status": 200,
+              "handler": "REFERENCE",
+              "query_present": false,
+              "redirect": true
+            },
+            {
+              "target": "EXACT_DEMO_LOGIN",
+              "status": 303,
+              "handler": null,
+              "query_present": false,
+              "redirect": false
+            },
+            {
+              "target": "NATIVE_CANONICAL",
+              "status": 200,
+              "handler": "DISPATCH",
+              "query_present": false,
+              "redirect": true
+            },
+            {
+              "target": "ACCOUNT_SENTINEL",
+              "status": 200,
+              "handler": "DISPATCH",
+              "query_present": false,
+              "redirect": false
+            }
+          ],
+          "omitted_ui_dependencies_404": 8,
+          "native_auth_attempted": false,
+          "external_page_requests_forwarded": 0,
+          "context_cleanup_ok": true,
+          "canonical_login_sentinel_reached": true,
+          "synthesized_account_navigation": true,
+          "final_target": "ACCOUNT_SENTINEL",
+          "final_query_absent": true,
+          "all_fetch_tasks_drained": true,
+          "network_prediction_preference_observed": 2
+        },
+        {
+          "case": "direct_synthetic_hosted_login",
+          "pass": true,
+          "synthetic_home_dom": true,
+          "native_view_is_sentinel": true,
+          "fresh_disposable_profile": true,
+          "navigation_api_available": true,
+          "demo_router_active": true,
+          "demo_boot_active": true,
+          "click_exact_href": true,
+          "redirect_hops_intercepted": 2,
+          "network_requests": 15,
+          "network_bytes": 73259,
+          "blocked_requests": 0,
+          "navigation_events": [
+            {
+              "target": "EXACT_DEMO_LOGIN",
+              "cancelable": true,
+              "hash": false
+            },
+            {
+              "target": "ACCOUNT_SENTINEL",
+              "cancelable": true,
+              "hash": false
+            }
+          ],
+          "document_requests": [
+            {
+              "target": "HOSTED_HOME_INDEX",
+              "status": 302,
+              "handler": null,
+              "query_present": false,
+              "redirect": false
+            },
+            {
+              "target": "HOSTED_HOME_VIEW",
+              "status": 200,
+              "handler": "REFERENCE",
+              "query_present": false,
+              "redirect": true
+            },
+            {
+              "target": "EXACT_DEMO_LOGIN",
+              "status": 303,
+              "handler": null,
+              "query_present": false,
+              "redirect": false
+            },
+            {
+              "target": "NATIVE_CANONICAL",
+              "status": 200,
+              "handler": "DISPATCH",
+              "query_present": false,
+              "redirect": true
+            },
+            {
+              "target": "ACCOUNT_SENTINEL",
+              "status": 200,
+              "handler": "DISPATCH",
+              "query_present": false,
+              "redirect": false
+            }
+          ],
+          "omitted_ui_dependencies_404": 8,
+          "native_auth_attempted": false,
+          "external_page_requests_forwarded": 0,
+          "context_cleanup_ok": true,
+          "canonical_login_sentinel_reached": true,
+          "synthesized_account_navigation": true,
+          "final_target": "ACCOUNT_SENTINEL",
+          "final_query_absent": true,
+          "all_fetch_tasks_drained": true,
+          "network_prediction_preference_observed": 2
+        }
+      ],
+      "variant": "B_PRELOAD_DISABLED",
+      "network_prediction_preference_requested": 2,
+      "playwright_version": "1.65.3",
+      "chrome_version": "158.0.8127.89",
+      "deny_proxy_connections": 10,
+      "logical_origin_reached_deny_proxy": false
+    }
+  ],
+  "comparable": true,
+  "coverage_criterion_changed": false,
+  "cleanup_ok": true,
+  "timeweb_requests": 0,
+  "native_auth_acceptance": false,
+  "whole_page_visual_acceptance": false,
+  "child_exit_code": 0,
+  "owned_process_tree_cleanup_ok": true
+}

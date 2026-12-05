@@ -1,0 +1,440 @@
+{
+  "schema": "viksale.qa65.site-build-result.v2",
+  "status": "ASSEMBLED_WITH_OPEN_REQUIREMENTS",
+  "source_snapshot_commit": "46105bb9a701213448588f85b8f21bbd7f4aa0e3",
+  "workflow_commit": "1f97a89bd848d6630125e334e7a0b62b0d8e3e08",
+  "archives": {
+    "public": {
+      "name": "VikSale-Timeweb-source-reviewed.zip",
+      "bytes": 38439050,
+      "sha256": "655db506f707bddb45641f4e4dabe728b3a99dc0ba9d5d33936cfb1f99d0e4ef"
+    },
+    "server": {
+      "name": "VikSale-Timeweb-server-code-2026-12-04.zip",
+      "bytes": 47075,
+      "sha256": "942616a74420694c3eb9449b5c3542481c7291fb91da11d92d6ab5428933a4af"
+    }
+  },
+  "inputs_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+  "assembler_source_sha256": "7ccebd21c0f4b20da547dc5e31768ce28b828d89e4629c2711e84098748c5e40",
+  "assembler_revision": 2,
+  "executed_source_matches_review_after_only_crlf_normalization": true,
+  "public_archive_files": 2631,
+  "server_archive_files": 13,
+  "pinned_board_sources": 23,
+  "baseline_unique_files": 2651,
+  "same_byte_duplicate_count": 16,
+  "site_files": 3123,
+  "guest_patch": {
+    "changed_paths": [
+      "public_html/__viksale_dispatch.php"
+    ],
+    "before_sha256": "a65145b48bd1a88c3492a0c91678fd8dd0881d82e442edd6d04fbb854f0cf826",
+    "after_sha256": "83c8ae624d50a6984b5b726b22808cab8d29e0cfad1809855c1dfa156781ee31",
+    "reverse_exact": true
+  },
+  "private_web": {
+    "manifest_bytes": 68591,
+    "manifest_sha256": "d2dfdeda3d7c71061b24de631b24ee74517d247b33a115e1632069033b2c715c",
+    "expected": 345,
+    "recovered": 345,
+    "missing": 0,
+    "reader_unchanged": true,
+    "new_resources_outside_webroot": true,
+    "recovered_from_clean_p55_pool": 2,
+    "recovered_from_host_pool": 104,
+    "routing_and_access_runtime_tested": false
+  },
+  "full_source_pins": {
+    "manifest_bytes": 73843,
+    "manifest_sha256": "469d80a23dd79fa701c5ae624466b059bfb633e59ca6c3a15a8b20a11ed25193",
+    "entries": 617,
+    "original_manifest_sha256": "b1339787ad55e90cc9c8d6e4a5646a79ede7bcdcb42fb7c94273f76230857797",
+    "matched": 607,
+    "missing": 0,
+    "mismatched": 0,
+    "host_only_configurations": 2,
+    "intentionally_omitted_resources": 8,
+    "private_php_expected": 136,
+    "private_php_matched": 136,
+    "original_preserved_exactly_in_rollback_and_evidence": true,
+    "explicitly_reconciled_pin_count": 2,
+    "other615_pins_and_bytes_unchanged": true,
+    "pins_regenerated": false,
+    "runtime_verified": false
+  },
+  "source_pin_reconciliation": {
+    "schema": "viksale.qa65.explicit-source-pin-reconciliation.v1",
+    "status": "TWO_APPROVED_VALUES_RECONSTRUCTED",
+    "scope": "Isolated candidate only; root explicitly authorized these two source-pin corrections.",
+    "original_manifest_bytes": 73843,
+    "original_manifest_sha256": "b1339787ad55e90cc9c8d6e4a5646a79ede7bcdcb42fb7c94273f76230857797",
+    "candidate_manifest_bytes": 73843,
+    "candidate_manifest_sha256": "469d80a23dd79fa701c5ae624466b059bfb633e59ca6c3a15a8b20a11ed25193",
+    "independent_expected_candidate_sha256": "469d80a23dd79fa701c5ae624466b059bfb633e59ca6c3a15a8b20a11ed25193",
+    "semantic_changed_keys": [
+      "www/.htaccess",
+      "www/__viksale_dispatch.php"
+    ],
+    "semantic_changed_key_count": 2,
+    "unchanged_pin_count": 615,
+    "raw_sha_value_spans": 2,
+    "bytes_per_sha_span": 64,
+    "bytes_outside_two_sha_values_identical": true,
+    "json_reserialized": false,
+    "pins_regenerated": false,
+    "public_htaccess_bytes_changed": false,
+    "changes": [
+      {
+        "source_name": "www/.htaccess",
+        "before_sha256": "d726490c289a2f5af91e146f4731faf2abb32bd4e1174eb4cef399d288b8be82",
+        "after_sha256": "152b0b813a2442fdc7b397e9e9c02c17b3db62b60946daa9c24e0ed4e3751a57"
+      },
+      {
+        "source_name": "www/__viksale_dispatch.php",
+        "before_sha256": "da4602f886bd42fc253a271404bc99cac7aae5f6b7b12cecc1a283160b7d53bf",
+        "after_sha256": "83c8ae624d50a6984b5b726b22808cab8d29e0cfad1809855c1dfa156781ee31"
+      }
+    ],
+    "prerequisites": {
+      "wrapper_live_before": {
+        "path": "public_html/__viksale_dispatch.php",
+        "bytes": 1378,
+        "sha256": "a65145b48bd1a88c3492a0c91678fd8dd0881d82e442edd6d04fbb854f0cf826",
+        "qa63_before_matches": true,
+        "stable": true,
+        "read_only": true,
+        "php_sql_http_executed": false,
+        "protected_config_db_accessed": false
+      },
+      "wrapper_proof_sha256": "9e222d82b2ec5068ee5b7132208b7b5dcea00254be110772ad85ce33495e9772",
+      "htaccess_phase4_receipt_sha256": "06009c27d4770d94ad865f2b17b2eca9c7a38a4ec090038ed659f03c0f1156fb",
+      "htaccess_live_and_snapshot_sha256": "152b0b813a2442fdc7b397e9e9c02c17b3db62b60946daa9c24e0ed4e3751a57",
+      "candidate_wrapper_reviewed_after_sha256": "83c8ae624d50a6984b5b726b22808cab8d29e0cfad1809855c1dfa156781ee31",
+      "source_bytes_asserted_before_reconciliation": true
+    },
+    "rollback": {
+      "path": "rollback/config/source-pins.json",
+      "bytes": 73843,
+      "sha256": "b1339787ad55e90cc9c8d6e4a5646a79ede7bcdcb42fb7c94273f76230857797"
+    },
+    "original_evidence": "evidence/ORIGINAL-SOURCE-PINS.json",
+    "host_written": false,
+    "application_sql_or_http_executed": false,
+    "runtime_acceptance": "NOT_RUN"
+  },
+  "host_sources": {
+    "export_files": 5,
+    "ui": 104,
+    "php": 117,
+    "source_bytes": 3439490,
+    "initial_php_sources": 30,
+    "phase3_php_sources": 87,
+    "phase4_runtime_resources": 8,
+    "phase5_ui_sources": 7,
+    "approved_phase_allowlists_only": true,
+    "receipt_count": 5,
+    "runner_contacted_host": false
+  },
+  "private_dependency_targets_missing": 7,
+  "private_dependency_targets_recovered": 34,
+  "private_dependency_count_scope": "The exact remaining seven known-required paths are portable-variant alternatives, not current hosted blockers. Dynamic runtime closure is not asserted.",
+  "portable_alternative_only_missing": 7,
+  "unexpected_known_required_paths_missing": 0,
+  "dynamic_include_sites_pending_runtime_review": 22,
+  "dependency_scope": {
+    "schema": "viksale.qa65.dependency-scope-review.v1",
+    "source_analysis_sha256": "8052846d408a49d51a5d34644a83d2caf948258a99a33db3d6e0e0c2a19866d4",
+    "source_analysis_bytes": 649594,
+    "known_required_paths_missing": 7,
+    "portable_alternative_only_missing": 7,
+    "unexpected_known_required_paths_missing": 0,
+    "portable_paths": [
+      {
+        "path": "private/hosting/BoardHostedDraftCategories.php",
+        "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+        "hosted_runtime_blocker_asserted": false
+      },
+      {
+        "path": "private/hosting/BoardHostedDraftFields.php",
+        "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+        "hosted_runtime_blocker_asserted": false
+      },
+      {
+        "path": "private/hosting/BoardHostedDraftPublication.php",
+        "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+        "hosted_runtime_blocker_asserted": false
+      },
+      {
+        "path": "private/hosting/BoardHostedDraftSettlement.php",
+        "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+        "hosted_runtime_blocker_asserted": false
+      },
+      {
+        "path": "private/hosting/BoardHostedDraftUpload.php",
+        "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+        "hosted_runtime_blocker_asserted": false
+      },
+      {
+        "path": "private/hosting/BoardHostedFavorites.php",
+        "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+        "hosted_runtime_blocker_asserted": false
+      },
+      {
+        "path": "private/hosting/BoardHostedServicePurchases.php",
+        "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+        "hosted_runtime_blocker_asserted": false
+      }
+    ],
+    "dynamic_include_sites": [
+      {
+        "source": "private/board-messages/VsTextGuard.php",
+        "line": 63,
+        "operator": "include",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE"
+      },
+      {
+        "source": "private/pending-test-v1/LocalBoardTestSubmission.php",
+        "line": 64,
+        "operator": "require",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "WORD :: WORD ( )"
+      },
+      {
+        "source": "private/pending-test-v1/loader.php",
+        "line": 53,
+        "operator": "require_once",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE"
+      },
+      {
+        "source": "private/staff-categories-v1/loader.php",
+        "line": 36,
+        "operator": "require_once",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "WORD ( VARIABLE )"
+      },
+      {
+        "source": "private/staff-fields-v1/loader.php",
+        "line": 49,
+        "operator": "require_once",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "WORD ( VARIABLE )"
+      },
+      {
+        "source": "private/staff-pending-v1/loader.php",
+        "line": 44,
+        "operator": "require_once",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "WORD ( VARIABLE )"
+      },
+      {
+        "source": "private/travel/native/VsCitySuggest.php",
+        "line": 301,
+        "operator": "require_once",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE"
+      },
+      {
+        "source": "private/travel/native/travel_api.php",
+        "line": 23,
+        "operator": "require_once",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE [ STRING ] . STRING"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 86,
+        "operator": "require",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE -> WORD ( STRING )"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 406,
+        "operator": "require",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE -> WORD ( STRING )"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 459,
+        "operator": "require",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE -> WORD ( STRING )"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 910,
+        "operator": "require_once",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE -> WORD ( STRING )"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 1023,
+        "operator": "require",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 1181,
+        "operator": "require",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE"
+      },
+      {
+        "source": "private/hosting/BoardHostingPublicRead.php",
+        "line": 109,
+        "operator": "require_once",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE -> WORD ( STRING )"
+      },
+      {
+        "source": "private/hosting/BoardHostingPublicRead.php",
+        "line": 123,
+        "operator": "require_once",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE -> WORD ( STRING )"
+      },
+      {
+        "source": "private/hosting/BoardHostingPublicRead.php",
+        "line": 146,
+        "operator": "require_once",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE -> WORD ( STRING )"
+      },
+      {
+        "source": "private/hosting/BoardHostingPublicRead.php",
+        "line": 182,
+        "operator": "require",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE"
+      },
+      {
+        "source": "private/hosting/FullBoardEnvironment.php",
+        "line": 32,
+        "operator": "require",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE"
+      },
+      {
+        "source": "public_html/staff-dispatch.php",
+        "line": 81,
+        "operator": "require",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "__dir__ . STRING . VARIABLE"
+      },
+      {
+        "source": "public_html/src/BoardPublicDocumentation.php",
+        "line": 100,
+        "operator": "require",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "VARIABLE"
+      },
+      {
+        "source": "public_html/client-entry.php",
+        "line": 499,
+        "operator": "require",
+        "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+        "expression_shape": "__dir__ . STRING . VARIABLE . STRING"
+      }
+    ],
+    "dynamic_include_site_count": 22,
+    "dynamic_analysis_recomputed_in_this_run": false,
+    "basis": "Pinned prior static PHP source inventory; the candidate independently has all136 full-manifest private PHP source pins.",
+    "runtime_completeness_confirmed": false,
+    "actual_host_acceptance": "NOT_RUN",
+    "limit": "Seven portable-variant files are not current hosted blockers. Dynamic includes, enabled routes, host-only values, schema and runtime behavior still need acceptance."
+  },
+  "qa58": {
+    "original_archive_repackaged": false,
+    "retained_in_private_snapshot": true,
+    "original_archive_read_in_this_run": false,
+    "original_archive_reference": {
+      "commit": "46105bb9a701213448588f85b8f21bbd7f4aa0e3",
+      "path": "backups/2026-12-04/VikSale-QA58-P55-P59.zip",
+      "bytes": 139493,
+      "sha256": "485ff80c5f38f3be37cc902fd23bd1ed1997e3ac4be2a6b9dc0abb3e7e242277"
+    },
+    "clean_source_136_included_as_component": true,
+    "active_webroot_overlay": false,
+    "sql_executed": false
+  },
+  "p55_source_component": {
+    "schema": "viksale.qa65.p55-clean-cloud-verification.v1",
+    "status": "PASS_SOURCE_BYTES",
+    "files": 136,
+    "zip_bytes": 1294689,
+    "zip_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+    "inventory_sha256": "c056a3515ce179e35fe14aa8b9563625ad740d9a8eab40809db6f3b7502821f8",
+    "tree_sha256": "7c285937ae8fd6640d8493780bd21f31dc1fadd28680d1d09f1e053cc0fae2f0",
+    "declared_assembly_route": "QA65_NATIVE_TARGET_PINS_V1",
+    "component_target": "components/p55-p59/source/",
+    "active_webroot_overlay": false,
+    "verification_scope": "Sealed clean source ZIP, exact inventory, all136 target bytes and tree hash.",
+    "original_input_archives_replayed_in_cloud": false,
+    "stock_optional_archive_guard_replayed_in_cloud": false,
+    "local_provenance": {
+      "verification_context": "LOCAL_ONLY; raw archives are not part of this source-only package",
+      "archives": {
+        "QA33": {
+          "bytes": 1455184,
+          "sha256": "d50084e1d29b1a1a85c1edb7f58bd418b5ac111801e25f0375470a23fdada221",
+          "entries": 156
+        },
+        "QA58": {
+          "bytes": 139493,
+          "sha256": "485ff80c5f38f3be37cc902fd23bd1ed1997e3ac4be2a6b9dc0abb3e7e242277",
+          "entries": 60
+        },
+        "QA55_reviewed": {
+          "bytes": 1590927,
+          "sha256": "339618dda564358c48d849219e30813d6e03b4bfbf176a0c44ef2cf49ff69725",
+          "entries": 32
+        }
+      },
+      "stock_qa58_assembler_sha256": "38cbdf31a2d9cd0e876f5954cef202333fdded7c9f5ed1685720a0880446b6a0",
+      "stock_qa58_original_optional_archive_sha256": "358ac7dc1e9aab6c421115bab668465b097b8be31b241c99b39c5d451d7051e2",
+      "stock_qa58_optional_mode_invoked": false,
+      "stock_qa58_original_optional_archive_identity_satisfied": false,
+      "stock_qa58_assembler_and_guard_modified": false,
+      "composer_sha256": "9e3fd7db65ac07fef27e79bec1e39f9426c0d5f369b1d303f55126b1bd83f0dc",
+      "all_final_bytes_match_declared_QA58_target_sources": true
+    },
+    "application_or_sql_or_http_executed": false,
+    "live_acceptance": "NOT_RUN"
+  },
+  "protected_or_host_only_omissions": [],
+  "nested_archive_scans": 0,
+  "nested_skipped": [],
+  "secret_scan": {
+    "definite_pattern_findings": [],
+    "scope": "bounded text-pattern scan plus approved snapshot and reviewed exact inputs; not proof about all possible personal data"
+  },
+  "runtime": {
+    "application_executed": false,
+    "database_connections": 0,
+    "site_http_calls": 0,
+    "mail_or_external_messages": 0,
+    "deployed": false,
+    "host_credential_files_added": false,
+    "configuration_values_generated": false
+  },
+  "historical_http": {
+    "run_id": 47440387932,
+    "head_sha": "ee9ebff2e6bd65092260cda64d95d589817ffaa2",
+    "result": "PASS_ISOLATED_SYNTHETIC_ENVIRONMENT",
+    "rerun": false
+  },
+  "production_ready": false,
+  "open_requirements": [
+    "Review 22 dynamic include sites and actual enabled-route reachability",
+    "Validate private resource routing and runtime access",
+    "Host-only configuration and mail/security readiness",
+    "Schema compatibility",
+    "Separately authorized server deployment and actual runtime acceptance"
+  ]
+}

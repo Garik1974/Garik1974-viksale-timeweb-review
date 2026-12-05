@@ -1,0 +1,207 @@
+{
+  "schema": "viksale.qa65.dependency-scope-review.v1",
+  "source_analysis_sha256": "8052846d408a49d51a5d34644a83d2caf948258a99a33db3d6e0e0c2a19866d4",
+  "source_analysis_bytes": 649594,
+  "known_required_paths_missing": 7,
+  "portable_alternative_only_missing": 7,
+  "unexpected_known_required_paths_missing": 0,
+  "portable_paths": [
+    {
+      "path": "private/hosting/BoardHostedDraftCategories.php",
+      "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+      "hosted_runtime_blocker_asserted": false
+    },
+    {
+      "path": "private/hosting/BoardHostedDraftFields.php",
+      "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+      "hosted_runtime_blocker_asserted": false
+    },
+    {
+      "path": "private/hosting/BoardHostedDraftPublication.php",
+      "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+      "hosted_runtime_blocker_asserted": false
+    },
+    {
+      "path": "private/hosting/BoardHostedDraftSettlement.php",
+      "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+      "hosted_runtime_blocker_asserted": false
+    },
+    {
+      "path": "private/hosting/BoardHostedDraftUpload.php",
+      "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+      "hosted_runtime_blocker_asserted": false
+    },
+    {
+      "path": "private/hosting/BoardHostedFavorites.php",
+      "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+      "hosted_runtime_blocker_asserted": false
+    },
+    {
+      "path": "private/hosting/BoardHostedServicePurchases.php",
+      "classification": "PORTABLE_ALTERNATIVE_REFERENCE",
+      "hosted_runtime_blocker_asserted": false
+    }
+  ],
+  "dynamic_include_sites": [
+    {
+      "source": "private/board-messages/VsTextGuard.php",
+      "line": 63,
+      "operator": "include",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE"
+    },
+    {
+      "source": "private/pending-test-v1/LocalBoardTestSubmission.php",
+      "line": 64,
+      "operator": "require",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "WORD :: WORD ( )"
+    },
+    {
+      "source": "private/pending-test-v1/loader.php",
+      "line": 53,
+      "operator": "require_once",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE"
+    },
+    {
+      "source": "private/staff-categories-v1/loader.php",
+      "line": 36,
+      "operator": "require_once",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "WORD ( VARIABLE )"
+    },
+    {
+      "source": "private/staff-fields-v1/loader.php",
+      "line": 49,
+      "operator": "require_once",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "WORD ( VARIABLE )"
+    },
+    {
+      "source": "private/staff-pending-v1/loader.php",
+      "line": 44,
+      "operator": "require_once",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "WORD ( VARIABLE )"
+    },
+    {
+      "source": "private/travel/native/VsCitySuggest.php",
+      "line": 301,
+      "operator": "require_once",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE"
+    },
+    {
+      "source": "private/travel/native/travel_api.php",
+      "line": 23,
+      "operator": "require_once",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE [ STRING ] . STRING"
+    },
+    {
+      "source": "private/hosting/BoardHostedClientAuth.php",
+      "line": 86,
+      "operator": "require",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE -> WORD ( STRING )"
+    },
+    {
+      "source": "private/hosting/BoardHostedClientAuth.php",
+      "line": 406,
+      "operator": "require",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE -> WORD ( STRING )"
+    },
+    {
+      "source": "private/hosting/BoardHostedClientAuth.php",
+      "line": 459,
+      "operator": "require",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE -> WORD ( STRING )"
+    },
+    {
+      "source": "private/hosting/BoardHostedClientAuth.php",
+      "line": 910,
+      "operator": "require_once",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE -> WORD ( STRING )"
+    },
+    {
+      "source": "private/hosting/BoardHostedClientAuth.php",
+      "line": 1023,
+      "operator": "require",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE"
+    },
+    {
+      "source": "private/hosting/BoardHostedClientAuth.php",
+      "line": 1181,
+      "operator": "require",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE"
+    },
+    {
+      "source": "private/hosting/BoardHostingPublicRead.php",
+      "line": 109,
+      "operator": "require_once",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE -> WORD ( STRING )"
+    },
+    {
+      "source": "private/hosting/BoardHostingPublicRead.php",
+      "line": 123,
+      "operator": "require_once",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE -> WORD ( STRING )"
+    },
+    {
+      "source": "private/hosting/BoardHostingPublicRead.php",
+      "line": 146,
+      "operator": "require_once",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE -> WORD ( STRING )"
+    },
+    {
+      "source": "private/hosting/BoardHostingPublicRead.php",
+      "line": 182,
+      "operator": "require",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE"
+    },
+    {
+      "source": "private/hosting/FullBoardEnvironment.php",
+      "line": 32,
+      "operator": "require",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE"
+    },
+    {
+      "source": "public_html/staff-dispatch.php",
+      "line": 81,
+      "operator": "require",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "__dir__ . STRING . VARIABLE"
+    },
+    {
+      "source": "public_html/src/BoardPublicDocumentation.php",
+      "line": 100,
+      "operator": "require",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "VARIABLE"
+    },
+    {
+      "source": "public_html/client-entry.php",
+      "line": 499,
+      "operator": "require",
+      "reason": "DYNAMIC_OR_UNSUPPORTED_EXPRESSION",
+      "expression_shape": "__dir__ . STRING . VARIABLE . STRING"
+    }
+  ],
+  "dynamic_include_site_count": 22,
+  "dynamic_analysis_recomputed_in_this_run": false,
+  "basis": "Pinned prior static PHP source inventory; the candidate independently has all136 full-manifest private PHP source pins.",
+  "runtime_completeness_confirmed": false,
+  "actual_host_acceptance": "NOT_RUN",
+  "limit": "Seven portable-variant files are not current hosted blockers. Dynamic includes, enabled routes, host-only values, schema and runtime behavior still need acceptance."
+}

@@ -1,0 +1,3231 @@
+{
+  "schema": "viksale.qa65.host-source-assembly-provenance.v1",
+  "status": "SEALED_SOURCE_BYTES_VERIFIED",
+  "initial_allowlist_sha256": "ae213fbf327481843bace96eb1f865dab7a8052ef3bcefc972e46a138ae8f629",
+  "export_files": [
+    {
+      "input": "host/host-phase2-sources.json",
+      "sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "files": 34,
+      "source_bytes": 896050
+    },
+    {
+      "input": "host/host-phase3-sources.json",
+      "sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "files": 87,
+      "source_bytes": 821706
+    },
+    {
+      "input": "host/host-phase4-sources.json",
+      "sha256": "c745d24b584ab50649c3a748d48f14bde2e1ff726b2d5e79299f92b010f6f083",
+      "files": 8,
+      "source_bytes": 419535
+    },
+    {
+      "input": "host/host-phase5-sources.json",
+      "sha256": "446ac990707b44e3a46c99d2b126795312b2026818360c5f465418e1bbdc66ee",
+      "files": 7,
+      "source_bytes": 357277
+    },
+    {
+      "input": "host/host-sources.json",
+      "sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "files": 93,
+      "source_bytes": 944922
+    }
+  ],
+  "files": [
+    {
+      "path": "private/web-files/pages/legal-local/auto-requirements.html",
+      "kind": "private-ui",
+      "bytes": 37600,
+      "sha256": "a1363d4c4497cfc95a510db8485347b6b40a1c43902a8b19b731d428ad9e6953",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/auto-requirements.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/banned-items.html",
+      "kind": "private-ui",
+      "bytes": 15506,
+      "sha256": "fa54ad963eecc282ebe18bcc984491e1eb7348b385cfcc9abfadc5491ba3f6ee",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/banned-items.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/communication-rules.html",
+      "kind": "private-ui",
+      "bytes": 26428,
+      "sha256": "33289fb8ed646e806e6c03edd669933897d119d89cf9fe19c8833c0cc4a5473c",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/communication-rules.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/consent-digest.html",
+      "kind": "private-ui",
+      "bytes": 5097,
+      "sha256": "e43146df2896d0608264915d8311e8e7ca0924d24d6486c9709f08bc859d88cd",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/consent-digest.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/cookie-consent.html",
+      "kind": "private-ui",
+      "bytes": 6726,
+      "sha256": "bf5a78eb64aa873ac5f7ec120ea87a59ac51d8fd702209e24a6633fe91c438aa",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/cookie-consent.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/cookies.html",
+      "kind": "private-ui",
+      "bytes": 21984,
+      "sha256": "ac4ecbb5fac785e99e7cc707b428cb25a05c984e808594f65a5f8eb86d0afb5b",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/cookies.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/copyright-protection.html",
+      "kind": "private-ui",
+      "bytes": 22892,
+      "sha256": "9c36ccdf4eedde15ebabfa2fd4b50ac9f30b378af358069328ed971df0ed4379",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/copyright-protection.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/data-protection.html",
+      "kind": "private-ui",
+      "bytes": 13241,
+      "sha256": "10ee67aed2cf162b0998f17518590a9f31864700b86f7edaa30290b704a1774e",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/data-protection.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/deal-tips.html",
+      "kind": "private-ui",
+      "bytes": 11478,
+      "sha256": "422dd8c3465c43d8b88b8c60960fd086eaa5ea8fe8dacf688b51a4220135a244",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/deal-tips.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/goods-requirements.html",
+      "kind": "private-ui",
+      "bytes": 42342,
+      "sha256": "7f4d9ad70f50e8e35bf82129bfaef19c7583d591088c10a718d3abc97ef6f3c7",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/goods-requirements.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/how-to-buy.html",
+      "kind": "private-ui",
+      "bytes": 11446,
+      "sha256": "25902299bb75050ee1d231af3e5f7828bbd563767ce9a58106516f6a00bddcae",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/how-to-buy.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/how-to-sell.html",
+      "kind": "private-ui",
+      "bytes": 21047,
+      "sha256": "ab3b671a7ddadd923291bbcc837535f01cadda170654595c1c80ef6002e01ef9",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/how-to-sell.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/items-quality.html",
+      "kind": "private-ui",
+      "bytes": 35787,
+      "sha256": "02764e5242a926f9230697eb6f5810a5f4b9584c293ab17358a39772ee543666",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/items-quality.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/job-requirements.html",
+      "kind": "private-ui",
+      "bytes": 34710,
+      "sha256": "97af473c2c24a53135cdf005cd137716633ef2d20ffac333fe5987fb099d9894",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/job-requirements.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/launch-promo.html",
+      "kind": "private-ui",
+      "bytes": 29092,
+      "sha256": "2e4b2c8829099cb98b782e712822804ec4c8e46db02a36da19577245df97ac3f",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/launch-promo.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/listing-limits.html",
+      "kind": "private-ui",
+      "bytes": 47764,
+      "sha256": "36f348ae747e2a971b3c20864b6d31f2b7133ed5b7131e50946609291080b8df",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/listing-limits.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/partners.html",
+      "kind": "private-ui",
+      "bytes": 11238,
+      "sha256": "fe00659a159978c0b9ece4ddbe4d3676a76c368e049a7c5efbf3f8a8725c2147",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/partners.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/personal-data-consent.html",
+      "kind": "private-ui",
+      "bytes": 20066,
+      "sha256": "37f0922d4d1e48df5b3a7add3eea334b3a88774c9221a569c537e27236307d37",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/personal-data-consent.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/posting-rules.html",
+      "kind": "private-ui",
+      "bytes": 10693,
+      "sha256": "be47902c13aa431c662095932c115e6b65030edf7f970e6a01e525f7cfbc67b5",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/posting-rules.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/privacy-policy.html",
+      "kind": "private-ui",
+      "bytes": 113185,
+      "sha256": "e2a52705fd79ef28efa5edb7fb650e64ff9559ef48c8604107edc5ecf9599e9e",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/privacy-policy.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/prohibited-items.html",
+      "kind": "private-ui",
+      "bytes": 42293,
+      "sha256": "6c37e0f3e65b2c20d667637c46d2b202e25800a7136be67bedd8bbd01c6a004e",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/prohibited-items.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/protected-number.html",
+      "kind": "private-ui",
+      "bytes": 8831,
+      "sha256": "ec21ab444deb3f6cfe6cd66cef3382f4a40a98a4aa8c6bba3f8824767c41b135",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/protected-number.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/publication-consent.html",
+      "kind": "private-ui",
+      "bytes": 9498,
+      "sha256": "8c2dff15f6175d9cc864203cbd07a14ba4fce3d0c367abc75fd0c743716583ce",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/publication-consent.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/ranking-ads.html",
+      "kind": "private-ui",
+      "bytes": 31054,
+      "sha256": "49408fb9c22f5b496f7d98bdb9b3dee6b7eb646eb327d530a6cddf31a176c057",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/ranking-ads.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/rating-principles.html",
+      "kind": "private-ui",
+      "bytes": 28699,
+      "sha256": "5569c9dbe4f8d8e0fa312f7d65baaef90b8d8d26dbd7b9a39cf3bc85418be4c6",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/rating-principles.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/realty-requirements.html",
+      "kind": "private-ui",
+      "bytes": 39421,
+      "sha256": "b33e375c898fd35d1411290f2ca36051a863cb9a82e1b63405f2b8b2a2b52a59",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/realty-requirements.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/rec-technologies.html",
+      "kind": "private-ui",
+      "bytes": 21227,
+      "sha256": "c89d7177257996e7fa6803695398d17fa158b258d09af79b17aa05d6535e7145",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/rec-technologies.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/scam-alert.html",
+      "kind": "private-ui",
+      "bytes": 9019,
+      "sha256": "743c9531cb8166ae03faae3b892bd48d591412b486979e108b1b979fbaf32dc6",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/scam-alert.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/services-agreement.html",
+      "kind": "private-ui",
+      "bytes": 89846,
+      "sha256": "f3a4cdfff78dd3653920dbb7c21a37464b282e3ca7a983b96be3549d47b03014",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/services-agreement.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/services-requirements.html",
+      "kind": "private-ui",
+      "bytes": 31111,
+      "sha256": "bc2e03727db18d9e30ab1e301d169710654206a83eca7e956db9a2e49a950260",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/services-requirements.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/supporter.html",
+      "kind": "private-ui",
+      "bytes": 11269,
+      "sha256": "2f98b546a10d9f6d6f6f30e62972aa7c61df48bd33153d424b32bd66bf04ac22",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/supporter.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/terms-of-use.html",
+      "kind": "private-ui",
+      "bytes": 9793,
+      "sha256": "5968879e82a060e52cd75d3726d66bd59582f8fa83cec9396055c31a11cce404",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/terms-of-use.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/viksale-id.html",
+      "kind": "private-ui",
+      "bytes": 12426,
+      "sha256": "c7a87dfab0799d68736fa83c461e2c458b83292a6f1430deff58a6b349ada786",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/pages/legal-local/viksale-id.html"
+    },
+    {
+      "path": "private/web-files/templates/site38-support-source.json",
+      "kind": "private-ui",
+      "bytes": 13241,
+      "sha256": "5303df69976e4db30f6b790da4673e0cf9c7eb80675b447d0a065ccd0759702b",
+      "access": "SERVER_INCLUDE_ONLY",
+      "export_input": "host/host-phase2-sources.json",
+      "export_sha256": "defca7823701fe34f867556079c3061c4c168f2728d9b7f28db949086c7537d3",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase2-sources.json:private/web-files/templates/site38-support-source.json"
+    },
+    {
+      "path": "private/AdModeration.php",
+      "kind": "private-php-phase3",
+      "bytes": 9492,
+      "sha256": "1a70dcaea011873ef7224a084a4a701fb85d8a75f579490351e7273944bb9851",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/AdModeration.php"
+    },
+    {
+      "path": "private/board-messages/VsTextGuard.php",
+      "kind": "private-php-phase3",
+      "bytes": 30091,
+      "sha256": "46142335d3d37040d010aabd09ae357da325bdfd43ea0ee0a745f7093cb7b96e",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/board-messages/VsTextGuard.php"
+    },
+    {
+      "path": "private/board-reviews/OfflineReviewModeration.php",
+      "kind": "private-php-phase3",
+      "bytes": 9297,
+      "sha256": "10954338f62613d7bf36ae6680ed2be9f1d33640e5b81f586949d511cd3aacb5",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/board-reviews/OfflineReviewModeration.php"
+    },
+    {
+      "path": "private/board-reviews/ReviewCorrection.php",
+      "kind": "private-php-phase3",
+      "bytes": 4676,
+      "sha256": "7563d991df635ab9e77a277303dc91e17dc83bb135e359b76779c904b5728219",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/board-reviews/ReviewCorrection.php"
+    },
+    {
+      "path": "private/board-reviews/StaffReviewModeration.php",
+      "kind": "private-php-phase3",
+      "bytes": 13032,
+      "sha256": "08aec19f43f36184b49ec7fec3a50e31ebf618e0e504021f4001897d11fe6347",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/board-reviews/StaffReviewModeration.php"
+    },
+    {
+      "path": "private/board-reviews/review-correction-expiry.php",
+      "kind": "private-php-phase3",
+      "bytes": 1122,
+      "sha256": "9fc96d7a15d9bbf7e24939f44aa80a0f7ac9e8a98f5dcffd6f5b5df4d2004004",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/board-reviews/review-correction-expiry.php"
+    },
+    {
+      "path": "private/customer-security/ClientRememberTokens.php",
+      "kind": "private-php-phase3",
+      "bytes": 13111,
+      "sha256": "d857e6d072d123f608c291f991bdd1549d841bbe667ca7b6a475c7ac51ec9fa4",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/customer-security/ClientRememberTokens.php"
+    },
+    {
+      "path": "private/customer-security/ClientRememberTransport.php",
+      "kind": "private-php-phase3",
+      "bytes": 1732,
+      "sha256": "55a9048abdbb60f9193bda5c5fcbe78fde6222506b50fd85fd31de4da7487af5",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/customer-security/ClientRememberTransport.php"
+    },
+    {
+      "path": "private/customer-security/ClientSecurityDeviceActions.php",
+      "kind": "private-php-phase3",
+      "bytes": 8749,
+      "sha256": "92882752138655149bb76e0112ce4d3af09b5a7050329111ef44d5c99721b349",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/customer-security/ClientSecurityDeviceActions.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/base/DraftCreationService.php",
+      "kind": "private-php-phase3",
+      "bytes": 11778,
+      "sha256": "1864cc1f8a621b9a74568ad85adf02de6ed686ab924fdf6e3af074b0b35ee80f",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/base/DraftCreationService.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/base/DraftPhotoService.php",
+      "kind": "private-php-phase3",
+      "bytes": 18195,
+      "sha256": "73790b339889ff4363d62df27eaddf92b2561e1d1e86473fa6cae122f303c108",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/base/DraftPhotoService.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/base/DraftSettlement.php",
+      "kind": "private-php-phase3",
+      "bytes": 3471,
+      "sha256": "278639cc81aba82812774340f5f30d5649cbbdc06f1c200c83d596ca8a62bc08",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/base/DraftSettlement.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/base/NativeDraftCategoryGuard.php",
+      "kind": "private-php-phase3",
+      "bytes": 1284,
+      "sha256": "2dc0f496a2bad2d789f784f6486edcfad55f1e6a065b8f656fa6f85d5545ab72",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/base/NativeDraftCategoryGuard.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/base/NativeDraftNormalizer.php",
+      "kind": "private-php-phase3",
+      "bytes": 6593,
+      "sha256": "3c69ad6ff5d34c1dd3da4a2f24d0d76d6fda2841d2a0d85f62ee145dd167f4df",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/base/NativeDraftNormalizer.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/base/NativeGoodsSchema.php",
+      "kind": "private-php-phase3",
+      "bytes": 1969,
+      "sha256": "347a07bf96d2c854b3359c8fe469727d95e5f7cd4c3191045052b9f5eeed8002",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/base/NativeGoodsSchema.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/base/NativeSessionActor.php",
+      "kind": "private-php-phase3",
+      "bytes": 1633,
+      "sha256": "27aa4990cf96e5a9c7696dea11872aa54e746d8f63788798c314fe276b098354",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/base/NativeSessionActor.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/base/PhotoDecoder.php",
+      "kind": "private-php-phase3",
+      "bytes": 21453,
+      "sha256": "b334b2bd764a46f965958774e41dab607e6b7f0203e7981a9571f0b369801ab5",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/base/PhotoDecoder.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/base/PrivatePhotoStore.php",
+      "kind": "private-php-phase3",
+      "bytes": 6032,
+      "sha256": "85db12097db9ba9417fdf77fb261a178db35acf13be9c87fd17cf2b2b39b5aee",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/base/PrivatePhotoStore.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/base/SupportedDraftCategories.php",
+      "kind": "private-php-phase3",
+      "bytes": 15132,
+      "sha256": "e0dad4eb3e24d45ce4c78f6ae66ae80156af403b95f24b495e032d559ad775c0",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/base/SupportedDraftCategories.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/integrated-v2/DraftCategoryBinding.php",
+      "kind": "private-php-phase3",
+      "bytes": 405,
+      "sha256": "479411ee36655f819abf98542b34a4b3cce34a5195af7a4678d2dddefb43d8f8",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/integrated-v2/DraftCategoryBinding.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/integrated-v2/NativeCategoryBinding.php",
+      "kind": "private-php-phase3",
+      "bytes": 547,
+      "sha256": "4f635f2fafcefa6ca9a2ed252a01651370d1de7e8dae8caaf6d88bbf3361254a",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/integrated-v2/NativeCategoryBinding.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/integrated-v3/DraftCreationService.php",
+      "kind": "private-php-phase3",
+      "bytes": 17181,
+      "sha256": "b9e066f3dbc3d0bd0502831ad1035a33c3f9a7fa1333c60d6837740dc05ad4d1",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/integrated-v3/DraftCreationService.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/integrated-v3/DraftPhotoService.php",
+      "kind": "private-php-phase3",
+      "bytes": 21365,
+      "sha256": "8ef44261fcb61ea3fd56866742a650919fb3ab345ea836c56563376bc30a758c",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/integrated-v3/DraftPhotoService.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/integrated-v4/DraftCreationService.php",
+      "kind": "private-php-phase3",
+      "bytes": 18604,
+      "sha256": "ec1109128db593b0367af0173aa6a7d4e99c09681beba44b3da41e7606b8a555",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/draft-snapshot-v3/integrated-v4/DraftCreationService.php"
+    },
+    {
+      "path": "private/favorites/FavoriteMaintenance.php",
+      "kind": "private-php-phase3",
+      "bytes": 6423,
+      "sha256": "d70214c81d509ade609a30d2ba94533c4d9b2cd688a1742cd2322cca4a1f3b6b",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/favorites/FavoriteMaintenance.php"
+    },
+    {
+      "path": "private/favorites/FavoriteSimilar.php",
+      "kind": "private-php-phase3",
+      "bytes": 3734,
+      "sha256": "2a795d63f454026b8eb2ff470ca8eb2d60b096c5993d54050739a1ae2856e2e3",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/favorites/FavoriteSimilar.php"
+    },
+    {
+      "path": "private/favorites/favorite-maintenance.php",
+      "kind": "private-php-phase3",
+      "bytes": 1099,
+      "sha256": "85a47444e8f766805ec85be36240ad386e99cbbc91f3aa525b0efae71cf4db3d",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/favorites/favorite-maintenance.php"
+    },
+    {
+      "path": "private/listing-expiry/ListingExpiry.php",
+      "kind": "private-php-phase3",
+      "bytes": 1296,
+      "sha256": "4979ed4ce3ba415488fcec94709db3d8f9ac4ec6073eafd6acdef6c80663e235",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/listing-expiry/ListingExpiry.php"
+    },
+    {
+      "path": "private/listing-expiry/expire-ads.php",
+      "kind": "private-php-phase3",
+      "bytes": 1349,
+      "sha256": "94f87550294e64df583aaa004e2931aa05408ff002f78e71811359073b0936be",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/listing-expiry/expire-ads.php"
+    },
+    {
+      "path": "private/owner-ad-correction/OwnerAdCorrection.php",
+      "kind": "private-php-phase3",
+      "bytes": 16156,
+      "sha256": "7b9f1ac907995e169c7a1ffd0813319487f830679ad2501d6818716b31027240",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/owner-ad-correction/OwnerAdCorrection.php"
+    },
+    {
+      "path": "private/owner-ad-correction/OwnerAdCorrectionProof.php",
+      "kind": "private-php-phase3",
+      "bytes": 3168,
+      "sha256": "4c11b069a5dadc165f16089247fec314565eda6cb3628c6ec4b3a57d30c90a23",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/owner-ad-correction/OwnerAdCorrectionProof.php"
+    },
+    {
+      "path": "private/owner-ad-withdrawal/OwnerAdReactivation.php",
+      "kind": "private-php-phase3",
+      "bytes": 11643,
+      "sha256": "de216cd8a1eb2fccf3847746eec0e29879cf44ee374d1ddea38494900e27b439",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/owner-ad-withdrawal/OwnerAdReactivation.php"
+    },
+    {
+      "path": "private/owner-ad-withdrawal/OwnerAdWithdrawal.php",
+      "kind": "private-php-phase3",
+      "bytes": 5273,
+      "sha256": "909ac4a34c8add48d91ffc588adeaeec24902243b42d7134ebb98bd49c5f4066",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/owner-ad-withdrawal/OwnerAdWithdrawal.php"
+    },
+    {
+      "path": "private/pending-test-v1/LocalTestCapability.php",
+      "kind": "private-php-phase3",
+      "bytes": 1776,
+      "sha256": "f8c6603cb07c5ca921920f09077410700db5d12b920e5a484d0e7de1384d0709",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/LocalTestCapability.php"
+    },
+    {
+      "path": "private/pending-test-v1/LocalTestCityResolver.php",
+      "kind": "private-php-phase3",
+      "bytes": 7518,
+      "sha256": "dc60e909cd2b98422e2b624679a8928250935f08fd1a9bff750920eff5fd2e20",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/LocalTestCityResolver.php"
+    },
+    {
+      "path": "private/pending-test-v1/LocalTestPlacement.php",
+      "kind": "private-php-phase3",
+      "bytes": 11213,
+      "sha256": "1f3d6c2b1648cd52992a7ed06dc8d659f3120aa42264f1cbbc06148593523813",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/LocalTestPlacement.php"
+    },
+    {
+      "path": "private/pending-test-v1/NativePendingAdapters.php",
+      "kind": "private-php-phase3",
+      "bytes": 10009,
+      "sha256": "fa2914bb3d015d08608a5159d9a20f2c2b7215a118a291b78ad9a480c0d9f12f",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/NativePendingAdapters.php"
+    },
+    {
+      "path": "private/pending-test-v1/OfferReadTransaction.php",
+      "kind": "private-php-phase3",
+      "bytes": 8820,
+      "sha256": "9e55503d91a9c0cf911beeb95fedd4019ea7dddc8372d43333720f6311cb9804",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/OfferReadTransaction.php"
+    },
+    {
+      "path": "private/pending-test-v1/PendingAdWriter.php",
+      "kind": "private-php-phase3",
+      "bytes": 23791,
+      "sha256": "14efc587ab885108f8f8c886de938becc9effcf8cfe861673c1598e15cee1735",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/PendingAdWriter.php"
+    },
+    {
+      "path": "private/pending-test-v1/PendingOwnerReader.php",
+      "kind": "private-php-phase3",
+      "bytes": 13320,
+      "sha256": "80168f2aca71a9c55426ed3d1dfb7cefe0116dda37deb067b124c6d6d81a0c03",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/PendingOwnerReader.php"
+    },
+    {
+      "path": "private/pending-test-v1/PendingPhotoBinding.php",
+      "kind": "private-php-phase3",
+      "bytes": 14448,
+      "sha256": "398428166a9748ac1f3c6c93b8de65ea6a8e6a7a3e2ad1b8f9aaaec79ffcb0e6",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/PendingPhotoBinding.php"
+    },
+    {
+      "path": "private/pending-test-v1/PendingTestFactory.php",
+      "kind": "private-php-phase3",
+      "bytes": 9237,
+      "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/PendingTestFactory.php"
+    },
+    {
+      "path": "private/pending-test-v1/PublicationEvidence.php",
+      "kind": "private-php-phase3",
+      "bytes": 18479,
+      "sha256": "824dbab4a0cc4126151d4469f718e71537fad9f7fefa4b62b09b2a5d3bad8240",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/PublicationEvidence.php"
+    },
+    {
+      "path": "private/pending-test-v1/PublicationOfferSession.php",
+      "kind": "private-php-phase3",
+      "bytes": 7832,
+      "sha256": "897039ff4209dd651c506cc36d77c762d884d5a16d6b5f569751f4dd475bd41c",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/PublicationOfferSession.php"
+    },
+    {
+      "path": "private/pending-test-v1/RootLocalTestRetention.php",
+      "kind": "private-php-phase3",
+      "bytes": 14008,
+      "sha256": "25bc5957fd25fcf828d571a6a37413120adb54e29b73cb570d8d4e29972b2ab5",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/RootLocalTestRetention.php"
+    },
+    {
+      "path": "private/pending-test-v1/TestPublicationOfferIssuer.php",
+      "kind": "private-php-phase3",
+      "bytes": 8058,
+      "sha256": "8c3d957e4f2a65299196544bbdb9957dc295fcb486b27b9145ae746d7b2bcb95",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/TestPublicationOfferIssuer.php"
+    },
+    {
+      "path": "private/pending-test-v1/WriterTransactionContext.php",
+      "kind": "private-php-phase3",
+      "bytes": 6962,
+      "sha256": "b9d1b3b802f27b5a14fbc5557fda04141304d8fb8d4dcba3f324182c792a933b",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/WriterTransactionContext.php"
+    },
+    {
+      "path": "private/pending-test-v1/loader.php",
+      "kind": "private-php-phase3",
+      "bytes": 6707,
+      "sha256": "8c4a1dfbe430f4d3d9f52abc987ba60786f4bd5839668adfc842ca080f5070fd",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/pending-test-v1/loader.php"
+    },
+    {
+      "path": "private/photo-http-v1/DraftPhotoService.php",
+      "kind": "private-php-phase3",
+      "bytes": 21009,
+      "sha256": "6731efc10afc0e64fa3d8c5027f26c1a6325a058f684a07be01d9c0e9aadd823",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/photo-http-v1/DraftPhotoService.php"
+    },
+    {
+      "path": "private/photo-http-v1/PrivatePhotoStore.php",
+      "kind": "private-php-phase3",
+      "bytes": 5665,
+      "sha256": "a1fc0a2ad9b1941efbfd04f5c92f00812478500813ac9eede3b56e586a9b4f52",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/photo-http-v1/PrivatePhotoStore.php"
+    },
+    {
+      "path": "private/photo-ui-v1/PhotoUiReadService.php",
+      "kind": "private-php-phase3",
+      "bytes": 13466,
+      "sha256": "39899275c708db321cbacf50a29df4ef4e80aca444aaf7a18b7329ed9b0acb37",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/photo-ui-v1/PhotoUiReadService.php"
+    },
+    {
+      "path": "private/placement-location/PublishedSettlementLocation.php",
+      "kind": "private-php-phase3",
+      "bytes": 3462,
+      "sha256": "2bbb3ce63be35ec441734692bd2a770bf769001824fc7a15dcf66e7e89f8b855",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-location/PublishedSettlementLocation.php"
+    },
+    {
+      "path": "private/placement-location/SettlementPlacement.php",
+      "kind": "private-php-phase3",
+      "bytes": 3264,
+      "sha256": "7c2bc07b162714aca75238f9abf3ecb293ee69921f501f80493e8ecd3f812072",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-location/SettlementPlacement.php"
+    },
+    {
+      "path": "private/placement-photos/PendingPhotoReview.php",
+      "kind": "private-php-phase3",
+      "bytes": 9894,
+      "sha256": "77b2c34b8d1d76706f3a655e6a2338664e758246ce3c7d719da292d11d6a5881",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-photos/PendingPhotoReview.php"
+    },
+    {
+      "path": "private/placement-photos/PlacementPhotoModeration.php",
+      "kind": "private-php-phase3",
+      "bytes": 3198,
+      "sha256": "437ddb16514c97f4b9d0b43e99f05315b60b1ceb355f97b874bf5cc359e47c80",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-photos/PlacementPhotoModeration.php"
+    },
+    {
+      "path": "private/placement-photos/PreparedPlacementPhotos.php",
+      "kind": "private-php-phase3",
+      "bytes": 2960,
+      "sha256": "fd60ef17250a262962f9001452c0186a507f216e88565179a2ddecc86c7f68b5",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-photos/PreparedPlacementPhotos.php"
+    },
+    {
+      "path": "private/placement-photos/ReviewedWebpEncoder.php",
+      "kind": "private-php-phase3",
+      "bytes": 2349,
+      "sha256": "2efa9f6c5d37524b285e696c5822e87a6ebafa220cfd1081dd92977ff839e5fe",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-photos/ReviewedWebpEncoder.php"
+    },
+    {
+      "path": "private/placement-quota/GoodsPlacementModeration.php",
+      "kind": "private-php-phase3",
+      "bytes": 3261,
+      "sha256": "5a0752519a6c6af21b8063d80ab1180207584b26247389f959a3db32f46ff0aa",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-quota/GoodsPlacementModeration.php"
+    },
+    {
+      "path": "private/placement-quota/GoodsPublicationTerm.php",
+      "kind": "private-php-phase3",
+      "bytes": 692,
+      "sha256": "9dcab546257beb11e0a315362e66b5b1d6f0ca9dead4c78679b0bfb2c9d1430a",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-quota/GoodsPublicationTerm.php"
+    },
+    {
+      "path": "private/placement-quota/LaunchGoodsModeration.php",
+      "kind": "private-php-phase3",
+      "bytes": 5043,
+      "sha256": "466ef38785d5b18260036be6548c4b040a00b1388929092e370f293f24479f4f",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-quota/LaunchGoodsModeration.php"
+    },
+    {
+      "path": "private/placement-quota/LaunchPlacement.php",
+      "kind": "private-php-phase3",
+      "bytes": 2771,
+      "sha256": "d6fd0dacc8f96cdf01ea1f1ef33d10e1c39a9170160e1a8c0b1f5481bdd58188",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-quota/LaunchPlacement.php"
+    },
+    {
+      "path": "private/placement-quota/LaunchWindowPolicy.php",
+      "kind": "private-php-phase3",
+      "bytes": 2966,
+      "sha256": "81ff1e25d182b4186cb1c61ed317a58eb4bc57c996495ec8021f608ca79b425c",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-quota/LaunchWindowPolicy.php"
+    },
+    {
+      "path": "private/placement-quota/NewSellerDailyQuota.php",
+      "kind": "private-php-phase3",
+      "bytes": 5872,
+      "sha256": "969106f6123a992d8fdef9d05aa2940c57265ba8224c448ae800abe6219e9b82",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-quota/NewSellerDailyQuota.php"
+    },
+    {
+      "path": "private/placement-quota/NormalGoodsModeration.php",
+      "kind": "private-php-phase3",
+      "bytes": 6473,
+      "sha256": "f2a28210b684aa15b3e1d0c34f402249d2cd9ca2fb2e5a8fda54ea869684c78e",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-quota/NormalGoodsModeration.php"
+    },
+    {
+      "path": "private/placement-quota/PlacementDevice.php",
+      "kind": "private-php-phase3",
+      "bytes": 4123,
+      "sha256": "5879fe834454703e011ee170e08f592073db9a46534b09c65f3775e2eff0f700",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-quota/PlacementDevice.php"
+    },
+    {
+      "path": "private/placement-quota/PlacementQuota.php",
+      "kind": "private-php-phase3",
+      "bytes": 10301,
+      "sha256": "3c4a8b6bcb056eb2fdbf19c3885baee8370754da4a3fd5533c034ca1c1488619",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-quota/PlacementQuota.php"
+    },
+    {
+      "path": "private/placement-quota/PrivateGoodsSubmission.php",
+      "kind": "private-php-phase3",
+      "bytes": 11246,
+      "sha256": "d4a83b61c525fc27bdf8c5f511df24bf6bd4a7c415c990b66bbb45df3cf7debd",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-quota/PrivateGoodsSubmission.php"
+    },
+    {
+      "path": "private/placement-quota/RelatedProfiles.php",
+      "kind": "private-php-phase3",
+      "bytes": 4745,
+      "sha256": "68d726827adf3ce8a949c11afc2a9f9a3e76d49750e4396ccad9be64be089aea",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/placement-quota/RelatedProfiles.php"
+    },
+    {
+      "path": "private/publication-consent/ChatOnlyPending.php",
+      "kind": "private-php-phase3",
+      "bytes": 10515,
+      "sha256": "e0c69bf06a60eee197f8b5e592d91f670ad00e8cbb8c4b67e8ed71113b20cff7",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/publication-consent/ChatOnlyPending.php"
+    },
+    {
+      "path": "private/publication-consent/PublicationConsent.php",
+      "kind": "private-php-phase3",
+      "bytes": 17643,
+      "sha256": "39e1d740f9364634edee83894aaa70342126a3916c035dabb631760cc5f3b5dc",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/publication-consent/PublicationConsent.php"
+    },
+    {
+      "path": "private/publication-consent/PublicationFieldProjection.php",
+      "kind": "private-php-phase3",
+      "bytes": 8268,
+      "sha256": "cd01688958bf00131fac4fe748d7c411f82f523ad7e95e3219c1abd8d9970aab",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/publication-consent/PublicationFieldProjection.php"
+    },
+    {
+      "path": "private/publication-consent/PublicationWithdrawal.php",
+      "kind": "private-php-phase3",
+      "bytes": 5614,
+      "sha256": "a98d10441519d1fdfecb638d44f506ecea0576e91ff68d20be056cdc27ab7338",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/publication-consent/PublicationWithdrawal.php"
+    },
+    {
+      "path": "private/saved-searches/SavedSearchQuery.php",
+      "kind": "private-php-phase3",
+      "bytes": 6266,
+      "sha256": "537378046589aeb0908063f11dab37d34913e9dc6a8a13a5ca7661091df36651",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/saved-searches/SavedSearchQuery.php"
+    },
+    {
+      "path": "private/saved-searches/SavedSearches.php",
+      "kind": "private-php-phase3",
+      "bytes": 11349,
+      "sha256": "d8e151fdf0004ec402652f51cd9a3dd5f098b770e788d7b51d6a0fa344db1f90",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/saved-searches/SavedSearches.php"
+    },
+    {
+      "path": "private/settlement-identity/SettlementIdentity.php",
+      "kind": "private-php-phase3",
+      "bytes": 5026,
+      "sha256": "003da72f02f5b987858ecd2365a0d4a3364b5162a7b9e0a795974111b17c3eb6",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/settlement-identity/SettlementIdentity.php"
+    },
+    {
+      "path": "private/shop-strip/native/ShopHomeStripMedia.php",
+      "kind": "private-php-phase3",
+      "bytes": 5873,
+      "sha256": "ff208e4a260ac68f03e420fc9b729952b67d995bf83f3011115658a868826676",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/shop-strip/native/ShopHomeStripMedia.php"
+    },
+    {
+      "path": "private/shop-strip/native/ShopHomeStripRepository.php",
+      "kind": "private-php-phase3",
+      "bytes": 5149,
+      "sha256": "184efad497ddf16fa142749e61e25fe01c6051ca5ff1178a0ce4d14eb11e4fd2",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/shop-strip/native/ShopHomeStripRepository.php"
+    },
+    {
+      "path": "private/staff-categories-v1/StaffCategoryReader.php",
+      "kind": "private-php-phase3",
+      "bytes": 12431,
+      "sha256": "5deb7b4c698500784b780dc548f862543fd5637e510f4f2f9616517912e3c49f",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/staff-categories-v1/StaffCategoryReader.php"
+    },
+    {
+      "path": "private/staff-consent-overview.php",
+      "kind": "private-php-phase3",
+      "bytes": 2247,
+      "sha256": "dfa437a73865ed28404aa2f8768b84a49587bae99ff97cc04b015b129eeeb69e",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/staff-consent-overview.php"
+    },
+    {
+      "path": "private/staff-fields-v1/StaffFieldDefinitions.php",
+      "kind": "private-php-phase3",
+      "bytes": 7744,
+      "sha256": "0ebbdd07c7d3c925b27fae0f2d9815c3c14293d901aef0f64190fd13ee59012f",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/staff-fields-v1/StaffFieldDefinitions.php"
+    },
+    {
+      "path": "private/staff-fields-v1/StaffFieldReader.php",
+      "kind": "private-php-phase3",
+      "bytes": 10542,
+      "sha256": "0e34b22028a66a79c028789518ab524e5aa26a8fa54f8bfbd76bb90a65d7e529",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/staff-fields-v1/StaffFieldReader.php"
+    },
+    {
+      "path": "private/staff-pending-v1/StaffPendingReader.php",
+      "kind": "private-php-phase3",
+      "bytes": 12042,
+      "sha256": "2f836cffe20023d44c7ad188f9817da68e7b02b503a63271776211fb48ab5350",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/staff-pending-v1/StaffPendingReader.php"
+    },
+    {
+      "path": "private/travel/native/PublicHelpers.php",
+      "kind": "private-php-phase3",
+      "bytes": 3462,
+      "sha256": "b538c08a58f8bb2677f23e9e272859012649e35e739c0cb013384e0ad2ac107c",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/travel/native/PublicHelpers.php"
+    },
+    {
+      "path": "private/travel/native/VsCitySuggest.php",
+      "kind": "private-php-phase3",
+      "bytes": 41212,
+      "sha256": "b1deabfcaa005d637e1b41cb434ca29c5e54e63a43e69ec940de100e389d75b7",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/travel/native/VsCitySuggest.php"
+    },
+    {
+      "path": "private/travel/native/VsTravel.php",
+      "kind": "private-php-phase3",
+      "bytes": 58637,
+      "sha256": "3c296406cedc9015c0b92d1f329a87ad046a520d4bdcbe854965cc2c10f8cbe5",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/travel/native/VsTravel.php"
+    },
+    {
+      "path": "private/travel/native/VsTravelPartners.php",
+      "kind": "private-php-phase3",
+      "bytes": 18535,
+      "sha256": "91aa5d9dbe96b05ca7210cb2da9a8a00371f413f36de5e399e53c3fa8bb46d7d",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/travel/native/VsTravelPartners.php"
+    },
+    {
+      "path": "private/travel/native/VsTravelSuggest.php",
+      "kind": "private-php-phase3",
+      "bytes": 7128,
+      "sha256": "8fd96d0d26219691b42d2653aba897d67d093accb46e90ebab50755732531b8c",
+      "access": null,
+      "export_input": "host/host-phase3-sources.json",
+      "export_sha256": "dfecf2cc22bb2961472e8c291adddf2b0957f21278c9022b09daa1721767fb4f",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase3-sources.json:private/travel/native/VsTravelSuggest.php"
+    },
+    {
+      "path": "private/board-messages/automod_dict_archive_v1.json",
+      "kind": "runtime-resource-phase4",
+      "bytes": 138193,
+      "sha256": "97c815250031feaf7c94588d1090d1494cbb48b0c7d3bf062c22aa7acaa5a1be",
+      "access": null,
+      "export_input": "host/host-phase4-sources.json",
+      "export_sha256": "c745d24b584ab50649c3a748d48f14bde2e1ff726b2d5e79299f92b010f6f083",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase4-sources.json:private/board-messages/automod_dict_archive_v1.json"
+    },
+    {
+      "path": "private/board-reviews/lexicon66.json",
+      "kind": "runtime-resource-phase4",
+      "bytes": 192461,
+      "sha256": "1747a9d041988789d55dc5a6c970f21eaab48cd138688367df282d2f041f5b3f",
+      "access": null,
+      "export_input": "host/host-phase4-sources.json",
+      "export_sha256": "c745d24b584ab50649c3a748d48f14bde2e1ff726b2d5e79299f92b010f6f083",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase4-sources.json:private/board-reviews/lexicon66.json"
+    },
+    {
+      "path": "private/docs69/docs69.json",
+      "kind": "runtime-resource-phase4",
+      "bytes": 23675,
+      "sha256": "e3ac72b81b040268ab78f34d0a5864b646d60577ac3fdd822c387978c2512bc5",
+      "access": null,
+      "export_input": "host/host-phase4-sources.json",
+      "export_sha256": "c745d24b584ab50649c3a748d48f14bde2e1ff726b2d5e79299f92b010f6f083",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase4-sources.json:private/docs69/docs69.json"
+    },
+    {
+      "path": "private/draft-dict/brands_electronics.json",
+      "kind": "runtime-resource-phase4",
+      "bytes": 35021,
+      "sha256": "dbb0e9e50a948bf8e0c6d0f4e5f76fefaa1bf75a575d7e5120581a8cf0a2bf31",
+      "access": null,
+      "export_input": "host/host-phase4-sources.json",
+      "export_sha256": "c745d24b584ab50649c3a748d48f14bde2e1ff726b2d5e79299f92b010f6f083",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase4-sources.json:private/draft-dict/brands_electronics.json"
+    },
+    {
+      "path": "private/draft-dict/colors.json",
+      "kind": "runtime-resource-phase4",
+      "bytes": 5753,
+      "sha256": "b60d1f2b4470ab2334aefdda39f03db816f30150f78c3fa449f543fde3ca8e59",
+      "access": null,
+      "export_input": "host/host-phase4-sources.json",
+      "export_sha256": "c745d24b584ab50649c3a748d48f14bde2e1ff726b2d5e79299f92b010f6f083",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase4-sources.json:private/draft-dict/colors.json"
+    },
+    {
+      "path": "private/submit/addad_hints.json",
+      "kind": "runtime-resource-phase4",
+      "bytes": 6955,
+      "sha256": "aa02b406182107632618c622e4016c16b9f52068ab1d0f5a29874ec9164e214d",
+      "access": null,
+      "export_input": "host/host-phase4-sources.json",
+      "export_sha256": "c745d24b584ab50649c3a748d48f14bde2e1ff726b2d5e79299f92b010f6f083",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase4-sources.json:private/submit/addad_hints.json"
+    },
+    {
+      "path": "private/submit/addad_schemas.json",
+      "kind": "runtime-resource-phase4",
+      "bytes": 17441,
+      "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914",
+      "access": null,
+      "export_input": "host/host-phase4-sources.json",
+      "export_sha256": "c745d24b584ab50649c3a748d48f14bde2e1ff726b2d5e79299f92b010f6f083",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase4-sources.json:private/submit/addad_schemas.json"
+    },
+    {
+      "path": "private/.htaccess",
+      "kind": "runtime-resource-phase4",
+      "bytes": 36,
+      "sha256": "dbdf47f62a27badc00789cd9369768de4d210117e6b04d534677154701c19435",
+      "access": null,
+      "export_input": "host/host-phase4-sources.json",
+      "export_sha256": "c745d24b584ab50649c3a748d48f14bde2e1ff726b2d5e79299f92b010f6f083",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "source": "sealed-host-export:host/host-phase4-sources.json:private/.htaccess"
+    },
+    {
+      "path": "private/web-files/account/assets/vs-enter.min.js",
+      "kind": "private-ui-phase5",
+      "bytes": 35205,
+      "sha256": "eab98e89c7f6516c25039c60cb42d107725e518b417eedc2100025b9fc18a042",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-phase5-sources.json",
+      "export_sha256": "446ac990707b44e3a46c99d2b126795312b2026818360c5f465418e1bbdc66ee",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase5-sources.json:private/web-files/account/assets/vs-enter.min.js"
+    },
+    {
+      "path": "private/web-files/admin2/help/index.html",
+      "kind": "private-ui-phase5",
+      "bytes": 110239,
+      "sha256": "a21ed588f698385b3c540b3c2364c12be80450579613d5843c522fb2ad345e4a",
+      "access": "NATIVE_STAFF_HELP",
+      "export_input": "host/host-phase5-sources.json",
+      "export_sha256": "446ac990707b44e3a46c99d2b126795312b2026818360c5f465418e1bbdc66ee",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase5-sources.json:private/web-files/admin2/help/index.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/advertise.html",
+      "kind": "private-ui-phase5",
+      "bytes": 11787,
+      "sha256": "7a5921b30a475782fdced7799c1efcb0b03b9c7071ea224a37e456397b569fcc",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase5-sources.json",
+      "export_sha256": "446ac990707b44e3a46c99d2b126795312b2026818360c5f465418e1bbdc66ee",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase5-sources.json:private/web-files/pages/legal-local/advertise.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/agreement.html",
+      "kind": "private-ui-phase5",
+      "bytes": 125145,
+      "sha256": "5d324471c3b0610ffe1fc97af5baed480f75757fe5e3b25316bdfe56e33914e2",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase5-sources.json",
+      "export_sha256": "446ac990707b44e3a46c99d2b126795312b2026818360c5f465418e1bbdc66ee",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase5-sources.json:private/web-files/pages/legal-local/agreement.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/api.html",
+      "kind": "private-ui-phase5",
+      "bytes": 5143,
+      "sha256": "5ee4f1f7b03eaf51d6c866b0e03527896cddc2036b989d7d827b4b72168479a3",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase5-sources.json",
+      "export_sha256": "446ac990707b44e3a46c99d2b126795312b2026818360c5f465418e1bbdc66ee",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase5-sources.json:private/web-files/pages/legal-local/api.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/listing-policy.html",
+      "kind": "private-ui-phase5",
+      "bytes": 43235,
+      "sha256": "6f6275b834cfe32947c6b4af5b3540aedaa21a24d637712b67fac5470f83262d",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase5-sources.json",
+      "export_sha256": "446ac990707b44e3a46c99d2b126795312b2026818360c5f465418e1bbdc66ee",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase5-sources.json:private/web-files/pages/legal-local/listing-policy.html"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/marketing-consent.html",
+      "kind": "private-ui-phase5",
+      "bytes": 26523,
+      "sha256": "d0bdd790b0c5b535a77b113d5c4d49457ef6b3ce2cb22a0f6fa1d75fbf567225",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-phase5-sources.json",
+      "export_sha256": "446ac990707b44e3a46c99d2b126795312b2026818360c5f465418e1bbdc66ee",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-phase5-sources.json:private/web-files/pages/legal-local/marketing-consent.html"
+    },
+    {
+      "path": "private/web-files/account/assets/client-shell.css",
+      "kind": "private-ui",
+      "bytes": 1450,
+      "sha256": "96083866d147a64c6975a6e2eb2ffb4ede4e85e36d4a0cc256e5899725206337",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/client-shell.css"
+    },
+    {
+      "path": "private/web-files/account/assets/local-login-code.js",
+      "kind": "private-ui",
+      "bytes": 2947,
+      "sha256": "25661785f5e81d4457dbf808f94f4a99c71632e2a566779589780778ec021c48",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/local-login-code.js"
+    },
+    {
+      "path": "private/web-files/account/assets/messages/messages-page.classic.js",
+      "kind": "private-ui",
+      "bytes": 23483,
+      "sha256": "2d05bf1b133b722402a70f91cab97466e0ebc5bf52519c4ab98ebd151681d7b6",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/messages/messages-page.classic.js"
+    },
+    {
+      "path": "private/web-files/account/assets/notification-open.js",
+      "kind": "private-ui",
+      "bytes": 560,
+      "sha256": "781d2dc0d211dbd2fa2bc027d0e9e7e92674f5a3e4623ee758b4cd672191fd3e",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/notification-open.js"
+    },
+    {
+      "path": "private/web-files/account/assets/orders/vs-lk-orders.js",
+      "kind": "private-ui",
+      "bytes": 30007,
+      "sha256": "3fe66fab3d6f6b984412e760b40de00e61fd1fc0879f56d310bfa755caa156f9",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/orders/vs-lk-orders.js"
+    },
+    {
+      "path": "private/web-files/account/assets/orders/vs-lk-orders.min.css",
+      "kind": "private-ui",
+      "bytes": 1176,
+      "sha256": "95fd82aa18fb9ac0bb3039d3e6b7a0d69962f49dcc6fba76f0367a45d8853ab9",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/orders/vs-lk-orders.min.css"
+    },
+    {
+      "path": "private/web-files/account/assets/reviews/review-forms.js",
+      "kind": "private-ui",
+      "bytes": 2429,
+      "sha256": "4c085d0684a43a3fc46a6aed34aa4bf8a4b3926dcd972f7c936df2058d9be562",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/reviews/review-forms.js"
+    },
+    {
+      "path": "private/web-files/account/assets/security-device-actions.js",
+      "kind": "private-ui",
+      "bytes": 2308,
+      "sha256": "f40eff6d8ce5f4e9066933400e376b206529f73387822a6b9631d3e1bb4de60f",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/security-device-actions.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/draft-electronics-dict.js",
+      "kind": "private-ui",
+      "bytes": 2394,
+      "sha256": "de4a9d1ae2affb1eaa177f3ef3207daa0821dbb53f4606bdcb04e76061703e54",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/draft-electronics-dict.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/draft-location.classic.js",
+      "kind": "private-ui",
+      "bytes": 7376,
+      "sha256": "6fe517beba5d899bda5a7f91d457860669c7f9a85e2aec4d0a03dfaa8d5135f5",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/draft-location.classic.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/draft-photo-native.classic.js",
+      "kind": "private-ui",
+      "bytes": 12822,
+      "sha256": "97918cfaf61caa0d7afaa62a5c5a5eac0b34dab8f3e4a7cf727767f6e057da75",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/draft-photo-native.classic.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/draft-save-pump.classic.js",
+      "kind": "private-ui",
+      "bytes": 6631,
+      "sha256": "5f0aa8c552a9f81e845fbdbe23b3a38d75eb38ab9bff27977df1d317ebf7677e",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/draft-save-pump.classic.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/draft-v3-binder.classic.js",
+      "kind": "private-ui",
+      "bytes": 52427,
+      "sha256": "1edc2e78e627f67bbe1fcbf1b087ff038c0105c56f1c5435ed13e7c3c86af6f7",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/draft-v3-binder.classic.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/draft-v3-native-ui.classic.js",
+      "kind": "private-ui",
+      "bytes": 12077,
+      "sha256": "0464ec6072cc05a6e2e730401b007ad2a5f7941d104d5baa0edaa21590a2d322",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/draft-v3-native-ui.classic.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/draft-v3-transport.classic.js",
+      "kind": "private-ui",
+      "bytes": 20850,
+      "sha256": "878ceae54793cb4df5559a686992b6874e152bf7a08f2a958f4d42154f177a55",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/draft-v3-transport.classic.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/draft-write-queue.classic.js",
+      "kind": "private-ui",
+      "bytes": 4613,
+      "sha256": "e1a6677e1582e2343191b44ee40c6c8012d277ba8346b9c2fdacc247ada11420",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/draft-write-queue.classic.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/submit-bindings-v3.js",
+      "kind": "private-ui",
+      "bytes": 9316,
+      "sha256": "6dab46cf41e8da7681d37902aec8851a933e75db95de613a58968e9427837964",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/submit-bindings-v3.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/submit-bindings.css",
+      "kind": "private-ui",
+      "bytes": 3026,
+      "sha256": "051366c2a462c8ab7ab25feb807219f322eeae3202b177769d45f0e484f5add2",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/submit-bindings.css"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/submit-bindings.js",
+      "kind": "private-ui",
+      "bytes": 6339,
+      "sha256": "20fae2678604d246fb4ab8f32c5db752d0ccede69510681e432a128b5082536f",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/submit-bindings.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/test-publication-native.classic.js",
+      "kind": "private-ui",
+      "bytes": 14454,
+      "sha256": "e4b8bdd74509a3da61a44dc9864116f2e3bc366e78aae90cf88bea10fdb064a9",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/test-publication-native.classic.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/vs-lk-addad-extra.min.js",
+      "kind": "private-ui",
+      "bytes": 30368,
+      "sha256": "82ba5cc4c55d1dad83b59591ba0c0f6aa679f1cd1388353acad098bf8eb71ed2",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/vs-lk-addad-extra.min.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/vs-lk-addad-v3.min.js",
+      "kind": "private-ui",
+      "bytes": 51349,
+      "sha256": "1170a970cca146f97b07e4ac1f4eac69e5fb908082281619cf131f812cc3254b",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/vs-lk-addad-v3.min.js"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/vs-lk-addad.min.css",
+      "kind": "private-ui",
+      "bytes": 14533,
+      "sha256": "3478aa50294482144c16be866ed753725022a9ace9f71d9512a0eb457ef50c43",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/vs-lk-addad.min.css"
+    },
+    {
+      "path": "private/web-files/account/assets/submit/vs-lk-addad.min.js",
+      "kind": "private-ui",
+      "bytes": 49025,
+      "sha256": "9ff84cf0d8cd026c5ecf093b16aa33ca6f596a03e9159b71109520c92bc56adf",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/submit/vs-lk-addad.min.js"
+    },
+    {
+      "path": "private/web-files/account/assets/viksale-id-copy.js",
+      "kind": "private-ui",
+      "bytes": 1241,
+      "sha256": "31393f1bfb84035f6d67a66a2c9bfd400d05cd08043e8219a8a4208c59c3e75c",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/viksale-id-copy.js"
+    },
+    {
+      "path": "private/web-files/account/assets/vs-lk-core.min.js",
+      "kind": "private-ui",
+      "bytes": 21256,
+      "sha256": "87f1b370673be9806eec12a30ae687eb9761536c97de2df237f1ac0f2abd5b43",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/vs-lk-core.min.js"
+    },
+    {
+      "path": "private/web-files/account/assets/vs-lk-overview.min.css",
+      "kind": "private-ui",
+      "bytes": 1412,
+      "sha256": "f7b1f76e46ddc97637e5c375cf007ad6b9fea77fc52848c6edb97aa5bd1be0db",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/vs-lk-overview.min.css"
+    },
+    {
+      "path": "private/web-files/account/assets/vs-lk-overview.min.js",
+      "kind": "private-ui",
+      "bytes": 16022,
+      "sha256": "ea28c718de9079b30b39728a1f4fc3600cda04d5bf0b1325576c10c16522f8ab",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/vs-lk-overview.min.js"
+    },
+    {
+      "path": "private/web-files/account/assets/welcome/registration-welcome.css",
+      "kind": "private-ui",
+      "bytes": 652,
+      "sha256": "781249e516a7934d08014739a7840ea22257a7e0a77980c3d177119417dddb05",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/welcome/registration-welcome.css"
+    },
+    {
+      "path": "private/web-files/account/assets/welcome/registration-welcome.js",
+      "kind": "private-ui",
+      "bytes": 841,
+      "sha256": "2ada979a03c880f8c5aff07963f3ee33ef047e7cf7cc08f720e69e4f20668716",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/account/assets/welcome/registration-welcome.js"
+    },
+    {
+      "path": "private/web-files/admin2/assets/candidate-admin.css",
+      "kind": "private-ui",
+      "bytes": 1377,
+      "sha256": "635b7d128f702711615f72ccddf802ec12dda61f9f0e3ad539c0c3805684ffcc",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/admin2/assets/candidate-admin.css"
+    },
+    {
+      "path": "private/web-files/admin2/assets/candidate-ads.js",
+      "kind": "private-ui",
+      "bytes": 4378,
+      "sha256": "4dbb4cb8508a8cd65205129b63f88bbc1185114bce45a53be633c3a0c9a42cf1",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/admin2/assets/candidate-ads.js"
+    },
+    {
+      "path": "private/web-files/admin2/assets/candidate-local.js",
+      "kind": "private-ui",
+      "bytes": 6130,
+      "sha256": "cb1aaede0f8ec5cd8603abddba6135663f40e269e6188c0e5e40febd2f7de1f8",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/admin2/assets/candidate-local.js"
+    },
+    {
+      "path": "private/web-files/admin2/assets/candidate-today.js",
+      "kind": "private-ui",
+      "bytes": 1900,
+      "sha256": "9fe279b1762cb2a98c13422f5460850ce62832ebe6aebf45f45af03f5f7e22a1",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/admin2/assets/candidate-today.js"
+    },
+    {
+      "path": "private/web-files/admin2/assets/vs-dash-kit.min.js",
+      "kind": "private-ui",
+      "bytes": 34011,
+      "sha256": "f91d5d44de9b724ebb170da07bfae3a8a733ecad2c3badbaf821a47e9424078a",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/admin2/assets/vs-dash-kit.min.js"
+    },
+    {
+      "path": "private/web-files/admin2/assets/vs-dash.min.js",
+      "kind": "private-ui",
+      "bytes": 163741,
+      "sha256": "288995001e60ee52670a4a5af0a4189487335ad3b98010595e80a07c0086daa6",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/admin2/assets/vs-dash.min.js"
+    },
+    {
+      "path": "private/web-files/assets/account-cabinet.css",
+      "kind": "private-ui",
+      "bytes": 2076,
+      "sha256": "db502c7aa055068aa8727ade7348424d7f62a6ab6d232c27a04756ca5659dd45",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/account-cabinet.css"
+    },
+    {
+      "path": "private/web-files/assets/account-cabinet.js",
+      "kind": "private-ui",
+      "bytes": 436,
+      "sha256": "a40952e96c83124247fc075c449f2ee55c8cd8fa5e082d81c7f3e42985346967",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/account-cabinet.js"
+    },
+    {
+      "path": "private/web-files/assets/ad-detail/ad-detail.css",
+      "kind": "private-ui",
+      "bytes": 4067,
+      "sha256": "29855cac564da7410a410521f63255ca2f470347ca1f2b3e285a695e8c1c6eba",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/ad-detail/ad-detail.css"
+    },
+    {
+      "path": "private/web-files/assets/ad-detail/ad-detail.js",
+      "kind": "private-ui",
+      "bytes": 2179,
+      "sha256": "c6fadfb768784cd6c04104fb69526be0f239be6a499e92163e2d3d8c62ff846e",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/ad-detail/ad-detail.js"
+    },
+    {
+      "path": "private/web-files/assets/client-overview-theme.css",
+      "kind": "private-ui",
+      "bytes": 1673,
+      "sha256": "ed226c00fe6788e8c2bc12c52f7b0913ef3a0a05190d86eaeade1b78b6fb80c6",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/client-overview-theme.css"
+    },
+    {
+      "path": "private/web-files/assets/client-overview-theme.js",
+      "kind": "private-ui",
+      "bytes": 2064,
+      "sha256": "812c2eb2193c3617bdcda8073986878f25bdc6b6290fdaa8c5dce11dd0f8b5f4",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/client-overview-theme.js"
+    },
+    {
+      "path": "private/web-files/assets/docs69/docs-index.css",
+      "kind": "private-ui",
+      "bytes": 167,
+      "sha256": "59b7cb644188cf455a9c7a8e0f3f31363929c57e2c9c3e84d48cb435ae86ffd3",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/docs69/docs-index.css"
+    },
+    {
+      "path": "private/web-files/assets/docs69/docs-index.js",
+      "kind": "private-ui",
+      "bytes": 1446,
+      "sha256": "abbe0a0e6ec937ca15f8304374d98e8aba0bf0414737ac22fb45e52e2abb4dbe",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/docs69/docs-index.js"
+    },
+    {
+      "path": "private/web-files/assets/home/allcats.min.js",
+      "kind": "private-ui",
+      "bytes": 23287,
+      "sha256": "6eb27e874b464d7c8ff6ae373e98ae2b35b5ece18fa0acb2a223f42789d9e233",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/home/allcats.min.js"
+    },
+    {
+      "path": "private/web-files/assets/home/candidate-catalog.js",
+      "kind": "private-ui",
+      "bytes": 1255,
+      "sha256": "3cbcb4f60822cf652965f1ae6340f2f50847834fd3b62872df4750182d5dc44b",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/home/candidate-catalog.js"
+    },
+    {
+      "path": "private/web-files/assets/home/candidate-home.css",
+      "kind": "private-ui",
+      "bytes": 2107,
+      "sha256": "cb4310c97459c163b9c9cf553a41fb57f45769db4ffea89bf7ea6620533dda94",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/home/candidate-home.css"
+    },
+    {
+      "path": "private/web-files/assets/home/candidate-home.js",
+      "kind": "private-ui",
+      "bytes": 27496,
+      "sha256": "ec38db5ce40538961bde992482381a06672fbb02232da22fa21871627f39880c",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/home/candidate-home.js"
+    },
+    {
+      "path": "private/web-files/assets/home/candidate-theme.js",
+      "kind": "private-ui",
+      "bytes": 323,
+      "sha256": "d069e002fa09b459ad5b3f3cce8b1b3619979d4f8e078c4dbdf283c0a1ee9646",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/home/candidate-theme.js"
+    },
+    {
+      "path": "private/web-files/assets/home/category-results.css",
+      "kind": "private-ui",
+      "bytes": 2465,
+      "sha256": "80c522f11bcca36462e39ba22331d05a82cdc1e543a7fca118b7c274ed2a3920",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/home/category-results.css"
+    },
+    {
+      "path": "private/web-files/assets/home/category-results.js",
+      "kind": "private-ui",
+      "bytes": 1252,
+      "sha256": "41951fbec298a28e31eb1ed9701cbcf7e43462972f2b8ece46b3799cbac00685",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/home/category-results.js"
+    },
+    {
+      "path": "private/web-files/assets/home/favorites-session.js",
+      "kind": "private-ui",
+      "bytes": 7571,
+      "sha256": "0bf3a9d144831ae652e4f7a1e0d93c1519806ff1d164512fa5442760daed3208",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/home/favorites-session.js"
+    },
+    {
+      "path": "private/web-files/assets/home/saved-searches.js",
+      "kind": "private-ui",
+      "bytes": 5473,
+      "sha256": "196d005ee386fc1e60e636cf4e363dd9b29fe73e8982be6f91fb004814a4e90e",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/home/saved-searches.js"
+    },
+    {
+      "path": "private/web-files/assets/home/vs-fav-session.min.js",
+      "kind": "private-ui",
+      "bytes": 11978,
+      "sha256": "9284f49360583bed793e41d7b494c3c3a81cabafb89d61f5c82604a547082387",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/home/vs-fav-session.min.js"
+    },
+    {
+      "path": "private/web-files/assets/legal-local.css",
+      "kind": "private-ui",
+      "bytes": 1171,
+      "sha256": "df07c199d03a6e2cda8d7affac4be1f6fc4b406061e7411beba8d7acf20e9218",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/legal-local.css"
+    },
+    {
+      "path": "private/web-files/assets/owner-ad-withdrawal.js",
+      "kind": "private-ui",
+      "bytes": 1910,
+      "sha256": "c05844271455d34ec8f231a946c0b63cf810c74e1c79a1d723bc7166fdd96ca4",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/owner-ad-withdrawal.js"
+    },
+    {
+      "path": "private/web-files/assets/password-visibility.css",
+      "kind": "private-ui",
+      "bytes": 2325,
+      "sha256": "6bfa4988d9bdc135d866ccf4d7939674d7afb51bdeda6783d8a2837dfcf402dc",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/password-visibility.css"
+    },
+    {
+      "path": "private/web-files/assets/password-visibility.js",
+      "kind": "private-ui",
+      "bytes": 9201,
+      "sha256": "d5d61cccb271a1c309c1560b7fa78456370667f964d9af0f0f2f32d5ee3b93bf",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/password-visibility.js"
+    },
+    {
+      "path": "private/web-files/assets/site38/local-support.css",
+      "kind": "private-ui",
+      "bytes": 441,
+      "sha256": "89e225a559dba34c49f29b2636394acc072232900affb3758d65a3bd020e97f9",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/site38/local-support.css"
+    },
+    {
+      "path": "private/web-files/assets/site38/vs-site38.min.css",
+      "kind": "private-ui",
+      "bytes": 24924,
+      "sha256": "bbe5490cf63988a154c90a56f1935daffd9d037b14aa5e90e8f2741e5e09e002",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/site38/vs-site38.min.css"
+    },
+    {
+      "path": "private/web-files/assets/vs-my-ads.min.css",
+      "kind": "private-ui",
+      "bytes": 22464,
+      "sha256": "5413ffb129e33fc4ce7c6aff1ac08c087894e0de354f62c6a3510575447f7c7f",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/assets/vs-my-ads.min.css"
+    },
+    {
+      "path": "private/web-files/css/vs-ui.min.css",
+      "kind": "private-ui",
+      "bytes": 14288,
+      "sha256": "0efd68b5a3f57368b1465eca823a828c7a67f4ce8f385c53e1ff3fb6ea080f1a",
+      "access": "NATIVE_ASSET",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/css/vs-ui.min.css"
+    },
+    {
+      "path": "private/web-files/pages/legal-local/reviews-complaints.html",
+      "kind": "private-ui",
+      "bytes": 13648,
+      "sha256": "c61d9f34f32e100f5e956ae6d97d3613cc6910a3ae84c72c43a596a25ab5bf58",
+      "access": "NATIVE_LEGAL_ROUTE",
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "manifest-sha256",
+      "source": "sealed-host-export:host/host-sources.json:private/web-files/pages/legal-local/reviews-complaints.html"
+    },
+    {
+      "path": "private/board-messages/BoardAgreements.php",
+      "kind": "private-php",
+      "bytes": 15732,
+      "sha256": "1b3f1357180c1ee30d4f90e69cf3bf40e7754af138dd5276daf8d6b2c7eb3985",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/board-messages/BoardAgreements.php"
+    },
+    {
+      "path": "private/board-messages/OfflineChatText.php",
+      "kind": "private-php",
+      "bytes": 2244,
+      "sha256": "208d90eab31f81babfbc107b5f2a93788fbb5f7fc74c4b70d32f2ea791556ba3",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/board-messages/OfflineChatText.php"
+    },
+    {
+      "path": "private/board-reviews/BoardReviews.php",
+      "kind": "private-php",
+      "bytes": 13734,
+      "sha256": "fa1854741b76569e2a1d13d9cdace2727d3238889724a010049c6a3946cba14e",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/board-reviews/BoardReviews.php"
+    },
+    {
+      "path": "private/board-reviews/ReviewWriteRuntime.php",
+      "kind": "private-php",
+      "bytes": 2499,
+      "sha256": "a9361025da3d94876399e38675a881562ef408a29adc7e88a588bd124ef8230a",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/board-reviews/ReviewWriteRuntime.php"
+    },
+    {
+      "path": "private/board-reviews/ReviewWrites.php",
+      "kind": "private-php",
+      "bytes": 9840,
+      "sha256": "62aa9cc0a02b3021bc00707476d27631698c15cee24938f94b8deda31c8049f6",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/board-reviews/ReviewWrites.php"
+    },
+    {
+      "path": "private/core-identity/CoreIdentityResolver.php",
+      "kind": "private-php",
+      "bytes": 2572,
+      "sha256": "83a40995653b47d3ad7a491d4da5c392471cb3c6529251d61fda48db2920ce57",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/core-identity/CoreIdentityResolver.php"
+    },
+    {
+      "path": "private/core-identity/ShopCustomerSsoIssuer.php",
+      "kind": "private-php",
+      "bytes": 2419,
+      "sha256": "15df2e7bb7198cd2fa09cd6bc6556e0c1fd727f94713da52056869b3fa9397b7",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/core-identity/ShopCustomerSsoIssuer.php"
+    },
+    {
+      "path": "private/customer-security/ClientSecurityHistory.php",
+      "kind": "private-php",
+      "bytes": 6335,
+      "sha256": "54141c51797cb4ba9742e979f193654c2c1ab65b1553cf663203ffc69a25019c",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/customer-security/ClientSecurityHistory.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/base/DraftRevision.php",
+      "kind": "private-php",
+      "bytes": 1781,
+      "sha256": "5ee0a66dd14478268c105656c912cf3961f5b9e8edcada1c95f56e1e6ea3f7f0",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/draft-snapshot-v3/base/DraftRevision.php"
+    },
+    {
+      "path": "private/draft-snapshot-v3/loader.php",
+      "kind": "private-php",
+      "bytes": 889,
+      "sha256": "63194930ef1aaafe0f240f7cf99ca2deac9b994ca8aa24ce14a0db5875d94f66",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/draft-snapshot-v3/loader.php"
+    },
+    {
+      "path": "private/favorites/Favorites.php",
+      "kind": "private-php",
+      "bytes": 19917,
+      "sha256": "79c6c1d54d0eafc90e741e9c43404685b04ed2118c2ee6b941076c32126fec63",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/favorites/Favorites.php"
+    },
+    {
+      "path": "private/favorites/ViewedListings.php",
+      "kind": "private-php",
+      "bytes": 4543,
+      "sha256": "41ce1993b5e41def27bf144069a4c602c3683750bc584e0c42749c2545288d5d",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/favorites/ViewedListings.php"
+    },
+    {
+      "path": "private/local-adapter.php",
+      "kind": "private-php",
+      "bytes": 399,
+      "sha256": "cc9a2fecbabcfc8c60cdc8a5352cd76f969c90020612a55b40cc6a9a33df06c2",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/local-adapter.php"
+    },
+    {
+      "path": "private/owner-ad-correction/OwnerAdCorrectionRuntime.php",
+      "kind": "private-php",
+      "bytes": 1123,
+      "sha256": "d4f473e467c2802d83103f1ec79a71dcc1e75b41374829c8fbc9a8ce3e672afc",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/owner-ad-correction/OwnerAdCorrectionRuntime.php"
+    },
+    {
+      "path": "private/owner-ad-withdrawal/OwnerAdReactivationRuntime.php",
+      "kind": "private-php",
+      "bytes": 530,
+      "sha256": "dd6b4e39915a8c24ee7dc6610e87bde069560cc539e1db57fedf8b0d4a9e4150",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/owner-ad-withdrawal/OwnerAdReactivationRuntime.php"
+    },
+    {
+      "path": "private/owner-ad-withdrawal/OwnerAdWithdrawalRuntime.php",
+      "kind": "private-php",
+      "bytes": 522,
+      "sha256": "7fd3c1da4abd52ff98f871e9e091dd848c0267d6e17542e014ea3878ed4c92e7",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/owner-ad-withdrawal/OwnerAdWithdrawalRuntime.php"
+    },
+    {
+      "path": "private/owner-ad-withdrawal/handler.php",
+      "kind": "private-php",
+      "bytes": 5656,
+      "sha256": "c3ae948fc507fe5f06db6a8de2cbebb71acad79135b633c82735f9445b0682c5",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/owner-ad-withdrawal/handler.php"
+    },
+    {
+      "path": "private/pending-test-v1/LocalBoardTestSubmission.php",
+      "kind": "private-php",
+      "bytes": 13808,
+      "sha256": "7f22a2e9ab2939f73dfb95b312ba728960deaf791456a1e553202c12536b0d5d",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/pending-test-v1/LocalBoardTestSubmission.php"
+    },
+    {
+      "path": "private/photo-http-v1/PhotoHttpRequest.php",
+      "kind": "private-php",
+      "bytes": 4566,
+      "sha256": "3be2f77c88f70d206054c04d567645ae47a5ea1bbadc792c6a0fa6e443a99cfa",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/photo-http-v1/PhotoHttpRequest.php"
+    },
+    {
+      "path": "private/photo-http-v1/loader.php",
+      "kind": "private-php",
+      "bytes": 348,
+      "sha256": "f923ecd9b07ad6b384c0fca4c9182eac06c199416c970d1b3fb1796bd9bd50a7",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/photo-http-v1/loader.php"
+    },
+    {
+      "path": "private/photo-ui-v1/loader.php",
+      "kind": "private-php",
+      "bytes": 252,
+      "sha256": "f26cf5aef1cecd35220108fe2ad3ca81cd2241142f5b234f52d3c1759e59f0c5",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/photo-ui-v1/loader.php"
+    },
+    {
+      "path": "private/settlement-identity/SettlementSuggestions.php",
+      "kind": "private-php",
+      "bytes": 2717,
+      "sha256": "95a24167fe06be1fcac929295627f438afecfb39ccec5199176d291b7dfbcebe",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/settlement-identity/SettlementSuggestions.php"
+    },
+    {
+      "path": "private/shop-sso/ShopSsoIssuer.php",
+      "kind": "private-php",
+      "bytes": 2673,
+      "sha256": "f1d3301b89cb1fc6089f5764abc157831564bac7019f783af1d1fcb40b897b6e",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/shop-sso/ShopSsoIssuer.php"
+    },
+    {
+      "path": "private/shop-strip/BoardShopStrip.php",
+      "kind": "private-php",
+      "bytes": 4872,
+      "sha256": "27aae0b43b8f3a967d1d7017651b6e72c8c09437ad315cea38e9b8e1bb63d601",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/shop-strip/BoardShopStrip.php"
+    },
+    {
+      "path": "private/staff-categories-v1/loader.php",
+      "kind": "private-php",
+      "bytes": 3146,
+      "sha256": "7aa51fc895c586b2c8e4faed4a4a968fc1ce97685e038652cbe8d8b50176ae0c",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/staff-categories-v1/loader.php"
+    },
+    {
+      "path": "private/staff-fields-v1/loader.php",
+      "kind": "private-php",
+      "bytes": 4290,
+      "sha256": "d85ede1ea0dcd26dff5057731aead797e131ca1bdf7f90783fbff7b6b9f194c7",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/staff-fields-v1/loader.php"
+    },
+    {
+      "path": "private/staff-pending-v1/loader.php",
+      "kind": "private-php",
+      "bytes": 5166,
+      "sha256": "2e7d80c9b3dc2242ed8cf7d069e1a427ffb8a64b368cdf43d7b34f48715fe37b",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/staff-pending-v1/loader.php"
+    },
+    {
+      "path": "private/travel/BoardTravelHome.php",
+      "kind": "private-php",
+      "bytes": 1202,
+      "sha256": "7c016c12148ebd2b99d5078bd21eca7cbba5a6f4431c694b192454a7d0e60687",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/travel/BoardTravelHome.php"
+    },
+    {
+      "path": "private/travel/TravelPublicEnvironment.php",
+      "kind": "private-php",
+      "bytes": 1669,
+      "sha256": "2265c98220a3d31a94252472e49758c5d5f24d7b58bbbb7f6603b6b10de151d0",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/travel/TravelPublicEnvironment.php"
+    },
+    {
+      "path": "private/travel/native/travel_api.php",
+      "kind": "private-php",
+      "bytes": 6870,
+      "sha256": "a647809805ec99fb79b7b65c37d96149f5d23ba1d8271acc347d473950515913",
+      "access": null,
+      "export_input": "host/host-sources.json",
+      "export_sha256": "b12c27a13da5c41c6f7adc2844a7654f7e2c8adcf9d4c1e0159655fc53ef7d7e",
+      "claimed_source": "timeweb-fixed-allowlist",
+      "pin_kind": "historical-size-current-source",
+      "source": "sealed-host-export:host/host-sources.json:private/travel/native/travel_api.php"
+    }
+  ],
+  "ui_sources": 104,
+  "php_sources": 117,
+  "initial_php_sources": 30,
+  "phase3_php_sources": 87,
+  "phase3_allowlist_sha256": "2dd3ab4f77a855c16a713d150eca081cca3bad13c29d5c51113471a101c9da9e",
+  "phase4_runtime_sources": 8,
+  "phase4_allowlist_sha256": "40beec581ce66ff2ddc8c4f59d060a3dcfbd80324cf42a850af48f512e72c4ca",
+  "phase5_ui_sources": 7,
+  "phase5_policy_sha256": "ed78633b01c28a3118f27dd2b0a73fd2551acd55375fbe53b0df2882b379fc48",
+  "phase5_allowlist_sha256": "13054ad9de84d41f776be7c64b178a3be04d0da18c4e5762862a6ca8c8933646",
+  "excluded_runtime_capture_sources": [
+    {
+      "path": "private/pending-test-v1/GEO_RECEIPT.json",
+      "sha256": "d66ea2932817604db5f84c9f9903b3ba33ec5329e90e018306fa491258250171",
+      "classification": "LOCAL_FIXTURE_INPUT_NOT_HOSTED_RUNTIME_REQUIREMENT",
+      "read_or_package_in_phase4": false,
+      "reason": "The test loader checks these six files, but its factory/submission flow is cli-server and loopback-bound. Hosted staff dispatcher rejects local-test-pending. Staff loader verifies the test loader as a source pin but does not execute it.",
+      "references": [
+        {
+          "source": "private/pending-test-v1/loader.php",
+          "lines": [
+            35,
+            42
+          ],
+          "sha256": "8c4a1dfbe430f4d3d9f52abc987ba60786f4bd5839668adfc842ca080f5070fd"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            26,
+            50
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            63,
+            75
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            100,
+            117
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/LocalBoardTestSubmission.php",
+          "lines": [
+            33,
+            41
+          ],
+          "sha256": "7f22a2e9ab2939f73dfb95b312ba728960deaf791456a1e553202c12536b0d5d"
+        },
+        {
+          "source": "private/staff-pending-v1/loader.php",
+          "lines": [
+            27,
+            44
+          ],
+          "sha256": "2e7d80c9b3dc2242ed8cf7d069e1a427ffb8a64b368cdf43d7b34f48715fe37b"
+        },
+        {
+          "source": "public_html/staff-dispatch.php",
+          "lines": [
+            21,
+            22
+          ],
+          "sha256": "97a3729dce76b39e260661c2d5e901d0e4a0702ed36d32bf35a9c85b92b1212d"
+        }
+      ],
+      "independent_source_review": "/root/qa65_p55_build; PHP source only, no JSON contents read"
+    },
+    {
+      "path": "private/pending-test-v1/RESOURCE_METADATA.json",
+      "sha256": "8e1ab5f8facba537af0795d27f34c8557092c9806b552a5f9dbf1688ea6db8d7",
+      "classification": "LOCAL_FIXTURE_INPUT_NOT_HOSTED_RUNTIME_REQUIREMENT",
+      "read_or_package_in_phase4": false,
+      "reason": "The test loader checks these six files, but its factory/submission flow is cli-server and loopback-bound. Hosted staff dispatcher rejects local-test-pending. Staff loader verifies the test loader as a source pin but does not execute it.",
+      "references": [
+        {
+          "source": "private/pending-test-v1/loader.php",
+          "lines": [
+            35,
+            42
+          ],
+          "sha256": "8c4a1dfbe430f4d3d9f52abc987ba60786f4bd5839668adfc842ca080f5070fd"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            26,
+            50
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            63,
+            75
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            100,
+            117
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/LocalBoardTestSubmission.php",
+          "lines": [
+            33,
+            41
+          ],
+          "sha256": "7f22a2e9ab2939f73dfb95b312ba728960deaf791456a1e553202c12536b0d5d"
+        },
+        {
+          "source": "private/staff-pending-v1/loader.php",
+          "lines": [
+            27,
+            44
+          ],
+          "sha256": "2e7d80c9b3dc2242ed8cf7d069e1a427ffb8a64b368cdf43d7b34f48715fe37b"
+        },
+        {
+          "source": "public_html/staff-dispatch.php",
+          "lines": [
+            21,
+            22
+          ],
+          "sha256": "97a3729dce76b39e260661c2d5e901d0e4a0702ed36d32bf35a9c85b92b1212d"
+        }
+      ],
+      "independent_source_review": "/root/qa65_p55_build; PHP source only, no JSON contents read"
+    },
+    {
+      "path": "private/pending-test-v1/RESOURCE_PLAN.json",
+      "sha256": "adfde7b13a1cd81f0b767fd1df214a00919620a1c74f620b30c73462bfae6ebf",
+      "classification": "LOCAL_FIXTURE_INPUT_NOT_HOSTED_RUNTIME_REQUIREMENT",
+      "read_or_package_in_phase4": false,
+      "reason": "The test loader checks these six files, but its factory/submission flow is cli-server and loopback-bound. Hosted staff dispatcher rejects local-test-pending. Staff loader verifies the test loader as a source pin but does not execute it.",
+      "references": [
+        {
+          "source": "private/pending-test-v1/loader.php",
+          "lines": [
+            35,
+            42
+          ],
+          "sha256": "8c4a1dfbe430f4d3d9f52abc987ba60786f4bd5839668adfc842ca080f5070fd"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            26,
+            50
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            63,
+            75
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            100,
+            117
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/LocalBoardTestSubmission.php",
+          "lines": [
+            33,
+            41
+          ],
+          "sha256": "7f22a2e9ab2939f73dfb95b312ba728960deaf791456a1e553202c12536b0d5d"
+        },
+        {
+          "source": "private/staff-pending-v1/loader.php",
+          "lines": [
+            27,
+            44
+          ],
+          "sha256": "2e7d80c9b3dc2242ed8cf7d069e1a427ffb8a64b368cdf43d7b34f48715fe37b"
+        },
+        {
+          "source": "public_html/staff-dispatch.php",
+          "lines": [
+            21,
+            22
+          ],
+          "sha256": "97a3729dce76b39e260661c2d5e901d0e4a0702ed36d32bf35a9c85b92b1212d"
+        }
+      ],
+      "independent_source_review": "/root/qa65_p55_build; PHP source only, no JSON contents read"
+    },
+    {
+      "path": "private/pending-test-v1/RESOURCE_RECEIPT.json",
+      "sha256": "4a9b23b9beb62c2c718f6d37cdf1cdb4e603b90b1573f10ef7e8d0037a098e92",
+      "classification": "LOCAL_FIXTURE_INPUT_NOT_HOSTED_RUNTIME_REQUIREMENT",
+      "read_or_package_in_phase4": false,
+      "reason": "The test loader checks these six files, but its factory/submission flow is cli-server and loopback-bound. Hosted staff dispatcher rejects local-test-pending. Staff loader verifies the test loader as a source pin but does not execute it.",
+      "references": [
+        {
+          "source": "private/pending-test-v1/loader.php",
+          "lines": [
+            35,
+            42
+          ],
+          "sha256": "8c4a1dfbe430f4d3d9f52abc987ba60786f4bd5839668adfc842ca080f5070fd"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            26,
+            50
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            63,
+            75
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            100,
+            117
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/LocalBoardTestSubmission.php",
+          "lines": [
+            33,
+            41
+          ],
+          "sha256": "7f22a2e9ab2939f73dfb95b312ba728960deaf791456a1e553202c12536b0d5d"
+        },
+        {
+          "source": "private/staff-pending-v1/loader.php",
+          "lines": [
+            27,
+            44
+          ],
+          "sha256": "2e7d80c9b3dc2242ed8cf7d069e1a427ffb8a64b368cdf43d7b34f48715fe37b"
+        },
+        {
+          "source": "public_html/staff-dispatch.php",
+          "lines": [
+            21,
+            22
+          ],
+          "sha256": "97a3729dce76b39e260661c2d5e901d0e4a0702ed36d32bf35a9c85b92b1212d"
+        }
+      ],
+      "independent_source_review": "/root/qa65_p55_build; PHP source only, no JSON contents read"
+    },
+    {
+      "path": "private/pending-test-v1/TEST_EDITION.json",
+      "sha256": "9c3de25a3e26a84b13406329b3f55c572f2d0c62850f9cf1fb4235d0b025083e",
+      "classification": "LOCAL_FIXTURE_INPUT_NOT_HOSTED_RUNTIME_REQUIREMENT",
+      "read_or_package_in_phase4": false,
+      "reason": "The test loader checks these six files, but its factory/submission flow is cli-server and loopback-bound. Hosted staff dispatcher rejects local-test-pending. Staff loader verifies the test loader as a source pin but does not execute it.",
+      "references": [
+        {
+          "source": "private/pending-test-v1/loader.php",
+          "lines": [
+            35,
+            42
+          ],
+          "sha256": "8c4a1dfbe430f4d3d9f52abc987ba60786f4bd5839668adfc842ca080f5070fd"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            26,
+            50
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            63,
+            75
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            100,
+            117
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/LocalBoardTestSubmission.php",
+          "lines": [
+            33,
+            41
+          ],
+          "sha256": "7f22a2e9ab2939f73dfb95b312ba728960deaf791456a1e553202c12536b0d5d"
+        },
+        {
+          "source": "private/staff-pending-v1/loader.php",
+          "lines": [
+            27,
+            44
+          ],
+          "sha256": "2e7d80c9b3dc2242ed8cf7d069e1a427ffb8a64b368cdf43d7b34f48715fe37b"
+        },
+        {
+          "source": "public_html/staff-dispatch.php",
+          "lines": [
+            21,
+            22
+          ],
+          "sha256": "97a3729dce76b39e260661c2d5e901d0e4a0702ed36d32bf35a9c85b92b1212d"
+        }
+      ],
+      "independent_source_review": "/root/qa65_p55_build; PHP source only, no JSON contents read"
+    },
+    {
+      "path": "private/pending-test-v1/goods_schema.json",
+      "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914",
+      "classification": "LOCAL_FIXTURE_INPUT_NOT_HOSTED_RUNTIME_REQUIREMENT",
+      "read_or_package_in_phase4": false,
+      "reason": "The test loader checks these six files, but its factory/submission flow is cli-server and loopback-bound. Hosted staff dispatcher rejects local-test-pending. Staff loader verifies the test loader as a source pin but does not execute it.",
+      "references": [
+        {
+          "source": "private/pending-test-v1/loader.php",
+          "lines": [
+            35,
+            42
+          ],
+          "sha256": "8c4a1dfbe430f4d3d9f52abc987ba60786f4bd5839668adfc842ca080f5070fd"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            26,
+            50
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            63,
+            75
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/PendingTestFactory.php",
+          "lines": [
+            100,
+            117
+          ],
+          "sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+        },
+        {
+          "source": "private/pending-test-v1/LocalBoardTestSubmission.php",
+          "lines": [
+            33,
+            41
+          ],
+          "sha256": "7f22a2e9ab2939f73dfb95b312ba728960deaf791456a1e553202c12536b0d5d"
+        },
+        {
+          "source": "private/staff-pending-v1/loader.php",
+          "lines": [
+            27,
+            44
+          ],
+          "sha256": "2e7d80c9b3dc2242ed8cf7d069e1a427ffb8a64b368cdf43d7b34f48715fe37b"
+        },
+        {
+          "source": "public_html/staff-dispatch.php",
+          "lines": [
+            21,
+            22
+          ],
+          "sha256": "97a3729dce76b39e260661c2d5e901d0e4a0702ed36d32bf35a9c85b92b1212d"
+        }
+      ],
+      "independent_source_review": "/root/qa65_p55_build; PHP source only, no JSON contents read"
+    },
+    {
+      "path": "private/shop-strip/README.md",
+      "sha256": "3b98983044c2385cac1d2c035cc05bf9cbe8bbaa1b79c75f008e1a1f42d20d22",
+      "classification": "DOCUMENTATION_NOT_RUNTIME_INPUT",
+      "read_or_package_in_phase4": false,
+      "reason": "No require/read path for this file was found in the complete captured private PHP set and pinned public PHP references. Documentation remains distinct from runtime source requirements."
+    },
+    {
+      "path": "private/travel/data/travel_places.json",
+      "sha256": "156b7520398f4f383029bfd359705eeb90c417bb833281936eeff095fd1bfbb8",
+      "classification": "POSSIBLE_IMPORT_SEED_NOT_ESTABLISHED_RUNTIME_FILE",
+      "read_or_package_in_phase4": false,
+      "reason": "No literal binding to this file was found. vstrPlacesImport accepts a caller-supplied file and writes database tables; normal place dictionary/suggest functions read the database. No import or source-data transfer is authorized by this source-only phase.",
+      "references": [
+        {
+          "source": "private/travel/native/VsTravelSuggest.php",
+          "lines": [
+            14,
+            35
+          ],
+          "sha256": "8fd96d0d26219691b42d2653aba897d67d093accb46e90ebab50755732531b8c"
+        },
+        {
+          "source": "private/travel/native/VsTravelSuggest.php",
+          "lines": [
+            38,
+            67
+          ],
+          "sha256": "8fd96d0d26219691b42d2653aba897d67d093accb46e90ebab50755732531b8c"
+        }
+      ]
+    }
+  ],
+  "private_php_scope": "Only initial30 exact historical-size paths and explicitly approved phase3 87 exact full-manifest-pinned paths; any other PHP is excluded.",
+  "duplicate_export_paths": 0,
+  "host_contacted_by_builder": false,
+  "receipt_scope": "Read-only host observations are preserved from sealed inputs; this runner checks their structural flags/totals and source bytes, without re-performing host reads."
+}

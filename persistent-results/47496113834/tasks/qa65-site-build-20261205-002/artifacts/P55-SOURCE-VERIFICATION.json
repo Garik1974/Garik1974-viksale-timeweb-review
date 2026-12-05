@@ -1,0 +1,44 @@
+{
+  "schema": "viksale.qa65.p55-clean-cloud-verification.v1",
+  "status": "PASS_SOURCE_BYTES",
+  "files": 136,
+  "zip_bytes": 1294689,
+  "zip_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+  "inventory_sha256": "c056a3515ce179e35fe14aa8b9563625ad740d9a8eab40809db6f3b7502821f8",
+  "tree_sha256": "7c285937ae8fd6640d8493780bd21f31dc1fadd28680d1d09f1e053cc0fae2f0",
+  "declared_assembly_route": "QA65_NATIVE_TARGET_PINS_V1",
+  "component_target": "components/p55-p59/source/",
+  "active_webroot_overlay": false,
+  "verification_scope": "Sealed clean source ZIP, exact inventory, all136 target bytes and tree hash.",
+  "original_input_archives_replayed_in_cloud": false,
+  "stock_optional_archive_guard_replayed_in_cloud": false,
+  "local_provenance": {
+    "verification_context": "LOCAL_ONLY; raw archives are not part of this source-only package",
+    "archives": {
+      "QA33": {
+        "bytes": 1455184,
+        "sha256": "d50084e1d29b1a1a85c1edb7f58bd418b5ac111801e25f0375470a23fdada221",
+        "entries": 156
+      },
+      "QA58": {
+        "bytes": 139493,
+        "sha256": "485ff80c5f38f3be37cc902fd23bd1ed1997e3ac4be2a6b9dc0abb3e7e242277",
+        "entries": 60
+      },
+      "QA55_reviewed": {
+        "bytes": 1590927,
+        "sha256": "339618dda564358c48d849219e30813d6e03b4bfbf176a0c44ef2cf49ff69725",
+        "entries": 32
+      }
+    },
+    "stock_qa58_assembler_sha256": "38cbdf31a2d9cd0e876f5954cef202333fdded7c9f5ed1685720a0880446b6a0",
+    "stock_qa58_original_optional_archive_sha256": "358ac7dc1e9aab6c421115bab668465b097b8be31b241c99b39c5d451d7051e2",
+    "stock_qa58_optional_mode_invoked": false,
+    "stock_qa58_original_optional_archive_identity_satisfied": false,
+    "stock_qa58_assembler_and_guard_modified": false,
+    "composer_sha256": "9e3fd7db65ac07fef27e79bec1e39f9426c0d5f369b1d303f55126b1bd83f0dc",
+    "all_final_bytes_match_declared_QA58_target_sources": true
+  },
+  "application_or_sql_or_http_executed": false,
+  "live_acceptance": "NOT_RUN"
+}

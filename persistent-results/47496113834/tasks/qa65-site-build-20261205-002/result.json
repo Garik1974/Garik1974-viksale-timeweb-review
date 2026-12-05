@@ -1,0 +1,43 @@
+{
+  "id": "qa65-site-build-20261205-002",
+  "name": "Verify recovered source bytes, assemble candidate and preserve exact two-file rollback",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 600,
+  "duration_seconds": 3.751,
+  "started_at_utc": "2026-12-05T07:51:32.892510+00:00",
+  "finished_at_utc": "2026-12-05T07:51:36.645142+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa65-site-build-20261205-002\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/qa65-site-build-20261205-002/workspace",
+  "stdout": "tasks/qa65-site-build-20261205-002/stdout.log",
+  "stderr": "tasks/qa65-site-build-20261205-002/stderr.log",
+  "artifacts": [
+    "tasks/qa65-site-build-20261205-002/artifacts/BASELINE-SOURCES.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/BUILD-FILES-MANIFEST.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/BUILD-RESULT.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/DEPENDENCY-SCOPE-REVIEW.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/FULL-SOURCE-PIN-COMPARISON-ORIGINAL.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/FULL-SOURCE-PIN-COMPARISON.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/HANDOFF.md",
+    "tasks/qa65-site-build-20261205-002/artifacts/HOST-READONLY-RECEIPTS.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/HOST-SOURCE-PROVENANCE.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/MERGE-DUPLICATES.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/ORIGINAL-SOURCE-PINS.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/P55-SOURCE-VERIFICATION.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/PACKAGE-RECEIPT.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/PRIVATE-DEPENDENCIES-MISSING.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/PRIVATE-DEPENDENCIES-RECOVERED.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/PRIVATE-WEB-MISSING.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/PRIVATE-WEB-RECOVERED.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/qa65-inputs.zip",
+    "tasks/qa65-site-build-20261205-002/artifacts/SOURCE-PIN-RECONCILIATION.json",
+    "tasks/qa65-site-build-20261205-002/artifacts/VikSale-QA65-Site-candidate-v2.zip"
+  ],
+  "error": null
+}

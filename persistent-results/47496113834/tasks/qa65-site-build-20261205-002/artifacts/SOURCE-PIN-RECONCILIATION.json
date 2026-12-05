@@ -1,0 +1,60 @@
+{
+  "schema": "viksale.qa65.explicit-source-pin-reconciliation.v1",
+  "status": "TWO_APPROVED_VALUES_RECONSTRUCTED",
+  "scope": "Isolated candidate only; root explicitly authorized these two source-pin corrections.",
+  "original_manifest_bytes": 73843,
+  "original_manifest_sha256": "b1339787ad55e90cc9c8d6e4a5646a79ede7bcdcb42fb7c94273f76230857797",
+  "candidate_manifest_bytes": 73843,
+  "candidate_manifest_sha256": "469d80a23dd79fa701c5ae624466b059bfb633e59ca6c3a15a8b20a11ed25193",
+  "independent_expected_candidate_sha256": "469d80a23dd79fa701c5ae624466b059bfb633e59ca6c3a15a8b20a11ed25193",
+  "semantic_changed_keys": [
+    "www/.htaccess",
+    "www/__viksale_dispatch.php"
+  ],
+  "semantic_changed_key_count": 2,
+  "unchanged_pin_count": 615,
+  "raw_sha_value_spans": 2,
+  "bytes_per_sha_span": 64,
+  "bytes_outside_two_sha_values_identical": true,
+  "json_reserialized": false,
+  "pins_regenerated": false,
+  "public_htaccess_bytes_changed": false,
+  "changes": [
+    {
+      "source_name": "www/.htaccess",
+      "before_sha256": "d726490c289a2f5af91e146f4731faf2abb32bd4e1174eb4cef399d288b8be82",
+      "after_sha256": "152b0b813a2442fdc7b397e9e9c02c17b3db62b60946daa9c24e0ed4e3751a57"
+    },
+    {
+      "source_name": "www/__viksale_dispatch.php",
+      "before_sha256": "da4602f886bd42fc253a271404bc99cac7aae5f6b7b12cecc1a283160b7d53bf",
+      "after_sha256": "83c8ae624d50a6984b5b726b22808cab8d29e0cfad1809855c1dfa156781ee31"
+    }
+  ],
+  "prerequisites": {
+    "wrapper_live_before": {
+      "path": "public_html/__viksale_dispatch.php",
+      "bytes": 1378,
+      "sha256": "a65145b48bd1a88c3492a0c91678fd8dd0881d82e442edd6d04fbb854f0cf826",
+      "qa63_before_matches": true,
+      "stable": true,
+      "read_only": true,
+      "php_sql_http_executed": false,
+      "protected_config_db_accessed": false
+    },
+    "wrapper_proof_sha256": "9e222d82b2ec5068ee5b7132208b7b5dcea00254be110772ad85ce33495e9772",
+    "htaccess_phase4_receipt_sha256": "06009c27d4770d94ad865f2b17b2eca9c7a38a4ec090038ed659f03c0f1156fb",
+    "htaccess_live_and_snapshot_sha256": "152b0b813a2442fdc7b397e9e9c02c17b3db62b60946daa9c24e0ed4e3751a57",
+    "candidate_wrapper_reviewed_after_sha256": "83c8ae624d50a6984b5b726b22808cab8d29e0cfad1809855c1dfa156781ee31",
+    "source_bytes_asserted_before_reconciliation": true
+  },
+  "rollback": {
+    "path": "rollback/config/source-pins.json",
+    "bytes": 73843,
+    "sha256": "b1339787ad55e90cc9c8d6e4a5646a79ede7bcdcb42fb7c94273f76230857797"
+  },
+  "original_evidence": "evidence/ORIGINAL-SOURCE-PINS.json",
+  "host_written": false,
+  "application_sql_or_http_executed": false,
+  "runtime_acceptance": "NOT_RUN"
+}

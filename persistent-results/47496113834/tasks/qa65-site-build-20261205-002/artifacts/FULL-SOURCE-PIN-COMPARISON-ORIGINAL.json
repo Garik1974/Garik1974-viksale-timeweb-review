@@ -1,0 +1,3151 @@
+{
+  "schema": "viksale.qa65.full-source-pin-comparison.v1",
+  "status": "OPEN_MISSING_OR_MISMATCHED",
+  "manifest_bytes": 73843,
+  "manifest_sha256": "b1339787ad55e90cc9c8d6e4a5646a79ede7bcdcb42fb7c94273f76230857797",
+  "entries": 617,
+  "original_manifest_sha256": "b1339787ad55e90cc9c8d6e4a5646a79ede7bcdcb42fb7c94273f76230857797",
+  "manifest_preserved_exactly": true,
+  "pins_regenerated": false,
+  "explicitly_reconciled_pin_count": 0,
+  "resolution_basis": "Reviewed native vsFullBoardSourcePath: www entries known to private-web manifest resolve to private/web-files, remaining www to public_html, private unchanged.",
+  "matched_count": 605,
+  "missing_count": 0,
+  "mismatch_count": 2,
+  "host_only_count": 2,
+  "intentionally_omitted_count": 8,
+  "private_php_expected": 136,
+  "private_php_matched": 136,
+  "matched": [
+    {
+      "source_name": "private/.htaccess",
+      "resolved_target": "private/.htaccess",
+      "manifest_sha256": "dbdf47f62a27badc00789cd9369768de4d210117e6b04d534677154701c19435"
+    },
+    {
+      "source_name": "private/AdModeration.php",
+      "resolved_target": "private/AdModeration.php",
+      "manifest_sha256": "1a70dcaea011873ef7224a084a4a701fb85d8a75f579490351e7273944bb9851"
+    },
+    {
+      "source_name": "private/board-database.php",
+      "resolved_target": "private/board-database.php",
+      "manifest_sha256": "0f37d0c26d8eb747951f82bf3bbceb0166a0914c651b14ad8d3a11a108b008fc"
+    },
+    {
+      "source_name": "private/board-messages/BoardAgreements.php",
+      "resolved_target": "private/board-messages/BoardAgreements.php",
+      "manifest_sha256": "1b3f1357180c1ee30d4f90e69cf3bf40e7754af138dd5276daf8d6b2c7eb3985"
+    },
+    {
+      "source_name": "private/board-messages/BoardMessages.php",
+      "resolved_target": "private/board-messages/BoardMessages.php",
+      "manifest_sha256": "20edfd6bc70015eb4b14c2b6baf44206662f0cda2183f0364de2fcaec997df9e"
+    },
+    {
+      "source_name": "private/board-messages/OfflineChatText.php",
+      "resolved_target": "private/board-messages/OfflineChatText.php",
+      "manifest_sha256": "208d90eab31f81babfbc107b5f2a93788fbb5f7fc74c4b70d32f2ea791556ba3"
+    },
+    {
+      "source_name": "private/board-messages/VsTextGuard.php",
+      "resolved_target": "private/board-messages/VsTextGuard.php",
+      "manifest_sha256": "46142335d3d37040d010aabd09ae357da325bdfd43ea0ee0a745f7093cb7b96e"
+    },
+    {
+      "source_name": "private/board-messages/automod_dict_archive_v1.json",
+      "resolved_target": "private/board-messages/automod_dict_archive_v1.json",
+      "manifest_sha256": "97c815250031feaf7c94588d1090d1494cbb48b0c7d3bf062c22aa7acaa5a1be"
+    },
+    {
+      "source_name": "private/board-reviews/BoardReviews.php",
+      "resolved_target": "private/board-reviews/BoardReviews.php",
+      "manifest_sha256": "fa1854741b76569e2a1d13d9cdace2727d3238889724a010049c6a3946cba14e"
+    },
+    {
+      "source_name": "private/board-reviews/OfflineReviewModeration.php",
+      "resolved_target": "private/board-reviews/OfflineReviewModeration.php",
+      "manifest_sha256": "10954338f62613d7bf36ae6680ed2be9f1d33640e5b81f586949d511cd3aacb5"
+    },
+    {
+      "source_name": "private/board-reviews/ReviewCorrection.php",
+      "resolved_target": "private/board-reviews/ReviewCorrection.php",
+      "manifest_sha256": "7563d991df635ab9e77a277303dc91e17dc83bb135e359b76779c904b5728219"
+    },
+    {
+      "source_name": "private/board-reviews/ReviewWriteRuntime.php",
+      "resolved_target": "private/board-reviews/ReviewWriteRuntime.php",
+      "manifest_sha256": "a9361025da3d94876399e38675a881562ef408a29adc7e88a588bd124ef8230a"
+    },
+    {
+      "source_name": "private/board-reviews/ReviewWrites.php",
+      "resolved_target": "private/board-reviews/ReviewWrites.php",
+      "manifest_sha256": "62aa9cc0a02b3021bc00707476d27631698c15cee24938f94b8deda31c8049f6"
+    },
+    {
+      "source_name": "private/board-reviews/StaffReviewModeration.php",
+      "resolved_target": "private/board-reviews/StaffReviewModeration.php",
+      "manifest_sha256": "08aec19f43f36184b49ec7fec3a50e31ebf618e0e504021f4001897d11fe6347"
+    },
+    {
+      "source_name": "private/board-reviews/lexicon66.json",
+      "resolved_target": "private/board-reviews/lexicon66.json",
+      "manifest_sha256": "1747a9d041988789d55dc5a6c970f21eaab48cd138688367df282d2f041f5b3f"
+    },
+    {
+      "source_name": "private/board-reviews/review-correction-expiry.php",
+      "resolved_target": "private/board-reviews/review-correction-expiry.php",
+      "manifest_sha256": "9fc96d7a15d9bbf7e24939f44aa80a0f7ac9e8a98f5dcffd6f5b5df4d2004004"
+    },
+    {
+      "source_name": "private/client-local-adapter.php",
+      "resolved_target": "private/client-local-adapter.php",
+      "manifest_sha256": "6e73708755d6f6b15a7e6f7ac50802367a75e2cac3812e7e48a1e7b01210e483"
+    },
+    {
+      "source_name": "private/client-registration-adapter.php",
+      "resolved_target": "private/client-registration-adapter.php",
+      "manifest_sha256": "c6560bce79d38751c6ba288f3a39f19ccde1497ca579d0c770e4e2b873250183"
+    },
+    {
+      "source_name": "private/core-identity/CoreIdentityResolver.php",
+      "resolved_target": "private/core-identity/CoreIdentityResolver.php",
+      "manifest_sha256": "83a40995653b47d3ad7a491d4da5c392471cb3c6529251d61fda48db2920ce57"
+    },
+    {
+      "source_name": "private/core-identity/ShopCustomerSsoIssuer.php",
+      "resolved_target": "private/core-identity/ShopCustomerSsoIssuer.php",
+      "manifest_sha256": "15df2e7bb7198cd2fa09cd6bc6556e0c1fd727f94713da52056869b3fa9397b7"
+    },
+    {
+      "source_name": "private/customer-security/ClientRememberTokens.php",
+      "resolved_target": "private/customer-security/ClientRememberTokens.php",
+      "manifest_sha256": "d857e6d072d123f608c291f991bdd1549d841bbe667ca7b6a475c7ac51ec9fa4"
+    },
+    {
+      "source_name": "private/customer-security/ClientRememberTransport.php",
+      "resolved_target": "private/customer-security/ClientRememberTransport.php",
+      "manifest_sha256": "55a9048abdbb60f9193bda5c5fcbe78fde6222506b50fd85fd31de4da7487af5"
+    },
+    {
+      "source_name": "private/customer-security/ClientSecurityDeviceActions.php",
+      "resolved_target": "private/customer-security/ClientSecurityDeviceActions.php",
+      "manifest_sha256": "92882752138655149bb76e0112ce4d3af09b5a7050329111ef44d5c99721b349"
+    },
+    {
+      "source_name": "private/customer-security/ClientSecurityHistory.php",
+      "resolved_target": "private/customer-security/ClientSecurityHistory.php",
+      "manifest_sha256": "54141c51797cb4ba9742e979f193654c2c1ab65b1553cf663203ffc69a25019c"
+    },
+    {
+      "source_name": "private/customer-security/ClientSecurityLocal.php",
+      "resolved_target": "private/customer-security/ClientSecurityLocal.php",
+      "manifest_sha256": "fb914fff3c5e27f81aac607c59079a77d3e44f59a87246652783c7841c11f86b"
+    },
+    {
+      "source_name": "private/customer-security/ClientSecurityWriter.php",
+      "resolved_target": "private/customer-security/ClientSecurityWriter.php",
+      "manifest_sha256": "2ce8d43c52a753d7dca68b4971ed541098cef72bd6583c55d7b2395717a632e9"
+    },
+    {
+      "source_name": "private/docs69/docs69.json",
+      "resolved_target": "private/docs69/docs69.json",
+      "manifest_sha256": "e3ac72b81b040268ab78f34d0a5864b646d60577ac3fdd822c387978c2512bc5"
+    },
+    {
+      "source_name": "private/draft-dict/brands_electronics.json",
+      "resolved_target": "private/draft-dict/brands_electronics.json",
+      "manifest_sha256": "dbb0e9e50a948bf8e0c6d0f4e5f76fefaa1bf75a575d7e5120581a8cf0a2bf31"
+    },
+    {
+      "source_name": "private/draft-dict/colors.json",
+      "resolved_target": "private/draft-dict/colors.json",
+      "manifest_sha256": "b60d1f2b4470ab2334aefdda39f03db816f30150f78c3fa449f543fde3ca8e59"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/base/DraftCreationService.php",
+      "resolved_target": "private/draft-snapshot-v3/base/DraftCreationService.php",
+      "manifest_sha256": "1864cc1f8a621b9a74568ad85adf02de6ed686ab924fdf6e3af074b0b35ee80f"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/base/DraftPhotoService.php",
+      "resolved_target": "private/draft-snapshot-v3/base/DraftPhotoService.php",
+      "manifest_sha256": "73790b339889ff4363d62df27eaddf92b2561e1d1e86473fa6cae122f303c108"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/base/DraftRevision.php",
+      "resolved_target": "private/draft-snapshot-v3/base/DraftRevision.php",
+      "manifest_sha256": "5ee0a66dd14478268c105656c912cf3961f5b9e8edcada1c95f56e1e6ea3f7f0"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/base/DraftSettlement.php",
+      "resolved_target": "private/draft-snapshot-v3/base/DraftSettlement.php",
+      "manifest_sha256": "278639cc81aba82812774340f5f30d5649cbbdc06f1c200c83d596ca8a62bc08"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/base/NativeDraftCategoryGuard.php",
+      "resolved_target": "private/draft-snapshot-v3/base/NativeDraftCategoryGuard.php",
+      "manifest_sha256": "2dc0f496a2bad2d789f784f6486edcfad55f1e6a065b8f656fa6f85d5545ab72"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/base/NativeDraftNormalizer.php",
+      "resolved_target": "private/draft-snapshot-v3/base/NativeDraftNormalizer.php",
+      "manifest_sha256": "3c69ad6ff5d34c1dd3da4a2f24d0d76d6fda2841d2a0d85f62ee145dd167f4df"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/base/NativeGoodsSchema.php",
+      "resolved_target": "private/draft-snapshot-v3/base/NativeGoodsSchema.php",
+      "manifest_sha256": "347a07bf96d2c854b3359c8fe469727d95e5f7cd4c3191045052b9f5eeed8002"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/base/NativeSessionActor.php",
+      "resolved_target": "private/draft-snapshot-v3/base/NativeSessionActor.php",
+      "manifest_sha256": "27aa4990cf96e5a9c7696dea11872aa54e746d8f63788798c314fe276b098354"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/base/PhotoDecoder.php",
+      "resolved_target": "private/draft-snapshot-v3/base/PhotoDecoder.php",
+      "manifest_sha256": "b334b2bd764a46f965958774e41dab607e6b7f0203e7981a9571f0b369801ab5"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/base/PrivatePhotoStore.php",
+      "resolved_target": "private/draft-snapshot-v3/base/PrivatePhotoStore.php",
+      "manifest_sha256": "85db12097db9ba9417fdf77fb261a178db35acf13be9c87fd17cf2b2b39b5aee"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/base/SupportedDraftCategories.php",
+      "resolved_target": "private/draft-snapshot-v3/base/SupportedDraftCategories.php",
+      "manifest_sha256": "e0dad4eb3e24d45ce4c78f6ae66ae80156af403b95f24b495e032d559ad775c0"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/integrated-v2/DraftCategoryBinding.php",
+      "resolved_target": "private/draft-snapshot-v3/integrated-v2/DraftCategoryBinding.php",
+      "manifest_sha256": "479411ee36655f819abf98542b34a4b3cce34a5195af7a4678d2dddefb43d8f8"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/integrated-v2/NativeCategoryBinding.php",
+      "resolved_target": "private/draft-snapshot-v3/integrated-v2/NativeCategoryBinding.php",
+      "manifest_sha256": "4f635f2fafcefa6ca9a2ed252a01651370d1de7e8dae8caaf6d88bbf3361254a"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/integrated-v3/DraftCreationService.php",
+      "resolved_target": "private/draft-snapshot-v3/integrated-v3/DraftCreationService.php",
+      "manifest_sha256": "b9e066f3dbc3d0bd0502831ad1035a33c3f9a7fa1333c60d6837740dc05ad4d1"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/integrated-v3/DraftPhotoService.php",
+      "resolved_target": "private/draft-snapshot-v3/integrated-v3/DraftPhotoService.php",
+      "manifest_sha256": "8ef44261fcb61ea3fd56866742a650919fb3ab345ea836c56563376bc30a758c"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/integrated-v4/DraftCreationService.php",
+      "resolved_target": "private/draft-snapshot-v3/integrated-v4/DraftCreationService.php",
+      "manifest_sha256": "ec1109128db593b0367af0173aa6a7d4e99c09681beba44b3da41e7606b8a555"
+    },
+    {
+      "source_name": "private/draft-snapshot-v3/loader.php",
+      "resolved_target": "private/draft-snapshot-v3/loader.php",
+      "manifest_sha256": "63194930ef1aaafe0f240f7cf99ca2deac9b994ca8aa24ce14a0db5875d94f66"
+    },
+    {
+      "source_name": "private/favorites/FavoriteMaintenance.php",
+      "resolved_target": "private/favorites/FavoriteMaintenance.php",
+      "manifest_sha256": "d70214c81d509ade609a30d2ba94533c4d9b2cd688a1742cd2322cca4a1f3b6b"
+    },
+    {
+      "source_name": "private/favorites/FavoriteSimilar.php",
+      "resolved_target": "private/favorites/FavoriteSimilar.php",
+      "manifest_sha256": "2a795d63f454026b8eb2ff470ca8eb2d60b096c5993d54050739a1ae2856e2e3"
+    },
+    {
+      "source_name": "private/favorites/Favorites.php",
+      "resolved_target": "private/favorites/Favorites.php",
+      "manifest_sha256": "79c6c1d54d0eafc90e741e9c43404685b04ed2118c2ee6b941076c32126fec63"
+    },
+    {
+      "source_name": "private/favorites/ViewedListings.php",
+      "resolved_target": "private/favorites/ViewedListings.php",
+      "manifest_sha256": "41ce1993b5e41def27bf144069a4c602c3683750bc584e0c42749c2545288d5d"
+    },
+    {
+      "source_name": "private/favorites/favorite-maintenance.php",
+      "resolved_target": "private/favorites/favorite-maintenance.php",
+      "manifest_sha256": "85a47444e8f766805ec85be36240ad386e99cbbc91f3aa525b0efae71cf4db3d"
+    },
+    {
+      "source_name": "private/hosting/BoardHostedClientAuth.php",
+      "resolved_target": "private/hosting/BoardHostedClientAuth.php",
+      "manifest_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+    },
+    {
+      "source_name": "private/hosting/BoardHostedDrafts.php",
+      "resolved_target": "private/hosting/BoardHostedDrafts.php",
+      "manifest_sha256": "09051ad28e7ec1954527b5baf18f03a7b92f690dec1ac1b9e7b909de7e926d94"
+    },
+    {
+      "source_name": "private/hosting/BoardHostedOwnAds.php",
+      "resolved_target": "private/hosting/BoardHostedOwnAds.php",
+      "manifest_sha256": "cb07b785dc9d403e5f6f5e46d68b927358638e57ad67cc004ec2870e94d80c62"
+    },
+    {
+      "source_name": "private/hosting/BoardHostingConfig.php",
+      "resolved_target": "private/hosting/BoardHostingConfig.php",
+      "manifest_sha256": "31c5d9a80669a3b0947adc2b3fbec7255499a9a252155107f938ee1e307527aa"
+    },
+    {
+      "source_name": "private/hosting/BoardHostingDatabase.php",
+      "resolved_target": "private/hosting/BoardHostingDatabase.php",
+      "manifest_sha256": "fdffe04a608f4592f76d6d89c2eaa9feb617d373b3891b1c969ae0efc64e71aa"
+    },
+    {
+      "source_name": "private/hosting/BoardHostingPhotoStore.php",
+      "resolved_target": "private/hosting/BoardHostingPhotoStore.php",
+      "manifest_sha256": "8e5167d1ad63dd4aa00a08245760c6d8416505f062732ebd595a272b0f6c8785"
+    },
+    {
+      "source_name": "private/hosting/BoardHostingPublicRead.php",
+      "resolved_target": "private/hosting/BoardHostingPublicRead.php",
+      "manifest_sha256": "caac197d73e1c4d0fa78ce6dd4a34ec540d4688d1a15083b39c1ee5709217b73"
+    },
+    {
+      "source_name": "private/hosting/BoardHostingRoutes.php",
+      "resolved_target": "private/hosting/BoardHostingRoutes.php",
+      "manifest_sha256": "775dff4c6103dc9c27a9db5b99714028161e0ee855046204ae997b3cab9b3232"
+    },
+    {
+      "source_name": "private/hosting/FullBoardEnvironment.php",
+      "resolved_target": "private/hosting/FullBoardEnvironment.php",
+      "manifest_sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6"
+    },
+    {
+      "source_name": "private/hosting/FullBoardSso.php",
+      "resolved_target": "private/hosting/FullBoardSso.php",
+      "manifest_sha256": "a1ffb121d6918996d3fbc87646d3c50201f788b1a4a9947ab97cac37ae156e43"
+    },
+    {
+      "source_name": "private/hosting/HostedClientOtpBridge.php",
+      "resolved_target": "private/hosting/HostedClientOtpBridge.php",
+      "manifest_sha256": "d41cb11a566d2822b6dce13aa900afed1b0ab6f74d8aebfd945b5ebccc23c7b3"
+    },
+    {
+      "source_name": "private/hosting/PrivateWebFiles.php",
+      "resolved_target": "private/hosting/PrivateWebFiles.php",
+      "manifest_sha256": "13a12bad016f8096308a5f89e20eb2c12e4597885a8b09ddbd90173c47372d5b"
+    },
+    {
+      "source_name": "private/listing-expiry/ListingExpiry.php",
+      "resolved_target": "private/listing-expiry/ListingExpiry.php",
+      "manifest_sha256": "4979ed4ce3ba415488fcec94709db3d8f9ac4ec6073eafd6acdef6c80663e235"
+    },
+    {
+      "source_name": "private/listing-expiry/expire-ads.php",
+      "resolved_target": "private/listing-expiry/expire-ads.php",
+      "manifest_sha256": "94f87550294e64df583aaa004e2931aa05408ff002f78e71811359073b0936be"
+    },
+    {
+      "source_name": "private/local-adapter.php",
+      "resolved_target": "private/local-adapter.php",
+      "manifest_sha256": "cc9a2fecbabcfc8c60cdc8a5352cd76f969c90020612a55b40cc6a9a33df06c2"
+    },
+    {
+      "source_name": "private/owner-ad-correction/OwnerAdCorrection.php",
+      "resolved_target": "private/owner-ad-correction/OwnerAdCorrection.php",
+      "manifest_sha256": "7b9f1ac907995e169c7a1ffd0813319487f830679ad2501d6818716b31027240"
+    },
+    {
+      "source_name": "private/owner-ad-correction/OwnerAdCorrectionProof.php",
+      "resolved_target": "private/owner-ad-correction/OwnerAdCorrectionProof.php",
+      "manifest_sha256": "4c11b069a5dadc165f16089247fec314565eda6cb3628c6ec4b3a57d30c90a23"
+    },
+    {
+      "source_name": "private/owner-ad-correction/OwnerAdCorrectionRuntime.php",
+      "resolved_target": "private/owner-ad-correction/OwnerAdCorrectionRuntime.php",
+      "manifest_sha256": "d4f473e467c2802d83103f1ec79a71dcc1e75b41374829c8fbc9a8ce3e672afc"
+    },
+    {
+      "source_name": "private/owner-ad-withdrawal/OwnerAdReactivation.php",
+      "resolved_target": "private/owner-ad-withdrawal/OwnerAdReactivation.php",
+      "manifest_sha256": "de216cd8a1eb2fccf3847746eec0e29879cf44ee374d1ddea38494900e27b439"
+    },
+    {
+      "source_name": "private/owner-ad-withdrawal/OwnerAdReactivationRuntime.php",
+      "resolved_target": "private/owner-ad-withdrawal/OwnerAdReactivationRuntime.php",
+      "manifest_sha256": "dd6b4e39915a8c24ee7dc6610e87bde069560cc539e1db57fedf8b0d4a9e4150"
+    },
+    {
+      "source_name": "private/owner-ad-withdrawal/OwnerAdWithdrawal.php",
+      "resolved_target": "private/owner-ad-withdrawal/OwnerAdWithdrawal.php",
+      "manifest_sha256": "909ac4a34c8add48d91ffc588adeaeec24902243b42d7134ebb98bd49c5f4066"
+    },
+    {
+      "source_name": "private/owner-ad-withdrawal/OwnerAdWithdrawalRuntime.php",
+      "resolved_target": "private/owner-ad-withdrawal/OwnerAdWithdrawalRuntime.php",
+      "manifest_sha256": "7fd3c1da4abd52ff98f871e9e091dd848c0267d6e17542e014ea3878ed4c92e7"
+    },
+    {
+      "source_name": "private/owner-ad-withdrawal/handler.php",
+      "resolved_target": "private/owner-ad-withdrawal/handler.php",
+      "manifest_sha256": "c3ae948fc507fe5f06db6a8de2cbebb71acad79135b633c82735f9445b0682c5"
+    },
+    {
+      "source_name": "private/pending-test-v1/LocalBoardTestSubmission.php",
+      "resolved_target": "private/pending-test-v1/LocalBoardTestSubmission.php",
+      "manifest_sha256": "7f22a2e9ab2939f73dfb95b312ba728960deaf791456a1e553202c12536b0d5d"
+    },
+    {
+      "source_name": "private/pending-test-v1/LocalTestCapability.php",
+      "resolved_target": "private/pending-test-v1/LocalTestCapability.php",
+      "manifest_sha256": "f8c6603cb07c5ca921920f09077410700db5d12b920e5a484d0e7de1384d0709"
+    },
+    {
+      "source_name": "private/pending-test-v1/LocalTestCityResolver.php",
+      "resolved_target": "private/pending-test-v1/LocalTestCityResolver.php",
+      "manifest_sha256": "dc60e909cd2b98422e2b624679a8928250935f08fd1a9bff750920eff5fd2e20"
+    },
+    {
+      "source_name": "private/pending-test-v1/LocalTestPlacement.php",
+      "resolved_target": "private/pending-test-v1/LocalTestPlacement.php",
+      "manifest_sha256": "1f3d6c2b1648cd52992a7ed06dc8d659f3120aa42264f1cbbc06148593523813"
+    },
+    {
+      "source_name": "private/pending-test-v1/NativePendingAdapters.php",
+      "resolved_target": "private/pending-test-v1/NativePendingAdapters.php",
+      "manifest_sha256": "fa2914bb3d015d08608a5159d9a20f2c2b7215a118a291b78ad9a480c0d9f12f"
+    },
+    {
+      "source_name": "private/pending-test-v1/OfferReadTransaction.php",
+      "resolved_target": "private/pending-test-v1/OfferReadTransaction.php",
+      "manifest_sha256": "9e55503d91a9c0cf911beeb95fedd4019ea7dddc8372d43333720f6311cb9804"
+    },
+    {
+      "source_name": "private/pending-test-v1/PendingAdWriter.php",
+      "resolved_target": "private/pending-test-v1/PendingAdWriter.php",
+      "manifest_sha256": "14efc587ab885108f8f8c886de938becc9effcf8cfe861673c1598e15cee1735"
+    },
+    {
+      "source_name": "private/pending-test-v1/PendingOwnerReader.php",
+      "resolved_target": "private/pending-test-v1/PendingOwnerReader.php",
+      "manifest_sha256": "80168f2aca71a9c55426ed3d1dfb7cefe0116dda37deb067b124c6d6d81a0c03"
+    },
+    {
+      "source_name": "private/pending-test-v1/PendingPhotoBinding.php",
+      "resolved_target": "private/pending-test-v1/PendingPhotoBinding.php",
+      "manifest_sha256": "398428166a9748ac1f3c6c93b8de65ea6a8e6a7a3e2ad1b8f9aaaec79ffcb0e6"
+    },
+    {
+      "source_name": "private/pending-test-v1/PendingTestFactory.php",
+      "resolved_target": "private/pending-test-v1/PendingTestFactory.php",
+      "manifest_sha256": "470ea6cfa6050eec13b40ae654123392ed234feba4f3613b260234d58c05e7ca"
+    },
+    {
+      "source_name": "private/pending-test-v1/PublicationEvidence.php",
+      "resolved_target": "private/pending-test-v1/PublicationEvidence.php",
+      "manifest_sha256": "824dbab4a0cc4126151d4469f718e71537fad9f7fefa4b62b09b2a5d3bad8240"
+    },
+    {
+      "source_name": "private/pending-test-v1/PublicationOfferSession.php",
+      "resolved_target": "private/pending-test-v1/PublicationOfferSession.php",
+      "manifest_sha256": "897039ff4209dd651c506cc36d77c762d884d5a16d6b5f569751f4dd475bd41c"
+    },
+    {
+      "source_name": "private/pending-test-v1/RootLocalTestRetention.php",
+      "resolved_target": "private/pending-test-v1/RootLocalTestRetention.php",
+      "manifest_sha256": "25bc5957fd25fcf828d571a6a37413120adb54e29b73cb570d8d4e29972b2ab5"
+    },
+    {
+      "source_name": "private/pending-test-v1/TestPublicationOfferIssuer.php",
+      "resolved_target": "private/pending-test-v1/TestPublicationOfferIssuer.php",
+      "manifest_sha256": "8c3d957e4f2a65299196544bbdb9957dc295fcb486b27b9145ae746d7b2bcb95"
+    },
+    {
+      "source_name": "private/pending-test-v1/WriterTransactionContext.php",
+      "resolved_target": "private/pending-test-v1/WriterTransactionContext.php",
+      "manifest_sha256": "b9d1b3b802f27b5a14fbc5557fda04141304d8fb8d4dcba3f324182c792a933b"
+    },
+    {
+      "source_name": "private/pending-test-v1/loader.php",
+      "resolved_target": "private/pending-test-v1/loader.php",
+      "manifest_sha256": "8c4a1dfbe430f4d3d9f52abc987ba60786f4bd5839668adfc842ca080f5070fd"
+    },
+    {
+      "source_name": "private/photo-http-v1/DraftPhotoService.php",
+      "resolved_target": "private/photo-http-v1/DraftPhotoService.php",
+      "manifest_sha256": "6731efc10afc0e64fa3d8c5027f26c1a6325a058f684a07be01d9c0e9aadd823"
+    },
+    {
+      "source_name": "private/photo-http-v1/PhotoHttpRequest.php",
+      "resolved_target": "private/photo-http-v1/PhotoHttpRequest.php",
+      "manifest_sha256": "3be2f77c88f70d206054c04d567645ae47a5ea1bbadc792c6a0fa6e443a99cfa"
+    },
+    {
+      "source_name": "private/photo-http-v1/PrivatePhotoStore.php",
+      "resolved_target": "private/photo-http-v1/PrivatePhotoStore.php",
+      "manifest_sha256": "a1fc0a2ad9b1941efbfd04f5c92f00812478500813ac9eede3b56e586a9b4f52"
+    },
+    {
+      "source_name": "private/photo-http-v1/loader.php",
+      "resolved_target": "private/photo-http-v1/loader.php",
+      "manifest_sha256": "f923ecd9b07ad6b384c0fca4c9182eac06c199416c970d1b3fb1796bd9bd50a7"
+    },
+    {
+      "source_name": "private/photo-ui-v1/PhotoUiReadService.php",
+      "resolved_target": "private/photo-ui-v1/PhotoUiReadService.php",
+      "manifest_sha256": "39899275c708db321cbacf50a29df4ef4e80aca444aaf7a18b7329ed9b0acb37"
+    },
+    {
+      "source_name": "private/photo-ui-v1/loader.php",
+      "resolved_target": "private/photo-ui-v1/loader.php",
+      "manifest_sha256": "f26cf5aef1cecd35220108fe2ad3ca81cd2241142f5b234f52d3c1759e59f0c5"
+    },
+    {
+      "source_name": "private/placement-location/PublishedSettlementLocation.php",
+      "resolved_target": "private/placement-location/PublishedSettlementLocation.php",
+      "manifest_sha256": "2bbb3ce63be35ec441734692bd2a770bf769001824fc7a15dcf66e7e89f8b855"
+    },
+    {
+      "source_name": "private/placement-location/SettlementPlacement.php",
+      "resolved_target": "private/placement-location/SettlementPlacement.php",
+      "manifest_sha256": "7c2bc07b162714aca75238f9abf3ecb293ee69921f501f80493e8ecd3f812072"
+    },
+    {
+      "source_name": "private/placement-photos/PendingPhotoReview.php",
+      "resolved_target": "private/placement-photos/PendingPhotoReview.php",
+      "manifest_sha256": "77b2c34b8d1d76706f3a655e6a2338664e758246ce3c7d719da292d11d6a5881"
+    },
+    {
+      "source_name": "private/placement-photos/PlacementPhotoModeration.php",
+      "resolved_target": "private/placement-photos/PlacementPhotoModeration.php",
+      "manifest_sha256": "437ddb16514c97f4b9d0b43e99f05315b60b1ceb355f97b874bf5cc359e47c80"
+    },
+    {
+      "source_name": "private/placement-photos/PreparedPlacementPhotos.php",
+      "resolved_target": "private/placement-photos/PreparedPlacementPhotos.php",
+      "manifest_sha256": "fd60ef17250a262962f9001452c0186a507f216e88565179a2ddecc86c7f68b5"
+    },
+    {
+      "source_name": "private/placement-photos/ReviewedWebpEncoder.php",
+      "resolved_target": "private/placement-photos/ReviewedWebpEncoder.php",
+      "manifest_sha256": "2efa9f6c5d37524b285e696c5822e87a6ebafa220cfd1081dd92977ff839e5fe"
+    },
+    {
+      "source_name": "private/placement-quota/GoodsPlacementModeration.php",
+      "resolved_target": "private/placement-quota/GoodsPlacementModeration.php",
+      "manifest_sha256": "5a0752519a6c6af21b8063d80ab1180207584b26247389f959a3db32f46ff0aa"
+    },
+    {
+      "source_name": "private/placement-quota/GoodsPublicationTerm.php",
+      "resolved_target": "private/placement-quota/GoodsPublicationTerm.php",
+      "manifest_sha256": "9dcab546257beb11e0a315362e66b5b1d6f0ca9dead4c78679b0bfb2c9d1430a"
+    },
+    {
+      "source_name": "private/placement-quota/LaunchGoodsModeration.php",
+      "resolved_target": "private/placement-quota/LaunchGoodsModeration.php",
+      "manifest_sha256": "466ef38785d5b18260036be6548c4b040a00b1388929092e370f293f24479f4f"
+    },
+    {
+      "source_name": "private/placement-quota/LaunchPlacement.php",
+      "resolved_target": "private/placement-quota/LaunchPlacement.php",
+      "manifest_sha256": "d6fd0dacc8f96cdf01ea1f1ef33d10e1c39a9170160e1a8c0b1f5481bdd58188"
+    },
+    {
+      "source_name": "private/placement-quota/LaunchWindowPolicy.php",
+      "resolved_target": "private/placement-quota/LaunchWindowPolicy.php",
+      "manifest_sha256": "81ff1e25d182b4186cb1c61ed317a58eb4bc57c996495ec8021f608ca79b425c"
+    },
+    {
+      "source_name": "private/placement-quota/NewSellerDailyQuota.php",
+      "resolved_target": "private/placement-quota/NewSellerDailyQuota.php",
+      "manifest_sha256": "969106f6123a992d8fdef9d05aa2940c57265ba8224c448ae800abe6219e9b82"
+    },
+    {
+      "source_name": "private/placement-quota/NormalGoodsModeration.php",
+      "resolved_target": "private/placement-quota/NormalGoodsModeration.php",
+      "manifest_sha256": "f2a28210b684aa15b3e1d0c34f402249d2cd9ca2fb2e5a8fda54ea869684c78e"
+    },
+    {
+      "source_name": "private/placement-quota/PlacementDevice.php",
+      "resolved_target": "private/placement-quota/PlacementDevice.php",
+      "manifest_sha256": "5879fe834454703e011ee170e08f592073db9a46534b09c65f3775e2eff0f700"
+    },
+    {
+      "source_name": "private/placement-quota/PlacementQuota.php",
+      "resolved_target": "private/placement-quota/PlacementQuota.php",
+      "manifest_sha256": "3c4a8b6bcb056eb2fdbf19c3885baee8370754da4a3fd5533c034ca1c1488619"
+    },
+    {
+      "source_name": "private/placement-quota/PlacementRuntime.php",
+      "resolved_target": "private/placement-quota/PlacementRuntime.php",
+      "manifest_sha256": "43a7db3a9e8b3245ac1b3307cffb2b15e5d297a2d53b0260ad5cb6191c602011"
+    },
+    {
+      "source_name": "private/placement-quota/PrivateGoodsSubmission.php",
+      "resolved_target": "private/placement-quota/PrivateGoodsSubmission.php",
+      "manifest_sha256": "d4a83b61c525fc27bdf8c5f511df24bf6bd4a7c415c990b66bbb45df3cf7debd"
+    },
+    {
+      "source_name": "private/placement-quota/RelatedProfiles.php",
+      "resolved_target": "private/placement-quota/RelatedProfiles.php",
+      "manifest_sha256": "68d726827adf3ce8a949c11afc2a9f9a3e76d49750e4396ccad9be64be089aea"
+    },
+    {
+      "source_name": "private/publication-consent/ChatOnlyPending.php",
+      "resolved_target": "private/publication-consent/ChatOnlyPending.php",
+      "manifest_sha256": "e0c69bf06a60eee197f8b5e592d91f670ad00e8cbb8c4b67e8ed71113b20cff7"
+    },
+    {
+      "source_name": "private/publication-consent/PublicationConsent.php",
+      "resolved_target": "private/publication-consent/PublicationConsent.php",
+      "manifest_sha256": "39e1d740f9364634edee83894aaa70342126a3916c035dabb631760cc5f3b5dc"
+    },
+    {
+      "source_name": "private/publication-consent/PublicationFieldProjection.php",
+      "resolved_target": "private/publication-consent/PublicationFieldProjection.php",
+      "manifest_sha256": "cd01688958bf00131fac4fe748d7c411f82f523ad7e95e3219c1abd8d9970aab"
+    },
+    {
+      "source_name": "private/publication-consent/PublicationWithdrawal.php",
+      "resolved_target": "private/publication-consent/PublicationWithdrawal.php",
+      "manifest_sha256": "a98d10441519d1fdfecb638d44f506ecea0576e91ff68d20be056cdc27ab7338"
+    },
+    {
+      "source_name": "private/saved-searches/SavedSearchQuery.php",
+      "resolved_target": "private/saved-searches/SavedSearchQuery.php",
+      "manifest_sha256": "537378046589aeb0908063f11dab37d34913e9dc6a8a13a5ca7661091df36651"
+    },
+    {
+      "source_name": "private/saved-searches/SavedSearches.php",
+      "resolved_target": "private/saved-searches/SavedSearches.php",
+      "manifest_sha256": "d8e151fdf0004ec402652f51cd9a3dd5f098b770e788d7b51d6a0fa344db1f90"
+    },
+    {
+      "source_name": "private/settlement-identity/SettlementIdentity.php",
+      "resolved_target": "private/settlement-identity/SettlementIdentity.php",
+      "manifest_sha256": "003da72f02f5b987858ecd2365a0d4a3364b5162a7b9e0a795974111b17c3eb6"
+    },
+    {
+      "source_name": "private/settlement-identity/SettlementSuggestions.php",
+      "resolved_target": "private/settlement-identity/SettlementSuggestions.php",
+      "manifest_sha256": "95a24167fe06be1fcac929295627f438afecfb39ccec5199176d291b7dfbcebe"
+    },
+    {
+      "source_name": "private/shop-sso/ShopSsoIssuer.php",
+      "resolved_target": "private/shop-sso/ShopSsoIssuer.php",
+      "manifest_sha256": "f1d3301b89cb1fc6089f5764abc157831564bac7019f783af1d1fcb40b897b6e"
+    },
+    {
+      "source_name": "private/shop-strip/BoardShopStrip.php",
+      "resolved_target": "private/shop-strip/BoardShopStrip.php",
+      "manifest_sha256": "27aae0b43b8f3a967d1d7017651b6e72c8c09437ad315cea38e9b8e1bb63d601"
+    },
+    {
+      "source_name": "private/shop-strip/native/ShopHomeStripMedia.php",
+      "resolved_target": "private/shop-strip/native/ShopHomeStripMedia.php",
+      "manifest_sha256": "ff208e4a260ac68f03e420fc9b729952b67d995bf83f3011115658a868826676"
+    },
+    {
+      "source_name": "private/shop-strip/native/ShopHomeStripRepository.php",
+      "resolved_target": "private/shop-strip/native/ShopHomeStripRepository.php",
+      "manifest_sha256": "184efad497ddf16fa142749e61e25fe01c6051ca5ff1178a0ce4d14eb11e4fd2"
+    },
+    {
+      "source_name": "private/staff-categories-v1/StaffCategoryReader.php",
+      "resolved_target": "private/staff-categories-v1/StaffCategoryReader.php",
+      "manifest_sha256": "5deb7b4c698500784b780dc548f862543fd5637e510f4f2f9616517912e3c49f"
+    },
+    {
+      "source_name": "private/staff-categories-v1/loader.php",
+      "resolved_target": "private/staff-categories-v1/loader.php",
+      "manifest_sha256": "7aa51fc895c586b2c8e4faed4a4a968fc1ce97685e038652cbe8d8b50176ae0c"
+    },
+    {
+      "source_name": "private/staff-consent-overview.php",
+      "resolved_target": "private/staff-consent-overview.php",
+      "manifest_sha256": "dfa437a73865ed28404aa2f8768b84a49587bae99ff97cc04b015b129eeeb69e"
+    },
+    {
+      "source_name": "private/staff-fields-v1/StaffFieldDefinitions.php",
+      "resolved_target": "private/staff-fields-v1/StaffFieldDefinitions.php",
+      "manifest_sha256": "0ebbdd07c7d3c925b27fae0f2d9815c3c14293d901aef0f64190fd13ee59012f"
+    },
+    {
+      "source_name": "private/staff-fields-v1/StaffFieldReader.php",
+      "resolved_target": "private/staff-fields-v1/StaffFieldReader.php",
+      "manifest_sha256": "0e34b22028a66a79c028789518ab524e5aa26a8fa54f8bfbd76bb90a65d7e529"
+    },
+    {
+      "source_name": "private/staff-fields-v1/loader.php",
+      "resolved_target": "private/staff-fields-v1/loader.php",
+      "manifest_sha256": "d85ede1ea0dcd26dff5057731aead797e131ca1bdf7f90783fbff7b6b9f194c7"
+    },
+    {
+      "source_name": "private/staff-pending-v1/StaffPendingReader.php",
+      "resolved_target": "private/staff-pending-v1/StaffPendingReader.php",
+      "manifest_sha256": "2f836cffe20023d44c7ad188f9817da68e7b02b503a63271776211fb48ab5350"
+    },
+    {
+      "source_name": "private/staff-pending-v1/loader.php",
+      "resolved_target": "private/staff-pending-v1/loader.php",
+      "manifest_sha256": "2e7d80c9b3dc2242ed8cf7d069e1a427ffb8a64b368cdf43d7b34f48715fe37b"
+    },
+    {
+      "source_name": "private/submit/addad_hints.json",
+      "resolved_target": "private/submit/addad_hints.json",
+      "manifest_sha256": "aa02b406182107632618c622e4016c16b9f52068ab1d0f5a29874ec9164e214d"
+    },
+    {
+      "source_name": "private/submit/addad_schemas.json",
+      "resolved_target": "private/submit/addad_schemas.json",
+      "manifest_sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914"
+    },
+    {
+      "source_name": "private/travel/BoardTravelHome.php",
+      "resolved_target": "private/travel/BoardTravelHome.php",
+      "manifest_sha256": "7c016c12148ebd2b99d5078bd21eca7cbba5a6f4431c694b192454a7d0e60687"
+    },
+    {
+      "source_name": "private/travel/TravelPublicEnvironment.php",
+      "resolved_target": "private/travel/TravelPublicEnvironment.php",
+      "manifest_sha256": "2265c98220a3d31a94252472e49758c5d5f24d7b58bbbb7f6603b6b10de151d0"
+    },
+    {
+      "source_name": "private/travel/native/PublicHelpers.php",
+      "resolved_target": "private/travel/native/PublicHelpers.php",
+      "manifest_sha256": "b538c08a58f8bb2677f23e9e272859012649e35e739c0cb013384e0ad2ac107c"
+    },
+    {
+      "source_name": "private/travel/native/VsCitySuggest.php",
+      "resolved_target": "private/travel/native/VsCitySuggest.php",
+      "manifest_sha256": "b1deabfcaa005d637e1b41cb434ca29c5e54e63a43e69ec940de100e389d75b7"
+    },
+    {
+      "source_name": "private/travel/native/VsTravel.php",
+      "resolved_target": "private/travel/native/VsTravel.php",
+      "manifest_sha256": "3c296406cedc9015c0b92d1f329a87ad046a520d4bdcbe854965cc2c10f8cbe5"
+    },
+    {
+      "source_name": "private/travel/native/VsTravelPartners.php",
+      "resolved_target": "private/travel/native/VsTravelPartners.php",
+      "manifest_sha256": "91aa5d9dbe96b05ca7210cb2da9a8a00371f413f36de5e399e53c3fa8bb46d7d"
+    },
+    {
+      "source_name": "private/travel/native/VsTravelSuggest.php",
+      "resolved_target": "private/travel/native/VsTravelSuggest.php",
+      "manifest_sha256": "8fd96d0d26219691b42d2653aba897d67d093accb46e90ebab50755732531b8c"
+    },
+    {
+      "source_name": "private/travel/native/travel_api.php",
+      "resolved_target": "private/travel/native/travel_api.php",
+      "manifest_sha256": "a647809805ec99fb79b7b65c37d96149f5d23ba1d8271acc347d473950515913"
+    },
+    {
+      "source_name": "www/account/assets/client-shell.css",
+      "resolved_target": "private/web-files/account/assets/client-shell.css",
+      "manifest_sha256": "96083866d147a64c6975a6e2eb2ffb4ede4e85e36d4a0cc256e5899725206337"
+    },
+    {
+      "source_name": "www/account/assets/local-login-code.js",
+      "resolved_target": "private/web-files/account/assets/local-login-code.js",
+      "manifest_sha256": "25661785f5e81d4457dbf808f94f4a99c71632e2a566779589780778ec021c48"
+    },
+    {
+      "source_name": "www/account/assets/messages/messages-page.classic.js",
+      "resolved_target": "private/web-files/account/assets/messages/messages-page.classic.js",
+      "manifest_sha256": "2d05bf1b133b722402a70f91cab97466e0ebc5bf52519c4ab98ebd151681d7b6"
+    },
+    {
+      "source_name": "www/account/assets/messages/viksale-cube.webp",
+      "resolved_target": "private/web-files/account/assets/messages/viksale-cube.webp",
+      "manifest_sha256": "2320fe738650d58aaefc809d2d65d05e341db0844f4685b18aaaa0bd720b935f"
+    },
+    {
+      "source_name": "www/account/assets/messages/vs-lk-messages.min.css",
+      "resolved_target": "private/web-files/account/assets/messages/vs-lk-messages.min.css",
+      "manifest_sha256": "df7ad93e523c03291e6b9dea04c0545365ba024e432558273b5ec254bbf0ef3c"
+    },
+    {
+      "source_name": "www/account/assets/notification-open.js",
+      "resolved_target": "private/web-files/account/assets/notification-open.js",
+      "manifest_sha256": "781d2dc0d211dbd2fa2bc027d0e9e7e92674f5a3e4623ee758b4cd672191fd3e"
+    },
+    {
+      "source_name": "www/account/assets/orders/vs-lk-orders.js",
+      "resolved_target": "private/web-files/account/assets/orders/vs-lk-orders.js",
+      "manifest_sha256": "3fe66fab3d6f6b984412e760b40de00e61fd1fc0879f56d310bfa755caa156f9"
+    },
+    {
+      "source_name": "www/account/assets/orders/vs-lk-orders.min.css",
+      "resolved_target": "private/web-files/account/assets/orders/vs-lk-orders.min.css",
+      "manifest_sha256": "95fd82aa18fb9ac0bb3039d3e6b7a0d69962f49dcc6fba76f0367a45d8853ab9"
+    },
+    {
+      "source_name": "www/account/assets/reviews/review-forms.js",
+      "resolved_target": "private/web-files/account/assets/reviews/review-forms.js",
+      "manifest_sha256": "4c085d0684a43a3fc46a6aed34aa4bf8a4b3926dcd972f7c936df2058d9be562"
+    },
+    {
+      "source_name": "www/account/assets/security-device-actions.js",
+      "resolved_target": "private/web-files/account/assets/security-device-actions.js",
+      "manifest_sha256": "f40eff6d8ce5f4e9066933400e376b206529f73387822a6b9631d3e1bb4de60f"
+    },
+    {
+      "source_name": "www/account/assets/submit/draft-electronics-dict.js",
+      "resolved_target": "private/web-files/account/assets/submit/draft-electronics-dict.js",
+      "manifest_sha256": "de4a9d1ae2affb1eaa177f3ef3207daa0821dbb53f4606bdcb04e76061703e54"
+    },
+    {
+      "source_name": "www/account/assets/submit/draft-location.classic.js",
+      "resolved_target": "private/web-files/account/assets/submit/draft-location.classic.js",
+      "manifest_sha256": "6fe517beba5d899bda5a7f91d457860669c7f9a85e2aec4d0a03dfaa8d5135f5"
+    },
+    {
+      "source_name": "www/account/assets/submit/draft-photo-native.classic.js",
+      "resolved_target": "private/web-files/account/assets/submit/draft-photo-native.classic.js",
+      "manifest_sha256": "97918cfaf61caa0d7afaa62a5c5a5eac0b34dab8f3e4a7cf727767f6e057da75"
+    },
+    {
+      "source_name": "www/account/assets/submit/draft-save-pump.classic.js",
+      "resolved_target": "private/web-files/account/assets/submit/draft-save-pump.classic.js",
+      "manifest_sha256": "5f0aa8c552a9f81e845fbdbe23b3a38d75eb38ab9bff27977df1d317ebf7677e"
+    },
+    {
+      "source_name": "www/account/assets/submit/draft-v3-binder.classic.js",
+      "resolved_target": "private/web-files/account/assets/submit/draft-v3-binder.classic.js",
+      "manifest_sha256": "1edc2e78e627f67bbe1fcbf1b087ff038c0105c56f1c5435ed13e7c3c86af6f7"
+    },
+    {
+      "source_name": "www/account/assets/submit/draft-v3-native-ui.classic.js",
+      "resolved_target": "private/web-files/account/assets/submit/draft-v3-native-ui.classic.js",
+      "manifest_sha256": "0464ec6072cc05a6e2e730401b007ad2a5f7941d104d5baa0edaa21590a2d322"
+    },
+    {
+      "source_name": "www/account/assets/submit/draft-v3-transport.classic.js",
+      "resolved_target": "private/web-files/account/assets/submit/draft-v3-transport.classic.js",
+      "manifest_sha256": "878ceae54793cb4df5559a686992b6874e152bf7a08f2a958f4d42154f177a55"
+    },
+    {
+      "source_name": "www/account/assets/submit/draft-write-queue.classic.js",
+      "resolved_target": "private/web-files/account/assets/submit/draft-write-queue.classic.js",
+      "manifest_sha256": "e1a6677e1582e2343191b44ee40c6c8012d277ba8346b9c2fdacc247ada11420"
+    },
+    {
+      "source_name": "www/account/assets/submit/submit-bindings-v3.js",
+      "resolved_target": "private/web-files/account/assets/submit/submit-bindings-v3.js",
+      "manifest_sha256": "6dab46cf41e8da7681d37902aec8851a933e75db95de613a58968e9427837964"
+    },
+    {
+      "source_name": "www/account/assets/submit/submit-bindings.css",
+      "resolved_target": "private/web-files/account/assets/submit/submit-bindings.css",
+      "manifest_sha256": "051366c2a462c8ab7ab25feb807219f322eeae3202b177769d45f0e484f5add2"
+    },
+    {
+      "source_name": "www/account/assets/submit/submit-bindings.js",
+      "resolved_target": "private/web-files/account/assets/submit/submit-bindings.js",
+      "manifest_sha256": "20fae2678604d246fb4ab8f32c5db752d0ccede69510681e432a128b5082536f"
+    },
+    {
+      "source_name": "www/account/assets/submit/test-publication-native.classic.js",
+      "resolved_target": "private/web-files/account/assets/submit/test-publication-native.classic.js",
+      "manifest_sha256": "e4b8bdd74509a3da61a44dc9864116f2e3bc366e78aae90cf88bea10fdb064a9"
+    },
+    {
+      "source_name": "www/account/assets/submit/vs-lk-addad-extra.min.js",
+      "resolved_target": "private/web-files/account/assets/submit/vs-lk-addad-extra.min.js",
+      "manifest_sha256": "82ba5cc4c55d1dad83b59591ba0c0f6aa679f1cd1388353acad098bf8eb71ed2"
+    },
+    {
+      "source_name": "www/account/assets/submit/vs-lk-addad-v3.min.js",
+      "resolved_target": "private/web-files/account/assets/submit/vs-lk-addad-v3.min.js",
+      "manifest_sha256": "1170a970cca146f97b07e4ac1f4eac69e5fb908082281619cf131f812cc3254b"
+    },
+    {
+      "source_name": "www/account/assets/submit/vs-lk-addad.min.css",
+      "resolved_target": "private/web-files/account/assets/submit/vs-lk-addad.min.css",
+      "manifest_sha256": "3478aa50294482144c16be866ed753725022a9ace9f71d9512a0eb457ef50c43"
+    },
+    {
+      "source_name": "www/account/assets/submit/vs-lk-addad.min.js",
+      "resolved_target": "private/web-files/account/assets/submit/vs-lk-addad.min.js",
+      "manifest_sha256": "9ff84cf0d8cd026c5ecf093b16aa33ca6f596a03e9159b71109520c92bc56adf"
+    },
+    {
+      "source_name": "www/account/assets/viksale-id-copy.js",
+      "resolved_target": "private/web-files/account/assets/viksale-id-copy.js",
+      "manifest_sha256": "31393f1bfb84035f6d67a66a2c9bfd400d05cd08043e8219a8a4208c59c3e75c"
+    },
+    {
+      "source_name": "www/account/assets/vs-enter.min.css",
+      "resolved_target": "private/web-files/account/assets/vs-enter.min.css",
+      "manifest_sha256": "f112d3a2de0d94c0643683eeca6c518e0289be743f27e18ab7d6f6bb534be682"
+    },
+    {
+      "source_name": "www/account/assets/vs-enter.min.js",
+      "resolved_target": "private/web-files/account/assets/vs-enter.min.js",
+      "manifest_sha256": "eab98e89c7f6516c25039c60cb42d107725e518b417eedc2100025b9fc18a042"
+    },
+    {
+      "source_name": "www/account/assets/vs-lk-core.min.css",
+      "resolved_target": "private/web-files/account/assets/vs-lk-core.min.css",
+      "manifest_sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5"
+    },
+    {
+      "source_name": "www/account/assets/vs-lk-core.min.js",
+      "resolved_target": "private/web-files/account/assets/vs-lk-core.min.js",
+      "manifest_sha256": "87f1b370673be9806eec12a30ae687eb9761536c97de2df237f1ac0f2abd5b43"
+    },
+    {
+      "source_name": "www/account/assets/vs-lk-overview.min.css",
+      "resolved_target": "private/web-files/account/assets/vs-lk-overview.min.css",
+      "manifest_sha256": "f7b1f76e46ddc97637e5c375cf007ad6b9fea77fc52848c6edb97aa5bd1be0db"
+    },
+    {
+      "source_name": "www/account/assets/vs-lk-overview.min.js",
+      "resolved_target": "private/web-files/account/assets/vs-lk-overview.min.js",
+      "manifest_sha256": "ea28c718de9079b30b39728a1f4fc3600cda04d5bf0b1325576c10c16522f8ab"
+    },
+    {
+      "source_name": "www/account/assets/welcome/garik.webp",
+      "resolved_target": "private/web-files/account/assets/welcome/garik.webp",
+      "manifest_sha256": "3c3045b9a62a60d718e7aface3eb960212328d656e5826a8a2cc92d9fd89f8ce"
+    },
+    {
+      "source_name": "www/account/assets/welcome/nika.webp",
+      "resolved_target": "private/web-files/account/assets/welcome/nika.webp",
+      "manifest_sha256": "6eaf1f51b955df109336340908314a0a90a6b96ca3bba7d9b29282b9fb1254bb"
+    },
+    {
+      "source_name": "www/account/assets/welcome/registration-welcome.css",
+      "resolved_target": "private/web-files/account/assets/welcome/registration-welcome.css",
+      "manifest_sha256": "781249e516a7934d08014739a7840ea22257a7e0a77980c3d177119417dddb05"
+    },
+    {
+      "source_name": "www/account/assets/welcome/registration-welcome.js",
+      "resolved_target": "private/web-files/account/assets/welcome/registration-welcome.js",
+      "manifest_sha256": "2ada979a03c880f8c5aff07963f3ee33ef047e7cf7cc08f720e69e4f20668716"
+    },
+    {
+      "source_name": "www/ad-entry.php",
+      "resolved_target": "public_html/ad-entry.php",
+      "manifest_sha256": "516c3a218557d1d8951b22158d186a6dd2f1fda24db1eb65c8cdf6ee6e7d7a05"
+    },
+    {
+      "source_name": "www/admin-categories-readonly-entry.php",
+      "resolved_target": "public_html/admin-categories-readonly-entry.php",
+      "manifest_sha256": "6a231a85320057eba36a377251a6b5a08d2d34cbdd50db4a26df60a286d6449f"
+    },
+    {
+      "source_name": "www/admin-fields-readonly-entry.php",
+      "resolved_target": "public_html/admin-fields-readonly-entry.php",
+      "manifest_sha256": "3d2ffebb3434ec76b48ccda4b74066fbc6c113048e1299667fe811880fe1ad03"
+    },
+    {
+      "source_name": "www/admin-local-router.php",
+      "resolved_target": "public_html/admin-local-router.php",
+      "manifest_sha256": "a994f85caea09495f5ef5fb6147befad7f963984fcd2244936cf4e5ecbd685ad"
+    },
+    {
+      "source_name": "www/admin-staff-pending-entry.php",
+      "resolved_target": "public_html/admin-staff-pending-entry.php",
+      "manifest_sha256": "abe713cbfedbc3b2c33be1c1e1980099b948efdd2d725232a29c87042840040c"
+    },
+    {
+      "source_name": "www/admin2/_layout.php",
+      "resolved_target": "public_html/admin2/_layout.php",
+      "manifest_sha256": "957774972e620580e4d28846114d51b2271819dde49fe320af273ba9cedec677"
+    },
+    {
+      "source_name": "www/admin2/ad-author-notification.php",
+      "resolved_target": "public_html/admin2/ad-author-notification.php",
+      "manifest_sha256": "c08b8d16b9ff4c0dfb9d5af4d738fe84b29d2b33d154d095cb82055f49bad18d"
+    },
+    {
+      "source_name": "www/admin2/ad-staff-notes.php",
+      "resolved_target": "public_html/admin2/ad-staff-notes.php",
+      "manifest_sha256": "564ab66f93d70fe0afda58945412087570785dced66b2ed608465ec990725a69"
+    },
+    {
+      "source_name": "www/admin2/ads-by-author.php",
+      "resolved_target": "public_html/admin2/ads-by-author.php",
+      "manifest_sha256": "1bcb94883ef46129a8b0401d4ca048c9f3dd444a083811832d748b04eeed028e"
+    },
+    {
+      "source_name": "www/admin2/assets/candidate-admin.css",
+      "resolved_target": "private/web-files/admin2/assets/candidate-admin.css",
+      "manifest_sha256": "635b7d128f702711615f72ccddf802ec12dda61f9f0e3ad539c0c3805684ffcc"
+    },
+    {
+      "source_name": "www/admin2/assets/candidate-ads.js",
+      "resolved_target": "private/web-files/admin2/assets/candidate-ads.js",
+      "manifest_sha256": "4dbb4cb8508a8cd65205129b63f88bbc1185114bce45a53be633c3a0c9a42cf1"
+    },
+    {
+      "source_name": "www/admin2/assets/candidate-local.js",
+      "resolved_target": "private/web-files/admin2/assets/candidate-local.js",
+      "manifest_sha256": "cb1aaede0f8ec5cd8603abddba6135663f40e269e6188c0e5e40febd2f7de1f8"
+    },
+    {
+      "source_name": "www/admin2/assets/candidate-today.js",
+      "resolved_target": "private/web-files/admin2/assets/candidate-today.js",
+      "manifest_sha256": "9fe279b1762cb2a98c13422f5460850ce62832ebe6aebf45f45af03f5f7e22a1"
+    },
+    {
+      "source_name": "www/admin2/assets/viksale-logo-text-293x88-light.png",
+      "resolved_target": "private/web-files/admin2/assets/viksale-logo-text-293x88-light.png",
+      "manifest_sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7"
+    },
+    {
+      "source_name": "www/admin2/assets/viksale-logo-text-293x88.png",
+      "resolved_target": "private/web-files/admin2/assets/viksale-logo-text-293x88.png",
+      "manifest_sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e"
+    },
+    {
+      "source_name": "www/admin2/assets/vs-dash-kit.min.css",
+      "resolved_target": "private/web-files/admin2/assets/vs-dash-kit.min.css",
+      "manifest_sha256": "cf62efff58e881cd2875518870832eebf3cc915ca486ce44bde371329ac20130"
+    },
+    {
+      "source_name": "www/admin2/assets/vs-dash-kit.min.js",
+      "resolved_target": "private/web-files/admin2/assets/vs-dash-kit.min.js",
+      "manifest_sha256": "f91d5d44de9b724ebb170da07bfae3a8a733ecad2c3badbaf821a47e9424078a"
+    },
+    {
+      "source_name": "www/admin2/assets/vs-dash.min.css",
+      "resolved_target": "private/web-files/admin2/assets/vs-dash.min.css",
+      "manifest_sha256": "b428c5fb30c2ddf04089214aa3a9128969240d72a08f5deff188a43b2fee65f4"
+    },
+    {
+      "source_name": "www/admin2/assets/vs-dash.min.js",
+      "resolved_target": "private/web-files/admin2/assets/vs-dash.min.js",
+      "manifest_sha256": "288995001e60ee52670a4a5af0a4189487335ad3b98010595e80a07c0086daa6"
+    },
+    {
+      "source_name": "www/admin2/city-suggest-regions.php",
+      "resolved_target": "public_html/admin2/city-suggest-regions.php",
+      "manifest_sha256": "196959dc3ae7b85f4ab9717854f6abf70caf58f0513ea9f8818859fbb4f93b04"
+    },
+    {
+      "source_name": "www/admin2/consents.php",
+      "resolved_target": "public_html/admin2/consents.php",
+      "manifest_sha256": "e31b92de165d7208934381b8ed0342de5d23b5436558bfe7941d2bb2278fc54b"
+    },
+    {
+      "source_name": "www/admin2/geo.php",
+      "resolved_target": "public_html/admin2/geo.php",
+      "manifest_sha256": "f1527658331203bd571e22faa7e25a59607e7a6182d554977070f1699542c4e5"
+    },
+    {
+      "source_name": "www/admin2/help/index.html",
+      "resolved_target": "private/web-files/admin2/help/index.html",
+      "manifest_sha256": "a21ed588f698385b3c540b3c2364c12be80450579613d5843c522fb2ad345e4a"
+    },
+    {
+      "source_name": "www/admin2/index.php",
+      "resolved_target": "public_html/admin2/index.php",
+      "manifest_sha256": "86cb2a29745fd2ed8b93a9177c00812acd558a85fac9daed652121d575f16db2"
+    },
+    {
+      "source_name": "www/admin2/login.php",
+      "resolved_target": "public_html/admin2/login.php",
+      "manifest_sha256": "b9aaa389afa41e1cef43b5f6b9b104a12c931084e2d884b1d4c7e8194c2c09dc"
+    },
+    {
+      "source_name": "www/admin2/logout.php",
+      "resolved_target": "public_html/admin2/logout.php",
+      "manifest_sha256": "a5b1b65c71bdc49d68656fc7c62d6f415099df5102bee3e5ae77c89be4460024"
+    },
+    {
+      "source_name": "www/admin2/pages.php",
+      "resolved_target": "public_html/admin2/pages.php",
+      "manifest_sha256": "5bb2bc7fd272e2068c51cf5e04ec4885c0f6bb1997e7d3ce392069f9559c3fa1"
+    },
+    {
+      "source_name": "www/admin2/review-moderation-tools.php",
+      "resolved_target": "public_html/admin2/review-moderation-tools.php",
+      "manifest_sha256": "f28b3d284daae33bda9b70c9973dba7717f72dd043e20ff88e3e687cab9357b5"
+    },
+    {
+      "source_name": "www/admin2/review-moderation.php",
+      "resolved_target": "public_html/admin2/review-moderation.php",
+      "manifest_sha256": "c9ac4ee98b5f6b01faede8049fa9b2e9cad44db21c3be679962de14e3e99e233"
+    },
+    {
+      "source_name": "www/admin2/review.php",
+      "resolved_target": "public_html/admin2/review.php",
+      "manifest_sha256": "cb46fb27e405e4a5d0ed98e5258b74885cd25b26bbe78dd67768379e994dbe12"
+    },
+    {
+      "source_name": "www/admin2/reviews.php",
+      "resolved_target": "public_html/admin2/reviews.php",
+      "manifest_sha256": "9d5f0153391ec5153dc8ca6e3f263f6e0abeba9371352c8b095a11eb5c173a36"
+    },
+    {
+      "source_name": "www/admin2/today.php",
+      "resolved_target": "public_html/admin2/today.php",
+      "manifest_sha256": "e959ec617c31e2c1389e8ab550957a76e1d0c486b3c4ed2dadb327898291dd60"
+    },
+    {
+      "source_name": "www/admin2/users.php",
+      "resolved_target": "public_html/admin2/users.php",
+      "manifest_sha256": "bbfd9042bdb00ae560b2bac9a92d635381353148234ae3bcf902749cd06548ff"
+    },
+    {
+      "source_name": "www/api/v7/_admin_common.php",
+      "resolved_target": "public_html/api/v7/_admin_common.php",
+      "manifest_sha256": "97a8a993d85132f5b59dac8fed55655d70fa7f8fbd90166f5d8ff8890910a755"
+    },
+    {
+      "source_name": "www/api/v7/admin-dash-kit.php",
+      "resolved_target": "public_html/api/v7/admin-dash-kit.php",
+      "manifest_sha256": "755eca9f56821581136fc8467987e9f97b8f8e60b28bfaadb7718757ee59fc70"
+    },
+    {
+      "source_name": "www/api/v7/admin-dash.php",
+      "resolved_target": "public_html/api/v7/admin-dash.php",
+      "manifest_sha256": "edbdca8278d6bf7f40ec6c6dad5bf2cc5ac3e144f8af5b648d0e8341c5db0417"
+    },
+    {
+      "source_name": "www/api/v7/admin-login.php",
+      "resolved_target": "public_html/api/v7/admin-login.php",
+      "manifest_sha256": "e3f7c266337403258d7dd040e04f0a4e58e5390c663566b5e5d6da9291ff1226"
+    },
+    {
+      "source_name": "www/assets/account-cabinet.css",
+      "resolved_target": "private/web-files/assets/account-cabinet.css",
+      "manifest_sha256": "db502c7aa055068aa8727ade7348424d7f62a6ab6d232c27a04756ca5659dd45"
+    },
+    {
+      "source_name": "www/assets/account-cabinet.js",
+      "resolved_target": "private/web-files/assets/account-cabinet.js",
+      "manifest_sha256": "a40952e96c83124247fc075c449f2ee55c8cd8fa5e082d81c7f3e42985346967"
+    },
+    {
+      "source_name": "www/assets/ad-detail/ad-detail.css",
+      "resolved_target": "private/web-files/assets/ad-detail/ad-detail.css",
+      "manifest_sha256": "29855cac564da7410a410521f63255ca2f470347ca1f2b3e285a695e8c1c6eba"
+    },
+    {
+      "source_name": "www/assets/ad-detail/ad-detail.js",
+      "resolved_target": "private/web-files/assets/ad-detail/ad-detail.js",
+      "manifest_sha256": "c6fadfb768784cd6c04104fb69526be0f239be6a499e92163e2d3d8c62ff846e"
+    },
+    {
+      "source_name": "www/assets/client-overview-theme.css",
+      "resolved_target": "private/web-files/assets/client-overview-theme.css",
+      "manifest_sha256": "ed226c00fe6788e8c2bc12c52f7b0913ef3a0a05190d86eaeade1b78b6fb80c6"
+    },
+    {
+      "source_name": "www/assets/client-overview-theme.js",
+      "resolved_target": "private/web-files/assets/client-overview-theme.js",
+      "manifest_sha256": "812c2eb2193c3617bdcda8073986878f25bdc6b6290fdaa8c5dce11dd0f8b5f4"
+    },
+    {
+      "source_name": "www/assets/docs69/docs-index.css",
+      "resolved_target": "private/web-files/assets/docs69/docs-index.css",
+      "manifest_sha256": "59b7cb644188cf455a9c7a8e0f3f31363929c57e2c9c3e84d48cb435ae86ffd3"
+    },
+    {
+      "source_name": "www/assets/docs69/docs-index.js",
+      "resolved_target": "private/web-files/assets/docs69/docs-index.js",
+      "manifest_sha256": "abbe0a0e6ec937ca15f8304374d98e8aba0bf0414737ac22fb45e52e2abb4dbe"
+    },
+    {
+      "source_name": "www/assets/docs69/vs-pages69.min.css",
+      "resolved_target": "private/web-files/assets/docs69/vs-pages69.min.css",
+      "manifest_sha256": "3407a33311387b49df0931b4a3487a0278a999cddab63421187ea0c555532ced"
+    },
+    {
+      "source_name": "www/assets/home/allcats.min.css",
+      "resolved_target": "private/web-files/assets/home/allcats.min.css",
+      "manifest_sha256": "3bf1e10a6d470755dc19680b8ba664e34cbe1d1d3a2ede0e1c95156c63c4c85e"
+    },
+    {
+      "source_name": "www/assets/home/allcats.min.js",
+      "resolved_target": "private/web-files/assets/home/allcats.min.js",
+      "manifest_sha256": "6eb27e874b464d7c8ff6ae373e98ae2b35b5ece18fa0acb2a223f42789d9e233"
+    },
+    {
+      "source_name": "www/assets/home/candidate-catalog.js",
+      "resolved_target": "private/web-files/assets/home/candidate-catalog.js",
+      "manifest_sha256": "3cbcb4f60822cf652965f1ae6340f2f50847834fd3b62872df4750182d5dc44b"
+    },
+    {
+      "source_name": "www/assets/home/candidate-home.css",
+      "resolved_target": "private/web-files/assets/home/candidate-home.css",
+      "manifest_sha256": "cb4310c97459c163b9c9cf553a41fb57f45769db4ffea89bf7ea6620533dda94"
+    },
+    {
+      "source_name": "www/assets/home/candidate-home.js",
+      "resolved_target": "private/web-files/assets/home/candidate-home.js",
+      "manifest_sha256": "ec38db5ce40538961bde992482381a06672fbb02232da22fa21871627f39880c"
+    },
+    {
+      "source_name": "www/assets/home/candidate-theme.js",
+      "resolved_target": "private/web-files/assets/home/candidate-theme.js",
+      "manifest_sha256": "d069e002fa09b459ad5b3f3cce8b1b3619979d4f8e078c4dbdf283c0a1ee9646"
+    },
+    {
+      "source_name": "www/assets/home/cat/01_transport.webp",
+      "resolved_target": "private/web-files/assets/home/cat/01_transport.webp",
+      "manifest_sha256": "14facd37967bd83589b70e6ff5d41ddb4d4cde00d159799b165522695b084a3b"
+    },
+    {
+      "source_name": "www/assets/home/cat/02_nedvizhimost.webp",
+      "resolved_target": "private/web-files/assets/home/cat/02_nedvizhimost.webp",
+      "manifest_sha256": "def1745dcaa661d92fdd0e418716eb7fa83331fa912f21e4d77e47cab221e19c"
+    },
+    {
+      "source_name": "www/assets/home/cat/03_rabota.webp",
+      "resolved_target": "private/web-files/assets/home/cat/03_rabota.webp",
+      "manifest_sha256": "c6bd7615f225f834e0904e9e9c422d309ded0139855dd0d2b84b3bd825f41efb"
+    },
+    {
+      "source_name": "www/assets/home/cat/04_uslugi.webp",
+      "resolved_target": "private/web-files/assets/home/cat/04_uslugi.webp",
+      "manifest_sha256": "93777c2fc02cb3f37c267497965bd91391c646138ca898eb0c0ab44864ab9178"
+    },
+    {
+      "source_name": "www/assets/home/cat/05_lichnye_veschi.webp",
+      "resolved_target": "private/web-files/assets/home/cat/05_lichnye_veschi.webp",
+      "manifest_sha256": "6d8ebd1fc60bcabdd1ee0ea7bb0ec405e41b34537f3cb2765b1a7b1895d123d9"
+    },
+    {
+      "source_name": "www/assets/home/cat/06_dom_dacha.webp",
+      "resolved_target": "private/web-files/assets/home/cat/06_dom_dacha.webp",
+      "manifest_sha256": "9c51ef7f451ecb41bb31fe125d3a9cdb708a3b032b5d34427e1e804d1ca0c460"
+    },
+    {
+      "source_name": "www/assets/home/cat/08_elektronika.webp",
+      "resolved_target": "private/web-files/assets/home/cat/08_elektronika.webp",
+      "manifest_sha256": "0d97c977b2bedb08f0e58249e22bb9e421e3af559ab24d88faa14cb460d0bfc4"
+    },
+    {
+      "source_name": "www/assets/home/cat/09_hobbi.webp",
+      "resolved_target": "private/web-files/assets/home/cat/09_hobbi.webp",
+      "manifest_sha256": "de00535bf4a80dbf2fd71f46c9fa159b8cd439840d05acd2c12a466e2e4b0ee4"
+    },
+    {
+      "source_name": "www/assets/home/cat/10_zhivotnye.webp",
+      "resolved_target": "private/web-files/assets/home/cat/10_zhivotnye.webp",
+      "manifest_sha256": "faf215465794c1ba67a027efa1952ec826024c708da281d49209cfcc697ec1e0"
+    },
+    {
+      "source_name": "www/assets/home/cat/11_biznes.webp",
+      "resolved_target": "private/web-files/assets/home/cat/11_biznes.webp",
+      "manifest_sha256": "d0dee9dae6bd6635d3bdadb20c8af7f51e88691518a22a637fd2c0d0215f726e"
+    },
+    {
+      "source_name": "www/assets/home/category-results.css",
+      "resolved_target": "private/web-files/assets/home/category-results.css",
+      "manifest_sha256": "80c522f11bcca36462e39ba22331d05a82cdc1e543a7fca118b7c274ed2a3920"
+    },
+    {
+      "source_name": "www/assets/home/category-results.js",
+      "resolved_target": "private/web-files/assets/home/category-results.js",
+      "manifest_sha256": "41951fbec298a28e31eb1ed9701cbcf7e43462972f2b8ece46b3799cbac00685"
+    },
+    {
+      "source_name": "www/assets/home/category.min.css",
+      "resolved_target": "private/web-files/assets/home/category.min.css",
+      "manifest_sha256": "419021870eaf3a3a18d8b97668130c52e80a8e678aa76e471d7b3b092a2a8dae"
+    },
+    {
+      "source_name": "www/assets/home/favorites-session.js",
+      "resolved_target": "private/web-files/assets/home/favorites-session.js",
+      "manifest_sha256": "0bf3a9d144831ae652e4f7a1e0d93c1519806ff1d164512fa5442760daed3208"
+    },
+    {
+      "source_name": "www/assets/home/home-a.min.css",
+      "resolved_target": "private/web-files/assets/home/home-a.min.css",
+      "manifest_sha256": "417bba926aee24932e3c408e661240fde90674f1e1bf24b623092684c19eef2e"
+    },
+    {
+      "source_name": "www/assets/home/img/biz.webp",
+      "resolved_target": "private/web-files/assets/home/img/biz.webp",
+      "manifest_sha256": "e42cc7f8c87eb3c6926cc4bfc56f514b0faa6173193419cfab30a811ade1764d"
+    },
+    {
+      "source_name": "www/assets/home/img/coins.webp",
+      "resolved_target": "private/web-files/assets/home/img/coins.webp",
+      "manifest_sha256": "ec812dc26fb1bd35f34d670cd8a6b8840fcf103150fcd26840a6517b417c9fde"
+    },
+    {
+      "source_name": "www/assets/home/img/favicon/favicon.ico",
+      "resolved_target": "private/web-files/assets/home/img/favicon/favicon.ico",
+      "manifest_sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-chelyabinsk-1280.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-chelyabinsk-1280.avif",
+      "manifest_sha256": "d18577b611cb4a5771f9409098de251c35e71097594e675ec804fb3bd8fdeb35"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-chelyabinsk-1280.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-chelyabinsk-1280.webp",
+      "manifest_sha256": "870ff025ce1847d4cf26bf7c8a7d1fcae54bb46c5e27f003dadf18b5e7e138f6"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-chelyabinsk-1600.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-chelyabinsk-1600.avif",
+      "manifest_sha256": "09998c9578e70ecb67efd0f35c744384d1bda61a24dbfb7c7373d4b644242e7f"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-chelyabinsk-1600.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-chelyabinsk-1600.webp",
+      "manifest_sha256": "47d9b024cfa70c2b768ce72865117ca681f95fa3ec686e7b80cbdec2c681060f"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-chelyabinsk-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-chelyabinsk-800.avif",
+      "manifest_sha256": "dd60f2c6eb470b9dcd3d7e8652d10c6a1cd4013656244ff79cb7ca6fe4c77e3f"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-chelyabinsk-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-chelyabinsk-800.webp",
+      "manifest_sha256": "f7ae8d220ffaff3926394c7b797858004cf1871161da1eb6649124a8e2a64a6b"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-chelyabinsk-lqip.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-chelyabinsk-lqip.webp",
+      "manifest_sha256": "e9c4b6eeffc46193ca26da4aee5ded209c753c2385c4a18a4dfafdd827d6f3d0"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ekaterinburg-1280.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ekaterinburg-1280.avif",
+      "manifest_sha256": "59377fe6361261a586059bcec79a1773df1105a6bb1360e5328f06b0e18f6367"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ekaterinburg-1280.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ekaterinburg-1280.webp",
+      "manifest_sha256": "84c347fe8a5dfb6b112a3e13229cce0847c898dd6b7a03bcc0f7ee328bb5d3f4"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ekaterinburg-2048.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ekaterinburg-2048.avif",
+      "manifest_sha256": "612e0f0cfaed01983834e87ab2e2e1beb3ce60f7ff05c64e5fdd5530e1318b2c"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ekaterinburg-2048.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ekaterinburg-2048.webp",
+      "manifest_sha256": "be67bcdc04321b333fe93c79305a000a1ce61ac4687ab439dacad1033be88544"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ekaterinburg-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ekaterinburg-800.avif",
+      "manifest_sha256": "c6be8ba11b2077e77cad2dc1e4cbf8a227321294add55ba686b17bc340e98169"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ekaterinburg-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ekaterinburg-800.webp",
+      "manifest_sha256": "6a6149359359ee5f156442ba6305162258ceb125b1b2dddf03790a40bb9b4918"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ekaterinburg-lqip.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ekaterinburg-lqip.webp",
+      "manifest_sha256": "a572c040ca821e2c73cbdf0df329d6a2df909c22ba1e9b6db4aee5135a909048"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-centr-1280.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-centr-1280.avif",
+      "manifest_sha256": "1f7a1ddd676136a5d696b0897ac2a5fdffaaa5c40f323fd32505ad95b0bd2fac"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-centr-1280.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-centr-1280.webp",
+      "manifest_sha256": "9d7a37d7ebdb622ab730c95ff46f52efcaff80a567e7d51be27513baac4d8925"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-centr-2048.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-centr-2048.avif",
+      "manifest_sha256": "6edf439ac5af54003ddd0e8246b24a6381378c7bd32ca153367997d7396d2f2d"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-centr-2048.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-centr-2048.webp",
+      "manifest_sha256": "01e6e14e8939d5b5a2812e69b103e1cb004d3c8c1efceb5eab047df846302e96"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-centr-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-centr-800.avif",
+      "manifest_sha256": "726dd7bf6f6db8caf5d5e862054fdde4a3c76542737f5fe5d05d636f19a3e8f6"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-centr-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-centr-800.webp",
+      "manifest_sha256": "c670115d3543fd773f1a73550326c7f427338bbce969e8dd95a771da09ccda44"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-centr-lqip.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-centr-lqip.webp",
+      "manifest_sha256": "ebd0b5c861665ee6d3f9c4c7d445974fe4faeaac6fb34687afbdf527cd009054"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-kreml-1280.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-kreml-1280.avif",
+      "manifest_sha256": "c13f594f150239269a1ad448be35d522598c432de2f3a985aa6c0f1ef64cd5da"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-kreml-1280.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-kreml-1280.webp",
+      "manifest_sha256": "ac8a116c54f0e7f2d5914a4ac83419ca06528a5947428bee95b1f5e36e923aac"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-kreml-2048.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-kreml-2048.avif",
+      "manifest_sha256": "7f8ce3203dfcc99550842eb9c0fed3e3a60810dd053f1aaa77808cba59b19898"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-kreml-2048.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-kreml-2048.webp",
+      "manifest_sha256": "0f386822cc9fa6db33b384ba4116eb69ce5eb8ee60d4519febfab29cbd0e9d8e"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-kreml-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-kreml-800.avif",
+      "manifest_sha256": "77f512037c58eccf485b97c8af64c12edaf229ae302794b926b4915d238c6ab3"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-kreml-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-kreml-800.webp",
+      "manifest_sha256": "38c123b5ab73094da960d5b205884e6f5e430b0cfa5c1d41f3a47dad73f19434"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-kazan-kreml-lqip.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-kazan-kreml-lqip.webp",
+      "manifest_sha256": "85a643c006349ffce616d53535bf785c6f85818f78ef38dd005c731988c2c9ad"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-krasnoyarsk-1280.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-krasnoyarsk-1280.avif",
+      "manifest_sha256": "3404a6d1f50e1790b4c9d985b1e708d34d6115cc04b495a7f5262f953f31df46"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-krasnoyarsk-1280.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-krasnoyarsk-1280.webp",
+      "manifest_sha256": "2f9c50266a597c57bc11e1fbd30030e0cb78e88494e0d3681f29601988b0ccce"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-krasnoyarsk-2048.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-krasnoyarsk-2048.avif",
+      "manifest_sha256": "0cfb940b561d9d39207462d9a269aafc6e3548772f33276c961c5aae122516a1"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-krasnoyarsk-2048.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-krasnoyarsk-2048.webp",
+      "manifest_sha256": "8343c3b7f5d27c02f4cee77306dea5cfc8438fd898d9578df45b49cb6ae2ccf2"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-krasnoyarsk-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-krasnoyarsk-800.avif",
+      "manifest_sha256": "849c5093f2d380d4935b908239e4c8733b20c0b248dc1b9926e4585be836b7f9"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-krasnoyarsk-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-krasnoyarsk-800.webp",
+      "manifest_sha256": "3413e0d591e68892074a96bd8e112b38801faac5eff2ffd7bc35d2e2c222a012"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-krasnoyarsk-lqip.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-krasnoyarsk-lqip.webp",
+      "manifest_sha256": "9661960dfc82f6cf882531dd0459a961609a8c39107926b392bb3176f9cfdd1f"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-moskva-1280.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-moskva-1280.avif",
+      "manifest_sha256": "caff6467e369ecdbe8e44ad503c14431c47004bab4e1705ed59053a1298a0ae2"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-moskva-1280.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-moskva-1280.webp",
+      "manifest_sha256": "186bd094c43c969f2c312ba6dd950d7c14d8d63f8d48a056908982e3d65f2f43"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-moskva-2048.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-moskva-2048.avif",
+      "manifest_sha256": "c226e0e91c7599cc4020c6b4e6e5327feae8630d52a5a2a6d799f3290262f53e"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-moskva-2048.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-moskva-2048.webp",
+      "manifest_sha256": "e7fd9cdbd228d7a88ddbbf23f6088c81685219a701882a2024dc1eaa5d919fc1"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-moskva-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-moskva-800.avif",
+      "manifest_sha256": "f8d34b8e40bd602e3cd4556d511a64cfccdf839057f4d68500b7f7f4e3385d55"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-moskva-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-moskva-800.webp",
+      "manifest_sha256": "ff689bb6061b1536d7b462e216b3b445dedea52a45fa7e91ddf50dfdb9f33d2e"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-moskva-lqip.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-moskva-lqip.webp",
+      "manifest_sha256": "039509bb14933bf553070ad0fa3a37d6bb4752f9d6650f67eed1daebd9b8c200"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-nnovgorod-1280.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-nnovgorod-1280.avif",
+      "manifest_sha256": "a0a9f4e5d0e8cc90d01a801fee1e41e32a0889655841676d4dd4bd14f8e88387"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-nnovgorod-1280.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-nnovgorod-1280.webp",
+      "manifest_sha256": "7b0a07a4a44b2a725e034428a3587447f9436db623e2bc3c358d505b191d087f"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-nnovgorod-2048.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-nnovgorod-2048.avif",
+      "manifest_sha256": "22fdf15884ccf812b154077b78721aebc3568bccb390caea26745e037fe7b85e"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-nnovgorod-2048.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-nnovgorod-2048.webp",
+      "manifest_sha256": "94fce2bd8b00bbfc292dcb9c303e1bd75d30ace9f10df1a6968b759b8e33fbe7"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-nnovgorod-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-nnovgorod-800.avif",
+      "manifest_sha256": "41da97dd36b5ae73db3b6bd47b1766d7f3d7b0192cca35b6f15bd9598e06ad80"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-nnovgorod-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-nnovgorod-800.webp",
+      "manifest_sha256": "6f22ce82db81729f9691aa2c4610309f5f55a912086e92b2f9092044c2fa0fe7"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-nnovgorod-lqip.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-nnovgorod-lqip.webp",
+      "manifest_sha256": "19c20f97013be14731894f0bd5f195ecb161bbc9515986881e62ffba2f05f1e9"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-novosibirsk-1280.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-novosibirsk-1280.avif",
+      "manifest_sha256": "05e75678f5022ee7fe7594840c77973ae1ef0839b3c5d84af0fb4b19028438c2"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-novosibirsk-1280.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-novosibirsk-1280.webp",
+      "manifest_sha256": "ebb437c691b4297aa49f8fc861b5f95d50ba5c209f4ffcd8c5a29fa9c2d8b22c"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-novosibirsk-2048.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-novosibirsk-2048.avif",
+      "manifest_sha256": "6b352c45f6cba4c7d2f64b0906789b2857e3652d0420debfd827f1ac7cbd96cd"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-novosibirsk-2048.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-novosibirsk-2048.webp",
+      "manifest_sha256": "4e3bf7387c67909dd60a27f77e06e2b8850f693a8d94349724e310e73dcae423"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-novosibirsk-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-novosibirsk-800.avif",
+      "manifest_sha256": "b6d27bb23319d193a24cf3267187750611d00b59308b7762f0b571432cbf925a"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-novosibirsk-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-novosibirsk-800.webp",
+      "manifest_sha256": "13d7e512b583b7121dfbd68fbc72412e3ba0d04da588e7d48145e9dfc45181bd"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-novosibirsk-lqip.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-novosibirsk-lqip.webp",
+      "manifest_sha256": "d87a61514f5f524e6009c16712c7ec3264bd0f3d8ba9bcf1f932323c2f867bfc"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-spb-1280.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-spb-1280.avif",
+      "manifest_sha256": "fb3735952edf5a8401c6182972f26767f6b3056433d16164120cb687229afe33"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-spb-1280.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-spb-1280.webp",
+      "manifest_sha256": "387b22b378578ac8e9c516b41a871b577f5c181134b399bd805ae498ffa98845"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-spb-2048.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-spb-2048.avif",
+      "manifest_sha256": "ad4a8c221f83a2bd9aedc55c23f696d2343f6cab68648f0562d74038f510aa0c"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-spb-2048.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-spb-2048.webp",
+      "manifest_sha256": "e5eff00be223b3c2dd4f9e79d1549794170ac1809869ae523dee37bc32783d99"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-spb-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-spb-800.avif",
+      "manifest_sha256": "57f7197d03d3e73c973ce9e8f82debc029571c09ad90bf73bc1a71dc42429ac5"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-spb-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-spb-800.webp",
+      "manifest_sha256": "e79adcac4abe5d4934891abb252109e26499b939ccd730271b1d9aaf35f70594"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-spb-lqip.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-spb-lqip.webp",
+      "manifest_sha256": "731a566bd8ffbf6a58f8df7b8c771afd426140b08fd6725d8686c249b0805b02"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ufa-1280.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ufa-1280.avif",
+      "manifest_sha256": "56e629dd5794d85b8ad83246031efee18df576eb4bf1842860b2dfb7a13dc7ae"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ufa-1280.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ufa-1280.webp",
+      "manifest_sha256": "99482cb1bc7d74b47eb17e7379a402cbe437db4b810641059446d14f2a0d3b0b"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ufa-2048.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ufa-2048.avif",
+      "manifest_sha256": "4ea4f9268ce99b25b5e9cd3f3aa07305567f9c912d059f8ebd4a00c109d9edf1"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ufa-2048.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ufa-2048.webp",
+      "manifest_sha256": "77b9749f68bb9a433b6d9a2aff8ecb5d1ec068e67cbffae7d8e225c378d4d507"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ufa-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ufa-800.avif",
+      "manifest_sha256": "a52a54854c8b1b6f1603364bc3543bc2f2ee248556c0234093791e6a791fa7a4"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ufa-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ufa-800.webp",
+      "manifest_sha256": "404e0a5e87117ef6fe39716ee8fbaf22e885403e1fd475c36f87dd4370eb7ede"
+    },
+    {
+      "source_name": "www/assets/home/img/hero/city-ufa-lqip.webp",
+      "resolved_target": "private/web-files/assets/home/img/hero/city-ufa-lqip.webp",
+      "manifest_sha256": "ec7e0abdacef41eae4e27dff95cdc3e5dccc0ed4163f109081b0aabecf39d0c1"
+    },
+    {
+      "source_name": "www/assets/home/img/logo-text-light.webp",
+      "resolved_target": "private/web-files/assets/home/img/logo-text-light.webp",
+      "manifest_sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f"
+    },
+    {
+      "source_name": "www/assets/home/img/logo-text.webp",
+      "resolved_target": "private/web-files/assets/home/img/logo-text.webp",
+      "manifest_sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-08-shiny-1000.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-08-shiny-1000.avif",
+      "manifest_sha256": "6dd2878bc24e3c9b0fe94f9cf262fa5025b7f05afc59987bd51476d9ad257e76"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-08-shiny-1000.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-08-shiny-1000.webp",
+      "manifest_sha256": "4a5ad57a22297e1024e6e54806038614f53b0642b0cc08377c37b99804d2dbd9"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-08-shiny-16.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-08-shiny-16.webp",
+      "manifest_sha256": "28a6a754e561b0ca767e181908f67bf0b6c7d1946353dcb9810f4388e48372fd"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-08-shiny-400.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-08-shiny-400.avif",
+      "manifest_sha256": "30d65b02341da255b1156cd60d01809742c8bb3ee751e91a428b1a00cac03dfb"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-08-shiny-400.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-08-shiny-400.webp",
+      "manifest_sha256": "2b896d2c12398cd2d56ff8a173106995b6d77cd329010a51e1da82eabb96648c"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-08-shiny-600.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-08-shiny-600.avif",
+      "manifest_sha256": "24e86d9d2b4e5d0b5e4b2ccb1a8dcf12dcf1f0dbc6d868f3d86787814521cff8"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-08-shiny-600.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-08-shiny-600.webp",
+      "manifest_sha256": "858d2955823d8030ab9077f50a715a7000a08d2c852448d02be05ee3bfb6ebb1"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-08-shiny-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-08-shiny-800.avif",
+      "manifest_sha256": "8af96cc047e40b572fdb00c15fe7a922ac7759c6288d4d3f7ea8a9b5b3d3b63b"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-08-shiny-800.jpg",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-08-shiny-800.jpg",
+      "manifest_sha256": "93f7ca4e880fe9f0ddadd350860673b9be229a75b055689acf516cebdf562205"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-08-shiny-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-08-shiny-800.webp",
+      "manifest_sha256": "424b32d064d7304d3b58a7edee6ce0fadab99f1dc86790c006acddc2ea5f4428"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-1000.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-1000.avif",
+      "manifest_sha256": "bcf3de64a91f0437ef151bfffc05de8017fa66b6f33c54925f7b8ad92a28939f"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-1000.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-1000.webp",
+      "manifest_sha256": "49911cca5e58a2e3861671b36a5a03d8f17d04f052745ea3c73be866f01a7ec3"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-16.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-16.webp",
+      "manifest_sha256": "f696eac506aaefa665b6b3a1dd1fe997c5a96597b6be98af6118158df34cbb32"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-400.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-400.avif",
+      "manifest_sha256": "a6629878c2026ebb6c94e7413e6d6d888937e63473ffbd6ea048330ac6aef52b"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-400.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-400.webp",
+      "manifest_sha256": "402650126ceb2da5c7f008304073788aeebd349a17f2ce0e5d490c462c688dde"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-600.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-600.avif",
+      "manifest_sha256": "0e51ab34c8bd1a0fd95d6374372521d8d93c82f830d5681eca43f3a9002b8ca7"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-600.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-600.webp",
+      "manifest_sha256": "f7d344de11cea62d9f05c650078a36f4b89cd6a7fc1f6277aaed3838d23882a8"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-800.avif",
+      "manifest_sha256": "2f770e99b04bf171d6a1147c3cb37ad6b828487ac632195c3a7576ad41f11c02"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-800.jpg",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-800.jpg",
+      "manifest_sha256": "8ec60f05bc959f3e52f31805c2614bc3b45c137b066ca93414d14059c3ee96bd"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-10-otpustit-i-zarabotat-800.webp",
+      "manifest_sha256": "0f75c349d9960c3710e3621529560fbcb6e29870cd7633233f27ecbd8b4199f5"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-1000.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-1000.avif",
+      "manifest_sha256": "40dfb44c5678b9c7d9e5b3b99a03f3ed353e56066eb4a8b7733f8089bbf0dba4"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-1000.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-1000.webp",
+      "manifest_sha256": "f8b0d006cb0b316e4d13b20a5e8f0019c7b6fc63ff5fffd007d2a516cf914e77"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-16.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-16.webp",
+      "manifest_sha256": "080b09eb198b8f6599526443d9ab0759834af9fcd5d79e674df0642f4c7e4938"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-400.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-400.avif",
+      "manifest_sha256": "93808ac360f946b28009995f0e13732765da1c839ad5623bb4112bdc59131645"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-400.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-400.webp",
+      "manifest_sha256": "e96341ed2324ec4852881812116d3a7a042f9d75545072ff4ac55d5ae488b6c4"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-600.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-600.avif",
+      "manifest_sha256": "dfeb45fcb1dc255ed780d11a3e092dddca9e367998d17cc7df689e9c63df0d8e"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-600.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-600.webp",
+      "manifest_sha256": "b5d6be4e44a3a01dc2d08f8ae77e088ea0f5dbe3d89ea7f53b06856c597478d0"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-800.avif",
+      "manifest_sha256": "30f9cc5762caa257261f066bf0532aab7bd4a2cb3d6dec6a23bce64143b18e4e"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-800.jpg",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-800.jpg",
+      "manifest_sha256": "02cdc0ef0a217b7faaedabb80f69b2571503e953cfd7405cb4fba88ffe127997"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-12-brand-vozmozhnosti-800.webp",
+      "manifest_sha256": "d2b489ed89c9afd86a98e3ba53f57bcdda6fbb4a134b8ba662ed9e069c77473b"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-13-smotret-ryadom-16.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-13-smotret-ryadom-16.webp",
+      "manifest_sha256": "56480af55f559c064e1a107ff5a1853f4ba1ca75017a8b9b28f92e00c4189650"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-13-smotret-ryadom-400.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-13-smotret-ryadom-400.avif",
+      "manifest_sha256": "77e6dca7302d5dfbf9643fce698a38b7cb37898848322e22e172fa7ab701d099"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-13-smotret-ryadom-400.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-13-smotret-ryadom-400.webp",
+      "manifest_sha256": "e7faba40abf8ebe7e8490ec2c2df3a5b3711b2505b1dcf08916a334e89baccf7"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-13-smotret-ryadom-600.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-13-smotret-ryadom-600.avif",
+      "manifest_sha256": "900699bebad266aa16e9878636a3437c6e9836324b04d39374880bb28dada2aa"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-13-smotret-ryadom-600.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-13-smotret-ryadom-600.webp",
+      "manifest_sha256": "51085be5bbd6e495d17cb9a44e712a4424f2552947a08d2b7a0bb93872a1c790"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-13-smotret-ryadom-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-13-smotret-ryadom-800.avif",
+      "manifest_sha256": "abb6bb6123bd6b4cd34a246200b6c8e473caa7b72e8fa5df7d924588bd1475e1"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-13-smotret-ryadom-800.jpg",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-13-smotret-ryadom-800.jpg",
+      "manifest_sha256": "2d6d54849aae823290579fdb3670df5d0f52d74e80f814bf1642163869a05e3f"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-13-smotret-ryadom-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-13-smotret-ryadom-800.webp",
+      "manifest_sha256": "1795b182bff59a8147f31f8d7dc8405364871352e15052bc61db476a752cb724"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-13-smotret-ryadom-846.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-13-smotret-ryadom-846.avif",
+      "manifest_sha256": "fcedbaeef9d66f82ccf4087774d08ad2103139f82f7b92876831592ad3846359"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-13-smotret-ryadom-846.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-13-smotret-ryadom-846.webp",
+      "manifest_sha256": "4324bfd77f4161a6fbfdff1f93cd59927a6d0556e7b986fdf75c14ecfd7d673f"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-14-sobrat-svoyo-16.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-14-sobrat-svoyo-16.webp",
+      "manifest_sha256": "ef7a30ff2a5cca3965aa61225e14bde09e0b72e9034bd2371ae7e2b9683e51c4"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-14-sobrat-svoyo-400.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-14-sobrat-svoyo-400.avif",
+      "manifest_sha256": "931ab742709cee6cf95812c6bc0ca7fab196d601328defffb8bf31ff781a0197"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-14-sobrat-svoyo-400.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-14-sobrat-svoyo-400.webp",
+      "manifest_sha256": "15743d791ca936985c2960593387ca067e4aecb1321bed9a0050ea6cbd0684eb"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-14-sobrat-svoyo-600.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-14-sobrat-svoyo-600.avif",
+      "manifest_sha256": "9803f64071eaae6817037a507eaf31217ee79bc8214b2ce1653720611416f31b"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-14-sobrat-svoyo-600.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-14-sobrat-svoyo-600.webp",
+      "manifest_sha256": "f3618cb7b243101dada7dc3db4d3ea4a2e2afbcf8e89a2403ac5d60a667afb7d"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-14-sobrat-svoyo-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-14-sobrat-svoyo-800.avif",
+      "manifest_sha256": "9c07ff15d9e85c02eeabf9f6a9eb4e9c1b9e8a97f09af8a047726a3cdfb06354"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-14-sobrat-svoyo-800.jpg",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-14-sobrat-svoyo-800.jpg",
+      "manifest_sha256": "18c87de410979915b11cec50feb7a0e9c660790a4b4fc9f45fa6422180e86a41"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-14-sobrat-svoyo-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-14-sobrat-svoyo-800.webp",
+      "manifest_sha256": "4e23a4504b961665167021232d9843c2b856f2c0470db54f6c60c15c2f64b1ab"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-14-sobrat-svoyo-846.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-14-sobrat-svoyo-846.avif",
+      "manifest_sha256": "f9272ed87fcd50e0fcff984caaeb01bfbaa161228bddc37bfdf89cc4c67856c4"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-14-sobrat-svoyo-846.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-14-sobrat-svoyo-846.webp",
+      "manifest_sha256": "5058fcac274fe6426d570b8adf236da1a846505844f95cdf9d8c28ba50e28190"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-15-provesti-opis-16.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-15-provesti-opis-16.webp",
+      "manifest_sha256": "130b547a8c8988d712eed5e3cea3f5a08f5a213045518dd1ff5f458f1b190e6f"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-15-provesti-opis-400.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-15-provesti-opis-400.avif",
+      "manifest_sha256": "8bbf7edfac61bfed832f6efe70b34c0019faac28fe842011abe52842360648fc"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-15-provesti-opis-400.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-15-provesti-opis-400.webp",
+      "manifest_sha256": "2cdf0961bcddbb72579088d6d01e9bfc41891a5f99299b9dec88e554917eee84"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-15-provesti-opis-600.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-15-provesti-opis-600.avif",
+      "manifest_sha256": "64da2a3d434d1e5b8619cf4a235dd2e152e50bdd08920486e5ce4f43ceec8a6b"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-15-provesti-opis-600.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-15-provesti-opis-600.webp",
+      "manifest_sha256": "00ea58e060e17928a6c5ab8cce9bf238f21ef388e4dbd6b9c33e7a992403c51f"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-15-provesti-opis-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-15-provesti-opis-800.avif",
+      "manifest_sha256": "a4c2954568e3624787aa92f0c6e560dccc554e6f4eef6d64b88bfe5ecac4c382"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-15-provesti-opis-800.jpg",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-15-provesti-opis-800.jpg",
+      "manifest_sha256": "f4ad447fe60e4a88fa1faccdcfc031d41c6326f09ab10bb312cb1d9298fb1e08"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-15-provesti-opis-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-15-provesti-opis-800.webp",
+      "manifest_sha256": "992face1e124516e4e6ed9cca0e2c779c17f550d05ae070ec23e57411774da63"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-15-provesti-opis-880.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-15-provesti-opis-880.avif",
+      "manifest_sha256": "679270555794bb2f745be630758df9bd13dde3e220bb2e403222375487b4ffe9"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-15-provesti-opis-880.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-15-provesti-opis-880.webp",
+      "manifest_sha256": "de7456a51d9820c5b5ae22cae2077d1708db5b57eb4f368a9223aa6a5eec06c0"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-16-prodat-1000.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-16-prodat-1000.avif",
+      "manifest_sha256": "058d712cec8fa857c35978fe216414d986787ddb773b2585649b2c31ab82f44d"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-16-prodat-1000.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-16-prodat-1000.webp",
+      "manifest_sha256": "376081dc99d75ba69365a499304fef6127821dd26471bc29cd945754caa3a1da"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-16-prodat-16.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-16-prodat-16.webp",
+      "manifest_sha256": "dabc3313ad5f54bcbad672445e12708d3fa41626de2f154605e1e552a5e3aacb"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-16-prodat-400.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-16-prodat-400.avif",
+      "manifest_sha256": "136a7f11c4481e7ed5d80b3fba81d2a2395261624b23025071fcfaa3058b8643"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-16-prodat-400.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-16-prodat-400.webp",
+      "manifest_sha256": "a4ef03c6de57d57b87354815138aa426bb93bd34dd5479308ae2f81829435930"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-16-prodat-600.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-16-prodat-600.avif",
+      "manifest_sha256": "5219b973c8b6b7b70a0c53790e58a6e548109a424a8e321cd87680c928b2e51b"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-16-prodat-600.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-16-prodat-600.webp",
+      "manifest_sha256": "efde19155c5bf0142752837b148b08ea1c9dacc53d72101d38e9ef6b9c5ae1f6"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-16-prodat-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-16-prodat-800.avif",
+      "manifest_sha256": "54620f8eb783a6a12c6894eae09a0dcfb54046c19cf07a908de91267229dbcbd"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-16-prodat-800.jpg",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-16-prodat-800.jpg",
+      "manifest_sha256": "1ad4395b2473e499f9576b02580c48e6fb5f66d3988c9d00a841acfb305a6f61"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-16-prodat-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-16-prodat-800.webp",
+      "manifest_sha256": "ad62da75353d34291dde4ccb3f84be6fdacd7e0814df007fc6a3bd35964f68e0"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-1000.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-1000.avif",
+      "manifest_sha256": "42b25a9b78e000f3bf0cf27f333554da6355dfa9918fdb89eaae0ac505c961fe"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-1000.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-1000.webp",
+      "manifest_sha256": "0ca544e7fb7610dbbdd45d2f942b0961e46ee5da887ff70fb72510a02393f844"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-16.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-16.webp",
+      "manifest_sha256": "5a871ac24c8fdea9aa52663d8571a19b0fdde010a29c1e82e04a06dc7d3fe05a"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-400.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-400.avif",
+      "manifest_sha256": "d5a89721c58849fa743e599d42cea92094cf383228968c62766f8366f90b682d"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-400.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-400.webp",
+      "manifest_sha256": "a892de1d47accd0f511c9b5b8e08db3754e7153a174c5cc31955f77a60fbc765"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-600.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-600.avif",
+      "manifest_sha256": "4b9edb5ba3edfb137334bcdbefa0eaef164cb4d76b3970ce5f993de587b9603a"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-600.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-600.webp",
+      "manifest_sha256": "271f4c8fe84613271b617d792fdd680e37be6befdaa88e7e47599946408ec275"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-800.avif",
+      "manifest_sha256": "cbdd2f64a88b321d02382f2b229277dcfc6d5c0459a471c9dd78e4b658071b12"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-800.jpg",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-800.jpg",
+      "manifest_sha256": "aef7a837c6c8f91cf7dacaeb9e0fc7205f12eb1c0bba5fe85d0abeef15c32ac7"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-17-brand-vse-obyavleniya-800.webp",
+      "manifest_sha256": "7471bdbbaa1f467040c967982c4354393b9e004df8551cfa9959b5e6fdededff"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-16.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-16.webp",
+      "manifest_sha256": "857d43a3aaa356a29e14eb9e97df00d23c07da98b4a0479419c59a6871798ad7"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-400.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-400.avif",
+      "manifest_sha256": "a3cf570f70c196fe30955b44fe1d57f21aae97324719c952b345ee3e8dccf5c3"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-400.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-400.webp",
+      "manifest_sha256": "c39c104054f12f97165db94e02b9c8d8e67cb9ba7061f9e4c5a743c659a19737"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-600.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-600.avif",
+      "manifest_sha256": "b8bf7b6aa783c796a5d7df22a44a4ffa7a29a957745e0ac0f0a417f9bfd7e691"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-600.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-600.webp",
+      "manifest_sha256": "a8f942eab443ce898250238dc59cbf1ed9bb5d09ed7ba3e21848036128717dc9"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-800.avif",
+      "manifest_sha256": "5fff452fd3f21230fd54d7866e984bfddc5c37b4ba7e30150d072af669f77e45"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-800.jpg",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-800.jpg",
+      "manifest_sha256": "64cd41d6130b4b88f613cb284360e4e3cdf48496d0d4b415bf8344b0c7e3cc7a"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-800.webp",
+      "manifest_sha256": "14f22e5915b0d3d877ab105b3bc9cec51f550af28f6921717ef7bec2f4391a41"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-920.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-920.avif",
+      "manifest_sha256": "d1c180dfb271e6dff9adc8bbee8c30bcc2320b3f672ebabaf918de51d128576f"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-920.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-18-brand-pokupaj-prodavaj-920.webp",
+      "manifest_sha256": "eaf60d24363e7245a927578de3cfe118138152b63ffdc51db53a8ce344f66155"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-1000.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-1000.avif",
+      "manifest_sha256": "371bfc9b5c88a131d70bf1c794e234f3dea6c73d0f66dc95b4529e51aa0d08e8"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-1000.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-1000.webp",
+      "manifest_sha256": "786e6fdd1f954c392c6ec94a830f71c67a21fb1c56c40604e7d00a2645e97f8d"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-16.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-16.webp",
+      "manifest_sha256": "d12d4f4b90daca64079f742797152b00989eab49215f8887c0403e53d5ffddaa"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-400.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-400.avif",
+      "manifest_sha256": "af9270c132fbb36ff8d1bad4fe1e004160a07e0182e7531faee420c1fdeccb7c"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-400.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-400.webp",
+      "manifest_sha256": "3ad228573a6c013959bf2e9f41a78f7d770a228e73f1dcf644600f17fea36259"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-600.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-600.avif",
+      "manifest_sha256": "47c329e983737d8ff527346e146e78cb87879176b3e7bf3910850ef74c67a74e"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-600.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-600.webp",
+      "manifest_sha256": "464ea3c3b7455f35bbbf6628f0bfdc2ea39d448df07a8f44377049d2c37f994f"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-800.avif",
+      "manifest_sha256": "125b22c28b51d68e3cb0ca8b577098539ca468360dbd64dba002f7b4e66672e7"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-800.jpg",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-800.jpg",
+      "manifest_sha256": "e6edd41cbed52e7d7e62e270cd50ee3521386bad13a0032efe7a43de6d037be3"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-19-brand-vsya-rossiya-800.webp",
+      "manifest_sha256": "4e28ec9603e6258e3c2189bdfabfba07a4f57fb6953d2714e50f52ca0c51221b"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-1000.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-1000.avif",
+      "manifest_sha256": "7cfebc9f1370ddc9777ebb7ff063cade3b3855090ced9aff5ea9f06f1b74c17f"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-1000.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-1000.webp",
+      "manifest_sha256": "353b2eebd549059e94cd53e0c27410e6baef6e02d47e234b071fd97873c647cc"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-16.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-16.webp",
+      "manifest_sha256": "993d71d9c68e17e1027efa7a2d72c88e4086e76d519730d44d8a436391e565c5"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-400.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-400.avif",
+      "manifest_sha256": "77b93fec9b4e96e8668bcc363d06495f32ef8287f2419cb3281fd4bbcbd54749"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-400.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-400.webp",
+      "manifest_sha256": "54bdd3683726b441020be88367fb90f2a93eb733be7207f92b67643340752ea2"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-600.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-600.avif",
+      "manifest_sha256": "a65637c3b9a62569cd8f34b2760f3254e03e9bd2000971366391ac2b09350e33"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-600.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-600.webp",
+      "manifest_sha256": "76ca92e80449995a084f8d2abd956abc5d976610f3589cb18e94489e6073e165"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-800.avif",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-800.avif",
+      "manifest_sha256": "c7bab5119692cb7d3ef12d53be1ba772d8365e4104af8406fcd7ca17e10dc570"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-800.jpg",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-800.jpg",
+      "manifest_sha256": "da77855fcc1c2e185b1567370de57e13f2cba705794a43183227e6215676aa20"
+    },
+    {
+      "source_name": "www/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-800.webp",
+      "resolved_target": "private/web-files/assets/home/img/promo/vs-promo-20-brand-lyubimye-veshchi-800.webp",
+      "manifest_sha256": "56a457887db3d3848be624b17a0123045e4ca3ac7affe50014559b4affcca963"
+    },
+    {
+      "source_name": "www/assets/home/img/rutube-logo.svg",
+      "resolved_target": "private/web-files/assets/home/img/rutube-logo.svg",
+      "manifest_sha256": "d271433e7ef7d4e4675dd6a1f33008254996549861b04d5f7dae4c6ed627174b"
+    },
+    {
+      "source_name": "www/assets/home/img/stores/store-appgallery.svg",
+      "resolved_target": "private/web-files/assets/home/img/stores/store-appgallery.svg",
+      "manifest_sha256": "997c9ced55297e71ee1429465685624f9a72302310509bd62d1ba8ab72a02790"
+    },
+    {
+      "source_name": "www/assets/home/img/stores/store-appstore.svg",
+      "resolved_target": "private/web-files/assets/home/img/stores/store-appstore.svg",
+      "manifest_sha256": "830a29325498c8d7a4140f6abc0bc1d91e3693f92321b60a1d267b36271470ea"
+    },
+    {
+      "source_name": "www/assets/home/img/stores/store-galaxy.webp",
+      "resolved_target": "private/web-files/assets/home/img/stores/store-galaxy.webp",
+      "manifest_sha256": "dbf3a77d33c8e1def64b46e23e68480d4960a037381c590581b0e4a951ae7a6b"
+    },
+    {
+      "source_name": "www/assets/home/img/stores/store-googleplay.svg",
+      "resolved_target": "private/web-files/assets/home/img/stores/store-googleplay.svg",
+      "manifest_sha256": "4277a35ec9954283d5537cf069cb142a6933704938b9b33fea2658d85dc08dd4"
+    },
+    {
+      "source_name": "www/assets/home/img/stores/store-rustore.svg",
+      "resolved_target": "private/web-files/assets/home/img/stores/store-rustore.svg",
+      "manifest_sha256": "dfe6b70dfb7ee68b44ac625b92a08311c8ac69c434809e66fd06e23a8ffed610"
+    },
+    {
+      "source_name": "www/assets/home/img/telegram-logo.svg",
+      "resolved_target": "private/web-files/assets/home/img/telegram-logo.svg",
+      "manifest_sha256": "8c7ce44ab84c5b5f01b8f116837a5487ca79a1291c03f5e2c52b783d6996375c"
+    },
+    {
+      "source_name": "www/assets/home/img/vk-logo.svg",
+      "resolved_target": "private/web-files/assets/home/img/vk-logo.svg",
+      "manifest_sha256": "1811053dc0f3b262fe387618d3497f596aa7caff78f4bf8ea792c16c36a67ac2"
+    },
+    {
+      "source_name": "www/assets/home/img/vkvideo-logo.svg",
+      "resolved_target": "private/web-files/assets/home/img/vkvideo-logo.svg",
+      "manifest_sha256": "b4ef19ed1781aaab83534fab1924c8ab3cb245445e3e123dba26fab67fc35bc8"
+    },
+    {
+      "source_name": "www/assets/home/saved-searches.js",
+      "resolved_target": "private/web-files/assets/home/saved-searches.js",
+      "manifest_sha256": "196d005ee386fc1e60e636cf4e363dd9b29fe73e8982be6f91fb004814a4e90e"
+    },
+    {
+      "source_name": "www/assets/home/sl-base.min.css",
+      "resolved_target": "private/web-files/assets/home/sl-base.min.css",
+      "manifest_sha256": "c271a40d9203336615a6d0e715154398aa9f3cf9dc56d1408868de777c2bad46"
+    },
+    {
+      "source_name": "www/assets/home/sl-v1.min.css",
+      "resolved_target": "private/web-files/assets/home/sl-v1.min.css",
+      "manifest_sha256": "620f763cf6144d68f3405817c9685e55c408b804e4f7459490bad705e1c2d48d"
+    },
+    {
+      "source_name": "www/assets/home/sl.min.js",
+      "resolved_target": "private/web-files/assets/home/sl.min.js",
+      "manifest_sha256": "79fe07ebc06b2c907e2c4b83e1eddb776e8d488743802dba5f6ece90ced20a8a"
+    },
+    {
+      "source_name": "www/assets/home/tvba.min.css",
+      "resolved_target": "private/web-files/assets/home/tvba.min.css",
+      "manifest_sha256": "047a51d4323161cba4826acbafb5b56ff0407b300e32e4c5d70a4c1924ced7d9"
+    },
+    {
+      "source_name": "www/assets/home/vs-acct.min.css",
+      "resolved_target": "private/web-files/assets/home/vs-acct.min.css",
+      "manifest_sha256": "2b0df55c0bf4a2251c6dae74ae99074c09f7037c4f587200c1a15f48691ba56e"
+    },
+    {
+      "source_name": "www/assets/home/vs-askhelp.min.js",
+      "resolved_target": "private/web-files/assets/home/vs-askhelp.min.js",
+      "manifest_sha256": "287503ef5f7d7fcc88a3798740726131001c1282e91572e19c6374515cd0c6df"
+    },
+    {
+      "source_name": "www/assets/home/vs-fav-session.min.js",
+      "resolved_target": "private/web-files/assets/home/vs-fav-session.min.js",
+      "manifest_sha256": "9284f49360583bed793e41d7b494c3c3a81cabafb89d61f5c82604a547082387"
+    },
+    {
+      "source_name": "www/assets/home/vs-promo.min.css",
+      "resolved_target": "private/web-files/assets/home/vs-promo.min.css",
+      "manifest_sha256": "179c7e6f67ba8ae591562418620e2d4d73b5b222d8af72505d1c3eb2f1c30a8b"
+    },
+    {
+      "source_name": "www/assets/home/vs-promo.min.js",
+      "resolved_target": "private/web-files/assets/home/vs-promo.min.js",
+      "manifest_sha256": "0ca04a42cf03325ef79df1b46963739bd501157b32d1e67416572c90df7b438e"
+    },
+    {
+      "source_name": "www/assets/legal-local.css",
+      "resolved_target": "private/web-files/assets/legal-local.css",
+      "manifest_sha256": "df07c199d03a6e2cda8d7affac4be1f6fc4b406061e7411beba8d7acf20e9218"
+    },
+    {
+      "source_name": "www/assets/owner-ad-withdrawal.js",
+      "resolved_target": "private/web-files/assets/owner-ad-withdrawal.js",
+      "manifest_sha256": "c05844271455d34ec8f231a946c0b63cf810c74e1c79a1d723bc7166fdd96ca4"
+    },
+    {
+      "source_name": "www/assets/password-visibility.css",
+      "resolved_target": "private/web-files/assets/password-visibility.css",
+      "manifest_sha256": "6bfa4988d9bdc135d866ccf4d7939674d7afb51bdeda6783d8a2837dfcf402dc"
+    },
+    {
+      "source_name": "www/assets/password-visibility.js",
+      "resolved_target": "private/web-files/assets/password-visibility.js",
+      "manifest_sha256": "d5d61cccb271a1c309c1560b7fa78456370667f964d9af0f0f2f32d5ee3b93bf"
+    },
+    {
+      "source_name": "www/assets/site38/hero-about.webp",
+      "resolved_target": "private/web-files/assets/site38/hero-about.webp",
+      "manifest_sha256": "b09ff5a49e4f94e3f04dbb16540ceadfd96e96ee134e85f67803703f5b25b10a"
+    },
+    {
+      "source_name": "www/assets/site38/hero-apps.webp",
+      "resolved_target": "private/web-files/assets/site38/hero-apps.webp",
+      "manifest_sha256": "fe494f88a0acb6d1ada004116b0c5b0c4ed6e017145b1b132089ec539706894a"
+    },
+    {
+      "source_name": "www/assets/site38/hero-contacts.webp",
+      "resolved_target": "private/web-files/assets/site38/hero-contacts.webp",
+      "manifest_sha256": "c2985d9a6bf2d69a9d4d2f4641ec8361de095509fdbf8e0ca3a933e36ae7ca91"
+    },
+    {
+      "source_name": "www/assets/site38/hero-help.webp",
+      "resolved_target": "private/web-files/assets/site38/hero-help.webp",
+      "manifest_sha256": "366b73086ad830af779693124e236fe655f498adf13cdcf846469b37f691f188"
+    },
+    {
+      "source_name": "www/assets/site38/hero-safety.webp",
+      "resolved_target": "private/web-files/assets/site38/hero-safety.webp",
+      "manifest_sha256": "4d1b2e52bf4d6f6e0300dc2f81a749c882a3632e980da9a817d85683b12d69e6"
+    },
+    {
+      "source_name": "www/assets/site38/hero-values.webp",
+      "resolved_target": "private/web-files/assets/site38/hero-values.webp",
+      "manifest_sha256": "3bb2246dce202b8e5ec2ab10584dc902f3e6157b00c72c2340b699148e80df1b"
+    },
+    {
+      "source_name": "www/assets/site38/local-support.css",
+      "resolved_target": "private/web-files/assets/site38/local-support.css",
+      "manifest_sha256": "89e225a559dba34c49f29b2636394acc072232900affb3758d65a3bd020e97f9"
+    },
+    {
+      "source_name": "www/assets/site38/store-appgallery.svg",
+      "resolved_target": "private/web-files/assets/site38/store-appgallery.svg",
+      "manifest_sha256": "997c9ced55297e71ee1429465685624f9a72302310509bd62d1ba8ab72a02790"
+    },
+    {
+      "source_name": "www/assets/site38/store-appstore.svg",
+      "resolved_target": "private/web-files/assets/site38/store-appstore.svg",
+      "manifest_sha256": "830a29325498c8d7a4140f6abc0bc1d91e3693f92321b60a1d267b36271470ea"
+    },
+    {
+      "source_name": "www/assets/site38/store-galaxy.webp",
+      "resolved_target": "private/web-files/assets/site38/store-galaxy.webp",
+      "manifest_sha256": "dbf3a77d33c8e1def64b46e23e68480d4960a037381c590581b0e4a951ae7a6b"
+    },
+    {
+      "source_name": "www/assets/site38/store-googleplay.svg",
+      "resolved_target": "private/web-files/assets/site38/store-googleplay.svg",
+      "manifest_sha256": "4277a35ec9954283d5537cf069cb142a6933704938b9b33fea2658d85dc08dd4"
+    },
+    {
+      "source_name": "www/assets/site38/store-rustore.svg",
+      "resolved_target": "private/web-files/assets/site38/store-rustore.svg",
+      "manifest_sha256": "dfe6b70dfb7ee68b44ac625b92a08311c8ac69c434809e66fd06e23a8ffed610"
+    },
+    {
+      "source_name": "www/assets/site38/vs-site38.min.css",
+      "resolved_target": "private/web-files/assets/site38/vs-site38.min.css",
+      "manifest_sha256": "bbe5490cf63988a154c90a56f1935daffd9d037b14aa5e90e8f2741e5e09e002"
+    },
+    {
+      "source_name": "www/assets/travel/vs-travel.min.css",
+      "resolved_target": "private/web-files/assets/travel/vs-travel.min.css",
+      "manifest_sha256": "266ba802c437dedb6cac0c202833bd10fb68756fb28240e4da6fd136ba79a5f4"
+    },
+    {
+      "source_name": "www/assets/travel/vs-travel.min.js",
+      "resolved_target": "private/web-files/assets/travel/vs-travel.min.js",
+      "manifest_sha256": "44b69ed518806579ce867940d5c4a02d6f867c0ff675d64cd27841082c16966b"
+    },
+    {
+      "source_name": "www/assets/vs-my-ads.min.css",
+      "resolved_target": "private/web-files/assets/vs-my-ads.min.css",
+      "manifest_sha256": "5413ffb129e33fc4ce7c6aff1ac08c087894e0de354f62c6a3510575447f7c7f"
+    },
+    {
+      "source_name": "www/board-dispatch.php",
+      "resolved_target": "public_html/board-dispatch.php",
+      "manifest_sha256": "aa7c9d40850c91fe43c95f662da1aad56af4cc7d2be3f5d5e2ad1d3a9ce2fc3e"
+    },
+    {
+      "source_name": "www/bootstrap.php",
+      "resolved_target": "public_html/bootstrap.php",
+      "manifest_sha256": "1527010ffbff84c211bdcd395ba862bcfbaa5d2771f8fc60737c47be3b840aa0"
+    },
+    {
+      "source_name": "www/client-agreements-api.php",
+      "resolved_target": "public_html/client-agreements-api.php",
+      "manifest_sha256": "d929b3450669ea62f241920a976c7dd5f1d50a007bfd2cc4057ebb818ea8a2fe"
+    },
+    {
+      "source_name": "www/client-correction-entry.php",
+      "resolved_target": "public_html/client-correction-entry.php",
+      "manifest_sha256": "b7d579a5b9909f6f36316fcfcfc381b055020ff8d3083e380536391aedea9f9b"
+    },
+    {
+      "source_name": "www/client-draft-recover-entry.php",
+      "resolved_target": "public_html/client-draft-recover-entry.php",
+      "manifest_sha256": "0d227c727b096d8e57c65736cf3fe5d6977adce9a904e533b03d62ba218b7506"
+    },
+    {
+      "source_name": "www/client-draft-v3-entry.php",
+      "resolved_target": "public_html/client-draft-v3-entry.php",
+      "manifest_sha256": "5aa799400948790a12193b7c13d9ab8552cf2997a2c2696379177846bb2776bf"
+    },
+    {
+      "source_name": "www/client-entry.php",
+      "resolved_target": "public_html/client-entry.php",
+      "manifest_sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711"
+    },
+    {
+      "source_name": "www/client-local-router.php",
+      "resolved_target": "public_html/client-local-router.php",
+      "manifest_sha256": "10e6b41513e56146739ce656a0294d636e8ec2d388c0421a09c9d69d796603ef"
+    },
+    {
+      "source_name": "www/client-messages-api.php",
+      "resolved_target": "public_html/client-messages-api.php",
+      "manifest_sha256": "fb29e10aaf9edf1ceff3dc44c653f61dfdbe256c2ebb299ca34b03a603aea982"
+    },
+    {
+      "source_name": "www/client-photo-http-entry.php",
+      "resolved_target": "public_html/client-photo-http-entry.php",
+      "manifest_sha256": "1d283eb7e38bf0632db982591d92d86b265534ce4153c4ed91beaed4e84fc3b3"
+    },
+    {
+      "source_name": "www/client-photo-recover-entry.php",
+      "resolved_target": "public_html/client-photo-recover-entry.php",
+      "manifest_sha256": "b360e297ec6075d13afc8071aad1e351140fa4b213ca9e2733a09c7b1c478559"
+    },
+    {
+      "source_name": "www/client-reviews-entry.php",
+      "resolved_target": "public_html/client-reviews-entry.php",
+      "manifest_sha256": "af104612de68a11a59e6158d4dc6cacc302a9058ea117eb7a5b59b38a8585510"
+    },
+    {
+      "source_name": "www/client-saved-searches-api.php",
+      "resolved_target": "public_html/client-saved-searches-api.php",
+      "manifest_sha256": "a554f6587bf3fbd9400f5f33a918541ec281cfb913fec3e1353e3c38349e6288"
+    },
+    {
+      "source_name": "www/client-security-device-entry.php",
+      "resolved_target": "public_html/client-security-device-entry.php",
+      "manifest_sha256": "439d054fab27e7a3e18fa043cb9bbc36c510d6962e090e6825af28c0c2176dcc"
+    },
+    {
+      "source_name": "www/client-settlement-suggest-entry.php",
+      "resolved_target": "public_html/client-settlement-suggest-entry.php",
+      "manifest_sha256": "0dbf7e2857a02c06cd6c0418328b0de910e5b12dc3ef9215ac3a195570df103e"
+    },
+    {
+      "source_name": "www/client-snapshot-entry.php",
+      "resolved_target": "public_html/client-snapshot-entry.php",
+      "manifest_sha256": "54d969a991edf24fc238f7203aa2dfbb00e39c070c28cda83e18801421243e93"
+    },
+    {
+      "source_name": "www/client-submit-entry.php",
+      "resolved_target": "public_html/client-submit-entry.php",
+      "manifest_sha256": "93ef176247d541a90a22d7078fab1ff4f8886a3f04835e9ae32844ef5ea0d435"
+    },
+    {
+      "source_name": "www/client-test-pending-entry.php",
+      "resolved_target": "public_html/client-test-pending-entry.php",
+      "manifest_sha256": "f1c59158017e80c2ef7182906895512d6097840685d3413dc46f267c5a1b3171"
+    },
+    {
+      "source_name": "www/css/vs-fav.min.css",
+      "resolved_target": "private/web-files/css/vs-fav.min.css",
+      "manifest_sha256": "ef0d0f79629c1f451ee8430be95d0ca868b190a318820d136771fc41bfa43d16"
+    },
+    {
+      "source_name": "www/css/vs-ui.min.css",
+      "resolved_target": "private/web-files/css/vs-ui.min.css",
+      "manifest_sha256": "0efd68b5a3f57368b1465eca823a828c7a67f4ce8f385c53e1ff3fb6ea080f1a"
+    },
+    {
+      "source_name": "www/customer-bootstrap.php",
+      "resolved_target": "public_html/customer-bootstrap.php",
+      "manifest_sha256": "8a7deadef6c544c32d333b3c274aa3cf59241370acd10fa1a5f4c2c27f72db75"
+    },
+    {
+      "source_name": "www/customer-dispatch.php",
+      "resolved_target": "public_html/customer-dispatch.php",
+      "manifest_sha256": "f0e25d7ee51e7d5d5ed8c060b7a1aecbdb30904b9cc2c77d63a41266cc91a147"
+    },
+    {
+      "source_name": "www/favorites-customer-entry.php",
+      "resolved_target": "public_html/favorites-customer-entry.php",
+      "manifest_sha256": "35343f5238622ea9aef4af8e27e95af9025dcd11e00964cbd8df1e99e4548063"
+    },
+    {
+      "source_name": "www/full-customer-shop-sso-entry.php",
+      "resolved_target": "public_html/full-customer-shop-sso-entry.php",
+      "manifest_sha256": "752808a781015324ff470195cd0bc304ad8361f7884ddc4cba3ac4b84be75ff6"
+    },
+    {
+      "source_name": "www/full-staff-shop-sso-entry.php",
+      "resolved_target": "public_html/full-staff-shop-sso-entry.php",
+      "manifest_sha256": "fbbb6478dd65e22c4ad25a91cc2820318b9977f95e1f4f4f79ae2327c7b5b4fe"
+    },
+    {
+      "source_name": "www/full-staff-shop-start.php",
+      "resolved_target": "public_html/full-staff-shop-start.php",
+      "manifest_sha256": "a24ba77267322916458e2a219987f711b249a81f5e6878d345a25d0d14193be5"
+    },
+    {
+      "source_name": "www/img/brand/vs-bg-pattern.svg",
+      "resolved_target": "private/web-files/img/brand/vs-bg-pattern.svg",
+      "manifest_sha256": "e6f52375c066e933f357847b3abf37cb2bde18d88c20fb78bf2fb8456f60415a"
+    },
+    {
+      "source_name": "www/includes/vs_board_security.php",
+      "resolved_target": "public_html/includes/vs_board_security.php",
+      "manifest_sha256": "d44887496b5352d34190be9fecfbd3571445f2115e45e2585126fe341df943f3"
+    },
+    {
+      "source_name": "www/includes/vs_local_transport.php",
+      "resolved_target": "public_html/includes/vs_local_transport.php",
+      "manifest_sha256": "61cf3d1aafc08774cf367af491f1aed8fe6aec396a2593bb84e72a1ffda44b2c"
+    },
+    {
+      "source_name": "www/index.php",
+      "resolved_target": "public_html/index.php",
+      "manifest_sha256": "7adf843f60d9ed2c8f2bef0ac56fa924cc4a759038aa5a11c37eeaa9e3e6dd98"
+    },
+    {
+      "source_name": "www/legal-route-entry.php",
+      "resolved_target": "public_html/legal-route-entry.php",
+      "manifest_sha256": "ee46f649d24a4bf3f38a122f515a6240140a0273912d55764036db750067c9e7"
+    },
+    {
+      "source_name": "www/lib/BoardDraftDictionary.php",
+      "resolved_target": "public_html/lib/BoardDraftDictionary.php",
+      "manifest_sha256": "603d526edf12ac0b1c98d47f6d4f235804fff2bb17db01c72c1f14bc7820c2bb"
+    },
+    {
+      "source_name": "www/lib/ClientBusinessVerification.php",
+      "resolved_target": "public_html/lib/ClientBusinessVerification.php",
+      "manifest_sha256": "2ce1b15eac4cd03774b80418bdb3fc71fc859bf1b7bcc3301fc25f1ac18f5645"
+    },
+    {
+      "source_name": "www/lib/ClientMessageAddress.php",
+      "resolved_target": "public_html/lib/ClientMessageAddress.php",
+      "manifest_sha256": "41ff47d305db8d5540516f63e01e9e902f94fb4328cb7b5479215c9e639e654d"
+    },
+    {
+      "source_name": "www/lib/ClientNotifications.php",
+      "resolved_target": "public_html/lib/ClientNotifications.php",
+      "manifest_sha256": "a2bbb2a3fd250ae9d89dd469f7fd74af3457ee5c1d5d90c0e7a7b335fdb0e37c"
+    },
+    {
+      "source_name": "www/lib/ClientPage.php",
+      "resolved_target": "public_html/lib/ClientPage.php",
+      "manifest_sha256": "a77d580f4bedb69833446eca882cf4475825662960cac5f64c00234e63f021ab"
+    },
+    {
+      "source_name": "www/lib/ClientRegistrationAdapter.php",
+      "resolved_target": "public_html/lib/ClientRegistrationAdapter.php",
+      "manifest_sha256": "36bbab76eda100861118a78796efa66d112bcad1f23c89440a85d62df335835d"
+    },
+    {
+      "source_name": "www/lib/ClientRegistrationWelcome.php",
+      "resolved_target": "public_html/lib/ClientRegistrationWelcome.php",
+      "manifest_sha256": "a3759d5c577cb8fe60390fb9fef6c2bbf7abbc9aef4447a1e0440b2f003f81ef"
+    },
+    {
+      "source_name": "www/lib/ClientRuntime.php",
+      "resolved_target": "public_html/lib/ClientRuntime.php",
+      "manifest_sha256": "d90402f9d828540c67d12dc2fffc3f1c76a2d43230d1c0b040d917deba042706"
+    },
+    {
+      "source_name": "www/lib/ClientSavedSearches.php",
+      "resolved_target": "public_html/lib/ClientSavedSearches.php",
+      "manifest_sha256": "dbede63e19aca8d3194106d7022e33e4298e0f94137086383c09afcac7f55089"
+    },
+    {
+      "source_name": "www/lib/ClientViksaleId.php",
+      "resolved_target": "public_html/lib/ClientViksaleId.php",
+      "manifest_sha256": "90633601b699abe3803aceaa1955a8b28082a695ede9bc264dba82f14e4d8979"
+    },
+    {
+      "source_name": "www/lib/DraftIntentScope.php",
+      "resolved_target": "public_html/lib/DraftIntentScope.php",
+      "manifest_sha256": "79b22d6ec8b42dea5744aa287b637fe6cfa43d144a06d4820ee9f47f80e2913c"
+    },
+    {
+      "source_name": "www/lib/NativeOtp.php",
+      "resolved_target": "public_html/lib/NativeOtp.php",
+      "manifest_sha256": "5ecf87489ccdd0d9b50518c591848c097bbc44c9774494391798ceef3c40defc"
+    },
+    {
+      "source_name": "www/lib/NativeRegistrationValidation.php",
+      "resolved_target": "public_html/lib/NativeRegistrationValidation.php",
+      "manifest_sha256": "7dd53726dc291f257006efaaaef631409a577ffa75085e61796e549ca1819db4"
+    },
+    {
+      "source_name": "www/lib/dash/BoardSavedViews.php",
+      "resolved_target": "public_html/lib/dash/BoardSavedViews.php",
+      "manifest_sha256": "e0722818379018a8931fa5cc4fddaf378e26bf6ff065ed56d23c70faef10a804"
+    },
+    {
+      "source_name": "www/lib/dash/BoardStaffNotes.php",
+      "resolved_target": "public_html/lib/dash/BoardStaffNotes.php",
+      "manifest_sha256": "2d4da75e446f771ce55fc492148664baba92328707d51b106081f28437afec71"
+    },
+    {
+      "source_name": "www/lib/dash/BoardToday.php",
+      "resolved_target": "public_html/lib/dash/BoardToday.php",
+      "manifest_sha256": "fbeb705865238eccbcc7e59621809d4be7dd0f476eaea3f27ffcc722bb71e009"
+    },
+    {
+      "source_name": "www/lib/dash/VsAdminGuard.php",
+      "resolved_target": "public_html/lib/dash/VsAdminGuard.php",
+      "manifest_sha256": "c2ea94312a927cf9a7633faccaf956a3e80f15ba3df313f2223c58b5bcc558eb"
+    },
+    {
+      "source_name": "www/lib/dash/VsDashAccess.php",
+      "resolved_target": "public_html/lib/dash/VsDashAccess.php",
+      "manifest_sha256": "ce416ff06e4a909a9e64a06f2ef6a11bf278df75c3458f74cb8a2895bfc483ae"
+    },
+    {
+      "source_name": "www/lib/dash/config59.php",
+      "resolved_target": "public_html/lib/dash/config59.php",
+      "manifest_sha256": "b8d8ffa875ec0b0b2ad95bee8da7af7f3c764ac61e72b104f49d3af540f9a216"
+    },
+    {
+      "source_name": "www/pages/legal-local/advertise.html",
+      "resolved_target": "private/web-files/pages/legal-local/advertise.html",
+      "manifest_sha256": "7a5921b30a475782fdced7799c1efcb0b03b9c7071ea224a37e456397b569fcc"
+    },
+    {
+      "source_name": "www/pages/legal-local/agreement.html",
+      "resolved_target": "private/web-files/pages/legal-local/agreement.html",
+      "manifest_sha256": "5d324471c3b0610ffe1fc97af5baed480f75757fe5e3b25316bdfe56e33914e2"
+    },
+    {
+      "source_name": "www/pages/legal-local/api.html",
+      "resolved_target": "private/web-files/pages/legal-local/api.html",
+      "manifest_sha256": "5ee4f1f7b03eaf51d6c866b0e03527896cddc2036b989d7d827b4b72168479a3"
+    },
+    {
+      "source_name": "www/pages/legal-local/auto-requirements.html",
+      "resolved_target": "private/web-files/pages/legal-local/auto-requirements.html",
+      "manifest_sha256": "a1363d4c4497cfc95a510db8485347b6b40a1c43902a8b19b731d428ad9e6953"
+    },
+    {
+      "source_name": "www/pages/legal-local/banned-items.html",
+      "resolved_target": "private/web-files/pages/legal-local/banned-items.html",
+      "manifest_sha256": "fa54ad963eecc282ebe18bcc984491e1eb7348b385cfcc9abfadc5491ba3f6ee"
+    },
+    {
+      "source_name": "www/pages/legal-local/communication-rules.html",
+      "resolved_target": "private/web-files/pages/legal-local/communication-rules.html",
+      "manifest_sha256": "33289fb8ed646e806e6c03edd669933897d119d89cf9fe19c8833c0cc4a5473c"
+    },
+    {
+      "source_name": "www/pages/legal-local/consent-digest.html",
+      "resolved_target": "private/web-files/pages/legal-local/consent-digest.html",
+      "manifest_sha256": "e43146df2896d0608264915d8311e8e7ca0924d24d6486c9709f08bc859d88cd"
+    },
+    {
+      "source_name": "www/pages/legal-local/cookie-consent.html",
+      "resolved_target": "private/web-files/pages/legal-local/cookie-consent.html",
+      "manifest_sha256": "bf5a78eb64aa873ac5f7ec120ea87a59ac51d8fd702209e24a6633fe91c438aa"
+    },
+    {
+      "source_name": "www/pages/legal-local/cookies.html",
+      "resolved_target": "private/web-files/pages/legal-local/cookies.html",
+      "manifest_sha256": "ac4ecbb5fac785e99e7cc707b428cb25a05c984e808594f65a5f8eb86d0afb5b"
+    },
+    {
+      "source_name": "www/pages/legal-local/copyright-protection.html",
+      "resolved_target": "private/web-files/pages/legal-local/copyright-protection.html",
+      "manifest_sha256": "9c36ccdf4eedde15ebabfa2fd4b50ac9f30b378af358069328ed971df0ed4379"
+    },
+    {
+      "source_name": "www/pages/legal-local/data-protection.html",
+      "resolved_target": "private/web-files/pages/legal-local/data-protection.html",
+      "manifest_sha256": "10ee67aed2cf162b0998f17518590a9f31864700b86f7edaa30290b704a1774e"
+    },
+    {
+      "source_name": "www/pages/legal-local/deal-tips.html",
+      "resolved_target": "private/web-files/pages/legal-local/deal-tips.html",
+      "manifest_sha256": "422dd8c3465c43d8b88b8c60960fd086eaa5ea8fe8dacf688b51a4220135a244"
+    },
+    {
+      "source_name": "www/pages/legal-local/goods-requirements.html",
+      "resolved_target": "private/web-files/pages/legal-local/goods-requirements.html",
+      "manifest_sha256": "7f4d9ad70f50e8e35bf82129bfaef19c7583d591088c10a718d3abc97ef6f3c7"
+    },
+    {
+      "source_name": "www/pages/legal-local/how-to-buy.html",
+      "resolved_target": "private/web-files/pages/legal-local/how-to-buy.html",
+      "manifest_sha256": "25902299bb75050ee1d231af3e5f7828bbd563767ce9a58106516f6a00bddcae"
+    },
+    {
+      "source_name": "www/pages/legal-local/how-to-sell.html",
+      "resolved_target": "private/web-files/pages/legal-local/how-to-sell.html",
+      "manifest_sha256": "ab3b671a7ddadd923291bbcc837535f01cadda170654595c1c80ef6002e01ef9"
+    },
+    {
+      "source_name": "www/pages/legal-local/items-quality.html",
+      "resolved_target": "private/web-files/pages/legal-local/items-quality.html",
+      "manifest_sha256": "02764e5242a926f9230697eb6f5810a5f4b9584c293ab17358a39772ee543666"
+    },
+    {
+      "source_name": "www/pages/legal-local/job-requirements.html",
+      "resolved_target": "private/web-files/pages/legal-local/job-requirements.html",
+      "manifest_sha256": "97af473c2c24a53135cdf005cd137716633ef2d20ffac333fe5987fb099d9894"
+    },
+    {
+      "source_name": "www/pages/legal-local/launch-promo.html",
+      "resolved_target": "private/web-files/pages/legal-local/launch-promo.html",
+      "manifest_sha256": "2e4b2c8829099cb98b782e712822804ec4c8e46db02a36da19577245df97ac3f"
+    },
+    {
+      "source_name": "www/pages/legal-local/listing-limits.html",
+      "resolved_target": "private/web-files/pages/legal-local/listing-limits.html",
+      "manifest_sha256": "36f348ae747e2a971b3c20864b6d31f2b7133ed5b7131e50946609291080b8df"
+    },
+    {
+      "source_name": "www/pages/legal-local/listing-policy.html",
+      "resolved_target": "private/web-files/pages/legal-local/listing-policy.html",
+      "manifest_sha256": "6f6275b834cfe32947c6b4af5b3540aedaa21a24d637712b67fac5470f83262d"
+    },
+    {
+      "source_name": "www/pages/legal-local/marketing-consent.html",
+      "resolved_target": "private/web-files/pages/legal-local/marketing-consent.html",
+      "manifest_sha256": "d0bdd790b0c5b535a77b113d5c4d49457ef6b3ce2cb22a0f6fa1d75fbf567225"
+    },
+    {
+      "source_name": "www/pages/legal-local/partners.html",
+      "resolved_target": "private/web-files/pages/legal-local/partners.html",
+      "manifest_sha256": "fe00659a159978c0b9ece4ddbe4d3676a76c368e049a7c5efbf3f8a8725c2147"
+    },
+    {
+      "source_name": "www/pages/legal-local/personal-data-consent.html",
+      "resolved_target": "private/web-files/pages/legal-local/personal-data-consent.html",
+      "manifest_sha256": "37f0922d4d1e48df5b3a7add3eea334b3a88774c9221a569c537e27236307d37"
+    },
+    {
+      "source_name": "www/pages/legal-local/posting-rules.html",
+      "resolved_target": "private/web-files/pages/legal-local/posting-rules.html",
+      "manifest_sha256": "be47902c13aa431c662095932c115e6b65030edf7f970e6a01e525f7cfbc67b5"
+    },
+    {
+      "source_name": "www/pages/legal-local/privacy-policy.html",
+      "resolved_target": "private/web-files/pages/legal-local/privacy-policy.html",
+      "manifest_sha256": "e2a52705fd79ef28efa5edb7fb650e64ff9559ef48c8604107edc5ecf9599e9e"
+    },
+    {
+      "source_name": "www/pages/legal-local/prohibited-items.html",
+      "resolved_target": "private/web-files/pages/legal-local/prohibited-items.html",
+      "manifest_sha256": "6c37e0f3e65b2c20d667637c46d2b202e25800a7136be67bedd8bbd01c6a004e"
+    },
+    {
+      "source_name": "www/pages/legal-local/protected-number.html",
+      "resolved_target": "private/web-files/pages/legal-local/protected-number.html",
+      "manifest_sha256": "ec21ab444deb3f6cfe6cd66cef3382f4a40a98a4aa8c6bba3f8824767c41b135"
+    },
+    {
+      "source_name": "www/pages/legal-local/publication-consent.html",
+      "resolved_target": "private/web-files/pages/legal-local/publication-consent.html",
+      "manifest_sha256": "8c2dff15f6175d9cc864203cbd07a14ba4fce3d0c367abc75fd0c743716583ce"
+    },
+    {
+      "source_name": "www/pages/legal-local/ranking-ads.html",
+      "resolved_target": "private/web-files/pages/legal-local/ranking-ads.html",
+      "manifest_sha256": "49408fb9c22f5b496f7d98bdb9b3dee6b7eb646eb327d530a6cddf31a176c057"
+    },
+    {
+      "source_name": "www/pages/legal-local/rating-principles.html",
+      "resolved_target": "private/web-files/pages/legal-local/rating-principles.html",
+      "manifest_sha256": "5569c9dbe4f8d8e0fa312f7d65baaef90b8d8d26dbd7b9a39cf3bc85418be4c6"
+    },
+    {
+      "source_name": "www/pages/legal-local/realty-requirements.html",
+      "resolved_target": "private/web-files/pages/legal-local/realty-requirements.html",
+      "manifest_sha256": "b33e375c898fd35d1411290f2ca36051a863cb9a82e1b63405f2b8b2a2b52a59"
+    },
+    {
+      "source_name": "www/pages/legal-local/rec-technologies.html",
+      "resolved_target": "private/web-files/pages/legal-local/rec-technologies.html",
+      "manifest_sha256": "c89d7177257996e7fa6803695398d17fa158b258d09af79b17aa05d6535e7145"
+    },
+    {
+      "source_name": "www/pages/legal-local/reviews-complaints.html",
+      "resolved_target": "private/web-files/pages/legal-local/reviews-complaints.html",
+      "manifest_sha256": "c61d9f34f32e100f5e956ae6d97d3613cc6910a3ae84c72c43a596a25ab5bf58"
+    },
+    {
+      "source_name": "www/pages/legal-local/scam-alert.html",
+      "resolved_target": "private/web-files/pages/legal-local/scam-alert.html",
+      "manifest_sha256": "743c9531cb8166ae03faae3b892bd48d591412b486979e108b1b979fbaf32dc6"
+    },
+    {
+      "source_name": "www/pages/legal-local/services-agreement.html",
+      "resolved_target": "private/web-files/pages/legal-local/services-agreement.html",
+      "manifest_sha256": "f3a4cdfff78dd3653920dbb7c21a37464b282e3ca7a983b96be3549d47b03014"
+    },
+    {
+      "source_name": "www/pages/legal-local/services-requirements.html",
+      "resolved_target": "private/web-files/pages/legal-local/services-requirements.html",
+      "manifest_sha256": "bc2e03727db18d9e30ab1e301d169710654206a83eca7e956db9a2e49a950260"
+    },
+    {
+      "source_name": "www/pages/legal-local/supporter.html",
+      "resolved_target": "private/web-files/pages/legal-local/supporter.html",
+      "manifest_sha256": "2f98b546a10d9f6d6f6f30e62972aa7c61df48bd33153d424b32bd66bf04ac22"
+    },
+    {
+      "source_name": "www/pages/legal-local/terms-of-use.html",
+      "resolved_target": "private/web-files/pages/legal-local/terms-of-use.html",
+      "manifest_sha256": "5968879e82a060e52cd75d3726d66bd59582f8fa83cec9396055c31a11cce404"
+    },
+    {
+      "source_name": "www/pages/legal-local/viksale-id.html",
+      "resolved_target": "private/web-files/pages/legal-local/viksale-id.html",
+      "manifest_sha256": "c7a87dfab0799d68736fa83c461e2c458b83292a6f1430deff58a6b349ada786"
+    },
+    {
+      "source_name": "www/public-support-entry.php",
+      "resolved_target": "public_html/public-support-entry.php",
+      "manifest_sha256": "017c753ac0186d72d7a8796047198dfc9593bd96a3d6526cdbc29f7077a50ddc"
+    },
+    {
+      "source_name": "www/router.php",
+      "resolved_target": "public_html/router.php",
+      "manifest_sha256": "fb9243a2cc362bdb157a1dccd212735eaf00ef220083c187e849f0691e8bb952"
+    },
+    {
+      "source_name": "www/src/BoardPublicDocumentation.php",
+      "resolved_target": "public_html/src/BoardPublicDocumentation.php",
+      "manifest_sha256": "9b3e487aeb8d2d0643c0425c07dc48353582d21fbf357ded564d25c5cbb64cad"
+    },
+    {
+      "source_name": "www/src/ClientDraftSubmission.php",
+      "resolved_target": "public_html/src/ClientDraftSubmission.php",
+      "manifest_sha256": "9ca873159a4dc7c632fd30c50cb9d679e94594fe22adfbea6caefe9790911e15"
+    },
+    {
+      "source_name": "www/src/NativeAddAdValidation.php",
+      "resolved_target": "public_html/src/NativeAddAdValidation.php",
+      "manifest_sha256": "6d9ad6e04c53c9be0b9b4ca48ed2debe20986bb465f971dab3acc00017a9a8b1"
+    },
+    {
+      "source_name": "www/src/PublicAdProvider.php",
+      "resolved_target": "public_html/src/PublicAdProvider.php",
+      "manifest_sha256": "9132502742a094a4a22bfb996eb8791075176af5e077f367b2aa36858b6ea917"
+    },
+    {
+      "source_name": "www/src/PublicHomeProvider.php",
+      "resolved_target": "public_html/src/PublicHomeProvider.php",
+      "manifest_sha256": "d0990c554399606ed20088f36614ccc38d300f15b43b6d80a6a902c27b313b78"
+    },
+    {
+      "source_name": "www/src/PublishedListingPhotos.php",
+      "resolved_target": "public_html/src/PublishedListingPhotos.php",
+      "manifest_sha256": "ef0527f1e88ab1c38f445c8ae3f22e8aafb28908899bab0b6d4a1d0a3cd1ed29"
+    },
+    {
+      "source_name": "www/src/SubmissionFault.php",
+      "resolved_target": "public_html/src/SubmissionFault.php",
+      "manifest_sha256": "f79051e6edb374a9f13e76971ea9d6806759945d057d4f7e74d77a7caf767af0"
+    },
+    {
+      "source_name": "www/staff-dispatch.php",
+      "resolved_target": "public_html/staff-dispatch.php",
+      "manifest_sha256": "97a3729dce76b39e260661c2d5e901d0e4a0702ed36d32bf35a9c85b92b1212d"
+    },
+    {
+      "source_name": "www/templates/account-ads.php",
+      "resolved_target": "public_html/templates/account-ads.php",
+      "manifest_sha256": "8af0a973857537a466684617a08416c7e235415875757cc27b5589085a89d54f"
+    },
+    {
+      "source_name": "www/templates/account-business.php",
+      "resolved_target": "public_html/templates/account-business.php",
+      "manifest_sha256": "d95d1daac37702495af24335b3de0955f7d04a8279c80429637bddce7c1e9ebe"
+    },
+    {
+      "source_name": "www/templates/account-favorites.php",
+      "resolved_target": "public_html/templates/account-favorites.php",
+      "manifest_sha256": "d4a51d10ce3cc8a41e771b9a1a7e8c692350955e8c5d3950a7437c2f9267d2be"
+    },
+    {
+      "source_name": "www/templates/account-header.php",
+      "resolved_target": "public_html/templates/account-header.php",
+      "manifest_sha256": "3c6c51e960948b99e9af6af1a0b5c75e66a529d512093b53e07bcebfe73d9e7d"
+    },
+    {
+      "source_name": "www/templates/account-messages.php",
+      "resolved_target": "public_html/templates/account-messages.php",
+      "manifest_sha256": "449226f8ddb28785935356949ce897cec041ca113d2ea63218c60d19164c6860"
+    },
+    {
+      "source_name": "www/templates/account-navigation.php",
+      "resolved_target": "public_html/templates/account-navigation.php",
+      "manifest_sha256": "307292e84cebf27972f8e3c6403dfefc421d486f8b9a75d07936048147d94185"
+    },
+    {
+      "source_name": "www/templates/account-notifications.php",
+      "resolved_target": "public_html/templates/account-notifications.php",
+      "manifest_sha256": "c94f8b9bac62ae68790240dec095f97337a68fd34fa658de6c7c3661335bdc56"
+    },
+    {
+      "source_name": "www/templates/account-orders.php",
+      "resolved_target": "public_html/templates/account-orders.php",
+      "manifest_sha256": "b2251362d827bd4a4b1b5733b2f64d8f4c087202cc060e15550b5014bf66f520"
+    },
+    {
+      "source_name": "www/templates/account-overview.php",
+      "resolved_target": "public_html/templates/account-overview.php",
+      "manifest_sha256": "626302e334b18e1abcbbaaeed2ddea3f639fe2efdc6e4c960bff864e2a706bf7"
+    },
+    {
+      "source_name": "www/templates/account-profile.php",
+      "resolved_target": "public_html/templates/account-profile.php",
+      "manifest_sha256": "6a7caad6c6771c8660a29ed195f80b2e159848f41b74298e65d6ba4e59947179"
+    },
+    {
+      "source_name": "www/templates/account-reviews.php",
+      "resolved_target": "public_html/templates/account-reviews.php",
+      "manifest_sha256": "9a5417abf68403e9e7af6d198bf80857495066ef643f83ab9bc5f6be24fa39a4"
+    },
+    {
+      "source_name": "www/templates/account-security.php",
+      "resolved_target": "public_html/templates/account-security.php",
+      "manifest_sha256": "44906f8613740b4d5b0f892e938b738bf38a80a9f57ff1252a17fa595dba0838"
+    },
+    {
+      "source_name": "www/templates/account-viksale-id-card.php",
+      "resolved_target": "public_html/templates/account-viksale-id-card.php",
+      "manifest_sha256": "6034cea42e482ca4c0aa33d7d6b16777368dd71da596993b69df659fe733aa10"
+    },
+    {
+      "source_name": "www/templates/account-viksale-id.php",
+      "resolved_target": "public_html/templates/account-viksale-id.php",
+      "manifest_sha256": "c5ae3cec3348d9b905f5218551dd16d5bf11f44b24e42b7e6080cf51beeac058"
+    },
+    {
+      "source_name": "www/templates/ad-detail.php",
+      "resolved_target": "public_html/templates/ad-detail.php",
+      "manifest_sha256": "8fcf35f9edbc8fc19fc94db659edc5ea13d50ed67cdaaeed03f0293e665c8209"
+    },
+    {
+      "source_name": "www/templates/category-catalog.php",
+      "resolved_target": "public_html/templates/category-catalog.php",
+      "manifest_sha256": "e83060f789532df4d6a7cc1230d46b20465854f726752fe08120021536931bf9"
+    },
+    {
+      "source_name": "www/templates/category-results.php",
+      "resolved_target": "public_html/templates/category-results.php",
+      "manifest_sha256": "9cec692f692cea4f1f4ab6504b791e9095b2b30973d02c0a336d63cc51d732c7"
+    },
+    {
+      "source_name": "www/templates/client-addad.php",
+      "resolved_target": "public_html/templates/client-addad.php",
+      "manifest_sha256": "1d7246fe317bddd5c117169b947f598baa05fadf993fbeb6b7305522d3d8117a"
+    },
+    {
+      "source_name": "www/templates/client-correction.php",
+      "resolved_target": "public_html/templates/client-correction.php",
+      "manifest_sha256": "767da8f2e9314eda3e1e71d6907486bcb00ba18f74934aac8b75fde0f6e56d3c"
+    },
+    {
+      "source_name": "www/templates/docs-index69.php",
+      "resolved_target": "public_html/templates/docs-index69.php",
+      "manifest_sha256": "1516513619cdaa25067b9b8e7b71b4bdf396f264a42b36fbdffe468f0cf7f896"
+    },
+    {
+      "source_name": "www/templates/home-assets.php",
+      "resolved_target": "public_html/templates/home-assets.php",
+      "manifest_sha256": "0dd365bb1dadbc51b687994fe362ddf15dbd450dc18090c6ec6acf2cc63eea4b"
+    },
+    {
+      "source_name": "www/templates/home-symbols.php",
+      "resolved_target": "public_html/templates/home-symbols.php",
+      "manifest_sha256": "ac87401893abfddf962d41977489f032376371ffdb57e7824493d112b2c40618"
+    },
+    {
+      "source_name": "www/templates/home-travel-strip.php",
+      "resolved_target": "public_html/templates/home-travel-strip.php",
+      "manifest_sha256": "1ab8f93cf315bf6c59ce9faf9591117467421b2fc7f032469d29881ae1e72d46"
+    },
+    {
+      "source_name": "www/templates/home-vitrine.php",
+      "resolved_target": "public_html/templates/home-vitrine.php",
+      "manifest_sha256": "f9aea69b0326e075a4cb85ecaadf9e3512811bc004fbb719e04c7025f51d5233"
+    },
+    {
+      "source_name": "www/templates/login-page.php",
+      "resolved_target": "public_html/templates/login-page.php",
+      "manifest_sha256": "f5f84322e32de092515dd06c1f6f123d50316b93474eb32352f65efec650de58"
+    },
+    {
+      "source_name": "www/templates/registration-welcome.php",
+      "resolved_target": "public_html/templates/registration-welcome.php",
+      "manifest_sha256": "a52a177317581510445f50496f734ee40930ccb996bea6786d6ba441df16954c"
+    },
+    {
+      "source_name": "www/templates/site38-support-source.json",
+      "resolved_target": "private/web-files/templates/site38-support-source.json",
+      "manifest_sha256": "5303df69976e4db30f6b790da4673e0cf9c7eb80675b447d0a065ccd0759702b"
+    },
+    {
+      "source_name": "www/templates/staff-categories-readonly.php",
+      "resolved_target": "public_html/templates/staff-categories-readonly.php",
+      "manifest_sha256": "a9838b0514eb407b997e6f065f03d19c7b10722f88744b0bb2df3f53d6336698"
+    },
+    {
+      "source_name": "www/templates/staff-fields-readonly.php",
+      "resolved_target": "public_html/templates/staff-fields-readonly.php",
+      "manifest_sha256": "fff679416054e4b5da82ca8eda848463bf58413b47ef0ecf5f32e5afafdb9f5c"
+    },
+    {
+      "source_name": "www/templates/staff-test-pending.php",
+      "resolved_target": "public_html/templates/staff-test-pending.php",
+      "manifest_sha256": "81eeab76121870cd40178528ab871962d5dabf68d827ac038ae87f6056642997"
+    },
+    {
+      "source_name": "www/templates/support-dialog.php",
+      "resolved_target": "public_html/templates/support-dialog.php",
+      "manifest_sha256": "32223ae50e5a68d0a924c44f29eebf53102e3b81c9a47173d4a982a10e1f52f6"
+    },
+    {
+      "source_name": "www/templates/travel-page-body.php",
+      "resolved_target": "public_html/templates/travel-page-body.php",
+      "manifest_sha256": "a8e119edae7c34d461a6832e46b6589a893ed6517a27fa650e09a907ed702eb3"
+    },
+    {
+      "source_name": "www/travel-api-entry.php",
+      "resolved_target": "public_html/travel-api-entry.php",
+      "manifest_sha256": "4238d8a2b2803a028132843fae8a13e99c6b54535dda9b5eb2d63f7802a68c9c"
+    },
+    {
+      "source_name": "www/travel-entry.php",
+      "resolved_target": "public_html/travel-entry.php",
+      "manifest_sha256": "aa344ae49ae284f65fd04fc5a672bce251edf04a60f7450940f5ed2a6dc750d4"
+    }
+  ],
+  "missing": [],
+  "mismatched": [
+    {
+      "source_name": "www/.htaccess",
+      "resolved_target": "public_html/.htaccess",
+      "manifest_sha256": "d726490c289a2f5af91e146f4731faf2abb32bd4e1174eb4cef399d288b8be82",
+      "candidate_sha256": "152b0b813a2442fdc7b397e9e9c02c17b3db62b60946daa9c24e0ed4e3751a57",
+      "baseline_sha256": "152b0b813a2442fdc7b397e9e9c02c17b3db62b60946daa9c24e0ed4e3751a57",
+      "guest_patch_target": false
+    },
+    {
+      "source_name": "www/__viksale_dispatch.php",
+      "resolved_target": "public_html/__viksale_dispatch.php",
+      "manifest_sha256": "da4602f886bd42fc253a271404bc99cac7aae5f6b7b12cecc1a283160b7d53bf",
+      "candidate_sha256": "83c8ae624d50a6984b5b726b22808cab8d29e0cfad1809855c1dfa156781ee31",
+      "baseline_sha256": "a65145b48bd1a88c3492a0c91678fd8dd0881d82e442edd6d04fbb854f0cf826",
+      "guest_patch_target": true
+    }
+  ],
+  "host_only": [
+    {
+      "source_name": "www/config/database.php",
+      "resolved_target": "public_html/config/database.php",
+      "manifest_sha256": "40b677b2ec8f3a58979bb6c2ad79f9314c0aa73b6950c276cd977799922a50be",
+      "classification": "HOST_ONLY_CONFIGURATION_NOT_CAPTURED",
+      "content_or_metadata_lookup": false,
+      "values_generated": false
+    },
+    {
+      "source_name": "www/config/public.php",
+      "resolved_target": "public_html/config/public.php",
+      "manifest_sha256": "51208fc9aa4a4996574bd3daef60ac80a5e33042daf7911009c7321c9eebe167",
+      "classification": "HOST_ONLY_CONFIGURATION_NOT_CAPTURED",
+      "content_or_metadata_lookup": false,
+      "values_generated": false
+    }
+  ],
+  "intentionally_omitted": [
+    {
+      "source_name": "private/pending-test-v1/GEO_RECEIPT.json",
+      "resolved_target": "private/pending-test-v1/GEO_RECEIPT.json",
+      "manifest_sha256": "d66ea2932817604db5f84c9f9903b3ba33ec5329e90e018306fa491258250171",
+      "classification": "LOCAL_FIXTURE_INPUT_NOT_HOSTED_RUNTIME_REQUIREMENT",
+      "contents_read_or_packaged": false,
+      "runtime_blocker_asserted": false
+    },
+    {
+      "source_name": "private/pending-test-v1/RESOURCE_METADATA.json",
+      "resolved_target": "private/pending-test-v1/RESOURCE_METADATA.json",
+      "manifest_sha256": "8e1ab5f8facba537af0795d27f34c8557092c9806b552a5f9dbf1688ea6db8d7",
+      "classification": "LOCAL_FIXTURE_INPUT_NOT_HOSTED_RUNTIME_REQUIREMENT",
+      "contents_read_or_packaged": false,
+      "runtime_blocker_asserted": false
+    },
+    {
+      "source_name": "private/pending-test-v1/RESOURCE_PLAN.json",
+      "resolved_target": "private/pending-test-v1/RESOURCE_PLAN.json",
+      "manifest_sha256": "adfde7b13a1cd81f0b767fd1df214a00919620a1c74f620b30c73462bfae6ebf",
+      "classification": "LOCAL_FIXTURE_INPUT_NOT_HOSTED_RUNTIME_REQUIREMENT",
+      "contents_read_or_packaged": false,
+      "runtime_blocker_asserted": false
+    },
+    {
+      "source_name": "private/pending-test-v1/RESOURCE_RECEIPT.json",
+      "resolved_target": "private/pending-test-v1/RESOURCE_RECEIPT.json",
+      "manifest_sha256": "4a9b23b9beb62c2c718f6d37cdf1cdb4e603b90b1573f10ef7e8d0037a098e92",
+      "classification": "LOCAL_FIXTURE_INPUT_NOT_HOSTED_RUNTIME_REQUIREMENT",
+      "contents_read_or_packaged": false,
+      "runtime_blocker_asserted": false
+    },
+    {
+      "source_name": "private/pending-test-v1/TEST_EDITION.json",
+      "resolved_target": "private/pending-test-v1/TEST_EDITION.json",
+      "manifest_sha256": "9c3de25a3e26a84b13406329b3f55c572f2d0c62850f9cf1fb4235d0b025083e",
+      "classification": "LOCAL_FIXTURE_INPUT_NOT_HOSTED_RUNTIME_REQUIREMENT",
+      "contents_read_or_packaged": false,
+      "runtime_blocker_asserted": false
+    },
+    {
+      "source_name": "private/pending-test-v1/goods_schema.json",
+      "resolved_target": "private/pending-test-v1/goods_schema.json",
+      "manifest_sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914",
+      "classification": "LOCAL_FIXTURE_INPUT_NOT_HOSTED_RUNTIME_REQUIREMENT",
+      "contents_read_or_packaged": false,
+      "runtime_blocker_asserted": false
+    },
+    {
+      "source_name": "private/shop-strip/README.md",
+      "resolved_target": "private/shop-strip/README.md",
+      "manifest_sha256": "3b98983044c2385cac1d2c035cc05bf9cbe8bbaa1b79c75f008e1a1f42d20d22",
+      "classification": "DOCUMENTATION_NOT_RUNTIME_INPUT",
+      "contents_read_or_packaged": false,
+      "runtime_blocker_asserted": false
+    },
+    {
+      "source_name": "private/travel/data/travel_places.json",
+      "resolved_target": "private/travel/data/travel_places.json",
+      "manifest_sha256": "156b7520398f4f383029bfd359705eeb90c417bb833281936eeff095fd1bfbb8",
+      "classification": "POSSIBLE_IMPORT_SEED_NOT_ESTABLISHED_RUNTIME_FILE",
+      "contents_read_or_packaged": false,
+      "runtime_blocker_asserted": false
+    }
+  ],
+  "runtime_verified": false,
+  "limit": "Structural candidate-byte comparison only. The original manifest is preserved in rollback/evidence; exactly two approved SHA values are reconciled for the isolated candidate. Any other mismatch remains open, never automatically repinned."
+}

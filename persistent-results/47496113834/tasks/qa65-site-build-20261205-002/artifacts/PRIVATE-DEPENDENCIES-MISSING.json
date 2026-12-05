@@ -1,0 +1,226 @@
+[
+  {
+    "path": "private/hosting/BoardHostedDraftCategories.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Auth:658,701,728,983: формы/создание/смена категории.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 658,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 701,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 728,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 983,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedDraftFields.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_AND_FEATURE_CONDITIONAL_REQUIRED",
+    "condition": "Auth:653,855,918,984: форма, upload, features-save, смена категории.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 653,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 855,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 918,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 984,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedDraftPublication.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_AND_FEATURE_CONDITIONAL_REQUIRED",
+    "condition": "Auth:534,673,834: correction, дополнительная доступность публикации и сама публикация; разные условия, не глобальная обязательность.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 534,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 673,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 834,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedDraftSettlement.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Auth:954/1046: suggest и сохранение населённого пункта после guards.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 1046,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 954,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedDraftUpload.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "ROUTE_REQUIRED",
+    "condition": "Auth:652 и 854: чтение полной формы черновика и upload; require до available(). Отсутствие не закрывается флагом доступности.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 652,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      },
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 854,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedFavorites.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "REQUIRED_ON_MODULE_LOAD",
+    "condition": "Auth:19 подключает файл независимо от активного маршрута избранного.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 19,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  },
+  {
+    "path": "private/hosting/BoardHostedServicePurchases.php",
+    "availability": "MISSING_FROM_SELECTED_SOURCE_SETS",
+    "variant": "PORTABLE_AUTH_OBSERVED_REFERENCES_ONLY",
+    "required_in_narrow_qa63_contract": false,
+    "original_requirement": "REQUIRED_ON_MODULE_LOAD",
+    "condition": "Auth:20 подключает файл независимо от available() функции заказов/сделок.",
+    "evidence": [
+      {
+        "source": "private/hosting/BoardHostedClientAuth.php",
+        "line": 20,
+        "verification": "REQUIRE_TARGET_CONFIRMED",
+        "source_provenance": "verified_complete_server_archive",
+        "source_sha256": "31f9b62bab788ab781c91b460fcd53d1afc11405a2ce11a8d4ce119461a5baf9"
+      }
+    ],
+    "historical_timeweb_status": "MISSING",
+    "historical_timeweb_bytes": null,
+    "current_host_verified": false,
+    "missing_scope": "Root paths in two snapshot archives plus pinned23; nested copies and uninspected packages not declared absent.",
+    "same_basename_candidates_not_applied": []
+  }
+]

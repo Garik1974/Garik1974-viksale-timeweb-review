@@ -1,0 +1,486 @@
+[
+  {
+    "input": "host-receipts/host-phase2-receipt.json",
+    "sha256": "a9af77e2bcaae16a010d84cc162e7ba7e404d680fd3c6173fc2d2653f8b8078b",
+    "receipt": {
+      "schema": "viksale.qa65.host-source-receipt/v1",
+      "status": "COMPLETE",
+      "phase": 2,
+      "approved_public_contact_proof_sha256": "c1ad6a3d04511bd435f84c7658db4998af10d7c0bc0d710d36f3f610370417ae",
+      "every_contact_requires_approved_source_hash": true,
+      "phase1_php_not_reopened": 30,
+      "allowlist_sha256": "89bbd253257d6f175f36cc0421320b765f95c1016b0adc1accc6d2b622daae68",
+      "application_executed": false,
+      "sql_executed": false,
+      "http_executed": false,
+      "host_files_written": false,
+      "protected_config_db_accessed": false,
+      "portable_missing_paths_not_accessed": 7,
+      "unobserved_php_paths_not_accessed": 4,
+      "stable_and_source_read_only": true,
+      "skipped": [
+        {
+          "path": "private/web-files/account/assets/vs-enter.min.js",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/admin2/help/index.html",
+          "categories": [
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/advertise.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/agreement.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/api.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/listing-policy.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/marketing-consent.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        }
+      ],
+      "selected_ui": 41,
+      "selected_php": 0,
+      "exported_files": 34,
+      "exported_source_bytes": 896050,
+      "scan_scope": "Original secret markers remain blocking; every email/phone hash must match approved public source; unknown contact hashes and values are not exported; not exhaustive PII proof",
+      "encoding": "base64(zlib(json))",
+      "compressed_bytes": 313629,
+      "compressed_sha256": "e20321e93c0ae630bf7da157d3c679b0967453095f8295f44a5380c37a01a369",
+      "encoded_chars": 418172,
+      "page_chars": 6000,
+      "pages": 70
+    }
+  },
+  {
+    "input": "host-receipts/host-phase3-receipt.json",
+    "sha256": "075d9c693dcf4777a24d928bd41937369fd9c4697260dfc96efbfe6efbef05e9",
+    "receipt": {
+      "schema": "viksale.qa65.host-source-receipt/v1",
+      "status": "COMPLETE",
+      "phase": 3,
+      "allowlist_sha256": "2dd3ab4f77a855c16a713d150eca081cca3bad13c29d5c51113471a101c9da9e",
+      "application_executed": false,
+      "sql_executed": false,
+      "http_executed": false,
+      "host_files_written": false,
+      "protected_config_db_accessed": false,
+      "stable_and_source_read_only": true,
+      "skipped": [],
+      "selected_ui": 0,
+      "selected_php": 87,
+      "exported_files": 87,
+      "exported_source_bytes": 821706,
+      "source_manifest_sha256": "b1339787ad55e90cc9c8d6e4a5646a79ede7bcdcb42fb7c94273f76230857797",
+      "scan_scope": "Original conservative secret and contact markers; flagged sources excluded before hash/export; not exhaustive PII proof",
+      "encoding": "base64(zlib(json))",
+      "compressed_bytes": 316320,
+      "compressed_sha256": "e4a66165cd1a2660010f413ecb49d8e24b5497459018ac6da7f2604f61c55a3e",
+      "encoded_chars": 421760,
+      "page_chars": 6000,
+      "pages": 71
+    }
+  },
+  {
+    "input": "host-receipts/host-phase4-receipt.json",
+    "sha256": "06009c27d4770d94ad865f2b17b2eca9c7a38a4ec090038ed659f03c0f1156fb",
+    "receipt": {
+      "schema": "viksale.qa65.host-source-receipt/v1",
+      "status": "COMPLETE",
+      "phase": 4,
+      "allowlist_sha256": "40beec581ce66ff2ddc8c4f59d060a3dcfbd80324cf42a850af48f512e72c4ca",
+      "application_executed": false,
+      "sql_executed": false,
+      "http_executed": false,
+      "host_files_written": false,
+      "protected_config_db_accessed": false,
+      "stable_and_source_read_only": true,
+      "skipped": [
+        {
+          "path": "public_html/.htaccess",
+          "categories": [
+            "EXPECTED_SOURCE_PIN_CHANGED"
+          ],
+          "bytes": 5153,
+          "observed_sha256": "152b0b813a2442fdc7b397e9e9c02c17b3db62b60946daa9c24e0ed4e3751a57"
+        }
+      ],
+      "selected_ui": 0,
+      "selected_php": 0,
+      "selected_runtime_resources": 9,
+      "exported_files": 8,
+      "exported_source_bytes": 419535,
+      "source_manifest_sha256": "b1339787ad55e90cc9c8d6e4a5646a79ede7bcdcb42fb7c94273f76230857797",
+      "scan_scope": "Pinned static runtime dictionaries/schema and access rules only; secret/contact markers blocking; credential directives omitted; fixtures and import records not selected",
+      "encoding": "base64(zlib(json))",
+      "compressed_bytes": 56453,
+      "compressed_sha256": "01cf077fbf3ac3e63332d23af311af75af41e08c621298b4c1c7874758547faa",
+      "encoded_chars": 75272,
+      "page_chars": 6000,
+      "pages": 13
+    }
+  },
+  {
+    "input": "host-receipts/host-phase5-receipt.json",
+    "sha256": "19dd2b81a1eac7078ac597b5c7e0e6e7bc74f5d73b27637944bd61b3f9f333bc",
+    "receipt": {
+      "schema": "viksale.qa65.host-source-receipt/v1",
+      "status": "COMPLETE",
+      "phase": 5,
+      "base_public_contact_proof_sha256": "c1ad6a3d04511bd435f84c7658db4998af10d7c0bc0d710d36f3f610370417ae",
+      "reviewed_contact_policy_sha256": "ed78633b01c28a3118f27dd2b0a73fd2551acd55375fbe53b0df2882b379fc48",
+      "every_contact_requires_reviewed_policy": true,
+      "phase1_php_not_reopened": 30,
+      "allowlist_sha256": "13054ad9de84d41f776be7c64b178a3be04d0da18c4e5762862a6ca8c8933646",
+      "application_executed": false,
+      "sql_executed": false,
+      "http_executed": false,
+      "host_files_written": false,
+      "protected_config_db_accessed": false,
+      "portable_missing_paths_not_accessed": 7,
+      "unobserved_php_paths_not_accessed": 4,
+      "stable_and_source_read_only": true,
+      "skipped": [],
+      "selected_ui": 7,
+      "selected_php": 0,
+      "exported_files": 7,
+      "exported_source_bytes": 357277,
+      "scan_scope": "Unchanged secret markers; exact seven UI pins; preserved public hashes or the explicit phase5 functional-role/template policy; other contacts skipped without values/hashes; not exhaustive PII proof",
+      "encoding": "base64(zlib(json))",
+      "compressed_bytes": 126577,
+      "compressed_sha256": "0636c3e9600473dfaef3514318f794e6e29fd180c7b628650d420c1fdf78610e",
+      "encoded_chars": 168772,
+      "page_chars": 6000,
+      "pages": 29
+    }
+  },
+  {
+    "input": "host-receipts/host-source-receipt.json",
+    "sha256": "3fb6c05d1e83a98036f24fd0082cbfeb80f4fc8ef5350aa5f5a8fef7459a76f6",
+    "receipt": {
+      "schema": "viksale.qa65.host-source-receipt/v1",
+      "status": "COMPLETE",
+      "allowlist_sha256": "ae213fbf327481843bace96eb1f865dab7a8052ef3bcefc972e46a138ae8f629",
+      "application_executed": false,
+      "sql_executed": false,
+      "http_executed": false,
+      "host_files_written": false,
+      "protected_config_db_accessed": false,
+      "portable_missing_paths_not_accessed": 7,
+      "unobserved_php_paths_not_accessed": 4,
+      "stable_and_source_read_only": true,
+      "skipped": [
+        {
+          "path": "private/web-files/account/assets/vs-enter.min.js",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/admin2/help/index.html",
+          "categories": [
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/advertise.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/agreement.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/api.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/auto-requirements.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/banned-items.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/communication-rules.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/consent-digest.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/cookie-consent.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/cookies.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/copyright-protection.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/data-protection.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/deal-tips.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/goods-requirements.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/how-to-buy.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/how-to-sell.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/items-quality.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/job-requirements.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/launch-promo.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/listing-limits.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/listing-policy.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/marketing-consent.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/partners.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/personal-data-consent.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/posting-rules.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/privacy-policy.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/prohibited-items.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/protected-number.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/publication-consent.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/ranking-ads.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/rating-principles.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/realty-requirements.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/rec-technologies.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/scam-alert.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/services-agreement.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/services-requirements.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/supporter.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/terms-of-use.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/pages/legal-local/viksale-id.html",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        },
+        {
+          "path": "private/web-files/templates/site38-support-source.json",
+          "categories": [
+            "POTENTIAL_PERSONAL_EMAIL",
+            "POTENTIAL_PHONE"
+          ]
+        }
+      ],
+      "selected_ui": 104,
+      "selected_php": 30,
+      "exported_files": 93,
+      "exported_source_bytes": 944922,
+      "scan_scope": "Conservative patterns; flagged files excluded before content hashes/export; not exhaustive PII proof",
+      "encoding": "base64(zlib(json))",
+      "compressed_bytes": 414548,
+      "compressed_sha256": "bd0902dd0673239ec57bdecc325530c023f78b284d8528d6323dcbbdc31d2641",
+      "encoded_chars": 552732,
+      "page_chars": 6000,
+      "pages": 93
+    }
+  }
+]

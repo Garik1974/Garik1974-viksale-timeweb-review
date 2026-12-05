@@ -1,0 +1,11 @@
+server.modules=( "mod_openssl", "mod_rewrite", "mod_cgi" )
+server.document-root="@WEBROOT@"
+server.bind="127.0.0.1"
+server.port=@PORT@
+server.errorlog="@PRIVATE@/web.log"
+server.pid-file="@PRIVATE@/web.pid"
+ssl.engine="enable"
+ssl.pemfile="@PRIVATE@/tls.crt"
+ssl.privkey="@PRIVATE@/tls.key"
+cgi.assign=( ".php" => "@WRAPPER@" )
+url.rewrite-once=( "^/api/v7/shop/(?:cart-set|checkout|orders)(\\?.*)?$" => "/index.php$1", "^/api/v7/admin/dash-shop(\\?.*)?$" => "/index.php$1" )

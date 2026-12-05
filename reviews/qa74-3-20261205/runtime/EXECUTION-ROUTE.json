@@ -1,0 +1,88 @@
+{
+  "schema": "viksale.qa743.execution-route/v1",
+  "baseline": "93449b4e27d460b40b1834c1d9051a5a61401bf5",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_private_verified": true,
+  "route": "Existing GitHub Actions Sandbox task submission protocol version1",
+  "source_protocol_path": "docs/TASK_SUBMISSION_PROTOCOL.md",
+  "source_protocol_git_blob_sha1": "3f4124d043c60a3ead7913158bf4ebd0d0b3c872",
+  "dispatch_workflow_git_blob_sha1": "553f924250ec5aed4ac7eb832ab678e30c4c7526",
+  "dispatch_worker_git_blob_sha1": "9a786185dddfe49facdbe9b5a2ec1d7a0f4d92d6",
+  "separate_runs": true,
+  "cloud_agent_v2_job": false,
+  "no_write_to_cloud_agent_repository": true,
+  "no_write_to_copy_viksale": true,
+  "cloud_agent_instruction_mirror_verified": {
+    "version": "1.2.7",
+    "source_repository": "Garik1974/chatgpt-cloud-agent",
+    "source_branch": "main",
+    "all_sizes_and_sha256_verified": true,
+    "documents": [
+      {
+        "path": "CHATGPT_CLOUD_AGENT_PROMPT_RU.md",
+        "bytes": 83530,
+        "sha256": "1df4880436a07d34cc250a7c179e92d768942681592ca05f82ad52eb43a74918",
+        "git_blob_sha1": "59670e9ad440e70c1e1988788f0f52770fcca7df",
+        "unchanged_from_qa74": true
+      },
+      {
+        "path": "CLOUD_AGENT_PROTOCOL_RU.md",
+        "bytes": 34270,
+        "sha256": "66f40b0f6b0dc5a653a3d9eb72906c3aeda2b053c163bbfe2501cea331f06695",
+        "git_blob_sha1": "2e63e7cbea1b1ab57ec932deb3fd58b92674722d",
+        "unchanged_from_qa74": true
+      },
+      {
+        "path": "DB_SAFE_OPERATIONS_RU.md",
+        "bytes": 14802,
+        "sha256": "e1e353ede6ca99b90630e05ab00aa3d825ee0906e841a4ca12f25bcd1276b5f7",
+        "git_blob_sha1": "9b3da589f61fa63eb4f087410840ccee81c8e72c",
+        "unchanged_from_qa74": true
+      },
+      {
+        "path": "LARGE_BACKUP_WORKFLOW_RU.md",
+        "bytes": 15381,
+        "sha256": "3b0b21d8636b480aac7edb497318575b9e64d20db0aec9eee07202f3cafb736f",
+        "git_blob_sha1": "99de3ee89894e158d3a864e93a63b5fe8e0951e8",
+        "unchanged_from_qa74": true
+      },
+      {
+        "path": "SANDBOX_CAPABILITIES_RU.md",
+        "bytes": 24994,
+        "sha256": "3a554b325c840c3a8c6258c9db5d7026d0ed1b2d226131ad2d4916e40de4881f",
+        "git_blob_sha1": "e043e991c196083ff9cab409e3c6012947330791",
+        "unchanged_from_qa74": true
+      },
+      {
+        "path": "SECURITY_RULES_RU.md",
+        "bytes": 18919,
+        "sha256": "771f48df0b6971aa6f8d3f71613c30155825dc9a686772079985fbb4301185ca",
+        "git_blob_sha1": "0f98fa372907e03cbb3703b2e2af8c28f9d3d8e8",
+        "unchanged_from_qa74": true
+      },
+      {
+        "path": "SITE_PROJECT_CONTEXT_RU.md",
+        "bytes": 39349,
+        "sha256": "9fa15a0cee8d9d89db2c8727952425e7131ac8175eb5a683197214c9e3d25be7",
+        "git_blob_sha1": "04bdd5c4eb7e519fc80fa71c0597128dafb27323",
+        "unchanged_from_qa74": true
+      },
+      {
+        "path": "CATALOG_AI_WORKFLOW_RU.md",
+        "bytes": 27962,
+        "sha256": "42537424d61aab68dc9234cff3fc33a8c1c08c18d7cccfeced69efc9a70af377",
+        "git_blob_sha1": "951a527f9e63307c033c784bfeb873412d24a31b",
+        "unchanged_from_qa74": true
+      },
+      {
+        "path": "START_HERE.md",
+        "bytes": 12545,
+        "sha256": "f733f02aa2ca43d83ea41321afdcbfd3bc022149a12d5ee9e87427e885f611d9",
+        "git_blob_sha1": "641b7959d80a029b543500cb034b52b5f6a1a590",
+        "unchanged_from_qa74": true
+      }
+    ]
+  },
+  "new_task_authority": "Current owner QA74-3 request authorizes separate disposable synthetic sandboxes",
+  "timeweb_access_used": false
+}

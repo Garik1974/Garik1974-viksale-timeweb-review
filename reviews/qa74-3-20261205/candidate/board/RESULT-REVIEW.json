@@ -1,0 +1,317 @@
+{
+  "schema": "viksale.qa743.board-result-review/v1",
+  "status": "PASS",
+  "review_scope": "READ_ONLY_PRIMARY_EVIDENCE_AND_PINNED_SOURCE_REVIEW",
+  "must_fix": [],
+  "reviewed_at_utc": "2026-12-05T18:54:51.943909+00:00",
+  "run_id": 47555695879,
+  "run_attempt": 1,
+  "task_id": "qa743-board-http-20261205-001",
+  "source_commit": "3be6fa199417b6876b00ff7b89d7f73b6b69b386",
+  "result_commit": "00a7a29969770f79f796378f8d96bfeb583697c6",
+  "primary_urls": {
+    "result": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/00a7a29969770f79f796378f8d96bfeb583697c6/persistent-results/47555695879/tasks/qa743-board-http-20261205-001/artifacts/QA743-BOARD-RESULT.json",
+    "executor": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/00a7a29969770f79f796378f8d96bfeb583697c6/persistent-results/47555695879/tasks/qa743-board-http-20261205-001/artifacts/QA743-BOARD-EXECUTOR.json",
+    "public_image": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/00a7a29969770f79f796378f8d96bfeb583697c6/persistent-results/47555695879/tasks/qa743-board-http-20261205-001/artifacts/MEDIA/approved-public.webp"
+  },
+  "evidence_integrity": {
+    "verified_local_git_blob_rows": 6,
+    "runtime_artifact_count": 5,
+    "pre_git_exact": 4,
+    "newline_only_reconciled": 1,
+    "details": [
+      {
+        "path": "MEDIA/approved-public.webp",
+        "mode": "EXACT"
+      },
+      {
+        "path": "MEDIA/owner-preview.webp",
+        "mode": "EXACT"
+      },
+      {
+        "path": "MEDIA/uploaded-source.png",
+        "mode": "EXACT"
+      },
+      {
+        "path": "QA743-BOARD-EXECUTOR.json",
+        "mode": "CRLF_TO_LF_ONLY_PROVEN",
+        "original_bytes": 2592,
+        "original_sha256": "73bce70ed2b3542531d5a25579458a3afef78f646f7dd17dd6180f6ab21a92ef",
+        "published_sha256": "4efd118f0ab6c361c4acb7c97bf37506e3342bd5a0f39a6e3694454029487d19"
+      },
+      {
+        "path": "QA743-BOARD-RESULT.json",
+        "mode": "EXACT"
+      }
+    ],
+    "immutable_primary_bytes_modified": false,
+    "files": [
+      {
+        "path": "PERSISTENCE_MANIFEST.json",
+        "bytes": 4190,
+        "sha256": "11de468c867c8f88d1eb3aac9cfb09a838742c4f6d1fd5022f843600587dcffd",
+        "git_blob_sha1": "75364142dc57a61b8474a91a2a283fff06c62fba"
+      },
+      {
+        "path": "MEDIA/approved-public.webp",
+        "bytes": 152,
+        "sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+        "git_blob_sha1": "41e19d4534e2c374061b41f4ba865a9fe09c29a4"
+      },
+      {
+        "path": "MEDIA/owner-preview.webp",
+        "bytes": 130,
+        "sha256": "ba9ce5574d9c7e5e2ef309d375f7e9543f9634bba7bb9f68de9e1220785df586",
+        "git_blob_sha1": "cb1d1482fa8e06e4e4d76a61561db2a255f1a199"
+      },
+      {
+        "path": "MEDIA/uploaded-source.png",
+        "bytes": 278,
+        "sha256": "76a3f0b38c3d540d1a46765fffadf62486016c7f223b3079ecaf95510d340026",
+        "git_blob_sha1": "b4980766ca58d9c1ffad4a47525ef89a77d7afaa"
+      },
+      {
+        "path": "QA743-BOARD-EXECUTOR.json",
+        "bytes": 2515,
+        "sha256": "4efd118f0ab6c361c4acb7c97bf37506e3342bd5a0f39a6e3694454029487d19",
+        "git_blob_sha1": "81144cc87f6dbd010186b873e0f4b577f34694ab"
+      },
+      {
+        "path": "QA743-BOARD-RESULT.json",
+        "bytes": 22110,
+        "sha256": "3cda294a26995a85a56af058cd468460840f90000fa344253a65c75ae6a75f18",
+        "git_blob_sha1": "1710dc820438e68acefec7ed9c53a2b0cfc507bb"
+      }
+    ]
+  },
+  "accepted_scope": "New isolated native customer email-OTP HTTP login, draft/photo/pending, native staff moderator password+email-OTP HTTP login, native approval and same-ID public card/photo under the frozen finite test web attachment.",
+  "stage_counts": {
+    "acceptance_gates": 8,
+    "actual_http_requests": 20,
+    "executor_http_steps_field_means_acceptance_gates": true,
+    "http_statuses": {
+      "200": 16,
+      "404": 2,
+      "302": 1,
+      "303": 1
+    }
+  },
+  "runtime": {
+    "php_cli": "8.3.6",
+    "php_cli_sapi": "cli",
+    "php_cgi": "8.3.6",
+    "php_cgi_sapi": "cgi-fcgi",
+    "actual_http_sapi": "cgi-fcgi",
+    "actual_http_php": "8.3.6",
+    "actual_http_required_modules_all_loaded": true,
+    "tls_certificate_verified": true,
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "python": "3.12.3",
+    "lighttpd_package": "1.4.74-1ubuntu3",
+    "openssl_package": "3.0.13-0ubuntu3.18",
+    "php_packages": "8.3.6-0ubuntu0.24.04.14",
+    "mysql_packages": "8.0.46-0ubuntu0.24.04.5",
+    "timeweb_web_runtime_proven": false,
+    "all_11_exact_package_versions_source": "QA743-BOARD-RESULT.json#runtime.packages"
+  },
+  "windows": {
+    "version": "10.0.26100",
+    "python": "3.12.10",
+    "rootfs_sha256": "2a790896740b14d637dbdc583cce1ba081ac53b9e9cdb46dc09a2f73abbd9934",
+    "mode": "DISPOSABLE_VM_LOOPBACK"
+  },
+  "times": {
+    "linux_started_utc": "2026-12-05T18:49:00.613522Z",
+    "linux_finished_utc": "2026-12-05T18:49:31.898849Z",
+    "linux_started_moscow": "2026-12-05T21:49:00.613522+03:00",
+    "linux_finished_moscow": "2026-12-05T21:49:31.898849+03:00",
+    "executor_started_utc": "2026-12-05T18:47:01.667778+00:00",
+    "executor_finished_utc": "2026-12-05T18:49:40.098740+00:00"
+  },
+  "inputs_and_ddl": {
+    "bundle_sha256": "248f43c9ecaa240aca0308927924f329b4cfdce320824f1667b2f5db517e2abc",
+    "input_manifest_sha256": "15d29f47ac0fa52f7e72ba5c63ce12c973af37158b32ceb8671717834b69d39b",
+    "exact_archives": 3,
+    "native_board_common_app_pins": 380,
+    "board_app_pins_after_http": 382,
+    "ddl_source_pins_independently_recomputed": 15,
+    "fresh_schema_relation_count": 86,
+    "additive_form_json_files": 2,
+    "callback_sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4",
+    "native_and_callback_bytes_unchanged": true,
+    "private_database_binding_values_exported": false
+  },
+  "authentication": {
+    "customer": {
+      "status": "PASS",
+      "native_http_send_check_account": true,
+      "otp_from_real_smtp": true,
+      "native_cookie_guards_and_session_rotation": true,
+      "used_otp_rows": 1,
+      "active_session_rows": 1,
+      "successful_login_audit_rows": 1
+    },
+    "staff": {
+      "status": "PASS",
+      "role": "moderator",
+      "native_password_then_otp_http": true,
+      "guest_review_http": 302,
+      "no_active_staff_session_before_otp": true,
+      "otp_from_real_smtp": true,
+      "both_session_rotations_and_cookie_guards": true,
+      "active_session_rows": 1,
+      "remaining_challenge_rows": 0,
+      "code_sent_code_ok_login_audit_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    "session_injection": false,
+    "seeded_or_preselected_otp": false,
+    "empty_session_and_otp_stores_before_http": true
+  },
+  "chain": {
+    "draft_id": 1,
+    "photo_id": 1,
+    "listing_id": 1,
+    "before_approval": {
+      "database_status": "pending",
+      "public_card_http": 404,
+      "public_photo_http": 404,
+      "counts": {
+        "ads": 1,
+        "drafts": 1,
+        "photos": 1,
+        "moderation": 0,
+        "review_photos": 0
+      }
+    },
+    "status": "PASS",
+    "same_id": true,
+    "application_created_all_flow_records": true,
+    "source_png_sha256": "76a3f0b38c3d540d1a46765fffadf62486016c7f223b3079ecaf95510d340026",
+    "owner_preview_sha256": "ba9ce5574d9c7e5e2ef309d375f7e9543f9634bba7bb9f68de9e1220785df586",
+    "public_image_sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+    "public_image_bytes": 152,
+    "after_approval": {
+      "database_status": "active",
+      "public_card_http": 200,
+      "public_photo_http": 200,
+      "counts": {
+        "ads": 1,
+        "drafts": 1,
+        "photos": 1,
+        "moderation": 1,
+        "review_photos": 1
+      }
+    },
+    "quota": {
+      "count": 1,
+      "status": "used",
+      "source": "free"
+    },
+    "local_test_branch_used": false,
+    "settlement_id": 33001,
+    "native_approval_form_posted": true,
+    "media_source_and_review_join_verified": true
+  },
+  "media": [
+    {
+      "path": "MEDIA/uploaded-source.png",
+      "bytes": 278,
+      "sha256": "76a3f0b38c3d540d1a46765fffadf62486016c7f223b3079ecaf95510d340026",
+      "synthetic_only": true,
+      "width": 64,
+      "height": 64,
+      "format": "PNG",
+      "personal_metadata_detected": false
+    },
+    {
+      "path": "MEDIA/owner-preview.webp",
+      "bytes": 130,
+      "sha256": "ba9ce5574d9c7e5e2ef309d375f7e9543f9634bba7bb9f68de9e1220785df586",
+      "synthetic_only": true,
+      "width": 64,
+      "height": 64,
+      "format": "WEBP",
+      "personal_metadata_detected": false
+    },
+    {
+      "path": "MEDIA/approved-public.webp",
+      "bytes": 152,
+      "sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+      "synthetic_only": true,
+      "width": 64,
+      "height": 64,
+      "format": "WEBP",
+      "personal_metadata_detected": false
+    }
+  ],
+  "closed_mail": {
+    "counts": {
+      "tcp_connections": 2,
+      "auth_attempts": 2,
+      "mail_from_commands": 2,
+      "rcpt_commands": 2,
+      "data_commands": 2,
+      "accepted_messages": 2,
+      "denied_recipients": 0,
+      "protocol_errors": 0
+    },
+    "receipt_purposes": [
+      "customer_login",
+      "staff_login"
+    ],
+    "all_native_message_and_mime_checks_passed": true,
+    "six_digit_codes_observed_in_ram_only": true,
+    "codes_consumed_by_http_harness": 2,
+    "pending_codes_and_active_connections": 0,
+    "queue_or_spool_or_relay_or_forward_or_fallback": false,
+    "bind": "127.0.0.1"
+  },
+  "privacy_review": {
+    "actual_safe_output_projection_read": true,
+    "raw_otp_subject_body_or_digests_present": false,
+    "session_cookie_csrf_values_or_digests_present": false,
+    "password_or_bcrypt_hash_present": false,
+    "recipient_address_present": false,
+    "random_schema_or_principal_value_present": false,
+    "media_is_small_synthetic_input_and_native_derivatives": true,
+    "raw_logs_or_private_config_opened": false,
+    "no_runtime_private_secret_access_for_review": true
+  },
+  "cleanup": {
+    "inner_completed": true,
+    "inner_private_runtime": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true
+    },
+    "smtp_listener_workers_stopped": true,
+    "sink_otp_and_token_ram_cleared": true,
+    "materialized_inputs_removed": true,
+    "outer_wsl_cleanup_confirmed": true
+  },
+  "limits": [
+    "This PASS belongs to the new independent disposable Windows/WSL1 PHP8.3.6 CGI/MySQL fixture with its pinned finite route/loader attachment; it does not prove installation or runtime configuration on Timeweb.",
+    "The original .htaccess was not changed; staff POST reachability is proven for the new explicit test web attachment.",
+    "Known verified synthetic customer and moderator role are covered; registration, owner/accountant/finance factors and full browser/JS rendering are outside this run.",
+    "Fresh external-recipient/malformed-mail negative matrix was not repeated; the exact QA741 callback and its accepted prior negative results are reused. The new proof is two native HTTP-generated deliveries through that unchanged callback.",
+    "DISPOSABLE_VM_LOOPBACK does not claim a kernel-level egress firewall. HTTP and SMTP code destinations are literal loopback; target hostname supplies only local Host/SNI.",
+    "Source and public media differ because native PHP converts and approves images. The one-ID SQL ownership/review join and public SHA prove the relation; byte identity with the original PNG is not claimed.",
+    "No raw database dump, native HTTP body, cookie, message or OTP was retained; safe primary receipts and pinned assertion code provide the specified proof."
+  ],
+  "scope_boundaries": {
+    "timeweb_requests": 0,
+    "timeweb_writes": 0,
+    "production_data_read": false,
+    "production_database_dumped": false,
+    "external_mail_sent": 0,
+    "real_payments": false,
+    "new_runtime_or_test_execution_by_this_review": false,
+    "external_writes_by_this_review": false
+  },
+  "nearest_step": "Keep this Board PASS and its frozen inputs; publish the safe combined QA74-3 report. No additional Board rerun is needed. Target admission remains governed by the unclosed Timeweb web-binding/permissions/background-consumer/closed-mail-route facts."
+}

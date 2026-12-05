@@ -1,0 +1,45 @@
+{
+  "schema": "viksale.qa743.shop-bundle/v1",
+  "source_only_checks": {
+    "python_ast": "PASS",
+    "application_php_run_locally": false,
+    "native_php_lint": "DEFERRED_TO_DISPOSABLE_RUNTIME"
+  },
+  "files": [
+    {
+      "path": "COMPONENT-TO-WEBROOT.json",
+      "bytes": 17972,
+      "sha256": "3b60a396429414f2d28d74f31fbbb329850448b391c1126881d9006d19539535"
+    },
+    {
+      "path": "harness/concurrency.py",
+      "bytes": 12946,
+      "sha256": "f3c47b0b48d16a4d350c0203bc7ed989676815ff7874c0dc6ac1bf5a727b12bc"
+    },
+    {
+      "path": "harness/payment-disabled.sql",
+      "bytes": 234,
+      "sha256": "668309b97b5487fc01a250f9906ddf69d502aee64481841cc5fef5e26f3a2070"
+    },
+    {
+      "path": "harness/run.py",
+      "bytes": 27355,
+      "sha256": "bebeaa970055c5856d5b0d6d070e3200861187bdcf53192443466f31aa79cc31"
+    },
+    {
+      "path": "harness/shop_runtime.py",
+      "bytes": 11745,
+      "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97"
+    },
+    {
+      "path": "routing/lighttpd.conf.in",
+      "bytes": 476,
+      "sha256": "fa59353e728be0ccacbf72f1c0e7657916c232d2ff26f145ed36b55c37df4716"
+    },
+    {
+      "path": "routing/native-observer.php",
+      "bytes": 4134,
+      "sha256": "59ef498a87d81ade0ceccf4c41edafd91b4c4b2f9e31856e95bc9b8f1140a8d9"
+    }
+  ]
+}

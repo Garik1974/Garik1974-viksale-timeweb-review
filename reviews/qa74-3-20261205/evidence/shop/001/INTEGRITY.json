@@ -1,0 +1,44 @@
+{
+  "schema": "viksale.qa743.git-artifact-integrity/v1",
+  "status": "PASS_EXACT_GIT_AND_PRE_GIT_RECONCILIATION",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "run_id": 47555172610,
+  "task_id": "qa743-shop-http-20261205-001",
+  "source_commit": "b6a04413ea6743dbe416399fe68d91c1fc34fad2",
+  "result_commit": "7ccde46bca68bb2c3b6373d61718e27e0ffdf5db",
+  "artifact_count": 2,
+  "all_git_blobs_exact": true,
+  "pre_git_exact": 1,
+  "newline_only_reconciled": [
+    {
+      "path": "QA743-SHOP-EXECUTOR.json",
+      "pre_git_bytes": 1812,
+      "pre_git_sha256": "99454666ae03777b4f07a55ea3656fe3b052fe9f2b6864893d6546e4487eab2c",
+      "git_published_sha256": "eec9b4d21724df9e84cdb77eed72cb842c0f7801a7db36e14f7750dfa84b8486",
+      "proof_path": "pre-git-newline-proof/QA743-SHOP-EXECUTOR.json"
+    }
+  ],
+  "published_primary_bytes_modified": false,
+  "rows": [
+    {
+      "path": "PERSISTENCE_MANIFEST.json",
+      "bytes": 3134,
+      "sha256": "7f1d9eafda8f8e878c44f9868a2c78bcc2427e83f72c75c43edf6af3711326d7",
+      "git_blob_sha1": "396705ed33ceed76ef59a225940033d7bad8d262"
+    },
+    {
+      "path": "QA743-SHOP-EXECUTOR.json",
+      "bytes": 1758,
+      "sha256": "eec9b4d21724df9e84cdb77eed72cb842c0f7801a7db36e14f7750dfa84b8486",
+      "git_blob_sha1": "a683b91eef6efbeac0455187abca8121f4e11d4b",
+      "pre_git_manifest": "CRLF_TO_LF_ONLY_PROVEN"
+    },
+    {
+      "path": "QA743-SHOP-RESULT.json",
+      "bytes": 23181,
+      "sha256": "1ae759f4072776777a6f2dfa65a54574b3674bab187a7cd08068662117e22953",
+      "git_blob_sha1": "dfa469b150f99abdcbb123d7cd3d4d0262336165",
+      "pre_git_manifest": "EXACT"
+    }
+  ]
+}

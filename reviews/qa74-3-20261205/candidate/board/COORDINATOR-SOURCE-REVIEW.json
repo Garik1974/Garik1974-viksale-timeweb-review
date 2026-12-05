@@ -1,0 +1,23 @@
+{
+  "schema": "viksale.qa743.coordinator-source-review/v1",
+  "branch": "board",
+  "status": "PASS_SOURCE_REVIEW",
+  "must_fix": [],
+  "bundle_sha256": "248f43c9ecaa240aca0308927924f329b4cfdce320824f1667b2f5db517e2abc",
+  "wrapper_sha256": "53283858b586865679558376e59f8965838a5b9eeddcf7c77ff478b8a836c80c",
+  "checks": [
+    "Native/Board380 common file pins and three mail gateway exact sources",
+    "Additive full-board loader and finite method/path attachment; no auth/session/CSRF bypass",
+    "Native author OTP and staff password/OTP through real closed receiver",
+    "No codes, mail bodies, or their digests exported",
+    "Fresh schema and empty session/code/listing/photo/moderation stores before HTTP",
+    "Before/after approval HTTP and same-ID SQL/photo SHA assertions",
+    "Safe actual CGI response profile and literal loopback TLS/SMTP transport",
+    "Owned runtime/SMTP/input cleanup plus outer WSL cleanup"
+  ],
+  "limits": [
+    "Synthetic isolated fixture; no Timeweb readiness or installation",
+    "Kernel network firewall not claimed; frozen SMTP client must use127.0.0.1"
+  ],
+  "runtime_status": "NOT_YET_REVIEWED"
+}

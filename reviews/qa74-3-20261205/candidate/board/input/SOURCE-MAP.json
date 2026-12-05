@@ -1,0 +1,316 @@
+{
+  "schema": "viksale.qa743.board-source-map/v1",
+  "status": "PREPARED_NOT_EXECUTED",
+  "published_baseline_commit": "93449b4e27d460b40b1834c1d9051a5a61401bf5",
+  "baseline_input_and_gates": "QA743-INPUTS-AND-GATES.json",
+  "baseline_required_inputs": "candidate/QA743-REQUIRED-INPUTS.json",
+  "archive_transport_renames_only": true,
+  "exact_archives": [
+    {
+      "name": "qa73-native-account-input.zip",
+      "bytes": 1384375,
+      "files": 405,
+      "sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+      "runtime_path": "archives/native.zip",
+      "role": "native",
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/701ddf5fbc4bb546f9a33c113e84cf684f0ad64b/uploads/qa742-clean-restore-20261205-001/qa73-native-account-input.zip"
+    },
+    {
+      "name": "qa73-board-input-003.zip",
+      "bytes": 1325553,
+      "files": 407,
+      "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "runtime_path": "archives/board.zip",
+      "role": "board",
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/701ddf5fbc4bb546f9a33c113e84cf684f0ad64b/uploads/qa742-clean-restore-20261205-001/qa73-board-input-003.zip"
+    },
+    {
+      "name": "qa741-mail-input.zip",
+      "bytes": 21355,
+      "files": 11,
+      "sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81",
+      "runtime_path": "archives/mail.zip",
+      "role": "mail",
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/701ddf5fbc4bb546f9a33c113e84cf684f0ad64b/uploads/qa742-clean-restore-20261205-001/qa741-mail-input.zip"
+    }
+  ],
+  "native_sources": [
+    {
+      "path": "public_html/__viksale_dispatch.php",
+      "bytes": 1530,
+      "sha256": "83c8ae624d50a6984b5b726b22808cab8d29e0cfad1809855c1dfa156781ee31",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/board-dispatch.php",
+      "bytes": 10992,
+      "sha256": "aa7c9d40850c91fe43c95f662da1aad56af4cc7d2be3f5d5e2ad1d3a9ce2fc3e",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/customer-dispatch.php",
+      "bytes": 14579,
+      "sha256": "f0e25d7ee51e7d5d5ed8c060b7a1aecbdb30904b9cc2c77d63a41266cc91a147",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/client-entry.php",
+      "bytes": 27035,
+      "sha256": "cf0a872c7e633bdf07a6071ba8896fb23bbc9afe345f869b9de63234bd2aeffc",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/customer-bootstrap.php",
+      "bytes": 3264,
+      "sha256": "8a7deadef6c544c32d333b3c274aa3cf59241370acd10fa1a5f4c2c27f72db75",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/lib/ClientRuntime.php",
+      "bytes": 15067,
+      "sha256": "d90402f9d828540c67d12dc2fffc3f1c76a2d43230d1c0b040d917deba042706",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/lib/NativeOtp.php",
+      "bytes": 8692,
+      "sha256": "5ecf87489ccdd0d9b50518c591848c097bbc44c9774494391798ceef3c40defc",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/staff-dispatch.php",
+      "bytes": 6173,
+      "sha256": "97a3729dce76b39e260661c2d5e901d0e4a0702ed36d32bf35a9c85b92b1212d",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/admin2/login.php",
+      "bytes": 1570,
+      "sha256": "b9aaa389afa41e1cef43b5f6b9b104a12c931084e2d884b1d4c7e8194c2c09dc",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/api/v7/admin-login.php",
+      "bytes": 6209,
+      "sha256": "e3f7c266337403258d7dd040e04f0a4e58e5390c663566b5e5d6da9291ff1226",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/bootstrap.php",
+      "bytes": 4983,
+      "sha256": "1527010ffbff84c211bdcd395ba862bcfbaa5d2771f8fc60737c47be3b840aa0",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/lib/dash/VsDashAccess.php",
+      "bytes": 5842,
+      "sha256": "ce416ff06e4a909a9e64a06f2ef6a11bf278df75c3458f74cb8a2895bfc483ae",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/lib/dash/VsAdminGuard.php",
+      "bytes": 8322,
+      "sha256": "c2ea94312a927cf9a7633faccaf956a3e80f15ba3df313f2223c58b5bcc558eb",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "public_html/admin2/review.php",
+      "bytes": 17001,
+      "sha256": "cb46fb27e405e4a5d0ed98e5258b74885cd25b26bbe78dd67768379e994dbe12",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "private/AdModeration.php",
+      "bytes": 9492,
+      "sha256": "1a70dcaea011873ef7224a084a4a701fb85d8a75f579490351e7273944bb9851",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "private/hosting/FullBoardEnvironment.php",
+      "bytes": 14761,
+      "sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "private/board-database.php",
+      "bytes": 585,
+      "sha256": "0f37d0c26d8eb747951f82bf3bbceb0166a0914c651b14ad8d3a11a108b008fc",
+      "carrier": "exact board.zip inputs/app/"
+    },
+    {
+      "path": "private/hosting/PrivateWebFiles.php",
+      "bytes": 3690,
+      "sha256": "13a12bad016f8096308a5f89e20eb2c12e4597885a8b09ddbd90173c47372d5b",
+      "carrier": "exact board.zip inputs/app/"
+    }
+  ],
+  "ddl_import_order": [
+    "schema.local.sql",
+    "client-security-history.local.sql",
+    "release/board_chat_privacy.sql",
+    "release/board_draft_settlements.sql",
+    "placement-location.sql",
+    "release/board_placement_identity.sql",
+    "release/board_listing_ext.sql",
+    "placement-quota.sql",
+    "release/board_reviewed_photos.sql",
+    "client-notifications.local.sql",
+    "public-grants.local.sql",
+    "public-ad-settlements.local.sql",
+    "public-local-test-photo-view.local.sql",
+    "public-approved-photos.local.sql",
+    "placement-new-seller.local.sql"
+  ],
+  "application_php_and_callback_mutations": 0,
+  "new_attachments": [
+    {
+      "input_path": "attachment/board-http-router.php",
+      "bytes": 1968,
+      "sha256": "5331d66d6540c0648f4f5315ea2a1400d8e2ba3e34c839d407224a4f9416cf87"
+    },
+    {
+      "input_path": "attachment/full-board.php",
+      "bytes": 1197,
+      "sha256": "529ac33a43193c801e8a34aa8ce42f041d6a425e24c5ec85470de5fd808a3404"
+    },
+    {
+      "input_path": "attachment/public-database.php",
+      "bytes": 266,
+      "sha256": "7a91173286cb657c2a233481eccc5f17141b2836632ecaef397b4fa659d87ef6"
+    }
+  ],
+  "new_harness": [
+    {
+      "path": "harness/common.py",
+      "bytes": 5493,
+      "sha256": "b2a2a159eac6e7fee641caf78e2cea6460f536d5f3ce6342d54605eb8408f8a8"
+    },
+    {
+      "path": "harness/fixtures.py",
+      "bytes": 10408,
+      "sha256": "476618879ce20ef6e431fcbb744dac5a5b876e97d0cac3d4fc315ded71da6991"
+    },
+    {
+      "path": "harness/http_flow.py",
+      "bytes": 21415,
+      "sha256": "876c3ba555586764f2b6bbf95e1c1f77c79c06440d30c9771fef338dd3a2f9e8"
+    },
+    {
+      "path": "harness/run.py",
+      "bytes": 11559,
+      "sha256": "c24d14dc7f28feb349ef7ff07eb729d73f0a233b3891e99217c02fe50f652fd7"
+    },
+    {
+      "path": "harness/runtime.py",
+      "bytes": 11923,
+      "sha256": "1fd4cccb739c5c94766ea086dfbc7c8d9149b7b69b7a52bdc9c2acd54df3f82d"
+    },
+    {
+      "path": "harness/sink.py",
+      "bytes": 9824,
+      "sha256": "f54bc1d135b5c4a725ba8c3767cdcd4e3489494b0e4f5a607c9a46d15c59dc74"
+    }
+  ],
+  "runtime_helper": {
+    "archive_role": "board",
+    "path": "runtime/native_runtime.py",
+    "sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80",
+    "reused_methods": [
+      "exchange: literal-loopback verified TLS",
+      "admin: private socket MySQL CLI",
+      "_env: explicit child environment",
+      "_run: private captured child output",
+      "close: own process groups/private tree"
+    ],
+    "old_scenario_or_session_fixture_invoked": false
+  },
+  "source_derivation": {
+    "runtime_orchestration_basis": "QA742 restore.py 607bad5bfc47f629c58f81dc73429c48e568f70a4247c7aa655b6bce49a2a474; new independent runtime.py",
+    "board_http_basis": "QA73 Board003 board_http.py: unchanged request payload contracts, ApprovalForm and PNG generator; HTTP auth replaces seeded sessions",
+    "smtp_protocol_basis": "QA741 frozen sink.py Handler; new RAM native-message observer and explicit cleanup",
+    "frozen_callback": {
+      "path": "candidate/private/test-mail/ClosedTestLoginMail.php",
+      "sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4"
+    }
+  },
+  "auth_source_chains": {
+    "customer": [
+      "finite router",
+      "__viksale_dispatch.php",
+      "board-dispatch.php",
+      "customer-dispatch.php",
+      "client-entry.php send/check",
+      "ClientRuntime.php + NativeOtp.php",
+      "vsFullBoardMail(customer_login)",
+      "frozen ClosedTestLoginMail",
+      "actual loopback SMTP DATA",
+      "native OTP check + clientAfterProof + ClientSecurityLocal"
+    ],
+    "staff": [
+      "finite router",
+      "__viksale_dispatch.php",
+      "board-dispatch.php",
+      "staff-dispatch.php",
+      "admin2/login.php CSRF",
+      "api/v7/admin-login.php password",
+      "VsDashAccess.php vsdCodeSend",
+      "bootstrap.php vsdMailSystem -> vsFullBoardMail(staff_login)",
+      "frozen ClosedTestLoginMail",
+      "actual loopback SMTP DATA",
+      "admin-login.php code -> vsdCodeCheck -> vsagLogin",
+      "VsAdminGuard + admin2/review.php + AdModeration"
+    ]
+  },
+  "identity_scope": {
+    "customer": "known active verified synthetic profile",
+    "staff_users_role": "admin",
+    "staff_permission_role": "moderator",
+    "session_injection": false,
+    "otp_selected_or_seeded_by_harness": false,
+    "only_principals_category_geography_seeded": true
+  },
+  "network_scope": {
+    "mode": "DISPOSABLE_VM_LOOPBACK",
+    "http_tcp_destination": "127.0.0.1",
+    "mysql_host": "127.0.0.1",
+    "smtp_host": "127.0.0.1",
+    "target_domain_used_as_local_Host_and_SNI_only": true,
+    "dns_for_target": false,
+    "Timeweb_requests": 0,
+    "kernel_egress_firewall_claimed": false
+  },
+  "acceptance_scope": "new native customer OTP HTTP -> draft/photo/pending -> native staff password+OTP HTTP -> native approve -> same-ID public card/photo; no fresh browser/JS suite",
+  "previous_pass_reused": [
+    "QA73 native UI/session/assets scope",
+    "QA73 Board exact DDL/source and original one-ID acceptance",
+    "QA741 9-case gateway/closed-mail negative acceptance"
+  ],
+  "remaining_timeweb_gaps": [
+    "effective target web SAPI/identity and actual web DB binding",
+    "separate effective web principals/grants and background consumer registry",
+    "existing target web -> closed receiver route/forwarding/fallback/external denial"
+  ],
+  "privacy": {
+    "raw_otp_or_message_saved": false,
+    "otp_subject_body_digests_saved": false,
+    "session_cookie_csrf_values_or_digests_saved": false,
+    "private_config_values_or_random_database_bindings_exported": false,
+    "media_digests_synthetic_only": true
+  },
+  "outputs": {
+    "required": "QA743-BOARD-RESULT.json",
+    "schema": "viksale.qa743.board-http/v1",
+    "stdout_keys": [
+      "status",
+      "artifact",
+      "steps",
+      "cleanup"
+    ],
+    "safe_media": [
+      "MEDIA/uploaded-source.png",
+      "MEDIA/owner-preview.webp",
+      "MEDIA/approved-public.webp"
+    ],
+    "wsl_cleanup_requires_outer_receipt": true
+  }
+}

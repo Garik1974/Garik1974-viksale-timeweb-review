@@ -1,0 +1,54 @@
+{
+  "schema": "viksale.qa743.shop-executor/v1",
+  "status": "BLOCKED",
+  "task_id": "qa743-shop-http-20261205-001",
+  "phase": "FINISHED",
+  "observed_at_utc": "2026-12-05T18:41:41.929849+00:00",
+  "timeweb_requests": 0,
+  "timeweb_mutations": 0,
+  "external_mail_sent": 0,
+  "mode": "DISPOSABLE_VM_LOOPBACK",
+  "kernel_egress_denial_claimed": false,
+  "workflow_changed": false,
+  "wsl_features_or_defaults_changed": false,
+  "inherited_credentials_forwarded": false,
+  "wsl_cleanup_ok": true,
+  "qa73_matrix_repeated": false,
+  "qa741_mail_matrix_repeated": false,
+  "apt_requested_packages": [
+    "ca-certificates",
+    "openssl",
+    "mysql-server-core-8.0",
+    "mysql-client-core-8.0",
+    "php8.3-cli",
+    "php8.3-cgi",
+    "php8.3-mysql",
+    "php8.3-mbstring",
+    "php8.3-gd",
+    "lighttpd",
+    "lighttpd-mod-openssl"
+  ],
+  "workflow_commit": "b6a04413ea6743dbe416399fe68d91c1fc34fad2",
+  "windows_version": "10.0.26100",
+  "windows_python_version": "3.12.10",
+  "http_bundle_sha256": "8ffefc803512a4cf83cdfbfcae4fa9789629aee83aa7852da6606ae265ac40b8",
+  "bootstrap_sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415",
+  "archive_pins": {
+    "qa73-commerce-concurrency-input-002.zip": {
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6"
+    }
+  },
+  "rootfs_sha256_verified": true,
+  "rootfs_sha256": "2a790896740b14d637dbdc583cce1ba081ac53b9e9cdb46dc09a2f73abbd9934",
+  "harness_exit_code": 2,
+  "http_steps": 3,
+  "collected_artifacts": [
+    {
+      "path": "QA743-SHOP-RESULT.json",
+      "bytes": 23181,
+      "sha256": "1ae759f4072776777a6f2dfa65a54574b3674bab187a7cd08068662117e22953"
+    }
+  ],
+  "finished_at_utc": "2026-12-05T18:45:02.636658+00:00"
+}

@@ -1,0 +1,701 @@
+{
+  "schema": "viksale.qa743.board-http/v1",
+  "status": "PASS",
+  "started_at_utc": "2026-12-05T18:49:00.613522Z",
+  "phase": "FINISHED",
+  "outcome": {
+    "steps": [
+      {
+        "name": "EXACT_INPUT_AND_GATEWAY_CLOSURE",
+        "status": "PASS"
+      },
+      {
+        "name": "FRESH_SCHEMA_PRINCIPALS_AND_PINNED_HTTP_MAIL_ATTACHMENT",
+        "status": "PASS"
+      },
+      {
+        "name": "CUSTOMER_NATIVE_HTTP_OTP_LOGIN",
+        "status": "PASS"
+      },
+      {
+        "name": "PHOTO_DRAFT_SUBMITTED_AND_PUBLICLY_HIDDEN",
+        "status": "PASS"
+      },
+      {
+        "name": "STAFF_NATIVE_HTTP_PASSWORD_AND_OTP_LOGIN",
+        "status": "PASS"
+      },
+      {
+        "name": "NATIVE_MODERATION_AND_SAME_ID_PUBLIC_CARD_PHOTO",
+        "status": "PASS"
+      },
+      {
+        "name": "EXACT_TWO_CLOSED_NATIVE_MAIL_DELIVERIES",
+        "status": "PASS"
+      },
+      {
+        "name": "UNCHANGED_NATIVE_AND_CALLBACK_BYTES_AFTER_HTTP",
+        "status": "PASS"
+      }
+    ]
+  },
+  "timeweb_requests": 0,
+  "production_data_read": false,
+  "production_database_dumped": false,
+  "external_mail_sent": 0,
+  "real_payments": false,
+  "old_acceptance_mains_reexecuted": false,
+  "isolation": {
+    "mode": "DISPOSABLE_VM_LOOPBACK",
+    "new_independent_vm_and_wsl_required": true,
+    "fresh_owned_mysql_only": true,
+    "service_bind": "127.0.0.1",
+    "http_and_smtp_client_destination": "127.0.0.1",
+    "dns_for_target_used": false,
+    "kernel_egress_firewall_claimed": false,
+    "php_mail_and_sendmail_fallback_disabled": true,
+    "php_stream_socket_client_retained_for_frozen_loopback_callback": true
+  },
+  "native_application_php_changed": false,
+  "closed_mail_callback_changed": false,
+  "test_auth_bypass": false,
+  "secrets_or_otp_digests_emitted": false,
+  "cleanup": {
+    "completed": true,
+    "private_runtime": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true
+    },
+    "closed_smtp_listener_and_workers_stopped": true,
+    "sink_private_otp_and_token_ram_cleared": true,
+    "materialized_input_tree_removed": true,
+    "windows_wsl_removal_requires_separate_executor_receipt": true
+  },
+  "media": [
+    {
+      "path": "MEDIA/uploaded-source.png",
+      "bytes": 278,
+      "sha256": "76a3f0b38c3d540d1a46765fffadf62486016c7f223b3079ecaf95510d340026",
+      "synthetic_only": true
+    },
+    {
+      "path": "MEDIA/owner-preview.webp",
+      "bytes": 130,
+      "sha256": "ba9ce5574d9c7e5e2ef309d375f7e9543f9634bba7bb9f68de9e1220785df586",
+      "synthetic_only": true
+    },
+    {
+      "path": "MEDIA/approved-public.webp",
+      "bytes": 152,
+      "sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+      "synthetic_only": true
+    }
+  ],
+  "input_manifest_sha256": "15d29f47ac0fa52f7e72ba5c63ce12c973af37158b32ceb8671717834b69d39b",
+  "new_input_file_pins_verified": 11,
+  "archive_inputs": [
+    {
+      "role": "native",
+      "package_path": "archives/native.zip",
+      "original_name": "qa73-native-account-input.zip",
+      "bytes": 1384375,
+      "sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+      "materialized_files": 405,
+      "separate_root": true,
+      "archive_verified": true
+    },
+    {
+      "role": "board",
+      "package_path": "archives/board.zip",
+      "original_name": "qa73-board-input-003.zip",
+      "bytes": 1325553,
+      "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "materialized_files": 407,
+      "separate_root": true,
+      "archive_verified": true
+    },
+    {
+      "role": "mail",
+      "package_path": "archives/mail.zip",
+      "original_name": "qa741-mail-input.zip",
+      "bytes": 21355,
+      "sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81",
+      "materialized_files": 11,
+      "separate_root": true,
+      "archive_verified": true
+    }
+  ],
+  "source_pin_closure": {
+    "native": {
+      "manifest_file_pins": 404,
+      "app_file_pins": 383
+    },
+    "board": {
+      "app_file_pins": 382,
+      "ddl_file_pins": 15,
+      "config_file_pins": 2,
+      "native_shared_exact_app_files": 380,
+      "additive_form_json_files": 2
+    },
+    "mail": {
+      "manifest_file_pins": 10,
+      "archive_members": 11,
+      "native_gateway_files_exactly_match_board": 3
+    }
+  },
+  "runtime": {
+    "php_cli": "8.3.6",
+    "php_cli_sapi": "cli",
+    "php_cgi": "8.3.6",
+    "php_cgi_sapi": "cgi-fcgi",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "prior_source_php_lint_repeated": false,
+    "new_attachment_php_lint_files": 3,
+    "timeweb_web_runtime_proven": false,
+    "php_ini_loaded": false,
+    "packages": {
+      "ca-certificates": "20261130ubuntu0.24.04.1",
+      "lighttpd": "1.4.74-1ubuntu3",
+      "lighttpd-mod-openssl": "1.4.74-1ubuntu3",
+      "mysql-client-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "mysql-server-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "openssl": "3.0.13-0ubuntu3.18",
+      "php8.3-cgi": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-cli": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-gd": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mbstring": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mysql": "8.3.6-0ubuntu0.24.04.14"
+    },
+    "python": "3.12.3",
+    "http_worker": {
+      "sapi": "cgi-fcgi",
+      "php_version": "8.3.6",
+      "required_modules_all_loaded": true,
+      "observed_from_actual_http_response": true,
+      "tls_certificate_verified": true,
+      "tcp_destination": "127.0.0.1",
+      "target_hostname_used_only_for_local_host_and_sni": true
+    }
+  },
+  "board_schema": {
+    "fresh_empty_schema_verified": true,
+    "ddl": [
+      {
+        "path": "schema.local.sql",
+        "source_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+        "executed_adapted_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+        "status": "PASS"
+      },
+      {
+        "path": "client-security-history.local.sql",
+        "source_sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d",
+        "executed_adapted_sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d",
+        "status": "PASS"
+      },
+      {
+        "path": "release/board_chat_privacy.sql",
+        "source_sha256": "ad0aafa8fa2b9fd17c037392fa66978c09d81d20c3a802f6213c884fcb89ee04",
+        "executed_adapted_sha256": "ad0aafa8fa2b9fd17c037392fa66978c09d81d20c3a802f6213c884fcb89ee04",
+        "status": "PASS"
+      },
+      {
+        "path": "release/board_draft_settlements.sql",
+        "source_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+        "executed_adapted_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+        "status": "PASS"
+      },
+      {
+        "path": "placement-location.sql",
+        "source_sha256": "d0e88520ab8ad9ba9a18dad76b707f0f3d78e56cbf4577d07c9bf77f17314a7e",
+        "executed_adapted_sha256": "d0e88520ab8ad9ba9a18dad76b707f0f3d78e56cbf4577d07c9bf77f17314a7e",
+        "status": "PASS"
+      },
+      {
+        "path": "release/board_placement_identity.sql",
+        "source_sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+        "executed_adapted_sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+        "status": "PASS"
+      },
+      {
+        "path": "release/board_listing_ext.sql",
+        "source_sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b",
+        "executed_adapted_sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b",
+        "status": "PASS"
+      },
+      {
+        "path": "placement-quota.sql",
+        "source_sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd",
+        "executed_adapted_sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd",
+        "status": "PASS"
+      },
+      {
+        "path": "release/board_reviewed_photos.sql",
+        "source_sha256": "36565ef0826d4eaa3a663523683797f96be684e1676fcba4a55e7a52698c0ead",
+        "executed_adapted_sha256": "36565ef0826d4eaa3a663523683797f96be684e1676fcba4a55e7a52698c0ead",
+        "status": "PASS"
+      },
+      {
+        "path": "client-notifications.local.sql",
+        "source_sha256": "e05523aec705ab234eabb926cff47d87ede6e7edda8ad77bc6fcc3a55cf640cd",
+        "executed_adapted_sha256": "d9a4635c14fdfd94adeab95fcd3ba72b9174719495a4dc7715e92d821d94b5f1",
+        "status": "PASS"
+      },
+      {
+        "path": "public-grants.local.sql",
+        "source_sha256": "a41959d0cf55bd87369d25b8538b59c3552e01e793d7d1a0e23847504cf76f99",
+        "executed_adapted_sha256": "1190d38bc2d6576296e1cd6c061de138c055dabd4efb46127949a0b8cd51ea5b",
+        "status": "PASS"
+      },
+      {
+        "path": "public-ad-settlements.local.sql",
+        "source_sha256": "adf51add6996a51e8c2aee997889efc386ee88510314ffe21c9c5a662fa62f90",
+        "executed_adapted_sha256": "06cc2f0448a732fa623c8225397368f4e7f600c3db6bea99190469976dcc56df",
+        "status": "PASS"
+      },
+      {
+        "path": "public-local-test-photo-view.local.sql",
+        "source_sha256": "bbdbb247c7c0c329e5f498f567afde44520337161a99fb592c5a79b15d27cd7b",
+        "executed_adapted_sha256": "ba6c6abece5f9bfe45f94b053c23440c37f3f2cb39d7a73419bb9bedb078e7b5",
+        "status": "PASS"
+      },
+      {
+        "path": "public-approved-photos.local.sql",
+        "source_sha256": "3293d3db4e943701b1c16a1a561fb153f41c760c03d10f88d58a9dcc4efabc51",
+        "executed_adapted_sha256": "335ba8e4a8c56975efb798a3c1b26459cc1c055d52e37a598300e50143b4ee81",
+        "status": "PASS"
+      },
+      {
+        "path": "placement-new-seller.local.sql",
+        "source_sha256": "7070d367f4817d56c6c8d1c182961ce37d4978a9e296120917c0c381b0f75897",
+        "executed_adapted_sha256": "dd71ccadb9e1954c81f2bc9f7281427d380fcbcc96ac6f1d500acaabe2275562",
+        "status": "PASS"
+      }
+    ],
+    "binding_adaptations": {
+      "viksale_board_20261115": "OWNED_BOARD_SCHEMA",
+      "vs_board_public_view": "LOCKED_PUBLIC_VIEW_DEFINER",
+      "vs_board_placement_edges": "LOCKED_PLACEMENT_EDGE_DEFINER",
+      "vs_new_board_client": "ROLE_CLIENT",
+      "vs_new_board_placement": "ROLE_PLACEMENT",
+      "vs_new_board_staff": "ROLE_STAFF",
+      "vs_new_board_security_writer": "ROLE_SECURITY_WRITER",
+      "vs_new_board_public": "ROLE_PUBLIC"
+    },
+    "source_columns_constraints_and_relations_changed": false,
+    "fixture_principal_scope": "DML on fresh synthetic Board schema; public uses source object grants",
+    "target_least_privilege_claimed": false,
+    "relation_count": 86,
+    "attachments": [
+      {
+        "input_path": "attachment/full-board.php",
+        "runtime_relative_path": "config/full-board.php",
+        "sha256": "529ac33a43193c801e8a34aa8ce42f041d6a425e24c5ec85470de5fd808a3404",
+        "additive": true
+      },
+      {
+        "input_path": "attachment/board-http-router.php",
+        "runtime_relative_path": "public_html/__qa743_board_router.php",
+        "sha256": "5331d66d6540c0648f4f5315ea2a1400d8e2ba3e34c839d407224a4f9416cf87",
+        "additive": true
+      },
+      {
+        "input_path": "attachment/public-database.php",
+        "runtime_relative_path": "public_html/config/database.php",
+        "sha256": "7a91173286cb657c2a233481eccc5f17141b2836632ecaef397b4fa659d87ef6",
+        "additive": true
+      }
+    ],
+    "closed_mail_callback_sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4"
+  },
+  "fixture": {
+    "synthetic_only": true,
+    "owner_id": 74311,
+    "staff_id": 74312,
+    "staff_permission_role": "moderator",
+    "principal_seed_count": 2,
+    "session_injection": false,
+    "preselected_or_seeded_otp": false,
+    "initial_native_record_counts": {
+      "vs_reg_codes": 0,
+      "vs_user_sessions": 0,
+      "vs_login_log": 0,
+      "vs_sec_sessions": 0,
+      "vs_dash_login_codes": 0,
+      "ads": 0,
+      "vs_addad_drafts": 0,
+      "vs_addad_photos": 0,
+      "ad_moderation": 0,
+      "vs_ad_review_photos": 0
+    },
+    "initial_php_session_stores_empty": true,
+    "initial_photo_store_empty": true,
+    "test_recipient_domain_is_invalid": true,
+    "separate_purpose_allowlists": true,
+    "reference_sql_sha256": "7d130e98c87eecd94785b6c02c2f8407743ddb2a93394b374b61ad6f7080bfcf",
+    "private_carrier_exported": false,
+    "password_or_hash_exported": false
+  },
+  "http": [
+    {
+      "name": "CUSTOMER_LOGIN_PAGE",
+      "method": "GET",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "CUSTOMER_CODE_SEND",
+      "method": "POST",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "CUSTOMER_CODE_CHECK",
+      "method": "POST",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "CUSTOMER_ACCOUNT",
+      "method": "GET",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "DRAFT_SCOPE",
+      "method": "GET",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "DRAFT_CREATE",
+      "method": "POST",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "PHOTO_UPLOAD",
+      "method": "POST",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "OWNER_PHOTO_PREVIEW",
+      "method": "GET",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "SUBMIT_MODERATION",
+      "method": "POST",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "PENDING_PUBLIC_CARD",
+      "method": "GET",
+      "status": 404,
+      "expected_status": [
+        404
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "PENDING_PUBLIC_PHOTO",
+      "method": "GET",
+      "status": 404,
+      "expected_status": [
+        404
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "STAFF_GUEST_REVIEW_DENIED",
+      "method": "GET",
+      "status": 302,
+      "expected_status": [
+        302,
+        303
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "STAFF_LOGIN_PAGE",
+      "method": "GET",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "STAFF_PASSWORD_CHECK",
+      "method": "POST",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "STAFF_CODE_CHECK",
+      "method": "POST",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "STAFF_MODERATION_FORM",
+      "method": "GET",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "STAFF_PHOTO_PREVIEW",
+      "method": "GET",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "STAFF_APPROVE",
+      "method": "POST",
+      "status": 303,
+      "expected_status": [
+        303
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "APPROVED_PUBLIC_CARD",
+      "method": "GET",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    },
+    {
+      "name": "APPROVED_PUBLIC_PHOTO",
+      "method": "GET",
+      "status": 200,
+      "expected_status": [
+        200
+      ],
+      "actual_cgi_worker_verified": true,
+      "request_body_saved": false,
+      "response_body_or_digest_saved": false
+    }
+  ],
+  "authentication": {
+    "customer": {
+      "status": "PASS",
+      "login_scope": "KNOWN_VERIFIED_SYNTHETIC_CUSTOMER",
+      "normal_http_code_send_and_check": true,
+      "code_from_actual_closed_smtp_data": true,
+      "session_rotated": true,
+      "native_session_cookie_guards": true,
+      "otp_used_rows": 1,
+      "live_session_rows": 1,
+      "successful_login_audit_rows": 1,
+      "session_injection": false,
+      "otp_or_cookie_or_csrf_value_or_digest_saved": false
+    },
+    "staff": {
+      "status": "PASS",
+      "permission_role": "moderator",
+      "password_then_mail_otp_http": true,
+      "guest_review_redirected_to_native_login": true,
+      "no_authenticated_session_before_code": true,
+      "password_session_rotated": true,
+      "otp_session_rotated": true,
+      "native_session_cookie_guards": true,
+      "live_session_rows": 1,
+      "remaining_challenge_rows": 0,
+      "code_sent_audit_rows": 1,
+      "code_ok_audit_rows": 1,
+      "login_audit_rows": 1,
+      "code_from_actual_closed_smtp_data": true,
+      "session_injection": false,
+      "otp_or_cookie_or_csrf_value_or_digest_saved": false
+    }
+  },
+  "chain": {
+    "draft_id": 1,
+    "photo_id": 1,
+    "listing_id": 1,
+    "before_approval": {
+      "database_status": "pending",
+      "public_card_http": 404,
+      "public_photo_http": 404,
+      "counts": {
+        "ads": 1,
+        "drafts": 1,
+        "photos": 1,
+        "moderation": 0,
+        "review_photos": 0
+      }
+    },
+    "status": "PASS",
+    "same_id": true,
+    "application_created_all_flow_records": true,
+    "source_png_sha256": "76a3f0b38c3d540d1a46765fffadf62486016c7f223b3079ecaf95510d340026",
+    "owner_preview_sha256": "ba9ce5574d9c7e5e2ef309d375f7e9543f9634bba7bb9f68de9e1220785df586",
+    "public_image_sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+    "public_image_bytes": 152,
+    "after_approval": {
+      "database_status": "active",
+      "public_card_http": 200,
+      "public_photo_http": 200,
+      "counts": {
+        "ads": 1,
+        "drafts": 1,
+        "photos": 1,
+        "moderation": 1,
+        "review_photos": 1
+      }
+    },
+    "quota": {
+      "count": 1,
+      "status": "used",
+      "source": "free"
+    },
+    "local_test_branch_used": false,
+    "settlement_id": 33001,
+    "native_approval_form_posted": true,
+    "media_source_and_review_join_verified": true
+  },
+  "closed_mail": {
+    "counts": {
+      "tcp_connections": 2,
+      "auth_attempts": 2,
+      "mail_from_commands": 2,
+      "rcpt_commands": 2,
+      "data_commands": 2,
+      "accepted_messages": 2,
+      "denied_recipients": 0,
+      "protocol_errors": 0
+    },
+    "receipts": [
+      {
+        "purpose": "customer_login",
+        "received_complete_smtp_data": true,
+        "code_length": 6,
+        "checks": {
+          "purpose_matches_native_caller": true,
+          "envelope_recipient_matches_allowlist": true,
+          "header_recipient_matches_allowlist": true,
+          "synthetic_sender_matches": true,
+          "native_subject_matches": true,
+          "native_body_matches": true,
+          "six_decimal_digits_extracted": true,
+          "mime_plain_utf8_base64": true,
+          "no_mime_parser_defects": true
+        }
+      },
+      {
+        "purpose": "staff_login",
+        "received_complete_smtp_data": true,
+        "code_length": 6,
+        "checks": {
+          "purpose_matches_native_caller": true,
+          "envelope_recipient_matches_allowlist": true,
+          "header_recipient_matches_allowlist": true,
+          "synthetic_sender_matches": true,
+          "native_subject_matches": true,
+          "native_body_matches": true,
+          "six_decimal_digits_extracted": true,
+          "mime_plain_utf8_base64": true,
+          "no_mime_parser_defects": true
+        }
+      }
+    ],
+    "queue_backend_configured": false,
+    "spool_files_created": 0,
+    "relay_forwarding_or_fallback_implemented": false,
+    "otp_digest_or_message_digest_emitted": false,
+    "codes_consumed_by_http_harness": 2,
+    "pending_codes_in_ram": 0,
+    "active_connections": 0,
+    "bind": "127.0.0.1"
+  },
+  "http_private_memory": {
+    "cookie_jars_cleared": true,
+    "otp_values_bodies_and_digests_exported": false
+  },
+  "post_http_source_pins_unchanged": true,
+  "finished_at_utc": "2026-12-05T18:49:31.898849Z"
+}

@@ -1,0 +1,134 @@
+{
+  "schema": "viksale.qa743.shop-preparation/v1",
+  "status": "READY_FOR_ROOT_REVIEW_AND_ONE_ISOLATED_RUN",
+  "runtime_executed": false,
+  "bundle": {
+    "file": "qa743-shop-input-001.zip",
+    "bytes": 25736,
+    "sha256": "8ffefc803512a4cf83cdfbfcae4fa9789629aee83aa7852da6606ae265ac40b8",
+    "members": 8
+  },
+  "external_input": {
+    "file": "archives/commerce.zip",
+    "source": "output/VikSale-QA74-2/candidate/inputs/qa73-commerce-concurrency-input-002.zip",
+    "bytes": 1362514,
+    "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6"
+  },
+  "entry": [
+    "harness/run.py",
+    "--package-root",
+    "/opt/viksale-qa743-shop",
+    "--artifact-dir",
+    "/opt/viksale-qa743-shop-results",
+    "--isolation-mode",
+    "DISPOSABLE_VM_LOOPBACK"
+  ],
+  "output": {
+    "artifact": "QA743-SHOP-RESULT.json",
+    "schema": "viksale.qa743.shop-http/v1",
+    "stdout_max_bytes": 2048,
+    "allowed_artifact_files": [
+      "QA743-SHOP-RESULT.json"
+    ]
+  },
+  "required_packages": [
+    "ca-certificates",
+    "openssl",
+    "mysql-server-core-8.0",
+    "mysql-client-core-8.0",
+    "php8.3-cli",
+    "php8.3-cgi",
+    "php8.3-mysql",
+    "php8.3-mbstring",
+    "lighttpd",
+    "lighttpd-mod-openssl"
+  ],
+  "required_php_modules": [
+    "PDO",
+    "pdo_mysql",
+    "mbstring",
+    "ctype",
+    "json",
+    "session",
+    "hash",
+    "openssl",
+    "filter",
+    "fileinfo",
+    "iconv",
+    "sodium"
+  ],
+  "fresh_runtime_profiles_required": [
+    "PHP CLI version/SAPI/extensions/sodium",
+    "PHP CGI version/SAPI/extensions/sodium via actual HTTP",
+    "MySQL version/datadir/port/event-scheduler/local-infile/secure-file-priv",
+    "two CGI PIDs with overlapping monotonic intervals",
+    "two app DB connections in same lock-chain snapshot"
+  ],
+  "source_only_validation": {
+    "python_ast": "PASS",
+    "archive_member_shapes": "PASS",
+    "source_file_pins": "PASS",
+    "original_files": 46,
+    "original_php_files": 45,
+    "old_adapter_excluded": true,
+    "php_runtime_available_locally": false
+  },
+  "stop_points": [
+    "INPUT_PIN_OR_PATH_MISMATCH",
+    "PHP_CAPABILITIES_MISMATCH",
+    "MYSQL_8_0_REQUIRED",
+    "NONPRIVATE_MYSQL",
+    "NATIVE_AUTH_OR_CSRF_GUARD_FAILURE",
+    "NATIVE_ROUTE_OR_INCLUDED_SOURCE_PIN_FAILURE",
+    "CONCURRENT_DB_OVERLAP_NOT_PROVEN",
+    "PHP_WORKER_OVERLAP_NOT_PROVEN",
+    "COUNTS_OR_READER_MISMATCH",
+    "OWNED_CLEANUP_FAILED"
+  ],
+  "prohibited": [
+    "Timeweb requests",
+    "live configuration reads",
+    "working database export",
+    "real mail",
+    "provider calls or real payments",
+    "full QA73 rerun",
+    "full136 source publication"
+  ],
+  "file_pins": [
+    {
+      "path": "COMPONENT-TO-WEBROOT.json",
+      "bytes": 17972,
+      "sha256": "3b60a396429414f2d28d74f31fbbb329850448b391c1126881d9006d19539535"
+    },
+    {
+      "path": "harness/concurrency.py",
+      "bytes": 12946,
+      "sha256": "f3c47b0b48d16a4d350c0203bc7ed989676815ff7874c0dc6ac1bf5a727b12bc"
+    },
+    {
+      "path": "harness/payment-disabled.sql",
+      "bytes": 234,
+      "sha256": "668309b97b5487fc01a250f9906ddf69d502aee64481841cc5fef5e26f3a2070"
+    },
+    {
+      "path": "harness/run.py",
+      "bytes": 26144,
+      "sha256": "584c759feca245479ddad49324d1a9ece9404b3687a32d96d3266b3a6905fb8c"
+    },
+    {
+      "path": "harness/shop_runtime.py",
+      "bytes": 11745,
+      "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97"
+    },
+    {
+      "path": "routing/lighttpd.conf.in",
+      "bytes": 476,
+      "sha256": "fa59353e728be0ccacbf72f1c0e7657916c232d2ff26f145ed36b55c37df4716"
+    },
+    {
+      "path": "routing/native-observer.php",
+      "bytes": 4134,
+      "sha256": "59ef498a87d81ade0ceccf4c41edafd91b4c4b2f9e31856e95bc9b8f1140a8d9"
+    }
+  ]
+}

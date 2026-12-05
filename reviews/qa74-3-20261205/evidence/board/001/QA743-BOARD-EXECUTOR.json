@@ -1,0 +1,77 @@
+{
+  "schema": "viksale.qa743.board-executor/v1",
+  "status": "PASS",
+  "task_id": "qa743-board-http-20261205-001",
+  "phase": "FINISHED",
+  "observed_at_utc": "2026-12-05T18:47:01.667778+00:00",
+  "timeweb_requests": 0,
+  "timeweb_mutations": 0,
+  "external_mail_sent": 0,
+  "mode": "DISPOSABLE_VM_LOOPBACK",
+  "kernel_egress_denial_claimed": false,
+  "workflow_changed": false,
+  "wsl_features_or_defaults_changed": false,
+  "inherited_credentials_forwarded": false,
+  "wsl_cleanup_ok": true,
+  "qa73_matrix_repeated": false,
+  "qa741_mail_matrix_repeated": false,
+  "apt_requested_packages": [
+    "ca-certificates",
+    "openssl",
+    "mysql-server-core-8.0",
+    "mysql-client-core-8.0",
+    "php8.3-cli",
+    "php8.3-cgi",
+    "php8.3-mysql",
+    "php8.3-mbstring",
+    "php8.3-gd",
+    "lighttpd",
+    "lighttpd-mod-openssl"
+  ],
+  "workflow_commit": "3be6fa199417b6876b00ff7b89d7f73b6b69b386",
+  "windows_version": "10.0.26100",
+  "windows_python_version": "3.12.10",
+  "http_bundle_sha256": "248f43c9ecaa240aca0308927924f329b4cfdce320824f1667b2f5db517e2abc",
+  "bootstrap_sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415",
+  "archive_pins": {
+    "qa73-native-account-input.zip": {
+      "bytes": 1384375,
+      "sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1"
+    },
+    "qa73-board-input-003.zip": {
+      "bytes": 1325553,
+      "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48"
+    },
+    "qa741-mail-input.zip": {
+      "bytes": 21355,
+      "sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81"
+    }
+  },
+  "rootfs_sha256_verified": true,
+  "rootfs_sha256": "2a790896740b14d637dbdc583cce1ba081ac53b9e9cdb46dc09a2f73abbd9934",
+  "harness_exit_code": 0,
+  "http_steps": 8,
+  "collected_artifacts": [
+    {
+      "path": "MEDIA/approved-public.webp",
+      "bytes": 152,
+      "sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16"
+    },
+    {
+      "path": "MEDIA/owner-preview.webp",
+      "bytes": 130,
+      "sha256": "ba9ce5574d9c7e5e2ef309d375f7e9543f9634bba7bb9f68de9e1220785df586"
+    },
+    {
+      "path": "MEDIA/uploaded-source.png",
+      "bytes": 278,
+      "sha256": "76a3f0b38c3d540d1a46765fffadf62486016c7f223b3079ecaf95510d340026"
+    },
+    {
+      "path": "QA743-BOARD-RESULT.json",
+      "bytes": 22110,
+      "sha256": "3cda294a26995a85a56af058cd468460840f90000fa344253a65c75ae6a75f18"
+    }
+  ],
+  "finished_at_utc": "2026-12-05T18:49:40.098740+00:00"
+}

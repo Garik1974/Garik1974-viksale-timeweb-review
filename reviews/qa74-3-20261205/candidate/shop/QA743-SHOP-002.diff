@@ -1,0 +1,46 @@
+--- input001/harness/run.py
++++ input002/harness/run.py
+@@ -110,7 +110,7 @@
+     return manifest
+ 
+ 
+-def bootstrap(runtime, inputs, manifest, root):
++def bootstrap(runtime, inputs, manifest, root, report):
+     ident = runtime.admin('SELECT @@datadir, @@port, VERSION(), @@event_scheduler, @@local_infile, @@secure_file_priv;').split('\t')
+     need(len(ident) == 6 and Path(ident[0]).resolve(strict=True).is_relative_to(runtime.private_dir)
+          and ident[1] == str(runtime.mysql_port) and ident[2].startswith('8.0.')
+@@ -146,8 +146,23 @@
+             's:2:"at";i:%d;s:3:"act";i:%d;}vsd_code|a:1:{s:5:"login";i:%d;}vsd_code_admin|i:%d;'
+             % (STAFF_ID, ua_hash, now, now, now, STAFF_ID))
+     private_file(admin_sessions / ('sess_' + staff), body.encode())
+-    need(runtime.admin("SELECT COUNT(*) FROM vs_settings WHERE k IN ('feature.shop.pay_online','feature.integrations_goods_allowed') AND v='false';",
+-                       database=database) == '2', 'ONLINE_PAYMENT_NOT_DISABLED')
++    # v is JSON, so compare against an explicit JSON boolean, never a SQL string.
++    raw = runtime.admin("SELECT k, JSON_TYPE(v), IF(JSON_TYPE(v)='BOOLEAN' AND v=CAST('false' AS JSON),1,0), IF(v='false',1,0) FROM vs_settings WHERE k IN ('feature.shop.pay_online','feature.integrations_goods_allowed') ORDER BY k;", database=database)
++    expected_flags = {'feature.shop.pay_online', 'feature.integrations_goods_allowed'}
++    flag_rows = []
++    for line in raw.splitlines():
++        cells = line.split('\t')
++        need(len(cells) == 4 and cells[0] in expected_flags
++             and cells[1] in ('BOOLEAN','STRING','INTEGER','DOUBLE','DECIMAL','NULL','ARRAY','OBJECT')
++             and cells[2] in ('0','1') and cells[3] in ('0','1'), 'PAYMENT_GATE_PROJECTION_SHAPE')
++        flag_rows.append({'flag': cells[0], 'json_type': cells[1],
++                          'strict_json_false': cells[2] == '1', 'legacy_sql_string_equality': cells[3] == '1'})
++    report['payment']['gate_receipt'] = {'column_type': 'JSON', 'expected_rows': 2,
++                                       'observed_rows': len(flag_rows), 'rows': flag_rows,
++                                       'raw_values_exported': False}
++    need(len(flag_rows) == 2 and {row['flag'] for row in flag_rows} == expected_flags
++         and all(row['json_type'] == 'BOOLEAN' and row['strict_json_false'] is True for row in flag_rows),
++         'ONLINE_PAYMENT_NOT_DISABLED')
+     return database, buyers, staff, csrf
+ 
+ 
+@@ -394,7 +409,7 @@
+         runtime = ShopRuntime(inputs / 'site', source, root / 'routing')
+         with runtime:
+             report['environment'] = runtime.safe_versions()
+-            database, buyers, staff, csrf = bootstrap(runtime, inputs, source, root)
++            database, buyers, staff, csrf = bootstrap(runtime, inputs, source, root, report)
+             runtime.start_site()
+             step['status'] = 'PASS'
+             try: execute(runtime, database, buyers, staff, csrf, report, simultaneous_checkout)

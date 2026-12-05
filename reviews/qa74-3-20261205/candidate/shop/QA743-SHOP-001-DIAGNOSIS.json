@@ -1,0 +1,111 @@
+{
+  "schema": "viksale.qa743.shop-001-diagnosis/v1",
+  "status": "SOURCE_CONFIRMED_GUARD_FIX_PREPARED",
+  "run_id": 47555172610,
+  "observed": {
+    "status": "BLOCKED",
+    "phase": "FRESH_RUNTIME_AND_SYNTHETIC_SCHEMA",
+    "reason": "ONLINE_PAYMENT_NOT_DISABLED",
+    "http_requests_before_stop": 0,
+    "php_cli": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "sodium": true,
+    "owned_cleanup": true,
+    "wsl_cleanup": true,
+    "stored_value_type_exported_in_001": false
+  },
+  "source_findings": {
+    "only_vs_settings_definition_in_27ddl": "v JSON NOT NULL; k PRIMARY KEY",
+    "synthetic_payment_insert": "two fixed keys receive JSON document false",
+    "old_guard": "COUNT of JSON v = SQL string false",
+    "native_feature_reader": "PDO value cast to string; FILTER_VALIDATE_BOOLEAN",
+    "classification": "test observer comparison defect; no application or fixture mutation required"
+  },
+  "correction": {
+    "changed_members": [
+      "harness/run.py",
+      "BUNDLE-MANIFEST.json"
+    ],
+    "gate": "JSON_TYPE(v)='BOOLEAN' AND v=CAST('false' AS JSON)",
+    "row_count": 2,
+    "exact_expected_keys": [
+      "feature.shop.pay_online",
+      "feature.integrations_goods_allowed"
+    ],
+    "rejects": [
+      "missing key",
+      "duplicate key",
+      "JSON string false",
+      "numeric zero",
+      "JSON null",
+      "true",
+      "object",
+      "array"
+    ],
+    "typed_receipt": [
+      "allowlisted flag name",
+      "JSON_TYPE enum",
+      "strict_json_false bool",
+      "legacy_sql_string_equality bool"
+    ],
+    "typed_receipt_written_before_gate": true,
+    "raw_values_exported": false,
+    "original_schema_fixture_features_app_runtime_routes_concurrency_unchanged": true
+  },
+  "evidence_limit": "001 retained only failed aggregate assertion; actual per-key JSON type/legacy equality will be measured by the safe typed receipt in 002. Diagnosis derives from exact schema/INSERT/check and documented type semantics, not an additional DB execution.",
+  "official_sources": [
+    {
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/json.html",
+      "supports": "JSON type-specific comparison and explicit CAST to JSON."
+    },
+    {
+      "url": "https://dev.mysql.com/blog-archive/mysql-5-7-lab-release-json-functions-part-2-querying-json-data/",
+      "supports": "SQL strings in a JSON comparison are converted to JSON strings; historical explanation, not a new runtime measurement."
+    }
+  ],
+  "source_pins": {
+    "primary": {
+      "file": "qa74-3/evidence/shop/001/QA743-SHOP-RESULT.json",
+      "bytes": 23181,
+      "sha256": "1ae759f4072776777a6f2dfa65a54574b3674bab187a7cd08068662117e22953"
+    },
+    "executor": {
+      "file": "qa74-3/evidence/shop/001/QA743-SHOP-EXECUTOR.json",
+      "bytes": 1758,
+      "sha256": "eec9b4d21724df9e84cdb77eed72cb842c0f7801a7db36e14f7750dfa84b8486"
+    },
+    "schema": {
+      "file": "branches/shop-concurrency/qa73-input-002/inputs/ddl/qa33/core-dependencies.sql",
+      "bytes": 3251,
+      "sha256": "6af895da8c0a21af77aaeb5f9b8b0160e90ee1515f0847a3de05a64679221e02"
+    },
+    "bootstrap": {
+      "file": "branches/shop-concurrency/qa73-input-002/inputs/site/public_html/bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3"
+    },
+    "payment_fixture": {
+      "file": "qa74-3/shop/input/harness/payment-disabled.sql",
+      "bytes": 234,
+      "sha256": "668309b97b5487fc01a250f9906ddf69d502aee64481841cc5fef5e26f3a2070"
+    },
+    "old_harness": {
+      "file": "qa74-3/shop/input/harness/run.py",
+      "bytes": 26144,
+      "sha256": "584c759feca245479ddad49324d1a9ece9404b3687a32d96d3266b3a6905fb8c"
+    },
+    "new_harness": {
+      "file": "qa74-3/shop/input-002/harness/run.py",
+      "bytes": 27355,
+      "sha256": "bebeaa970055c5856d5b0d6d070e3200861187bdcf53192443466f31aa79cc31"
+    }
+  },
+  "new_bundle": {
+    "file": "qa743-shop-input-002.zip",
+    "bytes": 26131,
+    "sha256": "2bfd9108b1f56b49b5257bf784ec88c7bb2bb831a40b85184a186a5475399f68",
+    "members": 8
+  },
+  "runtime_reexecuted_by_subagent": false,
+  "timeweb_requests_by_subagent": 0
+}

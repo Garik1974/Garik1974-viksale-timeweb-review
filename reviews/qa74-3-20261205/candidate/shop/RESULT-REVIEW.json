@@ -1,0 +1,209 @@
+{
+  "schema": "viksale.qa743.shop-result-review/v1",
+  "status": "PASS",
+  "must_fix": [],
+  "scope": "Native P55/P59 external HTTP acceptance in one fresh isolated Shop WSL; seeded synthetic authentication; one simultaneous same-key checkout pair.",
+  "run_id": 47555865859,
+  "run_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47555865859",
+  "source_commit": "80d335ab07e8d4c98101a628d396845a9c715bb9",
+  "result_commit": "eeb38dd4ecae3ffc68d38b36be959b276d355ac4",
+  "evidence": [
+    {
+      "path": "../evidence/shop/002/QA743-SHOP-RESULT.json",
+      "bytes": 42206,
+      "sha256": "dbac27d015137d08d74a31cdce326b4af2235ab2fefcd493036452f45985e002"
+    },
+    {
+      "path": "../evidence/shop/002/QA743-SHOP-EXECUTOR.json",
+      "bytes": 1755,
+      "sha256": "fb112ccff62d7e40456a5ddf5442d2f110e6ebdfde68fa7acd50fb3a3d37269b"
+    },
+    {
+      "path": "../evidence/shop/002/INTEGRITY.json",
+      "bytes": 1653,
+      "sha256": "f5b2d3a4034eed7461ba3c7b41c6b01c611594d07337765949dc24765fb84363"
+    }
+  ],
+  "integrity": {
+    "status": "PASS",
+    "git_blob_sha1_and_sha256_and_sizes_recomputed": true,
+    "bundle_member_pins_equal_actual_primary": true,
+    "linux_primary_pre_git": "EXACT",
+    "windows_executor_pre_git": "CRLF_TO_LF_ONLY",
+    "removed_cr_bytes": 54,
+    "evidence_001_unchanged": true
+  },
+  "acceptance": {
+    "steps_passed": 8,
+    "http_requests": 8,
+    "routes": {
+      "p55_checkout": "POST /api/v7/shop/checkout",
+      "p55_read": "GET /api/v7/shop/orders",
+      "p59_read": "GET /api/v7/admin/dash-shop?action=order&id=ORDER_NUMBER"
+    },
+    "native_index_observed_all_requests": true,
+    "p55_native_chain_observed": true,
+    "p59_native_session_guard_and_handler_chain_observed": true,
+    "included_original_pins_match_all_requests": true,
+    "unknown_includes": 0,
+    "legacy_direct_adapter_included": false,
+    "original_webroot_files": 46,
+    "original_php_linted": 45,
+    "guards": {
+      "guest_checkout": {
+        "http": 401,
+        "code": "AUTH"
+      },
+      "wrong_csrf": {
+        "http": 403,
+        "code": "CSRF"
+      },
+      "guest_admin": {
+        "http": 404
+      }
+    }
+  },
+  "concurrency": {
+    "status": "PASS",
+    "two_distinct_seeded_sessions_one_buyer": true,
+    "same_idempotency_key": "same generated in-memory value passed to both requests; value not exported",
+    "request_body_sha256_equal": true,
+    "start_barrier_participants": 3,
+    "php_cgi_pids": [
+      12785,
+      12786
+    ],
+    "server_overlap_ms": 120.2105,
+    "app_db_connections": [
+      49,
+      50
+    ],
+    "controller_connection": 47,
+    "chain": [
+      {
+        "waiter": 49,
+        "blocker": 47,
+        "table": "vs_biz_stock",
+        "index": "PRIMARY"
+      },
+      {
+        "waiter": 50,
+        "blocker": 49,
+        "table": "vs_shop_checkouts",
+        "index": "uq_idem"
+      }
+    ],
+    "same_snapshot_actual_transaction_ownership_verified": true,
+    "session_lock_serialization_excluded": true,
+    "http_statuses": [
+      200,
+      409
+    ],
+    "duplicate_code": "IN_PROGRESS",
+    "gate_release_finally": true,
+    "controller_exit_code": 0
+  },
+  "postconditions": {
+    "before": {
+      "checkouts": 0,
+      "orders": 0,
+      "items": 0,
+      "creation_events": 0,
+      "reserved": 0
+    },
+    "after": {
+      "checkouts": 1,
+      "orders": 1,
+      "items": 1,
+      "creation_events": 1,
+      "reserved": 2
+    },
+    "reservation": {
+      "stock_rows_reserved": 1,
+      "reserved_units": 2
+    },
+    "sql_order": {
+      "id": 1,
+      "number": "VS-261205-69904",
+      "status": "new",
+      "pay": "on_receipt",
+      "total_kop": 344800
+    },
+    "p55": {
+      "id": 1,
+      "number": "VS-261205-69904",
+      "status": "new"
+    },
+    "p59": {
+      "id": "VS-261205-69904",
+      "status": "new",
+      "qty": 2
+    },
+    "p59_id_semantics": "ORDER_NUMBER_NOT_SQL_ID",
+    "number_and_status_agree": true,
+    "p59_money_fields_absent": true
+  },
+  "first_attempt_diagnosis": {
+    "run_id": 47555172610,
+    "retained_status": "BLOCKED",
+    "phase": "before first HTTP",
+    "reason": "ONLINE_PAYMENT_NOT_DISABLED",
+    "cause": "JSON boolean compared with untyped SQL string by test gate",
+    "confirmed_by_002_on_same_schema_and_payment_fixture": true,
+    "observed_rows": [
+      {
+        "flag": "feature.integrations_goods_allowed",
+        "json_type": "BOOLEAN",
+        "strict_json_false": true,
+        "legacy_sql_string_equality": false
+      },
+      {
+        "flag": "feature.shop.pay_online",
+        "json_type": "BOOLEAN",
+        "strict_json_false": true,
+        "legacy_sql_string_equality": false
+      }
+    ],
+    "only_002_change": "strict JSON comparison and typed receipt; no application, fixture, runtime, route or concurrency change"
+  },
+  "environment": {
+    "profile": "FRESH_WSL1_SYNTHETIC_SHOP",
+    "php_cli": "8.3.6 cli",
+    "php_cgi": "8.3.6 cgi-fcgi",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "sodium_cli_and_cgi": true,
+    "tls_loopback": true,
+    "fresh_private_mysql": true,
+    "smtp_listener": false,
+    "inherited_credentials_forwarded": false,
+    "kernel_egress_denial_claimed": false
+  },
+  "privacy_and_cleanup": {
+    "status": "PASS",
+    "review_type": "safe field/artifact scope inspection plus pinned observer source",
+    "raw_http_bodies_headers_cookies_csrf_idempotency_keys_configs_logs_exported": false,
+    "published_personal_contact_values": false,
+    "timeweb_requests": 0,
+    "production_data_read": false,
+    "production_database_dumped": false,
+    "external_mail_sent": 0,
+    "real_payments": false,
+    "owned_processes_and_private_tree_removed": true,
+    "input_staging_removed": true,
+    "wsl_cleanup_ok": true
+  },
+  "limits": [
+    "Authentication was created by explicit synthetic session seeds; native login and OTP/2FA delivery were not executed.",
+    "Payment choice on_receipt yielded new/pay.need=false. Online/integration flags were JSON boolean false; no payment handler or provider was executed.",
+    "Only the listed native APIs and cart fixture were exercised; browser UI, frontend assets and full QA73 were not repeated.",
+    "The original js/vs-suggest.min.js is available through the authorized QA65 source pointer; it was neither fetched by this API run nor republished with its embedded contact. Source availability does not establish UI acceptance.",
+    "This proves the test component-to-webroot attachment, not the current Timeweb attachment, production permissions or live readiness."
+  ],
+  "next_step": "Include this scoped PASS and retained BLOCKED001 in the consolidated QA743 evidence/report; no further Shop runtime check is required for this acceptance.",
+  "review_actions": {
+    "local_evidence_reads_and_hashes_only": true,
+    "application_or_database_tests_run": false,
+    "remote_requests": false,
+    "external_writes": false
+  }
+}

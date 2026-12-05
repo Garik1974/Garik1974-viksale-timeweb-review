@@ -1,0 +1,27 @@
+{
+  "schema": "viksale.qa743.coordinator-source-review/v1",
+  "branch": "shop",
+  "status": "PASS_SOURCE_REVIEW",
+  "must_fix": [],
+  "bundle": {
+    "file": "qa743-shop-input-001.zip",
+    "sha256": "8ffefc803512a4cf83cdfbfcae4fa9789629aee83aa7852da6606ae265ac40b8"
+  },
+  "wrapper_sha256": "da5f7c9acb5f1993e2e9b9d3d39cd710efec470039a3f028bb1c1a250790748d",
+  "checks": [
+    "Exact native index/dispatcher and complete source pins; old direct adapter excluded",
+    "Finite loopback HTTPS routing and actual source-chain observer",
+    "Two synthetic sessions, distinct CGI process intervals and two-app-connection DB lock-chain requirement",
+    "One checkout/order/item/event and one stock row reserved for two units",
+    "P55/P59 require the same order number and new status",
+    "Online provider features disabled; no payment handler or mail execution",
+    "Only synthetic SQL projections and bounded safe JSON artifacts",
+    "Fresh private MySQL, env allowlists, owned cleanup and separate WSL removal"
+  ],
+  "scope_limits": [
+    "Login and OTP of Shop are not tested: explicitly seeded synthetic sessions",
+    "No storefront/browser/assets or payment-provider acceptance",
+    "No Timeweb readiness or installation acceptance"
+  ],
+  "runtime_status": "NOT_YET_REVIEWED"
+}

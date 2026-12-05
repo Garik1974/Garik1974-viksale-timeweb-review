@@ -1,0 +1,75 @@
+{
+  "schema": "viksale.qa743.shop-wrapper-review/v1",
+  "status": "PASS_SOURCE_REVIEW",
+  "must_fix": [],
+  "runtime_executed": false,
+  "reviewed_files": [
+    {
+      "file": "runtime/shop/run_qa743_shop.py",
+      "bytes": 12363,
+      "sha256": "da5f7c9acb5f1993e2e9b9d3d39cd710efec470039a3f028bb1c1a250790748d"
+    },
+    {
+      "file": "runtime/shop/task_entry.py",
+      "bytes": 3131,
+      "sha256": "6d9f75bfd4c089ad35d990848efb12ca05a7618250399859bf55eae01ea50708"
+    },
+    {
+      "file": "runtime/shop/wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415"
+    },
+    {
+      "file": "runtime/shop/qa743-shop-http-20261205-001.json",
+      "bytes": 4144,
+      "sha256": "8599c6963bd4ff1c652042123ab6a51f65ae56770ef884de01479d9290ca4bf9"
+    },
+    {
+      "file": "runtime/shop/INPUT-PINS.json",
+      "bytes": 1805,
+      "sha256": "33f554b3c0f69ed97d673bbe35f679f40eadd0d307a18dbc545c6352310416e0"
+    }
+  ],
+  "bundle": {
+    "file": "shop/qa743-shop-input-001.zip",
+    "bytes": 25736,
+    "sha256": "8ffefc803512a4cf83cdfbfcae4fa9789629aee83aa7852da6606ae265ac40b8"
+  },
+  "findings": [
+    {
+      "area": "input and interface",
+      "status": "PASS",
+      "facts": [
+        "4 finalized inputs are pinned before child execution.",
+        "Commerce archive is staged as archives/commerce.zip with exact SHA and size.",
+        "Native harness entry/package root/artifact root/isolation mode exactly match.",
+        "Stdout/result schema, artifact name, statuses and authorized scope booleans match."
+      ]
+    },
+    {
+      "area": "isolation and native runtime",
+      "status": "PASS",
+      "facts": [
+        "Unchanged pinned DisposableWSL creates an independently owned fresh distribution.",
+        "No Board package is delivered to the Shop job.",
+        "Child environment is explicitly allowlisted; no cloud credentials/configuration forwarded into Linux.",
+        "Service auto-start guard precedes package installation inside only the disposable instance.",
+        "Harness opens only own fresh datadir and local TLS CGI/DB listeners.",
+        "Kernel egress denial is explicitly not claimed; payment/SMTP execution remains out of scope."
+      ]
+    },
+    {
+      "area": "bounds and cleanup",
+      "status": "PASS",
+      "facts": [
+        "workers=1 means one isolated job; inside this job two concurrent HTTP clients and separate CGI processes are required.",
+        "max_retries=0; fixed 1800-second task budget, 1725-second entry bound, 1500-second WSL budget, 480-second harness bound.",
+        "Input ZIP bounds and path/symlink restrictions remain in place.",
+        "Safe collection allows at most 50 root JSON or synthetic MEDIA PNG/WebP files, 12 MiB total.",
+        "Actual harness emits only QA743-SHOP-RESULT.json; raw configs/logs/SQL/HTTP bodies are not collection inputs.",
+        "Owned runtime cleanup and WSL cleanup are required for overall PASS."
+      ]
+    }
+  ],
+  "acceptance_scope": "Source/interface safety review only; native API/concurrency outcome is pending its one isolated execution."
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "viksale.qa743.board-executor-independent-review/v1",
+  "status": "PASS_WITH_LIMITS",
+  "reviewer": "board_schema",
+  "must_fix": [],
+  "reviewed_at_utc": "2026-12-05T18:46:16.915536+00:00",
+  "source_pins": [
+    {
+      "path": "qa74-3/runtime/board/run_qa743_board.py",
+      "bytes": 12622,
+      "sha256": "53283858b586865679558376e59f8965838a5b9eeddcf7c77ff478b8a836c80c"
+    },
+    {
+      "path": "qa74-3/runtime/board/task_entry.py",
+      "bytes": 3313,
+      "sha256": "e7f5517417d99ad31030d5f1d9f964f03604f49f10fb04847ba6b8d33891aa3f"
+    },
+    {
+      "path": "qa74-3/runtime/board/wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415"
+    }
+  ],
+  "board_bundle_sha256": "248f43c9ecaa240aca0308927924f329b4cfdce320824f1667b2f5db517e2abc",
+  "checks": [
+    "actual wrapper/bootstrap/bundle pins match entry and six task files",
+    "task code matches submitted entry; env empty, max_retries zero",
+    "explicit Windows x64/workspace/artifact guards and verified checkout commit",
+    "fresh uniquely named WSL1 import with pinned rootfs, bounded cleanup of only owned import",
+    "parent environment allowlist followed by WSL env -i; no inherited application secrets",
+    "policy-rc.d precedes package install; requested eleven packages match Linux harness",
+    "three exact archives and small bundle staged through validated stdin, no host application reads",
+    "bounded extraction and allowlisted JSON/synthetic image collection",
+    "result/stdout schema, authorized scope fields and inner cleanup match branch harness",
+    "Windows WSL removal remains independent post-context receipt; raw tools/logs not emitted"
+  ],
+  "limitations": [
+    "source-only review; no Windows/WSL/PHP/HTTP/database or SMTP execution by reviewer",
+    "DISPOSABLE_VM_LOOPBACK does not claim kernel-level egress isolation",
+    "runtime acceptance and actual cleanup require durable primary receipts"
+  ],
+  "remote_actions": 0,
+  "old_acceptance_replayed": false
+}

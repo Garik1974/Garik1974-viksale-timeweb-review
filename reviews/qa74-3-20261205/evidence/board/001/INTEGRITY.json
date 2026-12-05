@@ -1,0 +1,65 @@
+{
+  "schema": "viksale.qa743.git-artifact-integrity/v1",
+  "status": "PASS_EXACT_GIT_AND_PRE_GIT_RECONCILIATION",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "run_id": 47555695879,
+  "task_id": "qa743-board-http-20261205-001",
+  "source_commit": "3be6fa199417b6876b00ff7b89d7f73b6b69b386",
+  "result_commit": "00a7a29969770f79f796378f8d96bfeb583697c6",
+  "artifact_count": 5,
+  "all_git_blobs_exact": true,
+  "pre_git_exact": 4,
+  "newline_only_reconciled": [
+    {
+      "path": "QA743-BOARD-EXECUTOR.json",
+      "pre_git_bytes": 2592,
+      "pre_git_sha256": "73bce70ed2b3542531d5a25579458a3afef78f646f7dd17dd6180f6ab21a92ef",
+      "git_published_sha256": "4efd118f0ab6c361c4acb7c97bf37506e3342bd5a0f39a6e3694454029487d19",
+      "proof_path": "pre-git-newline-proof/QA743-BOARD-EXECUTOR.json"
+    }
+  ],
+  "published_primary_bytes_modified": false,
+  "rows": [
+    {
+      "path": "PERSISTENCE_MANIFEST.json",
+      "bytes": 4190,
+      "sha256": "11de468c867c8f88d1eb3aac9cfb09a838742c4f6d1fd5022f843600587dcffd",
+      "git_blob_sha1": "75364142dc57a61b8474a91a2a283fff06c62fba"
+    },
+    {
+      "path": "MEDIA/approved-public.webp",
+      "bytes": 152,
+      "sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+      "git_blob_sha1": "41e19d4534e2c374061b41f4ba865a9fe09c29a4",
+      "pre_git_manifest": "EXACT"
+    },
+    {
+      "path": "MEDIA/owner-preview.webp",
+      "bytes": 130,
+      "sha256": "ba9ce5574d9c7e5e2ef309d375f7e9543f9634bba7bb9f68de9e1220785df586",
+      "git_blob_sha1": "cb1d1482fa8e06e4e4d76a61561db2a255f1a199",
+      "pre_git_manifest": "EXACT"
+    },
+    {
+      "path": "MEDIA/uploaded-source.png",
+      "bytes": 278,
+      "sha256": "76a3f0b38c3d540d1a46765fffadf62486016c7f223b3079ecaf95510d340026",
+      "git_blob_sha1": "b4980766ca58d9c1ffad4a47525ef89a77d7afaa",
+      "pre_git_manifest": "EXACT"
+    },
+    {
+      "path": "QA743-BOARD-EXECUTOR.json",
+      "bytes": 2515,
+      "sha256": "4efd118f0ab6c361c4acb7c97bf37506e3342bd5a0f39a6e3694454029487d19",
+      "git_blob_sha1": "81144cc87f6dbd010186b873e0f4b577f34694ab",
+      "pre_git_manifest": "CRLF_TO_LF_ONLY_PROVEN"
+    },
+    {
+      "path": "QA743-BOARD-RESULT.json",
+      "bytes": 22110,
+      "sha256": "3cda294a26995a85a56af058cd468460840f90000fa344253a65c75ae6a75f18",
+      "git_blob_sha1": "1710dc820438e68acefec7ed9c53a2b0cfc507bb",
+      "pre_git_manifest": "EXACT"
+    }
+  ]
+}

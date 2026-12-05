@@ -1,0 +1,514 @@
+{
+  "schema": "viksale.qa743.inputs-results-gates/v1",
+  "compiled_at_utc": "2026-12-05T18:57:18.585752+00:00",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "baseline_report_commit": "93449b4e27d460b40b1834c1d9051a5a61401bf5",
+  "prepublication_head": "80d335ab07e8d4c98101a628d396845a9c715bb9",
+  "baseline_gates_file": "reviews/qa74-2-20261205/QA743-INPUTS-AND-GATES.json",
+  "prior_acceptance_reused": {
+    "qa73_native": "PASS unchanged scenario scope",
+    "qa73_board": "PASS unchanged creation/moderation scope",
+    "qa73_shop_concurrency": "PASS unchanged adapter scope",
+    "qa741_closed_mail": "PASS9/9 exact original callback/gateway/PHP8.3.6CLI profile; not new HTTP proof"
+  },
+  "qa742_restore": {
+    "run_id": 47549801147,
+    "result": "PASS 6/6 in its original restore scope",
+    "rerun": false
+  },
+  "executions": [
+    {
+      "branch": "board",
+      "version": "001",
+      "run_id": 47555695879,
+      "task_id": "qa743-board-http-20261205-001",
+      "input_commit": "0001130be4a264f6dde728a59bf4dde4b9c2994f",
+      "submission_commit": "3be6fa199417b6876b00ff7b89d7f73b6b69b386",
+      "result_commit": "00a7a29969770f79f796378f8d96bfeb583697c6",
+      "result_status": "PASS",
+      "run_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47555695879",
+      "result_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/00a7a29969770f79f796378f8d96bfeb583697c6/persistent-results/47555695879/tasks/qa743-board-http-20261205-001/artifacts/QA743-BOARD-RESULT.json",
+      "input_pins": "runtime/board/001/INPUT-PINS.json",
+      "exact_inputs": [
+        {
+          "file": "qa73-native-account-input.zip",
+          "repository_path": "uploads/qa743-board-http-20261205-001/qa73-native-account-input.zip",
+          "bytes": 1384375,
+          "sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+          "git_blob_sha1": "9b0174468353b1cf3efbad6fe3728b198caa1779"
+        },
+        {
+          "file": "qa73-board-input-003.zip",
+          "repository_path": "uploads/qa743-board-http-20261205-001/qa73-board-input-003.zip",
+          "bytes": 1325553,
+          "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+          "git_blob_sha1": "813c97ed1b1f6ea406c93bbc5d07a0f915f81376"
+        },
+        {
+          "file": "qa741-mail-input.zip",
+          "repository_path": "uploads/qa743-board-http-20261205-001/qa741-mail-input.zip",
+          "bytes": 21355,
+          "sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81",
+          "git_blob_sha1": "0311e8b5616304e000c35b3b9d69a512efdda01b"
+        },
+        {
+          "file": "qa743-board-input.zip",
+          "repository_path": "uploads/qa743-board-http-20261205-001/qa743-board-input.zip",
+          "bytes": 37143,
+          "sha256": "248f43c9ecaa240aca0308927924f329b4cfdce320824f1667b2f5db517e2abc",
+          "git_blob_sha1": "dd54c33b0ab63a689af88f10520bf233d827945a"
+        },
+        {
+          "file": "run_qa743_board.py",
+          "repository_path": "uploads/qa743-board-http-20261205-001/run_qa743_board.py",
+          "bytes": 12622,
+          "sha256": "53283858b586865679558376e59f8965838a5b9eeddcf7c77ff478b8a836c80c",
+          "git_blob_sha1": "2f4829da504dbbac48fb9269e517461e8d3a2e05"
+        },
+        {
+          "file": "wsl_bootstrap.py",
+          "repository_path": "uploads/qa743-board-http-20261205-001/wsl_bootstrap.py",
+          "bytes": 9093,
+          "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415",
+          "git_blob_sha1": "0c6fe627cedf5566170a2eb3a34257bcd118e1cc"
+        }
+      ],
+      "evidence_integrity": {
+        "schema": "viksale.qa743.git-artifact-integrity/v1",
+        "status": "PASS_EXACT_GIT_AND_PRE_GIT_RECONCILIATION",
+        "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+        "run_id": 47555695879,
+        "task_id": "qa743-board-http-20261205-001",
+        "source_commit": "3be6fa199417b6876b00ff7b89d7f73b6b69b386",
+        "result_commit": "00a7a29969770f79f796378f8d96bfeb583697c6",
+        "artifact_count": 5,
+        "all_git_blobs_exact": true,
+        "pre_git_exact": 4,
+        "newline_only_reconciled": [
+          {
+            "path": "QA743-BOARD-EXECUTOR.json",
+            "pre_git_bytes": 2592,
+            "pre_git_sha256": "73bce70ed2b3542531d5a25579458a3afef78f646f7dd17dd6180f6ab21a92ef",
+            "git_published_sha256": "4efd118f0ab6c361c4acb7c97bf37506e3342bd5a0f39a6e3694454029487d19",
+            "proof_path": "pre-git-newline-proof/QA743-BOARD-EXECUTOR.json"
+          }
+        ],
+        "published_primary_bytes_modified": false,
+        "rows": [
+          {
+            "path": "PERSISTENCE_MANIFEST.json",
+            "bytes": 4190,
+            "sha256": "11de468c867c8f88d1eb3aac9cfb09a838742c4f6d1fd5022f843600587dcffd",
+            "git_blob_sha1": "75364142dc57a61b8474a91a2a283fff06c62fba"
+          },
+          {
+            "path": "MEDIA/approved-public.webp",
+            "bytes": 152,
+            "sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+            "git_blob_sha1": "41e19d4534e2c374061b41f4ba865a9fe09c29a4",
+            "pre_git_manifest": "EXACT"
+          },
+          {
+            "path": "MEDIA/owner-preview.webp",
+            "bytes": 130,
+            "sha256": "ba9ce5574d9c7e5e2ef309d375f7e9543f9634bba7bb9f68de9e1220785df586",
+            "git_blob_sha1": "cb1d1482fa8e06e4e4d76a61561db2a255f1a199",
+            "pre_git_manifest": "EXACT"
+          },
+          {
+            "path": "MEDIA/uploaded-source.png",
+            "bytes": 278,
+            "sha256": "76a3f0b38c3d540d1a46765fffadf62486016c7f223b3079ecaf95510d340026",
+            "git_blob_sha1": "b4980766ca58d9c1ffad4a47525ef89a77d7afaa",
+            "pre_git_manifest": "EXACT"
+          },
+          {
+            "path": "QA743-BOARD-EXECUTOR.json",
+            "bytes": 2515,
+            "sha256": "4efd118f0ab6c361c4acb7c97bf37506e3342bd5a0f39a6e3694454029487d19",
+            "git_blob_sha1": "81144cc87f6dbd010186b873e0f4b577f34694ab",
+            "pre_git_manifest": "CRLF_TO_LF_ONLY_PROVEN"
+          },
+          {
+            "path": "QA743-BOARD-RESULT.json",
+            "bytes": 22110,
+            "sha256": "3cda294a26995a85a56af058cd468460840f90000fa344253a65c75ae6a75f18",
+            "git_blob_sha1": "1710dc820438e68acefec7ed9c53a2b0cfc507bb",
+            "pre_git_manifest": "EXACT"
+          }
+        ]
+      },
+      "automatic_retries": 0
+    },
+    {
+      "branch": "shop",
+      "version": "001",
+      "run_id": 47555172610,
+      "task_id": "qa743-shop-http-20261205-001",
+      "input_commit": "d4f081c55a5cf61fdba802f6575ff882d29acea3",
+      "submission_commit": "b6a04413ea6743dbe416399fe68d91c1fc34fad2",
+      "result_commit": "7ccde46bca68bb2c3b6373d61718e27e0ffdf5db",
+      "result_status": "BLOCKED",
+      "run_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47555172610",
+      "result_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/7ccde46bca68bb2c3b6373d61718e27e0ffdf5db/persistent-results/47555172610/tasks/qa743-shop-http-20261205-001/artifacts/QA743-SHOP-RESULT.json",
+      "input_pins": "runtime/shop/001/INPUT-PINS.json",
+      "exact_inputs": [
+        {
+          "file": "qa73-commerce-concurrency-input-002.zip",
+          "repository_path": "uploads/qa743-shop-http-20261205-001/qa73-commerce-concurrency-input-002.zip",
+          "bytes": 1362514,
+          "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+          "git_blob_sha1": "2f26695f1bcd5b1843369055b03ee66ad90622a3"
+        },
+        {
+          "file": "qa743-shop-input.zip",
+          "repository_path": "uploads/qa743-shop-http-20261205-001/qa743-shop-input.zip",
+          "bytes": 25736,
+          "sha256": "8ffefc803512a4cf83cdfbfcae4fa9789629aee83aa7852da6606ae265ac40b8",
+          "git_blob_sha1": "23c3fe651be84745b6efff0df329cdae82449537"
+        },
+        {
+          "file": "run_qa743_shop.py",
+          "repository_path": "uploads/qa743-shop-http-20261205-001/run_qa743_shop.py",
+          "bytes": 12363,
+          "sha256": "da5f7c9acb5f1993e2e9b9d3d39cd710efec470039a3f028bb1c1a250790748d",
+          "git_blob_sha1": "8fd81d5bd7404c5345be24cb0db7192bbff5fd4b"
+        },
+        {
+          "file": "wsl_bootstrap.py",
+          "repository_path": "uploads/qa743-shop-http-20261205-001/wsl_bootstrap.py",
+          "bytes": 9093,
+          "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415",
+          "git_blob_sha1": "0c6fe627cedf5566170a2eb3a34257bcd118e1cc"
+        }
+      ],
+      "evidence_integrity": {
+        "schema": "viksale.qa743.git-artifact-integrity/v1",
+        "status": "PASS_EXACT_GIT_AND_PRE_GIT_RECONCILIATION",
+        "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+        "run_id": 47555172610,
+        "task_id": "qa743-shop-http-20261205-001",
+        "source_commit": "b6a04413ea6743dbe416399fe68d91c1fc34fad2",
+        "result_commit": "7ccde46bca68bb2c3b6373d61718e27e0ffdf5db",
+        "artifact_count": 2,
+        "all_git_blobs_exact": true,
+        "pre_git_exact": 1,
+        "newline_only_reconciled": [
+          {
+            "path": "QA743-SHOP-EXECUTOR.json",
+            "pre_git_bytes": 1812,
+            "pre_git_sha256": "99454666ae03777b4f07a55ea3656fe3b052fe9f2b6864893d6546e4487eab2c",
+            "git_published_sha256": "eec9b4d21724df9e84cdb77eed72cb842c0f7801a7db36e14f7750dfa84b8486",
+            "proof_path": "pre-git-newline-proof/QA743-SHOP-EXECUTOR.json"
+          }
+        ],
+        "published_primary_bytes_modified": false,
+        "rows": [
+          {
+            "path": "PERSISTENCE_MANIFEST.json",
+            "bytes": 3134,
+            "sha256": "7f1d9eafda8f8e878c44f9868a2c78bcc2427e83f72c75c43edf6af3711326d7",
+            "git_blob_sha1": "396705ed33ceed76ef59a225940033d7bad8d262"
+          },
+          {
+            "path": "QA743-SHOP-EXECUTOR.json",
+            "bytes": 1758,
+            "sha256": "eec9b4d21724df9e84cdb77eed72cb842c0f7801a7db36e14f7750dfa84b8486",
+            "git_blob_sha1": "a683b91eef6efbeac0455187abca8121f4e11d4b",
+            "pre_git_manifest": "CRLF_TO_LF_ONLY_PROVEN"
+          },
+          {
+            "path": "QA743-SHOP-RESULT.json",
+            "bytes": 23181,
+            "sha256": "1ae759f4072776777a6f2dfa65a54574b3674bab187a7cd08068662117e22953",
+            "git_blob_sha1": "dfa469b150f99abdcbb123d7cd3d4d0262336165",
+            "pre_git_manifest": "EXACT"
+          }
+        ]
+      },
+      "automatic_retries": 0
+    },
+    {
+      "branch": "shop",
+      "version": "002",
+      "run_id": 47555865859,
+      "task_id": "qa743-shop-http-20261205-002",
+      "input_commit": "15c9db6fbf7b7782518a34bc728fea20ef8dede0",
+      "submission_commit": "80d335ab07e8d4c98101a628d396845a9c715bb9",
+      "result_commit": "eeb38dd4ecae3ffc68d38b36be959b276d355ac4",
+      "result_status": "PASS",
+      "run_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47555865859",
+      "result_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/eeb38dd4ecae3ffc68d38b36be959b276d355ac4/persistent-results/47555865859/tasks/qa743-shop-http-20261205-002/artifacts/QA743-SHOP-RESULT.json",
+      "input_pins": "runtime/shop/002/INPUT-PINS.json",
+      "exact_inputs": [
+        {
+          "file": "qa73-commerce-concurrency-input-002.zip",
+          "repository_path": "uploads/qa743-shop-http-20261205-002/qa73-commerce-concurrency-input-002.zip",
+          "bytes": 1362514,
+          "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+          "git_blob_sha1": "2f26695f1bcd5b1843369055b03ee66ad90622a3"
+        },
+        {
+          "file": "qa743-shop-input.zip",
+          "repository_path": "uploads/qa743-shop-http-20261205-002/qa743-shop-input.zip",
+          "bytes": 26131,
+          "sha256": "2bfd9108b1f56b49b5257bf784ec88c7bb2bb831a40b85184a186a5475399f68",
+          "git_blob_sha1": "7c106e98eec484a52e3a2dc8496ed9fde1a031c8"
+        },
+        {
+          "file": "run_qa743_shop.py",
+          "repository_path": "uploads/qa743-shop-http-20261205-002/run_qa743_shop.py",
+          "bytes": 12363,
+          "sha256": "94a81af4adcfe3e2e37941e9dc974d8c4a291e625da4d4694d7b5c90d172681f",
+          "git_blob_sha1": "06286335f8418c7ec0eaffc28e9775894b8a07d8"
+        },
+        {
+          "file": "wsl_bootstrap.py",
+          "repository_path": "uploads/qa743-shop-http-20261205-002/wsl_bootstrap.py",
+          "bytes": 9093,
+          "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415",
+          "git_blob_sha1": "0c6fe627cedf5566170a2eb3a34257bcd118e1cc"
+        }
+      ],
+      "evidence_integrity": {
+        "schema": "viksale.qa743.git-artifact-integrity/v1",
+        "status": "PASS_EXACT_GIT_AND_PRE_GIT_RECONCILIATION",
+        "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+        "run_id": 47555865859,
+        "task_id": "qa743-shop-http-20261205-002",
+        "source_commit": "80d335ab07e8d4c98101a628d396845a9c715bb9",
+        "result_commit": "eeb38dd4ecae3ffc68d38b36be959b276d355ac4",
+        "artifact_count": 2,
+        "all_git_blobs_exact": true,
+        "pre_git_exact": 1,
+        "newline_only_reconciled": [
+          {
+            "path": "QA743-SHOP-EXECUTOR.json",
+            "pre_git_bytes": 1809,
+            "pre_git_sha256": "ff38ec2b8104df9104cee170b27e601a4f1cbb5e58bfbe54a19c19f6f900be6e",
+            "git_published_sha256": "fb112ccff62d7e40456a5ddf5442d2f110e6ebdfde68fa7acd50fb3a3d37269b",
+            "proof_path": "pre-git-newline-proof/QA743-SHOP-EXECUTOR.json"
+          }
+        ],
+        "published_primary_bytes_modified": false,
+        "rows": [
+          {
+            "path": "PERSISTENCE_MANIFEST.json",
+            "bytes": 3135,
+            "sha256": "137c0afaed6ba2c422582b2e19916b6f965c781019f06ad002b76031e8849128",
+            "git_blob_sha1": "a4f9b4be3e9ef3ff7509e61ccc31fcc258c611bc"
+          },
+          {
+            "path": "QA743-SHOP-EXECUTOR.json",
+            "bytes": 1755,
+            "sha256": "fb112ccff62d7e40456a5ddf5442d2f110e6ebdfde68fa7acd50fb3a3d37269b",
+            "git_blob_sha1": "3857f0c57b258dcecf356053afa2a6e6be97b636",
+            "pre_git_manifest": "CRLF_TO_LF_ONLY_PROVEN"
+          },
+          {
+            "path": "QA743-SHOP-RESULT.json",
+            "bytes": 42206,
+            "sha256": "dbac27d015137d08d74a31cdce326b4af2235ab2fefcd493036452f45985e002",
+            "git_blob_sha1": "b8421bffa47afb77bca7d88f9cafdd544dac1904",
+            "pre_git_manifest": "EXACT"
+          }
+        ]
+      },
+      "automatic_retries": 0
+    }
+  ],
+  "closed_mail_callback_sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4",
+  "board_new_manifest_sha256": "15d29f47ac0fa52f7e72ba5c63ce12c973af37158b32ceb8671717834b69d39b",
+  "source_application_changed": false,
+  "attachment_classification": "New explicit isolated test attachments and fixtures; no target installation",
+  "observed_runtime": {
+    "board": {
+      "php_cli": "8.3.6",
+      "php_cli_sapi": "cli",
+      "php_cgi": "8.3.6",
+      "php_cgi_sapi": "cgi-fcgi",
+      "mysql": "8.0.46-0ubuntu0.24.04.5",
+      "prior_source_php_lint_repeated": false,
+      "new_attachment_php_lint_files": 3,
+      "timeweb_web_runtime_proven": false,
+      "php_ini_loaded": false,
+      "packages": {
+        "ca-certificates": "20261130ubuntu0.24.04.1",
+        "lighttpd": "1.4.74-1ubuntu3",
+        "lighttpd-mod-openssl": "1.4.74-1ubuntu3",
+        "mysql-client-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+        "mysql-server-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+        "openssl": "3.0.13-0ubuntu3.18",
+        "php8.3-cgi": "8.3.6-0ubuntu0.24.04.14",
+        "php8.3-cli": "8.3.6-0ubuntu0.24.04.14",
+        "php8.3-gd": "8.3.6-0ubuntu0.24.04.14",
+        "php8.3-mbstring": "8.3.6-0ubuntu0.24.04.14",
+        "php8.3-mysql": "8.3.6-0ubuntu0.24.04.14"
+      },
+      "python": "3.12.3",
+      "http_worker": {
+        "sapi": "cgi-fcgi",
+        "php_version": "8.3.6",
+        "required_modules_all_loaded": true,
+        "observed_from_actual_http_response": true,
+        "tls_certificate_verified": true,
+        "tcp_destination": "127.0.0.1",
+        "target_hostname_used_only_for_local_host_and_sni": true
+      }
+    },
+    "shop": {
+      "profile": "FRESH_WSL1_SYNTHETIC_SHOP",
+      "php_cli": {
+        "version": "8.3.6",
+        "sapi": "cli",
+        "extensions": {
+          "PDO": true,
+          "pdo_mysql": true,
+          "mbstring": true,
+          "ctype": true,
+          "json": true,
+          "session": true,
+          "hash": true,
+          "openssl": true,
+          "filter": true,
+          "fileinfo": true,
+          "iconv": true,
+          "sodium": true
+        },
+        "sodium_secretbox": true,
+        "host_ini_loaded": false
+      },
+      "php_cgi": {
+        "php_version": "8.3.6",
+        "php_sapi": "cgi-fcgi",
+        "extensions": {
+          "PDO": true,
+          "pdo_mysql": true,
+          "mbstring": true,
+          "ctype": true,
+          "json": true,
+          "session": true,
+          "hash": true,
+          "openssl": true,
+          "filter": true,
+          "fileinfo": true,
+          "iconv": true,
+          "sodium": true
+        },
+        "sodium_secretbox": true
+      },
+      "mysql": "8.0.46-0ubuntu0.24.04.5",
+      "mysql_datadir": "FRESH_EMPTY",
+      "mysql_native_aio": false,
+      "php_linted_original_files": 45,
+      "smtp_listener_started": false,
+      "tls_verification": true,
+      "connections": "LOOPBACK_ONLY",
+      "external_php_network_functions_disabled": true,
+      "real_provider_configuration": false
+    }
+  },
+  "gates": [
+    {
+      "id": "NATIVE_MAIL_HTTP_ATTACHMENT",
+      "status": "PASS_SANDBOX",
+      "evidence": "evidence/board/001/QA743-BOARD-RESULT.json",
+      "proof": "Frozen callback reached by native customer and staff HTTP logins, exactly two closed SMTP deliveries."
+    },
+    {
+      "id": "STAFF_EXTERNAL_ROUTE",
+      "status": "PASS_SANDBOX",
+      "evidence": "candidate/board/input/SOURCE-MAP.json",
+      "proof": "Finite isolated routing to native staff password/OTP and moderation dispatcher, no session injection."
+    },
+    {
+      "id": "P55_P59_EXTERNAL_WEBROOT_ATTACHMENT",
+      "status": "PASS_SANDBOX",
+      "evidence": "evidence/shop/002/QA743-SHOP-RESULT.json",
+      "proof": "Native index.php routes, two overlapping CGI processes and matching order number/status; direct QA73 adapter excluded."
+    },
+    {
+      "id": "FRONTEND_SOURCE_DELIVERY_BOUNDARY",
+      "status": "PASS_SOURCE_AVAILABILITY_ONLY",
+      "evidence": "candidate/shop/AUTHORIZED-FRONTEND-SOURCE.json",
+      "proof": "Exact authorized outer/inner/member hashes verified; contact-bearing member not republished, copied into HTTP fixture or executed; browser/UI not tested."
+    }
+  ],
+  "frontend_origin": {
+    "schema": "viksale.qa743.authorized-frontend-source/v1",
+    "status": "PASS_EXACT_AUTHORIZED_SOURCE_AVAILABLE",
+    "checked_at_utc": "2026-12-05T18:53:32.761384+00:00",
+    "source": {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+      "outer_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "outer_git_blob_sha1": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+      "inner_member": "extras/p55-source-136.zip",
+      "inner_bytes": 1294689,
+      "inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7"
+    },
+    "asset": {
+      "path": "js/vs-suggest.min.js",
+      "bytes": 63798,
+      "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+      "original_member": "js/vs-suggest.min.js",
+      "target_relative_path": "public_html/js/vs-suggest.min.js"
+    },
+    "origin_zip_sha256_verified": true,
+    "origin_git_blob_sha1_verified": true,
+    "nested_zip_sha256_verified": true,
+    "member_sha256_verified": true,
+    "new_network_fetch": false,
+    "verification_source": "previously retrieved authorized immutable archive; all recorded hashes rechecked",
+    "contact_values_printed": false,
+    "asset_copied_into_delivery": false,
+    "asset_executed": false,
+    "synthetic_replacement_created": false,
+    "qa743_shop_002_api_acceptance_requires_asset": false,
+    "frontend_browser_acceptance": "NOT_RUN",
+    "future_use_rule": "Read this exact authorized member privately; do not publish embedded contact values. A synthetic replacement would require a new explicit hash and separate UI acceptance."
+  },
+  "target_timeweb": {
+    "domain": "viksale-review-cc131013.tw1.ru",
+    "installation_admission": "BLOCKED",
+    "actions_this_stage": 0,
+    "unclosed_conditions": [
+      {
+        "id": "EFFECTIVE_WEB_PHP_AND_DB_BINDING",
+        "status": "BLOCKED",
+        "source": "QA742 target_timeweb.unclosed_prior_conditions",
+        "stop_step": "No new target web-context evidence is collected by these loopback runs. Earlier CLI PHP and panel binding cannot establish effective web identity or database binding.",
+        "minimum_action": "Obtain the authorized read-only site/pool metadata and a safe existing web-context evidence source tied to the test domain; if none exists, identify that absence before any separately authorized diagnostic installation."
+      },
+      {
+        "id": "WEB_DATABASE_PRIVILEGE_BOUNDARIES",
+        "status": "BLOCKED",
+        "source": "QA742 target_timeweb.unclosed_prior_conditions",
+        "stop_step": "Independent synthetic sandbox principals do not establish which target web principals or grants are effective.",
+        "minimum_action": "Read only the test-account binding/grant metadata through the approved route, without connecting to or reading production tables; retain safe scope summaries."
+      },
+      {
+        "id": "BACKGROUND_CONSUMERS",
+        "status": "BLOCKED",
+        "source": "QA742 target_timeweb.unclosed_prior_conditions",
+        "stop_step": "An empty visible Crontab list is not a complete registry of consumers and their environments.",
+        "minimum_action": "Obtain the complete authorized read-only registry and environment bindings for test workers/schedules; record any inaccessible service registry explicitly."
+      },
+      {
+        "id": "TARGET_CLOSED_MAIL_ROUTE",
+        "status": "BLOCKED",
+        "source": "QA742 target_timeweb.unclosed_prior_conditions",
+        "stop_step": "Native web-to-sink delivery is now proved only in the disposable Board sandbox, not on Timeweb.",
+        "minimum_action": "Confirm the target effective customer/staff callback, recipient policy, closed receiver and external-forwarding restrictions using existing read-only evidence; no mail sending or configuration change is authorized."
+      }
+    ]
+  },
+  "scope_limits": [
+    "Shop uses seeded synthetic sessions; native Shop login/OTP is not exercised.",
+    "Shop choice on_receipt simulates an order with no provider call; payment execution is not accepted.",
+    "No browser UI/full storefront asset acceptance.",
+    "No kernel egress firewall assertion.",
+    "Old QA73 and QA741 scenario matrices and QA742 restoration are not repeated."
+  ]
+}

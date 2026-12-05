@@ -1,0 +1,73 @@
+"""QA66 Apache route-only entrypoint for the unchanged standard inbox workflow."""
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import zipfile
+
+TASK_ID = "qa66-apache-route-20261205-001"
+
+
+def main():
+    if sys.platform != "win32" or Path(__file__).name != "_cloud_task.py":
+        raise RuntimeError("EXISTING_WINDOWS_INBOX_REQUIRED")
+    artifacts = Path(os.environ.get("CLOUD_TASK_ARTIFACTS", "")).resolve()
+    if artifacts.name != "artifacts" or artifacts.parent.name != TASK_ID:
+        raise RuntimeError("INBOX_CONTEXT_MISMATCH")
+    archive = Path("qa66-apache-route-inputs.zip").resolve(strict=True)
+    pin = os.environ.get("QA66_INPUTS_SHA256", "")
+    if (not re.fullmatch(r"[a-f0-9]{64}", pin) or archive.stat().st_size > 2 * 1024 * 1024
+            or hashlib.sha256(archive.read_bytes()).hexdigest() != pin):
+        raise RuntimeError("INPUT_PACKAGE_PIN_MISMATCH")
+    selected = ("runtime/windows_route.py", "runtime/wsl_bootstrap.py")
+    tools = Path("qa66-route-tools")
+    tools.mkdir(mode=0o700)
+    with zipfile.ZipFile(archive) as z:
+        names = z.namelist()
+        if len(names) != len(set(names)) or len(names) > 64:
+            raise RuntimeError("INPUT_PACKAGE_MEMBERS")
+        for name in selected:
+            raw = z.read(name)
+            if len(raw) > 30000:
+                raise RuntimeError("BRIDGE_SOURCE_LIMIT")
+            with (tools / Path(name).name).open("xb") as out:
+                out.write(raw)
+    allowed = {"PATH", "SYSTEMROOT", "WINDIR", "TEMP", "TMP", "COMSPEC", "PATHEXT",
+               "USERPROFILE", "LOCALAPPDATA", "APPDATA", "PROGRAMDATA", "PROGRAMFILES",
+               "PROGRAMFILES(X86)", "PROCESSOR_ARCHITECTURE", "PROCESSOR_ARCHITEW6432",
+               "CLOUD_TASK_WORKSPACE", "CLOUD_TASK_ARTIFACTS", "CLOUD_SHARED_WORKSPACE",
+               "CLOUD_SANDBOX_HELPERS", "GITHUB_WORKSPACE", "GITHUB_SHA"}
+    environment = {k: v for k, v in os.environ.items() if k.upper() in allowed}
+    helpers = Path(os.environ["CLOUD_SANDBOX_HELPERS"]).resolve()
+    checkout = subprocess.run(["git", "-C", str(helpers.parent), "rev-parse", "HEAD"],
+                              stdin=subprocess.DEVNULL, capture_output=True, env=environment, timeout=15)
+    commit = checkout.stdout.decode("ascii").strip()
+    if (checkout.returncode != 0 or not re.fullmatch(r"[a-f0-9]{40}", commit)
+            or (os.environ.get("GITHUB_SHA") and os.environ["GITHUB_SHA"] != commit)):
+        raise RuntimeError("CHECKOUT_COMMIT_MISMATCH")
+    environment["QA66_VERIFIED_COMMIT"] = commit
+    process = subprocess.run([sys.executable, "-I", str(tools / "windows_route.py"),
+                              "--input-archive", str(archive), "--sha256", pin],
+                             stdin=subprocess.DEVNULL, capture_output=True, env=environment, timeout=1700)
+    if len(process.stdout) > 4096:
+        raise RuntimeError("BRIDGE_SUMMARY_LIMIT")
+    try:
+        summary = json.loads(process.stdout.decode("utf-8"))
+    except Exception:
+        raise RuntimeError("BRIDGE_SUMMARY_INVALID") from None
+    print(json.dumps({"task_id": TASK_ID, "status": summary.get("status"), "exit_code": process.returncode,
+                      "workflow_commit": commit, "input_package_sha256": pin,
+                      "timeweb_deployed": False, "guest_401_acceptance": False}, separators=(",", ":")))
+    return process.returncode
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except Exception as error:
+        reason = str(error) if isinstance(error, RuntimeError) and re.fullmatch(r"[A-Z0-9_]+", str(error)) else "INBOX_ENTRYPOINT_FAILED"
+        print(json.dumps({"task_id": TASK_ID, "status": "BLOCKED", "reason": reason}, separators=(",", ":")))
+        raise SystemExit(2)

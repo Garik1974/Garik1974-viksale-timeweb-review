@@ -1,0 +1,81 @@
+{
+  "schema": "viksale.qa74.readiness-status/v1",
+  "baseline_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+  "target_origin": "https://viksale-review-cc131013.tw1.ru/",
+  "status": "BLOCKED",
+  "test_installation_admitted": false,
+  "observations_utc": {
+    "from": "2026-12-05T15:54:31.268Z",
+    "through": "2026-12-05T16:30:25.384927+00:00"
+  },
+  "observations_moscow": "2026-12-05 18:54–19:30 MSK",
+  "branches": {
+    "authorized_read_route": {
+      "status": "PASS",
+      "evidence": "ROUTE-RECOVERY.json"
+    },
+    "web_php_board_shop_native_bindings": {
+      "status": "BLOCKED",
+      "bounded_panel_static_cli_read_status": "PASS",
+      "evidence": "web-bindings/QA74-WEB-BINDINGS-REPORT.md"
+    },
+    "background_native_environment": {
+      "status": "BLOCKED",
+      "bounded_panel_read_and_notice_projection_status": "PASS",
+      "evidence": "background/QA74-BACKGROUND-FINAL.md"
+    },
+    "web_codes_private_receiver_external_deny": {
+      "status": "BLOCKED",
+      "source_pin_read_status": "PASS",
+      "evidence": "mail/QA74-MAIL-FINAL.md"
+    },
+    "qa73_materialized_scenario_inputs": {
+      "status": "PASS",
+      "runtime_not_retested": true,
+      "evidence": "restore/ASSEMBLY-AUDIT.json"
+    },
+    "historical_queue_or_airgapped_runtime_replay_from_zip_alone": {
+      "status": "BLOCKED",
+      "evidence": "restore/RESTORE-READINESS.md"
+    }
+  },
+  "qa73_sandbox_pass_reused": [
+    "native_account_logout_guest_denial",
+    "board_photo_listing_moderation_public_same_id",
+    "shop_actual_concurrency_same_key"
+  ],
+  "qa72_pass_reused": [
+    "code_session_to_account",
+    "nine_css_js",
+    "presentation",
+    "apply_rollback"
+  ],
+  "candidate_sha256": "27102a8ae34f455a88ec4ff579dc2998d6b6492ec3be46c7440775e5c5b7b7fb",
+  "candidate_changed": false,
+  "target_shop_source_branch": {
+    "status": "PASS",
+    "type": "STATIC_HTML_REFERENCE_WITH_NO_DB_FACTORY",
+    "http_execution_observed": false,
+    "separate_historical_shop_root_read": false,
+    "evidence": "web-bindings/QA74-LIVE-TARGET-SHOP-ROUTE-V2.json"
+  },
+  "remaining_facts": [
+    "Effective web SAPI/version/native identity and bounded role grants",
+    "Target storefront relationship to the native Shop test context",
+    "Authoritative scheduler/worker scope and native metadata for active consumers",
+    "Customer/staff web backend to MTA profile to private receiver, including external deny and every forwarding/fallback branch"
+  ],
+  "safety": {
+    "timeweb_installations": 0,
+    "site_file_or_database_writes_requested": 0,
+    "business_rows_read": 0,
+    "mail_sent_or_queued": 0,
+    "real_payments": 0,
+    "domain_switches": 0,
+    "cloud_agent_jobs_submitted": 0,
+    "site_handler_calls": 0,
+    "credentials_requested_in_chat": false,
+    "secrets_raw_config_or_personal_data_in_published_metadata": false
+  },
+  "report": "QA74-TIMEWEB-READINESS-REPORT.md"
+}

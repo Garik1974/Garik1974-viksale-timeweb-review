@@ -1,0 +1,95 @@
+{
+  "schema": "viksale.qa74.target-shop-route-source-metadata/v1",
+  "status": "ROUTE_SOURCE_AND_MANIFEST_SHAPE_OBSERVED_HTTP_EXECUTION_UNPROVEN",
+  "target_origin": "https://viksale-review-cc131013.tw1.ru/",
+  "observed_at_utc": "2026-12-05T16:29:14.701920+00:00",
+  "scope": "THREE_FIXED_SOURCE_PINS_AND_ONE_STATIC_MANIFEST_SHAPE",
+  "root_domain_binding_checked_by_observer": false,
+  "target_root_owner_guard_passed": true,
+  "system_python_guard_passed": true,
+  "anchors_files_and_python_unchanged": true,
+  "isolated_python_no_site_no_bytecode": true,
+  "application_or_config_executed": false,
+  "php_executed": false,
+  "database_accessed": false,
+  "network_or_mail_requested": false,
+  "site_files_or_configuration_written": false,
+  "protected_config_db_accessed": false,
+  "runtime_configuration_values_read": false,
+  "unknown_source_body_or_hash_exported": false,
+  "environment_values_or_hashes_exported": false,
+  "effective_web_vs_private_dir_observed": false,
+  "effective_native_shop_binding_observed": false,
+  "web_php_execution_observed": false,
+  "source_files": {
+    "public_html/.htaccess": {
+      "read": true,
+      "regular_owned_single_link": true,
+      "known_source_pin_matches": {
+        "QA72_BEFORE": false,
+        "QA72_CANDIDATE_AFTER": false
+      },
+      "any_known_pin_matches": false,
+      "literal_presence_flags": {
+        "reference_catchall_present": true,
+        "exact_reference_reader_name_present": false,
+        "shop_entry_selection_present": false,
+        "reference_static_prefix_present": true,
+        "db_function_declaration": false
+      },
+      "literal_presence_is_execution_binding": false,
+      "unknown_source_hash_or_body_exported": false
+    },
+    "public_html/__viksale_reference.php": {
+      "read": true,
+      "regular_owned_single_link": true,
+      "known_source_pin_matches": {
+        "KNOWN_REFERENCE_ENTRY": true
+      },
+      "any_known_pin_matches": true,
+      "literal_presence_flags": {
+        "reference_catchall_present": false,
+        "exact_reference_reader_name_present": true,
+        "shop_entry_selection_present": false,
+        "reference_static_prefix_present": false,
+        "db_function_declaration": false
+      },
+      "literal_presence_is_execution_binding": false,
+      "unknown_source_hash_or_body_exported": false
+    },
+    "private/hosting/ExactReferenceReader.php": {
+      "read": true,
+      "regular_owned_single_link": true,
+      "known_source_pin_matches": {
+        "KNOWN_EXACT_REFERENCE_READER": true
+      },
+      "any_known_pin_matches": true,
+      "literal_presence_flags": {
+        "reference_catchall_present": false,
+        "exact_reference_reader_name_present": false,
+        "shop_entry_selection_present": true,
+        "reference_static_prefix_present": true,
+        "db_function_declaration": false
+      },
+      "literal_presence_is_execution_binding": false,
+      "unknown_source_hash_or_body_exported": false
+    }
+  },
+  "env_candidates": {},
+  "manifest_shape": {
+    "read": true,
+    "schema_matches_known_static_manifest": true,
+    "entrypoints_is_object": true,
+    "files_is_object": true,
+    "shop_entry_is_string": true,
+    "shop_entry_is_safe_relative_path": true,
+    "shop_entry_exists_in_files_map": true,
+    "shop_entry_extension_is_html_or_htm": true,
+    "shop_entry_mime_is_html_utf8": true,
+    "shop_entry_size_is_nonnegative_integer": true,
+    "shop_entry_sha256_has_valid_shape": true,
+    "entry_values_paths_hashes_or_body_exported": false,
+    "referenced_html_body_read": false
+  },
+  "reason": "HTTP_ROUTE_EXECUTION_AND_NATIVE_SHOP_DB_BINDING_NOT_OBSERVED"
+}

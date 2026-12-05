@@ -1,0 +1,172 @@
+{
+  "schema": "viksale.qa74.web-bindings-conclusion/v1",
+  "status": "BLOCKED",
+  "target_ready": false,
+  "target_origin": "https://viksale-review-cc131013.tw1.ru/",
+  "qa73_base_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+  "qa73_pass_reused_not_repeated": true,
+  "latest_observation_utc": "2026-12-05T16:30:25.384927+00:00",
+  "environments": [
+    "Authenticated Timeweb panel read-only",
+    "Authorized SSH Python source/static reads",
+    "Direct PHP CLI PDO metadata from statically resolved Board configuration"
+  ],
+  "scoped_results": {
+    "panel_target_folder_binding": "PASS",
+    "panel_php_84_setting": "PASS",
+    "actual_php_cli_8428_sapi_cli": "PASS",
+    "actual_web_sapi_version_identity": "BLOCKED",
+    "board_static_public_client_security_writer_equality": "PASS",
+    "board_cli_schema_principal_port_version_equality": "PASS",
+    "own_grant_and_role_metadata_observation": "PASS",
+    "single_literal_schema_grant_scope": "NOT_ESTABLISHED_PATTERN_SEMANTICALLY_BROADER",
+    "native_staff_placement_connections": "BLOCKED_STATIC_ACCOUNTS_ABSENT_IN_PINNED_LOADER",
+    "full_transitive_privilege_isolation": "BLOCKED",
+    "shop_fixed_source_and_candidate_stat_observation": "PASS",
+    "shop_actual_request_factory_database_binding": "BLOCKED",
+    "target_shop_configured_source_route": "PASS_STATIC_REFERENCE_NO_DB_FACTORY_HTTP_UNOBSERVED"
+  },
+  "grant_findings": {
+    "global_usage_is_not_global_data_access": true,
+    "all_privileges_on_schema_pattern": true,
+    "schema_pattern_shape": [
+      "LITERAL",
+      "ONE_CHAR",
+      "LITERAL"
+    ],
+    "partial_revokes": false,
+    "same_pattern_matches_selected_schema": true,
+    "pattern_can_cover_other_schema_names": true,
+    "other_matching_schema_existence_or_access_tested": false,
+    "production_access_proven": false,
+    "grant_option": false,
+    "applicable_and_enabled_role_lists_empty": true,
+    "five_visible_definer_views_definer_equals_current_account": true,
+    "other_schema_objects_or_other_definer_grants_inventoried": false
+  },
+  "shop_findings": {
+    "url_shop_absence_or_failure_proven": false,
+    "board_root_shop_index_relative_path_present": false,
+    "qa72_shop_entry_was_on_separate_test_shop_root": true,
+    "separate_test_shop_root_rechecked_by_this_branch": false,
+    "board_root_bootstrap_matches_native_board_admin59": true,
+    "board_root_bootstrap_matches_p55": false,
+    "board_root_two_candidate_env_paths_stat_absent": true,
+    "board_root_config_shop_exact_path_previously_absent": true,
+    "local_source_route_map_found": true,
+    "local_source_route_map_reaches_static_reader_without_db_factory": true,
+    "route_source_pins_fresh_host_compared": true,
+    "installation_before_htaccess_pin_matches": true,
+    "reference_entry_and_reader_pins_match": true,
+    "manifest_shop_html_shape_confirmed": true,
+    "referenced_html_bytes_verified": false,
+    "effective_vhost_or_http_execution_observed": false,
+    "rewrite_source_inspected": true,
+    "alternate_native_shop_factory_inspected": false,
+    "initial_htaccess_reference_mistake_corrected_not_host_drift": true
+  },
+  "safety": {
+    "application_or_config_php_executed": false,
+    "native_factory_executed": false,
+    "site_files_written": false,
+    "database_write_statements_requested": false,
+    "business_rows_read": false,
+    "mail_sent": false,
+    "main_domain_switched": false,
+    "protected_handler_config_db_read": false,
+    "raw_config_values_secrets_identities_grants_or_runtime_hashes_exported": false
+  },
+  "minimum_next_facts": [
+    "Existing read-only native web execution evidence connecting target request to actual SAPI/version and native DB identity",
+    "Fresh binding of the separately rooted native test Shop to its entrypoint, DB factory and actual web configuration context; the current target source route is a static reference",
+    "Grant scope must not be treated as isolated to one literal schema; any rights change is a separate operator action"
+  ],
+  "current_authorized_metadata_route": "Static exact configuration resolution in host RAM followed by direct CLI PDO metadata; no login-path-only requirement",
+  "artifacts": [
+    {
+      "file": "QA74-LIVE-PANEL-PHP.json",
+      "bytes": 638,
+      "sha256": "06e196f2c48d4277e23310ffed524354048221ed2dce3ef6387ae383d4fe1338"
+    },
+    {
+      "file": "QA74-LIVE-PANEL-BINDING.json",
+      "bytes": 460,
+      "sha256": "17553a7c969bc392672d8147d203bd0c1e327e6ff9614cede38d9412f993eb7d"
+    },
+    {
+      "file": "QA74-LIVE-DB-PANEL.json",
+      "bytes": 480,
+      "sha256": "bdaa9a762923520ecff74d13e5a4a87b571c7f10ece090ffb152b61208f5c8cd"
+    },
+    {
+      "file": "QA74-LIVE-CONFIG-SHAPES.json",
+      "bytes": 10012,
+      "sha256": "6f5a9e1a536eb47441f58708565b0d6ffceb5198d2029dba7a2b41a1914eaf69"
+    },
+    {
+      "file": "QA74-LIVE-BOARD-DB-METADATA.json",
+      "bytes": 8080,
+      "sha256": "3c3cbdcc2292e20343871839ec29bca3322074b9cacb501de7efde594923a138"
+    },
+    {
+      "file": "QA74-LIVE-SHOP-SOURCE.json",
+      "bytes": 2420,
+      "sha256": "36eb5abbafa947d6acb0e79714ff2ecd46d98adefeb6f58b7dfa196e3a92dcab"
+    },
+    {
+      "file": "read_config_shapes.py",
+      "bytes": 16952,
+      "sha256": "62e14445aa7cba9b99b9bce86e4a782282de57d04548d6e7c483b8dee6dbe4ab"
+    },
+    {
+      "file": "read_board_db_metadata.py",
+      "bytes": 45445,
+      "sha256": "5e519755d9b35094c5856a7abad3320efdda211ae05bc44cbd057029e4970738"
+    },
+    {
+      "file": "QA74-CONFIG-SHAPES-INDEPENDENT-REVIEW.json",
+      "bytes": 1721,
+      "sha256": "71a5b2e58cc2945c37570fdcf6dc8b52fc78743c207b62285b0bb3b7fca0df39"
+    },
+    {
+      "file": "QA74-BOARD-DB-OBSERVER-INDEPENDENT-REVIEW.json",
+      "bytes": 5866,
+      "sha256": "aa92e28e59339e2acc6ea774e493fb9fc00df804d9d8c0ad9cd34d6c6c213b0a"
+    },
+    {
+      "file": "QA74-SHOP-SOURCE-OBSERVER-INDEPENDENT-REVIEW.json",
+      "bytes": 1153,
+      "sha256": "3c47a75cb5a04dc5eaeb6e7303521106f883b3ed4f36b6d607718eb92d5b52aa"
+    },
+    {
+      "file": "QA74-LIVE-TARGET-SHOP-ROUTE.json",
+      "bytes": 3644,
+      "sha256": "018104b3a5aa34640636a575fe98fd829bca41668bbe1d76ef3c388f7c514aba"
+    },
+    {
+      "file": "QA74-LIVE-TARGET-SHOP-ROUTE-V2.json",
+      "bytes": 3642,
+      "sha256": "38892724eda53cd84dc1a1440b79de8b344c1ee98ca733137473abf1913391ea"
+    },
+    {
+      "file": "observe_target_shop_route_source.py",
+      "bytes": 13527,
+      "sha256": "83c1d78abe9890d951bd3f5b29c363d396a9f79b8a73dee0552a8980a991eddf"
+    },
+    {
+      "file": "observe_target_shop_route_source_v2.py",
+      "bytes": 13527,
+      "sha256": "45876a0e36574ee77170017fb3d32fb7116e2e20a7b47e7c55999510c4c3881c"
+    },
+    {
+      "file": "QA74-SHOP-ROUTE-SOURCE-MAP.json",
+      "bytes": 5391,
+      "sha256": "64276423812f7ddd41bb8684580bd9244fdc092d59109fbd8af193ccc6cc43ef"
+    },
+    {
+      "file": "QA74-TARGET-SHOP-ROUTE-OBSERVER-INDEPENDENT-REVIEW.json",
+      "bytes": 1603,
+      "sha256": "980d20020423cbbfa5946695ffaa40c8f90243c9b35e285e254c16df85522009"
+    }
+  ]
+}

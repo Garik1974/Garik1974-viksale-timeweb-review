@@ -1,0 +1,22 @@
+{
+  "schema": "viksale.qa74.config-shapes-static-review/v1",
+  "status": "READY_FOR_ROOT_REVIEW",
+  "bytes": 16952,
+  "sha256": "62e14445aa7cba9b99b9bce86e4a782282de57d04548d6e7c483b8dee6dbe4ab",
+  "checks": {
+    "python_ast": true,
+    "php_source_not_executed": true,
+    "static_config_or_application_include_eval_not_called": true,
+    "explicit_network_and_write_functions_disabled": true,
+    "protected_db_outside_fixed_allowlist": true,
+    "raw_stderr_not_exported": true,
+    "host_executed": false,
+    "target_requests": 0,
+    "php_tokenizer_not_executed_locally_no_php_binary": true
+  },
+  "limits": [
+    "Tokenization runtime not executed locally; no PHP runtime installed.",
+    "No DB connection, bootstrap or app evaluation exists in this stage.",
+    "This is config source/data topology only; native effective binding and web execution remain unknown."
+  ]
+}

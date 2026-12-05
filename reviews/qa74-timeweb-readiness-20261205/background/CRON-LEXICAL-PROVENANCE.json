@@ -1,0 +1,140 @@
+{
+  "schema": "viksale.qa74.cron-lexical-preparation/v1",
+  "status": "READY_FOR_ROOT_REVIEW_NOT_EXECUTED",
+  "source_file": "project_crontab_technical_notice.py",
+  "source_sha256": "9e9113b32bdd1b4c5354bfc67d3b8be859a12cfe05fdd4e08da98642bb12cb48",
+  "source_bytes": 13986,
+  "command_file": "WEBCONSOLE-CRON-LEXICAL-COMMAND.txt",
+  "command_sha256": "7ce276d6537b50ece3b60ce5df8080b1cfa65e5574fa591001e3c6805a2565cc",
+  "command_bytes": 7300,
+  "prepared_not_executed": true,
+  "target_requests": 0,
+  "live_crontab_calls": 0,
+  "maximum_read_attempts_in_observer": 1,
+  "read_limit_is_observer_plan_not_user_permission_quota": true,
+  "guard_and_capture_helpers_ast_identical_to_v2": [
+    "Stop",
+    "stat_identity",
+    "test_root_state",
+    "system_binary_state",
+    "verified_crontab",
+    "read_crontab"
+  ],
+  "follows_observed_utc": "2026-12-05T16:09:06.778971+00:00",
+  "fixed_lexicon_words": 81,
+  "output_token_source": "Exact fixed dictionary values or literal <redacted>; no original case or punctuation.",
+  "expected_stdout_aggregate_shape": {
+    "byte_length": 140,
+    "codepoint_length": 77,
+    "nonempty_line_count": 1,
+    "character_classes": {
+      "letter": 67,
+      "decimal_digit": 0,
+      "whitespace": 8,
+      "control": 0,
+      "punctuation_or_symbol": 2,
+      "other": 0,
+      "bom": 0
+    }
+  },
+  "same_raw_bytes_from_aggregate_shape_inferred": false,
+  "raw_output_or_raw_output_hash_exported": false,
+  "absence_of_crontab_inferred": false,
+  "local_cases": [
+    {
+      "case": "technical_public_example",
+      "passed": true
+    },
+    {
+      "case": "unknown_alpha_is_redacted",
+      "passed": true
+    },
+    {
+      "case": "number_blocked",
+      "passed": true
+    },
+    {
+      "case": "email_blocked",
+      "passed": true
+    },
+    {
+      "case": "assignment_blocked",
+      "passed": true
+    },
+    {
+      "case": "path_blocked",
+      "passed": true
+    },
+    {
+      "case": "url_blocked",
+      "passed": true
+    },
+    {
+      "case": "bare_domain_blocked",
+      "passed": true
+    },
+    {
+      "case": "unicode_number_blocked",
+      "passed": true
+    },
+    {
+      "case": "control_blocked",
+      "passed": true
+    },
+    {
+      "case": "bom_blocked",
+      "passed": true
+    },
+    {
+      "case": "unknown_script_blocked",
+      "passed": true
+    },
+    {
+      "case": "multiline_blocked",
+      "passed": true
+    },
+    {
+      "case": "non_utf8_blocked",
+      "passed": true
+    },
+    {
+      "case": "shell_syntax_blocked",
+      "passed": true
+    },
+    {
+      "case": "no_context_blocked",
+      "passed": true
+    },
+    {
+      "case": "negation_preserved",
+      "passed": true
+    },
+    {
+      "case": "changed_aggregate_shape_blocks_projection",
+      "passed": true
+    },
+    {
+      "case": "changed_channel_blocks_projection",
+      "passed": true
+    },
+    {
+      "case": "matching_counts_without_technical_context_not_exported",
+      "passed": true
+    },
+    {
+      "case": "matching_counts_technical_context_projects_fixed_words",
+      "passed": true
+    },
+    {
+      "case": "different_unknown_values_same_shape_same_projection",
+      "passed": true
+    }
+  ],
+  "source_wrapper_length_and_sha_pinned": true,
+  "markers": [
+    "QA74_CRON_LEXICAL_BEGIN",
+    "QA74_CRON_LEXICAL_END",
+    "QA74_CRON_LEXICAL_EXIT=<0|2>"
+  ],
+  "scope_limit": "Technical-word metadata only; job existence and all native environment/rights remain unproved."
+}

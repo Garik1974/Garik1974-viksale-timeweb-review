@@ -1,0 +1,200 @@
+{
+  "schema": "viksale.qa74.background-source-route-review/v1",
+  "status": "BLOCKED",
+  "target_host": "viksale-review-cc131013.tw1.ru",
+  "review_repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "review_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+  "current_instructions": {
+    "repository": "Garik1974/chatgpt-cloud-agent",
+    "commit": "af6024fca45c54ccf08e76de69664c1d9c2984d4",
+    "version": "1.2.7",
+    "verification_path": "qa74/instructions/VERIFICATION.json",
+    "protocol_unchanged_from_previously_read": true
+  },
+  "previous_successful_channel": {
+    "source_artifact": "reviews/qa72-main32-20261205/candidate/evidence/QA72-TIMEWEB-CRON.json",
+    "channel": "AUTHORIZED_TIMEWEB_WEBCONSOLE",
+    "operation": "CURRENT_ACCOUNT_CRONTAB_LIST",
+    "observed_utc": "2026-12-05T14:13:13.704Z",
+    "exit_code": 0,
+    "parsed_jobs": 0,
+    "parsed_env_assignments": 0,
+    "unclassified_lines": 1,
+    "raw_output_not_exported": true,
+    "exact_wrapper_or_unclassified_line_class_preserved": false,
+    "covers_only_current_account": true,
+    "proves_all_jobs_absent": false
+  },
+  "independent_actions_route": {
+    "prior_qa73_empty_key_applies_to_one_actions_runner_only": true,
+    "proves_webconsole_unavailable": false
+  },
+  "source_native_entrypoints": [
+    {
+      "id": "BOARD_LISTING_EXPIRY",
+      "path": "private/listing-expiry/expire-ads.php",
+      "sha256": "94f87550294e64df583aaa004e2931aa05408ff002f78e71811359073b0936be",
+      "source_pin_matches": true,
+      "maintenance_feature": "listing_expiry",
+      "native_database_role": "listing_expiry",
+      "requires_cli": true,
+      "read_only_mode_declared": false,
+      "scheduled_live": null,
+      "effective_identity": null
+    },
+    {
+      "id": "BOARD_REVIEW_CORRECTION_EXPIRY",
+      "path": "private/board-reviews/review-correction-expiry.php",
+      "sha256": "9fc96d7a15d9bbf7e24939f44aa80a0f7ac9e8a98f5dcffd6f5b5df4d2004004",
+      "source_pin_matches": true,
+      "maintenance_feature": "review_correction_expiry",
+      "native_database_role": "review_correction_expiry",
+      "requires_cli": true,
+      "read_only_mode_declared": false,
+      "scheduled_live": null,
+      "effective_identity": null
+    },
+    {
+      "id": "BOARD_FAVORITE_MAINTENANCE",
+      "path": "private/favorites/favorite-maintenance.php",
+      "sha256": "85a47444e8f766805ec85be36240ad386e99cbbc91f3aa525b0efae71cf4db3d",
+      "source_pin_matches": true,
+      "maintenance_feature": "favorite_maintenance",
+      "native_database_role": "favorite_maintenance",
+      "requires_cli": true,
+      "read_only_mode_declared": false,
+      "scheduled_live": null,
+      "effective_identity": null
+    }
+  ],
+  "handler_source_review": {
+    "deployed_equivalence_observed": false,
+    "handler_git_blob_sha": "9419df7526c775a695f3bbf287edf5fe54fdce88",
+    "security_git_blob_sha": "d524e52e163620501528c716c9bbeceb683cdeea",
+    "dedicated_scheduler_read_operation_found": false,
+    "execute_php_creates_temporary_server_file": true,
+    "bootstrap_before_capabilities_may_migrate_files_and_ensure_deny_rules": true,
+    "existing_unified_key_branch_calls_chmod": true,
+    "strict_read_only_invocation_proven": false,
+    "site_requests_made": 0
+  },
+  "workflows": [
+    {
+      "path": ".github/workflows/cloud-sandbox-control.yml",
+      "git_blob_sha": "384a33be55ca4f1a1ff1478442eefb8f8d9d5149",
+      "source_read": true,
+      "declares_schedule_trigger": false,
+      "contains_exact_target_host": false,
+      "contains_crontab_token": false
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-dispatch.yml",
+      "git_blob_sha": "553f924250ec5aed4ac7eb832ab678e30c4c7526",
+      "source_read": true,
+      "declares_schedule_trigger": false,
+      "contains_exact_target_host": false,
+      "contains_crontab_token": false
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-dynamic-worker.yml",
+      "git_blob_sha": "b140216f86606b716dc39130d247bdfb2097a87f",
+      "source_read": true,
+      "declares_schedule_trigger": false,
+      "contains_exact_target_host": false,
+      "contains_crontab_token": false
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-functional-worker.yml",
+      "git_blob_sha": "ce768df0cc0b7ddd9e07d70c28d395f03f57668c",
+      "source_read": true,
+      "declares_schedule_trigger": false,
+      "contains_exact_target_host": false,
+      "contains_crontab_token": false
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-queue-api.yml",
+      "git_blob_sha": "6bc110014825cc5a8a63d18c301a160e4e34b390",
+      "source_read": true,
+      "declares_schedule_trigger": false,
+      "contains_exact_target_host": false,
+      "contains_crontab_token": false
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-setup-check.yml",
+      "git_blob_sha": "b4a0f5957293ed5e85183be02f781696d26cccd9",
+      "source_read": true,
+      "declares_schedule_trigger": false,
+      "contains_exact_target_host": false,
+      "contains_crontab_token": false
+    },
+    {
+      "path": ".github/workflows/python-chrome-automation-test.yml",
+      "git_blob_sha": "ae068e772b1fd2034acfaecd3ac136dc873b8f66",
+      "source_read": true,
+      "declares_schedule_trigger": false,
+      "contains_exact_target_host": false,
+      "contains_crontab_token": false
+    },
+    {
+      "path": ".github/workflows/runner-smoke-test.yml",
+      "git_blob_sha": "9802a41669e25f60c59368e17e662b037543d5ad",
+      "source_read": true,
+      "declares_schedule_trigger": false,
+      "contains_exact_target_host": false,
+      "contains_crontab_token": false
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-filesystem-matrix.yml",
+      "git_blob_sha": "d786d66e69ca90fb93242ccdd1f4a71b20bd845d",
+      "source_read": true,
+      "declares_schedule_trigger": false,
+      "contains_exact_target_host": false,
+      "contains_crontab_token": false
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-filesystem-test.yml",
+      "git_blob_sha": "346766d3935d91b9eeb53ce425a6b30db59a7bbf",
+      "source_read": true,
+      "declares_schedule_trigger": false,
+      "contains_exact_target_host": false,
+      "contains_crontab_token": false
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-isolation-test.yml",
+      "git_blob_sha": "6732e9f07a56eef06c7d7838f40edeed2eef56db",
+      "source_read": true,
+      "declares_schedule_trigger": false,
+      "contains_exact_target_host": false,
+      "contains_crontab_token": false
+    },
+    {
+      "path": ".github/workflows/windows-job-object-isolation-test.yml",
+      "git_blob_sha": "bf9a0aa50bee7a098243298519dc34b9bbf1b037",
+      "source_read": true,
+      "declares_schedule_trigger": false,
+      "contains_exact_target_host": false,
+      "contains_crontab_token": false
+    }
+  ],
+  "workflow_inventory_limit": "Only this repository at the pinned commit; no conclusion about external schedulers",
+  "observer": {
+    "path": "qa74/background/observe_account_schedule.py",
+    "sha256": "c18039dfb16f7ac5eeef871ca5ff6d1a3fec1b035ea2fcad4cd5116af469c7df",
+    "bytes": 10721,
+    "prepared_not_executed": true,
+    "requires_existing_authorized_webconsole_and_review": true,
+    "scope": "CURRENT_UNIX_ACCOUNT_CRONTAB_ONLY",
+    "local_parser_checks": 8,
+    "local_parser_status": "PASS_SYNTHETIC_PARSER_ONLY"
+  },
+  "missing_facts": [
+    "Current classification of the QA72 unclassified crontab line under the correct test account.",
+    "Authoritative list of scheduler identities and producers that can target the test Board/shop, including any external scheduler.",
+    "For each active test entrypoint: live source binding and effective native interpreter/configuration factory, schema/principal aliases and resolved grant boundary, without executing the job.",
+    "Current deployed existing read-only metadata route if WebConsole is unavailable; inspected handler source does not establish one."
+  ],
+  "site_writes": 0,
+  "scheduled_commands_executed": 0,
+  "db_queries": 0,
+  "mail_sends": 0
+}

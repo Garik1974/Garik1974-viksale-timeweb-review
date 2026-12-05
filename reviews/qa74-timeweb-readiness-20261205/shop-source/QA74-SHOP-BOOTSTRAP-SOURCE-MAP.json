@@ -1,0 +1,265 @@
+{
+  "schema": "viksale.qa74.shop-bootstrap-source-map/v1",
+  "status": "SOURCE_CHAIN_REVIEW_PASS_LIVE_SHOP_BINDING_BLOCKED",
+  "source_only": true,
+  "application_php_executed": false,
+  "target_requests": 0,
+  "database_accessed": false,
+  "qa72_commerce_checkpoint": "d0fa12b5cb69178c87c003ee6bfc19d840bd4787",
+  "qa65_source_archive": {
+    "outer_path": "branches/board-schema/work/qa65-inputs-v2.zip",
+    "outer_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+    "member": "extras/p55-source-136.zip",
+    "member_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+    "member_bytes": 1294689,
+    "active_shop_compatibility": "UNCONFIRMED",
+    "runtime_acceptance": "NOT_RUN",
+    "declared_route": "QA65_NATIVE_TARGET_PINS_V1"
+  },
+  "p55_source_pins": [
+    {
+      "relative_path": "public_html/bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "qa72_manifest_matches": true,
+      "qa73_local_source_matches": true,
+      "qa65_source_member": "bootstrap.php",
+      "qa65_bytes_match": true,
+      "live_installed_hash_observed_in_this_review": false
+    },
+    {
+      "relative_path": "public_html/api/v7/shop.php",
+      "bytes": 72158,
+      "sha256": "70b3c9e9c57b7c518bbc6ecb3e9ccdf834b7111d11d414b28b830325bd888887",
+      "qa72_manifest_matches": true,
+      "qa73_local_source_matches": true,
+      "qa65_source_member": "api/v7/shop.php",
+      "qa65_bytes_match": true,
+      "live_installed_hash_observed_in_this_review": false
+    },
+    {
+      "relative_path": "public_html/api/v7/_shop_lib.php",
+      "bytes": 57717,
+      "sha256": "f0c4d3192430e6eb7c372dc8eb26e9dafc606669685d03dba715cc3b4b257076",
+      "qa72_manifest_matches": true,
+      "qa73_local_source_matches": true,
+      "qa65_source_member": "api/v7/_shop_lib.php",
+      "qa65_bytes_match": true,
+      "live_installed_hash_observed_in_this_review": false
+    },
+    {
+      "relative_path": "public_html/api/v7/_lk_common.php",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e",
+      "qa72_manifest_matches": true,
+      "qa73_local_source_matches": true,
+      "qa65_source_member": "api/v7/_lk_common.php",
+      "qa65_bytes_match": true,
+      "live_installed_hash_observed_in_this_review": false
+    },
+    {
+      "relative_path": "public_html/api/v7/_biz_lib.php",
+      "bytes": 80104,
+      "sha256": "21026d3c1d2141d54759a05e1d1ba3f425c82fc69c2e79325e6215174d068db6",
+      "qa72_manifest_matches": true,
+      "qa73_local_source_matches": true,
+      "qa65_source_member": "api/v7/_biz_lib.php",
+      "qa65_bytes_match": true,
+      "live_installed_hash_observed_in_this_review": false
+    },
+    {
+      "relative_path": "public_html/api/v7/admin-shop.php",
+      "bytes": 29305,
+      "sha256": "4c12824386430053bcfb789815b2190113f6e582c829a0a2fe41fe4b1bcfcfa0",
+      "qa72_manifest_matches": true,
+      "qa73_local_source_matches": true,
+      "qa65_source_member": "api/v7/admin-shop.php",
+      "qa65_bytes_match": true,
+      "live_installed_hash_observed_in_this_review": false
+    },
+    {
+      "relative_path": "public_html/api/v7/admin-dash-shop.php",
+      "bytes": 8418,
+      "sha256": "341291d490acdd2ba44ed02ee90aa63e846169be97b975f2f847538bb10d52af",
+      "qa72_manifest_matches": true,
+      "qa73_local_source_matches": true,
+      "qa65_source_member": "api/v7/admin-dash-shop.php",
+      "qa65_bytes_match": true,
+      "live_installed_hash_observed_in_this_review": false
+    },
+    {
+      "relative_path": "public_html/lib/dash/VsDashShop.php",
+      "bytes": 115023,
+      "sha256": "7439c36a624bb59097c94be56ea35ea3eb575a2e096701046b3ddbb25dc300f6",
+      "qa72_manifest_matches": true,
+      "qa73_local_source_matches": true,
+      "qa65_source_member": "lib/dash/VsDashShop.php",
+      "qa65_bytes_match": true,
+      "live_installed_hash_observed_in_this_review": false
+    }
+  ],
+  "historically_observed_live_entry": {
+    "observed_utc": "2026-12-05T14:21:26.214Z",
+    "relative_path": "public_html/shop/index.php",
+    "bytes": 16843,
+    "sha256": "c86248e3213d05a677b740669913911c77478013d09eedf8810871ec01ccf5db",
+    "matches_QA63": true,
+    "literal_shop_config_dependency_present": true,
+    "shop_config_read": false,
+    "php_executed": false,
+    "effective_database_binding_and_grants_observed": false
+  },
+  "historically_observed_live_entry_limits": {
+    "source_content_available_for_this_static_review": false,
+    "literal_dependency_proves_executed_require": false,
+    "p55_loader_reachable_from_live_entry_proven": false
+  },
+  "latest_stage_a": {
+    "observed_utc": "2026-12-05T16:04:32.075919+00:00",
+    "shop_config": {
+      "read": false,
+      "reason": "EXACT_CONFIG_FILE_MISSING"
+    },
+    "web_php_execution_observed": false,
+    "effective_native_binding_observed": false,
+    "evidence": "qa74/web-bindings/QA74-LIVE-CONFIG-SHAPES.json"
+  },
+  "p55_dependency_chain": [
+    {
+      "from": "public_html/api/v7/shop.php",
+      "to": "public_html/api/v7/_shop_lib.php",
+      "selection": "literal __DIR__ require_once"
+    },
+    {
+      "from": "public_html/api/v7/_shop_lib.php",
+      "to": "public_html/api/v7/_lk_common.php",
+      "selection": "literal __DIR__ require_once"
+    },
+    {
+      "from": "public_html/api/v7/_shop_lib.php",
+      "to": "public_html/api/v7/_biz_lib.php",
+      "selection": "literal __DIR__ require_once"
+    },
+    {
+      "from": "public_html/api/v7/_lk_common.php",
+      "to": "DOCUMENT_ROOT/bootstrap.php",
+      "selection": "request DOCUMENT_ROOT must be established separately"
+    },
+    {
+      "from": "public_html/api/v7/_biz_lib.php vsbQ/vsbLastId",
+      "to": "db()",
+      "selection": "global function; bootstrap defines only when not previously defined"
+    }
+  ],
+  "p55_env_file_selection": [
+    {
+      "priority": 1,
+      "condition": "getenv(VS_PRIVATE_DIR) is truthy under PHP semantics",
+      "path": "rtrim(override, slash or backslash) + /vs.env",
+      "override_path_export_allowed": false,
+      "arbitrary_override_auto_allowed": false
+    },
+    {
+      "priority": 2,
+      "condition": "no truthy override and is_file(__DIR__ + /private/vs.env)",
+      "relative_to_test_root": "public_html/private/vs.env"
+    },
+    {
+      "priority": 3,
+      "condition": "otherwise",
+      "relative_to_test_root": "private/vs.env"
+    }
+  ],
+  "narrow_candidate_env_path_allowlist": {
+    "relative_paths": [
+      "public_html/private/vs.env",
+      "private/vs.env"
+    ],
+    "meaning": "Source-derived candidate paths within independently confirmed test root; not proof of actual selected web-PHP path.",
+    "override_policy": "Accept only if its canonical target equals one of these guarded paths; an additional path needs its own demonstrated source/test-root binding, not a scan or silent expansion.",
+    "must_not_read": "Outside-root, symlink/ownership-guard-failing or unestablished override targets; no search for other secret files."
+  },
+  "env_import_semantics": [
+    "Choose loader path before iterating file lines.",
+    "Apply PHP trim to whole line; skip empty, first-character #, or no equals sign.",
+    "Split on the first equals sign; do not separately trim key/value, unquote, expand variables or remove inline comments.",
+    "Import only nonempty keys for which getenv(key) is strictly false; already-present empty values are not overwritten.",
+    "For an initially absent key, the first duplicate assignment wins after putenv; later duplicates see an existing environment value.",
+    "A VS_PRIVATE_DIR imported from the selected file cannot retroactively choose a different file during that loader pass.",
+    "Global VS_PRIVATE constant is separately defined after import; it need not identify the env file chosen earlier."
+  ],
+  "db_resolution": {
+    "definition_guard": "if not function_exists(db); preexisting db() changes the binding",
+    "inputs": [
+      {
+        "field": "host",
+        "first": "VS_DB_HOST",
+        "fallback": "DB_HOST",
+        "default": "localhost"
+      },
+      {
+        "field": "port",
+        "first": "VS_DB_PORT",
+        "fallback": "DB_PORT",
+        "default": "3306"
+      },
+      {
+        "field": "name",
+        "first": "VS_DB_NAME",
+        "fallback": "DB_NAME",
+        "default": ""
+      },
+      {
+        "field": "user",
+        "first": "VS_DB_USER",
+        "fallback": "DB_USER",
+        "default": ""
+      },
+      {
+        "field": "password",
+        "first": "VS_DB_PASS",
+        "fallback": "DB_PASS",
+        "default": ""
+      },
+      {
+        "field": "charset",
+        "first": "VS_DB_CHARSET",
+        "fallback": null,
+        "default": "utf8mb4"
+      }
+    ],
+    "selection_semantics": "PHP ?: truthiness, including empty string and string 0 falling through; not strict key-presence precedence.",
+    "dsn_form": "mysql:host=<host>;port=<port>;dbname=<name>;charset=<charset>",
+    "pdo_options": [
+      "ERRMODE_EXCEPTION",
+      "DEFAULT_FETCH_MODE_ASSOC",
+      "EMULATE_PREPARES=false"
+    ],
+    "global_db_values_or_values_hashes_exported": false
+  },
+  "other_source_bootstrap": {
+    "local_path": "branches/native-account/input/app/public_html/bootstrap.php",
+    "source_pin_path": "www/bootstrap.php",
+    "sha256": "1527010ffbff84c211bdcd395ba862bcfbaa5d2771f8fc60737c47be3b840aa0",
+    "source_context": "Native Board/admin59 candidate; db() delegates to vsdLocalConnect, not this P55 env loader.",
+    "same_filename_implies_same_factory": false
+  },
+  "blockers": [
+    "Fresh current deployed source pin and routing/dependency path from the actual test /shop/ entrypoint to a native DB factory are not established by the P55 fixture source.",
+    "QA65 explicitly reports active_shop_compatibility UNCONFIRMED; QA72 confirms a different live shop/index.php hash with a literal config/shop.php reference; current Stage A says that exact config file is missing.",
+    "The P55 public_html/bootstrap.php filename cannot be assumed to replace or equal the native Board/admin bootstrap from another tree.",
+    "Actual web-PHP DOCUMENT_ROOT, VS_PRIVATE_DIR and inherited VS_DB_*/DB_* overrides may differ from SSH/CLI; file-only resolution proves only a candidate connection.",
+    "A preexisting db() or an auto-prepend/include may override this source factory.",
+    "Executing bootstrap may start/write sessions, read feature settings and conditionally touch dashboard activity; it is not an allowed metadata-only bootstrap.",
+    "A direct PDO from a static file resolution, even if it returns redacted grants, must be labelled FILE_CONFIG_CANDIDATE until native web binding and override precedence are independently proven."
+  ],
+  "minimal_read_only_next_information": "Existing current source/routing metadata that maps the deployed /shop/ entrypoint to its exact factory and shows whether web-PHP environment overrides apply; no application execution, configuration changes or new probe implied.",
+  "evidence_files": [
+    "sources/review/reviews/qa72-main32-20261205/candidate/evidence/QA72-TIMEWEB-SHOP-ENTRY.json",
+    "branches/shop-concurrency/qa73-input-002/inputs/manifest.json",
+    "branches/shop-concurrency/actual-002/QA73-COMMERCE-SOURCE-PROVENANCE.json",
+    "qa74/web-bindings/QA74-LIVE-CONFIG-SHAPES.json",
+    "branches/shop-concurrency/qa74-source-only/QA65-P55-P59-NATIVE-PINNED-ASSEMBLY.json",
+    "branches/shop-concurrency/qa74-source-only/QA65-P55-P59-README.md"
+  ]
+}

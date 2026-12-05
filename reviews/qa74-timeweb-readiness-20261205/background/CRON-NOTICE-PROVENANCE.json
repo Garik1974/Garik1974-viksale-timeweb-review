@@ -1,0 +1,100 @@
+{
+  "schema": "viksale.qa74.crontab-notice-preparation/v1",
+  "status": "READY_FOR_ROOT_REVIEW_NOT_EXECUTED",
+  "source_file": "classify_crontab_notice.py",
+  "source_sha256": "f767356b3b1d600906224af80eff4df24a3a8236b7ca165ee875e73a3937d5f2",
+  "source_bytes": 14709,
+  "command_file": "WEBCONSOLE-CRON-NOTICE-COMMAND.txt",
+  "command_sha256": "59a49b8f73c27748bec9db12e85e3a44a1c3af3fe57b4ee9b08a2209714fc29d",
+  "command_bytes": 7004,
+  "prepared_not_executed": true,
+  "maximum_read_attempts": 1,
+  "live_crontab_calls": 0,
+  "timeweb_requests": 0,
+  "guard_and_capture_helpers_ast_identical_to_v2": [
+    "Stop",
+    "stat_identity",
+    "test_root_state",
+    "system_binary_state",
+    "verified_crontab",
+    "read_crontab"
+  ],
+  "wrapper_checks_source_length_and_sha256": true,
+  "raw_output_or_raw_output_hash_exported": false,
+  "local_cases": [
+    {
+      "case": "stdout_no_crontab_exit0",
+      "passed": true
+    },
+    {
+      "case": "stderr_no_crontab_exit1",
+      "passed": true
+    },
+    {
+      "case": "stdout_prefixed_no_crontab",
+      "passed": true
+    },
+    {
+      "case": "wrong_account_not_accepted",
+      "passed": true
+    },
+    {
+      "case": "no_crontab_unexpected_exit",
+      "passed": true
+    },
+    {
+      "case": "absence_plus_unknown_stderr",
+      "passed": true
+    },
+    {
+      "case": "exact_empty",
+      "passed": true
+    },
+    {
+      "case": "disabled_exit0",
+      "passed": true
+    },
+    {
+      "case": "generic_empty_not_promoted",
+      "passed": true
+    },
+    {
+      "case": "json_object_values_hidden",
+      "passed": true
+    },
+    {
+      "case": "json_empty_array_not_promoted",
+      "passed": true
+    },
+    {
+      "case": "bom_only_not_promoted",
+      "passed": true
+    },
+    {
+      "case": "control_only_not_promoted",
+      "passed": true
+    },
+    {
+      "case": "bom_no_crontab_exact",
+      "passed": true
+    },
+    {
+      "case": "opaque_text_is_stop",
+      "passed": true
+    },
+    {
+      "case": "nonutf8_is_stop",
+      "passed": true
+    },
+    {
+      "case": "nonjson_constant_not_accepted",
+      "passed": true
+    }
+  ],
+  "marker_protocol": [
+    "QA74_CRON_NOTICE_BEGIN",
+    "QA74_CRON_NOTICE_END",
+    "QA74_CRON_NOTICE_EXIT=<0|2>"
+  ],
+  "scope_limit": "current UNIX account crontab only; previous raw line not retained for byte comparison; external schedulers/native job env unobserved"
+}

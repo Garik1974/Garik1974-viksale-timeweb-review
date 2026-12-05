@@ -1,0 +1,66 @@
+{
+  "schema": "viksale.qa74.shop-fixed-source-metadata/v1",
+  "status": "SOURCE_AND_ENV_STAT_METADATA_OBSERVED_NATIVE_BINDING_UNPROVEN",
+  "target_origin": "https://viksale-review-cc131013.tw1.ru/",
+  "observed_at_utc": "2026-12-05T16:19:48.402742+00:00",
+  "scope": "TWO_FIXED_SOURCE_FILES_AND_TWO_ENV_STAT_ONLY_CANDIDATES",
+  "root_domain_binding_checked_by_observer": false,
+  "target_root_owner_guard_passed": true,
+  "system_python_guard_passed": true,
+  "anchors_files_and_python_unchanged": true,
+  "isolated_python_no_site_no_bytecode": true,
+  "application_or_config_executed": false,
+  "php_executed": false,
+  "database_accessed": false,
+  "network_or_mail_requested": false,
+  "site_files_or_configuration_written": false,
+  "protected_config_db_accessed": false,
+  "runtime_configuration_values_read": false,
+  "unknown_source_body_or_hash_exported": false,
+  "environment_values_or_hashes_exported": false,
+  "effective_web_vs_private_dir_observed": false,
+  "effective_native_shop_binding_observed": false,
+  "web_php_execution_observed": false,
+  "source_files": {
+    "public_html/shop/index.php": {
+      "read": false,
+      "reason": "EXACT_SOURCE_FILE_MISSING"
+    },
+    "public_html/bootstrap.php": {
+      "read": true,
+      "regular_owned_single_link": true,
+      "known_source_pin_matches": {
+        "QA65_QA72_QA73_P55_BOOTSTRAP": false,
+        "NATIVE_BOARD_ADMIN59_BOOTSTRAP": true
+      },
+      "any_known_pin_matches": true,
+      "literal_presence_flags": {
+        "shop_config_reference": false,
+        "bootstrap_filename_reference": false,
+        "vs_private_dir_name": false,
+        "vs_env_filename": false,
+        "full_board_config_reference": false,
+        "vsd_local_connect_name": true,
+        "vs_full_board_database_name": false,
+        "document_root_name": false,
+        "db_definition_guard": false,
+        "db_function_declaration": true
+      },
+      "literal_presence_is_execution_binding": false,
+      "unknown_source_hash_or_body_exported": false
+    }
+  },
+  "env_candidates": {
+    "public_html/private/vs.env": {
+      "exists": false,
+      "content_read": false,
+      "reason": "EXACT_CANDIDATE_FILE_OR_PARENT_MISSING"
+    },
+    "private/vs.env": {
+      "exists": false,
+      "content_read": false,
+      "reason": "EXACT_CANDIDATE_FILE_OR_PARENT_MISSING"
+    }
+  },
+  "reason": "CURRENT_NATIVE_SHOP_FACTORY_AND_WEB_ENVIRONMENT_NOT_PROVEN"
+}

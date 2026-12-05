@@ -1,0 +1,479 @@
+{
+  "schema": "viksale.qa74.background-final/v2",
+  "status": "BLOCKED",
+  "target_host": "viksale-review-cc131013.tw1.ru",
+  "environment": "LIVE_TIMEWEB_TEST_ACCOUNT_AUTHENTICATED_PANEL_AND_EXISTING_SSH_CONSOLE",
+  "evidence_through_utc": "2026-12-05T16:17:24.173119+00:00",
+  "evidence_through_moscow": "2026-12-05T19:17:24.173119+03:00",
+  "review_repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "review_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+  "current_instructions": {
+    "repository": "Garik1974/chatgpt-cloud-agent",
+    "commit": "af6024fca45c54ccf08e76de69664c1d9c2984d4",
+    "version": "1.2.7",
+    "verification_path": "qa74/instructions/VERIFICATION.json",
+    "protocol_unchanged_from_previously_read": true
+  },
+  "scope": "Fresh current-account panel and four bounded read-only CLI observations. Lexical metadata identifies a panel-editing technical notice; no actual job enumeration, all-scheduler inventory or native-job-environment coverage.",
+  "supersedes_pre_live_readiness_only": [
+    "qa74/background/QA74-BACKGROUND-REPORT.md",
+    "qa74/background/QA74-BACKGROUND-EVIDENCE.json"
+  ],
+  "historical_primary_evidence_preserved": true,
+  "subresults": [
+    {
+      "id": "ACCOUNT_PANEL_VISIBLE_ROWS",
+      "status": "PASS",
+      "limited_acceptance": "Fresh authenticated panel has zero visible task rows and no loading indicator; no absence conclusion beyond visible panel state.",
+      "observed_utc": "2026-12-05T16:00:32.721Z",
+      "ready_observed_utc": "2026-12-05T16:00:42.774Z",
+      "crontab_title_present": true,
+      "visible_rows": 0,
+      "empty_table": true,
+      "loading_indicator": false,
+      "all_external_schedulers_covered": false,
+      "evidence": [
+        "qa74/background/QA74-LIVE-CRON-PANEL.json",
+        "qa74/background/QA74-LIVE-CRON-PANEL-READY.json"
+      ]
+    },
+    {
+      "id": "EXISTING_CLI_READ_CHANNEL_AND_METADATA_GUARDS",
+      "status": "PASS",
+      "limited_acceptance": "Existing authorized channel returned bounded output in one initial read, two targeted literal/shape semantic follow-ups and one fixed-vocabulary lexical projection; root ownership/system binary/stability guards passed.",
+      "total_reads": 4,
+      "v2_read_attempts": 1,
+      "notice_read_attempts": 1,
+      "v2_observed_utc": "2026-12-05T15:56:52.080573+00:00",
+      "notice_observed_utc": "2026-12-05T16:02:59.672186+00:00",
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "root_owner_guard_passed": true,
+      "root_metadata_stable": true,
+      "python_binary_guard_passed": true,
+      "system_binaries_stable": true,
+      "fresh_domain_document_root_mapping_observed_by_script": false,
+      "evidence": [
+        "qa74/background/QA74-LIVE-CRON-CAPTURE.json",
+        "qa74/background/QA74-LIVE-CRON-NOTICE.json",
+        "qa74/background/QA74-LIVE-CRON-PROVIDER-NOTICE.json",
+        "qa74/background/QA74-LIVE-CRON-LEXICAL.json"
+      ],
+      "provider_notice_read_attempts": 1,
+      "provider_notice_observed_utc": "2026-12-05T16:09:06.778971+00:00",
+      "lexical_read_attempts": 1,
+      "lexical_observed_utc": "2026-12-05T16:17:24.173119+00:00"
+    },
+    {
+      "id": "TECHNICAL_NOTICE_WORD_PROJECTION",
+      "status": "PASS",
+      "limited_acceptance": "Fixed-vocabulary canonical words identify a notice about editing cron tasks through the control panel. One word remains redacted; full text is neither reconstructed nor exported. This is not a crontab enumeration or absence proof.",
+      "observed_utc": "2026-12-05T16:17:24.173119+00:00",
+      "projection": {
+        "full_raw_notice_exported": false,
+        "identity_assignment_path_or_url_markers_absent": true,
+        "known_word_count": 7,
+        "numeric_tokens_absent": true,
+        "original_case_or_punctuation_exported": false,
+        "projected_words_canonical": [
+          "редактирование",
+          "cron-задач",
+          "доступно",
+          "только",
+          "через",
+          "панель",
+          "управления",
+          "<redacted>"
+        ],
+        "projection_status": "PARTIAL_REDACTED_PROJECTION",
+        "redacted_word_count": 1,
+        "technical_cron_and_context_anchors_present": true,
+        "unknown_word_values_exported": false,
+        "word_count": 8
+      },
+      "same_raw_bytes_as_previous_proven": false,
+      "evidence": [
+        "qa74/background/QA74-LIVE-CRON-LEXICAL.json"
+      ]
+    },
+    {
+      "id": "CURRENT_ACCOUNT_NATIVE_CRONTAB_CONTENT",
+      "status": "BLOCKED",
+      "v2_recognized_job_count": 0,
+      "v2_stdout_line_classes": {
+        "alias_job": 0,
+        "blank": 0,
+        "comment": 0,
+        "environment": 0,
+        "periodic_job": 0,
+        "unclassified": 1
+      },
+      "notice_conclusion": "TECHNICAL_PANEL_EDITING_NOTICE_RETURNED_INSTEAD_OF_JOB_ENUMERATION",
+      "stdout_shape": {
+        "absence_subject_matches_current_account": false,
+        "byte_length": 140,
+        "character_classes": {
+          "bom": 0,
+          "control": 0,
+          "decimal_digit": 0,
+          "letter": 67,
+          "other": 0,
+          "punctuation_or_symbol": 2,
+          "whitespace": 8
+        },
+        "classification": "UNKNOWN",
+        "codepoint_length": 77,
+        "json_root_items": null,
+        "json_root_type": null,
+        "json_valid": false,
+        "matched_template": null,
+        "nonempty_line_count": 1,
+        "utf8_bom_prefix": false,
+        "utf8_valid": true
+      },
+      "stderr_shape": {
+        "absence_subject_matches_current_account": false,
+        "byte_length": 0,
+        "character_classes": {
+          "bom": 0,
+          "control": 0,
+          "decimal_digit": 0,
+          "letter": 0,
+          "other": 0,
+          "punctuation_or_symbol": 0,
+          "whitespace": 0
+        },
+        "classification": "EMPTY_BYTES",
+        "codepoint_length": 0,
+        "json_root_items": null,
+        "json_root_type": null,
+        "json_valid": false,
+        "matched_template": null,
+        "nonempty_line_count": 0,
+        "utf8_bom_prefix": false,
+        "utf8_valid": true
+      },
+      "stop_reason": "CRONTAB_CONTENT_AND_NATIVE_ENVIRONMENT_NOT_PROVEN_BY_LEXICAL_METADATA",
+      "current_account_crontab_absence_reported": false,
+      "current_account_crontab_empty_proven": false,
+      "previous_raw_output_available_for_byte_comparison": false,
+      "evidence": [
+        "qa74/background/QA74-LIVE-CRON-CAPTURE.json",
+        "qa74/background/QA74-LIVE-CRON-NOTICE.json",
+        "qa74/background/QA74-LIVE-CRON-PROVIDER-NOTICE.json",
+        "qa74/background/QA74-LIVE-CRON-LEXICAL.json"
+      ],
+      "provider_literal_match": false,
+      "latest_notice_observed_utc": "2026-12-05T16:17:24.173119+00:00",
+      "latest_stdout_shape": {
+        "byte_length": 140,
+        "character_classes": {
+          "bom": 0,
+          "control": 0,
+          "decimal_digit": 0,
+          "letter": 67,
+          "other": 0,
+          "punctuation_or_symbol": 2,
+          "whitespace": 8
+        },
+        "codepoint_length": 77,
+        "nonempty_line_count": 1,
+        "utf8_valid": true
+      },
+      "aggregate_shape_same_as_prior_not_raw_identity": true,
+      "latest_lexical_projection": {
+        "full_raw_notice_exported": false,
+        "identity_assignment_path_or_url_markers_absent": true,
+        "known_word_count": 7,
+        "numeric_tokens_absent": true,
+        "original_case_or_punctuation_exported": false,
+        "projected_words_canonical": [
+          "редактирование",
+          "cron-задач",
+          "доступно",
+          "только",
+          "через",
+          "панель",
+          "управления",
+          "<redacted>"
+        ],
+        "projection_status": "PARTIAL_REDACTED_PROJECTION",
+        "redacted_word_count": 1,
+        "technical_cron_and_context_anchors_present": true,
+        "unknown_word_values_exported": false,
+        "word_count": 8
+      },
+      "previous_literal_classification_history": "V2 initial parser and both exact-template follow-ups remained unclassified; they are retained as primary evidence."
+    },
+    {
+      "id": "GLOBAL_EXTERNAL_SCHEDULERS_AND_NATIVE_ENVIRONMENT",
+      "status": "BLOCKED",
+      "all_scheduler_identities_covered": false,
+      "all_background_jobs_absent_proven": false,
+      "native_php_environment_observed": false,
+      "native_database_bindings_observed": false,
+      "evidence": [
+        "qa74/background/QA74-LIVE-CRON-NOTICE.json",
+        "qa74/background/QA74-BACKGROUND-EVIDENCE.json",
+        "qa74/background/QA74-LIVE-CRON-LEXICAL.json"
+      ]
+    }
+  ],
+  "source_entrypoints": [
+    {
+      "id": "BOARD_LISTING_EXPIRY",
+      "path": "private/listing-expiry/expire-ads.php",
+      "sha256": "94f87550294e64df583aaa004e2931aa05408ff002f78e71811359073b0936be",
+      "source_pin_matches": true,
+      "maintenance_feature": "listing_expiry",
+      "native_database_role": "listing_expiry",
+      "requires_cli": true,
+      "read_only_mode_declared": false,
+      "scheduled_live": null,
+      "effective_identity": null,
+      "executed_in_qa74": false,
+      "source_presence_proves_live_schedule": false
+    },
+    {
+      "id": "BOARD_REVIEW_CORRECTION_EXPIRY",
+      "path": "private/board-reviews/review-correction-expiry.php",
+      "sha256": "9fc96d7a15d9bbf7e24939f44aa80a0f7ac9e8a98f5dcffd6f5b5df4d2004004",
+      "source_pin_matches": true,
+      "maintenance_feature": "review_correction_expiry",
+      "native_database_role": "review_correction_expiry",
+      "requires_cli": true,
+      "read_only_mode_declared": false,
+      "scheduled_live": null,
+      "effective_identity": null,
+      "executed_in_qa74": false,
+      "source_presence_proves_live_schedule": false
+    },
+    {
+      "id": "BOARD_FAVORITE_MAINTENANCE",
+      "path": "private/favorites/favorite-maintenance.php",
+      "sha256": "85a47444e8f766805ec85be36240ad386e99cbbc91f3aa525b0efae71cf4db3d",
+      "source_pin_matches": true,
+      "maintenance_feature": "favorite_maintenance",
+      "native_database_role": "favorite_maintenance",
+      "requires_cli": true,
+      "read_only_mode_declared": false,
+      "scheduled_live": null,
+      "effective_identity": null,
+      "executed_in_qa74": false,
+      "source_presence_proves_live_schedule": false
+    }
+  ],
+  "source_route_findings": {
+    "reviewed_repository_workflow_count": 12,
+    "schedule_trigger_found_in_reviewed_workflows": false,
+    "external_scheduler_absence_inferred_from_workflows": false,
+    "dedicated_registered_scheduler_read_operation_found": false,
+    "site_handler_strict_read_only_invocation_proven": false,
+    "site_handler_requests_made_in_branch": 0,
+    "evidence": "qa74/background/QA74-BACKGROUND-EVIDENCE.json"
+  },
+  "missing_facts": [
+    {
+      "id": "ACCOUNT_PANEL_COVERAGE",
+      "fact": "Authoritative coverage of the current account panel: whether its loaded task list exhausts all user cron entries for this account, with any excluded native/service scopes explicitly named. The CLI outputs contain no usable job enumeration.",
+      "impact": "Visible zero panel rows are confirmed, but complete native current-account crontab absence is not yet established."
+    },
+    {
+      "id": "COMPLETE_TEST_SCHEDULER_INVENTORY",
+      "fact": "Current named roles or safe identity aliases and a complete scoped inventory of account/service/external schedulers, producers and workers able to address this test host or its databases; enabled/active state and safe test-target/entrypoint bindings for any listed task.",
+      "impact": "Zero visible panel rows cannot establish absence of all background activity."
+    },
+    {
+      "id": "NATIVE_ENVIRONMENT_AND_RIGHTS",
+      "fact": "For each identified active consumer, existing read-only evidence of its actual interpreter/SAPI, source binding, native configuration-factory role and effective database schema/principal aliases and full grant boundary.",
+      "impact": "Source-declared maintenance role names, a shell/CLI session or web-PHP from another context do not prove this native job identity."
+    }
+  ],
+  "stop": {
+    "code": "CRONTAB_CONTENT_AND_NATIVE_ENVIRONMENT_NOT_PROVEN_BY_LEXICAL_METADATA",
+    "total_completed_cli_reads": 4,
+    "initial_schedule_reads": 1,
+    "targeted_semantic_literal_reads": 2,
+    "fixed_lexical_projection_reads": 1,
+    "user_read_permission_exhausted_claimed": false,
+    "read_count_bound_belongs_to_observer_design": true,
+    "raw_identity_of_followups_proven": false,
+    "full_notice_reconstructed_from_counts_or_projection": false,
+    "unknown_notice_treated_as_empty_crontab": false,
+    "remote_checks_to_execute_now": [],
+    "application_job_execution_allowed": false,
+    "additional_phrase_guessing_required": false
+  },
+  "minimum_future_read_only_step": {
+    "state": "MISSING_SCOPE_AND_NATIVE_METADATA_NOT_NEW_DISPATCH",
+    "action": "Obtain an already-existing authoritative statement or read-only metadata result for account-panel coverage and a complete current-role/producer/worker inventory limited to this test target. If an actual active consumer exists, obtain its existing native-runtime/source/effective-rights metadata without executing it. If complete zero inventory is established, do not manufacture a job to test its environment.",
+    "cron_notice_phrase_guessing_or_repeated_same_template_check_needed": false,
+    "new_timeweb_account_checks_executed_by_this_report": false,
+    "new_installation_configuration_or_diagnostic_endpoint_authorized": false,
+    "if_no_existing_route": "Keep BLOCKED with the exact missing inventory/coverage or native-metadata capability; do not install a probe, enable/create cron, or run a job."
+  },
+  "safety_scope": {
+    "timeweb_site_files_or_configuration_written": false,
+    "cron_or_scheduler_settings_changed": false,
+    "scheduled_commands_executed": false,
+    "application_entrypoints_executed": false,
+    "php_executed_in_this_branch": false,
+    "database_accessed_in_this_branch": false,
+    "working_database_exported": false,
+    "mail_sent": false,
+    "real_payments_executed": false,
+    "main_domain_switched": false,
+    "raw_cron_commands_or_environment_values_exported": false,
+    "raw_cron_output_hashes_exported": false,
+    "host_service_audit_logs_outside_observer_control": true
+  },
+  "reused_validation": {
+    "shop_sandbox_qa73_pass_retained": true,
+    "shop_rerun_in_qa74_background_branch": false
+  },
+  "artifacts": [
+    {
+      "path": "qa74/background/QA74-LIVE-CRON-PANEL.json",
+      "bytes": 529,
+      "sha256": "1257c34f51495fca014c7d32a89ff7f50a93de87e0753bf0912c67d738b2b071"
+    },
+    {
+      "path": "qa74/background/QA74-LIVE-CRON-PANEL-READY.json",
+      "bytes": 118,
+      "sha256": "d4c82141ab5a0d7980ba79cd2152c64b6abd0224729ac25fc0c270dda9302e61"
+    },
+    {
+      "path": "qa74/background/QA74-LIVE-CRON-CAPTURE.json",
+      "bytes": 1831,
+      "sha256": "7d348b1939bf251e5fc189b2566d05eb96ec0600bb5839908ca7d37163a1e40f"
+    },
+    {
+      "path": "qa74/background/QA74-LIVE-CRON-NOTICE.json",
+      "bytes": 2323,
+      "sha256": "b8627662a175dddee7ea55dd5e9ce6dfd8b25e44929ce713965fe8155ec2029d"
+    },
+    {
+      "path": "qa74/background/QA74-BACKGROUND-EVIDENCE.json",
+      "bytes": 8069,
+      "sha256": "1a64c8664c484dfd32c1c4561c0d7430b355560efdab9a3b7b7a5b15bdc8cc8e"
+    },
+    {
+      "path": "qa74/background/QA74-BACKGROUND-REPORT.md",
+      "bytes": 14558,
+      "sha256": "84f5c5e6853a4bc662f508619e7a9af070bb46fb1b4dfcc81bdfaed3c165a28a"
+    },
+    {
+      "path": "qa74/background/observe_account_schedule_v2.py",
+      "bytes": 12699,
+      "sha256": "b96fc283ca7805d636505197aa34a65d42658fb658fdf3cb119ef9888f8816e0"
+    },
+    {
+      "path": "qa74/background/WEBCONSOLE-READ-ONLY-COMMAND-V2.txt",
+      "bytes": 6675,
+      "sha256": "316203acbb8fd88af592a523ada55b8051e29d0fff2c86514d6f754e27b9a09e"
+    },
+    {
+      "path": "qa74/background/WEBCONSOLE-COMMAND-PROVENANCE-V2.json",
+      "bytes": 2057,
+      "sha256": "d00e1fea1e855296844db5b172cd250041082c6edcf981d6e349cfac5fc76fae"
+    },
+    {
+      "path": "qa74/background/classify_crontab_notice.py",
+      "bytes": 14709,
+      "sha256": "f767356b3b1d600906224af80eff4df24a3a8236b7ca165ee875e73a3937d5f2"
+    },
+    {
+      "path": "qa74/background/WEBCONSOLE-CRON-NOTICE-COMMAND.txt",
+      "bytes": 7004,
+      "sha256": "59a49b8f73c27748bec9db12e85e3a44a1c3af3fe57b4ee9b08a2209714fc29d"
+    },
+    {
+      "path": "qa74/background/CRON-NOTICE-PROVENANCE.json",
+      "bytes": 2405,
+      "sha256": "1fddb4df1d348dac7518cf33e7d55f3d19b45187e804889175e529435b191d6f"
+    },
+    {
+      "path": "qa74/background/classify_provider_cron_notice.py",
+      "bytes": 14893,
+      "sha256": "51ae19c4234373ba86563e7b132be19ef4fb38d72c58182e10418a5cd01cd309"
+    },
+    {
+      "path": "qa74/background/CRON-PROVIDER-NOTICE-PROVENANCE.json",
+      "bytes": 710,
+      "sha256": "450dba8537a3d93522c951b3cc8ebbe77e754752be96f5af192685503858379b"
+    },
+    {
+      "path": "qa74/background/QA74-LIVE-CRON-PROVIDER-NOTICE.json",
+      "bytes": 2313,
+      "sha256": "6273fe1c3c79126438b9a4da539e02da6d6cc6b10213092825114ab76c142631"
+    },
+    {
+      "path": "qa74/background/project_crontab_technical_notice.py",
+      "bytes": 13986,
+      "sha256": "9e9113b32bdd1b4c5354bfc67d3b8be859a12cfe05fdd4e08da98642bb12cb48"
+    },
+    {
+      "path": "qa74/background/WEBCONSOLE-CRON-LEXICAL-COMMAND.txt",
+      "bytes": 7300,
+      "sha256": "7ce276d6537b50ece3b60ce5df8080b1cfa65e5574fa591001e3c6805a2565cc"
+    },
+    {
+      "path": "qa74/background/CRON-LEXICAL-PROVENANCE.json",
+      "bytes": 3463,
+      "sha256": "45c9bd7d21d1bc88f0aeeacae5f738bc1b2eb155a83af26d487a106ef730ca23"
+    },
+    {
+      "path": "qa74/background/QA74-LIVE-CRON-LEXICAL.json",
+      "bytes": 2992,
+      "sha256": "32266d01b09259ed5ceb1d0283398cb185cdc416e4aa85ae27563ea4190afe57"
+    }
+  ],
+  "artifact_digests_scope": "Source/command files and sanitized evidence files only; no digest of raw crontab output.",
+  "journal_summary_ru": "QA74 фон: BLOCKED по полноте inventory и native окружению/правам. Панель Timeweb: 0 видимых задач, loading=false (19:00:32–19:00:42 МСК). Четыре ограниченных CLI-чтения, guards PASS. Лексическая проекция 19:17:24 МСК установила техническое сообщение «редактирование cron-задач доступно только через панель управления <redacted>»; это не перечисление задач и не доказательство пустого crontab. Внешние scheduler/worker и effective native роли не подтверждены. Три исходные изменяющие задачи не запускались; установки, изменения настроек, письма и записи БД не выполнялись.",
+  "provider_documentation_context": {
+    "url": "https://timeweb.com/ru/docs/virtualnyj-hosting/planirovshchik-zadanij-cron/",
+    "title": "Планировщик заданий Cron",
+    "retrieved_date": "2026-12-05",
+    "source_type": "PRIMARY_TIMEWEB_DOCUMENTATION",
+    "claim": "Provider documents panel-based cron management and restricts editing with the server crontab utility; its example concerns crontab -e.",
+    "sample_interpreted_as_observed_live_stdout": false,
+    "editing_restriction_extrapolated_to_listing_semantics": false,
+    "proves_current_account_or_global_jobs_absent": false,
+    "effect_on_branch_status": "Supports panel-management context only; live lexical notice independently observed; no job-absence conclusion."
+  },
+  "conclusion": "BLOCKED for complete background inventory and native runtime/rights. Account panel visible rows=0 is observed; CLI returns a technical notice about panel editing, not a job list. Global absence is unproved.",
+  "cli_observation_sequence": [
+    {
+      "kind": "INITIAL_SCHEDULE_METADATA",
+      "observed_utc": "2026-12-05T15:56:52.080573+00:00",
+      "read_attempts": 1,
+      "result": "ONE_UNCLASSIFIED_STDOUT_LINE",
+      "evidence": "qa74/background/QA74-LIVE-CRON-CAPTURE.json"
+    },
+    {
+      "kind": "EXACT_NOTICES_AND_SHAPE",
+      "observed_utc": "2026-12-05T16:02:59.672186+00:00",
+      "read_attempts": 1,
+      "result": "UNKNOWN_LITERAL",
+      "evidence": "qa74/background/QA74-LIVE-CRON-NOTICE.json"
+    },
+    {
+      "kind": "ADDITIONAL_PROVIDER_LITERAL_HYPOTHESIS",
+      "observed_utc": "2026-12-05T16:09:06.778971+00:00",
+      "read_attempts": 1,
+      "result": "EXACT_PROVIDER_VARIANT_NOT_MATCHED",
+      "evidence": "qa74/background/QA74-LIVE-CRON-PROVIDER-NOTICE.json"
+    },
+    {
+      "kind": "FIXED_TECHNICAL_VOCABULARY_PROJECTION",
+      "observed_utc": "2026-12-05T16:17:24.173119+00:00",
+      "read_attempts": 1,
+      "result": "PANEL_EDITING_TECHNICAL_NOTICE_WITH_ONE_REDACTED_WORD",
+      "evidence": "qa74/background/QA74-LIVE-CRON-LEXICAL.json"
+    }
+  ]
+}

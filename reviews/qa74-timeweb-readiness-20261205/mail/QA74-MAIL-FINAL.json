@@ -1,0 +1,169 @@
+{
+  "schema": "viksale.qa74.mail.final/v1",
+  "status": "BLOCKED",
+  "status_reason": "CURRENT_WEB_MTA_PRIVATE_RECEIVER_AND_EXTERNAL_DENIAL_NOT_OBSERVED",
+  "target_origin": "https://viksale-review-cc131013.tw1.ru/",
+  "source_baseline_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+  "qa73_sandbox_pass_reused": true,
+  "acceptance_rerun": false,
+  "environment": "Authenticated Timeweb panel binding plus fixed source-only metadata readback in the test account SSH console",
+  "status_by_scope": {
+    "target_domain_to_QA72_folder_binding": "PASS",
+    "five_known_source_pins_in_matching_folder": "PASS",
+    "static_source_semantics": "PASS",
+    "effective_customer_and_staff_web_runtime": "BLOCKED",
+    "effective_php_to_mta_binding": "BLOCKED",
+    "private_receiver_route": "BLOCKED",
+    "complete_external_delivery_denial": "BLOCKED"
+  },
+  "observations": {
+    "panel_binding": {
+      "artifact": "../web-bindings/QA74-LIVE-PANEL-BINDING.json",
+      "sha256": "17553a7c969bc392672d8147d203bd0c1e327e6ff9614cede38d9412f993eb7d",
+      "observed_at_utc": "2026-12-05T15:55:51.436Z",
+      "source": "AUTHENTICATED_TIMEWEB_SITES_UI_EXPANDED_DOMAIN_CELL",
+      "target_domain_in_same_row": true,
+      "target_folder_exactly_found": true,
+      "target_folder_matches_QA72": true,
+      "actual_web_php_executed": false
+    },
+    "source_readback": {
+      "artifact": "QA74-LIVE-MAIL-CAPTURE.json",
+      "sha256": "96b614d4f5caf3c63c9fecc9975feb53d6450429fe7c7a68e9b8aa3f138e127c",
+      "observed_at_utc": "2026-12-05T15:59:39.939097+00:00",
+      "source_metadata_status": "PASS",
+      "anchors_and_files_unchanged": true,
+      "files": [
+        {
+          "bytes": 2247,
+          "known_source_pin_matches": true,
+          "regular_single_link_owned_file": true,
+          "relative_path": "private/customer-mail/CustomerLoginMail.php",
+          "sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe"
+        },
+        {
+          "bytes": 14761,
+          "known_source_pin_matches": true,
+          "regular_single_link_owned_file": true,
+          "relative_path": "private/hosting/FullBoardEnvironment.php",
+          "sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6"
+        },
+        {
+          "bytes": 15067,
+          "known_source_pin_matches": true,
+          "regular_single_link_owned_file": true,
+          "relative_path": "public_html/lib/ClientRuntime.php",
+          "sha256": "d90402f9d828540c67d12dc2fffc3f1c76a2d43230d1c0b040d917deba042706"
+        },
+        {
+          "bytes": 4983,
+          "known_source_pin_matches": true,
+          "regular_single_link_owned_file": true,
+          "relative_path": "public_html/bootstrap.php",
+          "sha256": "1527010ffbff84c211bdcd395ba862bcfbaa5d2771f8fc60737c47be3b840aa0"
+        },
+        {
+          "known_source_pin_matches": true,
+          "loader_contents_and_hash_not_exported": true,
+          "regular_single_link_owned_file": true,
+          "relative_path": "config/full-board.php"
+        }
+      ],
+      "source_only": true,
+      "observer_itself_did_not_observe_domain_binding": true
+    },
+    "combined_evidence_limit": "Panel proves the target domain is assigned to the exact QA72 folder read by the fixed observer. This does not observe effective web SAPI, loaded callbacks, PHP transport, MTA policy or receiver."
+  },
+  "static_source_properties": {
+    "callback_enforces_external_delivery_deny": false,
+    "callback_enforces_test_recipient_allowlist": false,
+    "callback_invokes_php_mail_with_four_arguments": true,
+    "callback_rejects_non_customer_login": true,
+    "callback_supports_staff_login": false,
+    "callback_validates_recipient_syntax": true,
+    "customer_calls_native_mail_kind": true,
+    "loader_checks_callback_closure": true,
+    "loader_requires_known_customer_callback": true,
+    "loader_sets_mail_enabled_and_send": true,
+    "native_accepts_customer_and_staff_purposes": true,
+    "native_gateway_contains_builtin_delivery_fallback": false,
+    "native_ready_requires_enabled_and_closure": true,
+    "property_basis": "EXACT_REVIEWED_SOURCE_ONLY",
+    "staff_calls_native_mail_kind": true
+  },
+  "static_source_interpretation": {
+    "loader": "Known loader requires the reviewed customer callback, checks Closure, and sets mail.enabled/mail.send in source only.",
+    "callback": "Known callback accepts customer_login only and invokes PHP mail with four arguments; syntax validation is not a test-recipient restriction.",
+    "staff": "Known callback rejects staff_login. Effective current staff web behavior is UNKNOWN because the loaded web configuration was not observed.",
+    "restrictions": "No test-recipient allowlist or external-delivery denial in the reviewed callback. This does not establish whether independent MTA restrictions exist.",
+    "fallback": "Native gateway has no built-in delivery fallback. Complete MTA and receiver downstream fallback policy is UNKNOWN."
+  },
+  "missing_facts": [
+    {
+      "id": "effective_web_scope",
+      "required": "Current target web SAPI/pool and effective callback support for both customer_login and staff_login, tied to the actual entrypoints.",
+      "observed": "UNKNOWN"
+    },
+    {
+      "id": "effective_php_mta_binding",
+      "required": "Effective web PHP backend and system transport parameters match the reviewed MTA profile; boolean profile match without values.",
+      "observed": "UNKNOWN"
+    },
+    {
+      "id": "private_receiver_route",
+      "required": "The same effective MTA route delivers the permitted synthetic recipient set only to the attested private test receiver; opaque scope linkage without addresses or aliases.",
+      "observed": "UNKNOWN"
+    },
+    {
+      "id": "complete_external_delivery_denial",
+      "required": "Recipients outside the permitted set are rejected before an external route, with no external relay, forwarding, redirects/catch-all, secondary transport or failure fallback in all relevant downstream layers.",
+      "observed": "UNKNOWN"
+    }
+  ],
+  "stop": {
+    "phase": "STOP_BEFORE_WEB_OR_MTA",
+    "reason": "NO_EXISTING_ZERO_MUTATION_WEB_MTA_RECEIVER_OBSERVER",
+    "authoritative_mta_locator_known": false,
+    "mta_root_access_checked": false,
+    "mta_access_denied_or_root_required_claimed": false,
+    "interpretation": "Stop at the evidence boundary. No existing permitted observer locator covering current web/MTA/receiver was established in the reviewed material. Availability or denial of MTA/root access was not tested."
+  },
+  "nearest_minimal_action": {
+    "kind": "READ_EXISTING_AUTHORITY_METADATA",
+    "action": "Obtain the exact locator and permitted read-only method for an already-existing provider/authority observer or a current authority-issued sanitized receipt linking target customer/staff web scope, MTA route, private receiver and complete external-denial policy.",
+    "required_output": "Current observation time and authoritative provenance; public target host; linked opaque runtime/transport/receiver scopes; booleans for both purposes, permitted receiver route, external-denial and complete forwarding/fallback coverage. No configuration values, aliases, addresses or secrets.",
+    "if_locator_or_receipt_unavailable": "Keep BLOCKED at STOP_BEFORE_WEB_OR_MTA; name the missing authoritative linked observation. No new endpoint, PHP execution, installation, message generation or permission elevation.",
+    "performed": false
+  },
+  "documentation_context": {
+    "url": "https://timeweb.com/ru/docs/virtualnyj-hosting/drugie-voprosy-i-instrukcii/rabota-s-agentom-peresylki-soobshchenij-exim/",
+    "reviewed_by": "parent_root",
+    "general_fact": "Timeweb documents Exim and states that it is not managed through the control panel.",
+    "target_configuration_evidence": false
+  },
+  "safety": {
+    "php_executed": false,
+    "bootstrap_or_callback_executed": false,
+    "site_files_written": false,
+    "site_database_accessed": false,
+    "http_or_smtp_requested_by_source_observer": false,
+    "mail_sent_or_queued": false,
+    "runtime_secret_configs_read": false,
+    "mta_or_receiver_config_read": false,
+    "config_values_or_config_hashes_exported": false,
+    "recipients_aliases_addresses_or_secrets_exported": false,
+    "operator_message_sent": false,
+    "main_domain_switched": false
+  },
+  "standard_exim_cli_supplement": {
+    "assessment": "QA74-EXIM-METADATA-ASSESSMENT.md",
+    "assessment_scope": "SOURCE_ONLY_OFFICIAL_DOCUMENTATION_NO_HOST_EXECUTION",
+    "documented_selective_bP_interface_exists": true,
+    "exim_command_executed": false,
+    "installed_binary_or_metadata_access_observed": false,
+    "generic_cli_capability_claimed_absent": false,
+    "proof_limit": "Selected Exim parameters and router/transport names or counts do not bind the effective customer/staff web backend to the current MTA profile, private receiver or complete downstream external-denial policy.",
+    "stop_reason_interpretation": "The original live reason concerns the absence of an established permitted observer covering the complete web/MTA/receiver chain in the reviewed material; it is not a claim that Exim lacks a standard metadata CLI.",
+    "nearest_minimal_action_unchanged": true
+  }
+}

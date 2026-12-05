@@ -1,0 +1,51 @@
+{
+  "schema": "viksale.qa74.shop-source-observer-preparation/v1",
+  "status": "READY_FOR_ROOT_REVIEW_NOT_EXECUTED",
+  "source_sha256": "d64cee90c73de9717765e4666929cb85f0332effe0c608cc84b5d506e53272aa",
+  "source_bytes": 11612,
+  "command_sha256": "df4a501e9df7684d228cd4e846db07b60e7f4ff26d1b8b679a5ba92b0211a397",
+  "command_bytes": 5781,
+  "remote_executed": false,
+  "target_requests": 0,
+  "database_accessed": false,
+  "php_executed": false,
+  "application_executed": false,
+  "fixed_source_paths": [
+    "public_html/shop/index.php",
+    "public_html/bootstrap.php"
+  ],
+  "env_stat_only_paths": [
+    "public_html/private/vs.env",
+    "private/vs.env"
+  ],
+  "admin2_bootstrap_path_included": false,
+  "source_reads_use_noatime_nofollow": true,
+  "env_content_reads": 0,
+  "unknown_hashes_or_values_exported": false,
+  "guards": "fd-relative O_PATH/no-follow directory anchors; current nonroot UID; owner/nlink/no-group-other-write file guards; O_NOATIME source reads; atime-inclusive file snapshots; missing-path stability; root-owned stable Python; no site/bytecode flags.",
+  "local_cases": [
+    {
+      "case": "p55_known_pin_detected",
+      "passed": true
+    },
+    {
+      "case": "board_known_pin_separate",
+      "passed": true
+    },
+    {
+      "case": "unknown_body_and_unknown_digest_not_exported",
+      "passed": true
+    },
+    {
+      "case": "env_method_has_no_content_read_and_no_network_imports_or_write_flags",
+      "passed": true
+    }
+  ],
+  "live_guard_execution_tested_locally": false,
+  "markers": [
+    "QA74_SHOP_SOURCE_BEGIN",
+    "QA74_SHOP_SOURCE_END",
+    "QA74_SHOP_SOURCE_EXIT=<0|2>"
+  ],
+  "scope_limit": "Only source equality/literal presence and env existence/stat; current effective web factory/env/DB rights unproved."
+}

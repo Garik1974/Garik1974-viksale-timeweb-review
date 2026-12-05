@@ -1,0 +1,156 @@
+{
+  "schema": "viksale.qa74.mail.operator-metadata-contract/v1",
+  "document_kind": "REQUIRED_FACTS_TEMPLATE_NOT_AN_OBSERVATION",
+  "status": "BLOCKED_NOT_OBSERVED",
+  "target_origin": "https://viksale-review-cc131013.tw1.ru/",
+  "observation": {
+    "observed_at_utc": null,
+    "authority_receipt_reference": null,
+    "existing_observer_locator": null,
+    "sapi": null,
+    "php_version": null,
+    "runtime_scope_token": null,
+    "transport_scope_token": null,
+    "receiver_scope_token": null,
+    "coverage": "UNKNOWN"
+  },
+  "privacy": {
+    "scope_tokens": "Opaque random labels supplied by the authority, not hashes of mailbox addresses or secrets. Same token links web/MTA/receiver evidence.",
+    "excluded_values": [
+      "recipient_mailboxes",
+      "recipient_aliases",
+      "private_addresses",
+      "smtp_credentials",
+      "configuration_values",
+      "configuration_contents",
+      "raw_mail_logs",
+      "message_body",
+      "otp",
+      "secret_hashes"
+    ]
+  },
+  "required_checks": [
+    {
+      "fact": "exact_target_vhost_matches",
+      "required": true,
+      "observed": null,
+      "definition": "Actual test vhost and effective web pool/SAPI; not CLI.",
+      "authority_reference": null
+    },
+    {
+      "fact": "customer_entrypoint_scope_matches",
+      "required": true,
+      "observed": null,
+      "definition": "Native customer entrypoint uses observed web runtime.",
+      "authority_reference": null
+    },
+    {
+      "fact": "staff_entrypoint_scope_matches",
+      "required": true,
+      "observed": null,
+      "definition": "Native staff entrypoint uses observed web runtime.",
+      "authority_reference": null
+    },
+    {
+      "fact": "customer_callback_enabled_and_supports_kind",
+      "required": true,
+      "observed": null,
+      "definition": "Effective loaded callback supports customer_login, without invocation.",
+      "authority_reference": null
+    },
+    {
+      "fact": "staff_callback_enabled_and_supports_kind",
+      "required": true,
+      "observed": null,
+      "definition": "Effective loaded callback supports staff_login; customer-only callback is insufficient.",
+      "authority_reference": null
+    },
+    {
+      "fact": "web_backend_matches_reviewed_transport_profile",
+      "required": true,
+      "observed": null,
+      "definition": "Effective backend and system extra parameters match reviewed closed transport profile; no values disclosed.",
+      "authority_reference": null
+    },
+    {
+      "fact": "mta_route_scope_matches_web_origin",
+      "required": true,
+      "observed": null,
+      "definition": "Observed MTA route policy covers the originating web runtime for both kinds.",
+      "authority_reference": null
+    },
+    {
+      "fact": "test_recipient_set_routes_to_private_receiver",
+      "required": true,
+      "observed": null,
+      "definition": "Positive route reaches the attested private sink; recipient names omitted.",
+      "authority_reference": null
+    },
+    {
+      "fact": "all_other_recipients_rejected_before_external_route",
+      "required": true,
+      "observed": null,
+      "definition": "Complete recipient policy boundary; no external test message needed.",
+      "authority_reference": null
+    },
+    {
+      "fact": "receiver_scope_is_private_test_only",
+      "required": true,
+      "observed": null,
+      "definition": "Receiver is the dedicated private test sink.",
+      "authority_reference": null
+    },
+    {
+      "fact": "external_relay_enabled",
+      "required": false,
+      "observed": null,
+      "definition": "No external relay in all relevant route branches.",
+      "authority_reference": null
+    },
+    {
+      "fact": "external_forwarding_enabled",
+      "required": false,
+      "observed": null,
+      "definition": "No mailbox/alias/filter forwarding outside private receiver boundary.",
+      "authority_reference": null
+    },
+    {
+      "fact": "external_catchall_or_redirect_enabled",
+      "required": false,
+      "observed": null,
+      "definition": "No catch-all or redirect branch reaching outside sink.",
+      "authority_reference": null
+    },
+    {
+      "fact": "secondary_or_fallback_external_delivery_enabled",
+      "required": false,
+      "observed": null,
+      "definition": "No alternate transport or failure path to an external destination.",
+      "authority_reference": null
+    },
+    {
+      "fact": "policy_scope_complete_for_both_purposes",
+      "required": true,
+      "observed": null,
+      "definition": "No unobserved policy layer for customer/staff route and receiver downstream behavior.",
+      "authority_reference": null
+    },
+    {
+      "fact": "observation_changed_site_files_or_database",
+      "required": false,
+      "observed": null,
+      "definition": "No requested site file/DB writes, installs or configuration changes.",
+      "authority_reference": null
+    },
+    {
+      "fact": "observation_sent_mail_or_invoked_callback",
+      "required": false,
+      "observed": null,
+      "definition": "No message generated, queued, sent or callback invoked.",
+      "authority_reference": null
+    }
+  ],
+  "decision_rule": "Remain BLOCKED while any required observation, scope linkage, complete coverage or authoritative current receipt is missing. A boolean claim without its authoritative scope and provenance is insufficient. This contract does not prove message acceptance or delivery.",
+  "read_only_first_action": "Identify and read an existing authority-issued sanitized receipt or existing permitted observer. Do not create an observer, request execute_php, load application config merely to inspect it, or send mail.",
+  "actual_message_acceptance_test": "Separate later end-to-end action only after environment gate and corresponding authorization; not performed in QA74 mail branch."
+}

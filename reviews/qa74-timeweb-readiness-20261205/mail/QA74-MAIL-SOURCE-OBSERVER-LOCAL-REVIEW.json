@@ -1,0 +1,58 @@
+{
+  "schema": "viksale.qa74.mail.fixed-source-observer-local-review/v1",
+  "status": "PASS_SOURCE_AND_NARROW_GUARDS",
+  "source_sha256": "2eb290df33dc6c2aa27f7c6f6581bff99b1fe7882abed59676d77d153d326fd0",
+  "source_bytes": 10845,
+  "python_ast": "PASS",
+  "stdlib_imports": [
+    "datetime",
+    "errno",
+    "hashlib",
+    "json",
+    "os",
+    "re",
+    "stat"
+  ],
+  "os_calls": [
+    "close",
+    "fstat",
+    "getegid",
+    "geteuid",
+    "open",
+    "read",
+    "stat"
+  ],
+  "fixed_files": 5,
+  "known_php_source_members_checked": 4,
+  "full_loader_after_bytes_available_locally": false,
+  "loader_boolean_pattern_basis": "Exact insertion from pinned QA68 plan_host_change.py; host full-loader identity is gated by QA72 size/SHA and not asserted from this snippet.",
+  "source_static_boolean_extraction": "PASS_FOR_FOUR_PINNED_SOURCES_AND_EXACT_LOADER_INSERTION_SNIPPET",
+  "narrow_local_file_guard_checks": [
+    {
+      "case": "known_callback_exact_bytes",
+      "result": "PASS"
+    },
+    {
+      "case": "symlink_leaf",
+      "result": "BLOCKED_AS_EXPECTED"
+    },
+    {
+      "case": "hardlinked_leaf",
+      "result": "BLOCKED_AS_EXPECTED"
+    },
+    {
+      "case": "same_size_changed_bytes",
+      "result": "BLOCKED_AS_EXPECTED"
+    },
+    {
+      "case": "changed_size",
+      "result": "BLOCKED_AS_EXPECTED"
+    }
+  ],
+  "noatime_preserved_in_local_valid_read": true,
+  "target_host_accessed": false,
+  "php_or_mail_executed": false,
+  "wide_native_tests_repeated": false,
+  "test_scope_note": "Only file-reader mechanics tested in a fresh local temporary directory. Remote initialize test-account guard remains in final script; test helper sets root descriptor directly to the local fixture only.",
+  "post_review_metadata_only_addition": "Explicit target_document_root_binding_observed=false. File guards and static extraction unchanged."
+}

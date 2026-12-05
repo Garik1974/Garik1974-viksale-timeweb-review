@@ -1,0 +1,28 @@
+{
+  "schema": "viksale.qa74.mail-independent-static-review/v1",
+  "status": "PASS_WITH_LIMITS",
+  "reviewer": "native_account",
+  "observer_path": "/workspace/scratch/1f8ebefdf500/qa74/mail/read_mail_source_metadata.py",
+  "observer_sha256": "2eb290df33dc6c2aa27f7c6f6581bff99b1fe7882abed59676d77d153d326fd0",
+  "bytes": 10845,
+  "host_executed": false,
+  "target_requests": 0,
+  "reviewed_scope": "Five exact pinned source/loader files only; no PHP, bootstrap, subprocess or network execution",
+  "checks": {
+    "fixed_allowlist": true,
+    "no_follow_and_noatime": true,
+    "owner_group_single_link_checks": true,
+    "before_after_file_and_directory_stability": true,
+    "unknown_bytes_hashes_and_exception_text_not_exported": true,
+    "runtime_secret_configs_not_read": true,
+    "source_facts_not_promoted_to_web_mta_proof": true,
+    "root_binding_requires_current_external_panel_evidence": true,
+    "syntax_valid": true
+  },
+  "must_fix": [],
+  "limits": [
+    "Source-only PASS does not prove effective customer/staff web callback or closed MTA delivery.",
+    "Run by root only through stdin with python3 -I -B; no target file upload/write.",
+    "Fixed ROOT must match freshly confirmed target document root."
+  ]
+}

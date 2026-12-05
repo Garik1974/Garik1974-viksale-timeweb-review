@@ -1,0 +1,172 @@
+{
+  "schema": "viksale.qa74.report-publication-workflow-trigger-review/v1",
+  "status": "PASS_NO_WORKFLOW_MATCH_FOR_REPORT_ONLY_PUSH",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+  "changed_path_scope": [
+    "reviews/qa74-timeweb-readiness-20261205/**",
+    "reviews/qa72-main32-20261205/BUILD-JOURNAL-QA72.md"
+  ],
+  "workflow_count": 12,
+  "workflows": [
+    {
+      "path": ".github/workflows/cloud-sandbox-control.yml",
+      "git_blob_sha1": "384a33be55ca4f1a1ff1478442eefb8f8d9d5149",
+      "events": [
+        "push"
+      ],
+      "push_branches": [
+        "main"
+      ],
+      "push_paths": [
+        "controls/**"
+      ],
+      "source_read": true,
+      "matches_report_only_changed_paths": false,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/.github/workflows/cloud-sandbox-control.yml"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-dispatch.yml",
+      "git_blob_sha1": "553f924250ec5aed4ac7eb832ab678e30c4c7526",
+      "events": [
+        "push",
+        "workflow_dispatch"
+      ],
+      "source_read": true,
+      "push_branches": [
+        "main"
+      ],
+      "push_paths": [
+        "inbox/**"
+      ],
+      "matches_report_only_changed_paths": false,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/.github/workflows/cloud-sandbox-dispatch.yml"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-dynamic-worker.yml",
+      "git_blob_sha1": "b140216f86606b716dc39130d247bdfb2097a87f",
+      "events": [
+        "workflow_dispatch"
+      ],
+      "source_read": true,
+      "matches_report_only_changed_paths": false,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/.github/workflows/cloud-sandbox-dynamic-worker.yml"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-functional-worker.yml",
+      "git_blob_sha1": "ce768df0cc0b7ddd9e07d70c28d395f03f57668c",
+      "events": [
+        "workflow_dispatch"
+      ],
+      "source_read": true,
+      "matches_report_only_changed_paths": false,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/.github/workflows/cloud-sandbox-functional-worker.yml"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-queue-api.yml",
+      "git_blob_sha1": "6bc110014825cc5a8a63d18c301a160e4e34b390",
+      "events": [
+        "workflow_dispatch"
+      ],
+      "source_read": true,
+      "matches_report_only_changed_paths": false,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/.github/workflows/cloud-sandbox-queue-api.yml"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-setup-check.yml",
+      "git_blob_sha1": "b4a0f5957293ed5e85183be02f781696d26cccd9",
+      "events": [
+        "push",
+        "workflow_dispatch"
+      ],
+      "source_read": true,
+      "push_branches": [
+        "main"
+      ],
+      "push_paths": [
+        ".github/workflows/cloud-sandbox-setup-check.yml",
+        ".github/workflows/cloud-sandbox-dispatch.yml",
+        ".github/workflows/cloud-sandbox-control.yml",
+        "sandbox/**",
+        "site-handler/**",
+        "docs/TEMPLATE_SETUP_RU.md",
+        "README.md"
+      ],
+      "matches_report_only_changed_paths": false,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/.github/workflows/cloud-sandbox-setup-check.yml"
+    },
+    {
+      "path": ".github/workflows/python-chrome-automation-test.yml",
+      "git_blob_sha1": "ae068e772b1fd2034acfaecd3ac136dc873b8f66",
+      "events": [
+        "workflow_dispatch"
+      ],
+      "source_read": true,
+      "matches_report_only_changed_paths": false,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/.github/workflows/python-chrome-automation-test.yml"
+    },
+    {
+      "path": ".github/workflows/runner-smoke-test.yml",
+      "git_blob_sha1": "9802a41669e25f60c59368e17e662b037543d5ad",
+      "events": [
+        "workflow_dispatch"
+      ],
+      "source_read": true,
+      "matches_report_only_changed_paths": false,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/.github/workflows/runner-smoke-test.yml"
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-filesystem-matrix.yml",
+      "git_blob_sha1": "d786d66e69ca90fb93242ccdd1f4a71b20bd845d",
+      "events": [
+        "workflow_dispatch"
+      ],
+      "source_read": true,
+      "matches_report_only_changed_paths": false,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/.github/workflows/windows-appcontainer-filesystem-matrix.yml"
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-filesystem-test.yml",
+      "git_blob_sha1": "346766d3935d91b9eeb53ce425a6b30db59a7bbf",
+      "events": [
+        "workflow_dispatch"
+      ],
+      "source_read": true,
+      "matches_report_only_changed_paths": false,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/.github/workflows/windows-appcontainer-filesystem-test.yml"
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-isolation-test.yml",
+      "git_blob_sha1": "6732e9f07a56eef06c7d7838f40edeed2eef56db",
+      "events": [
+        "workflow_dispatch"
+      ],
+      "source_read": true,
+      "matches_report_only_changed_paths": false,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/.github/workflows/windows-appcontainer-isolation-test.yml"
+    },
+    {
+      "path": ".github/workflows/windows-job-object-isolation-test.yml",
+      "git_blob_sha1": "bf9a0aa50bee7a098243298519dc34b9bbf1b037",
+      "events": [
+        "workflow_dispatch"
+      ],
+      "source_read": true,
+      "matches_report_only_changed_paths": false,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/.github/workflows/windows-job-object-isolation-test.yml"
+    }
+  ],
+  "matching_push_workflows": [],
+  "workflow_run_triggers_found": false,
+  "schedule_triggers_found": false,
+  "other_nine_workflows_dispatch_only": true,
+  "conclusion": "At the pinned workflow revision, a main push changing only the stated report/journal paths matches no workflow trigger. Therefore none of these workflows starts a Timeweb-capable task from that report-only push.",
+  "assumptions": [
+    "No other paths change in the publication commit.",
+    "Workflow definitions remain identical to the pinned revision."
+  ],
+  "scope_limit": "Only these repository workflow definitions; external hooks/integrations are not inventoried.",
+  "workflow_dispatch_performed": false,
+  "application_or_queue_files_modified": false,
+  "timeweb_requests": 0
+}

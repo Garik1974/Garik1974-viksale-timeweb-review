@@ -1,0 +1,299 @@
+{
+  "schema": "viksale.qa74.mail.readonly-source-review/v1",
+  "status": "BLOCKED",
+  "scope": "AUTHORIZED_PINNED_SOURCES_AND_HISTORICAL_RECEIPTS_ONLY",
+  "review_date": "2026-12-05",
+  "target_origin": "https://viksale-review-cc131013.tw1.ru/",
+  "qa73_base_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+  "qa73_sandbox_pass_reused": true,
+  "native_runs": 0,
+  "live_timeweb_requests": 0,
+  "site_files_written": false,
+  "site_database_accessed": false,
+  "site_database_written": false,
+  "site_config_values_read": false,
+  "site_config_values_exported": false,
+  "recipient_aliases_or_private_addresses_exported": false,
+  "mail_sent": false,
+  "execute_php_used": false,
+  "browser_used_by_this_branch": false,
+  "source_results": {
+    "customer_chain": "ClientRuntime::vseMailSend -> vsFullBoardMail(customer_login) -> configured mail.send Closure",
+    "staff_chain": "bootstrap::vsMailSystem -> vsFullBoardMail(staff_login) -> configured mail.send Closure",
+    "native_readiness_predicate": "mail.enabled strictly true AND mail.send instanceof Closure",
+    "native_gateway_has_builtin_delivery_fallback": false,
+    "known_callback_purpose": "customer_login only",
+    "known_callback_rejects_staff_login": true,
+    "known_callback_uses_php_mail": true,
+    "known_callback_php_mail_argument_count": 4,
+    "known_callback_has_test_recipient_allowlist": false,
+    "known_callback_has_external_delivery_deny": false,
+    "effective_current_customer_binding": "UNKNOWN",
+    "effective_current_staff_binding": "UNKNOWN",
+    "current_mta_route": "UNKNOWN",
+    "current_closed_receiver": "UNKNOWN",
+    "current_downstream_forwarding_and_fallback": "UNKNOWN"
+  },
+  "existing_observer_inventory": {
+    "specialized_mail_metadata_operation_in_reviewed_handler": false,
+    "whole_host_inventory_performed": false,
+    "handler_capability_fields_prove_native_mail_route": false,
+    "handler_capabilities_loads_internal_db_config_conditionally": true,
+    "handler_respond_writes_handler_log": true,
+    "handler_bootstrap_can_migrate_private_artifacts": true,
+    "site_files_capabilities_runs_gc": true,
+    "site_files_capabilities_loads_internal_db_config_conditionally": true,
+    "site_files_operations": [
+      "ping",
+      "capabilities",
+      "list",
+      "walk",
+      "walk_close",
+      "read",
+      "hash",
+      "write",
+      "upload_begin",
+      "upload_chunk",
+      "upload_status",
+      "upload_commit",
+      "upload_abort",
+      "zip_create",
+      "zip_list",
+      "zip_test",
+      "zip_extract",
+      "db_initialize",
+      "db_ping",
+      "db_schema",
+      "db_query",
+      "db_execute",
+      "db_export_create",
+      "db_export_read",
+      "db_export_delete",
+      "db_backup_list",
+      "db_backup_restore",
+      "db_backup_restore_group",
+      "db_backup_delete",
+      "backup_list",
+      "backup_restore",
+      "delete",
+      "mkdir",
+      "rmdir",
+      "copy",
+      "move",
+      "stat"
+    ],
+    "strict_zero_site_file_mutation_observer_found": false,
+    "code_locations": {
+      "handler_capabilities": [
+        879,
+        928
+      ],
+      "handler_capabilities_pdo_probe": [
+        890,
+        891
+      ],
+      "handler_response_log_call": [
+        295,
+        295
+      ],
+      "handler_log_append_and_chmod": [
+        189,
+        201
+      ],
+      "handler_bootstrap_migration": [
+        131,
+        154
+      ],
+      "site_files_dispatch_gc": [
+        2843,
+        2843
+      ],
+      "site_files_capabilities": [
+        2889,
+        2917
+      ],
+      "private_gc_lock_and_marker": [
+        1503,
+        1525
+      ]
+    }
+  },
+  "historical_limits": {
+    "qa67_account_group_observation": "NO_DOCUMENTED_ACCOUNT_GROUP_BLOCK_OBSERVED; does not establish web PHP/MTA/closed sink",
+    "qa67_mail_path_stat": "Two legacy source paths absent at observation; not current transport evidence",
+    "qa71_effective_config": "BLOCKED at GUARDS before configuration load, CLI only",
+    "qa72_callback_source_readback": "Pinned bytes matched; effective_web_configuration_or_mail_transport_evaluated=false",
+    "qa73_handler_access": "API_KEY_MISSING_OR_EMPTY in that Actions task; request_count=0; does not establish global secret absence"
+  },
+  "native_source_archive": {
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/7d988dd1ee0fe626c6937d6f7c504486d5a09112/uploads/qa72-candidate-native-20261205-005/qa72-native-candidate-input.zip",
+    "sha256": "68f2c64ff6504631c62a8a4531081d6654a66fe1cbe7f12236be1a8fe6c4d39e",
+    "files": [
+      {
+        "member": "app/private/hosting/FullBoardEnvironment.php",
+        "bytes": 14761,
+        "sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+        "qa72_manifest_pin_matches": true
+      },
+      {
+        "member": "app/public_html/lib/ClientRuntime.php",
+        "bytes": 15067,
+        "sha256": "d90402f9d828540c67d12dc2fffc3f1c76a2d43230d1c0b040d917deba042706",
+        "qa72_manifest_pin_matches": true
+      },
+      {
+        "member": "app/public_html/bootstrap.php",
+        "bytes": 4983,
+        "sha256": "1527010ffbff84c211bdcd395ba862bcfbaa5d2771f8fc60737c47be3b840aa0",
+        "qa72_manifest_pin_matches": true
+      },
+      {
+        "member": "app/public_html/board-dispatch.php",
+        "bytes": 10992,
+        "sha256": "aa7c9d40850c91fe43c95f662da1aad56af4cc7d2be3f5d5e2ad1d3a9ce2fc3e",
+        "qa72_manifest_pin_matches": true
+      },
+      {
+        "member": "app/public_html/customer-dispatch.php",
+        "bytes": 14579,
+        "sha256": "f0e25d7ee51e7d5d5ed8c060b7a1aecbdb30904b9cc2c77d63a41266cc91a147",
+        "qa72_manifest_pin_matches": true
+      },
+      {
+        "member": "app/public_html/staff-dispatch.php",
+        "bytes": 6173,
+        "sha256": "97a3729dce76b39e260661c2d5e901d0e4a0702ed36d32bf35a9c85b92b1212d",
+        "qa72_manifest_pin_matches": true
+      },
+      {
+        "member": "app/private/hosting/BoardHostingRoutes.php",
+        "bytes": 21537,
+        "sha256": "775dff4c6103dc9c27a9db5b99714028161e0ee855046204ae997b3cab9b3232",
+        "qa72_manifest_pin_matches": true
+      }
+    ]
+  },
+  "sources": [
+    {
+      "path": "site-handler/handler/handler.php",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/site-handler/handler/handler.php",
+      "source_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+      "git_blob_sha1": "9419df7526c775a695f3bbf287edf5fe54fdce88",
+      "git_blob_verified": true,
+      "bytes": 73069,
+      "sha256": "190fe600160ea2897ea3222ba77c9da98718505cf6b6c953ba46deb2d469b3cb"
+    },
+    {
+      "path": "site-handler/handler/handler_security.php",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/site-handler/handler/handler_security.php",
+      "source_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+      "git_blob_sha1": "d524e52e163620501528c716c9bbeceb683cdeea",
+      "git_blob_verified": true,
+      "bytes": 237049,
+      "sha256": "04cc6eca7dc431981e84df02f0a4097666b650dd15cf9a148ab74436c933eaa2"
+    },
+    {
+      "path": "reviews/qa68-native-mail-20261205/candidate/private/customer-mail/CustomerLoginMail.php",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/reviews/qa68-native-mail-20261205/candidate/private/customer-mail/CustomerLoginMail.php",
+      "source_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+      "git_blob_sha1": "76ad40c78ec892eb5c2843c8a759a93e0ff315e4",
+      "git_blob_verified": true,
+      "bytes": 2247,
+      "sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe"
+    },
+    {
+      "path": "reviews/qa72-main32-20261205/follow-up/QA72-TIMEWEB-ROUTE-SOURCE-READBACK.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/reviews/qa72-main32-20261205/follow-up/QA72-TIMEWEB-ROUTE-SOURCE-READBACK.json",
+      "source_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+      "git_blob_sha1": "90f119499e14edfa3a3813dc747942b0d3d11048",
+      "git_blob_verified": true,
+      "bytes": 8248,
+      "sha256": "90a99415dc8b2c3e146f97f4a55e1ee7ceed37b43b8538a7fb292acb73907578"
+    },
+    {
+      "path": "reviews/qa71-hosting-20261205/evidence/QA71-TIMEWEB-EFFECTIVE-CONFIG.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/reviews/qa71-hosting-20261205/evidence/QA71-TIMEWEB-EFFECTIVE-CONFIG.json",
+      "source_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+      "git_blob_sha1": "445c3fcea533a90348bc644ba2a971ad1239be86",
+      "git_blob_verified": true,
+      "bytes": 902,
+      "sha256": "56b6293f88f95f1c449313555b98e090065b86d1917944130eae1ee4504fdb81"
+    },
+    {
+      "path": "reviews/qa67-native-config-20261205/host-readiness/TIMEWEB-MAIL-ACCOUNT-GROUPS.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/reviews/qa67-native-config-20261205/host-readiness/TIMEWEB-MAIL-ACCOUNT-GROUPS.json",
+      "source_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+      "git_blob_sha1": "c30b16eea2ff963298b75e132eb20c3bc0f69f80",
+      "git_blob_verified": true,
+      "bytes": 898,
+      "sha256": "7141c17ac771bed4beb0960fafe775ca84b18340ab8925dd5d3a720f616a0b00"
+    },
+    {
+      "path": "reviews/qa67-native-config-20261205/host-readiness/TIMEWEB-MAIL-PATH-METADATA.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/reviews/qa67-native-config-20261205/host-readiness/TIMEWEB-MAIL-PATH-METADATA.json",
+      "source_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+      "git_blob_sha1": "d45295f317560faf298d6ccb4dbf501a3b75521a",
+      "git_blob_verified": true,
+      "bytes": 709,
+      "sha256": "5e8f35c5b4c991134f136fe9c70c2b8c419b2d73aa5760dc9868586fb0fc35cf"
+    },
+    {
+      "path": "reviews/qa67-native-config-20261205/host-readiness/observe_mail_paths.py",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/reviews/qa67-native-config-20261205/host-readiness/observe_mail_paths.py",
+      "source_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+      "git_blob_sha1": "3ef4664864cb17d5dd201086cd594e01f0adab77",
+      "git_blob_verified": true,
+      "bytes": 3472,
+      "sha256": "c2447b7794bd4f9b710652e2fec28eafcd367d1a0da51182031d7dd7da988f25"
+    },
+    {
+      "path": "reviews/qa67-native-config-20261205/review/QA67-MAIL-SOURCE-LOCATOR.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/reviews/qa67-native-config-20261205/review/QA67-MAIL-SOURCE-LOCATOR.json",
+      "source_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+      "git_blob_sha1": "b52363f3599fe4beb7f1907ae96cbf9cab638db0",
+      "git_blob_verified": true,
+      "bytes": 8703,
+      "sha256": "044e49e0e6e8bf974a3ef416fc95608f83d068592c310dcac756b85dc61316a2"
+    },
+    {
+      "path": "reviews/qa67-native-config-20261205/review/QA67-MAIL-PATHS-SOURCE-REVIEW.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/reviews/qa67-native-config-20261205/review/QA67-MAIL-PATHS-SOURCE-REVIEW.json",
+      "source_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+      "git_blob_sha1": "fc6d3d9cfeac19c6245ae069401858985c28c5b4",
+      "git_blob_verified": true,
+      "bytes": 1654,
+      "sha256": "d31b47027c5bf7111f6c4401fea5d6c092fefca5db9103102d05614d4b0c214b"
+    }
+  ],
+  "official_documentation": [
+    {
+      "url": "https://timeweb.com/ru/docs/virtualnyj-hosting/drugie-voprosy-i-instrukcii/rabota-s-agentom-peresylki-soobshchenij-exim/",
+      "read_date": "2026-12-05",
+      "fact": "Provider describes local Exim for PHP mail and states that control panel does not manage it; general platform documentation, not target configuration."
+    },
+    {
+      "url": "https://www.php.net/manual/en/function.mail.php",
+      "read_date": "2026-12-05",
+      "fact": "mail true means accepted for delivery, not proof of receipt."
+    },
+    {
+      "url": "https://www.php.net/manual/en/mail.configuration.php",
+      "read_date": "2026-12-05",
+      "fact": "PHP mail behavior depends on effective backend and system extra parameters; only profile-match booleans are requested, no values."
+    }
+  ],
+  "nearest_next_step": "Obtain the exact locator of an already-existing zero-site-mutation authoritative observer or an operator-issued redacted receipt linking effective customer/staff web context to MTA and private receiver with complete recipient/forwarding/fallback policy coverage. No new script installation or mail send.",
+  "prepared_request_sent": false,
+  "prepared_fixed_source_observer": {
+    "path": "read_mail_source_metadata.py",
+    "sha256": "2eb290df33dc6c2aa27f7c6f6581bff99b1fe7882abed59676d77d153d326fd0",
+    "bytes": 10845,
+    "fixed_file_count": 5,
+    "prepared_after_root_confirmed_ssh_access": true,
+    "executed_by_this_branch_on_target": false,
+    "php_subprocess_network_calls": false,
+    "secret_runtime_configs_read": false,
+    "config_loader_hash_exported": false,
+    "successful_read_still_blocks_effective_mail_route": true
+  }
+}

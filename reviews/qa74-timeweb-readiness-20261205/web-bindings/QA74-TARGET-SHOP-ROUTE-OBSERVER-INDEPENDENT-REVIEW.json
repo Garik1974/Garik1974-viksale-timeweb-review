@@ -1,0 +1,27 @@
+{
+  "schema": "viksale.qa74.target-shop-route-source-independent-review/v1",
+  "status": "PASS_WITH_LIMITS",
+  "observer_file": "qa74/web-bindings/observe_target_shop_route_source.py",
+  "observer_bytes": 13527,
+  "observer_sha256": "83c1d78abe9890d951bd3f5b29c363d396a9f79b8a73dee0552a8980a991eddf",
+  "must_fix": [],
+  "review_scope": "Narrow diff against already reviewed fixed source/stat observer plus complete new manifest projection",
+  "verified": [
+    "Exact read allowlist: three known source pin files and config/exact-reference-files.json only",
+    "No env iteration or env content reads",
+    "Existing O_NOATIME/no-follow/owner/nlink/stability/system-Python guards unchanged",
+    "Manifest parsed as data; duplicate keys/nonfinite numbers rejected; selected output booleans only",
+    "No raw manifest path/value/hash or source body/unknown hash output",
+    "No PHP, application/config execution, subprocess, network/mail, DB or file writes"
+  ],
+  "limits": [
+    "Filesystem matches establish inspected source routing semantics only; Apache/vhost application and HTTP response are unobserved",
+    "Manifest referenced HTML bytes are not read or verified by this observer",
+    "Separate native Shop root is not read; QA72 separate-root entry must not be conflated with board-root missing path",
+    "Safe-relative-path flag is a syntactic projection; it must not be promoted to proof that the full runtime reader will accept/serve the resource"
+  ],
+  "python_ast_parse": "PASS",
+  "application_php_or_mysql_executed": false,
+  "target_contacted": false,
+  "host_executed": false
+}

@@ -1,0 +1,116 @@
+{
+  "schema": "viksale.qa74.shop-source-route-map/v1",
+  "source_only": true,
+  "remote_actions": false,
+  "php_or_application_executed": false,
+  "source_pins": [
+    {
+      "target_relative_path": "public_html/.htaccess",
+      "local_source": "qa74/restore/audit-work/candidate/before/public_html/.htaccess",
+      "pin_label": "QA72_CANDIDATE_MANIFEST_INSTALLATION_BEFORE",
+      "bytes": 5293,
+      "sha256": "7905f296dfb067b2444611ea02acf1836b83fd51dc3710ac58776ecd83181dab",
+      "manifest_provenance": "qa74/restore/audit-work/candidate/CANDIDATE-PINS.json: files[public_html/.htaccess].before",
+      "use_as_installation_before": true
+    },
+    {
+      "target_relative_path": "public_html/.htaccess",
+      "local_source": "branches/native-account/input/baseline.htaccess",
+      "pin_label": "QA72_INTERMEDIATE_SANDBOX_INPUT_NOT_INSTALLATION_BEFORE",
+      "bytes": 6512,
+      "sha256": "63ad57a557725b9190451c8fd4e98adb896fe172a83758ddbb8af6a5fc48968b",
+      "use_as_installation_before": false
+    },
+    {
+      "target_relative_path": "public_html/.htaccess",
+      "local_source": "branches/native-account/input/app/public_html/.htaccess",
+      "pin_label": "QA72_CANDIDATE",
+      "bytes": 6704,
+      "sha256": "8f4e3b5688abd8dfc1e8dfabbb952a5c489d36f4011b8cc2a26fd2bc14ad6547"
+    },
+    {
+      "target_relative_path": "public_html/__viksale_reference.php",
+      "local_source": "branches/native-account/input/app/public_html/__viksale_reference.php",
+      "pin_label": "QA72_NATIVE_INPUT",
+      "bytes": 103,
+      "sha256": "5463991aab70733fdf157c1a2b0fdd3be91c709aeee03a0d7f6a4167f81de1b2"
+    },
+    {
+      "target_relative_path": "private/hosting/ExactReferenceReader.php",
+      "local_source": "branches/native-account/input/app/private/hosting/ExactReferenceReader.php",
+      "pin_label": "QA72_NATIVE_INPUT",
+      "bytes": 9845,
+      "sha256": "1729014da675e9e023a4980f338a3501b2eb1cd2612307deba3672f65876ff91"
+    }
+  ],
+  "chain": [
+    {
+      "path": "public_html/.htaccess",
+      "condition": "GET or HEAD /shop or /shop/ is not matched by any earlier rule in the verified installation BEFORE, intermediate sandbox input, or QA72 candidate source",
+      "operation": "Final catch-all RewriteRule sends request to __viksale_reference.php with END,QSA"
+    },
+    {
+      "path": "public_html/__viksale_reference.php",
+      "operation": "Requires only private/hosting/ExactReferenceReader.php"
+    },
+    {
+      "path": "private/hosting/ExactReferenceReader.php",
+      "operation": "Checks fixed root/host/docroot/proxy headers; reads config/exact-reference-files.json as JSON; for /shop or /shop/ selects entrypoints.shop, then 303 to canonical static HTML prefix, or bounded error if no valid entry",
+      "database_factory_invoked_in_this_branch": false
+    }
+  ],
+  "important_root_correction": {
+    "qa72_shop_entry_receipt_root": "SEPARATE_TEST_SHOP_ROOT_AS_STATED_BY_QA72_TIMEWEB_METADATA_MD",
+    "qa74_shop_source_observer_root": "CONFIRMED_BOARD_TARGET_ROOT",
+    "missing_at_board_relative_path_does_not_prove_qa72_shop_file_disappeared": true,
+    "separate_shop_root_freshly_observed_by_this_branch": false
+  },
+  "manifest_projection_if_authorized": {
+    "exact_relative_path": "config/exact-reference-files.json",
+    "allow_output_only": [
+      "schema_equals_viksale_exact_reference_v1",
+      "entrypoints_is_object",
+      "shop_entry_is_string",
+      "shop_entry_in_files",
+      "shop_entry_extension_html_or_htm",
+      "shop_entry_pin_mime_is_html",
+      "shop_entry_pin_size_type_valid",
+      "shop_entry_pin_sha256_shape_valid"
+    ],
+    "raw_values_paths_hashes_or_other_entrypoints_exported": false,
+    "known_host_pin_available": false,
+    "local_fixture_is_pruned": true,
+    "local_fixture_count": 108,
+    "local_fixture_entrypoints": [
+      "board"
+    ],
+    "local_fixture_pin_must_not_be_used_as_expected_host_pin": true
+  },
+  "remaining_limits": [
+    "Matching filesystem pins establishes the configured source branch, not observed Apache/vhost execution of .htaccess",
+    "Does not establish a native Shop DB factory on the separately rooted test Shop",
+    "No need to execute reference reader or application; compare pins and optional narrow JSON shape only"
+  ],
+  "attempt_001_reference_correction": {
+    "primary": "QA74-LIVE-TARGET-SHOP-ROUTE.json",
+    "reference_entry_pin_matched": true,
+    "exact_reference_reader_pin_matched": true,
+    "shop_manifest_selected_shape_all_true": true,
+    "htaccess_intermediate_and_candidate_comparisons_false": true,
+    "incorrect_initial_comparison": "6512-byte sandbox baseline had been mislabeled QA72_BEFORE; installation BEFORE is 5293-byte CANDIDATE-PINS.json before",
+    "does_not_prove_host_drift": true,
+    "initial_primary_retained_unchanged": true
+  },
+  "fresh_root_observation_v2": {
+    "primary": "QA74-LIVE-TARGET-SHOP-ROUTE-V2.json",
+    "observed_utc": "2026-12-05T16:30:25.384927+00:00",
+    "installation_before_htaccess_matches": true,
+    "candidate_after_htaccess_matches": false,
+    "reference_entry_and_reader_pins_match": true,
+    "manifest_shop_shape_all_required_booleans_true": true,
+    "configured_source_branch_static_reference_without_db_factory": true,
+    "actual_http_or_vhost_execution_observed": false,
+    "referenced_html_bytes_read": false,
+    "separate_native_shop_root_observed": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "viksale.qa74.config-shapes-independent-review/v1",
+  "status": "PASS_WITH_LIMITS",
+  "reviewer": "board_schema",
+  "source_sha256": "62e14445aa7cba9b99b9bce86e4a782282de57d04548d6e7c483b8dee6dbe4ab",
+  "source_bytes": 16952,
+  "scope": "Static privacy/safety review only; fixed PHP tokenizer code reviewed, not executed.",
+  "must_fix": [],
+  "observations": [
+    "Only five fixed config members are read inside explicitly confirmed root; no config/db.php.",
+    "O_NOFOLLOW/O_NOATIME, regular owned single-link non-writable-to-group/other files, bounded reads and stable snapshots.",
+    "Only the known pinned loader shape is emitted; unknown loader is omitted.",
+    "PHP -n runs fixed token_get_all/carrier-decoder program, never evaluates app/config PHP; disabled mail/session/filesystem/network/process functions.",
+    "Unknown strings, identifiers, env names, variable names and numeric values are redacted; carrier outputs only fixed selector presence/type.",
+    "Subprocess stderr, failures and timeouts are reduced to static labels; input/base64/raw config and hashes are not printed.",
+    "Observed status remains static CLI shapes; web binding and database execution are explicitly unproven."
+  ],
+  "limitations": [
+    "Fresh domain/root binding remains a required external root-agent precondition.",
+    "No PHP execution or network call performed by reviewer; runtime behavior remains to be observed by root.",
+    "Output-size guard can deliberately BLOCK large redacted shapes; this does not authorize relaxing privacy controls."
+  ],
+  "target_requests": 0,
+  "php_executed_by_reviewer": false,
+  "files_changed_by_reviewer": [
+    "QA74-CONFIG-SHAPES-INDEPENDENT-REVIEW.json"
+  ]
+}

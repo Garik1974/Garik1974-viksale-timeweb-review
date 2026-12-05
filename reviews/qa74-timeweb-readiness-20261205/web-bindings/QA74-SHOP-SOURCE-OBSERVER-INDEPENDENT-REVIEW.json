@@ -1,0 +1,20 @@
+{
+  "schema": "viksale.qa74.shop-source-independent-review/v1",
+  "status": "PASS_WITH_LIMITS",
+  "observer_file": "branches/shop-concurrency/qa74-source-only/observe_shop_source_pins.py",
+  "observer_bytes": 11612,
+  "observer_sha256": "d64cee90c73de9717765e4666929cb85f0332effe0c608cc84b5d506e53272aa",
+  "must_fix": [],
+  "reviewed_boundaries": [
+    "Exactly two fixed PHP source reads, O_NOATIME/O_NOFOLLOW, owner/nlink/permissions/stability guards",
+    "Only two source-derived env candidate paths, O_PATH/stat-only, no file content read",
+    "Output has known source pin equality and fixed literal-presence booleans; unknown body/hash never exported",
+    "No PHP, application/config execution, subprocess, network/mail, DB or file writes",
+    "Missing path identity is rechecked; symlink env candidate is statted without following and reports guard=false",
+    "Fresh root/domain binding is external prerequisite; literal flags and candidate existence do not establish native web factory or selected env"
+  ],
+  "python_ast_parse": "PASS",
+  "application_php_or_mysql_executed": false,
+  "target_contacted": false,
+  "host_executed": false
+}

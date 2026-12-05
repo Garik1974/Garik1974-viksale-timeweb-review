@@ -1,0 +1,87 @@
+{
+  "schema": "viksale.qa74.board-db-observer-independent-source-review/v1",
+  "reviewer": "board_schema",
+  "observer": "read_board_db_metadata.py",
+  "observer_bytes": 45445,
+  "observer_sha256": "5e519755d9b35094c5856a7abad3320efdda211ae05bc44cbd057029e4970738",
+  "status": "PASS_WITH_LIMITS",
+  "must_fix": [],
+  "review_scope": "Complete static source review only; the fixed PHP collector and configuration were not executed by the reviewer.",
+  "checks": [
+    {
+      "id": "fixed_source_and_config_reads",
+      "status": "PASS",
+      "facts": "Three allowlisted files only. Exact length/SHA pins for loader and FullBoardEnvironment. Runtime accepted only as a pure base64 JSON return carrier parsed by Python; no PHP evaluation."
+    },
+    {
+      "id": "root_binding_precondition",
+      "status": "PASS",
+      "facts": "Explicit confirmed root argument, test-account ownership, pinned loader root literal equality and exact test board_origin. Fresh Timeweb panel binding remains an external prerequisite; the observer does not claim to observe it."
+    },
+    {
+      "id": "read_guard_and_stability",
+      "status": "PASS",
+      "facts": "O_PATH/O_NOFOLLOW directory traversal; O_RDONLY/O_NOFOLLOW/O_NOATIME/O_NONBLOCK regular owned single-link non-writable-by-group/other files; size bound and file/anchor stability before and after the PDO step. Missing guard support or changes stop the observation."
+    },
+    {
+      "id": "static_database_resolution",
+      "status": "PASS",
+      "facts": "Only pinned loader assignments and pure data expressions are resolved; database section reset and public/client/security_writer tuple equality are checked. No example/travel/application loader is executed. Staff/placement connections are not attempted."
+    },
+    {
+      "id": "php_process_boundary",
+      "status": "PASS",
+      "facts": "Fixed /usr/bin/php -n -r collector, explicit extensions, clean fixed environment, cwd /, no shell, nonpersistent PDO, exception mode, no emulated prepares, multi-statements/local-infile/buffered-query disabled when supported. No application require/include, bootstrap, factory, init command or explicit SET/SET SESSION SQL."
+    },
+    {
+      "id": "one_connection_and_identity",
+      "status": "PASS",
+      "facts": "One statically resolved client tuple only. Identity checks compare schema/current account/port/server version and require MySQL 8+ before further metadata collection. No probing alternate identities or schema names."
+    },
+    {
+      "id": "fixed_sql_scope",
+      "status": "PASS",
+      "facts": "Exactly nine fixed queries: one scalar identity SELECT; own SHOW GRANTS; scalar role settings; own applicable/enabled roles; selected-schema VIEWS/ROUTINES/TRIGGERS/EVENTS metadata. No application tables, business rows, definitions/bodies, DB exports or write statements."
+    },
+    {
+      "id": "role_expansion",
+      "status": "PASS",
+      "facts": "At most two additional SHOW GRANTS FOR CURRENT_USER() USING operations. Roles originate only from current-account applicable/enabled metadata, bounded to 64 and length/control-byte checked; each name/host is backtick-quoted with embedded backticks doubled. No SET ROLE or other principal connection."
+    },
+    {
+      "id": "ram_only_credentials",
+      "status": "PASS",
+      "facts": "Resolved credentials enter fixed PHP through stdin JSON. They are absent from argv/environment/output files. Raw SQL identity/grant/definer data returns only through a private local PIPE and is projected in Python before public output."
+    },
+    {
+      "id": "errors_and_projection",
+      "status": "PASS",
+      "facts": "No raw exception messages, stderr, raw grant strings, identifiers, config values or runtime hashes are exported. Public errors use fixed reasons, validated SQLSTATE and numeric driver code. Identifiers become ordinal labels, known scope labels and booleans. Unknown grant syntax is retained as uninterpreted and cannot count as complete coverage."
+    },
+    {
+      "id": "scope_and_privilege_limits",
+      "status": "PASS",
+      "facts": "Partial-revoke and schema-pattern mode are observed separately; role expansions and metadata visibility are explicit. CLI evidence is not promoted to effective native web identity or complete transitive privilege isolation. Other definer privileges, out-of-schema objects and staff/placement connections remain unresolved."
+    },
+    {
+      "id": "bounded_collection",
+      "status": "PASS",
+      "facts": "Per-row string, aggregate query bytes and row counts are bounded; truncation removes rows. PHP subprocess timeout is 45 seconds. Oversized/nonzero/private collector output stops without raw output."
+    }
+  ],
+  "authorized_action_characterization": "Read exact test source/config in RAM and make only direct PDO metadata queries. This review does not itself execute or authorize an unrelated live operation.",
+  "limitations": [
+    "No PHP, MySQL, application or remote host execution was performed by this reviewer.",
+    "Availability of PHP extensions, MySQL metadata tables/privileges and role-expansion behavior on the actual host remains a runtime question; unavailable/error/truncated results must remain incomplete.",
+    "The full pinned loader is host-private; a successful live pin and structural validation remains required. This review does not substitute a current live observation.",
+    "A successful result establishes static binding plus a separate CLI connection. It cannot alone establish effective web SAPI/connection identity, hidden object absence or full privilege isolation."
+  ],
+  "reviewer_actions": {
+    "observer_modified": false,
+    "php_executed": false,
+    "database_connected": false,
+    "remote_host_accessed": false,
+    "synthetic_behavioral_tests_repeated": false,
+    "code_published_or_dispatched": false
+  }
+}

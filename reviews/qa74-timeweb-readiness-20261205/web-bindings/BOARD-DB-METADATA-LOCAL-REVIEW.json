@@ -1,0 +1,31 @@
+{
+  "schema": "viksale.qa74.board-static-cli-local-review/v1",
+  "observer_bytes": 45445,
+  "observer_sha256": "5e519755d9b35094c5856a7abad3320efdda211ae05bc44cbd057029e4970738",
+  "status": "PASS",
+  "checks": {
+    "static_binding_extracts_expected_synthetic_tuple": true,
+    "staff_placement_missing_after_reset": true,
+    "synthetic_credentials_absent_from_static_projection": true,
+    "root_mismatch_blocks": true,
+    "strict_carrier_decodes": true,
+    "duplicate_json_rejected": true,
+    "dynamic_expression_rejected": true,
+    "wildcard_schema_not_called_isolated": true,
+    "partial_revokes_changes_wildcard_semantics": true,
+    "escaped_underscore_literal": true,
+    "partial_revoke_retained": true,
+    "role_grant_retained": true,
+    "column_scope_count_without_names": true,
+    "unparsed_proxy_cannot_be_complete": true,
+    "grant_projection_has_no_raw_identifiers": true,
+    "python_ast_parse": true
+  },
+  "php_executed": false,
+  "target_or_database_contacted": false,
+  "cases_use_synthetic_values_only": true,
+  "limitations": [
+    "PHP collector not runtime-tested locally; no local PHP installation",
+    "Actual pinned loader remains host-private; synthetic extraction checks do not replace live loader pin validation"
+  ]
+}

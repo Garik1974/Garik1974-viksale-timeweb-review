@@ -1,0 +1,1505 @@
+{
+  "schema": "viksale.qa72.native-template-visual-replay/v1",
+  "chrome": "131.0.6778.204",
+  "garik_source_commit": "eefdd2dc820ab5a09491d8e0326d07dabd1f482d",
+  "garik_login_sha256": "65a3a5135c8b919478bc3a9f3683c19b924a8f64045478554ebb4f0936a6fdbd",
+  "garik_overview_sha256": "44147cda9675209e87b3e90f00629fda27aa8939c19a496a2dd840a9628640a2",
+  "native_template_sources": {
+    "lib/ClientPage.php": "a77d580f4bedb69833446eca882cf4475825662960cac5f64c00234e63f021ab",
+    "templates/account-header.php": "3c6c51e960948b99e9af6af1a0b5c75e66a529d512093b53e07bcebfe73d9e7d",
+    "templates/account-navigation.php": "307292e84cebf27972f8e3c6403dfefc421d486f8b9a75d07936048147d94185",
+    "templates/account-overview.php": "626302e334b18e1abcbbaaeed2ddea3f639fe2efdc6e4c960bff864e2a706bf7",
+    "templates/login-page.php": "f5f84322e32de092515dd06c1f6f123d50316b93474eb32352f65efec650de58"
+  },
+  "fixture_document_sha256": {
+    "/account/login": "fa37b4ec714826f97ea282eb798abf5e1a02259b7d3d1c2a5cddd41f30ce4121",
+    "/account/": "3524b1cc48dc3e129ca0eafdca319d1fd8000f83ef5cd330f6646b51f2d3e714"
+  },
+  "observed_404_replayed_as_404": [
+    "/account/assets/submit/draft-v3-transport.classic.js",
+    "/account/assets/vs-lk-core.min.css",
+    "/account/assets/vs-lk-core.min.js",
+    "/account/assets/vs-lk-overview.min.css",
+    "/account/assets/vs-lk-overview.min.js",
+    "/assets/account-cabinet.css",
+    "/assets/account-cabinet.js",
+    "/assets/client-overview-theme.css",
+    "/assets/client-overview-theme.js"
+  ],
+  "scope": "Exact QA65-v2 PHP presentation templates and pinned known CSS/JS rendered in a local browser. Synthetic anonymous guest login template and minimal cabinet with stub JSON. No native session, app bootstrap, network to Timeweb, DB, mail, or form submission. GARIK original file demo with dark theme and default new profile; demo data and live account are different.",
+  "source_installations": {
+    "qa65_candidate_zip_sha256": "374bf5103b41130e71206d1f5bc4981266d75b03ebb43ab1973a87e971af0279"
+  },
+  "results": {
+    "desktop": {
+      "garik-login": {
+        "title": "Вход или регистрация — ВикСейл (демо)",
+        "viewport": [
+          1280,
+          900
+        ],
+        "page_width": 1280,
+        "body_background": "rgb(21, 21, 42)",
+        "theme": "dark",
+        "overview_theme": null,
+        "css_sheets": 10,
+        "heading": {
+          "text": "Вход или регистрация",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            443,
+            112,
+            394,
+            25
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "header": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            0,
+            0,
+            1280,
+            61
+          ],
+          "background": "rgb(34, 34, 61)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "form": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            420,
+            89,
+            440,
+            433
+          ],
+          "background": "rgb(34, 34, 61)",
+          "radius": "20px",
+          "display": "block"
+        },
+        "input": {
+          "text": "",
+          "placeholder": "+7 900 000-00-00 или почта",
+          "type": "text",
+          "box": [
+            490,
+            227.75,
+            340,
+            52
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "next": {
+          "text": "Получить код",
+          "placeholder": null,
+          "type": "submit",
+          "box": [
+            443,
+            418.25,
+            394,
+            50
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "14px",
+          "display": "flex"
+        },
+        "native_overview_rendered": false,
+        "overview_heading": null,
+        "skeletons": 0,
+        "tiles": [],
+        "panels": [],
+        "aside": null,
+        "menu_button": null,
+        "menu_links": 0,
+        "menu_unavailable": 0,
+        "menu_groups": [],
+        "visible_theme_controls": [
+          "Тема"
+        ],
+        "external_sheets": [
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-suggest.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-avatar.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-city.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-pick.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-spell.min.css"
+        ],
+        "external_scripts": [
+          "demo-router.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20%28%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%29/demo-shell.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20%28%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%29/coinbar-demo.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/71_%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B8%20%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-avatar-demo-boot.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/71_%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B8%20%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-avatar-ctree.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/71_%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B8%20%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-avatar-demo.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-avatar.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20%28%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%29/demo-msgdock.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-pid.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-suggest.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-suggest-demo-fields.js"
+        ],
+        "replayed_responses": [],
+        "denied_browser_requests": [],
+        "script_errors": [],
+        "failed_requests": [],
+        "screenshot_sha256": "8ee049199248f1707da4dc47047a23f978ea324d573693fa6ec4ff80ce270ae5"
+      },
+      "native-login": {
+        "title": "Вход — ВикСейл",
+        "viewport": [
+          1280,
+          900
+        ],
+        "page_width": 1280,
+        "body_background": "rgb(245, 247, 245)",
+        "theme": null,
+        "overview_theme": null,
+        "css_sheets": 3,
+        "heading": {
+          "text": "Вход",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            443,
+            118.5,
+            394,
+            25
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "header": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            0,
+            0,
+            1280,
+            67.5
+          ],
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "display": "flex"
+        },
+        "form": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            420,
+            95.5,
+            440,
+            433
+          ],
+          "background": "rgb(34, 34, 61)",
+          "radius": "20px",
+          "display": "block"
+        },
+        "input": {
+          "text": "",
+          "placeholder": "name@example.invalid",
+          "type": "text",
+          "box": [
+            490,
+            234.25,
+            340,
+            52
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "next": {
+          "text": "Получить код",
+          "placeholder": null,
+          "type": "submit",
+          "box": [
+            443,
+            424.75,
+            394,
+            50
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "14px",
+          "display": "flex"
+        },
+        "native_overview_rendered": false,
+        "overview_heading": null,
+        "skeletons": 0,
+        "tiles": [],
+        "panels": [],
+        "aside": null,
+        "menu_button": null,
+        "menu_links": 0,
+        "menu_unavailable": 0,
+        "menu_groups": [],
+        "visible_theme_controls": [],
+        "external_sheets": [
+          "/account/assets/client-shell.css",
+          "/account/assets/vs-enter.min.css?v=1.0",
+          "/assets/password-visibility.css?v=6bfa4988d9bd"
+        ],
+        "external_scripts": [
+          "/account/assets/vs-enter.min.js?v=local-code-r4",
+          "/assets/password-visibility.js?v=d5d61cccb271"
+        ],
+        "replayed_responses": [
+          [
+            200,
+            "/account/login"
+          ],
+          [
+            200,
+            "/account/assets/client-shell.css"
+          ],
+          [
+            200,
+            "/account/assets/vs-enter.min.css"
+          ],
+          [
+            200,
+            "/assets/password-visibility.css"
+          ],
+          [
+            200,
+            "/account/assets/vs-enter.min.js"
+          ],
+          [
+            200,
+            "/assets/password-visibility.js"
+          ]
+        ],
+        "denied_browser_requests": [],
+        "script_errors": [],
+        "failed_requests": [],
+        "screenshot_sha256": "f977068293fa9f89bd89191eae13b024d26bc129275468bfbd3922bdbf225af9"
+      },
+      "garik-overview": {
+        "title": "Обзор — демо ЛК ВикСейл",
+        "viewport": [
+          1280,
+          900
+        ],
+        "page_width": 1280,
+        "body_background": "rgb(28, 28, 51)",
+        "theme": "dark",
+        "overview_theme": null,
+        "css_sheets": 19,
+        "heading": {
+          "text": "Добрый день, Ирина",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            290,
+            81,
+            395.0625,
+            25.1875
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "flex"
+        },
+        "header": null,
+        "form": null,
+        "input": null,
+        "next": null,
+        "native_overview_rendered": true,
+        "overview_heading": {
+          "text": "Добрый день, Ирина",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            290,
+            81,
+            395.0625,
+            25.1875
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "flex"
+        },
+        "skeletons": 0,
+        "tiles": [
+          "37\nпросмотров сегодня",
+          "2\nновых чата",
+          "0\nистекают за 3 дня",
+          "0 ₽\nв Кошельке",
+          "150\nВикКойнов"
+        ],
+        "panels": [
+          "Первые шаги ?",
+          "Быстрые действия",
+          "Последние уведомления"
+        ],
+        "aside": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            16,
+            81,
+            250,
+            876
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "menu_button": null,
+        "menu_links": 26,
+        "menu_unavailable": 0,
+        "menu_groups": [
+          "ОБЪЯВЛЕНИЯ",
+          "ПРОДАЖИ",
+          "ОБЩЕНИЕ",
+          "ФИНАНСЫ",
+          "ПРОФИЛЬ",
+          "ДЛЯ БИЗНЕСА",
+          "ВИКДРУГ"
+        ],
+        "visible_theme_controls": [],
+        "external_sheets": [
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-suggest.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-coinbar.min.css?v=20261018-50",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-lk-cls.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-avatar.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-city.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-pick.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-spell.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%92%D0%B8%D0%BA%D0%94%D1%80%D1%83%D0%B3%20%E2%80%94%20%D0%BF%D0%BB%D0%B0%D1%88%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8%20(%D0%BE%D0%B1%D1%89%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_Файлы_для_сайта/css/vs-support.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%92%D0%B8%D0%BA%D0%94%D1%80%D1%83%D0%B3%20%E2%80%94%20%D0%BF%D0%BB%D0%B0%D1%88%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8%20(%D0%BE%D0%B1%D1%89%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_Файлы_для_сайта/css/vs-support-toast.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/08_%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-lk-msgdock.min.css"
+        ],
+        "external_scripts": [
+          "../../00_Демо-маршрутизатор (НЕ ставить на сайт)/demo-router.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20(%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82)/demo-shell.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20(%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82)/coinbar-demo.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-coinbar.min.js?v=20261018-50",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/71_%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B8%20%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-avatar-demo-boot.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/71_%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B8%20%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-avatar-ctree.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/71_%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B8%20%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-avatar-demo.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-avatar.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20(%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82)/demo-msgdock.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20(%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82)/demo-emoji-sprite.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20(%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82)/demo-chat-mock.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-pid.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-suggest.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-suggest-demo-fields.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/08_%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-lk-msgdock.min.js",
+          "../../00_ВикДруг — плашка поддержки (общий компонент)/2_Демо/vikdrug-demo.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%92%D0%B8%D0%BA%D0%94%D1%80%D1%83%D0%B3%20%E2%80%94%20%D0%BF%D0%BB%D0%B0%D1%88%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8%20(%D0%BE%D0%B1%D1%89%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_Файлы_для_сайта/js/vs-support-toast.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%92%D0%B8%D0%BA%D0%94%D1%80%D1%83%D0%B3%20%E2%80%94%20%D0%BF%D0%BB%D0%B0%D1%88%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8%20(%D0%BE%D0%B1%D1%89%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_Файлы_для_сайта/js/vs-support.min.js"
+        ],
+        "replayed_responses": [],
+        "denied_browser_requests": [],
+        "script_errors": [],
+        "failed_requests": [],
+        "screenshot_sha256": "b13a93e84e6f2ad58d641f97d7156d9f99ab4936febca1d0cf467dd6c48ba5b2"
+      },
+      "native-account-full-assets": {
+        "title": "Обзор — ВикСейл",
+        "viewport": [
+          1280,
+          900
+        ],
+        "page_width": 1280,
+        "body_background": "rgb(28, 28, 51)",
+        "theme": "dark",
+        "overview_theme": null,
+        "css_sheets": 5,
+        "heading": {
+          "text": "Добрый день, Профиль QA",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            290,
+            85,
+            395.0625,
+            25.1875
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "flex"
+        },
+        "header": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            0,
+            0,
+            1280,
+            65
+          ],
+          "background": "rgb(37, 37, 63)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "form": null,
+        "input": null,
+        "next": null,
+        "native_overview_rendered": true,
+        "overview_heading": {
+          "text": "Добрый день, Профиль QA",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            290,
+            85,
+            395.0625,
+            25.1875
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "flex"
+        },
+        "skeletons": 0,
+        "tiles": [
+          "0\nмоих объявлений"
+        ],
+        "panels": [
+          "Требует внимания",
+          "Быстрые действия"
+        ],
+        "aside": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            16,
+            85,
+            250,
+            876
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "menu_button": null,
+        "menu_links": 7,
+        "menu_unavailable": 17,
+        "menu_groups": [
+          "ОБЪЯВЛЕНИЯ",
+          "ПРОДАЖИ",
+          "ОБЩЕНИЕ",
+          "ФИНАНСЫ",
+          "ПРОФИЛЬ",
+          "ДЛЯ БИЗНЕСА"
+        ],
+        "visible_theme_controls": [
+          "Светлая тема",
+          "Выйти"
+        ],
+        "external_sheets": [
+          "/account/assets/client-shell.css",
+          "/account/assets/vs-lk-core.min.css",
+          "/assets/client-overview-theme.css?v=ed226c00fe67",
+          "/assets/account-cabinet.css",
+          "/account/assets/vs-lk-overview.min.css?v=1.0"
+        ],
+        "external_scripts": [
+          "/assets/account-cabinet.js",
+          "/assets/client-overview-theme.js?v=812c2eb2193c",
+          "/account/assets/vs-lk-core.min.js?v=1.0",
+          "/account/assets/submit/draft-v3-transport.classic.js?v=eacc9a746b6f",
+          "/account/assets/vs-lk-overview.min.js?v=ea28c718de90"
+        ],
+        "replayed_responses": [
+          [
+            200,
+            "/account/"
+          ],
+          [
+            200,
+            "/account/assets/client-shell.css"
+          ],
+          [
+            200,
+            "/account/assets/vs-lk-core.min.css"
+          ],
+          [
+            200,
+            "/assets/client-overview-theme.css"
+          ],
+          [
+            200,
+            "/assets/account-cabinet.css"
+          ],
+          [
+            200,
+            "/assets/client-overview-theme.js"
+          ],
+          [
+            200,
+            "/account/assets/vs-lk-overview.min.css"
+          ],
+          [
+            200,
+            "/assets/account-cabinet.js"
+          ],
+          [
+            200,
+            "/assets/home/img/logo-text.webp"
+          ],
+          [
+            200,
+            "/assets/home/img/logo-text-light.webp"
+          ],
+          [
+            200,
+            "/account/assets/vs-lk-core.min.js"
+          ],
+          [
+            200,
+            "/account/assets/submit/draft-v3-transport.classic.js"
+          ],
+          [
+            200,
+            "/account/assets/vs-lk-overview.min.js"
+          ],
+          [
+            200,
+            "/account/api/overview"
+          ]
+        ],
+        "denied_browser_requests": [],
+        "script_errors": [],
+        "failed_requests": [],
+        "screenshot_sha256": "2dd9e359470fcc35d3f13e58b5182288d36c9c9fd4dd740e9d0cea32b9e81d79"
+      },
+      "native-account-current-assets": {
+        "title": "Обзор — ВикСейл",
+        "viewport": [
+          1280,
+          900
+        ],
+        "page_width": 1280,
+        "body_background": "rgb(245, 247, 245)",
+        "theme": null,
+        "overview_theme": null,
+        "css_sheets": 5,
+        "heading": null,
+        "header": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            0,
+            0,
+            1280,
+            140
+          ],
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "display": "flex"
+        },
+        "form": null,
+        "input": null,
+        "next": null,
+        "native_overview_rendered": false,
+        "overview_heading": null,
+        "skeletons": 2,
+        "tiles": [],
+        "panels": [],
+        "aside": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            0,
+            140,
+            1280,
+            312
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "menu_button": null,
+        "menu_links": 7,
+        "menu_unavailable": 17,
+        "menu_groups": [
+          "Объявления",
+          "Продажи",
+          "Общение",
+          "Финансы",
+          "Профиль",
+          "Для бизнеса"
+        ],
+        "visible_theme_controls": [
+          "Выйти"
+        ],
+        "external_sheets": [
+          "/account/assets/client-shell.css",
+          "/account/assets/vs-lk-core.min.css",
+          "/assets/client-overview-theme.css?v=ed226c00fe67",
+          "/assets/account-cabinet.css",
+          "/account/assets/vs-lk-overview.min.css?v=1.0"
+        ],
+        "external_scripts": [
+          "/assets/account-cabinet.js",
+          "/assets/client-overview-theme.js?v=812c2eb2193c",
+          "/account/assets/vs-lk-core.min.js?v=1.0",
+          "/account/assets/submit/draft-v3-transport.classic.js?v=eacc9a746b6f",
+          "/account/assets/vs-lk-overview.min.js?v=ea28c718de90"
+        ],
+        "replayed_responses": [
+          [
+            200,
+            "/account/"
+          ],
+          [
+            200,
+            "/account/assets/client-shell.css"
+          ],
+          [
+            404,
+            "/account/assets/vs-lk-core.min.css"
+          ],
+          [
+            404,
+            "/assets/client-overview-theme.css"
+          ],
+          [
+            404,
+            "/assets/account-cabinet.css"
+          ],
+          [
+            404,
+            "/assets/client-overview-theme.js"
+          ],
+          [
+            404,
+            "/account/assets/vs-lk-overview.min.css"
+          ],
+          [
+            404,
+            "/assets/account-cabinet.js"
+          ],
+          [
+            200,
+            "/assets/home/img/logo-text.webp"
+          ],
+          [
+            200,
+            "/assets/home/img/logo-text-light.webp"
+          ],
+          [
+            404,
+            "/account/assets/vs-lk-core.min.js"
+          ],
+          [
+            404,
+            "/account/assets/submit/draft-v3-transport.classic.js"
+          ],
+          [
+            404,
+            "/account/assets/vs-lk-overview.min.js"
+          ]
+        ],
+        "denied_browser_requests": [],
+        "script_errors": [],
+        "failed_requests": [
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/account/assets/vs-lk-core.min.css"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/assets/client-overview-theme.css?v=ed226c00fe67"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/assets/account-cabinet.css"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/account/assets/vs-lk-overview.min.css?v=1.0"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/assets/client-overview-theme.js?v=812c2eb2193c"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/assets/account-cabinet.js"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/account/assets/vs-lk-core.min.js?v=1.0"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/account/assets/submit/draft-v3-transport.classic.js?v=eacc9a746b6f"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/account/assets/vs-lk-overview.min.js?v=ea28c718de90"
+          ]
+        ],
+        "screenshot_sha256": "d6884c5891002f29d1fef6e2db7ac6d47c244a840840db2edee951e724664dda"
+      },
+      "garik-login_vs_native-login": {
+        "pixels_different": 1013647,
+        "total_pixels": 1152000,
+        "percent": 87.99
+      },
+      "garik-overview_vs_native-account-full-assets": {
+        "pixels_different": 770882,
+        "total_pixels": 1152000,
+        "percent": 66.92
+      },
+      "native-account-full-assets_vs_native-account-current-assets": {
+        "pixels_different": 1151919,
+        "total_pixels": 1152000,
+        "percent": 99.99
+      }
+    },
+    "mobile": {
+      "garik-login": {
+        "title": "Вход или регистрация — ВикСейл (демо)",
+        "viewport": [
+          390,
+          844
+        ],
+        "page_width": 390,
+        "body_background": "rgb(21, 21, 42)",
+        "theme": "dark",
+        "overview_theme": null,
+        "css_sheets": 10,
+        "heading": {
+          "text": "Вход или регистрация",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            33,
+            108,
+            324,
+            25
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "header": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            0,
+            0,
+            390,
+            61
+          ],
+          "background": "rgb(34, 34, 61)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "form": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            16,
+            89,
+            358,
+            458.25
+          ],
+          "background": "rgb(34, 34, 61)",
+          "radius": "18px",
+          "display": "block"
+        },
+        "input": {
+          "text": "",
+          "placeholder": "+7 900 000-00-00 или почта",
+          "type": "text",
+          "box": [
+            80,
+            223.75,
+            270,
+            52
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "next": {
+          "text": "Получить код",
+          "placeholder": null,
+          "type": "submit",
+          "box": [
+            33,
+            447.5,
+            324,
+            50
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "14px",
+          "display": "flex"
+        },
+        "native_overview_rendered": false,
+        "overview_heading": null,
+        "skeletons": 0,
+        "tiles": [],
+        "panels": [],
+        "aside": null,
+        "menu_button": null,
+        "menu_links": 0,
+        "menu_unavailable": 0,
+        "menu_groups": [],
+        "visible_theme_controls": [
+          "Тема"
+        ],
+        "external_sheets": [
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-suggest.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-avatar.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-city.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-pick.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-spell.min.css"
+        ],
+        "external_scripts": [
+          "demo-router.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20%28%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%29/demo-shell.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20%28%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%29/coinbar-demo.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/71_%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B8%20%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-avatar-demo-boot.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/71_%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B8%20%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-avatar-ctree.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/71_%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B8%20%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-avatar-demo.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-avatar.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20%28%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%29/demo-msgdock.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-pid.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-suggest.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-suggest-demo-fields.js"
+        ],
+        "replayed_responses": [],
+        "denied_browser_requests": [],
+        "script_errors": [],
+        "failed_requests": [],
+        "screenshot_sha256": "a6af52d45251b8027414588877f432666b1660c5ef5d94ef7ae8261ce9c395d8"
+      },
+      "native-login": {
+        "title": "Вход — ВикСейл",
+        "viewport": [
+          390,
+          844
+        ],
+        "page_width": 390,
+        "body_background": "rgb(245, 247, 245)",
+        "theme": null,
+        "overview_theme": null,
+        "css_sheets": 3,
+        "heading": {
+          "text": "Вход",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            33,
+            106.5,
+            324,
+            25
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "header": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            0,
+            0,
+            390,
+            59.5
+          ],
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "display": "flex"
+        },
+        "form": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            16,
+            87.5,
+            358,
+            480
+          ],
+          "background": "rgb(34, 34, 61)",
+          "radius": "18px",
+          "display": "block"
+        },
+        "input": {
+          "text": "",
+          "placeholder": "name@example.invalid",
+          "type": "text",
+          "box": [
+            80,
+            244,
+            270,
+            52
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "next": {
+          "text": "Получить код",
+          "placeholder": null,
+          "type": "submit",
+          "box": [
+            33,
+            467.75,
+            324,
+            50
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "14px",
+          "display": "flex"
+        },
+        "native_overview_rendered": false,
+        "overview_heading": null,
+        "skeletons": 0,
+        "tiles": [],
+        "panels": [],
+        "aside": null,
+        "menu_button": null,
+        "menu_links": 0,
+        "menu_unavailable": 0,
+        "menu_groups": [],
+        "visible_theme_controls": [],
+        "external_sheets": [
+          "/account/assets/client-shell.css",
+          "/account/assets/vs-enter.min.css?v=1.0",
+          "/assets/password-visibility.css?v=6bfa4988d9bd"
+        ],
+        "external_scripts": [
+          "/account/assets/vs-enter.min.js?v=local-code-r4",
+          "/assets/password-visibility.js?v=d5d61cccb271"
+        ],
+        "replayed_responses": [
+          [
+            200,
+            "/account/login"
+          ],
+          [
+            200,
+            "/account/assets/client-shell.css"
+          ],
+          [
+            200,
+            "/account/assets/vs-enter.min.css"
+          ],
+          [
+            200,
+            "/assets/password-visibility.css"
+          ],
+          [
+            200,
+            "/account/assets/vs-enter.min.js"
+          ],
+          [
+            200,
+            "/assets/password-visibility.js"
+          ]
+        ],
+        "denied_browser_requests": [],
+        "script_errors": [],
+        "failed_requests": [],
+        "screenshot_sha256": "73ac8ab21d77f24aada9e5f96e3ebf8ca784b1a643db3590ac80fd0375d61a18"
+      },
+      "garik-overview": {
+        "title": "Обзор — демо ЛК ВикСейл",
+        "viewport": [
+          390,
+          844
+        ],
+        "page_width": 390,
+        "body_background": "rgb(28, 28, 51)",
+        "theme": "dark",
+        "overview_theme": null,
+        "css_sheets": 19,
+        "heading": {
+          "text": "Добрый день, Ирина",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            16,
+            77,
+            358,
+            21.59375
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "flex"
+        },
+        "header": null,
+        "form": null,
+        "input": null,
+        "next": null,
+        "native_overview_rendered": true,
+        "overview_heading": {
+          "text": "Добрый день, Ирина",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            16,
+            77,
+            358,
+            21.59375
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "flex"
+        },
+        "skeletons": 0,
+        "tiles": [
+          "37\nпросмотров сегодня",
+          "2\nновых чата",
+          "0\nистекают за 3 дня",
+          "0 ₽\nв Кошельке",
+          "150\nВикКойнов"
+        ],
+        "panels": [
+          "Первые шаги ?",
+          "Быстрые действия",
+          "Последние уведомления"
+        ],
+        "aside": null,
+        "menu_button": null,
+        "menu_links": 26,
+        "menu_unavailable": 0,
+        "menu_groups": [
+          "Объявления",
+          "Продажи",
+          "Общение",
+          "Финансы",
+          "Профиль",
+          "Для бизнеса",
+          "ВикДруг"
+        ],
+        "visible_theme_controls": [],
+        "external_sheets": [
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-suggest.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-coinbar.min.css?v=20261018-50",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-lk-cls.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-avatar.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-city.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-pick.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-spell.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%92%D0%B8%D0%BA%D0%94%D1%80%D1%83%D0%B3%20%E2%80%94%20%D0%BF%D0%BB%D0%B0%D1%88%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8%20(%D0%BE%D0%B1%D1%89%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_Файлы_для_сайта/css/vs-support.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%92%D0%B8%D0%BA%D0%94%D1%80%D1%83%D0%B3%20%E2%80%94%20%D0%BF%D0%BB%D0%B0%D1%88%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8%20(%D0%BE%D0%B1%D1%89%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_Файлы_для_сайта/css/vs-support-toast.min.css",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/08_%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/css/vs-lk-msgdock.min.css"
+        ],
+        "external_scripts": [
+          "../../00_Демо-маршрутизатор (НЕ ставить на сайт)/demo-router.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20(%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82)/demo-shell.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20(%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82)/coinbar-demo.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-coinbar.min.js?v=20261018-50",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/71_%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B8%20%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-avatar-demo-boot.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/71_%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B8%20%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-avatar-ctree.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/71_%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B8%20%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%B2%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-avatar-demo.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-avatar.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20(%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82)/demo-msgdock.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20(%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82)/demo-emoji-sprite.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20(%D0%9D%D0%95%20%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82)/demo-chat-mock.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-pid.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-suggest.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/2_%D0%94%D0%B5%D0%BC%D0%BE/vs-suggest-demo-fields.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/08_%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/js/vs-lk-msgdock.min.js",
+          "../../00_ВикДруг — плашка поддержки (общий компонент)/2_Демо/vikdrug-demo.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%92%D0%B8%D0%BA%D0%94%D1%80%D1%83%D0%B3%20%E2%80%94%20%D0%BF%D0%BB%D0%B0%D1%88%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8%20(%D0%BE%D0%B1%D1%89%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_Файлы_для_сайта/js/vs-support-toast.min.js",
+          "file:///workspace/scratch/008da5edd249/qa72-next/native-visual-input/garik/%D0%9B%D0%9A%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20%E2%80%94%20%D0%B4%D0%BB%D1%8F%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%28GPT%29/00_%D0%92%D0%B8%D0%BA%D0%94%D1%80%D1%83%D0%B3%20%E2%80%94%20%D0%BF%D0%BB%D0%B0%D1%88%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8%20(%D0%BE%D0%B1%D1%89%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82)/2_%D0%94%D0%B5%D0%BC%D0%BE/../1_Файлы_для_сайта/js/vs-support.min.js"
+        ],
+        "replayed_responses": [],
+        "denied_browser_requests": [],
+        "script_errors": [],
+        "failed_requests": [],
+        "screenshot_sha256": "96e01d2868b10d875aedb5996706ddf143ce797921b051055154ddd4e8081e84"
+      },
+      "native-account-full-assets": {
+        "title": "Обзор — ВикСейл",
+        "viewport": [
+          390,
+          844
+        ],
+        "page_width": 390,
+        "body_background": "rgb(28, 28, 51)",
+        "theme": "dark",
+        "overview_theme": null,
+        "css_sheets": 5,
+        "heading": {
+          "text": "Добрый день, Профиль QA",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            16,
+            226,
+            358,
+            21.59375
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "flex"
+        },
+        "header": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            0,
+            0,
+            390,
+            169
+          ],
+          "background": "rgb(37, 37, 63)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "form": null,
+        "input": null,
+        "next": null,
+        "native_overview_rendered": true,
+        "overview_heading": {
+          "text": "Добрый день, Профиль QA",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            16,
+            226,
+            358,
+            21.59375
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "flex"
+        },
+        "skeletons": 0,
+        "tiles": [
+          "0\nмоих объявлений"
+        ],
+        "panels": [
+          "Требует внимания",
+          "Быстрые действия"
+        ],
+        "aside": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            16,
+            189,
+            358,
+            25
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "menu_button": {
+          "text": "Меню кабинета",
+          "placeholder": null,
+          "type": "button",
+          "box": [
+            16,
+            190,
+            119.625,
+            24
+          ],
+          "background": "rgb(107, 107, 107)",
+          "radius": "0px",
+          "display": "inline-flex"
+        },
+        "menu_links": 7,
+        "menu_unavailable": 17,
+        "menu_groups": [
+          "Объявления",
+          "Продажи",
+          "Общение",
+          "Финансы",
+          "Профиль",
+          "Для бизнеса"
+        ],
+        "visible_theme_controls": [
+          "Светлая тема",
+          "Выйти"
+        ],
+        "external_sheets": [
+          "/account/assets/client-shell.css",
+          "/account/assets/vs-lk-core.min.css",
+          "/assets/client-overview-theme.css?v=ed226c00fe67",
+          "/assets/account-cabinet.css",
+          "/account/assets/vs-lk-overview.min.css?v=1.0"
+        ],
+        "external_scripts": [
+          "/assets/account-cabinet.js",
+          "/assets/client-overview-theme.js?v=812c2eb2193c",
+          "/account/assets/vs-lk-core.min.js?v=1.0",
+          "/account/assets/submit/draft-v3-transport.classic.js?v=eacc9a746b6f",
+          "/account/assets/vs-lk-overview.min.js?v=ea28c718de90"
+        ],
+        "mobile_menu_expanded": "true",
+        "mobile_menu_navigation_visible": true,
+        "replayed_responses": [
+          [
+            200,
+            "/account/"
+          ],
+          [
+            200,
+            "/account/assets/client-shell.css"
+          ],
+          [
+            200,
+            "/account/assets/vs-lk-core.min.css"
+          ],
+          [
+            200,
+            "/assets/client-overview-theme.css"
+          ],
+          [
+            200,
+            "/assets/account-cabinet.css"
+          ],
+          [
+            200,
+            "/assets/client-overview-theme.js"
+          ],
+          [
+            200,
+            "/account/assets/vs-lk-overview.min.css"
+          ],
+          [
+            200,
+            "/assets/account-cabinet.js"
+          ],
+          [
+            200,
+            "/assets/home/img/logo-text.webp"
+          ],
+          [
+            200,
+            "/assets/home/img/logo-text-light.webp"
+          ],
+          [
+            200,
+            "/account/assets/vs-lk-core.min.js"
+          ],
+          [
+            200,
+            "/account/assets/submit/draft-v3-transport.classic.js"
+          ],
+          [
+            200,
+            "/account/assets/vs-lk-overview.min.js"
+          ],
+          [
+            200,
+            "/account/api/overview"
+          ]
+        ],
+        "denied_browser_requests": [],
+        "script_errors": [],
+        "failed_requests": [],
+        "screenshot_sha256": "ef81f4fba0d5856ea8c2fe077cacb4be439884516d803eccefd24b0b39f48ce4"
+      },
+      "native-account-current-assets": {
+        "title": "Обзор — ВикСейл",
+        "viewport": [
+          390,
+          844
+        ],
+        "page_width": 390,
+        "body_background": "rgb(245, 247, 245)",
+        "theme": null,
+        "overview_theme": null,
+        "css_sheets": 5,
+        "heading": null,
+        "header": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            0,
+            0,
+            390,
+            132
+          ],
+          "background": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "display": "flex"
+        },
+        "form": null,
+        "input": null,
+        "next": null,
+        "native_overview_rendered": false,
+        "overview_heading": null,
+        "skeletons": 2,
+        "tiles": [],
+        "panels": [],
+        "aside": {
+          "text": "",
+          "placeholder": null,
+          "type": null,
+          "box": [
+            0,
+            132,
+            390,
+            384
+          ],
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "display": "block"
+        },
+        "menu_button": null,
+        "menu_links": 7,
+        "menu_unavailable": 17,
+        "menu_groups": [
+          "Объявления",
+          "Продажи",
+          "Общение",
+          "Финансы",
+          "Профиль",
+          "Для бизнеса"
+        ],
+        "visible_theme_controls": [
+          "Выйти"
+        ],
+        "external_sheets": [
+          "/account/assets/client-shell.css",
+          "/account/assets/vs-lk-core.min.css",
+          "/assets/client-overview-theme.css?v=ed226c00fe67",
+          "/assets/account-cabinet.css",
+          "/account/assets/vs-lk-overview.min.css?v=1.0"
+        ],
+        "external_scripts": [
+          "/assets/account-cabinet.js",
+          "/assets/client-overview-theme.js?v=812c2eb2193c",
+          "/account/assets/vs-lk-core.min.js?v=1.0",
+          "/account/assets/submit/draft-v3-transport.classic.js?v=eacc9a746b6f",
+          "/account/assets/vs-lk-overview.min.js?v=ea28c718de90"
+        ],
+        "replayed_responses": [
+          [
+            200,
+            "/account/"
+          ],
+          [
+            200,
+            "/account/assets/client-shell.css"
+          ],
+          [
+            404,
+            "/account/assets/vs-lk-core.min.css"
+          ],
+          [
+            404,
+            "/assets/client-overview-theme.css"
+          ],
+          [
+            404,
+            "/assets/account-cabinet.css"
+          ],
+          [
+            404,
+            "/assets/client-overview-theme.js"
+          ],
+          [
+            404,
+            "/account/assets/vs-lk-overview.min.css"
+          ],
+          [
+            404,
+            "/assets/account-cabinet.js"
+          ],
+          [
+            200,
+            "/assets/home/img/logo-text.webp"
+          ],
+          [
+            200,
+            "/assets/home/img/logo-text-light.webp"
+          ],
+          [
+            404,
+            "/account/assets/vs-lk-core.min.js"
+          ],
+          [
+            404,
+            "/account/assets/submit/draft-v3-transport.classic.js"
+          ],
+          [
+            404,
+            "/account/assets/vs-lk-overview.min.js"
+          ]
+        ],
+        "denied_browser_requests": [],
+        "script_errors": [],
+        "failed_requests": [
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/account/assets/vs-lk-core.min.css"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/assets/client-overview-theme.css?v=ed226c00fe67"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/assets/account-cabinet.css"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/assets/client-overview-theme.js?v=812c2eb2193c"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/account/assets/vs-lk-overview.min.css?v=1.0"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/assets/account-cabinet.js"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/account/assets/vs-lk-core.min.js?v=1.0"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/account/assets/submit/draft-v3-transport.classic.js?v=eacc9a746b6f"
+          ],
+          [
+            "net::ERR_ABORTED",
+            "https://viksale-qa72.invalid/account/assets/vs-lk-overview.min.js?v=ea28c718de90"
+          ]
+        ],
+        "screenshot_sha256": "8f11d1d3215fb9cc3435f2a2fa74bca9a28d0d6fb7ea1c1d74418830bfb28a20"
+      },
+      "garik-login_vs_native-login": {
+        "pixels_different": 224368,
+        "total_pixels": 329160,
+        "percent": 68.16
+      },
+      "garik-overview_vs_native-account-full-assets": {
+        "pixels_different": 263905,
+        "total_pixels": 329160,
+        "percent": 80.18
+      },
+      "native-account-full-assets_vs_native-account-current-assets": {
+        "pixels_different": 327606,
+        "total_pixels": 329160,
+        "percent": 99.53
+      }
+    }
+  }
+}

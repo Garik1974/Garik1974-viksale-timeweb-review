@@ -1,0 +1,228 @@
+{
+  "schema": "viksale.qa72.timeweb-route-source-readback/v1",
+  "observed_utc": "2026-12-05T14:05:50.395Z",
+  "origin": "https://viksale-review-cc131013.tw1.ru",
+  "source": "Timeweb WebConsole in cloud sandbox, test document root from prior QA72 source readback",
+  "probe_source_sha256": "4ce3860b6a34d89892c70ed94c57469dffe4966d44914ba41be7aa62675b97ad",
+  "complete_console_echo_verified_before_execution": true,
+  "terminal_result_markers_verified": true,
+  "regular_single_link_nofollow_noatime": true,
+  "owner_and_file_stability_verified": true,
+  "metadata_scope": "Routing file, source pin manifest, nine private CSS/JS and six native PHP entry/dispatch/template files. File bytes hashed on host and not copied. Extended attributes not measured.",
+  "before_pair_matches": true,
+  "private_asset_matches": 9,
+  "native_source_matches": 6,
+  "mysql_panel_observation": {
+    "rows": 3,
+    "mysql_version_labels": [
+      "8.4"
+    ],
+    "effective_application_binding_or_grants_visible": false
+  },
+  "site_files_written": false,
+  "php_sql_mail_calls": 0,
+  "rows": [
+    {
+      "relative_path": "public_html/.htaccess",
+      "bytes": 5293,
+      "sha256": "7905f296dfb067b2444611ea02acf1836b83fd51dc3710ac58776ecd83181dab",
+      "mode": "0644",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "before package bytes",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "config/source-pins.json",
+      "bytes": 73962,
+      "sha256": "336ce7462b4fad27ff1569c54ff85eacfc951f22ed6e1290f3d1d8f1fbbf4334",
+      "mode": "0600",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "before package bytes",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "private/web-files/account/assets/vs-lk-core.min.css",
+      "bytes": 49262,
+      "sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5",
+      "mode": "0600",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA72 frozen asset manifest and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "private/web-files/account/assets/vs-lk-core.min.js",
+      "bytes": 21256,
+      "sha256": "87f1b370673be9806eec12a30ae687eb9761536c97de2df237f1ac0f2abd5b43",
+      "mode": "0600",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA72 frozen asset manifest and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "private/web-files/account/assets/vs-lk-overview.min.css",
+      "bytes": 1412,
+      "sha256": "f7b1f76e46ddc97637e5c375cf007ad6b9fea77fc52848c6edb97aa5bd1be0db",
+      "mode": "0600",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA72 frozen asset manifest and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "private/web-files/account/assets/vs-lk-overview.min.js",
+      "bytes": 16022,
+      "sha256": "ea28c718de9079b30b39728a1f4fc3600cda04d5bf0b1325576c10c16522f8ab",
+      "mode": "0600",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA72 frozen asset manifest and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "private/web-files/account/assets/submit/draft-v3-transport.classic.js",
+      "bytes": 20850,
+      "sha256": "878ceae54793cb4df5559a686992b6874e152bf7a08f2a958f4d42154f177a55",
+      "mode": "0600",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA72 frozen asset manifest and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "private/web-files/assets/client-overview-theme.css",
+      "bytes": 1673,
+      "sha256": "ed226c00fe6788e8c2bc12c52f7b0913ef3a0a05190d86eaeade1b78b6fb80c6",
+      "mode": "0600",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA72 frozen asset manifest and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "private/web-files/assets/client-overview-theme.js",
+      "bytes": 2064,
+      "sha256": "812c2eb2193c3617bdcda8073986878f25bdc6b6290fdaa8c5dce11dd0f8b5f4",
+      "mode": "0600",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA72 frozen asset manifest and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "private/web-files/assets/account-cabinet.css",
+      "bytes": 2076,
+      "sha256": "db502c7aa055068aa8727ade7348424d7f62a6ab6d232c27a04756ca5659dd45",
+      "mode": "0600",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA72 frozen asset manifest and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "private/web-files/assets/account-cabinet.js",
+      "bytes": 436,
+      "sha256": "a40952e96c83124247fc075c449f2ee55c8cd8fa5e082d81c7f3e42985346967",
+      "mode": "0600",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA72 frozen asset manifest and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "public_html/__viksale_dispatch.php",
+      "bytes": 1530,
+      "sha256": "83c8ae624d50a6984b5b726b22808cab8d29e0cfad1809855c1dfa156781ee31",
+      "mode": "0644",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA65 reference bytes and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "public_html/customer-dispatch.php",
+      "bytes": 14579,
+      "sha256": "f0e25d7ee51e7d5d5ed8c060b7a1aecbdb30904b9cc2c77d63a41266cc91a147",
+      "mode": "0644",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA65 reference bytes and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "public_html/board-dispatch.php",
+      "bytes": 10992,
+      "sha256": "aa7c9d40850c91fe43c95f662da1aad56af4cc7d2be3f5d5e2ad1d3a9ce2fc3e",
+      "mode": "0644",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA65 reference bytes and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "public_html/client-entry.php",
+      "bytes": 27017,
+      "sha256": "2a4c5323abb70ed20d49e2a66c050015cf9cb5f9a765a4330006d2d78ed6c711",
+      "mode": "0644",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA65 reference bytes and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "public_html/lib/ClientPage.php",
+      "bytes": 1796,
+      "sha256": "a77d580f4bedb69833446eca882cf4475825662960cac5f64c00234e63f021ab",
+      "mode": "0644",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA65 reference bytes and before source pins",
+      "pin_matches": true
+    },
+    {
+      "relative_path": "public_html/templates/account-overview.php",
+      "bytes": 1159,
+      "sha256": "626302e334b18e1abcbbaaeed2ddea3f639fe2efdc6e4c960bff864e2a706bf7",
+      "mode": "0644",
+      "owner_match": true,
+      "group_match": true,
+      "compared_to": "QA65 reference bytes and before source pins",
+      "pin_matches": true
+    }
+  ],
+  "qa71_callback_and_loader_readback": {
+    "observed_utc": "2026-12-05T14:06:43.200Z",
+    "complete_console_echo_verified_before_execution": true,
+    "terminal_result_markers_verified": true,
+    "effective_web_configuration_or_mail_transport_evaluated": false,
+    "rows": [
+      {
+        "relative_path": "config/full-board.php",
+        "bytes": 4562,
+        "sha256": "1445cf17edc1a8263e5fc6aa3c8a8832eb986b25c3f1c809f2fe8508464f5511",
+        "mode": "0600",
+        "owner_match": true,
+        "group_match": true
+      },
+      {
+        "relative_path": "private/customer-mail/CustomerLoginMail.php",
+        "bytes": 2247,
+        "sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe",
+        "mode": "0600",
+        "owner_match": true,
+        "group_match": true
+      },
+      {
+        "relative_path": "config/source-pins.json",
+        "bytes": 73962,
+        "sha256": "336ce7462b4fad27ff1569c54ff85eacfc951f22ed6e1290f3d1d8f1fbbf4334",
+        "mode": "0600",
+        "owner_match": true,
+        "group_match": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "VikSale QA68 native PHP mail: owner login, queue failure, callback rollback",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "qa68-native-mail-20261205-001",
+      "name": "Isolated native mail adapter and owner HTTP validation",
+      "code": "\"\"\"QA68 isolated native mail adapter on the unchanged standard inbox workflow.\"\"\"\nimport hashlib\nimport json\nimport os\nfrom pathlib import Path\nimport re\nimport subprocess\nimport sys\nimport zipfile\n\nTASK_ID = \"qa68-native-mail-20261205-001\"\n\n\ndef main():\n    if sys.platform != \"win32\" or Path(__file__).name != \"_cloud_task.py\":\n        raise RuntimeError(\"EXISTING_WINDOWS_INBOX_REQUIRED\")\n    artifacts = Path(os.environ.get(\"CLOUD_TASK_ARTIFACTS\", \"\")).resolve()\n    if artifacts.name != \"artifacts\" or artifacts.parent.name != TASK_ID:\n        raise RuntimeError(\"INBOX_CONTEXT_MISMATCH\")\n    archive = Path(\"qa68-native-mail-inputs.zip\").resolve(strict=True)\n    pin = os.environ.get(\"QA68_INPUTS_SHA256\", \"\")\n    if (not re.fullmatch(r\"[a-f0-9]{64}\", pin) or archive.stat().st_size > 8 * 1024 * 1024\n            or hashlib.sha256(archive.read_bytes()).hexdigest() != pin):\n        raise RuntimeError(\"INPUT_PACKAGE_PIN_MISMATCH\")\n    selected = (\"runtime/windows_mail_bridge.py\", \"runtime/wsl_bootstrap.py\")\n    helpers_dir = Path(\"qa68-mail-tools\")\n    helpers_dir.mkdir(mode=0o700)\n    with zipfile.ZipFile(archive) as z:\n        names = z.namelist()\n        if len(names) != len(set(names)) or len(names) > 256:\n            raise RuntimeError(\"INPUT_PACKAGE_MEMBERS\")\n        for name in selected:\n            raw = z.read(name)\n            if len(raw) > 30000:\n                raise RuntimeError(\"BRIDGE_SOURCE_LIMIT\")\n            with (helpers_dir / Path(name).name).open(\"xb\") as out:\n                out.write(raw)\n    allowed = {\"PATH\", \"SYSTEMROOT\", \"WINDIR\", \"TEMP\", \"TMP\", \"COMSPEC\", \"PATHEXT\",\n               \"USERPROFILE\", \"LOCALAPPDATA\", \"APPDATA\", \"PROGRAMDATA\", \"PROGRAMFILES\",\n               \"PROGRAMFILES(X86)\", \"PROCESSOR_ARCHITECTURE\", \"PROCESSOR_ARCHITEW6432\",\n               \"CLOUD_TASK_WORKSPACE\", \"CLOUD_TASK_ARTIFACTS\", \"CLOUD_SHARED_WORKSPACE\",\n               \"CLOUD_SANDBOX_HELPERS\", \"GITHUB_WORKSPACE\", \"GITHUB_SHA\"}\n    environment = {k: v for k, v in os.environ.items() if k.upper() in allowed}\n    helpers = Path(os.environ[\"CLOUD_SANDBOX_HELPERS\"]).resolve()\n    checkout = subprocess.run([\"git\", \"-C\", str(helpers.parent), \"rev-parse\", \"HEAD\"],\n                              stdin=subprocess.DEVNULL, capture_output=True, env=environment, timeout=15)\n    commit = checkout.stdout.decode(\"ascii\").strip()\n    if (checkout.returncode != 0 or not re.fullmatch(r\"[a-f0-9]{40}\", commit)\n            or (os.environ.get(\"GITHUB_SHA\") and os.environ[\"GITHUB_SHA\"] != commit)):\n        raise RuntimeError(\"CHECKOUT_COMMIT_MISMATCH\")\n    environment[\"QA68_VERIFIED_COMMIT\"] = commit\n    child = subprocess.run([sys.executable, \"-I\", str(helpers_dir / \"windows_mail_bridge.py\"),\n                            \"--input-archive\", str(archive), \"--sha256\", pin],\n                           stdin=subprocess.DEVNULL, capture_output=True, env=environment, timeout=1700)\n    if len(child.stdout) > 4096:\n        raise RuntimeError(\"BRIDGE_SUMMARY_LIMIT\")\n    try:\n        summary = json.loads(child.stdout.decode(\"utf-8\"))\n    except Exception:\n        raise RuntimeError(\"BRIDGE_SUMMARY_INVALID\") from None\n    print(json.dumps({\"task_id\": TASK_ID, \"status\": summary.get(\"status\"), \"exit_code\": child.returncode,\n                      \"workflow_commit\": commit, \"input_package_sha256\": pin,\n                      \"timeweb_changed\": False, \"production_ready\": False}, separators=(\",\", \":\")))\n    return child.returncode\n\n\nif __name__ == \"__main__\":\n    try:\n        raise SystemExit(main())\n    except Exception as error:\n        reason = str(error) if isinstance(error, RuntimeError) and re.fullmatch(r\"[A-Z0-9_]+\", str(error)) else \"INBOX_ENTRYPOINT_FAILED\"\n        print(json.dumps({\"task_id\": TASK_ID, \"status\": \"BLOCKED\", \"reason\": reason}, separators=(\",\", \":\")))\n        raise SystemExit(2)\n",
+      "files": {
+        "qa68-native-mail-inputs.zip": {
+          "repository_path": "uploads/qa68-native-mail-20261205-001/qa68-native-mail-inputs.zip"
+        }
+      },
+      "env": {
+        "QA68_INPUTS_SHA256": "04743105a588d5eef0728a940f48eb62340940332f13cdb518c8e00ea09d77be"
+      },
+      "timeout_seconds": 1800,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "viksale.qa73.board-independent-static-review/v1",
+  "status": "PASS_WITH_LIMITS",
+  "application_executed_by_reviewer": false,
+  "reviewer_changed_files": false,
+  "reviewed_at_utc": "2026-12-05T15:00:45.894561+00:00",
+  "source_files": [
+    {
+      "path": "runtime/windows_board_bridge.py",
+      "bytes": 8808,
+      "sha256": "59680db8eada26bbfeb970a2e599d906b657d8a9f751998e36b4e5ca4bd55a5f"
+    },
+    {
+      "path": "harness/run.py",
+      "bytes": 8442,
+      "sha256": "9f150067e741996682c2ee65805c0d45925dab5030dd1ce8c70ae0c477a64dfa"
+    },
+    {
+      "path": "harness/fixture_setup.py",
+      "bytes": 10634,
+      "sha256": "bc4386ad2134ebee39e378e95a12c0320a4b38aae8a46e75ee4160a62a7fe10d"
+    },
+    {
+      "path": "harness/board_http.py",
+      "bytes": 11269,
+      "sha256": "e22d77da92e05c5ff1434418c95471440f27b2c6fa76febfb7a607eabc63dfc4"
+    },
+    {
+      "path": "runtime/wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415"
+    },
+    {
+      "path": "runtime/native_runtime.py",
+      "bytes": 23917,
+      "sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80"
+    },
+    {
+      "path": "runtime/linux_provision.py",
+      "bytes": 5057,
+      "sha256": "da3a3ebef34fade5517337e4ed5d734cf4626902ef67d74d4b0c3d5239cf3391"
+    },
+    {
+      "path": "inputs/manifest.json",
+      "bytes": 87338,
+      "sha256": "c2668bd4ff7115f6be2372da8051592108699b6288d5091ced98a193bb82b777"
+    },
+    {
+      "path": "../board-transport/entry.py",
+      "bytes": 5509,
+      "sha256": "64c74921fc1c1f0a760a1e609592b3d3bdaf4b1e19c2a509b4b1aab422f699f8"
+    }
+  ],
+  "checks": {
+    "pinned_input_archive": true,
+    "per_file_app_ddl_config_pins": true,
+    "owned_wsl_outside_persistent_workspace": true,
+    "cleared_linux_child_environment": true,
+    "fresh_private_mysql_datadir_and_socket_validated": true,
+    "http_fixed_loopback_tls": true,
+    "php_mail_and_outbound_functions_disabled": true,
+    "secrets_not_in_sanitized_output": true,
+    "same_id_join_owner_status_moderation_and_photo_sha": true,
+    "counts_one_ad_draft_photo_moderation_review_photo": true,
+    "pending_card_and_photo_hidden": true,
+    "public_card_and_photo_after_approval": true,
+    "qa72_tests_reused_not_repeated": true,
+    "root_entry_archive_whole_pin_and_size": true,
+    "root_entry_app_and_ddl_member_pins": true,
+    "root_entry_exact_workflow_commit": true,
+    "root_entry_child_allowlist_excludes_github_and_site_keys": true,
+    "root_entry_no_secret_output": true
+  },
+  "mandatory_fixes": [],
+  "limits": [
+    "Static review only; native runtime result pending",
+    "Uses Lighttpd and PHP 8.3, not Apache/Timeweb parity",
+    "Fresh fixture uses seeded native-shaped author/staff sessions, not new login acceptance",
+    "Application fixture DML privileges intentionally broad; production rights not proven",
+    "New exact DDL provenance is Board agent scope; this review checks bounded adaptation and consumption, not independent exhaustive historical source search"
+  ],
+  "packaging_note": "Exclude __pycache__ and .pyc from input ZIP.",
+  "entry_review": "PASS"
+}

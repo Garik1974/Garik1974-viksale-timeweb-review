@@ -1,0 +1,58 @@
+{
+  "schema": "viksale.qa73.timeweb-local-sanitization-check/v1",
+  "status": "PASS",
+  "synthetic_values_only": true,
+  "real_secret_accessed": false,
+  "network_requests": 0,
+  "cases": [
+    {
+      "case": "missing",
+      "expected_static_reason": "API_KEY_MISSING_OR_EMPTY",
+      "status": "PASS",
+      "network_attempts": 0,
+      "raw_credentials_or_unapproved_host_emitted": false
+    },
+    {
+      "case": "shape",
+      "expected_static_reason": "API_KEY_THREE_SEGMENT_FORMAT_INVALID",
+      "status": "PASS",
+      "network_attempts": 0,
+      "raw_credentials_or_unapproved_host_emitted": false
+    },
+    {
+      "case": "middle",
+      "expected_static_reason": "API_KEY_MIDDLE_SEGMENT_ENCODING_INVALID",
+      "status": "PASS",
+      "network_attempts": 0,
+      "raw_credentials_or_unapproved_host_emitted": false
+    },
+    {
+      "case": "hostname",
+      "expected_static_reason": "API_KEY_HOSTNAME_FORMAT_INVALID",
+      "status": "PASS",
+      "network_attempts": 0,
+      "raw_credentials_or_unapproved_host_emitted": false
+    },
+    {
+      "case": "other_host",
+      "expected_static_reason": "API_KEY_TARGET_HOST_MISMATCH",
+      "status": "PASS",
+      "network_attempts": 0,
+      "raw_credentials_or_unapproved_host_emitted": false
+    },
+    {
+      "case": "timeout",
+      "expected_static_reason": "ENV_TIMEOUT_NOT_INTEGER",
+      "status": "PASS",
+      "network_attempts": 0,
+      "raw_credentials_or_unapproved_host_emitted": false
+    },
+    {
+      "case": "url_mismatch",
+      "expected_static_reason": "BASE_URL_KEY_HOST_MISMATCH",
+      "status": "PASS",
+      "network_attempts": 0,
+      "raw_credentials_or_unapproved_host_emitted": false
+    }
+  ]
+}

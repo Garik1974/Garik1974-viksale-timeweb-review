@@ -1,0 +1,27 @@
+{
+  "schema": "viksale.qa73.timeweb-panel-access/v1",
+  "date_msk": "2026-12-05",
+  "scope": "current QA73 continuation session",
+  "browser": "Edge",
+  "surface": "authorized local Browser extension",
+  "panel_tab_observed_in_tab_list": true,
+  "panel_url": "https://hosting.timeweb.ru/fileman",
+  "panel_title": "Файловый менеджер",
+  "attempts": [
+    {
+      "method": "claim observed user tab and read Playwright DOM snapshot",
+      "outcome": "ERROR",
+      "cause": "Timed out after 3000ms waiting for CDP command Emulation.setFocusEmulationEnabled."
+    },
+    {
+      "method": "reuse listed tab and read documented visible DOM",
+      "outcome": "ERROR",
+      "cause": "Timed out after 10000ms waiting for CDP command Emulation.setFocusEmulationEnabled."
+    }
+  ],
+  "panel_content_inspected": false,
+  "settings_changed": false,
+  "login_submitted": false,
+  "files_or_business_data_changed": false,
+  "conclusion": "BLOCKED: tab inventory is not evidence of site bindings, grants, schedules or mail routing."
+}

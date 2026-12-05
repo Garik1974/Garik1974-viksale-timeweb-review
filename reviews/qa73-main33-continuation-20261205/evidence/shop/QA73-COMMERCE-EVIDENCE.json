@@ -1,0 +1,177 @@
+{
+  "schema": "viksale.qa73.commerce.branch-result/v1",
+  "status": "PASS",
+  "scope": "one deterministic simultaneous native P55 checkout pair and resulting SQL/P55/P59 consistency in disposable fixture",
+  "environment": {
+    "php": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+    "tls_verification": true,
+    "php_linted_files": 46,
+    "matches_timeweb_php_version": false,
+    "timeweb_php_observed": "8.4.28",
+    "connections": "LOOPBACK_ONLY",
+    "mysql_datadir": "FRESH_EMPTY",
+    "mysql_native_aio": false,
+    "profile": "WSL1_SYNTHETIC"
+  },
+  "source_commit": "7846cbc8fd396e9ec6976e241adb48584e86564e",
+  "run_id": 47534103555,
+  "run_attempt": 1,
+  "links": {
+    "run": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47534103555",
+    "primary": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/sandbox-results/run-47534103555-attempt-1/persistent-results/47534103555/tasks/qa73-commerce-concurrency-20261205-002/artifacts/qa72-commerce-shop.json",
+    "bridge": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/sandbox-results/run-47534103555-attempt-1/persistent-results/47534103555/tasks/qa73-commerce-concurrency-20261205-002/artifacts/qa72-commerce-windows.json",
+    "provenance": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/sandbox-results/run-47534103555-attempt-1/persistent-results/47534103555/tasks/qa73-commerce-concurrency-20261205-002/artifacts/QA73-COMMERCE-SOURCE-PROVENANCE.json",
+    "manifest": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/sandbox-results/run-47534103555-attempt-1/persistent-results/47534103555/PERSISTENCE_MANIFEST.json",
+    "prior_blocked_run": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47532985190"
+  },
+  "concurrency": {
+    "session_context": "two independent synthetic PHP sessions of one buyer",
+    "same_buyer": true,
+    "same_idempotency_key": true,
+    "same_request_body": true,
+    "server": "lighttpd mod_cgi with independent PHP-CGI processes",
+    "application_php_modified": false,
+    "gate": "temporary lock of one synthetic stock row by a separate local test connection",
+    "overlap_proven": true,
+    "owner_resolution": "ENGINE_TRANSACTION_ID -> INNODB_TRX.TRX_MYSQL_THREAD_ID; P_S THREAD_ID identifies lock-object creator",
+    "request_body_sha256": [
+      "eced97c575ede00c1bb6299f9c9f90e32a3635d05f71e62f55546c22309dd562",
+      "eced97c575ede00c1bb6299f9c9f90e32a3635d05f71e62f55546c22309dd562"
+    ],
+    "controller_connection_id": 42,
+    "snapshot_observed_ms": 147.638,
+    "lock_waits_snapshot": [
+      {
+        "requesting_connection_id": 44,
+        "blocking_connection_id": 42,
+        "object": "vs_biz_stock",
+        "index": "PRIMARY",
+        "lock_type": "RECORD",
+        "lock_mode": "X",
+        "lock_status": "WAITING",
+        "schema_scope": "CURRENT_FIXTURE",
+        "requesting_role": "APP",
+        "requesting_transaction_id": "2596",
+        "blocking_transaction_id": "2591",
+        "requested_lock_transaction_id": "2596",
+        "blocking_lock_transaction_id": "2591",
+        "requesting_transaction_state": "LOCK WAIT",
+        "blocking_transaction_state": "RUNNING",
+        "blocking_object": "vs_biz_stock",
+        "blocking_index": "PRIMARY",
+        "blocking_lock_type": "RECORD",
+        "blocking_lock_mode": "X,REC_NOT_GAP",
+        "blocking_lock_status": "GRANTED",
+        "requesting_lock_creator_thread_id": "171",
+        "blocking_lock_creator_thread_id": "169",
+        "blocking_role": "CONTROLLER"
+      },
+      {
+        "requesting_connection_id": 45,
+        "blocking_connection_id": 44,
+        "object": "vs_shop_checkouts",
+        "index": "uq_idem",
+        "lock_type": "RECORD",
+        "lock_mode": "S",
+        "lock_status": "WAITING",
+        "schema_scope": "CURRENT_FIXTURE",
+        "requesting_role": "APP",
+        "requesting_transaction_id": "2597",
+        "blocking_transaction_id": "2596",
+        "requested_lock_transaction_id": "2597",
+        "blocking_lock_transaction_id": "2596",
+        "requesting_transaction_state": "LOCK WAIT",
+        "blocking_transaction_state": "LOCK WAIT",
+        "blocking_object": "vs_shop_checkouts",
+        "blocking_index": "uq_idem",
+        "blocking_lock_type": "RECORD",
+        "blocking_lock_mode": "X,REC_NOT_GAP",
+        "blocking_lock_status": "GRANTED",
+        "requesting_lock_creator_thread_id": "172",
+        "blocking_lock_creator_thread_id": "172",
+        "blocking_role": "APP"
+      }
+    ],
+    "snapshot_contains_two_app_connections": true,
+    "session_lock_did_not_serialize": true,
+    "unique_key_contention_observed": true,
+    "gate_released_ms": 148.57,
+    "http_request_timings": [
+      {
+        "request_started_ms": 0.996,
+        "http_status": 409,
+        "request_finished_ms": 196.374
+      },
+      {
+        "request_started_ms": 1.443,
+        "http_status": 200,
+        "request_finished_ms": 211.174
+      }
+    ],
+    "gate_release_requested_in_finally": true,
+    "controller_stopped_in_finally": true,
+    "controller_exit_code": 0
+  },
+  "checkout_http": [
+    409,
+    200
+  ],
+  "checkout_codes": [
+    "IN_PROGRESS",
+    null
+  ],
+  "after_counts": {
+    "checkouts": 1,
+    "orders": 1,
+    "items": 1,
+    "creation_events": 1,
+    "reserved": 2
+  },
+  "order": {
+    "id": 1,
+    "number": "VS-261205-73255",
+    "status": "new",
+    "qty": 2,
+    "total_kop": 344800
+  },
+  "reservation": {
+    "stock_rows_reserved": 1,
+    "reserved_units": 2
+  },
+  "p55_observed": {
+    "id": 1,
+    "number": "VS-261205-73255",
+    "status": "new"
+  },
+  "p59_observed": {
+    "id": "VS-261205-73255",
+    "status": "new",
+    "qty": 2
+  },
+  "p59_id_semantics": "order number, not numeric SQL id",
+  "cleanup_ok": true,
+  "wsl_cleanup_ok": true,
+  "timeweb_requests": 0,
+  "mail_transport": false,
+  "real_payments_requested": false,
+  "application_files_modified": false,
+  "application_file_count": 47,
+  "artifact_verification": "PASS_WITH_DOCUMENTED_NEWLINE_NORMALIZATION",
+  "previous_observer_result": {
+    "run_id": 47532985190,
+    "status": "BLOCKED",
+    "reason": "CONCURRENT_DB_OVERLAP_NOT_PROVEN",
+    "cause": "P_S lock creator thread incorrectly treated as transaction owner",
+    "first_primary_preserved": true
+  },
+  "limitations": [
+    "P55 uses existing bounded test adapter to unchanged native shop.php; not external Apache route acceptance",
+    "P59 uses actual index.php and authenticated guards; observations are native API JSON, not a new DOM rendering test",
+    "Two distinct PHP sessions of the same synthetic buyer avoid session-file serialization",
+    "PHP 8.3.6/MySQL 8.0.46 WSL; does not establish Timeweb web-PHP bindings or isolation",
+    "One forced conflict, not a multi-key stress test"
+  ],
+  "nearest_step": "Keep this concurrency PASS; after independent test-environment admission, verify the external Apache P55 route and actual target PHP/MySQL without repeating QA72 passed suites"
+}

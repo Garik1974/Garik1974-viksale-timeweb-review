@@ -1,0 +1,511 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "scope": "Independent static review of Board003 against frozen Board002; no application or MySQL execution",
+  "reviewer": "native_account",
+  "input_002": "/workspace/scratch/1f8ebefdf500/branches/board-schema/qa73-input-002",
+  "input_003": "/workspace/scratch/1f8ebefdf500/branches/board-schema/qa73-input-003",
+  "file_count_each": 407,
+  "changed_files": [
+    {
+      "path": "harness/fixture_setup.py",
+      "before_sha256": "97c81ca28c2b95dd679f931efb8c8e51edbbfe50582d2b0b297f62f99383e2e1",
+      "after_sha256": "72ccc4978eff2dc14d1bafeb13ecf0809eb5b8a203a99383e50a008e78264864"
+    },
+    {
+      "path": "harness/run.py",
+      "before_sha256": "0894f17598a90728cd8e65b4ac9ff6346c9c77289b82a099770c1413fc57db35",
+      "after_sha256": "654a410776e4c8db7dd06a34b9159dac759d41cc3ce69295736035db862b953c"
+    }
+  ],
+  "added_or_removed_files": [],
+  "app_sql_config_and_same_id_http_unchanged": true,
+  "harness_syntax_ast_pass": true,
+  "ddl_order_and_catalogue_geo_seed_unchanged": true,
+  "ddl_inventory": [
+    {
+      "path": "inputs/ddl/schema.local.sql",
+      "sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77"
+    },
+    {
+      "path": "inputs/ddl/client-security-history.local.sql",
+      "sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d"
+    },
+    {
+      "path": "inputs/ddl/release/board_chat_privacy.sql",
+      "sha256": "ad0aafa8fa2b9fd17c037392fa66978c09d81d20c3a802f6213c884fcb89ee04"
+    },
+    {
+      "path": "inputs/ddl/release/board_draft_settlements.sql",
+      "sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484"
+    },
+    {
+      "path": "inputs/ddl/placement-location.sql",
+      "sha256": "d0e88520ab8ad9ba9a18dad76b707f0f3d78e56cbf4577d07c9bf77f17314a7e"
+    },
+    {
+      "path": "inputs/ddl/release/board_placement_identity.sql",
+      "sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c"
+    },
+    {
+      "path": "inputs/ddl/release/board_listing_ext.sql",
+      "sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b"
+    },
+    {
+      "path": "inputs/ddl/placement-quota.sql",
+      "sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd"
+    },
+    {
+      "path": "inputs/ddl/release/board_reviewed_photos.sql",
+      "sha256": "36565ef0826d4eaa3a663523683797f96be684e1676fcba4a55e7a52698c0ead"
+    },
+    {
+      "path": "inputs/ddl/client-notifications.local.sql",
+      "sha256": "e05523aec705ab234eabb926cff47d87ede6e7edda8ad77bc6fcc3a55cf640cd"
+    },
+    {
+      "path": "inputs/ddl/public-grants.local.sql",
+      "sha256": "a41959d0cf55bd87369d25b8538b59c3552e01e793d7d1a0e23847504cf76f99"
+    },
+    {
+      "path": "inputs/ddl/public-ad-settlements.local.sql",
+      "sha256": "adf51add6996a51e8c2aee997889efc386ee88510314ffe21c9c5a662fa62f90"
+    },
+    {
+      "path": "inputs/ddl/public-local-test-photo-view.local.sql",
+      "sha256": "bbdbb247c7c0c329e5f498f567afde44520337161a99fb592c5a79b15d27cd7b"
+    },
+    {
+      "path": "inputs/ddl/public-approved-photos.local.sql",
+      "sha256": "3293d3db4e943701b1c16a1a561fb153f41c760c03d10f88d58a9dcc4efabc51"
+    },
+    {
+      "path": "inputs/ddl/placement-new-seller.local.sql",
+      "sha256": "7070d367f4817d56c6c8d1c182961ce37d4978a9e296120917c0c381b0f75897"
+    }
+  ],
+  "seed_table_review": [
+    {
+      "table": "ad_categories",
+      "ddl_path": "inputs/ddl/schema.local.sql",
+      "ddl_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "create_line": 2,
+      "required_columns_without_default_or_auto_increment": [
+        "title",
+        "slug"
+      ],
+      "insert_002": {
+        "path": "harness/run.py",
+        "line": 22,
+        "columns": [
+          "id",
+          "parent_id",
+          "title",
+          "slug",
+          "is_active",
+          "level",
+          "path"
+        ]
+      },
+      "insert_003": {
+        "path": "harness/run.py",
+        "line": 22,
+        "columns": [
+          "id",
+          "parent_id",
+          "title",
+          "slug",
+          "is_active",
+          "level",
+          "path"
+        ]
+      },
+      "missing_002": [],
+      "missing_003": []
+    },
+    {
+      "table": "geo_areas",
+      "ddl_path": "inputs/ddl/release/board_draft_settlements.sql",
+      "ddl_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+      "create_line": 12,
+      "required_columns_without_default_or_auto_increment": [
+        "kind",
+        "name",
+        "name_show"
+      ],
+      "insert_002": {
+        "path": "harness/run.py",
+        "line": 26,
+        "columns": [
+          "id",
+          "kind",
+          "parent_id",
+          "region_code",
+          "name",
+          "name_show",
+          "name_norm"
+        ]
+      },
+      "insert_003": {
+        "path": "harness/run.py",
+        "line": 26,
+        "columns": [
+          "id",
+          "kind",
+          "parent_id",
+          "region_code",
+          "name",
+          "name_show",
+          "name_norm"
+        ]
+      },
+      "missing_002": [],
+      "missing_003": []
+    },
+    {
+      "table": "geo_settlements",
+      "ddl_path": "inputs/ddl/release/board_draft_settlements.sql",
+      "ddl_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+      "create_line": 30,
+      "required_columns_without_default_or_auto_increment": [
+        "name",
+        "level",
+        "region_name"
+      ],
+      "insert_002": {
+        "path": "harness/run.py",
+        "line": 29,
+        "columns": [
+          "id",
+          "name",
+          "name_norm",
+          "type_gar",
+          "type_short",
+          "level",
+          "region_code",
+          "region_name",
+          "region_norm",
+          "district_id",
+          "city_id",
+          "status",
+          "suggest_off"
+        ]
+      },
+      "insert_003": {
+        "path": "harness/run.py",
+        "line": 29,
+        "columns": [
+          "id",
+          "name",
+          "name_norm",
+          "type_gar",
+          "type_short",
+          "level",
+          "region_code",
+          "region_name",
+          "region_norm",
+          "district_id",
+          "city_id",
+          "status",
+          "suggest_off"
+        ]
+      },
+      "missing_002": [],
+      "missing_003": []
+    },
+    {
+      "table": "user_accounts",
+      "ddl_path": "inputs/ddl/schema.local.sql",
+      "ddl_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "create_line": 647,
+      "required_columns_without_default_or_auto_increment": [
+        "email",
+        "password_hash"
+      ],
+      "insert_002": {
+        "path": "harness/fixture_setup.py",
+        "line": 146,
+        "columns": [
+          "id",
+          "email",
+          "password_hash",
+          "display_name",
+          "email_verified_at",
+          "phone",
+          "phone_verified_at",
+          "is_active",
+          "seller_type"
+        ]
+      },
+      "insert_003": {
+        "path": "harness/fixture_setup.py",
+        "line": 147,
+        "columns": [
+          "id",
+          "email",
+          "password_hash",
+          "display_name",
+          "email_verified_at",
+          "phone",
+          "phone_verified_at",
+          "is_active",
+          "seller_type"
+        ]
+      },
+      "missing_002": [],
+      "missing_003": []
+    },
+    {
+      "table": "users",
+      "ddl_path": "inputs/ddl/schema.local.sql",
+      "ddl_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "create_line": 802,
+      "required_columns_without_default_or_auto_increment": [
+        "username",
+        "email",
+        "password_hash"
+      ],
+      "insert_002": {
+        "path": "harness/fixture_setup.py",
+        "line": 149,
+        "columns": [
+          "id",
+          "name",
+          "email",
+          "password_hash",
+          "role",
+          "is_active"
+        ]
+      },
+      "insert_003": {
+        "path": "harness/fixture_setup.py",
+        "line": 150,
+        "columns": [
+          "id",
+          "username",
+          "name",
+          "email",
+          "password_hash",
+          "role",
+          "is_active"
+        ]
+      },
+      "missing_002": [
+        "username"
+      ],
+      "missing_003": []
+    },
+    {
+      "table": "vs_admin_roles",
+      "ddl_path": "inputs/ddl/schema.local.sql",
+      "ddl_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "create_line": 1001,
+      "required_columns_without_default_or_auto_increment": [
+        "admin_id",
+        "role"
+      ],
+      "insert_002": {
+        "path": "harness/fixture_setup.py",
+        "line": 151,
+        "columns": [
+          "admin_id",
+          "role"
+        ]
+      },
+      "insert_003": {
+        "path": "harness/fixture_setup.py",
+        "line": 152,
+        "columns": [
+          "admin_id",
+          "role"
+        ]
+      },
+      "missing_002": [],
+      "missing_003": []
+    },
+    {
+      "table": "vs_user_sessions",
+      "ddl_path": "inputs/ddl/client-security-history.local.sql",
+      "ddl_sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d",
+      "create_line": 4,
+      "required_columns_without_default_or_auto_increment": [
+        "user_id",
+        "sid_hash"
+      ],
+      "insert_002": {
+        "path": "harness/fixture_setup.py",
+        "line": 153,
+        "columns": [
+          "user_id",
+          "sid_hash",
+          "device_type",
+          "os",
+          "browser",
+          "created_at",
+          "last_seen"
+        ]
+      },
+      "insert_003": {
+        "path": "harness/fixture_setup.py",
+        "line": 155,
+        "columns": [
+          "user_id",
+          "sid_hash",
+          "device_type",
+          "os",
+          "browser",
+          "created_at",
+          "last_seen"
+        ]
+      },
+      "missing_002": [],
+      "missing_003": []
+    },
+    {
+      "table": "vs_sec_sessions",
+      "ddl_path": "inputs/ddl/schema.local.sql",
+      "ddl_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "create_line": 1047,
+      "required_columns_without_default_or_auto_increment": [
+        "sid_h",
+        "admin_id",
+        "role",
+        "device",
+        "ip_mask",
+        "started_at",
+        "last_at"
+      ],
+      "insert_002": {
+        "path": "harness/fixture_setup.py",
+        "line": 166,
+        "columns": [
+          "sid_h",
+          "admin_id",
+          "role",
+          "device",
+          "ip_mask",
+          "started_at",
+          "last_at"
+        ]
+      },
+      "insert_003": {
+        "path": "harness/fixture_setup.py",
+        "line": 169,
+        "columns": [
+          "sid_h",
+          "admin_id",
+          "role",
+          "device",
+          "ip_mask",
+          "started_at",
+          "last_at"
+        ]
+      },
+      "missing_002": [],
+      "missing_003": []
+    }
+  ],
+  "alter_review": [
+    {
+      "path": "inputs/ddl/schema.local.sql",
+      "line": 1172,
+      "table": "user_accounts",
+      "effect": "phone_unverified VARCHAR(16) NULL DEFAULT NULL"
+    },
+    {
+      "path": "inputs/ddl/schema.local.sql",
+      "line": 1174,
+      "table": "user_accounts",
+      "effect": "email_norm_hash CHAR(64) NULL + index"
+    },
+    {
+      "path": "inputs/ddl/schema.local.sql",
+      "line": 1177,
+      "table": "user_accounts",
+      "effect": "public_id INT UNSIGNED NULL DEFAULT NULL + unique index"
+    },
+    {
+      "path": "inputs/ddl/release/board_placement_identity.sql",
+      "line": 29,
+      "table": "user_accounts",
+      "effect": "phone/phone_verified_at index only"
+    }
+  ],
+  "all_other_alter_statements_checked": "Only ads, msg_conversations, vs_verifications, vs_addad_drafts; none changes required columns of the eight explicitly seeded tables.",
+  "php_expectations_review": [
+    {
+      "source": "inputs/app/public_html/lib/ClientRuntime.php",
+      "lines": [
+        112,
+        138
+      ],
+      "finding": "Active owner with matching id/email/email_verified_at binding. Seed covers native query and verified identity; no native login acceptance claimed."
+    },
+    {
+      "source": "inputs/app/public_html/lib/dash/VsAdminGuard.php",
+      "lines": [
+        39,
+        65
+      ],
+      "finding": "Seed staff id, admin role, is_active=1, moderator mapping, password fingerprint, UA/session HMAC, live vs_sec_sessions row satisfy guarded lookup."
+    },
+    {
+      "source": "inputs/app/private/placement-photos/PendingPhotoReview.php",
+      "lines": [
+        126,
+        142
+      ],
+      "finding": "Reviewer uses same staff id + admin/is_active predicate + moderator mapping."
+    },
+    {
+      "source": "inputs/app/private/settlement-identity/SettlementIdentity.php",
+      "lines": [
+        71,
+        86
+      ],
+      "finding": "Seed uses active, suggest_off=0, district row and NULL city_id required for s33001 token."
+    },
+    {
+      "source": "inputs/ddl/release/board_draft_settlements.sql",
+      "lines": [
+        58,
+        58
+      ],
+      "finding": "DDL seeds roff policy; synthetic region is outside disabled regions."
+    },
+    {
+      "source": "inputs/app/private/draft-snapshot-v3/base/SupportedDraftCategories.php",
+      "lines": [
+        91,
+        95,
+        124,
+        164,
+        284,
+        285
+      ],
+      "finding": "Three active parent-linked category rows resolve dlya-doma-i-dachi/rasteniya/komnatnye-rasteniya to goods rule, quota20."
+    },
+    {
+      "source": "inputs/app/private/placement-quota/RelatedProfiles.php",
+      "lines": [
+        19,
+        37
+      ],
+      "finding": "Seed private owner has active=1, valid synthetic +7 phone and verified timestamp, sufficient for placement identity; no device/INN data needed."
+    }
+  ],
+  "diagnostic_diff_review": {
+    "new_phase_labels": [
+      "SYNTHETIC_IDENTITIES",
+      "SYNTHETIC_CLIENT_SESSION",
+      "SYNTHETIC_STAFF_SESSION"
+    ],
+    "missing_column_extraction": "Only when MySQL error=1364; ASCII identifier [A-Za-z_][A-Za-z0-9_]{0,63}; no raw stderr, SQL, password, or config logged",
+    "retry_guard_or_boundary_changes": false
+  },
+  "must_fix_before_dispatch": [],
+  "limits": [
+    "Static schema and PHP-consumer review is not successful runtime acceptance.",
+    "No PHP/DDL application changes; same-ID HTTP acceptance remains for isolated actual execution.",
+    "No Timeweb request, write, mail, production data export or publishing performed."
+  ]
+}

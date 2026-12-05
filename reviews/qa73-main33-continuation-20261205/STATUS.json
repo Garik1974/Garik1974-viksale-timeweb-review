@@ -1,0 +1,93 @@
+{
+  "schema": "viksale.qa73.consolidated-status/v1",
+  "date_msk": "2026-12-05",
+  "baseline_commit": "7d988dd1ee0fe626c6937d6f7c504486d5a09112",
+  "target": "https://viksale-review-cc131013.tw1.ru/",
+  "overall_site_admission": "BLOCKED_TIMEWEB_ENVIRONMENT_AND_MAIL",
+  "branches": {
+    "native_account": {
+      "status": "PASS",
+      "run_id": 47532889516,
+      "environment": "disposable WSL1 Apache/PHP8.3.6/MySQL8.0.46 + Chrome158/Playwright1.65.3",
+      "reason_reproduced": "PLAYWRIGHT_STRING_EVALUATION_REJECTED_BY_NATIVE_CSP",
+      "logout": 303,
+      "guest_account": 303,
+      "guest_overview": 401,
+      "application_changed": false
+    },
+    "board": {
+      "status": "PASS",
+      "run_id": 47535676570,
+      "result_commit": "c7304059fae4776388eec947c445fc0ed2b8cd4b",
+      "environment": "disposable WSL1 Lighttpd/PHP8.3.6/MySQL8.0.46/GD-WebP",
+      "objects_found": 11,
+      "ddl_files_executed": 15,
+      "ad_id": 1,
+      "draft_id": 1,
+      "photo_id": 1,
+      "db_status": "active",
+      "same_id": true,
+      "approved_photo_sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+      "application_php_changed": false
+    },
+    "timeweb": {
+      "status": "BLOCKED",
+      "run_id": 47534103555,
+      "environment": "existing Edge panel + documented Site Handler client in Actions",
+      "key_variable_present_in_this_task": true,
+      "key_value_nonempty_in_this_task": false,
+      "request_attempt_count": 0,
+      "reason": "API_KEY_MISSING_OR_EMPTY",
+      "panel_read_attempts": 2,
+      "panel_content_inspected": false,
+      "native_bindings_observed": false,
+      "closed_mail_route_observed": false
+    },
+    "shop": {
+      "status": "PASS",
+      "run_id": 47534103555,
+      "environment": "disposable WSL1 Lighttpd/PHP8.3.6/MySQL8.0.46",
+      "overlap_proven_by_transaction_owners": true,
+      "order_id": 1,
+      "order_number": "VS-261205-73255",
+      "order_status": "new",
+      "orders": 1,
+      "items": 1,
+      "stock_rows_reserved": 1,
+      "reserved_units": 2,
+      "p55_p59_consistency_level": "JSON_API",
+      "new_dom_test_performed": false,
+      "application_changed": false
+    }
+  },
+  "prior_attempts_retained": [
+    {
+      "branch": "shop",
+      "run_id": 47532985190,
+      "status": "BLOCKED",
+      "reason": "OBSERVER_USED_LOCK_CREATOR_THREAD"
+    },
+    {
+      "branch": "board",
+      "run_id": 47534116999,
+      "status": "BLOCKED",
+      "reason": "FIXTURE_SOURCE_ENUM_FALSE_POSITIVE"
+    },
+    {
+      "branch": "board",
+      "run_id": 47534823353,
+      "status": "BLOCKED",
+      "reason": "FIXTURE_MISSING_USERS_USERNAME"
+    }
+  ],
+  "controls": {
+    "timeweb_install": false,
+    "timeweb_write": false,
+    "timeweb_mail_send": false,
+    "production_data_dump": false,
+    "main_domain_switch": false,
+    "real_payment": false,
+    "qa72_passed_suites_reused": true,
+    "candidate_sha256": "27102a8ae34f455a88ec4ff579dc2998d6b6492ec3be46c7440775e5c5b7b7fb"
+  }
+}

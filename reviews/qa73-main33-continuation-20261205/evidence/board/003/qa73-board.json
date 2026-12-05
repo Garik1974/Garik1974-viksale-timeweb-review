@@ -1,0 +1,297 @@
+{
+  "schema": "viksale.qa73.board.native/v1",
+  "status": "PASS_NATIVE_HTTP_AND_SQL",
+  "phase": "FINISHED",
+  "secrets_emitted": false,
+  "timeweb_requests": 0,
+  "external_mail_sent": false,
+  "real_payments": false,
+  "production_data_read": false,
+  "application_php_changed": false,
+  "native_login_exercised": false,
+  "native_scenario_started": true,
+  "service_writes_scope": "fresh private fixture only",
+  "ddl_source_executed_originally": false,
+  "reused_qa72_tests": [
+    "255 file preflight",
+    "code and session until /account/",
+    "nine CSS/JS",
+    "appearance",
+    "rollback"
+  ],
+  "fixture_application_privileges": "synthetic client/placement/staff/security_writer DML; public exact source view grants",
+  "timeweb_rights_proven_by_this_run": false,
+  "original_ddl_files": 15,
+  "original_missing_relations_recovered": 11,
+  "source_archive_sha256": "68f2c64ff6504631c62a8a4531081d6654a66fe1cbe7f12236be1a8fe6c4d39e",
+  "synthetic_seed_sha256": "2cc14632ee7f72df10164dc189bb00aa51cfcc5dbd54360a8634a258b69352c6",
+  "draft_input_sha256": "5b35cba69ab6519a223b8f1dd0fb9dcd0146c77b2321bf27318769a283a71976",
+  "ddl_binding_adaptations": [
+    "source schema to fresh qa72board random schema",
+    "public/placement/staff principals to fresh random users",
+    "locked view and edge definers to fresh random locked users"
+  ],
+  "native_data_support": [
+    "private/submit/addad_schemas.json",
+    "private/submit/addad_hints.json"
+  ],
+  "runtime": {
+    "php": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+    "tls_verification": true,
+    "php_linted_files": 0,
+    "matches_timeweb_php_version": false,
+    "connections": "LOOPBACK_ONLY",
+    "mysql_datadir": "FRESH_EMPTY",
+    "mysql_native_aio": false,
+    "profile": "WSL1_SYNTHETIC",
+    "repeated_php_lint": false,
+    "timeweb_php_version_tested": false
+  },
+  "gd_webp_capability_measured": true,
+  "http": {
+    "scope": 200,
+    "create": 200,
+    "upload": 200,
+    "owner_preview": 200,
+    "publish": 200,
+    "pending_public_card": 404,
+    "pending_public_photo": 404,
+    "review": 200,
+    "staff_photo": 200,
+    "approve": 303,
+    "approved_public_card": 200,
+    "approved_public_photo": 200
+  },
+  "http_evidence": [
+    {
+      "step": "scope",
+      "method": "GET",
+      "path": "/account/api/addad/scope-v3",
+      "status": 200,
+      "expected": 200,
+      "response_bytes": 83,
+      "response_sha256": "42cd0333e519c0bc9ba7391c773fbd7baecdb719172b6a7887a5f157e2f6a3ce"
+    },
+    {
+      "step": "create",
+      "method": "POST",
+      "path": "/account/api/addad/create-v3",
+      "status": 200,
+      "expected": 200,
+      "response_bytes": 704,
+      "response_sha256": "5f7e4460571ddbf346edc2ac3d40a2771ea7895cef7c652acaa34cd4d2774245"
+    },
+    {
+      "step": "upload",
+      "method": "POST",
+      "path": "/account/api/addad/photo-upload-v1",
+      "status": 200,
+      "expected": 200,
+      "response_bytes": 810,
+      "response_sha256": "e6088d11f99d97a8383244804f094e27c8fbcab406d5bc0968b574bca9f1fd60"
+    },
+    {
+      "step": "owner_preview",
+      "method": "GET",
+      "path": "/account/api/addad/photo-preview-v1?draft_id=1&photo_id=1",
+      "status": 200,
+      "expected": 200,
+      "response_bytes": 130,
+      "response_sha256": "ba9ce5574d9c7e5e2ef309d375f7e9543f9634bba7bb9f68de9e1220785df586"
+    },
+    {
+      "step": "publish",
+      "method": "POST",
+      "path": "/account/api/addad/publish",
+      "status": 200,
+      "expected": 200,
+      "response_bytes": 72,
+      "response_sha256": "681670f9170dd7414409774102f28698f0ab502d4fa8f62491720b3e30727151"
+    },
+    {
+      "step": "pending_public_card",
+      "method": "GET",
+      "path": "/ad/1/",
+      "status": 404,
+      "expected": 404,
+      "response_bytes": 41,
+      "response_sha256": "c819d62d3261463cba9f43f136080ed7d6d58d2c5303384e1b3a57c9e827007f"
+    },
+    {
+      "step": "pending_public_photo",
+      "method": "GET",
+      "path": "/ad/1/photo/1.webp",
+      "status": 404,
+      "expected": 404,
+      "response_bytes": 10,
+      "response_sha256": "0802559db1375af3ff5caabba71acea1d6299f1a7fc64b6a5024f19cbd33b72f"
+    },
+    {
+      "step": "review",
+      "method": "GET",
+      "path": "/admin2/review.php?id=1",
+      "status": 200,
+      "expected": 200,
+      "response_bytes": 7901,
+      "response_sha256": "5b5a915c17ce09bcb3e97139000dfc1c093ae651269d69a74abb56e3587e3b9a"
+    },
+    {
+      "step": "staff_photo",
+      "method": "GET",
+      "path": "/admin2/review.php?id=1&photo=1",
+      "status": 200,
+      "expected": 200,
+      "response_bytes": 130,
+      "response_sha256": "ba9ce5574d9c7e5e2ef309d375f7e9543f9634bba7bb9f68de9e1220785df586"
+    },
+    {
+      "step": "approve",
+      "method": "POST",
+      "path": "/admin2/review.php?id=1",
+      "status": 303,
+      "expected": 303,
+      "response_bytes": 0,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "approved_public_card",
+      "method": "GET",
+      "path": "/ad/1/",
+      "status": 200,
+      "expected": 200,
+      "response_bytes": 2897,
+      "response_sha256": "5aac0af8096365fc402c25975ab9e15f39efd7d22841c2b1bac22318e91bc697"
+    },
+    {
+      "step": "approved_public_photo",
+      "method": "GET",
+      "path": "/ad/1/photo/1.webp",
+      "status": 200,
+      "expected": 200,
+      "response_bytes": 152,
+      "response_sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16"
+    }
+  ],
+  "draft_id": 1,
+  "photo_id": 1,
+  "ad_id": 1,
+  "quota_count": 1,
+  "quota_status": "used",
+  "quota_source": "free",
+  "local_test_used": false,
+  "settlement_id": 33001,
+  "linkage_counts": {
+    "ads": 1,
+    "drafts": 1,
+    "photos": 1,
+    "moderation": 1,
+    "review_photos": 1
+  },
+  "approved_photo_sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+  "db_status": "active",
+  "same_id": true,
+  "pending_hidden": true,
+  "closed_mail_accepted": 0,
+  "runtime_phase": "CGI_TLS_READY",
+  "ddl_execution": [
+    {
+      "path": "schema.local.sql",
+      "original_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "adapted_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "client-security-history.local.sql",
+      "original_sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d",
+      "adapted_sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "release/board_chat_privacy.sql",
+      "original_sha256": "ad0aafa8fa2b9fd17c037392fa66978c09d81d20c3a802f6213c884fcb89ee04",
+      "adapted_sha256": "ad0aafa8fa2b9fd17c037392fa66978c09d81d20c3a802f6213c884fcb89ee04",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "release/board_draft_settlements.sql",
+      "original_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+      "adapted_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "placement-location.sql",
+      "original_sha256": "d0e88520ab8ad9ba9a18dad76b707f0f3d78e56cbf4577d07c9bf77f17314a7e",
+      "adapted_sha256": "d0e88520ab8ad9ba9a18dad76b707f0f3d78e56cbf4577d07c9bf77f17314a7e",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "release/board_placement_identity.sql",
+      "original_sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+      "adapted_sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "release/board_listing_ext.sql",
+      "original_sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b",
+      "adapted_sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "placement-quota.sql",
+      "original_sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd",
+      "adapted_sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "release/board_reviewed_photos.sql",
+      "original_sha256": "36565ef0826d4eaa3a663523683797f96be684e1676fcba4a55e7a52698c0ead",
+      "adapted_sha256": "36565ef0826d4eaa3a663523683797f96be684e1676fcba4a55e7a52698c0ead",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "client-notifications.local.sql",
+      "original_sha256": "e05523aec705ab234eabb926cff47d87ede6e7edda8ad77bc6fcc3a55cf640cd",
+      "adapted_sha256": "1574e9efb267c0e6e668ff313e941952dfb3acd609202888e82c2b95aa35c592",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "public-grants.local.sql",
+      "original_sha256": "a41959d0cf55bd87369d25b8538b59c3552e01e793d7d1a0e23847504cf76f99",
+      "adapted_sha256": "343b499f7cf1b078c7b07dff25c5cb45057892dc4d97adad06e9b42668d5ff07",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "public-ad-settlements.local.sql",
+      "original_sha256": "adf51add6996a51e8c2aee997889efc386ee88510314ffe21c9c5a662fa62f90",
+      "adapted_sha256": "b0b480072e359b74d89c163301cdfb968130563f291d1c761a6b6db42be89cfa",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "public-local-test-photo-view.local.sql",
+      "original_sha256": "bbdbb247c7c0c329e5f498f567afde44520337161a99fb592c5a79b15d27cd7b",
+      "adapted_sha256": "d08e7d2cd15c6ced27a3d469bb2a1c7863d0bc5246bab10c67946ca2143aa9cb",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "public-approved-photos.local.sql",
+      "original_sha256": "3293d3db4e943701b1c16a1a561fb153f41c760c03d10f88d58a9dcc4efabc51",
+      "adapted_sha256": "681707b153347c38f17879b33add25c83864aec6b028f69b235effd7676fa028",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "placement-new-seller.local.sql",
+      "original_sha256": "7070d367f4817d56c6c8d1c182961ce37d4978a9e296120917c0c381b0f75897",
+      "adapted_sha256": "44f06812c67a5ac725a02ca9bd92e7a7e7d6a0153f90a613800df90714420f56",
+      "executed_in_fresh_private_schema": true
+    }
+  ],
+  "cleanup_ok": true,
+  "cleanup": {
+    "attempted": true,
+    "processes_stopped": true,
+    "private_tree_removed": true,
+    "otp_ram_cleared": true
+  }
+}

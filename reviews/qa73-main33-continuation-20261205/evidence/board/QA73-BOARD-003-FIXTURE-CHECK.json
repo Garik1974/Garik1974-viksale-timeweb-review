@@ -1,0 +1,324 @@
+{
+  "schema": "viksale.qa73.board.fixture-required-columns/v1",
+  "status": "PASS",
+  "application_php_changes": 0,
+  "ddl_changes": 0,
+  "checks": [
+    {
+      "version": "002",
+      "table": "ad_categories",
+      "provided_columns": [
+        "id",
+        "parent_id",
+        "title",
+        "slug",
+        "is_active",
+        "level",
+        "path"
+      ],
+      "required_columns": [
+        "title",
+        "slug"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "002",
+      "table": "geo_areas",
+      "provided_columns": [
+        "id",
+        "kind",
+        "parent_id",
+        "region_code",
+        "name",
+        "name_show",
+        "name_norm"
+      ],
+      "required_columns": [
+        "kind",
+        "name",
+        "name_show"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "002",
+      "table": "geo_settlements",
+      "provided_columns": [
+        "id",
+        "name",
+        "name_norm",
+        "type_gar",
+        "type_short",
+        "level",
+        "region_code",
+        "region_name",
+        "region_norm",
+        "district_id",
+        "city_id",
+        "status",
+        "suggest_off"
+      ],
+      "required_columns": [
+        "name",
+        "level",
+        "region_name"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "002",
+      "table": "user_accounts",
+      "provided_columns": [
+        "id",
+        "email",
+        "password_hash",
+        "display_name",
+        "email_verified_at",
+        "phone",
+        "phone_verified_at",
+        "is_active",
+        "seller_type"
+      ],
+      "required_columns": [
+        "email",
+        "password_hash"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "002",
+      "table": "users",
+      "provided_columns": [
+        "id",
+        "name",
+        "email",
+        "password_hash",
+        "role",
+        "is_active"
+      ],
+      "required_columns": [
+        "username",
+        "email",
+        "password_hash"
+      ],
+      "missing_columns": [
+        "username"
+      ]
+    },
+    {
+      "version": "002",
+      "table": "vs_admin_roles",
+      "provided_columns": [
+        "admin_id",
+        "role"
+      ],
+      "required_columns": [
+        "admin_id",
+        "role"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "002",
+      "table": "vs_user_sessions",
+      "provided_columns": [
+        "user_id",
+        "sid_hash",
+        "device_type",
+        "os",
+        "browser",
+        "created_at",
+        "last_seen"
+      ],
+      "required_columns": [
+        "user_id",
+        "sid_hash"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "002",
+      "table": "vs_sec_sessions",
+      "provided_columns": [
+        "sid_h",
+        "admin_id",
+        "role",
+        "device",
+        "ip_mask",
+        "started_at",
+        "last_at"
+      ],
+      "required_columns": [
+        "sid_h",
+        "admin_id",
+        "role",
+        "device",
+        "ip_mask",
+        "started_at",
+        "last_at"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "003",
+      "table": "ad_categories",
+      "provided_columns": [
+        "id",
+        "parent_id",
+        "title",
+        "slug",
+        "is_active",
+        "level",
+        "path"
+      ],
+      "required_columns": [
+        "title",
+        "slug"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "003",
+      "table": "geo_areas",
+      "provided_columns": [
+        "id",
+        "kind",
+        "parent_id",
+        "region_code",
+        "name",
+        "name_show",
+        "name_norm"
+      ],
+      "required_columns": [
+        "kind",
+        "name",
+        "name_show"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "003",
+      "table": "geo_settlements",
+      "provided_columns": [
+        "id",
+        "name",
+        "name_norm",
+        "type_gar",
+        "type_short",
+        "level",
+        "region_code",
+        "region_name",
+        "region_norm",
+        "district_id",
+        "city_id",
+        "status",
+        "suggest_off"
+      ],
+      "required_columns": [
+        "name",
+        "level",
+        "region_name"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "003",
+      "table": "user_accounts",
+      "provided_columns": [
+        "id",
+        "email",
+        "password_hash",
+        "display_name",
+        "email_verified_at",
+        "phone",
+        "phone_verified_at",
+        "is_active",
+        "seller_type"
+      ],
+      "required_columns": [
+        "email",
+        "password_hash"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "003",
+      "table": "users",
+      "provided_columns": [
+        "id",
+        "username",
+        "name",
+        "email",
+        "password_hash",
+        "role",
+        "is_active"
+      ],
+      "required_columns": [
+        "username",
+        "email",
+        "password_hash"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "003",
+      "table": "vs_admin_roles",
+      "provided_columns": [
+        "admin_id",
+        "role"
+      ],
+      "required_columns": [
+        "admin_id",
+        "role"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "003",
+      "table": "vs_user_sessions",
+      "provided_columns": [
+        "user_id",
+        "sid_hash",
+        "device_type",
+        "os",
+        "browser",
+        "created_at",
+        "last_seen"
+      ],
+      "required_columns": [
+        "user_id",
+        "sid_hash"
+      ],
+      "missing_columns": []
+    },
+    {
+      "version": "003",
+      "table": "vs_sec_sessions",
+      "provided_columns": [
+        "sid_h",
+        "admin_id",
+        "role",
+        "device",
+        "ip_mask",
+        "started_at",
+        "last_at"
+      ],
+      "required_columns": [
+        "sid_h",
+        "admin_id",
+        "role",
+        "device",
+        "ip_mask",
+        "started_at",
+        "last_at"
+      ],
+      "missing_columns": []
+    }
+  ],
+  "diagnostic": "MySQL1364 identifier-only field, max64 ASCII characters; no raw SQL or stderr",
+  "tables_checked": 8,
+  "exact_missing_field": "users.username",
+  "synthetic_value": "qa73_moderator",
+  "nullability_or_defaults_changed": false
+}

@@ -1,0 +1,65 @@
+{
+  "schema": "viksale.qa73.board.run003-acceptance/v1",
+  "status": "PASS",
+  "run_id": 47535676570,
+  "source_commit": "f7f2fb0ded61477d814a69a7f8c9c497da832e58",
+  "result_commit": "c7304059fae4776388eec947c445fc0ed2b8cd4b",
+  "native_status": "PASS_NATIVE_HTTP_AND_SQL",
+  "windows_status": "PASS",
+  "runtime": {
+    "php": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+    "tls_verification": true,
+    "php_linted_files": 0,
+    "matches_timeweb_php_version": false,
+    "connections": "LOOPBACK_ONLY",
+    "mysql_datadir": "FRESH_EMPTY",
+    "mysql_native_aio": false,
+    "profile": "WSL1_SYNTHETIC",
+    "repeated_php_lint": false,
+    "timeweb_php_version_tested": false
+  },
+  "original_missing_relations_recovered": 11,
+  "source_ddl_files_executed": 15,
+  "source_ddl_byte_hashes_match_frozen_inputs": true,
+  "http_step_count": 12,
+  "all_expected_http_statuses": true,
+  "ids": {
+    "draft_id": 1,
+    "photo_id": 1,
+    "ad_id": 1
+  },
+  "linkage_counts": {
+    "ads": 1,
+    "drafts": 1,
+    "photos": 1,
+    "moderation": 1,
+    "review_photos": 1
+  },
+  "same_id": true,
+  "pending_hidden": true,
+  "public_status": "active",
+  "public_photo_sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+  "quota": {
+    "count": 1,
+    "status": "used",
+    "source": "free"
+  },
+  "local_test": false,
+  "cleanup_ok": true,
+  "wsl_cleanup_ok": true,
+  "production_data_read": false,
+  "timeweb_requests": 0,
+  "external_mail_sent": false,
+  "real_payments": false,
+  "native_login_exercised": false,
+  "timeweb_environment_proven": false,
+  "source_urls": {
+    "summary.json": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c7304059fae4776388eec947c445fc0ed2b8cd4b/persistent-results/47535676570/summary.json",
+    "qa73-board.json": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c7304059fae4776388eec947c445fc0ed2b8cd4b/persistent-results/47535676570/tasks/qa73-board-20261205-003/artifacts/qa73-board.json",
+    "qa73-board-windows.json": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c7304059fae4776388eec947c445fc0ed2b8cd4b/persistent-results/47535676570/tasks/qa73-board-20261205-003/artifacts/qa73-board-windows.json",
+    "QA73-BOARD-SOURCE-PROVENANCE.json": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c7304059fae4776388eec947c445fc0ed2b8cd4b/persistent-results/47535676570/tasks/qa73-board-20261205-003/artifacts/QA73-BOARD-SOURCE-PROVENANCE.json"
+  },
+  "nearest_next_step": "Read-only confirmation of target Timeweb test bindings, PHP, principal rights and closed mail receiver remains separate; no target installation or writes are authorized until test isolation is confirmed."
+}

@@ -1,0 +1,119 @@
+{
+  "files_verified": 74,
+  "failed": 0,
+  "pending_relation_matches": [
+    {
+      "path": "install/client-notifications.local.sql",
+      "sha256": "e05523aec705ab234eabb926cff47d87ede6e7edda8ad77bc6fcc3a55cf640cd",
+      "relations": [
+        "vs_notifications"
+      ]
+    },
+    {
+      "path": "install/client-remember-tokens-grants.local.sql",
+      "sha256": "b271a9086d43696c742d45eb823f4dddabcdcf81b8f94a1afad1b374dbaf82a7",
+      "relations": [
+        "vs_notifications"
+      ]
+    },
+    {
+      "path": "install/client-security-history-writer-grants.local.sql",
+      "sha256": "89b14fedb1475f9098b189614663f40421c217015652831717cf93e4b1833292",
+      "relations": [
+        "vs_notifications"
+      ]
+    },
+    {
+      "path": "install/placement-grants.local.sql",
+      "sha256": "4333958310a26b1f507acfa3796f8d9da3af719ae4b67d3f8763be0e6a9bc99d",
+      "relations": [
+        "vs_device",
+        "vs_device_users",
+        "vs_listing_ext",
+        "vs_placement_quota",
+        "vs_settings"
+      ]
+    },
+    {
+      "path": "install/placement-new-seller.local.sql",
+      "sha256": "7070d367f4817d56c6c8d1c182961ce37d4978a9e296120917c0c381b0f75897",
+      "relations": [
+        "vs_device",
+        "vs_device_users",
+        "vs_notifications",
+        "vs_placement_quota",
+        "vs_settings"
+      ]
+    },
+    {
+      "path": "install/placement-quota.sql",
+      "sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd",
+      "relations": [
+        "vs_placement_quota"
+      ]
+    },
+    {
+      "path": "install/public-ad-settlements.local.sql",
+      "sha256": "adf51add6996a51e8c2aee997889efc386ee88510314ffe21c9c5a662fa62f90",
+      "relations": [
+        "vs_public_ad_settlements"
+      ]
+    },
+    {
+      "path": "install/public-approved-photos.local.sql",
+      "sha256": "3293d3db4e943701b1c16a1a561fb153f41c760c03d10f88d58a9dcc4efabc51",
+      "relations": [
+        "vs_ad_review_photos",
+        "vs_public_bound_photos"
+      ]
+    },
+    {
+      "path": "install/public-grants.local.sql",
+      "sha256": "a41959d0cf55bd87369d25b8538b59c3552e01e793d7d1a0e23847504cf76f99",
+      "relations": [
+        "vs_public_ads",
+        "vs_public_categories"
+      ]
+    },
+    {
+      "path": "install/release/board_listing_ext.sql",
+      "sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b",
+      "relations": [
+        "vs_listing_ext"
+      ]
+    },
+    {
+      "path": "install/release/board_placement_identity.sql",
+      "sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+      "relations": [
+        "vs_device",
+        "vs_device_users",
+        "vs_settings"
+      ]
+    },
+    {
+      "path": "install/release/board_reviewed_photos.sql",
+      "sha256": "36565ef0826d4eaa3a663523683797f96be684e1676fcba4a55e7a52698c0ead",
+      "relations": [
+        "vs_ad_review_photos"
+      ]
+    },
+    {
+      "path": "install/review-corrections-grants.local.sql",
+      "sha256": "80547e69693c36077320043ce1d237508b1601988c4b9c17d48e8c34b07f94dc",
+      "relations": [
+        "vs_notifications"
+      ]
+    },
+    {
+      "path": "install/staff-placement-review-grants.local.sql",
+      "sha256": "224bf6a4f5e67e82dfecdc232f268389b51a563c101e34b399559a0d4dd75e94",
+      "relations": [
+        "vs_ad_review_photos",
+        "vs_listing_ext",
+        "vs_placement_quota",
+        "vs_settings"
+      ]
+    }
+  ]
+}

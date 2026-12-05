@@ -1,0 +1,57 @@
+{
+  "schema": "viksale.qa73.work-submission/v1",
+  "baseline_commit": "7d988dd1ee0fe626c6937d6f7c504486d5a09112",
+  "target_origin": "https://viksale-review-cc131013.tw1.ru",
+  "native_and_timeweb": {
+    "manifest": "inbox/qa73-native-timeweb-20261205-001.json",
+    "commit": "8fdfdae7a395a3ce2434dbebb403476e75ed9911",
+    "run_id": 47532889516,
+    "attempt": 1
+  },
+  "shop": {
+    "manifest": "inbox/qa73-commerce-concurrency-20261205-001.json",
+    "commit": "d62babab2b6bdadf65a12219057b6e50516740b3",
+    "run_id": 47532985190,
+    "attempt": 1
+  },
+  "policy": {
+    "qa72_accepted_checks_reused": true,
+    "timeweb_install": false,
+    "timeweb_db_write": false,
+    "timeweb_mail_send": false,
+    "main_domain_switch": false
+  },
+  "shop_and_timeweb_followup": {
+    "manifest": "inbox/qa73-shop-timeweb-20261205-002.json",
+    "commit": "7846cbc8fd396e9ec6976e241adb48584e86564e",
+    "run_id": 47534103555,
+    "attempt": 1
+  },
+  "board": {
+    "manifest": "inbox/qa73-board-20261205-001.json",
+    "upload_commit": "539e7bc7c29c0f97fd35794d077a6929358ff7f1",
+    "input_git_blob": "a2ead6c0b1cfc247c4b17bb7e6ed3c75fc4030e8",
+    "input_sha256": "2becdeb5a2ba03354ec5cec76fd035065911a1a2d30add75b5d5e0ff7b6cb4f5",
+    "commit": "167d9507546fb5fd6cecadfc08d9dc6d50dce39b",
+    "run_id": 47534116999,
+    "attempt": 1
+  },
+  "board_followup": {
+    "manifest": "inbox/qa73-board-20261205-002.json",
+    "upload_commit": "8250b9259302d34857544493bfb215b257f89323",
+    "input_git_blob": "f02956359c81214c47ce64cc09445e052a478462",
+    "input_sha256": "bde6ceee4f9c38b03ed43174ff60ab82f274c70bf7ea562c9f6bff76692c5ef3",
+    "commit": "25a75e522a6e1a23566c1dd6b60af7977703d95c",
+    "run_id": 47534823353,
+    "attempt": 1
+  },
+  "board_followup_003": {
+    "manifest": "inbox/qa73-board-20261205-003.json",
+    "upload_commit": "9e16d93dbd13420623f966e85b6ffa3b04bd5b23",
+    "input_git_blob": "813c97ed1b1f6ea406c93bbc5d07a0f915f81376",
+    "input_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+    "commit": "f7f2fb0ded61477d814a69a7f8c9c497da832e58",
+    "run_id": 47535676570,
+    "attempt": 1
+  }
+}

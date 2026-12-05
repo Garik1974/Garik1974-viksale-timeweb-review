@@ -1,0 +1,17 @@
+{
+  "schema": "viksale.qa73.board.run001-diagnosis/v1",
+  "status": "BLOCKED",
+  "phase": "before placement-quota.sql; after seven successful DDL files",
+  "native_scenario_started": false,
+  "reason": "DDL_SCHEMA_ESCAPE",
+  "root_cause": "QA72 harness regex treated native column source ENUM(...) NOT NULL as mysql client SOURCE command",
+  "matched_keyword": "source",
+  "source_line": "  source        ENUM('free','launch_private','launch_biz','vip_extra','ultra_extra','slot','single','ppr','lost_found','resume') NOT NULL,",
+  "application_or_ddl_defect_proven": false,
+  "stale_mysql2002": "Transient early startup polling record retained in harness diagnostic; subsequent seven DDL statements succeeded. It is not the final blocker.",
+  "cleanup_ok": true,
+  "wsl_cleanup_ok": true,
+  "next_step": "Run separate002 with command guard column recognition, precise pre-guard phase and stale diagnostic clearing; originalSQL/PHPunchanged",
+  "result_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/cdc03717b222f799646a3db80e21e36c239e05b0/persistent-results/47534116999/tasks/qa73-board-20261205-001/artifacts/qa73-board.json",
+  "diff": "evidence/QA73-BOARD-002-HARNESS.diff"
+}

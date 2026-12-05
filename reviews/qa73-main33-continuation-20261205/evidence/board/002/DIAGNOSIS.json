@@ -1,0 +1,19 @@
+{
+  "schema": "viksale.qa73.board.run002-diagnosis/v1",
+  "status": "BLOCKED",
+  "phase": "SYNTHETIC_FIXTURES",
+  "native_scenario_started": false,
+  "reason": "PRIVATE_CHILD_NONZERO",
+  "mysql_error": 1364,
+  "sqlstate": "HY000",
+  "root_cause_by_pinned_schema_and_fixture_comparison": "users.username VARCHAR(60) NOT NULL has no DEFAULT, omitted from synthetic staff INSERT. This is the only required-column gap among all eight seed tables.",
+  "primary_artifact_names_column": false,
+  "original_ddl_files_executed": 15,
+  "application_or_ddl_defect_proven": false,
+  "cleanup_ok": true,
+  "wsl_cleanup_ok": true,
+  "next_step": "Run separate003 with synthetic username and identifier-only diagnostic; exactSQL/PHPunchanged",
+  "result_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/fba59638f0172abe551bea40e4e527f3b26480ba/persistent-results/47534823353/tasks/qa73-board-20261205-002/artifacts/qa73-board.json",
+  "diff": "evidence/QA73-BOARD-003-HARNESS.diff",
+  "fixture_audit": "evidence/QA73-BOARD-003-FIXTURE-CHECK.json"
+}

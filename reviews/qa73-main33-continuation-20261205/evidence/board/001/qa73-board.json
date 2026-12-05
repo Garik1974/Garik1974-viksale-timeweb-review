@@ -1,0 +1,97 @@
+{
+  "schema": "viksale.qa73.board.native/v1",
+  "status": "BLOCKED",
+  "phase": "FIXTURE",
+  "secrets_emitted": false,
+  "timeweb_requests": 0,
+  "external_mail_sent": false,
+  "real_payments": false,
+  "production_data_read": false,
+  "application_php_changed": false,
+  "native_login_exercised": false,
+  "native_scenario_started": false,
+  "service_writes_scope": "fresh private fixture only",
+  "ddl_source_executed_originally": false,
+  "reused_qa72_tests": [
+    "255 file preflight",
+    "code and session until /account/",
+    "nine CSS/JS",
+    "appearance",
+    "rollback"
+  ],
+  "fixture_application_privileges": "synthetic client/placement/staff/security_writer DML; public exact source view grants",
+  "timeweb_rights_proven_by_this_run": false,
+  "original_ddl_files": 15,
+  "original_missing_relations_recovered": 11,
+  "source_archive_sha256": "68f2c64ff6504631c62a8a4531081d6654a66fe1cbe7f12236be1a8fe6c4d39e",
+  "synthetic_seed_sha256": "2cc14632ee7f72df10164dc189bb00aa51cfcc5dbd54360a8634a258b69352c6",
+  "draft_input_sha256": "5b35cba69ab6519a223b8f1dd0fb9dcd0146c77b2321bf27318769a283a71976",
+  "ddl_binding_adaptations": [
+    "source schema to fresh qa72board random schema",
+    "public/placement/staff principals to fresh random users",
+    "locked view and edge definers to fresh random locked users"
+  ],
+  "native_data_support": [
+    "private/submit/addad_schemas.json",
+    "private/submit/addad_hints.json"
+  ],
+  "runtime_phase": "DDL:release/board_listing_ext.sql",
+  "last_child_failure": {
+    "exit_code": 1,
+    "binary": "mysql",
+    "mysql_error": 2002,
+    "sqlstate": "HY000"
+  },
+  "ddl_execution": [
+    {
+      "path": "schema.local.sql",
+      "original_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "adapted_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "client-security-history.local.sql",
+      "original_sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d",
+      "adapted_sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "release/board_chat_privacy.sql",
+      "original_sha256": "ad0aafa8fa2b9fd17c037392fa66978c09d81d20c3a802f6213c884fcb89ee04",
+      "adapted_sha256": "ad0aafa8fa2b9fd17c037392fa66978c09d81d20c3a802f6213c884fcb89ee04",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "release/board_draft_settlements.sql",
+      "original_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+      "adapted_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "placement-location.sql",
+      "original_sha256": "d0e88520ab8ad9ba9a18dad76b707f0f3d78e56cbf4577d07c9bf77f17314a7e",
+      "adapted_sha256": "d0e88520ab8ad9ba9a18dad76b707f0f3d78e56cbf4577d07c9bf77f17314a7e",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "release/board_placement_identity.sql",
+      "original_sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+      "adapted_sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+      "executed_in_fresh_private_schema": true
+    },
+    {
+      "path": "release/board_listing_ext.sql",
+      "original_sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b",
+      "adapted_sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b",
+      "executed_in_fresh_private_schema": true
+    }
+  ],
+  "reason": "DDL_SCHEMA_ESCAPE",
+  "cleanup_ok": true,
+  "cleanup": {
+    "attempted": true,
+    "processes_stopped": true,
+    "private_tree_removed": true,
+    "otp_ram_cleared": true
+  }
+}

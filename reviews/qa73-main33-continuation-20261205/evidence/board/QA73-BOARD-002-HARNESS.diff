@@ -1,0 +1,29 @@
+--- 001/harness/fixture_setup.py
++++ 002/harness/fixture_setup.py
+@@ -97,13 +97,13 @@
+                 **{"vs_new_board_"+role:account["username"] for role,account in accounts.items()}}
+     runtime.ddl_receipts = []
+     for name, raw in ddls:
++        runtime.phase = "DDL:"+name
+         data = raw
+         for original, replacement in bindings.items():
+             data = data.replace(original, replacement)
+         need("viksale_board_20261115" not in data and "vs_new_board_" not in data,
+              "SOURCE_BINDING_NOT_ADAPTED")
+-        need(not re.search(r"(?im)^\s*(?:USE\b|SOURCE\b|\\[!.]|DROP\s+DATABASE\b)",data),"DDL_SCHEMA_ESCAPE")
+-        runtime.phase = "DDL:"+name
++        need(not re.search(r"(?im)^\s*(?:USE\b|SOURCE\b(?![ \t]+ENUM[ \t]*\()|\\[!.]|DROP\s+DATABASE\b)",data),"DDL_SCHEMA_ESCAPE")
+         runtime.admin(data,database=database)
+         runtime.ddl_receipts.append({"path":name,"original_sha256":digest(raw.encode()),
+                                      "adapted_sha256":digest(data.encode()),"executed_in_fresh_private_schema":True})
+--- 001/harness/run.py
++++ 002/harness/run.py
+@@ -58,6 +58,8 @@
+    self.last_child_failure={'exit_code':result.returncode,'binary':Path(str(argv[0])).name}
+    if error:self.last_child_failure.update(mysql_error=int(error[1]),sqlstate=error[2].decode())
+    raise RuntimeFailure('PRIVATE_CHILD_NONZERO')
++  if check and result.returncode == 0 and hasattr(self,'last_child_failure'):
++   del self.last_child_failure
+   return result
+ 
+ def diagnostics(runtime,report):

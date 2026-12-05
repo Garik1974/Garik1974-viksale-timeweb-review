@@ -1,0 +1,74 @@
+{
+  "schema": "viksale.qa73.board.harness-guard-check/v1",
+  "status": "PASS",
+  "application_php_changes": 0,
+  "ddl_changes": 0,
+  "ddl_cases": [
+    {
+      "file": "inputs/ddl/schema.local.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/client-security-history.local.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/public-local-test-photo-view.local.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/public-ad-settlements.local.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/public-grants.local.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/placement-quota.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/placement-location.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/placement-new-seller.local.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/public-approved-photos.local.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/client-notifications.local.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/release/board_listing_ext.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/release/board_placement_identity.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/release/board_draft_settlements.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/release/board_chat_privacy.sql",
+      "false_positive": false
+    },
+    {
+      "file": "inputs/ddl/release/board_reviewed_photos.sql",
+      "false_positive": false
+    }
+  ],
+  "mysql_command_rejection_cases": 6,
+  "native_source_enum_column_accepted": true,
+  "syntax_parse_python_files": 3,
+  "previous_blocker": "SOURCE column false positive in MySQL client-command guard",
+  "stale_child_failure_cleared_after_success": true,
+  "phase_set_before_guard": true
+}

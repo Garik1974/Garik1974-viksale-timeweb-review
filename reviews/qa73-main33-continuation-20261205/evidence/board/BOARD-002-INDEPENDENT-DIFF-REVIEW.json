@@ -1,0 +1,34 @@
+{
+  "schema": "viksale.qa73.board-002-independent-diff-review/v1",
+  "status": "PASS_WITH_LIMITS",
+  "application_executed": false,
+  "reviewer_mutated_inputs": false,
+  "broad_suites_repeated": false,
+  "base_input": "qa73-input",
+  "next_input": "qa73-input-002",
+  "changed_files": [
+    {
+      "path": "harness/fixture_setup.py",
+      "old_sha256": "bc4386ad2134ebee39e378e95a12c0320a4b38aae8a46e75ee4160a62a7fe10d",
+      "new_sha256": "97c81ca28c2b95dd679f931efb8c8e51edbbfe50582d2b0b297f62f99383e2e1"
+    },
+    {
+      "path": "harness/run.py",
+      "old_sha256": "9f150067e741996682c2ee65805c0d45925dab5030dd1ce8c70ae0c477a64dfa",
+      "new_sha256": "0894f17598a90728cd8e65b4ac9ff6346c9c77289b82a099770c1413fc57db35"
+    }
+  ],
+  "entry_task_id_only_change": true,
+  "entry_002_sha256": "6aba8c0cbefbc376a35487f6e3fa63a98a37e1d4034c8a33e35ec54ab5037856",
+  "findings": [
+    "Guard change exempts the observed placement-quota.sql:13 source ENUM(...) column from the SOURCE-command match. USE, backslash commands and DROP DATABASE alternatives unchanged.",
+    "DDL phase is set before binding and escape guards, so the failing source file is now attributed correctly.",
+    "A successful checked child command clears the previous child failure; a new failing checked command still records code/class before raising.",
+    "All application PHP, SQL, config pins and same-ID acceptance logic remain byte-identical across the two input trees."
+  ],
+  "mandatory_fixes": [],
+  "limits": [
+    "This is a narrow static diff review, not a native execution result.",
+    "The lexical guard is intentionally narrow for SHA-pinned DDL, not a general SQL parser. Source file closure and native same-ID acceptance still need actual run outcome."
+  ]
+}

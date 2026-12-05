@@ -1,0 +1,647 @@
+{
+  "schema": "viksale.qa73.board-original-ddl-recovery/v1",
+  "status": "PASS",
+  "source_scope": "Authorized repository code artifacts; no live schema or business data exported",
+  "baseline_report_commit": "7d988dd1ee0fe626c6937d6f7c504486d5a09112",
+  "source_bundle": {
+    "url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/d9206ffad84c44dda81f611d99afa484/BOARD_SQL_SOURCE.json",
+    "commit": "f6371e3c8669c0254ce4200ade1bafca4822c1f3",
+    "bytes": 322207,
+    "sha256": "a89f4faf563c591b153dfcbacd94489d51bf99b238b8a0b9a998c8533696ebd1",
+    "schema": "viksale-full-board-native-install-sources/v1",
+    "executed": false,
+    "members_verified": 74,
+    "verification": "All member UTF-8 bytes match size_bytes and sha256; independently cross-checked by root"
+  },
+  "objects": [
+    {
+      "object": "vs_ad_review_photos",
+      "kind": "TABLE",
+      "status": "PASS_SOURCE_FOUND",
+      "source_url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/d9206ffad84c44dda81f611d99afa484/BOARD_SQL_SOURCE.json",
+      "source_repository": "Garik1974/chatgpt-cloud-agent",
+      "source_commit": "f6371e3c8669c0254ce4200ade1bafca4822c1f3",
+      "source_job_id": "d9206ffad84c44dda81f611d99afa484",
+      "source_member": "install/release/board_reviewed_photos.sql",
+      "source_member_bytes": 1194,
+      "source_member_sha256": "36565ef0826d4eaa3a663523683797f96be684e1676fcba4a55e7a52698c0ead",
+      "source_originally_executed": false,
+      "php_compatibility": "PASS_STATIC",
+      "php_evidence": [
+        {
+          "path": "private/placement-photos/PlacementPhotoModeration.php",
+          "sha256": "437ddb16514c97f4b9d0b43e99f05315b60b1ceb355f97b874bf5cc359e47c80",
+          "lines_containing_object": [
+            55
+          ]
+        },
+        {
+          "path": "private/placement-photos/PendingPhotoReview.php",
+          "sha256": "77b2c34b8d1d76706f3a655e6a2338664e758246ce3c7d719da292d11d6a5881",
+          "lines_containing_object": []
+        }
+      ],
+      "compatibility_detail": "INSERT matches ad_id/moderation_id/photo_id/draft_id/owner_id/position/rotation and both SHA256 digests. Native 1..10 position and 0,90,180,270 rotation fit CHECK constraints; unique photo position/file bind review evidence.",
+      "compatibility_detail_ru": "Нативный INSERT передаёт все исходные поля: объявление, решение модерации, фото, черновик, владельца, позицию, поворот и два SHA256. Диапазон позиции 1–10 и повороты 0/90/180/270 соответствуют CHECK; уникальность позиции и файла привязывает доказательство к решению."
+    },
+    {
+      "object": "vs_device",
+      "kind": "TABLE",
+      "status": "PASS_SOURCE_FOUND",
+      "source_url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/d9206ffad84c44dda81f611d99afa484/BOARD_SQL_SOURCE.json",
+      "source_repository": "Garik1974/chatgpt-cloud-agent",
+      "source_commit": "f6371e3c8669c0254ce4200ade1bafca4822c1f3",
+      "source_job_id": "d9206ffad84c44dda81f611d99afa484",
+      "source_member": "install/release/board_placement_identity.sql",
+      "source_member_bytes": 1212,
+      "source_member_sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+      "source_originally_executed": false,
+      "php_compatibility": "PASS_STATIC",
+      "php_evidence": [
+        {
+          "path": "private/placement-quota/PlacementDevice.php",
+          "sha256": "5879fe834454703e011ee170e08f592073db9a46534b09c65f3775e2eff0f700",
+          "lines_containing_object": [
+            49,
+            58,
+            63
+          ]
+        },
+        {
+          "path": "private/placement-quota/RelatedProfiles.php",
+          "sha256": "68d726827adf3ce8a949c11afc2a9f9a3e76d49750e4396ccad9be64be089aea",
+          "lines_containing_object": [
+            31,
+            99,
+            100,
+            101
+          ]
+        }
+      ],
+      "compatibility_detail": "UUID device_id CHAR(36), ua_hash CHAR(64), IP VARBINARY(16), timestamps match native device writes and linked-profile SELECTs.",
+      "historical_v7_corroboration": {
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%9E%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE%20%D1%80%D0%B0%D0%BD%D0%B5%D0%B5%20%2811%E2%80%9315.10%29/2026-10-11%2009-09%20%E2%80%94%20%D0%9F%D0%BE%D0%BB%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%20%D0%A2%D0%97%20v7%20%28%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0%2C%20%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%D1%8B%2C%20%D0%92%D0%B8%D0%BA%D0%9A%D0%BE%D0%B9%D0%BD%29/%E2%AD%90_%D0%9E%D0%A2%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%A2%D0%AC_%D0%92%D0%98%D0%9A%D0%A2%D0%9E%D0%A0%D0%A3_%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB.zip",
+        "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "archive_sha256": "08ae3f57383fac4812ebdb167af3748ef1b5cbee12ea6e44363f577e6c7c3298",
+        "member": "ОТПРАВИТЬ_ВИКТОРУ_ВикСейл/ВикСейл_для_Виктора_v7/5_Внедрение_макеты_и_ТЗ/01_ТЗ_внедрение_v7_подробно.md",
+        "member_sha256": "7f2c8320f93ab5e8cb0b612f4433090d60df93be08d3b6fee0c654470260d76a",
+        "sql_block": {
+          "relation": "vs_device",
+          "start_line": 959,
+          "end_line": 967,
+          "bytes": 725,
+          "sha256": "53f6e5daf20761c051696d0fde07b807779d1e2b5a369799525b68e5fe299be7",
+          "path": "sources/exact-ddl/vs_device.sql"
+        },
+        "same_ddl_after_comments_whitespace_and_if_not_exists_normalization": true
+      },
+      "compatibility_detail_ru": "Запись UUID устройства, SHA256 браузера, IP в VARBINARY(16) и времён совпадает с PlacementDevice; RelatedProfiles использует те же имена при обходе связей."
+    },
+    {
+      "object": "vs_device_users",
+      "kind": "TABLE",
+      "status": "PASS_SOURCE_FOUND",
+      "source_url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/d9206ffad84c44dda81f611d99afa484/BOARD_SQL_SOURCE.json",
+      "source_repository": "Garik1974/chatgpt-cloud-agent",
+      "source_commit": "f6371e3c8669c0254ce4200ade1bafca4822c1f3",
+      "source_job_id": "d9206ffad84c44dda81f611d99afa484",
+      "source_member": "install/release/board_placement_identity.sql",
+      "source_member_bytes": 1212,
+      "source_member_sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+      "source_originally_executed": false,
+      "php_compatibility": "PASS_STATIC",
+      "php_evidence": [
+        {
+          "path": "private/placement-quota/PlacementDevice.php",
+          "sha256": "5879fe834454703e011ee170e08f592073db9a46534b09c65f3775e2eff0f700",
+          "lines_containing_object": [
+            63
+          ]
+        },
+        {
+          "path": "private/placement-quota/RelatedProfiles.php",
+          "sha256": "68d726827adf3ce8a949c11afc2a9f9a3e76d49750e4396ccad9be64be089aea",
+          "lines_containing_object": [
+            31,
+            99,
+            101
+          ]
+        }
+      ],
+      "compatibility_detail": "Composite PRIMARY KEY(device_id,user_id) matches idempotent native link inserts and graph traversal. User IDs fit unsigned BIGINT; native input restricts signed INT range.",
+      "historical_v7_corroboration": {
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%9E%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE%20%D1%80%D0%B0%D0%BD%D0%B5%D0%B5%20%2811%E2%80%9315.10%29/2026-10-11%2009-09%20%E2%80%94%20%D0%9F%D0%BE%D0%BB%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%20%D0%A2%D0%97%20v7%20%28%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0%2C%20%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%D1%8B%2C%20%D0%92%D0%B8%D0%BA%D0%9A%D0%BE%D0%B9%D0%BD%29/%E2%AD%90_%D0%9E%D0%A2%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%A2%D0%AC_%D0%92%D0%98%D0%9A%D0%A2%D0%9E%D0%A0%D0%A3_%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB.zip",
+        "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "archive_sha256": "08ae3f57383fac4812ebdb167af3748ef1b5cbee12ea6e44363f577e6c7c3298",
+        "member": "ОТПРАВИТЬ_ВИКТОРУ_ВикСейл/ВикСейл_для_Виктора_v7/5_Внедрение_макеты_и_ТЗ/01_ТЗ_внедрение_v7_подробно.md",
+        "member_sha256": "7f2c8320f93ab5e8cb0b612f4433090d60df93be08d3b6fee0c654470260d76a",
+        "sql_block": {
+          "relation": "vs_device_users",
+          "start_line": 969,
+          "end_line": 976,
+          "bytes": 448,
+          "sha256": "5e9f0bd680c0051e5c5e5f5c078d114328920e39a918af6e3e5c57091ca86ae8",
+          "path": "sources/exact-ddl/vs_device_users.sql"
+        },
+        "same_ddl_after_comments_whitespace_and_if_not_exists_normalization": true
+      },
+      "compatibility_detail_ru": "Составной PRIMARY KEY(device_id,user_id) соответствует идемпотентной записи связей и последующему обходу профилей. BIGINT UNSIGNED принимает ID пользователя; входные ID PHP ограничены signed INT."
+    },
+    {
+      "object": "vs_listing_ext",
+      "kind": "TABLE",
+      "status": "PASS_SOURCE_FOUND",
+      "source_url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/d9206ffad84c44dda81f611d99afa484/BOARD_SQL_SOURCE.json",
+      "source_repository": "Garik1974/chatgpt-cloud-agent",
+      "source_commit": "f6371e3c8669c0254ce4200ade1bafca4822c1f3",
+      "source_job_id": "d9206ffad84c44dda81f611d99afa484",
+      "source_member": "install/release/board_listing_ext.sql",
+      "source_member_bytes": 1934,
+      "source_member_sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b",
+      "source_originally_executed": false,
+      "php_compatibility": "PASS_STATIC",
+      "php_evidence": [
+        {
+          "path": "private/placement-quota/PrivateGoodsSubmission.php",
+          "sha256": "d4a83b61c525fc27bdf8c5f511df24bf6bd4a7c415c990b66bbb45df3cf7debd",
+          "lines_containing_object": [
+            128,
+            165,
+            185
+          ]
+        },
+        {
+          "path": "private/placement-quota/NormalGoodsModeration.php",
+          "sha256": "f2a28210b684aa15b3e1d0c34f402249d2cd9ca2fb2e5a8fda54ea869684c78e",
+          "lines_containing_object": [
+            35,
+            107
+          ]
+        }
+      ],
+      "compatibility_detail": "Own goods submission writes listing_id,user_id,seller_kind,limit_key,item_kind,price_group,biz_group,launch_group,placement_source. Native moderation requires matching free source and updates first_published_at; original enum/default definitions cover both operations.",
+      "historical_v7_corroboration": {
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%9E%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE%20%D1%80%D0%B0%D0%BD%D0%B5%D0%B5%20%2811%E2%80%9315.10%29/2026-10-11%2009-09%20%E2%80%94%20%D0%9F%D0%BE%D0%BB%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%20%D0%A2%D0%97%20v7%20%28%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0%2C%20%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%D1%8B%2C%20%D0%92%D0%B8%D0%BA%D0%9A%D0%BE%D0%B9%D0%BD%29/%E2%AD%90_%D0%9E%D0%A2%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%A2%D0%AC_%D0%92%D0%98%D0%9A%D0%A2%D0%9E%D0%A0%D0%A3_%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB.zip",
+        "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "archive_sha256": "08ae3f57383fac4812ebdb167af3748ef1b5cbee12ea6e44363f577e6c7c3298",
+        "member": "ОТПРАВИТЬ_ВИКТОРУ_ВикСейл/ВикСейл_для_Виктора_v7/5_Внедрение_макеты_и_ТЗ/01_ТЗ_внедрение_v7_подробно.md",
+        "member_sha256": "7f2c8320f93ab5e8cb0b612f4433090d60df93be08d3b6fee0c654470260d76a",
+        "sql_block": {
+          "relation": "vs_listing_ext",
+          "start_line": 796,
+          "end_line": 818,
+          "bytes": 1859,
+          "sha256": "d1f11de0e2ce27c4a2c3d13756cc270f12b4f0ca8e038bbf3302860a5a526f01",
+          "path": "sources/exact-ddl/vs_listing_ext.sql"
+        },
+        "same_ddl_after_comments_whitespace_and_if_not_exists_normalization": true
+      },
+      "compatibility_detail_ru": "Подача записывает собственника, категорийный limit_key/item_kind, группы goods и placement_source. Модерация сверяет те же значения для free и меняет first_published_at; поля, enum и defaults исходного определения подходят."
+    },
+    {
+      "object": "vs_notifications",
+      "kind": "TABLE",
+      "status": "PASS_SOURCE_FOUND",
+      "source_url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/d9206ffad84c44dda81f611d99afa484/BOARD_SQL_SOURCE.json",
+      "source_repository": "Garik1974/chatgpt-cloud-agent",
+      "source_commit": "f6371e3c8669c0254ce4200ade1bafca4822c1f3",
+      "source_job_id": "d9206ffad84c44dda81f611d99afa484",
+      "source_member": "install/client-notifications.local.sql",
+      "source_member_bytes": 1108,
+      "source_member_sha256": "e05523aec705ab234eabb926cff47d87ede6e7edda8ad77bc6fcc3a55cf640cd",
+      "source_originally_executed": false,
+      "php_compatibility": "PASS_STATIC",
+      "php_evidence": [
+        {
+          "path": "private/AdModeration.php",
+          "sha256": "1a70dcaea011873ef7224a084a4a701fb85d8a75f579490351e7273944bb9851",
+          "lines_containing_object": [
+            164
+          ]
+        },
+        {
+          "path": "private/placement-quota/NewSellerDailyQuota.php",
+          "sha256": "969106f6123a992d8fdef9d05aa2940c57265ba8224c448ae800abe6219e9b82",
+          "lines_containing_object": [
+            94
+          ]
+        }
+      ],
+      "compatibility_detail": "Native moderation inserts user_id/type/title/body/link/dedup_key/created_at; columns and unique dedup_key are exact. email_sent default 0 does not establish a mail transport.",
+      "historical_v7_corroboration": {
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%9E%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE%20%D1%80%D0%B0%D0%BD%D0%B5%D0%B5%20%2811%E2%80%9315.10%29/2026-10-11%2009-09%20%E2%80%94%20%D0%9F%D0%BE%D0%BB%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%20%D0%A2%D0%97%20v7%20%28%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0%2C%20%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%D1%8B%2C%20%D0%92%D0%B8%D0%BA%D0%9A%D0%BE%D0%B9%D0%BD%29/%E2%AD%90_%D0%9E%D0%A2%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%A2%D0%AC_%D0%92%D0%98%D0%9A%D0%A2%D0%9E%D0%A0%D0%A3_%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB.zip",
+        "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "archive_sha256": "08ae3f57383fac4812ebdb167af3748ef1b5cbee12ea6e44363f577e6c7c3298",
+        "member": "ОТПРАВИТЬ_ВИКТОРУ_ВикСейл/ВикСейл_для_Виктора_v7/5_Внедрение_макеты_и_ТЗ/01_ТЗ_внедрение_v7_подробно.md",
+        "member_sha256": "7f2c8320f93ab5e8cb0b612f4433090d60df93be08d3b6fee0c654470260d76a",
+        "sql_block": {
+          "relation": "vs_notifications",
+          "start_line": 1578,
+          "end_line": 1591,
+          "bytes": 675,
+          "sha256": "4aa6b152258cd85d11b87afb17ae82a3d1ef3ab232114b9802741b1bc6a74f40",
+          "path": "sources/exact-ddl/vs_notifications.sql"
+        },
+        "same_ddl_after_comments_whitespace_and_if_not_exists_normalization": true
+      },
+      "compatibility_detail_ru": "Нативная модерация вставляет user_id/type/title/body/link/dedup_key/created_at; исходное определение содержит их и уникальный dedup_key. Значение email_sent по умолчанию 0 само по себе не подтверждает почтовый транспорт."
+    },
+    {
+      "object": "vs_placement_quota",
+      "kind": "TABLE",
+      "status": "PASS_SOURCE_FOUND",
+      "source_url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/d9206ffad84c44dda81f611d99afa484/BOARD_SQL_SOURCE.json",
+      "source_repository": "Garik1974/chatgpt-cloud-agent",
+      "source_commit": "f6371e3c8669c0254ce4200ade1bafca4822c1f3",
+      "source_job_id": "d9206ffad84c44dda81f611d99afa484",
+      "source_member": "install/placement-quota.sql",
+      "source_member_bytes": 2028,
+      "source_member_sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd",
+      "source_originally_executed": false,
+      "php_compatibility": "PASS_STATIC",
+      "php_evidence": [
+        {
+          "path": "private/placement-quota/PrivateGoodsSubmission.php",
+          "sha256": "d4a83b61c525fc27bdf8c5f511df24bf6bd4a7c415c990b66bbb45df3cf7debd",
+          "lines_containing_object": [
+            149,
+            175,
+            184,
+            189
+          ]
+        },
+        {
+          "path": "private/placement-quota/NormalGoodsModeration.php",
+          "sha256": "f2a28210b684aa15b3e1d0c34f402249d2cd9ca2fb2e5a8fda54ea869684c78e",
+          "lines_containing_object": [
+            57,
+            87,
+            101
+          ]
+        },
+        {
+          "path": "private/placement-quota/NewSellerDailyQuota.php",
+          "sha256": "969106f6123a992d8fdef9d05aa2940c57265ba8224c448ae800abe6219e9b82",
+          "lines_containing_object": [
+            66,
+            77
+          ]
+        }
+      ],
+      "compatibility_detail": "Source free and status reserved -> used exist in enums; linked listing/user, limit key/item kind, published_at and counts_until match the normal moderation transaction and rolling window reads.",
+      "historical_v7_corroboration": {
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%9E%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE%20%D1%80%D0%B0%D0%BD%D0%B5%D0%B5%20%2811%E2%80%9315.10%29/2026-10-11%2009-09%20%E2%80%94%20%D0%9F%D0%BE%D0%BB%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%20%D0%A2%D0%97%20v7%20%28%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0%2C%20%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%D1%8B%2C%20%D0%92%D0%B8%D0%BA%D0%9A%D0%BE%D0%B9%D0%BD%29/%E2%AD%90_%D0%9E%D0%A2%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%A2%D0%AC_%D0%92%D0%98%D0%9A%D0%A2%D0%9E%D0%A0%D0%A3_%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB.zip",
+        "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "archive_sha256": "08ae3f57383fac4812ebdb167af3748ef1b5cbee12ea6e44363f577e6c7c3298",
+        "member": "ОТПРАВИТЬ_ВИКТОРУ_ВикСейл/ВикСейл_для_Виктора_v7/5_Внедрение_макеты_и_ТЗ/01_ТЗ_внедрение_v7_подробно.md",
+        "member_sha256": "7f2c8320f93ab5e8cb0b612f4433090d60df93be08d3b6fee0c654470260d76a",
+        "sql_block": {
+          "relation": "vs_placement_quota",
+          "start_line": 1252,
+          "end_line": 1278,
+          "bytes": 1875,
+          "sha256": "2eca5435b1f75eb494954a0b4ee9dc0d6e5116430d5430faf5502097eeaa697d",
+          "path": "sources/exact-ddl/vs_placement_quota.sql"
+        },
+        "same_ddl_after_comments_whitespace_and_if_not_exists_normalization": true
+      },
+      "compatibility_detail_ru": "В исходных enum имеются источник free и переход reserved → used. listing_id/user_id, limit_key/item_kind, published_at и counts_until совпадают с транзакцией обычной модерации и запросами скользящего окна."
+    },
+    {
+      "object": "vs_public_ad_settlements",
+      "kind": "VIEW",
+      "status": "PASS_SOURCE_FOUND",
+      "source_url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/d9206ffad84c44dda81f611d99afa484/BOARD_SQL_SOURCE.json",
+      "source_repository": "Garik1974/chatgpt-cloud-agent",
+      "source_commit": "f6371e3c8669c0254ce4200ade1bafca4822c1f3",
+      "source_job_id": "d9206ffad84c44dda81f611d99afa484",
+      "source_member": "install/public-ad-settlements.local.sql",
+      "source_member_bytes": 3005,
+      "source_member_sha256": "adf51add6996a51e8c2aee997889efc386ee88510314ffe21c9c5a662fa62f90",
+      "source_originally_executed": false,
+      "php_compatibility": "PASS_STATIC",
+      "php_evidence": [
+        {
+          "path": "private/placement-location/PublishedSettlementLocation.php",
+          "sha256": "2bbb3ce63be35ec441734692bd2a770bf769001824fc7a15dcf66e7e89f8b855",
+          "lines_containing_object": [
+            30
+          ]
+        }
+      ],
+      "compatibility_detail": "SELECT ad_id,id,name,type_short,region_name,district_id,district_name exactly matches native optional location projection. Source limits visibility to active/unexpired non-chat-private ads; synthetic tested ad is chat-private and does not expose location.",
+      "compatibility_detail_ru": "Поля ad_id,id,name,type_short,region_name,district_id,district_name точно соответствуют публичной проекции PHP. Условие исходного view показывает географию только активных, неистёкших, не chat-private объявлений. Тестовое объявление chat-private; его география публично не раскрывается."
+    },
+    {
+      "object": "vs_public_ads",
+      "kind": "VIEW",
+      "status": "PASS_SOURCE_FOUND",
+      "source_url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/d9206ffad84c44dda81f611d99afa484/BOARD_SQL_SOURCE.json",
+      "source_repository": "Garik1974/chatgpt-cloud-agent",
+      "source_commit": "f6371e3c8669c0254ce4200ade1bafca4822c1f3",
+      "source_job_id": "d9206ffad84c44dda81f611d99afa484",
+      "source_member": "install/public-grants.local.sql",
+      "source_member_bytes": 4678,
+      "source_member_sha256": "a41959d0cf55bd87369d25b8538b59c3552e01e793d7d1a0e23847504cf76f99",
+      "source_originally_executed": false,
+      "php_compatibility": "PASS_STATIC",
+      "php_evidence": [
+        {
+          "path": "public_html/src/PublicAdProvider.php",
+          "sha256": "9132502742a094a4a22bfb996eb8791075176af5e077f367b2aa36858b6ea917",
+          "lines_containing_object": [
+            62,
+            100,
+            204
+          ]
+        }
+      ],
+      "compatibility_detail": "All native public detail and related-ad projections are present; source active/unexpired predicate hides pending rows and source CASE expressions hide contact display fields for chat-only listings.",
+      "compatibility_detail_ru": "Присутствуют все поля, читаемые PublicAdProvider и связанными карточками. Исходный фильтр active/unexpired скрывает pending; CASE скрывает город и имя продавца для chat-only объявлений."
+    },
+    {
+      "object": "vs_public_bound_photos",
+      "kind": "VIEW",
+      "status": "PASS_SOURCE_FOUND",
+      "source_url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/d9206ffad84c44dda81f611d99afa484/BOARD_SQL_SOURCE.json",
+      "source_repository": "Garik1974/chatgpt-cloud-agent",
+      "source_commit": "f6371e3c8669c0254ce4200ade1bafca4822c1f3",
+      "source_job_id": "d9206ffad84c44dda81f611d99afa484",
+      "source_member": "install/public-approved-photos.local.sql",
+      "source_member_bytes": 2725,
+      "source_member_sha256": "3293d3db4e943701b1c16a1a561fb153f41c760c03d10f88d58a9dcc4efabc51",
+      "source_originally_executed": false,
+      "php_compatibility": "PASS_STATIC",
+      "php_evidence": [
+        {
+          "path": "public_html/src/PublishedListingPhotos.php",
+          "sha256": "ef0527f1e88ab1c38f445c8ae3f22e8aafb28908899bab0b6d4a1d0a3cd1ed29",
+          "lines_containing_object": [
+            16
+          ]
+        }
+      ],
+      "compatibility_detail": "Output ad_id/photo_id/file/file_sha256/position/rotation matches native media binding. Approved branch checks exact owner, draft, source hash, moderation version and pending-photo JSON. Tutorial union remains source-exact; scenario requires local_test=false.",
+      "compatibility_detail_ru": "Поля ad_id/photo_id/file/file_sha256/position/rotation совпадают с PublishedListingPhotos. Ветка approved связывает владельца, черновик, SHA исходного фото, актуальное решение модерации и JSON выбора фото. Учебная ветка UNION сохранена дословно; сценарий отдельно требует local_test=false."
+    },
+    {
+      "object": "vs_public_categories",
+      "kind": "VIEW",
+      "status": "PASS_SOURCE_FOUND",
+      "source_url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/d9206ffad84c44dda81f611d99afa484/BOARD_SQL_SOURCE.json",
+      "source_repository": "Garik1974/chatgpt-cloud-agent",
+      "source_commit": "f6371e3c8669c0254ce4200ade1bafca4822c1f3",
+      "source_job_id": "d9206ffad84c44dda81f611d99afa484",
+      "source_member": "install/public-grants.local.sql",
+      "source_member_bytes": 4678,
+      "source_member_sha256": "a41959d0cf55bd87369d25b8538b59c3552e01e793d7d1a0e23847504cf76f99",
+      "source_originally_executed": false,
+      "php_compatibility": "PASS_STATIC",
+      "php_evidence": [
+        {
+          "path": "public_html/src/PublicAdProvider.php",
+          "sha256": "9132502742a094a4a22bfb996eb8791075176af5e077f367b2aa36858b6ea917",
+          "lines_containing_object": [
+            62,
+            100
+          ]
+        }
+      ],
+      "compatibility_detail": "id,parent_id,title,slug,icon_svg,path,sort_order match public category joins; source is_active=1 predicate remains intact.",
+      "compatibility_detail_ru": "Поля id,parent_id,title,slug,icon_svg,path,sort_order соответствуют публичным соединениям категорий. Фильтр is_active=1 сохранён."
+    },
+    {
+      "object": "vs_settings",
+      "kind": "TABLE",
+      "status": "PASS_SOURCE_FOUND",
+      "source_url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/d9206ffad84c44dda81f611d99afa484/BOARD_SQL_SOURCE.json",
+      "source_repository": "Garik1974/chatgpt-cloud-agent",
+      "source_commit": "f6371e3c8669c0254ce4200ade1bafca4822c1f3",
+      "source_job_id": "d9206ffad84c44dda81f611d99afa484",
+      "source_member": "install/release/board_placement_identity.sql",
+      "source_member_bytes": 1212,
+      "source_member_sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+      "source_originally_executed": false,
+      "php_compatibility": "PASS_STATIC",
+      "php_evidence": [
+        {
+          "path": "private/placement-quota/LaunchPlacement.php",
+          "sha256": "d6fd0dacc8f96cdf01ea1f1ef33d10e1c39a9170160e1a8c0b1f5481bdd58188",
+          "lines_containing_object": [
+            20
+          ]
+        },
+        {
+          "path": "private/placement-quota/NewSellerDailyQuota.php",
+          "sha256": "969106f6123a992d8fdef9d05aa2940c57265ba8224c448ae800abe6219e9b82",
+          "lines_containing_object": [
+            32
+          ]
+        }
+      ],
+      "compatibility_detail": "JSON v keyed by VARCHAR190 k matches launch JSON mode and numeric new-seller policy reads. Canonical source placement-new-seller.local.sql seeds numeric JSON 3 and 7; fixture forces normal free mode through generated isolated config.",
+      "historical_v7_corroboration": {
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%9E%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE%20%D1%80%D0%B0%D0%BD%D0%B5%D0%B5%20%2811%E2%80%9315.10%29/2026-10-11%2009-09%20%E2%80%94%20%D0%9F%D0%BE%D0%BB%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%20%D0%A2%D0%97%20v7%20%28%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0%2C%20%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%D1%8B%2C%20%D0%92%D0%B8%D0%BA%D0%9A%D0%BE%D0%B9%D0%BD%29/%E2%AD%90_%D0%9E%D0%A2%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%A2%D0%AC_%D0%92%D0%98%D0%9A%D0%A2%D0%9E%D0%A0%D0%A3_%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB.zip",
+        "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "archive_sha256": "08ae3f57383fac4812ebdb167af3748ef1b5cbee12ea6e44363f577e6c7c3298",
+        "member": "ОТПРАВИТЬ_ВИКТОРУ_ВикСейл/ВикСейл_для_Виктора_v7/5_Внедрение_макеты_и_ТЗ/01_ТЗ_внедрение_v7_подробно.md",
+        "member_sha256": "7f2c8320f93ab5e8cb0b612f4433090d60df93be08d3b6fee0c654470260d76a",
+        "sql_block": {
+          "relation": "vs_settings",
+          "start_line": 753,
+          "end_line": 758,
+          "bytes": 268,
+          "sha256": "b06921bb1aae40178b4ffe3dca272ec016cf6b8b83901654b6501c7ff31f5d9b",
+          "path": "sources/exact-ddl/vs_settings.sql"
+        },
+        "same_ddl_after_comments_whitespace_and_if_not_exists_normalization": true
+      },
+      "compatibility_detail_ru": "JSON v с ключом VARCHAR190 подходит для launch-настроек и числовой политики нового продавца. Исходный placement-new-seller.local.sql задаёт JSON числа 3 и 7; fixture config включает обычный бесплатный режим."
+    }
+  ],
+  "exact_dependency_sources": [
+    {
+      "path": "public-local-test-photo-view.local.sql",
+      "git_blob": "c4f238e71b1d0400d2960459b1b94f1403ed609e",
+      "bytes": 1391,
+      "sha256": "bbdbb247c7c0c329e5f498f567afde44520337161a99fb592c5a79b15d27cd7b",
+      "url": "https://github.com/Garik1974/chatgpt-cloud-agent/blob/f6371e3c8669c0254ce4200ade1bafca4822c1f3/artifacts/c3619dca63ca44c7997fc2a7ce041f55/public-local-test-photo-view.local.sql",
+      "exact_base64": true
+    },
+    {
+      "path": "settlements_install.sql",
+      "git_blob": "2d98c7ff718976aa1e97031db76f4973b309a5ca",
+      "bytes": 6654,
+      "sha256": "0210509146ad50d4ed5287721bbe51123ea5f9a1f5d647f12c93dc355f454f4f",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/settlements_install.sql",
+      "exact_base64": true
+    },
+    {
+      "path": "city_suggest_install.sql",
+      "git_blob": "23957b9509bf5563bc35ac6626ad264b98acef69",
+      "bytes": 6445,
+      "sha256": "9fc717de62ed5a1fb63ca936e8db263c21dcdb107ed6bd7b5772b856e66c351f",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/city_suggest_install.sql",
+      "exact_base64": true
+    }
+  ],
+  "php_supporting_sources": [
+    {
+      "path": "private/submit/addad_hints.json",
+      "bytes": 6955,
+      "sha256": "aa02b406182107632618c622e4016c16b9f52068ab1d0f5a29874ec9164e214d",
+      "source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "bundle_member": "host/host-phase4-sources.json"
+    },
+    {
+      "path": "private/submit/addad_schemas.json",
+      "bytes": 17441,
+      "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914",
+      "source": "timeweb-fixed-allowlist",
+      "pin_kind": "full-source-manifest-sha256",
+      "bundle_member": "host/host-phase4-sources.json"
+    }
+  ],
+  "runtime_status": "PASS_NATIVE_HTTP_AND_SQL",
+  "nearest_next_step": "Read-only confirmation of actual Timeweb test bindings, PHP/MySQL versions, web/background principal rights and closed mail receiver remains separate. No target installation, write or email before test isolation is confirmed.",
+  "timeweb_reads": 0,
+  "timeweb_writes": 0,
+  "production_data_exported": false,
+  "ddl_reconstructed_from_php": false,
+  "runs": [
+    {
+      "run_id": 47534116999,
+      "status": "BLOCKED",
+      "phase": "FIXTURE before placement-quota.sql",
+      "reason": "DDL_SCHEMA_ESCAPE false positive on column source ENUM",
+      "result_commit": "cdc03717b222f799646a3db80e21e36c239e05b0",
+      "cleanup_ok": true,
+      "wsl_cleanup_ok": true
+    },
+    {
+      "run_id": 47534823353,
+      "status": "BLOCKED",
+      "task_id": "qa73-board-20261205-002",
+      "input_commit": "25a75e522a6e1a23566c1dd6b60af7977703d95c",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47534823353",
+      "phase": "SYNTHETIC_FIXTURES",
+      "mysql_error": 1364,
+      "reason": "missing users.username in synthetic staff INSERT",
+      "ddl_files_executed": 15,
+      "result_commit": "fba59638f0172abe551bea40e4e527f3b26480ba",
+      "cleanup_ok": true,
+      "wsl_cleanup_ok": true
+    },
+    {
+      "run_id": 47535676570,
+      "status": "PASS",
+      "task_id": "qa73-board-20261205-003",
+      "input_commit": "f7f2fb0ded61477d814a69a7f8c9c497da832e58",
+      "input_archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47535676570",
+      "phase": "FINISHED",
+      "native_status": "PASS_NATIVE_HTTP_AND_SQL",
+      "windows_status": "PASS",
+      "result_commit": "c7304059fae4776388eec947c445fc0ed2b8cd4b",
+      "ddl_files_executed": 15,
+      "http_steps_passed": 12,
+      "ad_id": 1,
+      "draft_id": 1,
+      "photo_id": 1,
+      "same_id": true,
+      "db_status": "active",
+      "pending_hidden": true,
+      "quota_count": 1,
+      "quota_status": "used",
+      "quota_source": "free",
+      "local_test": false,
+      "cleanup_ok": true,
+      "wsl_cleanup_ok": true,
+      "result_integrity": "PASS_GIT_BLOBS_AND_CRLF_RECONSTRUCTION",
+      "evidence_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c7304059fae4776388eec947c445fc0ed2b8cd4b/persistent-results/47535676570/tasks/qa73-board-20261205-003/artifacts/qa73-board.json"
+    }
+  ],
+  "native_ddl_execution_status": "PASS_15_OF_15_RUN003",
+  "isolated_runtime": {
+    "php": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+    "tls_verification": true,
+    "php_linted_files": 0,
+    "matches_timeweb_php_version": false,
+    "connections": "LOOPBACK_ONLY",
+    "mysql_datadir": "FRESH_EMPTY",
+    "mysql_native_aio": false,
+    "profile": "WSL1_SYNTHETIC",
+    "repeated_php_lint": false,
+    "timeweb_php_version_tested": false
+  },
+  "acceptance": {
+    "schema": "viksale.qa73.board.run003-acceptance/v1",
+    "status": "PASS",
+    "run_id": 47535676570,
+    "source_commit": "f7f2fb0ded61477d814a69a7f8c9c497da832e58",
+    "result_commit": "c7304059fae4776388eec947c445fc0ed2b8cd4b",
+    "native_status": "PASS_NATIVE_HTTP_AND_SQL",
+    "windows_status": "PASS",
+    "runtime": {
+      "php": "8.3.6",
+      "mysql": "8.0.46-0ubuntu0.24.04.5",
+      "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+      "tls_verification": true,
+      "php_linted_files": 0,
+      "matches_timeweb_php_version": false,
+      "connections": "LOOPBACK_ONLY",
+      "mysql_datadir": "FRESH_EMPTY",
+      "mysql_native_aio": false,
+      "profile": "WSL1_SYNTHETIC",
+      "repeated_php_lint": false,
+      "timeweb_php_version_tested": false
+    },
+    "original_missing_relations_recovered": 11,
+    "source_ddl_files_executed": 15,
+    "source_ddl_byte_hashes_match_frozen_inputs": true,
+    "http_step_count": 12,
+    "all_expected_http_statuses": true,
+    "ids": {
+      "draft_id": 1,
+      "photo_id": 1,
+      "ad_id": 1
+    },
+    "linkage_counts": {
+      "ads": 1,
+      "drafts": 1,
+      "photos": 1,
+      "moderation": 1,
+      "review_photos": 1
+    },
+    "same_id": true,
+    "pending_hidden": true,
+    "public_status": "active",
+    "public_photo_sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+    "quota": {
+      "count": 1,
+      "status": "used",
+      "source": "free"
+    },
+    "local_test": false,
+    "cleanup_ok": true,
+    "wsl_cleanup_ok": true,
+    "production_data_read": false,
+    "timeweb_requests": 0,
+    "external_mail_sent": false,
+    "real_payments": false,
+    "native_login_exercised": false,
+    "timeweb_environment_proven": false,
+    "source_urls": {
+      "summary.json": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c7304059fae4776388eec947c445fc0ed2b8cd4b/persistent-results/47535676570/summary.json",
+      "qa73-board.json": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c7304059fae4776388eec947c445fc0ed2b8cd4b/persistent-results/47535676570/tasks/qa73-board-20261205-003/artifacts/qa73-board.json",
+      "qa73-board-windows.json": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c7304059fae4776388eec947c445fc0ed2b8cd4b/persistent-results/47535676570/tasks/qa73-board-20261205-003/artifacts/qa73-board-windows.json",
+      "QA73-BOARD-SOURCE-PROVENANCE.json": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c7304059fae4776388eec947c445fc0ed2b8cd4b/persistent-results/47535676570/tasks/qa73-board-20261205-003/artifacts/QA73-BOARD-SOURCE-PROVENANCE.json"
+    },
+    "nearest_next_step": "Read-only confirmation of target Timeweb test bindings, PHP, principal rights and closed mail receiver remains separate; no target installation or writes are authorized until test isolation is confirmed."
+  },
+  "live_target_facts_proven": false,
+  "historical_php_supporting_source_note": "The source field names in php_supporting_sources are metadata inherited from already authorized QA65 inputs. This branch fetched that pinned GitHub input archive; it made zero Timeweb requests."
+}

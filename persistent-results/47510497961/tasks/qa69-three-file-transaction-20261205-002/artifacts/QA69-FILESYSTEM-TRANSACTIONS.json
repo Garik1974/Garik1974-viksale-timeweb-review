@@ -1,0 +1,85 @@
+{
+  "active_case": "unknown_after_rollback",
+  "application_tests_executed": false,
+  "callback_source_sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe",
+  "cases": {
+    "callback_directory_symlink": {
+      "directory_symlink_not_followed_for_write": true,
+      "operation": "BLOCKED",
+      "outside_target_set_sentinel_unchanged": true,
+      "status": "PASS"
+    },
+    "changed_before": {
+      "all_initial_bytes_and_identities_unchanged": true,
+      "operation": "BLOCKED",
+      "status": "PASS"
+    },
+    "controlled_after_manifest_failure": {
+      "backup_retained": true,
+      "created_callback_and_directory_removed": true,
+      "exact_before_bytes_and_attributes_restored": true,
+      "failure_hook": "AFTER_MANIFEST",
+      "operation": "APPLY_FAILED_ROLLED_BACK_VERIFIED",
+      "os_functions_monkeypatched": false,
+      "status": "PASS",
+      "verify_before": "VERIFIED_BEFORE"
+    },
+    "existing_callback": {
+      "all_initial_bytes_and_identities_unchanged": true,
+      "existing_callback_preserved": true,
+      "operation": "BLOCKED",
+      "status": "PASS"
+    },
+    "loader_symlink": {
+      "operation": "BLOCKED",
+      "outside_target_set_sentinel_unchanged": true,
+      "status": "PASS",
+      "symlink_not_followed_for_write": true
+    },
+    "normal_apply_verify_idempotency_rollback": {
+      "apply": "DEPLOYED_VERIFIED",
+      "apply_after_rollback": "BLOCKED",
+      "backup_retained": true,
+      "before_bytes_and_attributes_restored": true,
+      "created_callback_and_directory_removed": true,
+      "idempotent_targets_and_backup_unchanged": true,
+      "readback_exact": true,
+      "repeat_before_rollback": "ALREADY_APPLIED_VERIFIED",
+      "rollback": "ROLLED_BACK_VERIFIED",
+      "status": "PASS",
+      "terminal_reason": "OPERATION_ALREADY_ROLLED_BACK",
+      "terminal_refusal_preserved_state": true,
+      "verify_after": "VERIFIED_AFTER",
+      "verify_before": "VERIFIED_BEFORE"
+    },
+    "unknown_after_rollback": {
+      "complete_rollback_claimed": false,
+      "manifest_callback_backup_and_journal_unchanged": true,
+      "operation": "STOP_PARTIAL_REQUIRES_INSPECTION",
+      "status": "PASS",
+      "unknown_loader_bytes_and_inode_preserved": true
+    }
+  },
+  "cleanup": {
+    "own_private_roots_removed": true
+  },
+  "fixture_count": 7,
+  "fixture_injection": "guarded-module-factory-only",
+  "host_changed": false,
+  "installer_source_sha256": "1a1c463a3625fffa26401d99f68a33be816bc90f535c23a9e452e41f3d7e3969",
+  "os_functions_monkeypatched": false,
+  "phase": "FINISHED",
+  "php_sql_auth_http_mail_executed": false,
+  "private_fixture_values_or_hashes_exported": false,
+  "production_cli_executed": false,
+  "production_root_or_pins_overridden": false,
+  "production_transform_exercised_here": false,
+  "production_transform_requirement": "derive with reviewed QA68 tokenizer and match exact production after pins before writes",
+  "profile": "Python-only full Linux kernel in disposable QEMU TCG guest; tmpfs fixtures",
+  "python_version": "3.12.3",
+  "schema": "viksale.qa69.filesystem-transactions/v1",
+  "secrets_emitted": false,
+  "status": "PASS",
+  "timeweb_requests": 0,
+  "transaction_cases_completed": true
+}

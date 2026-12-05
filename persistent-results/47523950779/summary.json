@@ -1,0 +1,46 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-05T13:15:12.981157+00:00",
+  "finished_at_utc": "2026-12-05T13:17:18.419754+00:00",
+  "total_duration_seconds": 125.441,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "qa72-apache-browser-route-20261205-002",
+      "name": "Four routing groups with exact sources and no PHP database or mail",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 2,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 125.427,
+      "started_at_utc": "2026-12-05T13:15:12.991797+00:00",
+      "finished_at_utc": "2026-12-05T13:17:18.419754+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa72-apache-browser-route-20261205-002\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/qa72-apache-browser-route-20261205-002/workspace",
+      "stdout": "tasks/qa72-apache-browser-route-20261205-002/stdout.log",
+      "stderr": "tasks/qa72-apache-browser-route-20261205-002/stderr.log",
+      "artifacts": [
+        "tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-APACHE-SERVICE.json",
+        "tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-BROWSER-ROUTE.json",
+        "tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-INPUT-MANIFEST.json",
+        "tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-ROUTE-RESULT.json",
+        "tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-WINDOWS-ROUTE-BRIDGE.json"
+      ],
+      "error": "Task process exited with code 2.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

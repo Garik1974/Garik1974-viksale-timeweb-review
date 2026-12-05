@@ -1,0 +1,176 @@
+{
+  "schema": "viksale.qa72.route-harness-source/v1",
+  "task_id": "qa72-apache-browser-route-20261205-002",
+  "status": "SOURCE_ONLY_NOT_EXECUTED",
+  "manifest_self_excluded": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 12334,
+      "sha256": "fddcdd32ed4215d90ecce38820b36c681c1f9bda26ba0204232c8ad968ad89d1"
+    },
+    {
+      "path": "browser_route.py",
+      "bytes": 15547,
+      "sha256": "203e87402fb48c5a6cf198066f00af0124506007d2405e4c250cc3ad33a937f4"
+    },
+    {
+      "path": "contracts.py",
+      "bytes": 3633,
+      "sha256": "f99d827b84c726280644c5bec10b87a991866e8db68b2d8bf8b81c0bec054662"
+    },
+    {
+      "path": "inbox_entrypoint.py",
+      "bytes": 4735,
+      "sha256": "21cd58502f9a7389bfdfbb083b71ba707b6af7f64cab84590a6d7131568230b4"
+    },
+    {
+      "path": "inputs/ROUTING-RECEIPT.json",
+      "bytes": 1684,
+      "sha256": "45364a10b91b156f4cbae6c49311016ac82b38f1b0b2f6725de34b7a237f856f"
+    },
+    {
+      "path": "inputs/ROUTING-SOURCE-REVIEW.json",
+      "bytes": 8839,
+      "sha256": "fa39c6ecd76af04e35847839e9a3ce469a2459b840d6978433e41901f66d34eb"
+    },
+    {
+      "path": "inputs/after.htaccess",
+      "bytes": 6512,
+      "sha256": "63ad57a557725b9190451c8fd4e98adb896fe172a83758ddbb8af6a5fc48968b"
+    },
+    {
+      "path": "inputs/before.htaccess",
+      "bytes": 5293,
+      "sha256": "7905f296dfb067b2444611ea02acf1836b83fd51dc3710ac58776ecd83181dab"
+    },
+    {
+      "path": "inputs/demo-boot.js",
+      "bytes": 1960,
+      "sha256": "12e1207539d919ea816921e655df425f533d0b1b905bec01aa24b51390785658"
+    },
+    {
+      "path": "inputs/demo-router.js",
+      "bytes": 68476,
+      "sha256": "fc2431ba0e4add32b5066b09d6bb2cabee24c8d6cdb81d8a17dbf535f33c8eb9"
+    },
+    {
+      "path": "inputs/native-assets/MANIFEST.json",
+      "bytes": 7350,
+      "sha256": "0f9046cc754dbaf0999ceff73ba1640162ac6e7efe24bdeecf7e13dfa74c0cdd"
+    },
+    {
+      "path": "inputs/native-assets/public/account/assets/client-shell.css",
+      "bytes": 1450,
+      "sha256": "96083866d147a64c6975a6e2eb2ffb4ede4e85e36d4a0cc256e5899725206337"
+    },
+    {
+      "path": "inputs/native-assets/public/account/assets/submit/draft-v3-transport.classic.js",
+      "bytes": 20850,
+      "sha256": "878ceae54793cb4df5559a686992b6874e152bf7a08f2a958f4d42154f177a55"
+    },
+    {
+      "path": "inputs/native-assets/public/account/assets/vs-enter.min.css",
+      "bytes": 11115,
+      "sha256": "f112d3a2de0d94c0643683eeca6c518e0289be743f27e18ab7d6f6bb534be682"
+    },
+    {
+      "path": "inputs/native-assets/public/account/assets/vs-enter.min.js",
+      "bytes": 35205,
+      "sha256": "eab98e89c7f6516c25039c60cb42d107725e518b417eedc2100025b9fc18a042"
+    },
+    {
+      "path": "inputs/native-assets/public/account/assets/vs-lk-core.min.css",
+      "bytes": 49262,
+      "sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5"
+    },
+    {
+      "path": "inputs/native-assets/public/account/assets/vs-lk-core.min.js",
+      "bytes": 21256,
+      "sha256": "87f1b370673be9806eec12a30ae687eb9761536c97de2df237f1ac0f2abd5b43"
+    },
+    {
+      "path": "inputs/native-assets/public/account/assets/vs-lk-overview.min.css",
+      "bytes": 1412,
+      "sha256": "f7b1f76e46ddc97637e5c375cf007ad6b9fea77fc52848c6edb97aa5bd1be0db"
+    },
+    {
+      "path": "inputs/native-assets/public/account/assets/vs-lk-overview.min.js",
+      "bytes": 16022,
+      "sha256": "ea28c718de9079b30b39728a1f4fc3600cda04d5bf0b1325576c10c16522f8ab"
+    },
+    {
+      "path": "inputs/native-assets/public/assets/account-cabinet.css",
+      "bytes": 2076,
+      "sha256": "db502c7aa055068aa8727ade7348424d7f62a6ab6d232c27a04756ca5659dd45"
+    },
+    {
+      "path": "inputs/native-assets/public/assets/account-cabinet.js",
+      "bytes": 436,
+      "sha256": "a40952e96c83124247fc075c449f2ee55c8cd8fa5e082d81c7f3e42985346967"
+    },
+    {
+      "path": "inputs/native-assets/public/assets/client-overview-theme.css",
+      "bytes": 1673,
+      "sha256": "ed226c00fe6788e8c2bc12c52f7b0913ef3a0a05190d86eaeade1b78b6fb80c6"
+    },
+    {
+      "path": "inputs/native-assets/public/assets/client-overview-theme.js",
+      "bytes": 2064,
+      "sha256": "812c2eb2193c3617bdcda8073986878f25bdc6b6290fdaa8c5dce11dd0f8b5f4"
+    },
+    {
+      "path": "inputs/native-assets/public/assets/home/img/logo-text-light.webp",
+      "bytes": 15130,
+      "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f"
+    },
+    {
+      "path": "inputs/native-assets/public/assets/home/img/logo-text.webp",
+      "bytes": 8816,
+      "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa"
+    },
+    {
+      "path": "inputs/native-assets/public/assets/password-visibility.css",
+      "bytes": 2325,
+      "sha256": "6bfa4988d9bdc135d866ccf4d7939674d7afb51bdeda6783d8a2837dfcf402dc"
+    },
+    {
+      "path": "inputs/native-assets/public/assets/password-visibility.js",
+      "bytes": 9201,
+      "sha256": "d5d61cccb271a1c309c1560b7fa78456370667f964d9af0f0f2f32d5ee3b93bf"
+    },
+    {
+      "path": "inputs/rollback.htaccess",
+      "bytes": 5293,
+      "sha256": "7905f296dfb067b2444611ea02acf1836b83fd51dc3710ac58776ecd83181dab"
+    },
+    {
+      "path": "linux_apache.py",
+      "bytes": 15328,
+      "sha256": "42cdec14e0f5b98b18c8e2c1da1d9f1f214613849f13553049ed2c3dd7c41fc8"
+    },
+    {
+      "path": "loopback_http.py",
+      "bytes": 3925,
+      "sha256": "9636a064fe76fd843eea71d835b559e91bd455f296afcf22494d3a193e4832c1"
+    },
+    {
+      "path": "windows_route.py",
+      "bytes": 24083,
+      "sha256": "b6339b01a51fac0b489e12f95d0325db1e06dc6927b3455f58300acb1636ffa6"
+    },
+    {
+      "path": "wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415"
+    }
+  ],
+  "file_count": 32,
+  "total_bytes": 392378,
+  "test_groups": 4,
+  "browser_contexts": 2,
+  "native_php_sql_mail_calls": 0,
+  "actual_home_dom_tested": false,
+  "visual_acceptance": false,
+  "timeweb_requests_by_preparer": 0
+}

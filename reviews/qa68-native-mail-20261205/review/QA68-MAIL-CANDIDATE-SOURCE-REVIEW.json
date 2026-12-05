@@ -1,0 +1,32 @@
+{
+  "schema": "viksale.qa68.mail-candidate-source-review/v1",
+  "status": "PASS_SOURCE_REVIEW",
+  "source": {
+    "path": "qa68/candidate/private/customer-mail/CustomerLoginMail.php",
+    "bytes": 2247,
+    "sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe"
+  },
+  "manifest": {
+    "path": "qa68/candidate/candidate-manifest.json",
+    "bytes": 1774,
+    "sha256": "b7cd350ee3de18fb1befe48640c5441e25752d1f5586cc91007527ca88dcf7ad",
+    "members": 7,
+    "all_pins_verified": true
+  },
+  "reviewed_source_properties": [
+    "Only customer_login; one validated bare mailbox, bounded valid UTF-8 subject/body, control/header-fragment rejection.",
+    "Subject uses whole-character RFC2047 Base64 fragments; body canonicalizes CRLF then uses fixed Base64 MIME; no request-derived additional headers.",
+    "One mail() call with exactly four arguments, no From/envelope flags, external transport fallback, config reads or credentials.",
+    "mail() true is explicitly local acceptance only; platform sender and real delivery remain separate prerequisites.",
+    "Integration recipe preserves other effective config and is explicitly not an exact host patch.",
+    "Rollback first restores guarded loader before bytes, then conditionally removes only an operation-created matching callback or restores a captured existing file; unknown changes are not overwritten."
+  ],
+  "blockers": [],
+  "limitations": [
+    "PHP/mail/MIME behavior must be observed in the new isolated harness.",
+    "No claim of host installation, live delivery, sender configuration, or exact host loader before/after."
+  ],
+  "php_mail_http_sql_executed_by_reviewer": false,
+  "host_accessed_by_reviewer": false,
+  "candidate_modified_by_reviewer": false
+}

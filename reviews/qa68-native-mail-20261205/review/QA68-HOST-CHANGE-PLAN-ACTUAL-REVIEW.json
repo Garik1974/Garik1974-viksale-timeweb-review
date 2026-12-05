@@ -1,0 +1,82 @@
+{
+  "schema": "viksale.qa68.host-change-plan-actual-review/v1",
+  "status": "PASS_ACTUAL_DRY_RUN_INTERPRETATION",
+  "actual_report": {
+    "path": "qa68/host-change-plan/TIMEWEB-HOST-CHANGE-PLAN.json",
+    "bytes": 2829,
+    "sha256": "2b187961e2eee11bdad80eeccd92d13d4c8517e814f01c320256452a0a91ce4b"
+  },
+  "actual_provenance": {
+    "path": "qa68/host-change-plan/TIMEWEB-HOST-CHANGE-PLAN-provenance.json",
+    "bytes": 343,
+    "sha256": "f21b1d428763b4709c046a840c1075dd60de92b91a6d6967d77e859d738d52cc"
+  },
+  "reviewed_source": {
+    "path": "qa68/host-change-plan/plan_host_change.py",
+    "bytes": 20359,
+    "sha256": "32dc59bdd0039166f084a25db1df5ac646ab0ec24081251cbee5a04f3be3c7d2"
+  },
+  "source_review": {
+    "path": "qa68/review/QA68-HOST-CHANGE-PLAN-SOURCE-REVIEW.json",
+    "bytes": 4358,
+    "sha256": "8817f1cdb2625efa30c88cbe175befab3e52b9bf79d83e066ea9db6e4becb51a"
+  },
+  "source_contract_matches_actual_report": true,
+  "fixed_planned_edits_match_source_exactly": true,
+  "future_files": [
+    {
+      "path": "config/full-board.php",
+      "before_bytes": 3913,
+      "before_sha256": "5b4a0eb547507b022786eb814e104f41f5ce2d6c7454f021d8cfdfb4ffde3ecc",
+      "proposed_after_bytes": 4562,
+      "proposed_after_sha256": "1445cf17edc1a8263e5fc6aa3c8a8832eb986b25c3f1c809f2fe8508464f5511"
+    },
+    {
+      "path": "config/source-pins.json",
+      "before_bytes": 73843,
+      "before_sha256": "93ceda5c1b29ed47abf46bf0be95862bd3d253d814a50c6ab54b4a1799e958cb",
+      "proposed_after_bytes": 73962,
+      "proposed_after_sha256": "336ce7462b4fad27ff1569c54ff85eacfc951f22ed6e1290f3d1d8f1fbbf4334",
+      "only_one_new_source_pin": true,
+      "existing_617_entries_and_bytes_preserved": true
+    },
+    {
+      "path": "private/customer-mail/CustomerLoginMail.php",
+      "before_exists": false,
+      "before_sha256": null,
+      "proposed_after_bytes": 2247,
+      "proposed_after_sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe",
+      "matches_local_reviewed_candidate": true
+    }
+  ],
+  "target_directory_absent_at_observation": true,
+  "optional_new_private_directory_in_future_scope": true,
+  "absence_and_source_stability_rechecked_by_planner": true,
+  "interpretation": {
+    "plan_computed": true,
+    "plan_applied": false,
+    "callback_installed": false,
+    "directory_created": false,
+    "before_backups_written_by_dry_run": false,
+    "filesystem_rollback_executed": false,
+    "rollback_evidence": "Exact byte reversal in RAM only; no file replacement/restoration occurred.",
+    "loader_after_pin_source": "Reported by the reviewed tokenizer-based private-RAM derivation; after config bytes were not exported or independently read by this reviewer.",
+    "install_authorized_by_result": false,
+    "stateful_login_authorized_by_result": false,
+    "database_isolation": "PARTIAL_UNCHANGED",
+    "native_security_alias_or_mail_enabled_by_this_dry_run": false,
+    "host_application_login_or_mail_tested_by_this_dry_run": false
+  },
+  "remaining_before_future_install": [
+    "Obtain the separate owner decision for this exact three-file operation and optional new directory.",
+    "Recheck current before pins and target absence immediately before any mutation; this observation does not guarantee future state.",
+    "Create and verify private exact before backups and preserve attributes; the dry-run did not create them.",
+    "Use guarded replacement and conditional rollback; unknown current changes must not be overwritten.",
+    "Keep stateful native login and delivery acceptance separate; database isolation remains unresolved at PARTIAL."
+  ],
+  "frozen_planner_candidate_or_preparation_receipt_modified": false,
+  "reviewer_actions": "Local saved-evidence/source comparisons only; no planner or PHP execution.",
+  "runtime_host_git_sql_http_mail_access_by_reviewer": false,
+  "protected_config_db_accessed": false,
+  "blockers_in_actual_dry_run_interpretation": []
+}

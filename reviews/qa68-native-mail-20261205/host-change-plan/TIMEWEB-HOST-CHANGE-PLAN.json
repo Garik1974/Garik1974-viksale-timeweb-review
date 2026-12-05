@@ -1,0 +1,67 @@
+{
+  "schema": "viksale.qa68.host-change-dry-run/v1",
+  "status": "COMPLETE_DRY_RUN_PLAN",
+  "dry_run_only": true,
+  "site_written": false,
+  "directories_created": false,
+  "backups_written": false,
+  "sql_auth_http_mail_executed": false,
+  "config_evaluated": false,
+  "protected_config_db_accessed": false,
+  "runtime_config_accessed": false,
+  "callback_content_read_or_hashed": false,
+  "host_configuration_values_exported": false,
+  "after_host_source_exported": false,
+  "apply_authorized_by_result": false,
+  "stateful_login_authorized_by_result": false,
+  "database_isolation": "PARTIAL_UNCHANGED",
+  "files": [
+    {
+      "path": "config/full-board.php",
+      "before_bytes": 3913,
+      "before_sha256": "5b4a0eb547507b022786eb814e104f41f5ce2d6c7454f021d8cfdfb4ffde3ecc",
+      "after_bytes": 4562,
+      "after_sha256": "1445cf17edc1a8263e5fc6aa3c8a8832eb986b25c3f1c809f2fe8508464f5511",
+      "unique_disabled_mail_assignment": true,
+      "unique_final_same_config_return": true,
+      "existing_client_mapping_copied_exactly": true,
+      "other_source_bytes_preserved": true,
+      "in_memory_reverse_matches_before": true,
+      "before_and_after_parse": true,
+      "config_evaluated": false,
+      "after_source_exported": false
+    },
+    {
+      "path": "config/source-pins.json",
+      "before_bytes": 73843,
+      "before_sha256": "93ceda5c1b29ed47abf46bf0be95862bd3d253d814a50c6ab54b4a1799e958cb",
+      "after_bytes": 73962,
+      "after_sha256": "336ce7462b4fad27ff1569c54ff85eacfc951f22ed6e1290f3d1d8f1fbbf4334",
+      "existing_617_entries_and_bytes_preserved": true,
+      "one_callback_entry_added": true
+    },
+    {
+      "path": "private/customer-mail/CustomerLoginMail.php",
+      "before_exists": false,
+      "before_sha256": null,
+      "after_bytes": 2247,
+      "after_sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe",
+      "source_is_reviewed_local_candidate": true
+    }
+  ],
+  "planned_edits": [
+    "Replace the unique literal disabled-mail assignment with the fixed customer-login callback require and mail.enabled=true.",
+    "Before the unique final return, copy database.accounts.client exactly to database.accounts.security_writer.",
+    "Set customer_security enabled=true, device_actions=false, login_review=false; preserve other configuration bytes and values.",
+    "Add only the fixed callback source pin; preserve all 617 existing manifest entries and bytes.",
+    "Create the pinned callback only after proving current absence; an existing unknown file is never overwritten."
+  ],
+  "callback_presence": {
+    "directory_exists": false,
+    "file_exists": false,
+    "existing_directory_guard": null,
+    "existing_file_guard": null,
+    "optional_new_private_directory": true
+  },
+  "anchors_source_files_and_target_presence_unchanged": true
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "viksale.qa68.customer-mail-candidate.v1",
+  "status": "PREPARED_SOURCE_ONLY",
+  "adapter_path": "private/customer-mail/CustomerLoginMail.php",
+  "files": [
+    {
+      "path": "private/customer-mail/CustomerLoginMail.php",
+      "bytes": 2247,
+      "sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6835,
+      "sha256": "18d5e4dcb2b2b2a993f72cfcfbd6ba8dff4e5491bc13defc9fa3aba078cca6cc"
+    },
+    {
+      "path": "integration/INTEGRATION.md",
+      "bytes": 2497,
+      "sha256": "5dc6f0e7974aa5aad4c1210d620d4c1b13f6cdb6f5b2e6aab08fc0235bdfc852"
+    },
+    {
+      "path": "rollback/ROLLBACK.md",
+      "bytes": 2005,
+      "sha256": "77c553302fe5af57bcff7774c0980b69cde5c9a41f85b7e0f797fe93026d54c0"
+    },
+    {
+      "path": "rollback-plan.json",
+      "bytes": 930,
+      "sha256": "4b4bd48db42333aa9c454b6800474eb7fcbdf9978981b60f2fdcacf7e32b5129"
+    },
+    {
+      "path": "source.patch",
+      "bytes": 2391,
+      "sha256": "d7ffa519fdebae77efa518201b0be48d6e54c999109ba9059f77e8d98931afdf"
+    },
+    {
+      "path": "rollback/customer-mail.reverse.patch",
+      "bytes": 2391,
+      "sha256": "0aed8c90d333418b46d8086065c94dd69348c55c6cf3bf725a1cf8a9774622fe"
+    }
+  ],
+  "scope": "ONE_PRODUCTION_CALLBACK_PLUS_NON_DEPLOYABLE_INTEGRATION_RECIPE_AND_CONDITIONAL_ROLLBACK",
+  "host_before_exists": null,
+  "host_before_sha256": null,
+  "host_loader_exact_patch_included": false,
+  "app_sources_modified": 0,
+  "php_or_mail_executed_by_author": false,
+  "host_installed": false,
+  "peer_review": "REQUESTED_SEPARATELY",
+  "default_sender": "HOSTING_PLATFORM_PREREQUISITE_NOT_CONFIGURED_BY_CALLBACK",
+  "mail_true_means": "PHP_LOCAL_ACCEPTANCE_ONLY_NOT_DELIVERY"
+}

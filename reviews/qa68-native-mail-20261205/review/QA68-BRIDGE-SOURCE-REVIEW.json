@@ -1,0 +1,104 @@
+{
+  "schema": "viksale.qa68.bridge-source-review/v1",
+  "status": "PASS_BRIDGE_SOURCE_REVIEW",
+  "task_id": "qa68-native-mail-20261205-001",
+  "files": [
+    {
+      "path": "qa68/runtime/windows_mail_bridge.py",
+      "bytes": 12235,
+      "sha256": "aff8b36cb6dcedb7238b6bcf1790ea2a862032a5309e9e94aa35018a577da45c",
+      "compared_to": "qa67/runtime/windows_config_bridge.py",
+      "before_bytes": 12361,
+      "before_sha256": "28a643a4f18b36e4666f80e458acb83a7c540441532a1b29b70cbbcd98653252",
+      "ast_parsed_without_execution": true
+    },
+    {
+      "path": "qa68/inbox_entrypoint.py",
+      "bytes": 3819,
+      "sha256": "ba612d7db6e18bbd89c76334586f38a07782f5e406c69a02dd2dd07f88752ddd",
+      "compared_to": "qa67/inbox_entrypoint.py",
+      "before_bytes": 3828,
+      "before_sha256": "3bb1d03051888fa2aa958935acec241abcd89eac3ddf05cd62316495bcdacedb",
+      "ast_parsed_without_execution": true
+    }
+  ],
+  "unchanged_dependencies": [
+    {
+      "path": "qa68/runtime/wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415",
+      "exact_QA67_bytes": true
+    },
+    {
+      "path": "qa68/runtime/linux_provision.py",
+      "bytes": 5044,
+      "sha256": "54416b599ba026a69f1b508e19ed62a90615507dbd7f9ac324e6eb92b42b216e",
+      "exact_QA67_bytes": true
+    },
+    {
+      "path": "qa68/runtime/native_runtime.py",
+      "bytes": 23917,
+      "sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80",
+      "exact_QA67_bytes": true
+    },
+    {
+      "path": "qa68/inputs/narrow-http-manifest.json",
+      "bytes": 10131,
+      "sha256": "ce89053ee565c8d64191677bb514cda8ccd3e62909d3882a1673fb73a39fc537",
+      "exact_QA67_bytes": true
+    }
+  ],
+  "changes_reviewed": [
+    "QA68 task/env/artifact/report identifiers and schemas.",
+    "candidate/ root replaces isolated-model config-candidate root.",
+    "Required candidate callback/manifest and runtime/fixture_mail_runtime.py inventory entries.",
+    "Private input prefix qa68-inputs; owned WSL helper implementation unchanged.",
+    "Harness timeout 600 seconds under unchanged total budget1570 and inbox timeout1700."
+  ],
+  "checks": {
+    "standard_windows_inbox_and_commit_context": "PASS",
+    "input_archive_sha_size_and_exact_manifest_members": "PASS",
+    "member_path_regular_type_duplicate_and_size_guards": "PASS",
+    "source_candidate_inventory_and_artifact_namespace": "PASS",
+    "private_import_no_overlap_with_persisted_workspaces": "PASS",
+    "owned_UUID_WSL1_import_only": "PASS",
+    "runtime_environment_credentials_stripped": "PASS",
+    "cleanup_own_import_and_private_tree_on_success_or_exception": "PASS",
+    "cleanup_failure_prevents_PASS": "PASS",
+    "only_source_archive_and_structured_reports_exported": "PASS",
+    "no_runtime_tree_logs_sessions_otp_or_credentials_copied_by_bridge": "PASS",
+    "host_and_production_claims_remain_false": "PASS"
+  },
+  "required_harness_contract": {
+    "cli": [
+      "--inputs",
+      "--candidate",
+      "--artifacts"
+    ],
+    "candidate_root": "candidate",
+    "stdout_artifact": "qa68-native-mail-http.json",
+    "schema": "viksale.qa68.native-mail-http-results/v1",
+    "secrets_emitted": false,
+    "timeweb_requests": 0,
+    "status": "PASS",
+    "business_cases_completed": true,
+    "process_exit": 0
+  },
+  "evidence_export_note": "Bridge validates bounded JSON/schema/flags and forwards reviewed harness result; semantic sanitization of all result fields must be reviewed in the harness, not inferred from the secrets_emitted flag alone.",
+  "blockers": [],
+  "limitations": [
+    "Harness source/capture behavior is outside this bridge review and has its own reviewer.",
+    "Final frozen input ZIP membership/pins remain to be checked after assembly.",
+    "Exact input manifest equality is verified; runtime validates every packaged input member before executing it.",
+    "This is source review, not runtime/MTA acceptance or Timeweb readiness."
+  ],
+  "review_execution": {
+    "python_AST_only": true,
+    "bridge_imported_or_executed": false,
+    "wsl_or_provision_started": false,
+    "php_mail_or_tests_executed": false,
+    "sql_http_host_calls": false,
+    "protected_config_accessed": false,
+    "github_mutated": false
+  }
+}

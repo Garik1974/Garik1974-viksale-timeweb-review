@@ -1,0 +1,129 @@
+{
+  "schema": "viksale.qa68.final-checkpoint/v1",
+  "stage": "ISOLATED_MAIL_PASS_HOST_METADATA_MATCH_EXACT_PATCH_PLANNED_NOT_APPLIED",
+  "owner_sender_mailbox": "OWNER_CONFIRMED_NONE",
+  "actions": {
+    "run_id": 47505330363,
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47505330363",
+    "test_commit": "e0dbd3eca57e3156fc52bb82bb6ca083fe3d0aae",
+    "status": "completed",
+    "conclusion": "success",
+    "run_attempt": 1,
+    "task_id": "qa68-native-mail-20261205-001",
+    "task_exit_code": 0,
+    "task_duration_seconds": 208.325,
+    "all_job_steps_success": true,
+    "remaining_quota": "NOT_MEASURED_BY_THIS_RUN"
+  },
+  "package": {
+    "name": "VikSale-QA68-Native-mail-adapter.zip",
+    "bytes": 164117,
+    "sha256": "699b62f691f5008a0e63ad104a6012dd94d81288a587a0a6835a81dd0b272a83",
+    "files": 63,
+    "whole_archive_host_deployable": false
+  },
+  "source_bundle_sha256": "04743105a588d5eef0728a940f48eb62340940332f13cdb518c8e00ea09d77be",
+  "native_mail": {
+    "php_builtin_called": true,
+    "owned_local_queue_only": true,
+    "new_adapter_attempts": 5,
+    "new_adapter_accepted": 4,
+    "controlled_refusals": 1,
+    "rollback_legacy_acceptances": 1,
+    "mime_matches": 5,
+    "external_messages": 0,
+    "host_delivery": "NOT_TESTED"
+  },
+  "isolated_owner_overview": {
+    "A": {
+      "total": 2,
+      "needs_fix": 1
+    },
+    "B": {
+      "total": 3,
+      "needs_fix": 2
+    },
+    "C": {
+      "total": 0,
+      "needs_fix": 0
+    },
+    "foreign_owner_override": "IGNORED",
+    "guest_GET_HEAD_foreign_id": 401
+  },
+  "host_metadata": {
+    "observed_at_utc": "2026-12-05T09:36:39.694Z",
+    "prerequisites_match": true,
+    "profile": {
+      "enabled": true,
+      "device_actions": false,
+      "login_review": false
+    },
+    "new_sql_principal_needed_for_observed_requirements": false,
+    "grant_changes_needed_for_observed_requirements": false,
+    "actual_native_security_write_tested": false,
+    "scope": "VISIBLE_TABLE_COLUMN_INDEX_AND_DIRECT_PRIVILEGE_PREREQUISITES_ONLY",
+    "database_isolation": "PARTIAL_UNCHANGED"
+  },
+  "host_change_plan": {
+    "observed_at_utc": "2026-12-05T09:52:19.929Z",
+    "status": "COMPLETE_DRY_RUN_PLAN",
+    "files": [
+      {
+        "path": "config/full-board.php",
+        "before_bytes": 3913,
+        "before_sha256": "5b4a0eb547507b022786eb814e104f41f5ce2d6c7454f021d8cfdfb4ffde3ecc",
+        "after_bytes": 4562,
+        "after_sha256": "1445cf17edc1a8263e5fc6aa3c8a8832eb986b25c3f1c809f2fe8508464f5511",
+        "unique_disabled_mail_assignment": true,
+        "unique_final_same_config_return": true,
+        "existing_client_mapping_copied_exactly": true,
+        "other_source_bytes_preserved": true,
+        "in_memory_reverse_matches_before": true,
+        "before_and_after_parse": true,
+        "config_evaluated": false,
+        "after_source_exported": false
+      },
+      {
+        "path": "config/source-pins.json",
+        "before_bytes": 73843,
+        "before_sha256": "93ceda5c1b29ed47abf46bf0be95862bd3d253d814a50c6ab54b4a1799e958cb",
+        "after_bytes": 73962,
+        "after_sha256": "336ce7462b4fad27ff1569c54ff85eacfc951f22ed6e1290f3d1d8f1fbbf4334",
+        "existing_617_entries_and_bytes_preserved": true,
+        "one_callback_entry_added": true
+      },
+      {
+        "path": "private/customer-mail/CustomerLoginMail.php",
+        "before_exists": false,
+        "before_sha256": null,
+        "after_bytes": 2247,
+        "after_sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe",
+        "source_is_reviewed_local_candidate": true
+      }
+    ],
+    "callback_presence": {
+      "directory_exists": false,
+      "file_exists": false,
+      "existing_directory_guard": null,
+      "existing_file_guard": null,
+      "optional_new_private_directory": true
+    },
+    "site_written": false,
+    "configuration_enabled": false,
+    "separate_owner_approval_required": true
+  },
+  "remaining": {
+    "native_owner_acceptance_on_Timeweb": "PENDING",
+    "actual_mail_delivery": "PENDING",
+    "stateful_server_acceptance_scope": "SEPARATE_OWNER_DECISION_REQUIRED",
+    "p55_p59_same_order_Timeweb": "PENDING",
+    "production_acceptance": "OPEN"
+  },
+  "boundaries": {
+    "timeweb_current_scope": "READ_ONLY_EXCEPT_ALREADY_COMPLETED_QA66",
+    "protected_config_db": "EXCLUDED_CONTENT_METADATA_HASH_EXECUTION",
+    "no_support_contact": true,
+    "new_keys_or_passwords_requested": false,
+    "live_records_migrations_grants_domain_payments_changed": false
+  }
+}

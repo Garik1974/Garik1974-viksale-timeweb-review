@@ -1,0 +1,99 @@
+{
+  "schema": "viksale.qa68.native-security-metadata/v1",
+  "status": "COMPLETE_METADATA_OBSERVATION",
+  "phase": "FINISHED",
+  "native_factory_called": true,
+  "native_connection_guard": true,
+  "test_root_guard": true,
+  "test_origin_guard": true,
+  "configured_schema_matches_connected": true,
+  "existing_client_only": true,
+  "logical_security_role_configured_by_probe": false,
+  "distinct_sql_principal_required_by_native": false,
+  "native_security_metadata_requirements_match": true,
+  "reviewed_profile": {
+    "enabled": true,
+    "device_actions": false,
+    "login_review": false
+  },
+  "match_scope": "VISIBLE_TABLE_COLUMN_INDEX_AND_DIRECT_PRIVILEGE_PREREQUISITES_ONLY",
+  "logical_role_alias_authorized_by_result": false,
+  "business_records_read": false,
+  "raw_schema_or_grants_exported": false,
+  "credentials_or_db_identity_exported": false,
+  "runtime_configuration_hashed": false,
+  "http_or_mail_executed": false,
+  "auth_or_writer_methods_called": false,
+  "data_schema_grants_or_site_changed": false,
+  "protected_config_db_accessed": false,
+  "actual_native_security_write_tested": false,
+  "database_isolation_verified": false,
+  "limits": [
+    "Visible metadata prerequisites for enabled=true/device_actions=false/login_review=false only; not a successful INSERT/UPDATE or alias approval.",
+    "Invisible/missing metadata is not proof that a table or column does not exist.",
+    "Roles, partial REVOKE and unsupported forms remain UNKNOWN; no role expansion or other-account query.",
+    "Triggers, foreign-key/check constraints, write-time behavior and production/test isolation are not assessed."
+  ],
+  "factory_identity_selects_completed": 1,
+  "factory_session_timezone_sets_completed": 1,
+  "metadata_queries": {
+    "tables": {
+      "status": "READ",
+      "reason": null,
+      "driver_code": null
+    },
+    "columns": {
+      "status": "READ",
+      "reason": null,
+      "driver_code": null
+    },
+    "indexes": {
+      "status": "READ",
+      "reason": null,
+      "driver_code": null
+    },
+    "grants": {
+      "status": "READ",
+      "reason": null,
+      "driver_code": null
+    }
+  },
+  "schema_requirements": {
+    "vs_user_sessions": {
+      "base_innodb_table_visible": true,
+      "required_columns_visible_and_compatible": true,
+      "omitted_visible_columns_allow_native_insert": true,
+      "primary_id_index_matches": true,
+      "native_token_unique_index_matches": true,
+      "unreviewed_extra_unique_indexes": false
+    },
+    "vs_login_log": {
+      "base_innodb_table_visible": true,
+      "required_columns_visible_and_compatible": true,
+      "omitted_visible_columns_allow_native_insert": true,
+      "primary_id_index_matches": true,
+      "native_token_unique_index_matches": true,
+      "unreviewed_extra_unique_indexes": false
+    }
+  },
+  "privileges": {
+    "direct_table_operation_coverage": {
+      "vs_user_sessions": {
+        "SELECT": true,
+        "INSERT": true,
+        "UPDATE": true
+      },
+      "vs_login_log": {
+        "SELECT": true,
+        "INSERT": true
+      }
+    },
+    "role_assignments_present": false,
+    "partial_revokes_present": false,
+    "uninterpreted_grant_forms_present": false,
+    "raw_grants_exported": false,
+    "role_expansion_or_foreign_account_queries": false
+  },
+  "source_and_config_bytes_unchanged": true,
+  "outer_anchors_and_files_unchanged": true
+}

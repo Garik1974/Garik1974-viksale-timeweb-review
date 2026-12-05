@@ -1,0 +1,160 @@
+{
+  "schema": "viksale.qa68.actual-result-review/v1",
+  "status": "PASS_SEMANTIC_REVIEW_OF_COMPLETED_ACTIONS",
+  "run_id": 47505330363,
+  "workflow_commit": "e0dbd3eca57e3156fc52bb82bb6ca083fe3d0aae",
+  "task_id": "qa68-native-mail-20261205-001",
+  "run_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47505330363",
+  "evidence": [
+    {
+      "path": "qa68/actions/tasks/qa68-native-mail-20261205-001/artifacts/QA68-NATIVE-MAIL-HTTP.json",
+      "bytes": 15180,
+      "sha256": "a4adcbce87644b8739479f02455c62090c41dd7f69ee5a2705c3c67ea76c694f"
+    },
+    {
+      "path": "qa68/actions/tasks/qa68-native-mail-20261205-001/artifacts/QA68-WINDOWS-MAIL-BRIDGE.json",
+      "bytes": 1584,
+      "sha256": "1c0960a4ce5a9b88d96da55949df22941f683902d2cb5c6f7200f1b3fe702cae"
+    }
+  ],
+  "source_reference": {
+    "harness_manifest_sha256": "ed042bc6918741eb01ce2f944e0f5993e0feff37f24eb46100b286f5aad351d8",
+    "candidate_manifest_sha256": "b7cd350ee3de18fb1befe48640c5441e25752d1f5586cc91007527ca88dcf7ad",
+    "source_manifest_sha256": "ce89053ee565c8d64191677bb514cda8ccd3e62909d3882a1673fb73a39fc537",
+    "callback_sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe",
+    "fixture_runtime_sha256": "e960fdac252cf0820e31c34bc39690ce2b51960c82bb44c20803cc4045550df5",
+    "reviewed_new_code_unchanged": true
+  },
+  "artifact_provenance": {
+    "root_verification_path": "qa68/ARTIFACT-VERIFICATION.json",
+    "bytes": 1119,
+    "sha256": "e40167cacc09a0db662444a53d091a23b12f4df643873eb076cae96d7f3d6f7d",
+    "root_outer_inner_persistence_verification_status": "PASS",
+    "independent_scope": "Semantic report/source comparison; outer ZIP and Git persistence checks are referenced from root receipt, not re-executed."
+  },
+  "results": {
+    "native_owner_login": {
+      "A": [
+        200,
+        200,
+        200
+      ],
+      "B": [
+        200,
+        200,
+        200
+      ],
+      "C": [
+        200,
+        200,
+        200
+      ],
+      "normal_form_csrf_and_server_cookies": true,
+      "native_security_hook_records_checked": true
+    },
+    "owner_overview": {
+      "A": {
+        "ads_total": 2,
+        "ads_fix": 1
+      },
+      "B": {
+        "ads_total": 3,
+        "ads_fix": 2
+      },
+      "C": {
+        "ads_total": 0,
+        "ads_fix": 0
+      },
+      "own_refs_and_session_owner_match": true,
+      "foreign_owner_parameters_preserve_same_values": true
+    },
+    "guest": {
+      "GET": 401,
+      "HEAD": 401,
+      "foreign_owner_id": 401,
+      "owner_data_absent": true,
+      "HEAD_body_empty": true
+    },
+    "queue_refusal": {
+      "http": 503,
+      "error_code": "SEND_FAILED",
+      "valid_mime_attempts": 1,
+      "accepted_codes": 0,
+      "failed_challenges": 1,
+      "sent_challenges": 0,
+      "security_sessions": 0,
+      "successful_security_log_rows": 0,
+      "same_session_overview_http": 401
+    },
+    "rollback": {
+      "scope": "exact prior generated fixture callback config only",
+      "original_bytes_restored": true,
+      "host_config_restored": false,
+      "native_B_login": [
+        200,
+        200,
+        200
+      ],
+      "overview": [
+        3,
+        2
+      ],
+      "legacy_callback_accepted": 1
+    },
+    "reapply": {
+      "native_C_login": [
+        200,
+        200,
+        200
+      ],
+      "overview": [
+        0,
+        0
+      ],
+      "new_callback_acceptance_observed": true
+    },
+    "aggregate_transport": {
+      "native_mta_attempts": 5,
+      "native_mta_accepted": 4,
+      "controlled_queue_refusals": 1,
+      "legacy_callback_accepted": 1,
+      "mime_header_matches": 5,
+      "mime_subject_matches": 5,
+      "mime_body_matches": 5,
+      "accepted_codes": 5,
+      "invalid_messages": 0
+    },
+    "aggregate_basis": "Sum final capture snapshot from each of two fixtures only; intermediate cumulative refusal/rollback snapshots are not added again.",
+    "mime": "Decoded UTF-8 native subject/body and six-digit OTP matched on all five new-MTA attempts; one recipient, exact five headers, no forbidden sender/copy headers; raw values remain private.",
+    "cleanup": {
+      "fixtures": 2,
+      "both_processes_stopped": true,
+      "both_private_trees_removed": true,
+      "otp_ram_cleared": true,
+      "both_generated_configs_restored": true,
+      "existing_generated_keys_unchanged": true,
+      "wsl_cleanup_ok": true
+    }
+  },
+  "interpretation": {
+    "positive_php_mail_true": "Inferred from successful native send plus the pinned callback whose success requires mail()===true; corroborated by process/capture acceptance.",
+    "negative": "Callback false and no authentication established by503/failed challenge/refusal/zero service records; raw mail() return is not claimed to have been directly instrumented.",
+    "no_full_production_acceptance": true,
+    "timeweb_requests": 0,
+    "external_messages": 0,
+    "timeweb_mail_delivery": "NOT_TESTED",
+    "timeweb_config_changed": false,
+    "host_default_sender_or_dkim_verified": false,
+    "hosting_routes_replayed": false,
+    "runtime_profile": "isolated PHP8.3/MySQL8.0, fresh modeled schema/rights",
+    "historical_timeweb_php_reference_is_not_a_new_observation": true
+  },
+  "defects": [],
+  "reviewer_actions": {
+    "read_saved_reports_and_frozen_source_metadata": true,
+    "new_runtime_tests": false,
+    "host_or_external_calls": false,
+    "git_mutations": false,
+    "secret_or_protected_config_access": false
+  }
+}

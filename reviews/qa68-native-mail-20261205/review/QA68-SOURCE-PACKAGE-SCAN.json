@@ -1,0 +1,23 @@
+{
+  "schema": "viksale.qa68.source-package-review/v1",
+  "status": "PASS_BOUNDED_SOURCE_SCAN",
+  "scope": "new reviewed sources and byte-identical previously reviewed native closure; not a universal secret detector",
+  "examined_files": 58,
+  "python_ast_files": 13,
+  "patterns": [
+    "private-key",
+    "github-token",
+    "aws-key",
+    "signed-private-download",
+    "private-config-carrier"
+  ],
+  "findings": [],
+  "private_host_configuration_included": false,
+  "known_personal_records_included": false,
+  "live_record_exports_included": false,
+  "application_sql_php_http_mail_executed": false,
+  "runtime_secrets_created_only_in_disposable_fixture": true,
+  "native_inputs_manifest_sha256": "ce89053ee565c8d64191677bb514cda8ccd3e62909d3882a1673fb73a39fc537",
+  "candidate_manifest_sha256": "b7cd350ee3de18fb1befe48640c5441e25752d1f5586cc91007527ca88dcf7ad",
+  "harness_manifest_sha256": "ed042bc6918741eb01ce2f944e0f5993e0feff37f24eb46100b286f5aad351d8"
+}

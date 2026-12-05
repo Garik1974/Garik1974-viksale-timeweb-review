@@ -1,0 +1,22 @@
+{
+  "schema": "viksale.qa68.customer-mail-rollback.v1",
+  "status": "PREPARED_NOT_EXECUTED",
+  "host_before_observed": false,
+  "files": [
+    {
+      "path": "private/customer-mail/CustomerLoginMail.php",
+      "before_exists": null,
+      "before_sha256": null,
+      "proposed_after_bytes": 2247,
+      "proposed_after_sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe",
+      "restore_order": "AFTER_EXACT_LOADER_ROLLBACK",
+      "if_recorded_before_absent": "REMOVE_ONLY_IF_CREATED_BY_OPERATION_AND_CURRENT_TYPE_OWNER_IDENTITY_SHA_MATCH_AFTER",
+      "if_recorded_before_present": "RESTORE_EXACT_CAPTURED_BEFORE_BYTES_AND_ATTRIBUTES_IF_CURRENT_MATCHES_AFTER",
+      "if_current_unknown": "STOP_DO_NOT_REMOVE_OR_OVERWRITE"
+    }
+  ],
+  "host_loader_backup_included": false,
+  "host_loader_patch_prepared": false,
+  "directories_or_other_files_removed": false,
+  "mail_sql_or_service_actions": false
+}

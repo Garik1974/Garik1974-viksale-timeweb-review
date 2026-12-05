@@ -1,0 +1,101 @@
+{
+  "schema": "viksale.qa68.host-change-plan-source-review/v1",
+  "status": "PASS_SOURCE_REVIEW",
+  "planner": {
+    "path": "qa68/host-change-plan/plan_host_change.py",
+    "bytes": 20359,
+    "sha256": "32dc59bdd0039166f084a25db1df5ac646ab0ec24081251cbee5a04f3be3c7d2"
+  },
+  "reviewed_documents": [
+    {
+      "path": "qa68/host-change-plan/README.md",
+      "bytes": 8061,
+      "sha256": "2f9a01a9dc60b6fcd4b3925cbd0b20e3738b2175096255923cd04b769b1afc3f"
+    },
+    {
+      "path": "qa68/host-change-plan/ROLLBACK-DESIGN.md",
+      "bytes": 5119,
+      "sha256": "83284d2df75728768bbb020ddca98a2ba01c813161e9000ed4a183f064410044"
+    },
+    {
+      "path": "qa68/host-change-plan/PREPARATION-RECEIPT.json",
+      "bytes": 2082,
+      "sha256": "140de9a96891edb95ad752c76688b9bd9f37602c9fd676d0231472452b084f3b"
+    }
+  ],
+  "review_scope": "Static source and rollback design only; no planner/config/PHP/SQL/HTTP/mail/host execution.",
+  "read_scope": {
+    "content_paths": [
+      "config/full-board.php",
+      "config/source-pins.json"
+    ],
+    "metadata_only_paths": [
+      "private/customer-mail",
+      "private/customer-mail/CustomerLoginMail.php"
+    ],
+    "protected_config_db_content_metadata_hash_or_include": false,
+    "directory_listings": false
+  },
+  "reviewed_enforced_guards": {
+    "componentwise_nofollow_directory_fds": true,
+    "two_files_exact_size_sha_owner_single_link": true,
+    "read_only_and_noatime_content_fds": true,
+    "pre_post_fd_and_anchored_path_stability": true,
+    "callback_absence_rechecked": true,
+    "existing_callback_blocks_without_content_read_or_overwrite": true,
+    "config_source_passed_privately_to_tokenizer_stdin": true,
+    "tokenizer_parses_strings_without_evaluating_config": true,
+    "unique_mail_assignment_and_same_variable_final_return": true,
+    "both_edit_starts_require_statement_boundary": true,
+    "alternative_control_syntax_rejected": true,
+    "two_nonoverlapping_loader_edits_and_exact_in_memory_reverse": true,
+    "manifest_one_line_addition_preserves_existing_617_entries_and_bytes": true,
+    "fixed_callback_sha_and_manifest_after_sha": true,
+    "stdout_fixed_metadata_and_allowlisted_error_labels_only": true,
+    "no_site_write_backup_creation_sql_auth_http_or_mail": true
+  },
+  "resolved_finding": {
+    "issue": "Curly depth alone did not establish unconditional statement boundaries for both planned edit sites.",
+    "fix": "Require preceding significant token open-tag/semicolon/closing-brace and reject alternative-control end tokens.",
+    "narrow_delta_only_verified": true,
+    "removing_only_four_guard_edits_reproduces_prior_sha256": "25575921ef80345e1e85c00f8aac97a0cc68df536772db24dc54244e34c428f5"
+  },
+  "future_change_scope": {
+    "file_count": 3,
+    "paths": [
+      "config/full-board.php",
+      "config/source-pins.json",
+      "private/customer-mail/CustomerLoginMail.php"
+    ],
+    "optional_directory": "private/customer-mail only if observed absent and separately authorized",
+    "logical_security_writer": "copy existing client account array without changing credentials or database rights",
+    "security_profile": {
+      "enabled": true,
+      "device_actions": false,
+      "login_review": false
+    },
+    "host_values_or_after_loader_source_exported": false
+  },
+  "rollback_design": {
+    "status": "REVIEWED_DESIGN_ONLY_NO_EXECUTOR",
+    "requires_private_verified_before_backups": true,
+    "recheck_current_before_pins_before_install": true,
+    "install_callback_then_manifest_then_loader_last": true,
+    "restore_loader_first_then_manifest": true,
+    "restore_only_known_current_after_bytes_identity_attributes": true,
+    "remove_callback_only_if_created_by_operation_and_exact_after_matches": true,
+    "remove_new_directory_only_if_owned_created_and_empty": true,
+    "unknown_current_changes_block_affected_path": true,
+    "partial_rollback_must_not_be_reported_complete": true
+  },
+  "python_ast": "PASS",
+  "php_processes_started_by_reviewer": false,
+  "host_actions_by_reviewer": false,
+  "application_or_tests_executed_by_reviewer": false,
+  "actual_host_before_read_by_reviewer": false,
+  "actual_host_dry_run_result": "PENDING_ROOT_READ_ONLY_RUN",
+  "actual_loader_after_sha256": null,
+  "install_or_stateful_login_authorized_by_review": false,
+  "database_isolation": "PARTIAL_UNCHANGED",
+  "blockers": []
+}

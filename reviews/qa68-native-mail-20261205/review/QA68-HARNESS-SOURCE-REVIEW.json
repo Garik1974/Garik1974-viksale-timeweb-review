@@ -1,0 +1,120 @@
+{
+  "schema": "viksale.qa68.harness-source-review/v1",
+  "status": "PASS_HARNESS_SOURCE_REVIEW",
+  "task_id": "qa68-native-mail-20261205-001",
+  "new_code": [
+    {
+      "path": "qa68/runtime/fixture_mail_runtime.py",
+      "bytes": 9777,
+      "sha256": "e960fdac252cf0820e31c34bc39690ce2b51960c82bb44c20803cc4045550df5"
+    },
+    {
+      "path": "qa68/harness/run.py",
+      "bytes": 13871,
+      "sha256": "3aab42ef8191ee2551107aee554000422b78ece6e43e0848da0a47f6cb9373d8"
+    },
+    {
+      "path": "qa68/harness/mail_control.py",
+      "bytes": 5627,
+      "sha256": "617b4572df38a66bf088d2c927b5f129effe1745fcc1b958e646bf3df5a3d165"
+    },
+    {
+      "path": "qa68/harness/mail_runtime_probe.php",
+      "bytes": 2092,
+      "sha256": "ffe813018ad212b1e6d26ee73891d4f9431b1157db57323267bb03a80c50dd6f"
+    },
+    {
+      "path": "qa68/harness/scenarios.py",
+      "bytes": 7405,
+      "sha256": "ae0f5a4f78264c96d6f1183db80dbc69efc3b3db8e60ac919ea9a7c62d63cb78"
+    }
+  ],
+  "harness_manifest": {
+    "path": "qa68/harness/harness-manifest.json",
+    "bytes": 2353,
+    "sha256": "ed042bc6918741eb01ce2f944e0f5993e0feff37f24eb46100b286f5aad351d8",
+    "all_12_member_pins_verified": true
+  },
+  "reused_sources": [
+    {
+      "path": "qa68/harness/bootstrap.py",
+      "bytes": 12555,
+      "sha256": "f92e7725a1b6d51601605ed1e5c1a9ddc7dd3c1a67332f071f675c274b128e56",
+      "exact_QA67_bytes": true
+    },
+    {
+      "path": "qa68/harness/common.py",
+      "bytes": 449,
+      "sha256": "a3ab9f1e0ae9eda03f8b26f4562a24aa7114af826193b0ae71adf584cdc30034",
+      "exact_QA67_bytes": true
+    },
+    {
+      "path": "qa68/harness/feature_control.py",
+      "bytes": 3769,
+      "sha256": "3362191a75496ebd1e087efee6118cf2603ea8cf585b4f470340322f4e718d2a",
+      "exact_QA67_bytes": true
+    },
+    {
+      "path": "qa68/harness/fixture_password_hash.php",
+      "bytes": 343,
+      "sha256": "7aeaeff2d86f000f99d7a7b16414db493626f672c6a37b24561b411988127fed",
+      "exact_QA67_bytes": true
+    },
+    {
+      "path": "qa68/harness/http_scenarios.py",
+      "bytes": 14232,
+      "sha256": "bf4070368adf489b9d842d5d58de547e21ec92edb09249c28dd3baf017f8d9d8",
+      "exact_QA67_bytes": true
+    },
+    {
+      "path": "qa68/harness/loopback-mail.php",
+      "bytes": 1463,
+      "sha256": "1b589d1601116172f7a24dfa81b8373c4f55d4cc0c696a1f7263463dc425fe89",
+      "exact_QA67_bytes": true
+    }
+  ],
+  "checks": {
+    "actual_php_mail_not_stubbed": "PASS: exact callback calls PHP mail; -n CLI/CGI flags point to the owned executable.",
+    "private_process_and_transport": "PASS: 0700 owned canonical /tmp fixture executable/marker; bounded stdin; only127.0.0.1 owned port and three fixed synthetic recipients; no SMTP credentials.",
+    "mime_contract": "PASS: exact five header names; one recipient; UTF8 subject and decoded canonical-CRLF native body with exactly six OTP digits; no From/Reply-To/Return-Path/Cc/Bcc.",
+    "native_positive_flow": "PASS: normal form/CSRF/send/inbox/check A/B/C; unchanged guards; native session/login rows checked; own/foreign-owner/empty/guest views.",
+    "queue_failure_no_auth": "PASS: second fresh fixture; valid MIME refusal; require503 SEND_FAILED, failed1/sent0/security_sessions0/successful_login0 and same-session overview401.",
+    "rollback_and_reapply": "PASS: exact generated fixture config restored for native B using previous loopback callback, then new callback/native C; no cooldown/auth-table bypass.",
+    "secrets_and_evidence": "PASS: message/code/cookies/credentials remain private RAM or owned temporary config; no value hashes, raw mail/headers/logs or runtime trees exported; only fixed flags/counts/source pins.",
+    "cleanup": "PASS: contexts restore generated config and stop/remove each private runtime; incomplete cleanup prevents PASS; cookies and OTP cleared.",
+    "native_scope": "PASS: invokes only named new mail scenarios with reused native login/overview helpers; no unchanged QA63/QA67 full suite replay.",
+    "report_contract": "PASS: qa68-native-mail-http.json, exact bridge schema/flags and business_cases_completed; no delivery or Timeweb claims."
+  },
+  "evidence_fix": {
+    "closed": true,
+    "change": "Three labels only: success requires PHP mail true; refusal establishes callback false without claiming a directly observed raw PHP false.",
+    "reverse_label_substitution_matches_previous_source_sha256": "c3da38e43de564f90c536be4a49d618c2bef9fcf7dafbbf696009bbb7872ef9a",
+    "behavior_changed": false
+  },
+  "packager_review": {
+    "path": "qa68/prepare_bundle.py",
+    "bytes": 8300,
+    "sha256": "067bf1019d7d4f78b8c684d5b9cc47a69c168ca41a440efaf997848577a9a7ee",
+    "status": "PASS_SOURCE_REVIEW",
+    "closed_finding": "Broad recursive inclusion replaced by exact declared member sets per directory; extras rejected before inclusion/content read.",
+    "inventory_sources": "Pinned native/DDL manifest, candidate and harness manifests plus their self files, fixed runtime5, pinned preparation receipt, explicit entrypoint/README/review files.",
+    "app_or_mail_execution": false
+  },
+  "blockers": [],
+  "limitations": [
+    "Source review is not an executed test or evidence of mail acceptance/delivery.",
+    "No claim about real Timeweb sender, Exim, DNS or mailbox receipt.",
+    "Source-built positive implies actual PHP mail true; negative proves callback false with observed refusal, not direct instrumentation of raw API return.",
+    "PHP8.3 fixture differs from historical Timeweb version; host routing is not replayed.",
+    "Final frozen ZIP membership, commit, completed Actions and real artifacts must still be checked by root."
+  ],
+  "review_execution": {
+    "python_AST_only": true,
+    "embedded_sendmail_AST_only": true,
+    "application_or_helper_imports": false,
+    "php_mail_sql_http_runtime_executed": false,
+    "host_accessed": false,
+    "protected_config_read": false,
+    "github_mutated": false
+  }
+}

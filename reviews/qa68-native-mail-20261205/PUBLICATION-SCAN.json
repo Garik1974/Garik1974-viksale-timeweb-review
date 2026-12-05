@@ -1,0 +1,19 @@
+{
+  "schema": "viksale.qa68.checkpoint-publication-scan/v1",
+  "status": "PASS_BOUNDED_EXPLICIT_INVENTORY_SCAN",
+  "explicit_source_file_count": 39,
+  "patterns": [
+    "private_key",
+    "github_token",
+    "aws_key",
+    "signed_download",
+    "literal_password"
+  ],
+  "findings": [],
+  "email_pattern_file_locations": [],
+  "private_host_configs_included": false,
+  "live_record_exports_included": false,
+  "host_or_runtime_logs_included": false,
+  "signed_download_receipt_included": false,
+  "scope": "Explicit reviewed source, sanitized metadata and result receipts; bounded patterns are not a universal detector."
+}

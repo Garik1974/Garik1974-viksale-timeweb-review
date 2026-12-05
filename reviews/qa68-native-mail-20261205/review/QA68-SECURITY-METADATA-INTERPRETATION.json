@@ -1,0 +1,48 @@
+{
+  "schema": "viksale.qa68.security-metadata-interpretation-review/v1",
+  "status": "PASS_BOUNDED_INTERPRETATION",
+  "observed_report": {
+    "path": "qa68/host-readiness/TIMEWEB-SECURITY-METADATA.json",
+    "bytes": 3372,
+    "sha256": "0d07d522d42be4de41eee779cd078ba345475996d6098cc32bcfce9a7d5660a5"
+  },
+  "observation_provenance": {
+    "path": "qa68/host-readiness/TIMEWEB-SECURITY-METADATA-provenance.json",
+    "bytes": 358,
+    "sha256": "c1639f893fd46148f0d8490323632d2a7560e1cd6d6559695d324bfae18efb9c"
+  },
+  "auditor_sha256": "49e28cacbe9d10c0e671a2a94725a2275f8a27f76e1bad550236553b08cce9a9",
+  "confirmed": {
+    "existing_native_client_connection_guard": true,
+    "test_root_and_origin_guards": true,
+    "four_metadata_statements_completed": true,
+    "visible_native_security_schema_prerequisites_match": true,
+    "unreviewed_extra_unique_indexes": false,
+    "sessions_direct_SELECT_INSERT_UPDATE": true,
+    "login_log_direct_SELECT_INSERT": true,
+    "roles_partial_revokes_or_uninterpreted_grants": false,
+    "source_config_and_directory_anchors_unchanged": true,
+    "native_identity_selects": 1,
+    "native_session_timezone_sets": 1
+  },
+  "scope_profile": {
+    "enabled": true,
+    "device_actions": false,
+    "login_review": false
+  },
+  "resolved_prerequisite": "Existing client connection is metadata-suitable for a proposed logical security_writer mapping in the reviewed narrow profile. Creating a distinct SQL principal or adding grants is not required by these observed metadata prerequisites.",
+  "remaining": [
+    "No logical security_writer mapping was installed or authorized by this result.",
+    "No native security INSERT/UPDATE, OTP, login or session proof was exercised on Timeweb.",
+    "Triggers, foreign-key/check constraints and actual data can still affect a future write.",
+    "Production/test database isolation is not established by this observation; prior PARTIAL remains unchanged.",
+    "Real host mail callback, local sender/MTA acceptance and recipient delivery remain separate prerequisites.",
+    "Any future host configuration delta still needs exact before/after preservation and rollback; values stay private."
+  ],
+  "interpretation_warning": "Use metadata prerequisites match; do not state that native login already works or that actual writer operations were tested.",
+  "reviewer_actions": "Read saved JSON/provenance and verify local bytes only.",
+  "new_host_commands_by_reviewer": false,
+  "new_sql_by_reviewer": false,
+  "source_modified": false,
+  "protected_config_db_accessed": false
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "viksale.qa68.artifact-verification/v1",
+  "status": "PASS",
+  "run_id": 47505330363,
+  "head_sha": "e0dbd3eca57e3156fc52bb82bb6ca083fe3d0aae",
+  "run_attempt": 1,
+  "outer_artifact_bytes": 325620,
+  "outer_artifact_sha256": "191716a54a40db7ca4615043f29b66d3d4c3b51cc7777997635192d16703b27d",
+  "artifact_files_verified": 15,
+  "git_persisted_files": 15,
+  "artifact_only_files": 0,
+  "inner_package": "VikSale-QA68-Native-mail-adapter.zip",
+  "inner_package_bytes": 164117,
+  "inner_package_sha256": "699b62f691f5008a0e63ad104a6012dd94d81288a587a0a6835a81dd0b272a83",
+  "inner_entries_verified": 63,
+  "input_bundle_exact_match": true,
+  "executed_entrypoint_matches_reviewed_lf_normalized": true,
+  "executed_bridge_exact_match": true,
+  "native_status": "PASS",
+  "both_fixture_cleanup": {
+    "processes_stopped": true,
+    "private_tree_removed": true,
+    "otp_ram_cleared": true
+  },
+  "wsl_cleanup_ok": true,
+  "task_duration_seconds": 208.325,
+  "task_started_at_utc": "2026-12-05T09:39:25.633777+00:00",
+  "task_finished_at_utc": "2026-12-05T09:42:53.958072+00:00",
+  "host_deployable": false
+}

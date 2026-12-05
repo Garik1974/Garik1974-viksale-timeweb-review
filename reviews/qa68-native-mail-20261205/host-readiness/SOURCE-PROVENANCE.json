@@ -1,0 +1,84 @@
+{
+  "schema": "viksale.qa68.native-security-metadata-source/v1",
+  "status": "PREPARED_SOURCE_ONLY",
+  "auditor": {
+    "path": "native_security_metadata.py",
+    "bytes": 38667,
+    "sha256": "49e28cacbe9d10c0e671a2a94725a2275f8a27f76e1bad550236553b08cce9a9"
+  },
+  "review_copy": {
+    "path": "security_metadata_functions.php",
+    "bytes": 12568,
+    "sha256": "ccdf814865ae202259eb0d0aff3f0a104c5a1c5dd2648f78bcd0b833352f2862",
+    "functions_embedded_exactly": true
+  },
+  "proven_reuse": {
+    "path": "qa64/probes/native_binding_readonly.py",
+    "bytes": 25662,
+    "sha256": "a30db455de896a301834bef2950185baf27dc532c9848417cac56361ea09f984",
+    "TOKENIZER_exact": true,
+    "FixedReads_AST_exact": true,
+    "NativeReads_AST_exact": true,
+    "safeFiles_exact": true,
+    "code_pins_unchanged": true
+  },
+  "code_pins": [
+    {
+      "path": "private/hosting/FullBoardEnvironment.php",
+      "sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+      "bytes": 14761
+    },
+    {
+      "path": "private/hosting/PrivateWebFiles.php",
+      "sha256": "13a12bad016f8096308a5f89e20eb2c12e4597885a8b09ddbd90173c47372d5b",
+      "bytes": 3690
+    },
+    {
+      "path": "private/board-database.php",
+      "sha256": "0f37d0c26d8eb747951f82bf3bbceb0166a0914c651b14ad8d3a11a108b008fc",
+      "bytes": 585
+    }
+  ],
+  "config_allowlist": [
+    "config/full-board.php",
+    "config/full-board.runtime.php",
+    "config/full-board.example.php",
+    "config/travel.runtime.php"
+  ],
+  "reviewed_config_shape_pins": {
+    "config/full-board.php": "1b9394c6029ae7e2c8dd0d23f651052160af14f84c1a03ba3346d82aadb81858",
+    "config/full-board.runtime.php": "d8c95c075dc1f03a73efea8c4569036d1d1bcf9e67ab143560e85d4e76d922b9",
+    "config/full-board.example.php": "5d6b76c3363aa3087be22f77ff37515f3aedd84d92725ff8c649bb31ff704756",
+    "config/travel.runtime.php": "d8c95c075dc1f03a73efea8c4569036d1d1bcf9e67ab143560e85d4e76d922b9"
+  },
+  "fresh_loader_pin": {
+    "bytes": 3913,
+    "sha256": "5b4a0eb547507b022786eb814e104f41f5ce2d6c7454f021d8cfdfb4ffde3ecc"
+  },
+  "runtime_expected_bytes": 572,
+  "maximum_config_bytes_each": 131072,
+  "sql_budget": {
+    "native_identity_select": 1,
+    "native_session_timezone_set": 1,
+    "fixed_metadata_queries": 4,
+    "other_sql": 0,
+    "business_record_queries": 0
+  },
+  "scope_profile": {
+    "enabled": true,
+    "device_actions": false,
+    "login_review": false
+  },
+  "schema_source": "qa67/inputs/ddl/client-security-history.local.sql",
+  "schema_source_sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d",
+  "native_sql_source": "qa67/inputs/narrow-http-app/private/customer-security/ClientSecurityWriter.php",
+  "native_sql_source_sha256": "2ce8d43c52a753d7dca68b4971ed541098cef72bd6583c55d7b2395717a632e9",
+  "python_ast": "PASS",
+  "application_php_sql_http_mail_executed_by_author": false,
+  "host_accessed_by_author": false,
+  "role_alias_approved_by_result": false,
+  "source_review": "PASS_ROOT_FULL_SOURCE_REVIEW",
+  "peer_review_boundary": "db_binding_probe reviewed new metadata functions only; no concrete blocker, standalone wrapper review remains root-owned.",
+  "source_review_observer": "root",
+  "source_review_execution_by_author": false
+}

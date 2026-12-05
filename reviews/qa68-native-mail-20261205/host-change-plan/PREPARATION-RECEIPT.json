@@ -1,0 +1,64 @@
+{
+  "schema": "viksale.qa68.host-change-plan-preparation/v1",
+  "status": "SOURCE_REVIEWED_NOT_EXECUTED_BY_AUTHOR",
+  "planner": {
+    "path": "plan_host_change.py",
+    "bytes": 20359,
+    "sha256": "32dc59bdd0039166f084a25db1df5ac646ab0ec24081251cbee5a04f3be3c7d2"
+  },
+  "content_read_allowlist": [
+    "config/full-board.php",
+    "config/source-pins.json"
+  ],
+  "metadata_only_paths": [
+    "private/customer-mail",
+    "private/customer-mail/CustomerLoginMail.php"
+  ],
+  "future_change_paths": [
+    "config/full-board.php",
+    "config/source-pins.json",
+    "private/customer-mail/CustomerLoginMail.php"
+  ],
+  "loader_before": {
+    "bytes": 3913,
+    "sha256": "5b4a0eb547507b022786eb814e104f41f5ce2d6c7454f021d8cfdfb4ffde3ecc"
+  },
+  "loader_after": {
+    "bytes": null,
+    "sha256": null,
+    "state": "COMPUTE_IN_PRIVATE_RAM_ONLY_DURING_ROOT_DRY_RUN"
+  },
+  "manifest_before": {
+    "bytes": 73843,
+    "sha256": "93ceda5c1b29ed47abf46bf0be95862bd3d253d814a50c6ab54b4a1799e958cb"
+  },
+  "manifest_after": {
+    "bytes": 73962,
+    "sha256": "336ce7462b4fad27ff1569c54ff85eacfc951f22ed6e1290f3d1d8f1fbbf4334",
+    "one_added_line_only": true,
+    "existing_617_entries_bytes_preserved": true
+  },
+  "callback_after": {
+    "bytes": 2247,
+    "sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe"
+  },
+  "callback_before_presence": "UNKNOWN_PENDING_METADATA_ONLY_DRY_RUN",
+  "callback_before_sha256": null,
+  "optional_new_private_directory": "ONLY_IF_OBSERVED_ABSENT_AND_LATER_AUTHORIZED",
+  "python_ast": "PASS",
+  "application_php_sql_http_mail_executed_by_author": false,
+  "host_commands_executed_by_author": false,
+  "apply_script_created": false,
+  "host_installation_authorized_by_this_plan": false,
+  "protected_config_db_accessed": false,
+  "runtime_config_accessed": false,
+  "source_review": "PASS_PEER_SOURCE_ONLY",
+  "database_isolation": "PARTIAL_UNCHANGED",
+  "stateful_server_acceptance": "SEPARATE_CONCRETE_OPERATION_REQUIRED",
+  "peer_revision": "Added statement-boundary and alternative-control guards; no read/scope expansion.",
+  "peer_review": {
+    "path": "qa68/review/QA68-HOST-CHANGE-PLAN-SOURCE-REVIEW.json",
+    "bytes": 4358,
+    "sha256": "8817f1cdb2625efa30c88cbe175befab3e52b9bf79d83e066ea9db6e4becb51a"
+  }
+}

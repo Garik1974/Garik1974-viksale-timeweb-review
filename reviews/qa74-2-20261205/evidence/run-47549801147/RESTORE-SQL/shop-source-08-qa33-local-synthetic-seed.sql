@@ -1,0 +1,11 @@
+START TRANSACTION;
+INSERT INTO vs_settings (k,v) VALUES ('feature.shop.enabled','true'),('feature.dash.enabled','true'),('feature.dash.shop_module','true'),('feature.dash.iso','true');
+INSERT INTO vs_biz_companies(company_id) VALUES (32001);
+INSERT INTO vs_verifications(user_id,type,status,seller_kind) VALUES (32001,'business','verified','ip');
+INSERT INTO vs_shop_seller_settings(company_id,shop_on,offer_version,courier_on,courier_kop,pay_direct) VALUES (32001,1,'qa-fixture',1,25000,0);
+INSERT INTO vs_biz_products(id,company_id,sku,title,cat_id,price_kop,status,listing_id,stock_tracked) VALUES (32055,32001,'QA32-P55-001','Тестовый блокнот QA32',1,159900,'active',32055,1);
+INSERT INTO vs_biz_warehouses(id,company_id,title,kind,pickup) VALUES(32100,32001,'Учебный пункт QA32','pickup',1);
+INSERT INTO vs_biz_stock(product_id,wh_id,company_id,qty) VALUES(32055,32100,32001,6);
+INSERT INTO vs_business_cards(user_id,name,status,updated_at) VALUES (32001,'Учебный продавец QA32','ok',UTC_TIMESTAMP());
+INSERT INTO vs_biz_product_photos(company_id,product_id,file) VALUES(32001,32055,'qa32-sample.webp');
+COMMIT;

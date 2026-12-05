@@ -1,0 +1,51 @@
+{
+  "schema": "viksale.qa74-2.commerce-routing-search-coverage/v1",
+  "status": "COMPLETE_WITHIN_ALREADY_LOCAL_QA65_PACKAGE",
+  "parent_archive": {
+    "repository_path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+    "commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+    "git_blob_sha1": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+    "bytes": 2849929,
+    "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0"
+  },
+  "outer_members": 70,
+  "p55_inner_members": 136,
+  "searched_text_classes": [
+    "php",
+    "py",
+    "js",
+    "json",
+    "html",
+    "txt",
+    "conf",
+    "md"
+  ],
+  "searched_webserver_directives": [
+    "RewriteRule",
+    "url.rewrite",
+    "DirectoryIndex",
+    "FallbackResource",
+    "try_files",
+    "AcceptPathInfo"
+  ],
+  "p55_inner_attachment_filename_found": false,
+  "p55_inner_attachment_directive_hits": [],
+  "embedded_host_source_routing_candidates": [
+    {
+      "path": "private/.htaccess",
+      "bytes": 36,
+      "sha256": "dbdf47f62a27badc00789cd9369768de4d210117e6b04d534677154701c19435",
+      "purpose": "private path deny rules, not public routing"
+    }
+  ],
+  "assembler_placement": "components/p55-p59/source/",
+  "active_webroot_overlay": false,
+  "source_build_map_compatibility": "UNCONFIRMED",
+  "not_searched_or_available_in_qa65_package": [
+    "raw private QA33 original archive",
+    "raw QA55 original archive",
+    "actual separate native Shop webserver context"
+  ],
+  "conclusion": "The known separate P55/P59 source component provides native PHP routing but no binding that attaches it to an external deployed webroot; no broader claim about unavailable archives or hosting configuration."
+}

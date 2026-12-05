@@ -1,0 +1,174 @@
+{
+  "schema": "viksale.qa743.input-and-gates/v1",
+  "base_candidate_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+  "exact_runtime_input_commit": "701ddf5fbc4bb546f9a33c113e84cf684f0ad64b",
+  "accepted_restore_result_commit": "ce9afd602bf4fb8cada3342ada16e49a184715b7",
+  "accepted_run_id": 47549801147,
+  "input_files": [
+    {
+      "name": "qa742-restore-input.zip",
+      "bytes": 22896,
+      "sha256": "b7d4062bbd5ad215e46a92f6dc4df099efe0bcdebb1d74606a1eeab08cff61f4",
+      "git_blob_sha1": "95ada15dc862e80f8144f4df819ed43ecc2d80c5",
+      "repository_path": "uploads/qa742-clean-restore-20261205-001/qa742-restore-input.zip",
+      "closed_delivery_relative_path": "restore/qa742-restore-harness-input.zip"
+    },
+    {
+      "name": "run_qa742_restore.py",
+      "bytes": 13745,
+      "sha256": "6d81636b8fb505afb4682e959c902ec58a5809414931460d62ebf37b50c95b9b",
+      "git_blob_sha1": "647219cf2541cec4181a90e5a9bbb812b68e1c58",
+      "repository_path": "uploads/qa742-clean-restore-20261205-001/run_qa742_restore.py",
+      "closed_delivery_relative_path": "runtime/run_qa742_restore.py"
+    },
+    {
+      "name": "wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415",
+      "git_blob_sha1": "0c6fe627cedf5566170a2eb3a34257bcd118e1cc",
+      "repository_path": "uploads/qa742-clean-restore-20261205-001/wsl_bootstrap.py",
+      "closed_delivery_relative_path": "runtime/wsl_bootstrap.py"
+    },
+    {
+      "name": "qa73-native-account-input.zip",
+      "bytes": 1384375,
+      "sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+      "git_blob_sha1": "9b0174468353b1cf3efbad6fe3728b198caa1779",
+      "repository_path": "uploads/qa742-clean-restore-20261205-001/qa73-native-account-input.zip",
+      "closed_delivery_relative_path": "candidate/inputs/qa73-native-account-input.zip"
+    },
+    {
+      "name": "qa73-board-input-003.zip",
+      "bytes": 1325553,
+      "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "git_blob_sha1": "813c97ed1b1f6ea406c93bbc5d07a0f915f81376",
+      "repository_path": "uploads/qa742-clean-restore-20261205-001/qa73-board-input-003.zip",
+      "closed_delivery_relative_path": "candidate/inputs/qa73-board-input-003.zip"
+    },
+    {
+      "name": "qa73-commerce-concurrency-input-002.zip",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "git_blob_sha1": "2f26695f1bcd5b1843369055b03ee66ad90622a3",
+      "repository_path": "uploads/qa742-clean-restore-20261205-001/qa73-commerce-concurrency-input-002.zip",
+      "closed_delivery_relative_path": "candidate/inputs/qa73-commerce-concurrency-input-002.zip"
+    },
+    {
+      "name": "qa741-mail-input.zip",
+      "bytes": 21355,
+      "sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81",
+      "git_blob_sha1": "0311e8b5616304e000c35b3b9d69a512efdda01b",
+      "repository_path": "uploads/qa742-clean-restore-20261205-001/qa741-mail-input.zip",
+      "closed_delivery_relative_path": "candidate/inputs/qa741-mail-input.zip"
+    }
+  ],
+  "supplementary_frontend": {
+    "path": "candidate/inputs/qa742-p55-frontend-source-11.zip",
+    "bytes": 104063,
+    "sha256": "02314c0b7a190685267e2a0a94b0ae624314db4d48a54ec86b1ee69c37ab35bc",
+    "included_required_assets": 11,
+    "total_required_assets": 12,
+    "pointer_only_required_asset": "js/vs-suggest.min.js",
+    "pointer_only_sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+    "origin": "candidate/QA742-P55-FRONTEND-INPUT.json",
+    "not_a_complete_standalone_frontend_bundle": true
+  },
+  "accepted_profile": {
+    "php_cli": "8.3.6",
+    "php_cgi": "8.3.6",
+    "cgi_sapi": "cgi-fcgi",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "packages": {
+      "ca-certificates": "20261130ubuntu0.24.04.1",
+      "lighttpd": "1.4.74-1ubuntu3",
+      "lighttpd-mod-openssl": "1.4.74-1ubuntu3",
+      "mysql-client-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "mysql-server-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "openssl": "3.0.13-0ubuntu3.18",
+      "php8.3-cgi": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-cli": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-gd": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mbstring": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mysql": "8.3.6-0ubuntu0.24.04.14"
+    },
+    "rootfs_sha256": "2a790896740b14d637dbdc583cce1ba081ac53b9e9cdb46dc09a2f73abbd9934",
+    "mode": "DISPOSABLE_VM_LOOPBACK"
+  },
+  "reused_acceptance": {
+    "qa73_native": "PASS unchanged scenario scope",
+    "qa73_board": "PASS unchanged creation/moderation scope",
+    "qa73_shop_concurrency": "PASS unchanged adapter scope",
+    "qa741_closed_mail": "PASS9/9 exact original callback/gateway/PHP8.3.6CLI profile; not new HTTP proof"
+  },
+  "required_before_new_full_http": [
+    {
+      "id": "NATIVE_MAIL_HTTP_ATTACHMENT",
+      "status": "BLOCKED",
+      "stop_step": "Existing native harness selects the previous mail callback; QA741 callback not wired into customer/staff HTTP fixture",
+      "minimum_action": "Prepare an explicitly isolated loader/policy for the frozen ClosedTestLoginMail, distinct synthetic .invalid recipient roles, closed receiver and bounded RAM-only observation of the native-generated OTP; freeze updated fixture hashes",
+      "details": "candidate/QA743-REQUIRED-INPUTS.json"
+    },
+    {
+      "id": "STAFF_EXTERNAL_ROUTE",
+      "status": "BLOCKED",
+      "stop_step": "Internal staff dispatcher does not by itself establish the selected external HTTP rewrite",
+      "minimum_action": "Pin the staff route attachment into the isolated native root, preserving session/HTTPS/guard semantics"
+    },
+    {
+      "id": "P55_P59_EXTERNAL_WEBROOT_ATTACHMENT",
+      "status": "BLOCKED",
+      "stop_step": "QA73 P55 went through direct adapter; no frozen native server attachment for separate component",
+      "minimum_action": "Pin routing file, origin/document-root manifest, finite URI scope and native session/DB context; use P55 order number as P59 id",
+      "details": "candidate/commerce-map/QA743-COMMERCE-MISSING-INPUT.json"
+    },
+    {
+      "id": "FRONTEND_SOURCE_DELIVERY_BOUNDARY",
+      "status": "SOURCE_AVAILABLE_BY_AUTHORIZED_POINTER",
+      "stop_step": "One of12 required assets is intentionally not copied because it embeds contact data",
+      "minimum_action": "Use the exact authorized origin/member privately without publishing contact values, or explicitly prepare a separate synthetic-data candidate with its own new hash; do not call the11fileZIP complete"
+    }
+  ],
+  "target_timeweb": {
+    "domain": "viksale-review-cc131013.tw1.ru",
+    "installation_admission": "BLOCKED",
+    "stage_access": "read-only; no Timeweb actions were needed in QA74-2",
+    "unclosed_prior_conditions": [
+      "effective target web PHP/SAPI/identity and actual web DB binding",
+      "scope of separate Board/Shop principals and grants in web context",
+      "complete background consumer/environment registry",
+      "native customer/staff web-to-closed-mail-receiver route and external-delivery restriction"
+    ],
+    "permitted_by_this_report": [
+      "private repository publication of safe evidence",
+      "disposable synthetic sandbox restoration"
+    ],
+    "not_authorized": [
+      "Timeweb install",
+      "Timeweb file or DB writes",
+      "Timeweb settings changes",
+      "mail send on Timeweb",
+      "domain switching"
+    ]
+  },
+  "instruction_attachment": {
+    "new_attachment_visible": false,
+    "used_source_commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+    "used_sources": [
+      "baseline/qa74-instructions/HANDOFF.md",
+      "baseline/qa74-instructions/RESTORE-READINESS.md"
+    ],
+    "if_another_instruction_intended": "Exact accessible file/content/version is the missing input; current result is scoped to the named existing QA74 instruction"
+  },
+  "offline_dependencies_missing": [
+    "cached Ubuntu rootfs",
+    "exact package files and runner image"
+  ],
+  "working_database_or_media_backup_requested": false,
+  "closed_delivery": {
+    "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+    "stage_path": "reviews/qa74-2-20261205",
+    "receipt": "runtime/PRIVATE-DESTINATION.json",
+    "original_input_commit_unchanged": true,
+    "new_runtime_run_requested": false
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "viksale.qa742.publication-no-run/v1",
+  "checked_at_utc": "2026-12-05 18:18:46 UTC",
+  "source_commit": "f36f6cc775fd81342512c457d256add69b34136d",
+  "scope": "Only reviews/** paths will change",
+  "push_trigger_paths": [
+    {
+      "workflow": "cloud-sandbox-control.yml",
+      "paths": [
+        "controls/**"
+      ]
+    },
+    {
+      "workflow": "cloud-sandbox-dispatch.yml",
+      "paths": [
+        "inbox/**"
+      ]
+    },
+    {
+      "workflow": "cloud-sandbox-setup-check.yml",
+      "paths": [
+        ".github/workflows/cloud-sandbox-setup-check.yml",
+        ".github/workflows/cloud-sandbox-dispatch.yml",
+        ".github/workflows/cloud-sandbox-control.yml",
+        "sandbox/**",
+        "site-handler/**",
+        "docs/TEMPLATE_SETUP_RU.md",
+        "README.md"
+      ]
+    }
+  ],
+  "other_workflows": "9 workflow_dispatch-only",
+  "changed_paths_intersect_push_triggers": false,
+  "manual_dispatch_requested": false,
+  "workflow_files_changed": false,
+  "workflow_blob_pins": [
+    {
+      "path": ".github/workflows/cloud-sandbox-control.yml",
+      "git_blob_sha1": "384a33be55ca4f1a1ff1478442eefb8f8d9d5149"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-dispatch.yml",
+      "git_blob_sha1": "553f924250ec5aed4ac7eb832ab678e30c4c7526"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-dynamic-worker.yml",
+      "git_blob_sha1": "b140216f86606b716dc39130d247bdfb2097a87f"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-functional-worker.yml",
+      "git_blob_sha1": "ce768df0cc0b7ddd9e07d70c28d395f03f57668c"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-queue-api.yml",
+      "git_blob_sha1": "6bc110014825cc5a8a63d18c301a160e4e34b390"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-setup-check.yml",
+      "git_blob_sha1": "b4a0f5957293ed5e85183be02f781696d26cccd9"
+    },
+    {
+      "path": ".github/workflows/python-chrome-automation-test.yml",
+      "git_blob_sha1": "ae068e772b1fd2034acfaecd3ac136dc873b8f66"
+    },
+    {
+      "path": ".github/workflows/runner-smoke-test.yml",
+      "git_blob_sha1": "9802a41669e25f60c59368e17e662b037543d5ad"
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-filesystem-matrix.yml",
+      "git_blob_sha1": "d786d66e69ca90fb93242ccdd1f4a71b20bd845d"
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-filesystem-test.yml",
+      "git_blob_sha1": "346766d3935d91b9eeb53ce425a6b30db59a7bbf"
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-isolation-test.yml",
+      "git_blob_sha1": "6732e9f07a56eef06c7d7838f40edeed2eef56db"
+    },
+    {
+      "path": ".github/workflows/windows-job-object-isolation-test.yml",
+      "git_blob_sha1": "bf9a0aa50bee7a098243298519dc34b9bbf1b037"
+    }
+  ]
+}

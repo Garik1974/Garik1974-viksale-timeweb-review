@@ -1,0 +1,67 @@
+{
+  "archives": [
+    {
+      "role": "native",
+      "package_path": "archives/native.zip",
+      "original_name": "qa73-native-account-input.zip",
+      "bytes": 1384375,
+      "sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+      "materialized_files": 405,
+      "separate_root": true,
+      "archive_verified": true
+    },
+    {
+      "role": "board",
+      "package_path": "archives/board.zip",
+      "original_name": "qa73-board-input-003.zip",
+      "bytes": 1325553,
+      "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "materialized_files": 407,
+      "separate_root": true,
+      "archive_verified": true
+    },
+    {
+      "role": "shop",
+      "package_path": "archives/shop.zip",
+      "original_name": "qa73-commerce-concurrency-input-002.zip",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "materialized_files": 83,
+      "separate_root": true,
+      "archive_verified": true
+    },
+    {
+      "role": "mail",
+      "package_path": "archives/mail.zip",
+      "original_name": "qa741-mail-input.zip",
+      "bytes": 21355,
+      "sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81",
+      "materialized_files": 11,
+      "separate_root": true,
+      "archive_verified": true
+    }
+  ],
+  "manifests": {
+    "native": {
+      "file_pins": 404,
+      "app_file_pins": 383,
+      "runtime_executed": false
+    },
+    "board": {
+      "app_file_pins": 382,
+      "ddl_file_pins": 15,
+      "config_file_pins": 2
+    },
+    "shop": {
+      "app_file_pins": 47,
+      "ddl_file_pins": 27,
+      "checkout_executed": false
+    },
+    "mail": {
+      "file_pins": 10,
+      "archive_members": 11,
+      "callback_activated": false,
+      "mail_executed": false
+    }
+  }
+}

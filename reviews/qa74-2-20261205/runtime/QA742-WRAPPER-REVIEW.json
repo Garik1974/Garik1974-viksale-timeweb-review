@@ -1,0 +1,140 @@
+{
+  "schema": "viksale.qa742.wrapper-independent-review/v1",
+  "status": "PASS_SOURCE_REVIEW",
+  "reviewer": "shop_concurrency",
+  "reviewed_at_utc": "2026-12-05T17:46:16.222293+00:00",
+  "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+  "task_id": "qa742-clean-restore-20261205-001",
+  "must_fix": [],
+  "runtime_executed_by_reviewer": false,
+  "remote_actions_by_reviewer": 0,
+  "files": [
+    {
+      "path": "qa74-2/runtime/run_qa742_restore.py",
+      "bytes": 13745,
+      "sha256": "6d81636b8fb505afb4682e959c902ec58a5809414931460d62ebf37b50c95b9b"
+    },
+    {
+      "path": "qa74-2/runtime/task_entry.py",
+      "bytes": 3471,
+      "sha256": "ed8aadd01c428821e8e9f34869188a72279942de0beff20036941ecbc7def39a"
+    },
+    {
+      "path": "qa74-2/runtime/wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415"
+    },
+    {
+      "path": "qa74-2/restore-audit/input/harness/restore.py",
+      "bytes": 41565,
+      "sha256": "607bad5bfc47f629c58f81dc73429c48e568f70a4247c7aa655b6bce49a2a474"
+    },
+    {
+      "path": "qa74-2/restore-audit/qa742-restore-harness-input.zip",
+      "bytes": 22896,
+      "sha256": "b7d4062bbd5ad215e46a92f6dc4df099efe0bcdebb1d74606a1eeab08cff61f4"
+    },
+    {
+      "path": "qa74-2/runtime/INPUT-PINS.json",
+      "bytes": 3471,
+      "sha256": "3b235df49ffed9aedd785e05abcd3956fa3a31c608b114137fb749a3df666107"
+    },
+    {
+      "path": "qa74-2/runtime/qa742-clean-restore-20261205-001.json",
+      "bytes": 5034,
+      "sha256": "19d3dfe6bbfa973250d44319c8097d1e134a3b33b9f87eed611974469cea1fd2"
+    },
+    {
+      "path": "qa74/restore/audit-work/board/runtime/native_runtime.py",
+      "bytes": 23917,
+      "sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80"
+    },
+    {
+      "path": "qa74-2/restore-audit/QA742-SNAPSHOT-INDEPENDENT-REVIEW.json",
+      "bytes": 9253,
+      "sha256": "6d90ea58c2be835d978d37e026e94b4b4eb9d5f951e50abef208777ef6565d84"
+    }
+  ],
+  "checks": [
+    {
+      "id": "FROZEN_INPUT_CLOSURE",
+      "status": "PASS",
+      "finding": "Seven exact inputs match byte sizes/SHA256, task entry PINS matches INPUT-PINS, embedded task code byte-equal task_entry.py, bundle exact final SHA/size. No PENDING placeholders remain."
+    },
+    {
+      "id": "BUNDLE_CLOSURE",
+      "status": "PASS",
+      "finding": "Restore ZIP has 9 regular entries / 60773 expanded bytes; internal manifest covers 8 payloads. Pinned harness bytes match frozen607bad5b source. Paths, casefold/NFC uniqueness, file types and expansion bounds pass."
+    },
+    {
+      "id": "INTERFACE",
+      "status": "PASS",
+      "finding": "Wrapper stages archives/native.zip, board.zip, shop.zip, mail.zip; restore.py reads these exact paths. CLI roots/mode match, summary keys/status/artifact match, wrapper uses result.outcome.steps. PASS requires six exact ordered steps, listing74201/photo74203, two public GETs, exact restored photo, scope booleans and both cleanup receipts."
+    },
+    {
+      "id": "DISPOSABLE_WSL",
+      "status": "PASS",
+      "finding": "Byte-identical previously reviewed bootstrap imports a fresh UUID named WSL1 distribution from SHA-pinned Ubuntu rootfs. It does not modify Windows features/default distribution. Only its owned name is terminated/unregistered."
+    },
+    {
+      "id": "ENVIRONMENT",
+      "status": "PASS",
+      "finding": "Task entry strips caller environment to system/task paths and verified commit; Python child is isolated(-I,-B). WSL launch receives reduced Windows environment without WSLENV and Linux env -i. Native runtime child environment is freshly constructed; no application or Timeweb credentials are forwarded."
+    },
+    {
+      "id": "PROVISION_SCOPE",
+      "status": "PASS",
+      "finding": "policy-rc.d denies package service auto-start inside the fresh WSL. Only official Ubuntu runtime packages are requested there. No Timeweb endpoint, SSH, hosting config or mail recipient route is read or changed."
+    },
+    {
+      "id": "PRIVATE_DATABASE",
+      "status": "PASS",
+      "finding": "Fresh private mysqld --no-defaults/datadir; loopback bind, owned UNIX socket, event scheduler off, local infile off, secure-file-priv NULL. Identity check proves datadir/socket/port private before DDL. Each Board/Shop schema and principal is generated for this disposable server."
+    },
+    {
+      "id": "APPLICATION_SCOPE",
+      "status": "PASS",
+      "finding": "Only frozen Board runtime helper is imported; prior run.py/board_http.py/native-account/shop/mail acceptance suites are not executed. Native and mail archives are materialized and pinned only; Shop schema/synthetic seed imported without checkout. Board performs two exact public GETs, no login/upload/publish/moderation POST."
+    },
+    {
+      "id": "MAIL_AND_PAYMENT",
+      "status": "PASS",
+      "finding": "RestoreRuntime overrides initialization so SMTP listener never starts; accepted mail counter and _smtp None are asserted. Generated Board config disables mail and registration. PHP mail/network/shell functions disabled, sendmail=/bin/false, allow_url_fopen/include off. Real-payment/checkouts absent from harness."
+    },
+    {
+      "id": "TIMEOUTS_AND_CLEANUP",
+      "status": "PASS",
+      "finding": "WSL workload budget1500s; per-command and harness480s caps; separate owned terminate/unregister cleanup45s each. Outer child1725s/task1800s leaves cleanup margin. Runtime owns process groups, private data/keys/log tree, extracted input tree. PASS downgraded if cleanup fails."
+    },
+    {
+      "id": "ARTIFACT_PROJECTION",
+      "status": "PASS",
+      "finding": "Allowlist JSON + RESTORE-SQL/*.sql + RESTORE-MEDIA PNG/WEBP/JSON, no raw child logs/config files. SQL auth literals redacted and ephemeral identifiers aliased; raw response HTML not emitted. Synthetic media and fixed source DDL are explicit deliverables. Bounds200files/12MiB and both-side path/symlink guards. Failures use fixed labels, not raw stderr."
+    },
+    {
+      "id": "SNAPSHOT_SOURCE_COMPATIBILITY",
+      "status": "PASS",
+      "finding": "Independent static snapshot review covers14 INSERT table column sets, required/default/ALTER columns, approved-photo joins/latest decision/JSON ordinal+rotation/source hash, active/expiry/chat-only gates and4 snapshot pins. No must-fix found."
+    },
+    {
+      "id": "SYNTAX_ONLY",
+      "status": "PASS",
+      "finding": "Four Python entry/runtime source ASTs and four embedded Python blocks parsed without import or execution. Final source hash closure rechecked after placeholder materialization."
+    }
+  ],
+  "finalization": {
+    "bundle_placeholders_resolved": true,
+    "task_pins_count": 7,
+    "manifest_workers": 1,
+    "manifest_max_retries": 0,
+    "manifest_explicit_environment": {},
+    "publication_or_dispatch_performed_by_reviewer": false
+  },
+  "limits": [
+    "Static source/interface review is not an execution PASS; primary result and both cleanup receipts are required after the single authorized run.",
+    "Runtime is a fresh WSL1 import; the existing DISPOSABLE_VM_LOOPBACK label does not prove a separate hardware VM or kernel egress firewall.",
+    "Publisher rootfs and Ubuntu apt availability remain external runtime dependencies; exact rootfs SHA fails closed if current download changes.",
+    "Only the specified immutable restore bundle and seven inputs are covered; modified code requires pin-delta review.",
+    "An external force-kill or platform loss can prevent finally cleanup; this review verifies the owned bounded cleanup design, not an absolute infrastructure guarantee."
+  ]
+}

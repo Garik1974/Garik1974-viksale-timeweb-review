@@ -1,0 +1,165 @@
+{
+  "schema": "viksale.qa742.final-publication-independent-review/v1",
+  "status": "CONTENT_PASS",
+  "publication_status": "PRIVATE_REPOSITORY_PUBLICATION_BLOCKED",
+  "reviewer": "shop_concurrency",
+  "reviewed_at_utc": "2026-12-05T18:07:55.724146+00:00",
+  "must_fix": [],
+  "scope": "Local review of assembled output only; no new runtime tests, remote requests, repository writes, settings changes or publication by reviewer.",
+  "content_snapshot": {
+    "relative_root": "output/VikSale-QA74-2",
+    "file_count": 231,
+    "inventory_sha256": "201494a6a4c0fd1e2b26bd3af76188c20ebcb749eebc591a83bd816dcab1de75",
+    "inventory_digest_recipe": "SHA256 of UTF-8 compact sorted-key JSON list of sorted {path,bytes,sha256} entries",
+    "reviewed_document_pins": [
+      {
+        "path": "QA74-2-REPORT.md",
+        "bytes": 22567,
+        "sha256": "28efcdb978e4c393a303bea11159fc54cdb076f92a050f67010750b398c87f1b"
+      },
+      {
+        "path": "RESTORE-RUNBOOK.md",
+        "bytes": 18823,
+        "sha256": "e3f62c927e9c36b824441c0928f2bbbbdc57f5047280f32490bb94056e8dac32"
+      },
+      {
+        "path": "HANDOFF.md",
+        "bytes": 5593,
+        "sha256": "72f97a814e4af8edae7556bab4ca2ff66dfd2eeca2c1c0e15eec092e23b9d06b"
+      },
+      {
+        "path": "STATUS.json",
+        "bytes": 1862,
+        "sha256": "7debccc0f7573001d406d28affc4a79cecb23b3e45a310e355762038a1a14e27"
+      },
+      {
+        "path": "QA743-INPUTS-AND-GATES.json",
+        "bytes": 7531,
+        "sha256": "59b56486ad4e99bc8b2eba6e5ab7aff1e2aa0656c8a19499bc98039e9c3ef9d0"
+      },
+      {
+        "path": "BUILD-JOURNAL-ENTRY.md",
+        "bytes": 4938,
+        "sha256": "f7ea23beac84fa2be7becd65c00a105f35fd1dc6bc991ee062ba9e05e973cd8f"
+      },
+      {
+        "path": "BUILD-JOURNAL-QA72.md",
+        "bytes": 45766,
+        "sha256": "c1d6518c887287c145247ce821bce446de67879b67d86a154932ebc5d3061e0f"
+      },
+      {
+        "path": "JOURNAL-PREFIX-VERIFICATION.json",
+        "bytes": 463,
+        "sha256": "38afb3d666cb119bd1385969a3fa9f24cf54a98fca4347cd7166433f07949a3e"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "REPORT_SCOPE",
+      "status": "PASS",
+      "finding": "Main report, runbook, handoff, status and QA743 gates distinguish six-step synthetic restore from reused QA73 acceptance, old mail9/9 callback/CLI profile, unaccepted native P55 external attachment and blocked Timeweb installation. No full-working-backup/offline-OS replay claim."
+    },
+    {
+      "id": "PRIMARY_RESULT_MATCH",
+      "status": "PASS",
+      "finding": "Actual six PASS steps;906 materialized files;Native383 app pins;Board15DDL/86relations;Shop27DDL/60relations with zero orders/items/checkouts/reserve and one seeded product-stock link. Mail restored files only. CLI and CGI8.3.6 separately measured;MySQL8.0.46-0ubuntu0.24.04.5. Both cleanups true."
+    },
+    {
+      "id": "SAME_ID_MEDIA",
+      "status": "PASS",
+      "listing": 74201,
+      "draft": 74202,
+      "photo": 74203,
+      "moderation": 74204,
+      "http_statuses": [
+        200,
+        200
+      ],
+      "response_bytes": [
+        2955,
+        136
+      ],
+      "public_webp_sha256": "d9313bbc034c921cac3fc25e09e6f4808a9249c1361be44fd4dab0d122e15ca8",
+      "finding": "Two GETs and exact reviewed snapshot image; local_testfalse; no new login/upload/publish/moderation."
+    },
+    {
+      "id": "SQL_SCOPE",
+      "status": "PASS",
+      "distinct_statements": 63,
+      "attempts": 72,
+      "successes": 64,
+      "redacted_auth_literals": 6,
+      "finding": "Eight unsuccessful startup SELECT1 probes only; imports succeeded, no import rerun. Native app SQL is source-bound, not claimed intercepted."
+    },
+    {
+      "id": "ARTIFACT_INTEGRITY",
+      "status": "PASS",
+      "exact_git_blob_checks": 116,
+      "exact_pre_git_persistence_matches": 99,
+      "newline_only_reconciled": 17,
+      "finding": "Independently recomputed local bytes,SHA256 and Git blobSHA1 for all116 primary artifacts. All17 reconstructed safe pre-Git files match original size/hash and CRLF-to-LF yields published bytes. Summary case remains outside116."
+    },
+    {
+      "id": "JOURNAL_PREFIX",
+      "status": "PASS",
+      "original_bytes": 40826,
+      "original_sha256": "09b6a325980d26423dec22df2fc1d56be9c18a8fa2e319ceb3d4f8a157e312d4",
+      "finding": "Current journal preserves original40826-byte prefix; appended size and final hash match JOURNAL-PREFIX-VERIFICATION.json."
+    },
+    {
+      "id": "SUPPLEMENTARY_SOURCE_PRIVACY",
+      "status": "PASS",
+      "zip_files_scanned": 8,
+      "full136_archive_included": false,
+      "withheld_source_byte_matches": 0,
+      "frontend_assets_included": 11,
+      "frontend_assets_source_pinned": 12,
+      "finding": "Recursive archive/member hash comparison found no full136 component or either withheld JS exact bytes. Frontend ZIP has11 exact assets+manifest;12th asset and full component are authorized source pointers only."
+    },
+    {
+      "id": "RUNTIME_ARTIFACT_PRIVACY",
+      "status": "PASS_BOUNDED_SCAN",
+      "raw_config_log_key_named_files": 0,
+      "frozen_zip_runtime_config_or_log_named_members": 0,
+      "unredacted_generated_auth_literal_hits": 0,
+      "generated_schema_or_principal_value_hits": 0,
+      "private_key_or_known_token_prefix_hits": 0,
+      "symlinks": 0,
+      "finding": "Safe runtime evidence projection and synthetic media/sourceDDL only; checks cover named carriers and specific indicators, not universal PII/secret absence."
+    },
+    {
+      "id": "MAIN_MARKDOWN_LINKS",
+      "status": "PASS",
+      "missing_links_in_current_report_runbook_handoff": 0,
+      "finding": "All local inline Markdown links in the three current entry documents resolve inside the assembled package."
+    }
+  ],
+  "link_relocation_limits": {
+    "unresolved_local_links_total": 50,
+    "grouped_documents": {
+      "BUILD-JOURNAL-ENTRY.md": 3,
+      "BUILD-JOURNAL-QA72.md": 43,
+      "baseline/qa74-instructions/HANDOFF.md": 4
+    },
+    "standalone_entry_links_pending_root_localization": 3,
+    "canonical_journal_prefix_must_remain_unchanged": true,
+    "meaning": "Historical journal/baseline instruction links retain original repository-relative locations. New standalone ENTRY links were written for planned reviews/qa74-2-20261205 and resolve there; coordinator plans to localize only the standalone copy. This does not invalidate primary evidence or main entry links."
+  },
+  "publication_gate": {
+    "status": "BLOCKED",
+    "reason": "CURRENT_DESTINATION_VISIBILITY_PUBLIC",
+    "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+    "latest_fact_source": "Coordinator explicitly reported two fresh API reads with private=false/public for this repository and chatgpt-cloud-agent; no direct remote read by this reviewer. Exact durable receipt path awaited.",
+    "earlier_private_check_preserved": "runtime/REPOSITORY-PRIVACY.json records the earlier input-publication check; it is not current visibility evidence.",
+    "visibility_change_actor_or_time_claimed": false,
+    "no_repository_settings_mutation_by_reviewer": true,
+    "minimum_next_step": "Use a verified private destination and recheck visibility immediately before any upload/tree/ref publication; keep the local bundle unposted while current gate is public."
+  },
+  "limitations": [
+    "CONTENT_PASS assesses the pinned local package content and source/evidence consistency, not permission to publish to the now-public destination.",
+    "No fresh runtime test, Timeweb access or visibility change was performed.",
+    "The final package can grow by this review receipt and final indices; any changed reviewed document bytes require a narrow delta check.",
+    "Historic source documents are preserved; their relative links should be opened at the documented canonical Git paths."
+  ]
+}

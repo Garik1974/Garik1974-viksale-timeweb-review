@@ -1,0 +1,90 @@
+{
+  "schema": "viksale.qa742.qa743-required-inputs/v1",
+  "freeze_status": "PASS",
+  "future_combined_http_readiness": "BLOCKED_PENDING_CONCRETE_TEST_ATTACHMENTS",
+  "current_task_runtime_execution": "NOT_REQUESTED_NOT_RUN",
+  "available_exact_inputs": [
+    {"id": "qa73_native", "file": "inputs/qa73-native-account-input.zip", "purpose": "Exact accepted native customer-login/account application and scenario; includes four agreed candidate files."},
+    {"id": "qa73_board", "file": "inputs/qa73-board-input-003.zip", "purpose": "Board app, exact 15 DDL files and synthetic fixture harness in its own schema."},
+    {"id": "qa73_commerce", "file": "inputs/qa73-commerce-concurrency-input-002.zip", "purpose": "P55/P59 component, 27 DDL inputs, accepted API/harness-level concurrency scenario; distinct application root."},
+    {"id": "qa741_mail", "file": "inputs/qa741-mail-input.zip", "purpose": "Unchanged closed-test callback, disabled example, exact native gateway and accepted nine-case harness."}
+  ],
+  "additional_source_available": {
+    "id": "qa65_p55_full_source",
+    "file": null,
+    "pin_receipt": "QA742-P55-FULL-SOURCE-INPUT.json",
+    "publication_mode": "AUTHORIZED_ORIGIN_MEMBER_POINTER_ONLY",
+    "purpose": "All 136 original P55/P59 component files were identified and pinned. Full archive direct republication is excluded because additional source embeds operator/contact literals; exact authorized origin/member remains available. No source bytes were edited."
+  },
+  "selected_frontend_source_input": {
+    "file": "inputs/qa742-p55-frontend-source-11.zip",
+    "receipt": "QA742-P55-FRONTEND-INPUT.json",
+    "included_exact_assets": 11,
+    "required_assets_identified_in_authorized_origin": 12,
+    "pointer_only_required_asset": "js/vs-suggest.min.js",
+    "pointer_only_reason": "Hardcoded tel contact literal; no value is included in the receipt and no masked source derivative is provided.",
+    "all_source_bytes_identified": true,
+    "standalone_frontend_zip_complete": false,
+    "minimum_action": "For QA74-3, explicitly resolve the twelfth exact member from its existing authorized private origin and verify its pin without republishing embedded values; keep the external webroot attachment as a separate reviewed input."
+  },
+  "commerce_detailed_requirements": "commerce-map/QA743-COMMERCE-MISSING-INPUT.json",
+  "assembly_rules": [
+    "Retain native/Board and P55/P59 application roots separately; do not overwrite one bootstrap with the other.",
+    "Preserve all source/archive bytes and their original SHA256; fixture DB names, users and passwords are generated only inside the disposable sandbox.",
+    "Keep the mail input as an explicit additive module. Archive availability or a successful restore does not imply the native HTTP loader selected this callback.",
+    "Never replace an existing source file merely to make a previously bypassed route pass; publish the exact proposed attachment/config delta for review first.",
+    "No native Timeweb/config data, production rows, real recipient addresses or real payments are required for these isolated inputs."
+  ],
+  "remaining_inputs": [
+    {
+      "id": "NATIVE_HTTP_CLOSED_MAIL_WIRING",
+      "type": "reviewed disposable-runtime configuration generator",
+      "source_contract": "config/full-board.php selects mail.send Closure from private/test-mail/ClosedTestLoginMail.php",
+      "available_basis": "frozen/closed-mail/candidate/config/closed-test-mail.example.php and accepted gateway harness",
+      "existing_native_attachment_points": ["qa73_native:harness/bootstrap.py CONFIG_SUFFIX", "qa73_native:harness/mail_control.py SyntheticMailCallback", "qa73_native:linux_flow.py bootstrap/SyntheticMailCallback selection"],
+      "current_native_selection": "private/customer-mail/CustomerLoginMail.php; the existing suffix has no test_only/test_policy map",
+      "not_yet_available": "One pinned combined HTTP runtime generator that selects the frozen new callback, creates the complete test_policy and starts the closed receiver in that same sandbox.",
+      "required_shape": ["mail.enabled=true", "mail.test_only=true", "test_policy.enabled=true", "exact profile string", "literal loopback host", "fresh local port and ephemeral authentication", "separate synthetic .invalid recipient allowlists"],
+      "private_values_in_public_report": false,
+      "synthetic_recipient_adaptation": "Native fixture seed addresses use .example.test; the frozen new callback requires distinct purpose-specific .invalid allowlists. Adapt only future synthetic fixtures, not application code or live accounts.",
+      "receiver_observation_adaptation": "QA74-1 passed known synthetic subject/body directly to the gateway. Native HTTP creates its own OTP; the future receiver must observe and validate that generated message in RAM, not replace code issuance with a direct gateway call or known preselected OTP.",
+      "minimum_next_action": "Prepare and review this test-only attachment without changing the callback or original native login source; record the actual PHP SAPI/version/modules before the future HTTP test."
+    },
+    {
+      "id": "P55_EXTERNAL_HTTP_ATTACHMENT",
+      "type": "pinned server request-to-native-front-controller mapping and explicit finite route scope",
+      "available_basis": "commerce-map source route map, exact native index/VsPublicBrowse and P55 handler",
+      "not_yet_available": "Exact component-to-external-webroot attachment for the separately assembled P55/P59 component. Both the commerce input and the complete 136-file source component lack a native webserver routing attachment; QA65 assembly explicitly did not overlay the active webroot. QA73 used a harness adapter that bypassed the native route chain.",
+      "minimum_next_action": "Freeze the intended sandbox HTTP mapping to the unchanged native index/dispatcher and the explicit exercised URL set; include native lk-pro-sitelink dependency and test its selected path. Keep handler-only actions separate from exposed actions.",
+      "old_concurrency_acceptance_repeated_for_this_gap": false
+    },
+    {
+      "id": "P55_CONSUMER_ROUTE_MISMATCHES",
+      "type": "resolved source-route contract or explicitly bounded test scope",
+      "available_basis": "18 native API routes versus 58 handler-map actions and original JS dependencies, listed in commerce-map",
+      "not_yet_available": "A reviewed decision covering JS-used routes missing from the native finite router, including quote, checkout-info and cart/done pages.",
+      "minimum_next_action": "Record these as source discrepancies. A future native UI acceptance cannot infer success from the adapter-level checkout PASS or silently add broad rewrite rules."
+    },
+    {
+      "id": "STAFF_HTTP_ATTACHMENT_IF_IN_SCOPE",
+      "type": "conditional finite sandbox route attachment",
+      "required_only_if": "QA74-3 includes full staff HTTP login rather than callback delivery only",
+      "not_yet_available": "The agreed QA72 .htaccess has no POST /admin2/api/login attachment; the staff internal handler exists.",
+      "minimum_next_action": "Define the exact test route/method/query actions before staff HTTP acceptance; do not claim that nine-case CLI mail PASS established staff login."
+    },
+    {
+      "id": "FUTURE_RUNTIME_PROFILE_RECEIPT",
+      "type": "fresh isolated runtime capability observation",
+      "available_basis": "QA742-RUNTIME-PROFILES.json with accepted QA73 and QA74-1 measurements",
+      "not_yet_available": "The future combined HTTP profile is not measured by this source-only freeze.",
+      "minimum_next_action": "Record PHP8.3.6 CGI/CLI distinction, MySQL8.0.46, required modules including GD-WebP for Board and Sodium for P55, and actual local receiver configuration. Do not copy Timeweb provider/CLI observations into this profile."
+    }
+  ],
+  "additional_native_login_package_if_user_meant_another_one": {
+    "status": "NOT_IDENTIFIED",
+    "known_agreed_candidate_count": 4,
+    "not_assumed": "No unseen newer entry/login patch has been invented or merged.",
+    "needed_type_if_such_a_package_is_intended": "Exact authorized commit or archive and member paths with actual bytes; current four-file freeze remains valid independently."
+  },
+  "stop": "QA74-2 source freeze is complete; future native HTTP readiness is a separate outcome. No target, DB, browser or job calls are authorized or performed by this branch."
+}

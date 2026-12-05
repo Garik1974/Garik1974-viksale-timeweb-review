@@ -1,0 +1,411 @@
+{
+  "schema": "viksale.qa742.candidate-freeze/v1",
+  "status": "PASS",
+  "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "observation_kind": "LOCAL_BYTE_READ_ONLY",
+  "archives": [
+    {
+      "id": "qa72_native_source",
+      "frozen_path": "inputs/qa72-native-candidate-input.zip",
+      "bytes": 1378916,
+      "sha256": "68f2c64ff6504631c62a8a4531081d6654a66fe1cbe7f12236be1a8fe6c4d39e",
+      "git_blob_sha1": "eb32a5f97c75d854facef6edd337690c80fe9fa3",
+      "member_count": 405,
+      "source_commit": "7d988dd1ee0fe626c6937d6f7c504486d5a09112",
+      "repo_path": "uploads/qa72-candidate-native-20261205-005/qa72-native-candidate-input.zip",
+      "baseline_git_blob_verified": true,
+      "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397"
+    },
+    {
+      "id": "qa73_native",
+      "frozen_path": "inputs/qa73-native-account-input.zip",
+      "bytes": 1384375,
+      "sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+      "git_blob_sha1": "9b0174468353b1cf3efbad6fe3728b198caa1779",
+      "member_count": 405,
+      "source_commit": "8fdfdae7a395a3ce2434dbebb403476e75ed9911",
+      "repo_path": null,
+      "baseline_git_blob_verified": false,
+      "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397"
+    },
+    {
+      "id": "qa73_board",
+      "frozen_path": "inputs/qa73-board-input-003.zip",
+      "bytes": 1325553,
+      "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "git_blob_sha1": "813c97ed1b1f6ea406c93bbc5d07a0f915f81376",
+      "member_count": 407,
+      "source_commit": "f7f2fb0ded61477d814a69a7f8c9c497da832e58",
+      "repo_path": "uploads/qa73-board-20261205-003/qa73-board-input.zip",
+      "baseline_git_blob_verified": true,
+      "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397"
+    },
+    {
+      "id": "qa73_commerce",
+      "frozen_path": "inputs/qa73-commerce-concurrency-input-002.zip",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "git_blob_sha1": "2f26695f1bcd5b1843369055b03ee66ad90622a3",
+      "member_count": 83,
+      "source_commit": "7846cbc8fd396e9ec6976e241adb48584e86564e",
+      "repo_path": null,
+      "baseline_git_blob_verified": false,
+      "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397"
+    },
+    {
+      "id": "qa741_mail",
+      "frozen_path": "inputs/qa741-mail-input.zip",
+      "bytes": 21355,
+      "sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81",
+      "git_blob_sha1": "0311e8b5616304e000c35b3b9d69a512efdda01b",
+      "member_count": 11,
+      "source_commit": "77421c5f578be7403ba079fdaef57dff73ad49ad",
+      "repo_path": "reviews/qa74-1-20261205/mail/qa741-mail-input.zip",
+      "baseline_git_blob_verified": true,
+      "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397"
+    },
+    {
+      "id": "qa72_native_login_candidate",
+      "frozen_path": "inputs/VikSale-QA72-Native-Route-UI-Test-Candidate.zip",
+      "bytes": 99336,
+      "sha256": "27102a8ae34f455a88ec4ff579dc2998d6b6492ec3be46c7440775e5c5b7b7fb",
+      "git_blob_sha1": "7336003ce7441a98ae5e02801da508243b9aaa91",
+      "member_count": 15,
+      "source_commit": "6ad14fe4b0ab0f15d2c2ed219b07bca91e88448e",
+      "repo_path": "reviews/qa72-main32-20261205/candidate/VikSale-QA72-Native-Route-UI-Test-Candidate.zip",
+      "baseline_git_blob_verified": true,
+      "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397"
+    }
+  ],
+  "manifest_validation": [
+    {
+      "archive": "qa72_native_source",
+      "input_manifest_members_checked": 404,
+      "application_members_checked": 383
+    },
+    {
+      "archive": "qa73_native",
+      "input_manifest_members_checked": 404,
+      "application_members_checked": 383
+    },
+    {
+      "archive": "qa73_board",
+      "application_members_checked": 382,
+      "ddl_members_checked": 15,
+      "config_members_checked": 2
+    },
+    {
+      "archive": "qa73_commerce",
+      "site_members_checked": 47,
+      "other_members_checked": 27
+    },
+    {
+      "archive": "qa741_mail",
+      "input_members_checked": 10,
+      "baseline_blobs_checked": 11
+    }
+  ],
+  "qa73_native_application_members_equal_qa72": 383,
+  "native_login_agreed_candidate": [
+    {
+      "path": "public_html/lib/ClientPage.php",
+      "frozen_path": "frozen/native-login-after/public_html/lib/ClientPage.php",
+      "kind": "PRESENTATION",
+      "bytes": 6057,
+      "sha256": "29ae87a4d70fa37e9d5f2d9632b9958bdf4cbad1eb17e5ce74abb07e3bfedbf1",
+      "git_blob_sha1": "b8549593519305d38c907b1f5b5c93ab20b9de21",
+      "from_archive": "qa72_native_login_candidate",
+      "member": "after/public_html/lib/ClientPage.php",
+      "matches_native_scenario": true,
+      "matches_board_scenario": true
+    },
+    {
+      "path": "public_html/client-entry.php",
+      "frozen_path": "frozen/native-login-after/public_html/client-entry.php",
+      "kind": "PRESENTATION",
+      "bytes": 27035,
+      "sha256": "cf0a872c7e633bdf07a6071ba8896fb23bbc9afe345f869b9de63234bd2aeffc",
+      "git_blob_sha1": "f3d26ab91fdccb519ddd32d7e13063df1f6a03bb",
+      "from_archive": "qa72_native_login_candidate",
+      "member": "after/public_html/client-entry.php",
+      "matches_native_scenario": true,
+      "matches_board_scenario": true
+    },
+    {
+      "path": "config/source-pins.json",
+      "frozen_path": "frozen/native-login-after/config/source-pins.json",
+      "kind": "SHARED_PINS",
+      "bytes": 73962,
+      "sha256": "dc3408f57a576d7d405ff6d37f1e9bc362a49cbeb3f4e19ca92c607d71192b5d",
+      "git_blob_sha1": "bce9039c720a5e93e7f5d6a2109917a8573af565",
+      "from_archive": "qa72_native_login_candidate",
+      "member": "after/config/source-pins.json",
+      "matches_native_scenario": true,
+      "matches_board_scenario": true
+    },
+    {
+      "path": "public_html/.htaccess",
+      "frozen_path": "frozen/native-login-after/public_html/.htaccess",
+      "kind": "ROUTING",
+      "bytes": 6704,
+      "sha256": "8f4e3b5688abd8dfc1e8dfabbb952a5c489d36f4011b8cc2a26fd2bc14ad6547",
+      "git_blob_sha1": "0ee55f1a36612370106c6ddf22d2985ecc00a162",
+      "from_archive": "qa72_native_login_candidate",
+      "member": "after/public_html/.htaccess",
+      "matches_native_scenario": true,
+      "matches_board_scenario": true
+    }
+  ],
+  "closed_mail_exact_input": [
+    {
+      "member": "INPUT-MANIFEST.json",
+      "frozen_path": "frozen/closed-mail/INPUT-MANIFEST.json",
+      "bytes": 1712,
+      "sha256": "97ef336f95b16c9dd9223bc008c9ec42ef0abb6d225b696a36a2d5c3787c9be2",
+      "git_blob_sha1": "135536c9e9cfc78db22ae557d5722ebd64e3f49c",
+      "matches_tested_zip": true,
+      "matches_baseline_blob": true
+    },
+    {
+      "member": "README.md",
+      "frozen_path": "frozen/closed-mail/README.md",
+      "bytes": 2768,
+      "sha256": "89b2957db212c9b4720b04779428a4682e99ad58fc31650f26c96a793299d50f",
+      "git_blob_sha1": "65ecb0ab258a2432621166b9e3a95c0d96d607f0",
+      "matches_tested_zip": true,
+      "matches_baseline_blob": true
+    },
+    {
+      "member": "SOURCE-PROVENANCE.json",
+      "frozen_path": "frozen/closed-mail/SOURCE-PROVENANCE.json",
+      "bytes": 1662,
+      "sha256": "744a548a55f9daa968f16a01b7b7b6a00b4cd73f5948991962508d541d53c703",
+      "git_blob_sha1": "8db4716983d7fb3fe5d75730727b306ad32b8932",
+      "matches_tested_zip": true,
+      "matches_baseline_blob": true
+    },
+    {
+      "member": "candidate/config/closed-test-mail.example.php",
+      "frozen_path": "frozen/closed-mail/candidate/config/closed-test-mail.example.php",
+      "bytes": 685,
+      "sha256": "108fb802cf1d7cc2af8a58bb3e5330d36653f53e788754781c6826d4084bf6a2",
+      "git_blob_sha1": "0a92884242882541040f54d4e8b3253d33f6f3e1",
+      "matches_tested_zip": true,
+      "matches_baseline_blob": true
+    },
+    {
+      "member": "candidate/private/test-mail/ClosedTestLoginMail.php",
+      "frozen_path": "frozen/closed-mail/candidate/private/test-mail/ClosedTestLoginMail.php",
+      "bytes": 6058,
+      "sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4",
+      "git_blob_sha1": "f2f7ac5b02cfb74b7b3db9ec2a55cdb390933953",
+      "matches_tested_zip": true,
+      "matches_baseline_blob": true
+    },
+    {
+      "member": "harness/php_case.php",
+      "frozen_path": "frozen/closed-mail/harness/php_case.php",
+      "bytes": 2305,
+      "sha256": "909cf9218961fd842d92daceb3506b8ae508c81d9f0a2bb35fea883f8397bf3e",
+      "git_blob_sha1": "322d479dd67e6f88a612d38e800384cec82168e9",
+      "matches_tested_zip": true,
+      "matches_baseline_blob": true
+    },
+    {
+      "member": "harness/run.py",
+      "frozen_path": "frozen/closed-mail/harness/run.py",
+      "bytes": 13681,
+      "sha256": "19d11157b92e88571920adb677f4a1d23fd976a724a6ab98fccb6521ae4b3357",
+      "git_blob_sha1": "637393ea9b15d36c1967d6fba4e8de05f504b969",
+      "matches_tested_zip": true,
+      "matches_baseline_blob": true
+    },
+    {
+      "member": "harness/sink.py",
+      "frozen_path": "frozen/closed-mail/harness/sink.py",
+      "bytes": 6571,
+      "sha256": "54aa766959bbf7ccfa6dcf4e28340c25d898a39b620bd51f256d7e6b377c980e",
+      "git_blob_sha1": "a324d025d19e5473ee4d4c5b43d5eb20a3130f5d",
+      "matches_tested_zip": true,
+      "matches_baseline_blob": true
+    },
+    {
+      "member": "native/private/board-database.php",
+      "frozen_path": "frozen/closed-mail/native/private/board-database.php",
+      "bytes": 585,
+      "sha256": "0f37d0c26d8eb747951f82bf3bbceb0166a0914c651b14ad8d3a11a108b008fc",
+      "git_blob_sha1": "ccc098b371f3af9f308b19a7f0aa480f360dd7d2",
+      "matches_tested_zip": true,
+      "matches_baseline_blob": true,
+      "matches_qa73_native_gateway_dependency": true
+    },
+    {
+      "member": "native/private/hosting/FullBoardEnvironment.php",
+      "frozen_path": "frozen/closed-mail/native/private/hosting/FullBoardEnvironment.php",
+      "bytes": 14761,
+      "sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+      "git_blob_sha1": "1c61a75bc3818da2b08f8a7400f90dfbb53b6113",
+      "matches_tested_zip": true,
+      "matches_baseline_blob": true,
+      "matches_qa73_native_gateway_dependency": true
+    },
+    {
+      "member": "native/private/hosting/PrivateWebFiles.php",
+      "frozen_path": "frozen/closed-mail/native/private/hosting/PrivateWebFiles.php",
+      "bytes": 3690,
+      "sha256": "13a12bad016f8096308a5f89e20eb2c12e4597885a8b09ddbd90173c47372d5b",
+      "git_blob_sha1": "8f0ce4064d84f43fdf288f2a5f568b798fcc4bf0",
+      "matches_tested_zip": true,
+      "matches_baseline_blob": true,
+      "matches_qa73_native_gateway_dependency": true
+    }
+  ],
+  "native_login_source_chain_pins": [
+    {
+      "path": "public_html/.htaccess",
+      "archive": "qa73_native",
+      "member": "app/public_html/.htaccess",
+      "bytes": 6704,
+      "sha256": "8f4e3b5688abd8dfc1e8dfabbb952a5c489d36f4011b8cc2a26fd2bc14ad6547",
+      "git_blob_sha1": "0ee55f1a36612370106c6ddf22d2985ecc00a162"
+    },
+    {
+      "path": "public_html/__viksale_dispatch.php",
+      "archive": "qa73_native",
+      "member": "app/public_html/__viksale_dispatch.php",
+      "bytes": 1530,
+      "sha256": "83c8ae624d50a6984b5b726b22808cab8d29e0cfad1809855c1dfa156781ee31",
+      "git_blob_sha1": "701f7073ec8a101678c201dc025fef2b41fdd783"
+    },
+    {
+      "path": "public_html/board-dispatch.php",
+      "archive": "qa73_native",
+      "member": "app/public_html/board-dispatch.php",
+      "bytes": 10992,
+      "sha256": "aa7c9d40850c91fe43c95f662da1aad56af4cc7d2be3f5d5e2ad1d3a9ce2fc3e",
+      "git_blob_sha1": "4b1a109ef03197fd8c9e613fb68f99e8eae0927a"
+    },
+    {
+      "path": "public_html/customer-dispatch.php",
+      "archive": "qa73_native",
+      "member": "app/public_html/customer-dispatch.php",
+      "bytes": 14579,
+      "sha256": "f0e25d7ee51e7d5d5ed8c060b7a1aecbdb30904b9cc2c77d63a41266cc91a147",
+      "git_blob_sha1": "6bc9d8d67328da4c128c7863a90ab9a4b5751024"
+    },
+    {
+      "path": "public_html/client-entry.php",
+      "archive": "qa73_native",
+      "member": "app/public_html/client-entry.php",
+      "bytes": 27035,
+      "sha256": "cf0a872c7e633bdf07a6071ba8896fb23bbc9afe345f869b9de63234bd2aeffc",
+      "git_blob_sha1": "f3d26ab91fdccb519ddd32d7e13063df1f6a03bb"
+    },
+    {
+      "path": "public_html/customer-bootstrap.php",
+      "archive": "qa73_native",
+      "member": "app/public_html/customer-bootstrap.php",
+      "bytes": 3264,
+      "sha256": "8a7deadef6c544c32d333b3c274aa3cf59241370acd10fa1a5f4c2c27f72db75",
+      "git_blob_sha1": "f358647aed5f8319febfd35468455edcd88af35a"
+    },
+    {
+      "path": "public_html/lib/ClientPage.php",
+      "archive": "qa73_native",
+      "member": "app/public_html/lib/ClientPage.php",
+      "bytes": 6057,
+      "sha256": "29ae87a4d70fa37e9d5f2d9632b9958bdf4cbad1eb17e5ce74abb07e3bfedbf1",
+      "git_blob_sha1": "b8549593519305d38c907b1f5b5c93ab20b9de21"
+    },
+    {
+      "path": "public_html/lib/NativeOtp.php",
+      "archive": "qa73_native",
+      "member": "app/public_html/lib/NativeOtp.php",
+      "bytes": 8692,
+      "sha256": "5ecf87489ccdd0d9b50518c591848c097bbc44c9774494391798ceef3c40defc",
+      "git_blob_sha1": "66769c0e5e073d2758060ecbc3c0f3ae7ebac712"
+    },
+    {
+      "path": "public_html/lib/ClientRuntime.php",
+      "archive": "qa73_native",
+      "member": "app/public_html/lib/ClientRuntime.php",
+      "bytes": 15067,
+      "sha256": "d90402f9d828540c67d12dc2fffc3f1c76a2d43230d1c0b040d917deba042706",
+      "git_blob_sha1": "0598300c2140ca742a2e4e27b651e124f0864dcb"
+    },
+    {
+      "path": "private/client-local-adapter.php",
+      "archive": "qa73_native",
+      "member": "app/private/client-local-adapter.php",
+      "bytes": 3975,
+      "sha256": "6e73708755d6f6b15a7e6f7ac50802367a75e2cac3812e7e48a1e7b01210e483",
+      "git_blob_sha1": "be2715109029736bf53fd88f7995c7602fd38d71"
+    },
+    {
+      "path": "public_html/staff-dispatch.php",
+      "archive": "qa73_native",
+      "member": "app/public_html/staff-dispatch.php",
+      "bytes": 6173,
+      "sha256": "97a3729dce76b39e260661c2d5e901d0e4a0702ed36d32bf35a9c85b92b1212d",
+      "git_blob_sha1": "acafda4bd8f3569dd5c8c71c115d8bd03d090887"
+    },
+    {
+      "path": "public_html/api/v7/admin-login.php",
+      "archive": "qa73_native",
+      "member": "app/public_html/api/v7/admin-login.php",
+      "bytes": 6209,
+      "sha256": "e3f7c266337403258d7dd040e04f0a4e58e5390c663566b5e5d6da9291ff1226",
+      "git_blob_sha1": "5a7592ed0bc9d4c86a3ed79379edf7c90a2323b6"
+    },
+    {
+      "path": "public_html/bootstrap.php",
+      "archive": "qa73_native",
+      "member": "app/public_html/bootstrap.php",
+      "bytes": 4983,
+      "sha256": "1527010ffbff84c211bdcd395ba862bcfbaa5d2771f8fc60737c47be3b840aa0",
+      "git_blob_sha1": "a276c6939cf0587cab465bfc5889e630084e67bb"
+    },
+    {
+      "path": "public_html/lib/dash/VsDashAccess.php",
+      "archive": "qa73_native",
+      "member": "app/public_html/lib/dash/VsDashAccess.php",
+      "bytes": 5842,
+      "sha256": "ce416ff06e4a909a9e64a06f2ef6a11bf278df75c3458f74cb8a2895bfc483ae",
+      "git_blob_sha1": "0052f7b9b39efae650821b1062e605d2d95406d3"
+    },
+    {
+      "path": "private/hosting/FullBoardEnvironment.php",
+      "archive": "qa73_native",
+      "member": "app/private/hosting/FullBoardEnvironment.php",
+      "bytes": 14761,
+      "sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+      "git_blob_sha1": "1c61a75bc3818da2b08f8a7400f90dfbb53b6113"
+    },
+    {
+      "path": "private/hosting/PrivateWebFiles.php",
+      "archive": "qa73_native",
+      "member": "app/private/hosting/PrivateWebFiles.php",
+      "bytes": 3690,
+      "sha256": "13a12bad016f8096308a5f89e20eb2c12e4597885a8b09ddbd90173c47372d5b",
+      "git_blob_sha1": "8f0ce4064d84f43fdf288f2a5f568b798fcc4bf0"
+    },
+    {
+      "path": "private/board-database.php",
+      "archive": "qa73_native",
+      "member": "app/private/board-database.php",
+      "bytes": 585,
+      "sha256": "0f37d0c26d8eb747951f82bf3bbceb0166a0914c651b14ad8d3a11a108b008fc",
+      "git_blob_sha1": "ccc098b371f3af9f308b19a7f0aa480f360dd7d2"
+    }
+  ],
+  "additional_agreed_login_files_outside_pinned_packages": "NOT_IDENTIFIED",
+  "future_combined_http_runtime_status": "NOT_RUN",
+  "product_code_changed": false,
+  "old_archives_modified": false,
+  "timeweb_accessed": false,
+  "php_mysql_or_application_executed": false,
+  "new_jobs_submitted": false,
+  "stale_native_archive_excluded_sha256": "6086672ad002be3dca55ac37f1842f9911d8edf380fbfa00d3181bbd8cb4d4e7",
+  "scenario_namespaces_must_remain_separate": true
+}

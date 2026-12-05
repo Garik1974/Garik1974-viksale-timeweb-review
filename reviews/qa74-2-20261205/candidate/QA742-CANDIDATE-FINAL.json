@@ -1,0 +1,84 @@
+{
+  "schema": "viksale.qa742.candidate-final/v1",
+  "status": "PASS_CANDIDATE_INPUT_FREEZE_WITH_EXPLICIT_GAPS",
+  "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+  "assembled_at_utc": "2026-12-05T17:53:15Z",
+  "scope": "Source-only candidate/input freeze and accepted-profile comparison; no new application runtime",
+  "results": [
+    {
+      "branch": "EXACT_SCENARIO_INPUTS",
+      "status": "PASS",
+      "environment": "local byte inspection",
+      "evidence": "QA742-CANDIDATE-PINS.json",
+      "detail": "Four accepted scenario/mail inputs, two provenance archives, 1326 archive members verified. The exact native runtime input is b06033..., not stale 608667...",
+      "next": "Coordinator may use exact four inputs for the independently reviewed clean synthetic restore."
+    },
+    {
+      "branch": "NATIVE_LOGIN_CANDIDATE",
+      "status": "PASS",
+      "environment": "exact QA72/QA73 source",
+      "evidence": "QA742-NATIVE-LOGIN-MAP.json",
+      "detail": "Four agreed after-files equal native and Board inputs. No additional unprovided login candidate was inferred.",
+      "next": "Retain all four file pins and the complete native app dependencies."
+    },
+    {
+      "branch": "CLOSED_TEST_MAIL_FREEZE",
+      "status": "PASS",
+      "environment": "source freeze + reused QA74-1 PHP8.3.6 CLI measurement",
+      "evidence": "QA742-RUNTIME-PROFILES.json",
+      "detail": "All 11 input members and exact candidate/gateway match the accepted nine-case run; no new test executed.",
+      "next": "Review a separate synthetic HTTP configuration attachment before crediting full customer/staff login with the new callback."
+    },
+    {
+      "branch": "P55_P59_SOURCE_ROUTE_MAP",
+      "status": "PASS",
+      "environment": "QA65/QA72/QA73 pinned component sources",
+      "evidence": "commerce-map/QA742-COMMERCE-ROUTE-MAP.json",
+      "detail": "Native checkout route exists in delegated router. QA73 bypassed it for P55 through an adapter and used native index for P59. P59 id parameter is the P55 order number.",
+      "next": "Keep the accepted concurrency result in its exact adapter/API scope."
+    },
+    {
+      "branch": "P55_EXTERNAL_NATIVE_HTTP_READINESS",
+      "status": "BLOCKED",
+      "environment": "source only; no external HTTP observation",
+      "evidence": "commerce-map/QA743-COMMERCE-MISSING-INPUT.json",
+      "detail": "Concrete missing attachment from separately assembled P55 component to external webroot;18 finite API routes versus 58 handlers and JS/deep-link gaps remain.",
+      "next": "Freeze a finite source-to-webroot attachment and explicit native route scope for QA74-3, without merging Board's static reference route or the other Shop factory."
+    },
+    {
+      "branch": "P55_SOURCE_PUBLICATION_PRIVACY",
+      "status": "BLOCKED_FOR_FULL_DIRECT_COPY",
+      "environment": "local source-only privacy projection",
+      "evidence": "QA742-P55-SOURCE-PRIVACY-REVIEW.json",
+      "detail": "Full 136 archive contains embedded operator/contact source literals. It is represented only by exact authorized origin/member/hash.11 required assets are supplied unchanged; the twelfth known asset is pointer-only.",
+      "next": "Use QA742-P55-FRONTEND-INPUT.json and resolve the remaining exact source member from its existing authorized private origin without republishing its literal contact."
+    }
+  ],
+  "required_input_index": "QA743-REQUIRED-INPUTS.json",
+  "report": "QA742-CANDIDATE-REPORT.md",
+  "reuse": {
+    "qa72_code_session_nine_assets_ui_rollback_reexecuted": false,
+    "qa73_native_account_board_same_id_commerce_concurrency_reexecuted": false,
+    "qa741_mail_nine_cases_reexecuted": false,
+    "qa741_credit_requires_exact_candidate_gateway_and_profile": true,
+    "new_http_combined_profile_is_not_credited_by_prior_mail_pass": true
+  },
+  "safety": {
+    "old_source_files_modified": false,
+    "product_code_changed": false,
+    "timeweb_accessed": false,
+    "browser_or_application_php_or_db_executed_by_this_branch": false,
+    "new_jobs_submitted_by_this_branch": false,
+    "repo_writes_by_this_branch": false,
+    "working_database_data_exported": false,
+    "full136_direct_zip_excluded": true,
+    "masked_new_source_bytes_created": false
+  },
+  "independent_restore_review": {
+    "status": "PASS_WITH_LIMITS_SOURCE_ONLY",
+    "receipt": "../restore-audit/QA742-RESTORE-INDEPENDENT-REVIEW.json",
+    "reviewed_harness_sha256": "607bad5bfc47f629c58f81dc73429c48e568f70a4247c7aa655b6bce49a2a474",
+    "runtime_result_owned_by_coordinator": true
+  },
+  "line_endings": "All newly copied primary JSON match baseline Git bytes. Prior native runtime CRLF and Git LF hashes remain separately identified in their verification receipt."
+}

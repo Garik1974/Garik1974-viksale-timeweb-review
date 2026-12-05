@@ -1,0 +1,332 @@
+{
+  "schema": "viksale.qa742.newline-reconciliation/v1",
+  "status": "PASS",
+  "result_commit": "ce9afd602bf4fb8cada3342ada16e49a184715b7",
+  "published_primary_files_modified": false,
+  "scope": "17 task artifacts with publisher newline conversion; reconstructs pre-Git SAFE artifacts, never secret-bearing executed SQL",
+  "artifact_total": 116,
+  "artifact_exact_persistence_matches": 99,
+  "artifact_newline_only_differences": 17,
+  "sql_differences": 16,
+  "executor_json_differences": 1,
+  "summary_json_extra_crlf_case": "Already recorded separately in INTEGRITY.json; outside116taskartifactcount",
+  "files": [
+    {
+      "artifact": "QA742-EXECUTOR-RESULT.json",
+      "published_bytes": 21774,
+      "published_sha256": "f6e8edd7881d05c13d87e4a3d05935986218e22b90793d3502aee355e891194d",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/QA742-EXECUTOR-RESULT.json",
+      "original_bytes": 22410,
+      "original_sha256": "d3b61e16fbf71e9b075fa8c08cb760892778b25a30aad7842b2f0e062c8e3b8e",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "reconstruction": "RESTORE_CRLF_FROM_PUBLISHED_LF",
+        "source_component": "WINDOWS_EXECUTOR_JSON"
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/board-source-01-schema.local.sql",
+      "published_bytes": 61809,
+      "published_sha256": "519951a817579094e5010f3c16bd69c36e7e1cb82d607e5ad0373eab5b565b9f",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/board-source-01-schema.local.sql",
+      "original_bytes": 61857,
+      "original_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "board",
+        "source_archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+        "source_member": "inputs/ddl/schema.local.sql",
+        "source_bytes": 61857,
+        "source_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+        "reconstruction": "EXACT_PINNED_SOURCE_MEMBER"
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/board-source-04-release-board_draft_settlements.sql",
+      "published_bytes": 4549,
+      "published_sha256": "5c06876213a94f9f41baded29f49e55e07fea19f5cfe9fed22ea579da84031d1",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/board-source-04-release-board_draft_settlements.sql",
+      "original_bytes": 4596,
+      "original_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "board",
+        "source_archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+        "source_member": "inputs/ddl/release/board_draft_settlements.sql",
+        "source_bytes": 4596,
+        "source_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+        "reconstruction": "EXACT_PINNED_SOURCE_MEMBER"
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/board-source-08-placement-quota.sql",
+      "published_bytes": 2000,
+      "published_sha256": "babcd154f3fa7a026a5b879ade61b7d3ef1a71187aceb71733e834e620e44dd6",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/board-source-08-placement-quota.sql",
+      "original_bytes": 2028,
+      "original_sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "board",
+        "source_archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+        "source_member": "inputs/ddl/placement-quota.sql",
+        "source_bytes": 2028,
+        "source_sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd",
+        "reconstruction": "EXACT_PINNED_SOURCE_MEMBER"
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/board-source-13-public-local-test-photo-view.local.sql",
+      "published_bytes": 1367,
+      "published_sha256": "295d3ecad477176dbf739e53f365c170bd17cbdec77051789b8fe682ed10b671",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/board-source-13-public-local-test-photo-view.local.sql",
+      "original_bytes": 1391,
+      "original_sha256": "bbdbb247c7c0c329e5f498f567afde44520337161a99fb592c5a79b15d27cd7b",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "board",
+        "source_archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+        "source_member": "inputs/ddl/public-local-test-photo-view.local.sql",
+        "source_bytes": 1391,
+        "source_sha256": "bbdbb247c7c0c329e5f498f567afde44520337161a99fb592c5a79b15d27cd7b",
+        "reconstruction": "EXACT_PINNED_SOURCE_MEMBER"
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/board-source-15-placement-new-seller.local.sql",
+      "published_bytes": 3781,
+      "published_sha256": "59b1d67c6e3601fec93ed86f41e4f52569107a17a6340e4c080a633f1656093f",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/board-source-15-placement-new-seller.local.sql",
+      "original_bytes": 3846,
+      "original_sha256": "7070d367f4817d56c6c8d1c182961ce37d4978a9e296120917c0c381b0f75897",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "board",
+        "source_archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+        "source_member": "inputs/ddl/placement-new-seller.local.sql",
+        "source_bytes": 3846,
+        "source_sha256": "7070d367f4817d56c6c8d1c182961ce37d4978a9e296120917c0c381b0f75897",
+        "reconstruction": "EXACT_PINNED_SOURCE_MEMBER"
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/executed-012.sql",
+      "published_bytes": 61809,
+      "published_sha256": "519951a817579094e5010f3c16bd69c36e7e1cb82d607e5ad0373eab5b565b9f",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/executed-012.sql",
+      "original_bytes": 61857,
+      "original_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "board",
+        "source_archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+        "source_member": "inputs/ddl/schema.local.sql",
+        "source_bytes": 61857,
+        "source_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+        "reconstruction": "EXACT_PINNED_SOURCE_MEMBER"
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/executed-015.sql",
+      "published_bytes": 4549,
+      "published_sha256": "5c06876213a94f9f41baded29f49e55e07fea19f5cfe9fed22ea579da84031d1",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/executed-015.sql",
+      "original_bytes": 4596,
+      "original_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "board",
+        "source_archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+        "source_member": "inputs/ddl/release/board_draft_settlements.sql",
+        "source_bytes": 4596,
+        "source_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+        "reconstruction": "EXACT_PINNED_SOURCE_MEMBER"
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/executed-019.sql",
+      "published_bytes": 2000,
+      "published_sha256": "babcd154f3fa7a026a5b879ade61b7d3ef1a71187aceb71733e834e620e44dd6",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/executed-019.sql",
+      "original_bytes": 2027,
+      "original_sha256": "f9c93058814c8c722c3e94010ec1b2c6f7c466279c18b01368a593ec06cc2f9d",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "board",
+        "source_archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+        "source_member": "inputs/ddl/placement-quota.sql",
+        "source_bytes": 2028,
+        "source_sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd",
+        "reconstruction": "PINNED_SOURCE_UTF8_BOM_REMOVAL_THEN_STABLE_ALIAS_SUBSTITUTIONS_THEN_RSTRIP_PLUS_LF",
+        "substitutions": {}
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/executed-024.sql",
+      "published_bytes": 1345,
+      "published_sha256": "f297d679901f124ce682514fe08d2ec76e5bbcb1a8daf3a11b1349156eb151cb",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/executed-024.sql",
+      "original_bytes": 1368,
+      "original_sha256": "95d5382460167938cd4af2792aa524dd5dbc6ad76d4a1a0daeb2208023b3b479",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "board",
+        "source_archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+        "source_member": "inputs/ddl/public-local-test-photo-view.local.sql",
+        "source_bytes": 1391,
+        "source_sha256": "bbdbb247c7c0c329e5f498f567afde44520337161a99fb592c5a79b15d27cd7b",
+        "reconstruction": "PINNED_SOURCE_UTF8_BOM_REMOVAL_THEN_STABLE_ALIAS_SUBSTITUTIONS_THEN_RSTRIP_PLUS_LF",
+        "substitutions": {
+          "viksale_board_20261115": "OWNED_BOARD_SCHEMA",
+          "vs_board_public_view": "ROLE_BOARD_VIEW_DEFINER",
+          "vs_new_board_public": "ROLE_BOARD_PUBLIC"
+        }
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/executed-026.sql",
+      "published_bytes": 3671,
+      "published_sha256": "1a4b8705f43d44c4e3b59d7ae00d36d534086a5a77c13274ea6d2779d2a6c505",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/executed-026.sql",
+      "original_bytes": 3735,
+      "original_sha256": "9b70bcaa2228deb5933071f290105305b12c447672b908b1d1be1a41cc9019df",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "board",
+        "source_archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+        "source_member": "inputs/ddl/placement-new-seller.local.sql",
+        "source_bytes": 3846,
+        "source_sha256": "7070d367f4817d56c6c8d1c182961ce37d4978a9e296120917c0c381b0f75897",
+        "reconstruction": "PINNED_SOURCE_UTF8_BOM_REMOVAL_THEN_STABLE_ALIAS_SUBSTITUTIONS_THEN_RSTRIP_PLUS_LF",
+        "substitutions": {
+          "viksale_board_20261115": "OWNED_BOARD_SCHEMA",
+          "vs_board_placement_edges": "ROLE_BOARD_EDGE_DEFINER",
+          "vs_new_board_placement": "ROLE_BOARD_PLACEMENT",
+          "vs_new_board_staff": "ROLE_BOARD_STAFF"
+        }
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/executed-035.sql",
+      "published_bytes": 522,
+      "published_sha256": "a405119f8a463f48dd4f8f8e77dc097e9eb0e8672269b5de6787a42b692de315",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/executed-035.sql",
+      "original_bytes": 531,
+      "original_sha256": "c0f40c662b78c86ecc0f5fd129ce6baad23e9302c4df1b41cf7c40868a89a1b6",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "shop",
+        "source_archive_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+        "source_member": "inputs/ddl/qa33/note.sql",
+        "source_bytes": 532,
+        "source_sha256": "8aecac5130fad18c664f32143b976f6de058140f433db60b984def295cb87311",
+        "reconstruction": "PINNED_SOURCE_UTF8_BOM_REMOVAL_THEN_STABLE_ALIAS_SUBSTITUTIONS_THEN_RSTRIP_PLUS_LF",
+        "substitutions": {}
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/executed-036.sql",
+      "published_bytes": 930,
+      "published_sha256": "ee3a8d72e3b5241d3f918d9487f3d2813dd9e110982a28d4713fc304c6ea1209",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/executed-036.sql",
+      "original_bytes": 942,
+      "original_sha256": "707d13a84ca2f1fd348daf13abb27b7b8a66e1735ca50157f8bd27842a0d0651",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "shop",
+        "source_archive_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+        "source_member": "inputs/ddl/qa33/case.sql",
+        "source_bytes": 943,
+        "source_sha256": "20b21aca08e99fcc9d00a0f72053af7a542b00c28a2ef7ab5a1c17bf3f2245f7",
+        "reconstruction": "PINNED_SOURCE_UTF8_BOM_REMOVAL_THEN_STABLE_ALIAS_SUBSTITUTIONS_THEN_RSTRIP_PLUS_LF",
+        "substitutions": {}
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/executed-037.sql",
+      "published_bytes": 2925,
+      "published_sha256": "853b1e9e5f799828161013a171baf1d3470662952dacf2807c1730dfd0208b19",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/executed-037.sql",
+      "original_bytes": 2957,
+      "original_sha256": "f03d3f935587f59e322a530377b08b0295e0f43c66172db71d17f3f528b2de1c",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "shop",
+        "source_archive_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+        "source_member": "inputs/ddl/qa33/complaints-structure.sql",
+        "source_bytes": 2958,
+        "source_sha256": "921d1f47d0e51e56086b88c544d17ebab45a4d1db3d4c9d01d6af28bf3022399",
+        "reconstruction": "PINNED_SOURCE_UTF8_BOM_REMOVAL_THEN_STABLE_ALIAS_SUBSTITUTIONS_THEN_RSTRIP_PLUS_LF",
+        "substitutions": {}
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/shop-source-05-qa33-note.sql",
+      "published_bytes": 522,
+      "published_sha256": "a405119f8a463f48dd4f8f8e77dc097e9eb0e8672269b5de6787a42b692de315",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/shop-source-05-qa33-note.sql",
+      "original_bytes": 532,
+      "original_sha256": "8aecac5130fad18c664f32143b976f6de058140f433db60b984def295cb87311",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "shop",
+        "source_archive_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+        "source_member": "inputs/ddl/qa33/note.sql",
+        "source_bytes": 532,
+        "source_sha256": "8aecac5130fad18c664f32143b976f6de058140f433db60b984def295cb87311",
+        "reconstruction": "EXACT_PINNED_SOURCE_MEMBER"
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/shop-source-06-qa33-case.sql",
+      "published_bytes": 930,
+      "published_sha256": "ee3a8d72e3b5241d3f918d9487f3d2813dd9e110982a28d4713fc304c6ea1209",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/shop-source-06-qa33-case.sql",
+      "original_bytes": 943,
+      "original_sha256": "20b21aca08e99fcc9d00a0f72053af7a542b00c28a2ef7ab5a1c17bf3f2245f7",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "shop",
+        "source_archive_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+        "source_member": "inputs/ddl/qa33/case.sql",
+        "source_bytes": 943,
+        "source_sha256": "20b21aca08e99fcc9d00a0f72053af7a542b00c28a2ef7ab5a1c17bf3f2245f7",
+        "reconstruction": "EXACT_PINNED_SOURCE_MEMBER"
+      }
+    },
+    {
+      "artifact": "RESTORE-SQL/shop-source-07-qa33-complaints-structure.sql",
+      "published_bytes": 2925,
+      "published_sha256": "853b1e9e5f799828161013a171baf1d3470662952dacf2807c1730dfd0208b19",
+      "reconstructed_pre_git_safe_artifact_path": "newline-proof/reconstructed-original/RESTORE-SQL/shop-source-07-qa33-complaints-structure.sql",
+      "original_bytes": 2958,
+      "original_sha256": "921d1f47d0e51e56086b88c544d17ebab45a4d1db3d4c9d01d6af28bf3022399",
+      "matches_persistence_original": true,
+      "normalization_only": true,
+      "recipe": {
+        "source_component": "shop",
+        "source_archive_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+        "source_member": "inputs/ddl/qa33/complaints-structure.sql",
+        "source_bytes": 2958,
+        "source_sha256": "921d1f47d0e51e56086b88c544d17ebab45a4d1db3d4c9d01d6af28bf3022399",
+        "reconstruction": "EXACT_PINNED_SOURCE_MEMBER"
+      }
+    }
+  ]
+}

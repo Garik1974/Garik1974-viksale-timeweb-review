@@ -1,0 +1,564 @@
+{
+  "schema": "viksale.qa742.clean-restore/v1",
+  "status": "PASS",
+  "phase": "BOARD_PUBLIC_READBACK",
+  "started_at_utc": "2026-12-05T17:49:26.438636Z",
+  "outcome": {
+    "steps": [
+      {
+        "name": "FOUR_EXACT_ARCHIVES_MATERIALIZED_AND_PINNED",
+        "status": "PASS",
+        "files": 906
+      },
+      {
+        "name": "NATIVE_FILES_RESTORED_SEPARATE_ROOT",
+        "status": "PASS",
+        "app_files": 383,
+        "runtime_reexecuted": false
+      },
+      {
+        "name": "MAIL_CANDIDATE_MATERIALIZED_ONLY",
+        "status": "PASS",
+        "files": 11,
+        "activated": false
+      },
+      {
+        "name": "BOARD_SCHEMA_AND_PREPARED_SYNTHETIC_SNAPSHOT_RESTORED",
+        "status": "PASS",
+        "ddl_files": 15,
+        "snapshot_sql_sha256": "0f6a79024e70a50c15e16121c2e30315b8c343793bb3562fd89cb852f33c7a3b"
+      },
+      {
+        "name": "SHOP_SCHEMA_AND_EXISTING_SYNTHETIC_SEED_RESTORED",
+        "status": "PASS",
+        "ddl_files": 27,
+        "checkout_reexecuted": false
+      },
+      {
+        "name": "RESTORED_ONE_ID_PUBLIC_CARD_AND_EXACT_PHOTO",
+        "status": "PASS",
+        "http_gets": 2
+      }
+    ]
+  },
+  "timeweb_requests": 0,
+  "production_data_read": false,
+  "production_database_dumped": false,
+  "external_mail_sent": false,
+  "mail_runtime_executed": false,
+  "real_payments": false,
+  "prior_acceptance_suites_reexecuted": false,
+  "isolation": {
+    "mode": "DISPOSABLE_VM_LOOPBACK",
+    "fresh_owned_mysql_only": true,
+    "service_bind": "127.0.0.1",
+    "external_php_network_and_shell_functions_disabled": true,
+    "kernel_egress_firewall_claimed": false
+  },
+  "cleanup": {
+    "completed": true,
+    "materialized_input_tree_removed": true,
+    "runtime": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true
+    },
+    "windows_wsl_removal_requires_separate_executor_receipt": true
+  },
+  "secrets_emitted": false,
+  "input_manifest_sha256": "2be2c8811683d3f4dcbb9b89a4ab17cd116d5994c070b81675aae42ab7b07c59",
+  "component_scope": {
+    "native": {
+      "file_pins": 404,
+      "app_file_pins": 383,
+      "runtime_executed": false
+    },
+    "board": {
+      "app_file_pins": 382,
+      "ddl_file_pins": 15,
+      "config_file_pins": 2
+    },
+    "shop": {
+      "app_file_pins": 47,
+      "ddl_file_pins": 27,
+      "checkout_executed": false
+    },
+    "mail": {
+      "file_pins": 10,
+      "archive_members": 11,
+      "callback_activated": false,
+      "mail_executed": false
+    }
+  },
+  "runtime": {
+    "php": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+    "tls_verification": true,
+    "php_linted_files": 0,
+    "matches_timeweb_php_version": false,
+    "connections": "LOOPBACK_ONLY",
+    "mysql_datadir": "FRESH_EMPTY",
+    "mysql_native_aio": false,
+    "profile": "WSL1_SYNTHETIC",
+    "php_cgi": "8.3.6",
+    "php_cgi_sapi": "cgi-fcgi",
+    "cgi_version_measured_from_binary": true,
+    "python": "3.12.3",
+    "prior_php_lint_repeated": false,
+    "timeweb_web_runtime_proven": false,
+    "smtp_listener_started": false,
+    "packages": {
+      "ca-certificates": "20261130ubuntu0.24.04.1",
+      "lighttpd": "1.4.74-1ubuntu3",
+      "lighttpd-mod-openssl": "1.4.74-1ubuntu3",
+      "mysql-client-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "mysql-server-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "openssl": "3.0.13-0ubuntu3.18",
+      "php8.3-cgi": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-cli": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-gd": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mbstring": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mysql": "8.3.6-0ubuntu0.24.04.14"
+    }
+  },
+  "board": {
+    "fresh_empty_schema_verified": true,
+    "ddl": [
+      {
+        "source_path": "schema.local.sql",
+        "source_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+        "executed_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+        "source_artifact": "RESTORE-SQL/board-source-01-schema.local.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "client-security-history.local.sql",
+        "source_sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d",
+        "executed_sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d",
+        "source_artifact": "RESTORE-SQL/board-source-02-client-security-history.local.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "release/board_chat_privacy.sql",
+        "source_sha256": "ad0aafa8fa2b9fd17c037392fa66978c09d81d20c3a802f6213c884fcb89ee04",
+        "executed_sha256": "ad0aafa8fa2b9fd17c037392fa66978c09d81d20c3a802f6213c884fcb89ee04",
+        "source_artifact": "RESTORE-SQL/board-source-03-release-board_chat_privacy.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "release/board_draft_settlements.sql",
+        "source_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+        "executed_sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+        "source_artifact": "RESTORE-SQL/board-source-04-release-board_draft_settlements.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "placement-location.sql",
+        "source_sha256": "d0e88520ab8ad9ba9a18dad76b707f0f3d78e56cbf4577d07c9bf77f17314a7e",
+        "executed_sha256": "d0e88520ab8ad9ba9a18dad76b707f0f3d78e56cbf4577d07c9bf77f17314a7e",
+        "source_artifact": "RESTORE-SQL/board-source-05-placement-location.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "release/board_placement_identity.sql",
+        "source_sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+        "executed_sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+        "source_artifact": "RESTORE-SQL/board-source-06-release-board_placement_identity.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "release/board_listing_ext.sql",
+        "source_sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b",
+        "executed_sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b",
+        "source_artifact": "RESTORE-SQL/board-source-07-release-board_listing_ext.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "placement-quota.sql",
+        "source_sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd",
+        "executed_sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd",
+        "source_artifact": "RESTORE-SQL/board-source-08-placement-quota.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "release/board_reviewed_photos.sql",
+        "source_sha256": "36565ef0826d4eaa3a663523683797f96be684e1676fcba4a55e7a52698c0ead",
+        "executed_sha256": "36565ef0826d4eaa3a663523683797f96be684e1676fcba4a55e7a52698c0ead",
+        "source_artifact": "RESTORE-SQL/board-source-09-release-board_reviewed_photos.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "client-notifications.local.sql",
+        "source_sha256": "e05523aec705ab234eabb926cff47d87ede6e7edda8ad77bc6fcc3a55cf640cd",
+        "executed_sha256": "00b146ce5812b97700825656d7a786bc6c92d2c387ced205e413e4e193b43fcc",
+        "source_artifact": "RESTORE-SQL/board-source-10-client-notifications.local.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "public-grants.local.sql",
+        "source_sha256": "a41959d0cf55bd87369d25b8538b59c3552e01e793d7d1a0e23847504cf76f99",
+        "executed_sha256": "4e0711674841bb9a7da7b82827d073b9081d4511a0b587ae88d496226605843b",
+        "source_artifact": "RESTORE-SQL/board-source-11-public-grants.local.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "public-ad-settlements.local.sql",
+        "source_sha256": "adf51add6996a51e8c2aee997889efc386ee88510314ffe21c9c5a662fa62f90",
+        "executed_sha256": "164afa2fd4dd64577bd687b09f9575e82d2979d8080de4f16ce8f723513cbd8d",
+        "source_artifact": "RESTORE-SQL/board-source-12-public-ad-settlements.local.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "public-local-test-photo-view.local.sql",
+        "source_sha256": "bbdbb247c7c0c329e5f498f567afde44520337161a99fb592c5a79b15d27cd7b",
+        "executed_sha256": "bcf7e02f294910e18506ea7700dedabe7fa6deafee4f5743cb3aef5f2c0be136",
+        "source_artifact": "RESTORE-SQL/board-source-13-public-local-test-photo-view.local.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "public-approved-photos.local.sql",
+        "source_sha256": "3293d3db4e943701b1c16a1a561fb153f41c760c03d10f88d58a9dcc4efabc51",
+        "executed_sha256": "69e939576a7fa21a798286508305ea6bca137b83a68b8c0f5dfab6893fe25884",
+        "source_artifact": "RESTORE-SQL/board-source-14-public-approved-photos.local.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "placement-new-seller.local.sql",
+        "source_sha256": "7070d367f4817d56c6c8d1c182961ce37d4978a9e296120917c0c381b0f75897",
+        "executed_sha256": "2ba69875fd9ad7a8e7c8c19a6af3eb7e3b3bca436c388eee3741769edbd30e26",
+        "source_artifact": "RESTORE-SQL/board-source-15-placement-new-seller.local.sql",
+        "status": "PASS"
+      }
+    ],
+    "binding_adaptations": {
+      "viksale_board_20261115": "OWNED_BOARD_SCHEMA",
+      "vs_board_public_view": "ROLE_BOARD_VIEW_DEFINER",
+      "vs_board_placement_edges": "ROLE_BOARD_EDGE_DEFINER",
+      "vs_new_board_client": "ROLE_BOARD_CLIENT",
+      "vs_new_board_placement": "ROLE_BOARD_PLACEMENT",
+      "vs_new_board_staff": "ROLE_BOARD_STAFF",
+      "vs_new_board_security_writer": "ROLE_BOARD_SECURITY_WRITER",
+      "vs_new_board_public": "ROLE_BOARD_PUBLIC"
+    },
+    "prepared_snapshot_imported": true,
+    "application_php_changed": false,
+    "native_creation_or_moderation_reexecuted": false,
+    "native_login_executed": false,
+    "relation_count": 86,
+    "required_relation_closure": {
+      "geo_settlements": true,
+      "vs_ad_review_photos": true,
+      "vs_device": true,
+      "vs_device_users": true,
+      "vs_listing_ext": true,
+      "vs_notifications": true,
+      "vs_placement_quota": true,
+      "vs_public_ad_settlements": true,
+      "vs_public_ads": true,
+      "vs_public_bound_photos": true,
+      "vs_public_categories": true,
+      "vs_settings": true
+    },
+    "snapshot_sql_sha256": "0f6a79024e70a50c15e16121c2e30315b8c343793bb3562fd89cb852f33c7a3b",
+    "media": [
+      {
+        "path": "RESTORE-MEDIA/original.png",
+        "bytes": 278,
+        "sha256": "76a3f0b38c3d540d1a46765fffadf62486016c7f223b3079ecaf95510d340026",
+        "role": "original_png",
+        "copied_to_private_store": false
+      },
+      {
+        "path": "RESTORE-MEDIA/74200000000000000000000000000001.webp",
+        "bytes": 148,
+        "sha256": "cca67a55f9fd12b5b2f2f02967054d1fe21579319acd7b96808cc1f63d2c29e7",
+        "role": "source_webp",
+        "copied_to_private_store": true
+      },
+      {
+        "path": "RESTORE-MEDIA/74200000000000000000000000000002.webp",
+        "bytes": 136,
+        "sha256": "d9313bbc034c921cac3fc25e09e6f4808a9249c1361be44fd4dab0d122e15ca8",
+        "role": "approved_webp",
+        "copied_to_private_store": true
+      }
+    ],
+    "runtime_configuration": {
+      "fresh_generated_keys": true,
+      "keys_exported": false,
+      "credentials_exported": false,
+      "source_loader_replaced_only_in_disposable_copy": true,
+      "mail_enabled": false,
+      "registration_enabled": false,
+      "sessions_seeded": false,
+      "all_feature_gates_default_closed": true,
+      "public_principal_uses_exact_source_view_grants": true
+    },
+    "http": [
+      {
+        "step": "restored_public_card",
+        "method": "GET",
+        "path": "/ad/74201/",
+        "status": 200,
+        "response_bytes": 2955,
+        "response_sha256": "aaa2402c79ee6cd2e24bc272094881e83dec519221f1b38e3304fef0290d5ebb"
+      },
+      {
+        "step": "restored_public_photo",
+        "method": "GET",
+        "path": "/ad/74201/photo/74203.webp",
+        "status": 200,
+        "response_bytes": 136,
+        "response_sha256": "d9313bbc034c921cac3fc25e09e6f4808a9249c1361be44fd4dab0d122e15ca8"
+      }
+    ],
+    "status": "PASS_PREPARED_SNAPSHOT_RESTORE_AND_PUBLIC_READ",
+    "ids": {
+      "listing": 74201,
+      "draft": 74202,
+      "photo": 74203,
+      "moderation": 74204,
+      "owner": 74211,
+      "staff": 74212,
+      "category": 33002,
+      "settlement": 33001
+    },
+    "linkage_counts": {
+      "ads": 1,
+      "vs_addad_drafts": 1,
+      "vs_addad_photos": 1,
+      "ad_moderation": 1,
+      "vs_ad_review_photos": 1,
+      "vs_listing_ext": 1,
+      "vs_placement_quota": 1,
+      "vs_addad_creation_receipts": 1
+    },
+    "same_listing_id": true,
+    "public_image_exact_snapshot_bytes": true,
+    "local_test_used": false,
+    "native_http_requests": 2,
+    "native_http_methods": [
+      "GET"
+    ],
+    "login_upload_publish_moderation_requests": 0
+  },
+  "shop": {
+    "fresh_empty_schema_verified": true,
+    "ddl": [
+      {
+        "source_path": "ddl/qa33/biz_install.sql",
+        "source_sha256": "3ecb76358e6727acbaa19d45b698c6d792c19cea362a3e744cdb9b59735a144a",
+        "executed_sha256": "3ecb76358e6727acbaa19d45b698c6d792c19cea362a3e744cdb9b59735a144a",
+        "source_artifact": "RESTORE-SQL/shop-source-01-qa33-biz_install.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa33/shop_install.sql",
+        "source_sha256": "f95cd731b4ae481f79ad229260f374aed3cc14fa93c425819486be534924f23d",
+        "executed_sha256": "f95cd731b4ae481f79ad229260f374aed3cc14fa93c425819486be534924f23d",
+        "source_artifact": "RESTORE-SQL/shop-source-02-qa33-shop_install.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa33/shop_brand_install.sql",
+        "source_sha256": "3d63ece79c5a973c6230913af7681beac038e42354c356216a251340fdeef8fb",
+        "executed_sha256": "3d63ece79c5a973c6230913af7681beac038e42354c356216a251340fdeef8fb",
+        "source_artifact": "RESTORE-SQL/shop-source-03-qa33-shop_brand_install.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa33/core-dependencies.sql",
+        "source_sha256": "6af895da8c0a21af77aaeb5f9b8b0160e90ee1515f0847a3de05a64679221e02",
+        "executed_sha256": "6af895da8c0a21af77aaeb5f9b8b0160e90ee1515f0847a3de05a64679221e02",
+        "source_artifact": "RESTORE-SQL/shop-source-04-qa33-core-dependencies.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa33/note.sql",
+        "source_sha256": "8aecac5130fad18c664f32143b976f6de058140f433db60b984def295cb87311",
+        "executed_sha256": "8aecac5130fad18c664f32143b976f6de058140f433db60b984def295cb87311",
+        "source_artifact": "RESTORE-SQL/shop-source-05-qa33-note.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa33/case.sql",
+        "source_sha256": "20b21aca08e99fcc9d00a0f72053af7a542b00c28a2ef7ab5a1c17bf3f2245f7",
+        "executed_sha256": "20b21aca08e99fcc9d00a0f72053af7a542b00c28a2ef7ab5a1c17bf3f2245f7",
+        "source_artifact": "RESTORE-SQL/shop-source-06-qa33-case.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa33/complaints-structure.sql",
+        "source_sha256": "921d1f47d0e51e56086b88c544d17ebab45a4d1db3d4c9d01d6af28bf3022399",
+        "executed_sha256": "921d1f47d0e51e56086b88c544d17ebab45a4d1db3d4c9d01d6af28bf3022399",
+        "source_artifact": "RESTORE-SQL/shop-source-07-qa33-complaints-structure.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa33/local-synthetic-seed.sql",
+        "source_sha256": "65fa83e0b81c970e32dbd6b713b33120cdf56bc69d33ee9a5cf240d0a805c768",
+        "executed_sha256": "65fa83e0b81c970e32dbd6b713b33120cdf56bc69d33ee9a5cf240d0a805c768",
+        "source_artifact": "RESTORE-SQL/shop-source-08-qa33-local-synthetic-seed.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa63-users.sql",
+        "source_sha256": "e0b7db5a86c8bcf24877588f3fc27be495afbda21ff92b5bec541e9fdfe85035",
+        "executed_sha256": "e0b7db5a86c8bcf24877588f3fc27be495afbda21ff92b5bec541e9fdfe85035",
+        "source_artifact": "RESTORE-SQL/shop-source-09-qa63-users.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/admins.sql",
+        "source_sha256": "2b8a5e936b7368974a9625f875707ee0bd9d65ff3bfb4c53939e44c54fc8a577",
+        "executed_sha256": "2b8a5e936b7368974a9625f875707ee0bd9d65ff3bfb4c53939e44c54fc8a577",
+        "source_artifact": "RESTORE-SQL/shop-source-10-qa58-admins.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_admin_roles.sql",
+        "source_sha256": "9b0212e6726bc9c71c5db3adcf959b4bf292c35564b0eca1746d3a7e3801df90",
+        "executed_sha256": "9b0212e6726bc9c71c5db3adcf959b4bf292c35564b0eca1746d3a7e3801df90",
+        "source_artifact": "RESTORE-SQL/shop-source-11-qa58-vs_admin_roles.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_dash_devices.sql",
+        "source_sha256": "e8eff0cdb9171b4a8d7d9a6e605e8570bf27b4257eab8bfb95251717d088d5b6",
+        "executed_sha256": "e8eff0cdb9171b4a8d7d9a6e605e8570bf27b4257eab8bfb95251717d088d5b6",
+        "source_artifact": "RESTORE-SQL/shop-source-12-qa58-vs_dash_devices.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_dash_log.sql",
+        "source_sha256": "6b7eb05b0a8c04303973dfca242212a8ec04e6bcf541bf5591667bf1b84b6d0a",
+        "executed_sha256": "6b7eb05b0a8c04303973dfca242212a8ec04e6bcf541bf5591667bf1b84b6d0a",
+        "source_artifact": "RESTORE-SQL/shop-source-13-qa58-vs_dash_log.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_dash_login_codes.sql",
+        "source_sha256": "14d6c99ccc37062223ac9b9ccb4953cacd379e9984769df87f1590cd102e021c",
+        "executed_sha256": "14d6c99ccc37062223ac9b9ccb4953cacd379e9984769df87f1590cd102e021c",
+        "source_artifact": "RESTORE-SQL/shop-source-14-qa58-vs_dash_login_codes.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_dash_login_fail.sql",
+        "source_sha256": "7d986bb6d96459390363398d63c1ca270862bbddbab3f37565cff4fc2851258d",
+        "executed_sha256": "7d986bb6d96459390363398d63c1ca270862bbddbab3f37565cff4fc2851258d",
+        "source_artifact": "RESTORE-SQL/shop-source-15-qa58-vs_dash_login_fail.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_dash_owner_audit.sql",
+        "source_sha256": "430951bcf003fe84d6e1a6a91e34cad68ebf5248b4a8edad794b64a944fa6914",
+        "executed_sha256": "430951bcf003fe84d6e1a6a91e34cad68ebf5248b4a8edad794b64a944fa6914",
+        "source_artifact": "RESTORE-SQL/shop-source-16-qa58-vs_dash_owner_audit.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_dash_settings.sql",
+        "source_sha256": "206a9bf63b66e2d04d2ffde9d11e212afdd54e935b0fd5b10bb19b87ab190663",
+        "executed_sha256": "206a9bf63b66e2d04d2ffde9d11e212afdd54e935b0fd5b10bb19b87ab190663",
+        "source_artifact": "RESTORE-SQL/shop-source-17-qa58-vs_dash_settings.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_dash_staff.sql",
+        "source_sha256": "7313683361ff1002ce91cbfdcc7f851a469bfdcdfa5e2eac2b032eccbec5b17d",
+        "executed_sha256": "7313683361ff1002ce91cbfdcc7f851a469bfdcdfa5e2eac2b032eccbec5b17d",
+        "source_artifact": "RESTORE-SQL/shop-source-18-qa58-vs_dash_staff.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_sec_ack.sql",
+        "source_sha256": "1666b74730284dc53a2f227b3e88151e617ea26e7aa1d356539e9fba69a6cd56",
+        "executed_sha256": "1666b74730284dc53a2f227b3e88151e617ea26e7aa1d356539e9fba69a6cd56",
+        "source_artifact": "RESTORE-SQL/shop-source-19-qa58-vs_sec_ack.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_sec_events.sql",
+        "source_sha256": "68acc7663f25e1c5e09f9ee9c4051f214d2a64cb41e887befc0cac2b4fd178d5",
+        "executed_sha256": "68acc7663f25e1c5e09f9ee9c4051f214d2a64cb41e887befc0cac2b4fd178d5",
+        "source_artifact": "RESTORE-SQL/shop-source-20-qa58-vs_sec_events.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_sec_geo.sql",
+        "source_sha256": "3fb9dcfce3b981c025fe79a461170c09cc165ef0d24352532e24c6c73edd3180",
+        "executed_sha256": "3fb9dcfce3b981c025fe79a461170c09cc165ef0d24352532e24c6c73edd3180",
+        "source_artifact": "RESTORE-SQL/shop-source-21-qa58-vs_sec_geo.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_sec_links.sql",
+        "source_sha256": "01582d14826934a93acc223824c358223b4dc610981ee92f078fa0860dc2028d",
+        "executed_sha256": "01582d14826934a93acc223824c358223b4dc610981ee92f078fa0860dc2028d",
+        "source_artifact": "RESTORE-SQL/shop-source-22-qa58-vs_sec_links.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_sec_owner_reset.sql",
+        "source_sha256": "1eaf7730471fd9daab9784ca74f384634a3932f9e4c02f3e85e54583eca46afe",
+        "executed_sha256": "1eaf7730471fd9daab9784ca74f384634a3932f9e4c02f3e85e54583eca46afe",
+        "source_artifact": "RESTORE-SQL/shop-source-23-qa58-vs_sec_owner_reset.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_sec_passes.sql",
+        "source_sha256": "46613a140211dc1e849d2646f0fecc25dcedd36d341c16a76999386ec0d615db",
+        "executed_sha256": "46613a140211dc1e849d2646f0fecc25dcedd36d341c16a76999386ec0d615db",
+        "source_artifact": "RESTORE-SQL/shop-source-24-qa58-vs_sec_passes.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_sec_pwver.sql",
+        "source_sha256": "44326f848b4692d3bdc69de368552778bb31dbe3a386b28dae0a1f76bf7a65f7",
+        "executed_sha256": "44326f848b4692d3bdc69de368552778bb31dbe3a386b28dae0a1f76bf7a65f7",
+        "source_artifact": "RESTORE-SQL/shop-source-25-qa58-vs_sec_pwver.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa58/vs_sec_sessions.sql",
+        "source_sha256": "693a0aa89a01e81b4887051c45042f33170ade85ff8ae8512a0211ae56c078aa",
+        "executed_sha256": "693a0aa89a01e81b4887051c45042f33170ade85ff8ae8512a0211ae56c078aa",
+        "source_artifact": "RESTORE-SQL/shop-source-26-qa58-vs_sec_sessions.sql",
+        "status": "PASS"
+      },
+      {
+        "source_path": "ddl/qa72-synthetic.sql",
+        "source_sha256": "fff309c1dd7099686201c07232222369ef26db3b0053f30edb0cb11c63ff91a2",
+        "executed_sha256": "fff309c1dd7099686201c07232222369ef26db3b0053f30edb0cb11c63ff91a2",
+        "source_artifact": "RESTORE-SQL/shop-source-27-qa72-synthetic.sql",
+        "status": "PASS"
+      }
+    ],
+    "checkout_executed": false,
+    "native_http_executed": false,
+    "app_root_separate_from_board": true,
+    "synthetic_source_seeds_only": true,
+    "relation_count": 60,
+    "checks": {
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0,
+      "prepared_product_stock_link": 1
+    },
+    "status": "PASS_SCHEMA_AND_SYNTHETIC_SEED_RESTORE"
+  },
+  "runtime_phase": "CGI_TLS_READY",
+  "finished_at_utc": "2026-12-05T17:50:11.331553Z",
+  "limits": [
+    "Scenario source packages, not a complete working-site backup",
+    "Native and mail: verified file restore only; previous accepted runtime results inherited",
+    "Shop: fresh schema and existing synthetic seed import; no new checkout or UI acceptance",
+    "Board: prepared synthetic SQL/media snapshot restored; two public GETs only; no new login/upload/moderation acceptance",
+    "No Timeweb web/database/recipient-route readiness claim",
+    "No offline OS/package cache supplied"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema": "viksale.qa74-2.commerce-source-evidence/v1",
+  "status": "PASS_STATIC_BYTE_REVIEW",
+  "source_pins_file": "QA742-COMMERCE-ROUTE-MAP.json",
+  "anchors": [
+    {
+      "id": "NATIVE_INDEX_DELEGATION",
+      "source_id": "app:index.php",
+      "line_start": 54,
+      "line_end": 56,
+      "exact_excerpt": "require_once __DIR__ . '/lib/VsPublicBrowse.php';\n$vsBrowse = vsBrowseRoute((string)parse_url((string)($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH), $_GET);\nif ($vsBrowse !== null) { vsBrowseDispatch($vsBrowse); exit; }"
+    },
+    {
+      "id": "P55_ACTION_SELECTOR",
+      "source_id": "app:api/v7/_lk_common.php",
+      "line_start": 54,
+      "line_end": 54,
+      "exact_excerpt": "    function vslAct(): string { $p = trim((string)parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/'); return basename($p); }"
+    },
+    {
+      "id": "P55_CHECKOUT_NATIVE_DECLARATION",
+      "source_id": "app:lib/VsPublicBrowse.php",
+      "line_start": 7,
+      "line_end": 12,
+      "exact_excerpt": "    if ($path === '/api/v7/shop/checkout') {\n        return ['kind'=>'api', 'module'=>'market', 'action'=>'checkout', 'methods'=>['POST']];\n    }\n    if ($path === '/api/v7/shop/cart-set') {\n        return ['kind'=>'api', 'module'=>'market', 'action'=>'cart-set', 'methods'=>['POST']];\n    }"
+    },
+    {
+      "id": "P55_NATIVE_DISPATCH",
+      "source_id": "app:lib/VsPublicBrowse.php",
+      "line_start": 112,
+      "line_end": 115,
+      "exact_excerpt": "            if ($route['module'] !== 'market') { vsBrowseApiError(404); return; }\n            require_once $root . '/api/v7/lk-pro-sitelink.php';\n            require $root . '/api/v7/shop.php';\n            return;"
+    },
+    {
+      "id": "P55_UI_API_BINDING",
+      "source_id": "app:templates/market.php",
+      "line_start": 53,
+      "line_end": 53,
+      "exact_excerpt": "<div class=\"vsl vss\" id=\"vss\" data-vs-zone=\"shop\" data-vsl-root data-api=\"/api/v7/shop/\" data-base=\"/market/\" data-acc=\"/account/purchases/\">"
+    },
+    {
+      "id": "P55_CHECKOUT_GATE",
+      "source_id": "app:api/v7/shop.php",
+      "line_start": 204,
+      "line_end": 209,
+      "exact_excerpt": "function vssA_checkout(): void {\n    $u = vslUid(); $in = vslInput();\n    if (function_exists('vslgGuard')) vslgGuard($u, 'shop_checkout');                // ограниченный режим (49): не принял новую редакцию Соглашения → 409\n    $res = vssCheckout($u, $in, strtolower((string)($_SERVER['HTTP_IDEMPOTENCY_KEY'] ?? '')));\n    vslOk($res);\n}"
+    },
+    {
+      "id": "P59_API_WILDCARD",
+      "source_id": "app:index.php",
+      "line_start": 24,
+      "line_end": 29,
+      "exact_excerpt": "    if (preg_match('#^/admin2/api/([a-z0-9\\-_]+)$#i', $uri, $__dashM)) {\n        $__dashName = strtolower($__dashM[1]);\n        $__dashFile = __DIR__ . '/api/v7/admin-' . $__dashName . '.php';\n        if (!is_file($__dashFile) && $__dashName === 'bots') $__dashFile = __DIR__ . '/api/v7/_bots_admin.php';\n        if (is_file($__dashFile)) { require $__dashFile; exit; }\n    }"
+    },
+    {
+      "id": "P59_LEGACY_API_WILDCARD",
+      "source_id": "app:index.php",
+      "line_start": 67,
+      "line_end": 75,
+      "exact_excerpt": "if (preg_match('#^/api/v7/admin/([a-z0-9\\-_]+)(/.*)?$#i', $uri, $__admM)) {\n    $__admName = strtolower($__admM[1]);\n    $__admFile = __DIR__ . '/api/v7/admin-' . $__admName . '.php';\n    if (!is_file($__admFile) && $__admName === 'bots') $__admFile = __DIR__ . '/api/v7/_bots_admin.php';\n    if (is_file($__admFile)) {\n        if (!empty($__admM[2])) $_GET['a'] = ltrim($__admM[2], '/');\n        require $__admFile;\n        exit;\n    }"
+    },
+    {
+      "id": "P59_ORDER_ID_SEMANTICS",
+      "source_id": "app:lib/dash/VsDashShop.php",
+      "line_start": 236,
+      "line_end": 236,
+      "exact_excerpt": "function vsdsOrderId(string $num): array { if (!preg_match('/^VS-\\d{6}-\\d{5}$/', $num)) vslErr(422, 'BAD_ID', 'Неверный номер заказа'); $r = vsdsAll(VSDS_ORDER_SQL . ' WHERE o.number = ?', [$num]); if (!$r) vslErr(404, 'NOT_FOUND', 'Заказ не найден'); return $r[0]; }"
+    },
+    {
+      "id": "P59_ORDER_AUDIT_SIDE_EFFECT",
+      "source_id": "app:lib/dash/VsDashShop.php",
+      "line_start": 248,
+      "line_end": 248,
+      "exact_excerpt": "    vsdLog($A, 'shop_order_view', $num);"
+    },
+    {
+      "id": "TEST_ADAPTER_STALE_COMMENT",
+      "source_id": "test:harness/shop_front.php",
+      "line_start": 19,
+      "line_end": 25,
+      "exact_excerpt": "    // The pinned QA65 index has no P55 dispatch rule. Preserve the request URI\n    // and invoke the unchanged P55 endpoint, which owns method and auth checks.\n    header('X-QA72-Dispatch: p55');\n    require __DIR__ . '/api/v7/shop.php';\n    exit;\n}\nheader('X-QA72-Dispatch: p59');"
+    },
+    {
+      "id": "BOARD_STATIC_ALIAS",
+      "source_id": "board:private/hosting/ExactReferenceReader.php",
+      "line_start": 92,
+      "line_end": 96,
+      "exact_excerpt": "        if (in_array($path, ['/shop', '/shop/', '/market', '/market/'], true)) {\n            $entry = $manifest['entrypoints']['shop'] ?? null;\n            if (!is_string($entry) || !isset($manifest['files'][$entry])) self::finish(503);\n            self::redirect($entry, $query, true);\n        }"
+    },
+    {
+      "id": "PHP_SODIUM_REQUIRED",
+      "source_id": "app:api/v7/_shop_lib.php",
+      "line_start": 52,
+      "line_end": 52,
+      "exact_excerpt": "    function vssEnc(array $d): string { $n = random_bytes(SODIUM_CRYPTO_SECRETBOX_NONCEBYTES); return $n . sodium_crypto_secretbox(json_encode($d, JSON_UNESCAPED_UNICODE), $n, vssKey()); }"
+    },
+    {
+      "id": "MYSQL_SOURCE_PROFILE",
+      "source_id": "ddl:inputs/ddl/qa33/biz_install.sql",
+      "line_start": 2,
+      "line_end": 2,
+      "exact_excerpt": "-- MySQL 8 / MariaDB 10.5+, InnoDB, utf8mb4. Время — UTC (DATETIME), деньги — копейки (BIGINT)."
+    },
+    {
+      "id": "MYSQL_IDEMPOTENCY_UNIQUE",
+      "source_id": "ddl:inputs/ddl/qa33/shop_install.sql",
+      "line_start": 53,
+      "line_end": 53,
+      "exact_excerpt": "  UNIQUE KEY uq_idem (buyer_user_id, idem_key),"
+    },
+    {
+      "id": "QA73_MODULE_CAPABILITY_GATE",
+      "source_id": "runtime:runtime/native_runtime.py",
+      "line_start": 312,
+      "line_end": 318,
+      "exact_excerpt": "                \"array_map('extension_loaded',['PDO','pdo_mysql','mbstring','ctype','json','session','hash','openssl','filter','fileinfo'])]);\",\n            ]).stdout\n            caps = json.loads(php_info)\n            if (not re.fullmatch(r\"8\\.3\\.\\d+\", caps.get(\"version\", \"\"))\n                    or caps.get(\"sapi\") != \"cli\" or caps.get(\"required\") != [True] * 10):\n                raise RuntimeFailure(\"PHP_CAPABILITIES_MISMATCH\")\n            self.php_version = caps[\"version\"]"
+    },
+    {
+      "id": "QA73_SODIUM_GATE",
+      "source_id": "test:harness/run.py",
+      "line_start": 74,
+      "line_end": 75,
+      "exact_excerpt": "    needed = runtime._run(runtime.php_cli_args + ['-r', 'echo (int)function_exists(\"sodium_crypto_secretbox\");']).stdout\n    need(needed == b'1', 'SODIUM_UNAVAILABLE')"
+    }
+  ],
+  "no_php_or_application_evaluation": true,
+  "no_configuration_values_or_runtime_PII_exported": true
+}

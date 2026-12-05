@@ -1,0 +1,86 @@
+Options -Indexes -MultiViews -ExecCGI
+AcceptPathInfo Off
+DirectoryIndex disabled
+
+# Public review copy selected by its owner. Application behavior is the exact
+# original client-side HTML build. All stored source files remain outside webroot.
+<If "((req('Host') == 'viksale-review-cc131013.tw1.ru') || (req('Host') == 'viksale-review-cc131013.tw1.ru:443')) && req('X-HTTPS') == '1' && req('X-Forwarded-Proto') == 'https'">
+    AuthType None
+    Require all granted
+    Header always set Strict-Transport-Security "max-age=86400"
+</If>
+<Else>
+    AuthType None
+    Require all denied
+</Else>
+
+RewriteEngine On
+# QA72 candidate: only the public login aliases and the exact former demo view.
+# Canonical native URL is required for the existing /account session-cookie scope.
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^login/?$ https://viksale-review-cc131013.tw1.ru/account/login [R=303,END,QSD]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule "^__local_source/ЛК ВикСейл — для Виктора [(]GPT[)]/00_Демо-маршрутизатор [(]НЕ ставить на сайт[)]/Вход[.]html$" https://viksale-review-cc131013.tw1.ru/account/login [R=303,END,QSD]
+# Native after-proof destination; no additional mutating API is exposed here.
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^account/$ __viksale_dispatch.php [END]
+# Exact first-page assets already owned by the native dispatchers and pin checks.
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^account/assets/(?:vs-lk-(?:core|overview)\.min\.(?:css|js)|submit/draft-v3-transport\.classic\.js)$ __viksale_dispatch.php [END]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^assets/(?:client-overview-theme|account-cabinet)\.(?:css|js)$ __viksale_dispatch.php [END]
+RewriteRule ^__viksale_reference\.php$ - [END]
+# stage31 native login view, existing guards, GET or HEAD only
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteCond %{QUERY_STRING} ^(?:|back=/admin2/\?s=ads)$
+RewriteRule ^admin2/(?:login\.php)?$ __viksale_dispatch.php [END]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^admin2/assets/(?:candidate\-admin\.css|candidate\-local\.js|viksale\-logo\-text\-293x88\-light\.png|viksale\-logo\-text\-293x88\.png|vs\-dash\.min\.css|vs\-dash\.min\.js)$ __viksale_dispatch.php [END]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^assets/password-visibility\.(?:js|css)$ __viksale_dispatch.php [END]
+# QA35: native customer email code request and confirmation.
+RewriteCond %{REQUEST_METHOD} ^POST$
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^account/api/enter/(?:send|check)$ __viksale_dispatch.php [END]
+# Native customer logout keeps the existing POST and CSRF guards.
+RewriteCond %{REQUEST_METHOD} ^POST$
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^account/logout$ __viksale_dispatch.php [END]
+# QA33: native author entry and its public styles and script.
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^account/(?:login|add-ad)$ __viksale_dispatch.php [END]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^account/assets/(?:client-shell\.css|vs-enter\.min\.(?:css|js))$ __viksale_dispatch.php [END]
+# QA33: native public search, approved ad projections and documents linked by the author form.
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^(?:search/|ad/[1-9][0-9]{0,9}/|ad/[1-9][0-9]{0,9}/photo/[1-9][0-9]{0,9}\.webp|pages/(?:personal-data-consent|privacy-policy)/)$ __viksale_dispatch.php [END]
+# Public assets referenced by the native board search, card and documents.
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^(?:assets/home/(?:candidate-home\.css|candidate-home\.js|candidate-theme\.js|category-results\.css|category-results\.js|category\.min\.css|favorites-session\.js|home-a\.min\.css|saved-searches\.js|sl-(?:base|v1)\.min\.css|tvba\.min\.css|vs-acct\.min\.css|vs-askhelp\.min\.js|vs-promo\.min\.css)|assets/home/img/(?:logo-text(?:-light)?\.webp|(?:vk|telegram|rutube|vkvideo)-logo\.svg|stores/store-(?:(?:rustore|googleplay|appgallery|appstore)\.svg|galaxy\.webp))|assets/legal-local\.css|css/vs-ui\.min\.css|assets/ad-detail/ad-detail\.js)$ __viksale_dispatch.php [END]
+# QA33: native Package 38 published help, linked public documents and artwork.
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^(?:help/(?:[a-z0-9-]{2,64}/)?|pages/(?:help-center|faq|support|scam-alert|contacts|agreement|posting-rules|banned-items|listing-policy|prohibited-items|items-quality|how-to-buy|how-to-sell|protected-number|advertise)/|about/contacts/)$ __viksale_dispatch.php [END]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^(?:assets/site38/(?:vs-site38\.min\.css|local-support\.css|hero-help\.webp)|assets/home/img/favicon/favicon\.ico)$ __viksale_dispatch.php [END]
+# QA33: canonical P44 GET/HEAD to the same signed review release.
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule "^(__local_source/ЛК ВикСейл — для Виктора [(]GPT[)]/44_Главная — варианты дизайна/Вариант_1_Витрина)/index[.]html$" "https://viksale-review-cc131013.tw1.ru/$1/index-qa33.html" [R=302,END]
+# QA33: P44 advertising opens its native public document.
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteCond %{HTTP_REFERER} ^https://viksale-review-cc131013\.tw1\.ru/__local_source/.*/index(?:-qa33)?\.html(?:\?.*)?$ [NC]
+RewriteRule "^__local_source/ЛК ВикСейл — для Виктора [(]GPT[)]/69_Документы и профили/2_Демо/docs/advertise[.]html$" "https://viksale-review-cc131013.tw1.ru/pages/advertise/" [R=302,END]
+# QA44: canonical P44 category landing, only GET/HEAD.
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteCond %{QUERY_STRING} (?:^|&)theme=(dark|light)(?:&|$)
+RewriteRule ^category/$ "https://viksale-review-cc131013.tw1.ru/__local_source/ЛК ВикСейл — для Виктора (GPT)/44_Главная — варианты дизайна/Вариант_1_Витрина/category.html?theme=%1" [R=302,END]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^category/$ "https://viksale-review-cc131013.tw1.ru/__local_source/ЛК ВикСейл — для Виктора (GPT)/44_Главная — варианты дизайна/Вариант_1_Витрина/category.html?theme=dark" [R=302,END]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteCond %{QUERY_STRING} ^$
+RewriteRule ^account/api/overview$ __viksale_dispatch.php [END]
+RewriteRule ^ __viksale_reference.php [END,QSA]
+
+Header always set X-Robots-Tag "noindex, nofollow, noarchive"
+Header always set X-Content-Type-Options "nosniff"

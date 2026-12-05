@@ -1,0 +1,58 @@
+{
+  "schema": "viksale.qa742.native-login-route-map/v1",
+  "status": "PASS_SOURCE_MAP",
+  "basis": "Actual bytes of the four-file QA72 candidate and the exact QA73 native scenario input; all pins in QA742-CANDIDATE-PINS.json.",
+  "network_or_application_execution": false,
+  "source_namespace": "qa73_native app/",
+  "external_customer_routes_in_candidate_htaccess": [
+    {"method": ["GET", "HEAD"], "path": "/account/login", "query": "empty", "route": "login"},
+    {"method": ["POST"], "path": "/account/api/enter/send", "query": "empty", "route": "send"},
+    {"method": ["POST"], "path": "/account/api/enter/check", "query": "empty", "route": "check"},
+    {"method": ["GET", "HEAD"], "path": "/account/", "query": "empty", "route": "overview"},
+    {"method": ["GET", "HEAD"], "path": "/account/api/overview", "query": "empty", "route": "overview-api"},
+    {"method": ["POST"], "path": "/account/logout", "query": "empty", "route": "logout"}
+  ],
+  "customer_chain": [
+    "public_html/.htaccess: exact native path and method allowlist -> __viksale_dispatch.php",
+    "public_html/__viksale_dispatch.php: FullBoardEnvironment request guard -> board-dispatch.php",
+    "public_html/board-dispatch.php: /account paths -> customer-dispatch.php",
+    "public_html/customer-dispatch.php: finite path/method map -> VIKSALE_CLIENT_ROUTE -> client-entry.php",
+    "public_html/client-entry.php: customer-bootstrap.php, ClientPage.php, native send/check/session/logout branches",
+    "public_html/customer-bootstrap.php: client-local-adapter.php, ClientRuntime.php, NativeOtp.php, session guards",
+    "public_html/lib/NativeOtp.php: vseMailCodeSend -> native vs_reg_codes state -> vseMailSend",
+    "public_html/lib/ClientRuntime.php: native customer subject/body -> vsFullBoardMail(customer_login)",
+    "private/hosting/FullBoardEnvironment.php: enabled mail.send Closure"
+  ],
+  "native_staff_handler_source": {
+    "path": "/admin2/api/login",
+    "method": "POST",
+    "query_action_allowlist": ["password", "code", "resend"],
+    "chain": [
+      "board-dispatch.php -> staff-dispatch.php",
+      "staff-dispatch.php -> api/v7/admin-login.php",
+      "api/v7/admin-login.php -> bootstrap.php / VsDashAccess.php::vsdCodeSend",
+      "bootstrap.php::vsdMailSystem -> vsMailSystem -> vsFullBoardMail(staff_login)"
+    ],
+    "candidate_htaccess_external_post_attachment_present": false,
+    "qa741_full_staff_http_login_credited": false,
+    "note": "The four-file QA72 candidate routes GET/HEAD staff login views, but has no POST /admin2/api/login rewrite. The internal handler is not proof of an exposed native HTTP route."
+  },
+  "new_closed_mail_overlay": {
+    "module": "private/test-mail/ClosedTestLoginMail.php",
+    "sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4",
+    "disabled_example": "config/closed-test-mail.example.php",
+    "needs_explicit_test_loader_selection": true,
+    "effective_native_http_configuration_in_frozen_scenario_selects_it": false,
+    "accepted_qa741_entry": "vsFullBoardMail(kind, recipient, subject, body) called by the CLI harness",
+    "accepted_qa741_scope": "exact unchanged gateway and callback -> real loopback SMTP receiver",
+    "new_http_combination_tested": false
+  },
+  "reuse": {
+    "qa72_login_code_session_to_account": "CREDIT_PRIOR_ACCEPTED_SCOPE",
+    "qa72_nine_assets_ui_and_rollback": "CREDIT_PRIOR_ACCEPTED_SCOPE_NO_RERUN",
+    "qa73_account_logout_guest_denial": "CREDIT_PRIOR_ACCEPTED_SCOPE",
+    "qa741_mail_nine_cases": "CREDIT_ONLY_EXACT_CANDIDATE_GATEWAY_AND_MEASURED_CLI_PROFILE"
+  },
+  "additional_agreed_login_candidate_outside_exact_pinned_packages": "NOT_IDENTIFIED",
+  "dependency_closure": "The 17 highlighted route/gateway pins are an explanatory subset. The complete 383-member app and all scenario helpers are frozen in the exact archive, not reconstructed from this subset."
+}

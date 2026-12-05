@@ -1,0 +1,58 @@
+{
+  "schema": "viksale.qa742.runner-source-pins/v1",
+  "rows": [
+    {
+      "source": "cloud-sandbox-dispatch.yml",
+      "source_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "source_git_blob_sha1": "553f924250ec5aed4ac7eb832ab678e30c4c7526",
+      "retrieved_git_blob_sha1": "553f924250ec5aed4ac7eb832ab678e30c4c7526",
+      "exact_retrieved_bytes": true,
+      "bytes": 5764,
+      "sha256": "2f93a7e4baa9a9aadbeade021c47edeb186dc0329e7610a992ca689619e6b2b0"
+    },
+    {
+      "source": "dispatch_worker.py",
+      "source_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "source_git_blob_sha1": "9a786185dddfe49facdbe9b5a2ec1d7a0f4d92d6",
+      "retrieved_git_blob_sha1": "9a786185dddfe49facdbe9b5a2ec1d7a0f4d92d6",
+      "exact_retrieved_bytes": true,
+      "bytes": 18677,
+      "sha256": "fc6b22b25a9fb5230a704dfaa549ea620dd6ffbeb63f1369b5feb4e3780f814d"
+    },
+    {
+      "source": "TASK_SUBMISSION_PROTOCOL.md",
+      "source_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "source_git_blob_sha1": "3f4124d043c60a3ead7913158bf4ebd0d0b3c872",
+      "retrieved_git_blob_sha1": "3f4124d043c60a3ead7913158bf4ebd0d0b3c872",
+      "exact_retrieved_bytes": true,
+      "bytes": 15928,
+      "sha256": "feb306e40938c42606a1c26c7848ea0a53997b96363209e982d60f22e01f933e"
+    },
+    {
+      "source": "SITE_BINDING.json",
+      "source_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "source_git_blob_sha1": "153d73af1bb6a952d628acf7ea3d0a6aa8a7bd28",
+      "retrieved_git_blob_sha1": "153d73af1bb6a952d628acf7ea3d0a6aa8a7bd28",
+      "exact_retrieved_bytes": true,
+      "bytes": 310,
+      "sha256": "07b482ea3f1f4aa24e2c71f6fe156cff86ff6c9e7f5d9a6f267a05d6eb6021aa"
+    }
+  ],
+  "dispatch_protocol": "v1 existing Sandbox; fresh Windows VM/WSL; no Cloud Agent v2 job",
+  "no_workflow_changes": true,
+  "raw_binding_values_not_published": true,
+  "timeweb_route_used": false,
+  "inherited_workflow_credentials_forwarded": false,
+  "external_dependencies_declared": {
+    "runner": "existing GitHub-hosted Windows image with WSL1, Python3.12; exact observed versions will be in executor result",
+    "bootstrap": "pinned Ubuntu noble WSL rootfs; same official host redirects only",
+    "package_install": "official Ubuntu apt repositories; package names selected, resolved versions captured in runtime evidence",
+    "workflow_envelope": [
+      "Playwright",
+      "cryptography",
+      "preinstalled Chrome"
+    ],
+    "browser_used_for_restore": false,
+    "pillow_needed_at_restore_runtime": false
+  }
+}

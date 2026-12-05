@@ -1,0 +1,1 @@
+SELECT (SELECT COUNT(*) FROM vs_shop_checkouts),(SELECT COUNT(*) FROM vs_biz_orders),(SELECT COUNT(*) FROM vs_biz_order_items),(SELECT COALESCE(SUM(reserved),0) FROM vs_biz_stock),(SELECT COUNT(*) FROM vs_biz_products p JOIN vs_biz_stock s ON s.product_id=p.id AND s.company_id=p.company_id WHERE p.id=32055 AND s.wh_id=32100 AND s.qty=6);

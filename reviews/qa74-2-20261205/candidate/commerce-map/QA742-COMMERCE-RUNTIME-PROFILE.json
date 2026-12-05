@@ -1,0 +1,224 @@
+{
+  "schema": "viksale.qa74-2.commerce-source-runtime-profile/v1",
+  "status": "SOURCE_REQUIREMENTS_AND_REUSED_QA73_PROFILE",
+  "source_php_floor": {
+    "inference": "At least PHP 8.0 for unpolyfilled str_contains/str_starts_with, match/named arguments in pinned source; not a complete minimum-version certification.",
+    "validated_version": "8.3.6",
+    "php_8_4_full_commerce_route_acceptance": false
+  },
+  "mandatory_php_capabilities_for_core_checkout": [
+    "PDO with pdo_mysql",
+    "mbstring",
+    "sodium_crypto_secretbox and matching key material shape",
+    "JSON",
+    "session",
+    "PCRE",
+    "hash",
+    "ctype",
+    "filter",
+    "cryptographic random_bytes"
+  ],
+  "source_database_declaration": "MySQL 8 / MariaDB 10.5+, InnoDB, utf8mb4, UTC (DDL comments)",
+  "validated_database": "MySQL 8.0.46-0ubuntu0.24.04.5",
+  "mariadb_runtime_validated": false,
+  "database_semantics": [
+    "PDO native prepares",
+    "transactions/rollback",
+    "SELECT FOR UPDATE row locks",
+    "unique buyer+idempotency key",
+    "same vs_biz_* order/item/stock tables shared by P55/P59",
+    "JSON support"
+  ],
+  "required_application_components": [
+    "bootstrap.php + actual db()/feature()/session/CSRF",
+    "VsPublicBrowse.php + index.php + lib_layout.php",
+    "_lk_common.php + _biz_lib.php + _shop_lib.php",
+    "lk-pro-sitelink.php in native dispatcher",
+    "VsVerifiedContacts.php",
+    "P59 VsDashShop.php + VsDash.php + admin guards/session bridge"
+  ],
+  "test_profile": {
+    "php": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+    "tls_verification": true,
+    "php_linted_files": 46,
+    "matches_timeweb_php_version": false,
+    "timeweb_php_observed": "8.4.28",
+    "connections": "LOOPBACK_ONLY",
+    "mysql_datadir": "FRESH_EMPTY",
+    "mysql_native_aio": false,
+    "profile": "WSL1_SYNTHETIC"
+  },
+  "provisioned_packages": {
+    "ca-certificates": "20261130ubuntu0.24.04.1",
+    "lighttpd": "1.4.74-1ubuntu3",
+    "lighttpd-mod-openssl": "1.4.74-1ubuntu3",
+    "mysql-client-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+    "mysql-server-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+    "openssl": "3.0.13-0ubuntu3.18",
+    "php8.3-cgi": "8.3.6-0ubuntu0.24.04.14",
+    "php8.3-cli": "8.3.6-0ubuntu0.24.04.14",
+    "php8.3-mbstring": "8.3.6-0ubuntu0.24.04.14",
+    "php8.3-mysql": "8.3.6-0ubuntu0.24.04.14"
+  },
+  "qa73_capability_gate": {
+    "extensions_explicitly_checked": [
+      "PDO",
+      "pdo_mysql",
+      "mbstring",
+      "ctype",
+      "json",
+      "session",
+      "hash",
+      "openssl",
+      "filter",
+      "fileinfo"
+    ],
+    "condition": "All ten required; run reached FINISHED/PASS so guard passed. This is source+successful-run inference, not a separately saved php -m dump.",
+    "sodium_function_checked_separately": true,
+    "explicitly_loaded_modules": [
+      "pdo",
+      "mysqlnd",
+      "pdo_mysql",
+      "mbstring",
+      "ctype",
+      "fileinfo",
+      "iconv"
+    ],
+    "CGI_and_CLI_same_flags": true,
+    "php_ini_disabled": true
+  },
+  "source_required_state_without_values": [
+    "isolated native DB/schema covering pinned DDL",
+    "buyer session uid + current CSRF",
+    "confirmed current buyer phone",
+    "shop.enabled true for commerce acceptance",
+    "valid ephemeral sodium key shape",
+    "admin P59 role/device/2FA/login gates; dash.iso for admin2 alias",
+    "writable isolated sessions/rate/audit paths",
+    "closed mail transport and payment stage disabled/on_receipt fixture"
+  ],
+  "optional_modules_not_required_for_nonpaying_core": [
+    "VsShopMoney.php (conditional; online payment disabled when absent/gated)",
+    "GD/image pipeline not exercised by checkout core; no full photo/upload capability claim",
+    "SMTP/curl external integrations not needed or accepted"
+  ],
+  "qa73_mail_payment_constraints": {
+    "real_payments_requested": false,
+    "pay_mode": "on_receipt",
+    "sendmail_path": "blocked sink command",
+    "mail_and_outbound_transport_functions_disabled": true,
+    "private_credentials_ephemeral": true,
+    "production_db_dump_used": false
+  },
+  "p55_template_static_asset_coverage": [
+    {
+      "path": "/css/vs-call.min.css",
+      "present_in_qa65_136": true,
+      "present_in_qa72_47": false,
+      "required": true
+    },
+    {
+      "path": "/css/vs-gallery.min.css",
+      "present_in_qa65_136": true,
+      "present_in_qa72_47": false,
+      "required": true
+    },
+    {
+      "path": "/css/vs-lk-core.min.css",
+      "present_in_qa65_136": true,
+      "present_in_qa72_47": false,
+      "required": true
+    },
+    {
+      "path": "/css/vs-pick.min.css",
+      "present_in_qa65_136": true,
+      "present_in_qa72_47": false,
+      "required": true
+    },
+    {
+      "path": "/css/vs-shop.min.css",
+      "present_in_qa65_136": true,
+      "present_in_qa72_47": false,
+      "required": true
+    },
+    {
+      "path": "/css/vs-suggest.min.css",
+      "present_in_qa65_136": true,
+      "present_in_qa72_47": false,
+      "required": true
+    },
+    {
+      "path": "/js/vs-call.min.js",
+      "present_in_qa65_136": true,
+      "present_in_qa72_47": false,
+      "required": true
+    },
+    {
+      "path": "/js/vs-gallery.min.js",
+      "present_in_qa65_136": true,
+      "present_in_qa72_47": false,
+      "required": true
+    },
+    {
+      "path": "/assets/js/vs-hints-ru.min.js",
+      "present_in_qa65_136": false,
+      "present_in_qa72_47": false,
+      "required": false,
+      "condition": "is_file guard; optional hints enhancement"
+    },
+    {
+      "path": "/js/vs-lk-core.min.js",
+      "present_in_qa65_136": true,
+      "present_in_qa72_47": false,
+      "required": true
+    },
+    {
+      "path": "/js/vs-pick.min.js",
+      "present_in_qa65_136": true,
+      "present_in_qa72_47": false,
+      "required": true
+    },
+    {
+      "path": "/js/vs-shop.min.js",
+      "present_in_qa65_136": true,
+      "present_in_qa72_47": false,
+      "required": true
+    },
+    {
+      "path": "/js/vs-suggest.min.js",
+      "present_in_qa65_136": true,
+      "present_in_qa72_47": false,
+      "required": true
+    }
+  ],
+  "qa73_provenance": {
+    "schema": "viksale.qa73.commerce.provenance/v1",
+    "source_repo": "Garik1974/Garik1974-viksale-timeweb-review",
+    "source_report_commit": "7d988dd1ee0fe626c6937d6f7c504486d5a09112",
+    "base_input_sha256": "ff5fae4ebef5ee6794182fc04e0301a7ed88da5583467ba2e214fb73e5f6dc2c",
+    "prepared_input_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+    "workflow_commit": "7846cbc8fd396e9ec6976e241adb48584e86564e",
+    "overlay_sha256": {
+      "harness/run.py": "3e4378345e2f169e261d10132fae3c029081fcd53d57a9f8407dc3e2dfc9340b",
+      "harness/concurrency.py": "ed4e82dba8a374615e720ff240fab4c68674d0c6ab83e7cdf1dd8043afa8a0c0"
+    },
+    "application_file_count": 47,
+    "application_files_modified": false,
+    "runtime_files_modified": false,
+    "timeweb_requests": 0,
+    "external_mail_requested": false,
+    "real_payments_requested": false,
+    "github_token_forwarded": false,
+    "site_handler_secret_forwarded": false,
+    "original_sequential_checkout_loop_replaced": true,
+    "supersedes_only": "QA72 sequential checkout limitation",
+    "prior_observer_run": 47532985190,
+    "observer_correction": "Resolve lock owners via engine transaction IDs; P_S thread is lock-object creator"
+  },
+  "qa73_primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa73-main33-continuation-20261205/evidence/shop/002/qa72-commerce-shop.json",
+  "mandatory_template_assets": 12,
+  "mandatory_assets_all_present_in_qa65_component": true,
+  "mandatory_assets_present_in_api_harness": 0
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "viksale.qa742.restore-provenance/v1",
+  "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+  "new_attachment_visible": false,
+  "authoritative_existing_instructions": [
+    {
+      "role": "qa74_handoff",
+      "local_path": "output/VikSale-QA74-Timeweb-Readiness/HANDOFF.md",
+      "bytes": 6500,
+      "sha256": "4db8cd47cc0c58e6d52364a624914756af9293209e953c2fc9e4df9b8afb8310",
+      "commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+      "repository_path": "reviews/qa74-timeweb-readiness-20261205/HANDOFF.md"
+    },
+    {
+      "role": "qa74_restore_audit",
+      "local_path": "output/VikSale-QA74-Timeweb-Readiness/restore/RESTORE-READINESS.md",
+      "bytes": 14356,
+      "sha256": "3bb6a8eac1fdbf726b7c2b83ddd598b58fcd93b7208ac811c069dd40676725c3",
+      "commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+      "repository_path": "reviews/qa74-timeweb-readiness-20261205/restore/RESTORE-READINESS.md"
+    },
+    {
+      "role": "qa73_handoff",
+      "local_path": "output/VikSale-QA73-Continuation/HANDOFF.md",
+      "bytes": 5288,
+      "sha256": "2810ce1ea5925b5f5b84230a82f3869147a6e1bca40a5241e6e97c15c4394d5d",
+      "commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+      "repository_path": null,
+      "package_member": "HANDOFF.md",
+      "note": "Exact local QA73 portable package member; historical GitHub path not inferred."
+    }
+  ],
+  "archives": [
+    {
+      "name": "qa73-native-account-input.zip",
+      "bytes": 1384375,
+      "files": 405,
+      "sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+      "role": "native",
+      "transport_path": "archives/native.zip"
+    },
+    {
+      "name": "qa73-board-input-003.zip",
+      "bytes": 1325553,
+      "files": 407,
+      "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "role": "board",
+      "transport_path": "archives/board.zip"
+    },
+    {
+      "name": "qa73-commerce-concurrency-input-002.zip",
+      "bytes": 1362514,
+      "files": 83,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "role": "shop",
+      "transport_path": "archives/shop.zip"
+    },
+    {
+      "name": "qa741-mail-input.zip",
+      "bytes": 21355,
+      "files": 11,
+      "sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81",
+      "role": "mail",
+      "transport_path": "archives/mail.zip"
+    }
+  ],
+  "pinned_runtime_helper": {
+    "archive_role": "board",
+    "member": "runtime/native_runtime.py",
+    "bytes": 23917,
+    "sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80",
+    "old_main_not_imported": true,
+    "smtp_start_not_reused": true
+  },
+  "snapshot_provenance": "PREPARED_LOCAL_SYNTHETIC_ONLY",
+  "source_ddl_modified": false,
+  "source_php_modified": false,
+  "runtime_execution_performed_during_preparation": false
+}

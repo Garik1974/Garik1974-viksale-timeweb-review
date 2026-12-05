@@ -1,0 +1,1120 @@
+{
+  "schema": "viksale.qa74-2.commerce-route-map/v1",
+  "status": "PASS_SOURCE_MAP_EXTERNAL_ACCEPTANCE_BLOCKED",
+  "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+  "source_only": true,
+  "original_files_unchanged": true,
+  "target_actions": 0,
+  "php_db_browser_jobs_executed": false,
+  "archives": {
+    "qa65": {
+      "repository_path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+      "commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+      "git_blob_sha1": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0"
+    },
+    "qa72": {
+      "repository_path": "uploads/qa72-commerce-shop-20261205-002/qa72-commerce-shop-retry-inputs.zip",
+      "commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/uploads/qa72-commerce-shop-20261205-002/qa72-commerce-shop-retry-inputs.zip",
+      "git_blob_sha1": "3ae132156cf48503909c73924506e772b46a93e1",
+      "bytes": 419042,
+      "sha256": "ff5fae4ebef5ee6794182fc04e0301a7ed88da5583467ba2e214fb73e5f6dc2c"
+    },
+    "qa72_candidate": {
+      "repository_path": "reviews/qa72-main32-20261205/candidate/VikSale-QA72-Native-Route-UI-Test-Candidate.zip",
+      "commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa72-main32-20261205/candidate/VikSale-QA72-Native-Route-UI-Test-Candidate.zip",
+      "git_blob_sha1": "7336003ce7441a98ae5e02801da508243b9aaa91",
+      "bytes": 99336,
+      "sha256": "27102a8ae34f455a88ec4ff579dc2998d6b6492ec3be46c7440775e5c5b7b7fb"
+    },
+    "qa73_prepared": {
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "workflow_commit": "7846cbc8fd396e9ec6976e241adb48584e86564e",
+      "run_id": 47534103555,
+      "run_attempt": 1,
+      "repository_manifest": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/inbox/qa73-shop-timeweb-20261205-002.json",
+      "evidence_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa73-main33-continuation-20261205/evidence/shop/002/QA73-COMMERCE-SOURCE-PROVENANCE.json"
+    },
+    "qa65_inner": {
+      "parent": "qa65",
+      "member": "extras/p55-source-136.zip",
+      "bytes": 1294689,
+      "sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+      "file_count": 136
+    },
+    "qa73_board003": {
+      "bytes": 1325553,
+      "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "workflow_commit": "f7f2fb0ded61477d814a69a7f8c9c497da832e58",
+      "member_in_delivery": "tests/board/qa73-board-input-003.zip",
+      "evidence_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa73-main33-continuation-20261205/evidence/board/003/QA73-BOARD-SOURCE-PROVENANCE.json"
+    }
+  },
+  "source_integrity": {
+    "qa72_manifest_app_file_count": 47,
+    "qa72_qa73_all_app_bytes_identical": true,
+    "shared_qa65_files_identical": 46,
+    "qa72_manifest_checkpoint": "d0fa12b5cb69178c87c003ee6bfc19d840bd4787",
+    "qa73_concurrency_rerun": false
+  },
+  "source_pins": [
+    {
+      "id": "app:index.php",
+      "path": "public_html/index.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/index.php",
+      "bytes": 59654,
+      "sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a"
+    },
+    {
+      "id": "app:bootstrap.php",
+      "path": "public_html/bootstrap.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3"
+    },
+    {
+      "id": "app:lib/VsPublicBrowse.php",
+      "path": "public_html/lib/VsPublicBrowse.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/lib/VsPublicBrowse.php",
+      "bytes": 7927,
+      "sha256": "cd2ee989336725dc9f544668ff57da34c0c76760af2a9905d70beb8d0ae7b37c"
+    },
+    {
+      "id": "app:lib_layout.php",
+      "path": "public_html/lib_layout.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/lib_layout.php",
+      "bytes": 13787,
+      "sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579"
+    },
+    {
+      "id": "app:api/v7/shop.php",
+      "path": "public_html/api/v7/shop.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/api/v7/shop.php",
+      "bytes": 72158,
+      "sha256": "70b3c9e9c57b7c518bbc6ecb3e9ccdf834b7111d11d414b28b830325bd888887"
+    },
+    {
+      "id": "app:api/v7/_shop_lib.php",
+      "path": "public_html/api/v7/_shop_lib.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/api/v7/_shop_lib.php",
+      "bytes": 57717,
+      "sha256": "f0c4d3192430e6eb7c372dc8eb26e9dafc606669685d03dba715cc3b4b257076"
+    },
+    {
+      "id": "app:api/v7/_biz_lib.php",
+      "path": "public_html/api/v7/_biz_lib.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/api/v7/_biz_lib.php",
+      "bytes": 80104,
+      "sha256": "21026d3c1d2141d54759a05e1d1ba3f425c82fc69c2e79325e6215174d068db6"
+    },
+    {
+      "id": "app:api/v7/_lk_common.php",
+      "path": "public_html/api/v7/_lk_common.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/api/v7/_lk_common.php",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e"
+    },
+    {
+      "id": "app:api/v7/lk-pro-sitelink.php",
+      "path": "public_html/api/v7/lk-pro-sitelink.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/api/v7/lk-pro-sitelink.php",
+      "bytes": 76148,
+      "sha256": "ad3b6fceb02fef6c56dd0d40756cd8d915b01d2581f1d2616307c56d10952248"
+    },
+    {
+      "id": "app:lib/shop/VsVerifiedContacts.php",
+      "path": "public_html/lib/shop/VsVerifiedContacts.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/lib/shop/VsVerifiedContacts.php",
+      "bytes": 643,
+      "sha256": "1d287fef03abb476148bea4b0fcbc521c5a017a5af10cbf5f2164f1bf0c59495"
+    },
+    {
+      "id": "app:templates/market.php",
+      "path": "public_html/templates/market.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/templates/market.php",
+      "bytes": 7844,
+      "sha256": "5c793fcece6b81ff1df9b117742f699044e619acc11e5b6d0f1951e91e83e30a"
+    },
+    {
+      "id": "app:templates/shop.php",
+      "path": "public_html/templates/shop.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/templates/shop.php",
+      "bytes": 20786,
+      "sha256": "f3d16b63bb8b305591b327ea23c5b8f219794c9d8d1042f795566f9c2747a6b8"
+    },
+    {
+      "id": "app:templates/account-purchases.php",
+      "path": "public_html/templates/account-purchases.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/templates/account-purchases.php",
+      "bytes": 1227,
+      "sha256": "3f565d3cfc59f74987d9a4c23c92587250ee930110befc5c6ec131f8a056426d"
+    },
+    {
+      "id": "app:api/v7/admin-dash-shop.php",
+      "path": "public_html/api/v7/admin-dash-shop.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/api/v7/admin-dash-shop.php",
+      "bytes": 8418,
+      "sha256": "341291d490acdd2ba44ed02ee90aa63e846169be97b975f2f847538bb10d52af"
+    },
+    {
+      "id": "app:lib/dash/VsDashShop.php",
+      "path": "public_html/lib/dash/VsDashShop.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/lib/dash/VsDashShop.php",
+      "bytes": 115023,
+      "sha256": "7439c36a624bb59097c94be56ea35ea3eb575a2e096701046b3ddbb25dc300f6"
+    },
+    {
+      "id": "app:lib/dash/VsDash.php",
+      "path": "public_html/lib/dash/VsDash.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571"
+    },
+    {
+      "id": "app:lib/dash/VsAdminGuard.php",
+      "path": "public_html/lib/dash/VsAdminGuard.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/lib/dash/VsAdminGuard.php",
+      "bytes": 84770,
+      "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b"
+    },
+    {
+      "id": "app:lib/dash/VsAdminSessionBridge.php",
+      "path": "public_html/lib/dash/VsAdminSessionBridge.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/lib/dash/VsAdminSessionBridge.php",
+      "bytes": 6623,
+      "sha256": "6e6c61db526f6c15930616bd26572fcdeb9a4c00fa1289a47de22b18e5bb48cc"
+    },
+    {
+      "id": "app:admin2/index.php",
+      "path": "public_html/admin2/index.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/admin2/index.php",
+      "bytes": 9579,
+      "sha256": "8e1259ecb899fa268e46ed30f546e54c3f47299b0e1310f983b0b7b5ca6d23e0"
+    },
+    {
+      "id": "app:admin2/_layout.php",
+      "path": "public_html/admin2/_layout.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/admin2/_layout.php",
+      "bytes": 17293,
+      "sha256": "db2f089bbcd7d50dbf446c8104f5de2ab4c7e8596f203c046559b9449d25d697"
+    },
+    {
+      "id": "app:admin/shop.php",
+      "path": "public_html/admin/shop.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/admin/shop.php",
+      "bytes": 1815,
+      "sha256": "575eb8b13ca0eaa3481c55688291ec864e5fc35959525224e01b6329c97b1c10"
+    },
+    {
+      "id": "app:api/v7/admin-shop.php",
+      "path": "public_html/api/v7/admin-shop.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/api/v7/admin-shop.php",
+      "bytes": 29305,
+      "sha256": "4c12824386430053bcfb789815b2190113f6e582c829a0a2fe41fe4b1bcfcfa0"
+    },
+    {
+      "id": "app:lib/prices-tariff.php",
+      "path": "public_html/lib/prices-tariff.php",
+      "origin": "qa72_and_qa73_identical; qa65_inner_identical",
+      "archive_member": "inputs/site/public_html/lib/prices-tariff.php",
+      "bytes": 8412,
+      "sha256": "600e23ac94d5510335ae97c93c19204c2d4cacc3b1fbc5c6a5e9a4384ea17c9d"
+    },
+    {
+      "id": "asset:js/vs-shop.min.js",
+      "path": "js/vs-shop.min.js",
+      "origin": "qa65_inner",
+      "archive_member": "js/vs-shop.min.js",
+      "bytes": 138590,
+      "sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549"
+    },
+    {
+      "id": "asset:admin2/assets/vs-dash-shop.min.js",
+      "path": "admin2/assets/vs-dash-shop.min.js",
+      "origin": "qa65_inner",
+      "archive_member": "admin2/assets/vs-dash-shop.min.js",
+      "bytes": 181199,
+      "sha256": "91c177b2b006911bb44f84f033089c169125897bad9d1abfb472d7884dcb4b4e"
+    },
+    {
+      "id": "test:harness/shop_front.php",
+      "path": "harness/shop_front.php",
+      "origin": "qa72_and_qa73_identical_test_adapter",
+      "archive_member": "harness/shop_front.php",
+      "bytes": 1100,
+      "sha256": "a48e96b3b556c93a949f235967397e07de558071d60859fadffe9dac9efd2056"
+    },
+    {
+      "id": "test:inputs/site/public_html/__viksale_dispatch.php",
+      "path": "inputs/site/public_html/__viksale_dispatch.php",
+      "origin": "qa72_and_qa73_identical_test_adapter",
+      "archive_member": "inputs/site/public_html/__viksale_dispatch.php",
+      "bytes": 1100,
+      "sha256": "a48e96b3b556c93a949f235967397e07de558071d60859fadffe9dac9efd2056"
+    },
+    {
+      "id": "runtime:runtime/native_runtime.py",
+      "path": "runtime/native_runtime.py",
+      "origin": "qa72_and_qa73_identical",
+      "archive_member": "runtime/native_runtime.py",
+      "bytes": 23917,
+      "sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80"
+    },
+    {
+      "id": "runtime:runtime/linux_provision.py",
+      "path": "runtime/linux_provision.py",
+      "origin": "qa72_and_qa73_identical",
+      "archive_member": "runtime/linux_provision.py",
+      "bytes": 5044,
+      "sha256": "54416b599ba026a69f1b508e19ed62a90615507dbd7f9ac324e6eb92b42b216e"
+    },
+    {
+      "id": "runtime:runtime/wsl_bootstrap.py",
+      "path": "runtime/wsl_bootstrap.py",
+      "origin": "qa72_and_qa73_identical",
+      "archive_member": "runtime/wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415"
+    },
+    {
+      "id": "test:harness/run.py",
+      "path": "harness/run.py",
+      "origin": "qa73_prepared_overlay",
+      "archive_member": "harness/run.py",
+      "bytes": 14470,
+      "sha256": "3e4378345e2f169e261d10132fae3c029081fcd53d57a9f8407dc3e2dfc9340b"
+    },
+    {
+      "id": "ddl:inputs/ddl/qa33/biz_install.sql",
+      "path": "inputs/ddl/qa33/biz_install.sql",
+      "origin": "qa72_and_qa73_identical",
+      "archive_member": "inputs/ddl/qa33/biz_install.sql",
+      "bytes": 21428,
+      "sha256": "3ecb76358e6727acbaa19d45b698c6d792c19cea362a3e744cdb9b59735a144a"
+    },
+    {
+      "id": "ddl:inputs/ddl/qa33/shop_install.sql",
+      "path": "inputs/ddl/qa33/shop_install.sql",
+      "origin": "qa72_and_qa73_identical",
+      "archive_member": "inputs/ddl/qa33/shop_install.sql",
+      "bytes": 18330,
+      "sha256": "f95cd731b4ae481f79ad229260f374aed3cc14fa93c425819486be534924f23d"
+    },
+    {
+      "id": "ddl:inputs/ddl/qa33/shop_brand_install.sql",
+      "path": "inputs/ddl/qa33/shop_brand_install.sql",
+      "origin": "qa72_and_qa73_identical",
+      "archive_member": "inputs/ddl/qa33/shop_brand_install.sql",
+      "bytes": 2196,
+      "sha256": "3d63ece79c5a973c6230913af7681beac038e42354c356216a251340fdeef8fb"
+    },
+    {
+      "id": "board:before/public_html/.htaccess",
+      "path": "before/public_html/.htaccess",
+      "origin": "qa72_candidate",
+      "archive_member": "before/public_html/.htaccess",
+      "bytes": 5293,
+      "sha256": "7905f296dfb067b2444611ea02acf1836b83fd51dc3710ac58776ecd83181dab"
+    },
+    {
+      "id": "board:after/public_html/.htaccess",
+      "path": "after/public_html/.htaccess",
+      "origin": "qa72_candidate",
+      "archive_member": "after/public_html/.htaccess",
+      "bytes": 6704,
+      "sha256": "8f4e3b5688abd8dfc1e8dfabbb952a5c489d36f4011b8cc2a26fd2bc14ad6547"
+    },
+    {
+      "id": "board:public_html/__viksale_reference.php",
+      "path": "public_html/__viksale_reference.php",
+      "origin": "qa73_board003",
+      "archive_member": "inputs/app/public_html/__viksale_reference.php",
+      "bytes": 103,
+      "sha256": "5463991aab70733fdf157c1a2b0fdd3be91c709aeee03a0d7f6a4167f81de1b2"
+    },
+    {
+      "id": "board:private/hosting/ExactReferenceReader.php",
+      "path": "private/hosting/ExactReferenceReader.php",
+      "origin": "qa73_board003",
+      "archive_member": "inputs/app/private/hosting/ExactReferenceReader.php",
+      "bytes": 9845,
+      "sha256": "1729014da675e9e023a4980f338a3501b2eb1cd2612307deba3672f65876ff91"
+    },
+    {
+      "id": "qa65:review/assemble_site_v2.py",
+      "path": "review/assemble_site_v2.py",
+      "origin": "qa65",
+      "archive_member": "review/assemble_site_v2.py",
+      "bytes": 68975,
+      "sha256": "7ccebd21c0f4b20da547dc5e31768ce28b828d89e4629c2711e84098748c5e40"
+    },
+    {
+      "id": "qa65:review/p55-p59/QA65-P55-P59-BUILD-MAP.json",
+      "path": "review/p55-p59/QA65-P55-P59-BUILD-MAP.json",
+      "origin": "qa65",
+      "archive_member": "review/p55-p59/QA65-P55-P59-BUILD-MAP.json",
+      "bytes": 23872,
+      "sha256": "8459b593766155048582a59bad2fa2d86e8eda365e55adf19e7f3d8c565490f5"
+    }
+  ],
+  "p55_routes": [
+    {
+      "id": "p55:me",
+      "external_path": "/api/v7/shop/me",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_me"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": false,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:tree",
+      "external_path": "/api/v7/shop/tree",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_tree"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": false,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:list",
+      "external_path": "/api/v7/shop/list",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_list"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": false,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:home",
+      "external_path": "/api/v7/shop/home",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_home"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": false,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:cards",
+      "external_path": "/api/v7/shop/cards",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_cards"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": false,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:compare",
+      "external_path": "/api/v7/shop/compare",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_compare"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": false,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:suggest",
+      "external_path": "/api/v7/shop/suggest",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_suggest"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": false,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:product",
+      "external_path": "/api/v7/shop/product",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_product"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": false,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:reviews",
+      "external_path": "/api/v7/shop/reviews",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_reviews"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": false,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:questions",
+      "external_path": "/api/v7/shop/questions",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_questions"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": false,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:seller",
+      "external_path": "/api/v7/shop/seller",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_seller"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": false,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:doc",
+      "external_path": "/api/v7/shop/doc",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_doc"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": false,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:cart-count",
+      "external_path": "/api/v7/shop/cart-count",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_cart_count"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": true,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:fav-ids",
+      "external_path": "/api/v7/shop/fav-ids",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_fav_ids"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": true,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:orders",
+      "external_path": "/api/v7/shop/orders",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_orders"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": true,
+      "mutation": false,
+      "qa73_adapter_exercised": true,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:cart",
+      "external_path": "/api/v7/shop/cart",
+      "trailing_slash_alias": true,
+      "methods": [
+        "GET"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_cart"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": true,
+      "mutation": false,
+      "qa73_adapter_exercised": false,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:cart-set",
+      "external_path": "/api/v7/shop/cart-set",
+      "trailing_slash_alias": false,
+      "methods": [
+        "POST"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_cart_set"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": true,
+      "mutation": true,
+      "qa73_adapter_exercised": true,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    },
+    {
+      "id": "p55:checkout",
+      "external_path": "/api/v7/shop/checkout",
+      "trailing_slash_alias": false,
+      "methods": [
+        "POST"
+      ],
+      "native_chain": [
+        "public_html/index.php",
+        "lib/VsPublicBrowse.php::vsBrowseRoute",
+        "lib/VsPublicBrowse.php::vsBrowseDispatch",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/shop.php::vssA_checkout"
+      ],
+      "feature_gate": "shop.enabled",
+      "session_required": true,
+      "mutation": true,
+      "qa73_adapter_exercised": true,
+      "qa73_native_front_controller_exercised_for_p55": false,
+      "external_webserver_binding_proven": false
+    }
+  ],
+  "p55_pages": {
+    "native_regex": "~^/market(?:/(?:search|compare)|/c/[a-z0-9-]{1,64}|/p/(?:[a-z0-9-]*-)?[0-9]{1,12}|/s/[0-9]{1,12}|/rules/(?:shop-terms|shop-seller-offer|shop-ranking))?/?$~D",
+    "methods": [
+      "GET",
+      "HEAD"
+    ],
+    "no_slash": "301 to slash with query retained",
+    "template": "templates/market.php",
+    "api_base": "/api/v7/shop/",
+    "account_base": "/account/purchases/",
+    "native_account_page": "/account/purchases/ (trailing slash normalized in index)",
+    "seller_page": "/shop/<slug-or-slug-id>/ via templates/shop.php (P52); not /shop/ root",
+    "root_shop_page_in_native_browse": false,
+    "ui_deep_links_missing_from_finite_router": [
+      "/market/cart/",
+      "/market/done/<checkout_id>/"
+    ],
+    "actual_http_exercised_in_this_task": false
+  },
+  "p55_handler_only_actions": [
+    {
+      "action": "callback",
+      "handler": "vssA_callback",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "cart-check",
+      "handler": "vssA_cart_check",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "cart-guest",
+      "handler": "vssA_cart_guest",
+      "endpoint_method": "GET",
+      "native_index_route_present": false
+    },
+    {
+      "action": "cart-merge",
+      "handler": "vssA_cart_merge",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "cart-only",
+      "handler": "vssA_cart_only",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "cart-remove",
+      "handler": "vssA_cart_remove",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "checkout-info",
+      "handler": "vssA_checkout_info",
+      "endpoint_method": "GET",
+      "native_index_route_present": false
+    },
+    {
+      "action": "fav-toggle",
+      "handler": "vssA_fav_toggle",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "favorites",
+      "handler": "vssA_favorites",
+      "endpoint_method": "GET",
+      "native_index_route_present": false
+    },
+    {
+      "action": "feedback",
+      "handler": "vssA_feedback",
+      "endpoint_method": "GET",
+      "native_index_route_present": false
+    },
+    {
+      "action": "notify-stock",
+      "handler": "vssA_notify_stock",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "order",
+      "handler": "vssA_order",
+      "endpoint_method": "GET",
+      "native_index_route_present": false
+    },
+    {
+      "action": "order-cancel",
+      "handler": "vssA_order_cancel",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "order-pay",
+      "handler": "vssA_order_pay",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "order-received",
+      "handler": "vssA_order_received",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "order-repeat",
+      "handler": "vssA_order_repeat",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "phone",
+      "handler": "vssA_phone",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "purchases",
+      "handler": "vssA_purchases",
+      "endpoint_method": "GET",
+      "native_index_route_present": false
+    },
+    {
+      "action": "question-ask",
+      "handler": "vssA_question_ask",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "quote",
+      "handler": "vssA_quote",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "receipts",
+      "handler": "vssA_receipts",
+      "endpoint_method": "GET",
+      "native_index_route_present": false
+    },
+    {
+      "action": "return-cancel",
+      "handler": "vssA_return_cancel",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "return-create",
+      "handler": "vssA_return_create",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "return-dispute",
+      "handler": "vssA_return_dispute",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "return-photo",
+      "handler": "vssA_return_photo",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "return-sent",
+      "handler": "vssA_return_sent",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "returns",
+      "handler": "vssA_returns",
+      "endpoint_method": "GET",
+      "native_index_route_present": false
+    },
+    {
+      "action": "review-create",
+      "handler": "vssA_review_create",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "review-report",
+      "handler": "vssA_review_report",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "seller-brands",
+      "handler": "vssA_seller_brands",
+      "endpoint_method": "GET_OR_POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "seller-promocodes",
+      "handler": "vssA_seller_promocodes",
+      "endpoint_method": "GET_OR_POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "seller-return-answer",
+      "handler": "vssA_seller_return_answer",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "seller-returns",
+      "handler": "vssA_seller_returns",
+      "endpoint_method": "GET",
+      "native_index_route_present": false
+    },
+    {
+      "action": "seller-settings",
+      "handler": "vssA_seller_settings",
+      "endpoint_method": "GET_OR_POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "seller-shop-on",
+      "handler": "vssA_seller_shop_on",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "shop-follow",
+      "handler": "vssA_shop_follow",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "shops",
+      "handler": "vssA_shops",
+      "endpoint_method": "GET",
+      "native_index_route_present": false
+    },
+    {
+      "action": "summary",
+      "handler": "vssA_summary",
+      "endpoint_method": "GET",
+      "native_index_route_present": false
+    },
+    {
+      "action": "wallet-code",
+      "handler": "vssA_wallet_code",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    },
+    {
+      "action": "wallet-verify",
+      "handler": "vssA_wallet_verify",
+      "endpoint_method": "POST",
+      "native_index_route_present": false
+    }
+  ],
+  "route_gap_summary": {
+    "handler_count": 58,
+    "native_api_actions": 18,
+    "handler_only_count": 40,
+    "client_observed_calls_missing_native_route": [
+      "quote",
+      "checkout-info",
+      "cart-guest"
+    ],
+    "direct_shop_php_query_action_supported": false,
+    "direct_shop_php_reason": "vslAct() takes basename of REQUEST_URI path; query action does not select shop MAP action.",
+    "comment_correction": "shop_front.php says pinned QA65 index has no P55 dispatch rule; actual QA65/QA72/QA73 identical index delegates to VsPublicBrowse, which defines these routes. Comment is stale; concurrency evidence still only adapter path."
+  },
+  "p59_routes": [
+    {
+      "path": "/api/v7/admin/dash-shop",
+      "query_contract": "action=order&id=<order number VS-YYMMDD-NNNNN>",
+      "method": "GET",
+      "chain": [
+        "index.php admin wildcard",
+        "api/v7/admin-dash-shop.php",
+        "lib/dash/VsDashShop.php::vsdsOrder"
+      ],
+      "alias": "/admin2/api/dash-shop",
+      "alias_condition": "VSAG_CTX defined by isolated admin bootstrap/guard; QA73 used this alias",
+      "security": [
+        "authenticated admin",
+        "dash/module feature gates",
+        "role permissions",
+        "login/2FA gate"
+      ],
+      "get_has_audit_side_effect": "vsdsOrder calls vsdLog(shop_order_view); do not treat as strict read-only Timeweb probe",
+      "qa73_native_controller_exercised": true,
+      "external_timeweb_binding_proven": false
+    }
+  ],
+  "order_identity_relation": {
+    "shared_tables": [
+      "vs_biz_orders",
+      "vs_biz_order_items",
+      "vs_biz_stock"
+    ],
+    "p55": "numeric SQL id + number + status",
+    "p59": "id is vs_biz_orders.number; WHERE o.number = ?; same status field",
+    "consistent_join": "P55 number == P59 id; numeric P55 id is not P59 id",
+    "qa73_reused": "PASS one order / one item / one reserve with status new in same synthetic DB"
+  },
+  "qa73_dispatch": {
+    "front": "harness/shop_front.php copied as public_html/__viksale_dispatch.php",
+    "guard": "exact synthetic host + loopback remote + HTTPS + four path/method pairs; P59 action order only",
+    "p55": "direct require api/v7/shop.php with REQUEST_URI preserved",
+    "p59": "require native index.php",
+    "webserver": "lighttpd mod_rewrite/mod_cgi; all URIs rewritten to __viksale_dispatch.php",
+    "apache_or_target_route_acceptance": false
+  },
+  "board_static_reference": {
+    "qa74_reused_primary": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-timeweb-readiness-20261205/web-bindings/QA74-LIVE-TARGET-SHOP-ROUTE-V2.json",
+    "observed_utc": "2026-12-05T16:30:25.384927+00:00",
+    "native_source_pins_matched": "QA72 BEFORE .htaccess + reference entry + reader",
+    "chain": [
+      ".htaccess catchall",
+      "__viksale_reference.php",
+      "ExactReferenceReader",
+      "manifest.entrypoints.shop",
+      "static HTML redirect/read"
+    ],
+    "aliases": [
+      "/shop",
+      "/shop/",
+      "/market",
+      "/market/"
+    ],
+    "methods": [
+      "GET",
+      "HEAD"
+    ],
+    "manifest_shape_html_confirmed": true,
+    "html_bytes_not_read": true,
+    "configured_source_branch_not_observed_http_execution": true,
+    "native_p55_or_p59_db_factory_invoked_in_this_branch": false,
+    "candidate_after_htaccess_also_reference_catchall": true,
+    "separate_native_shop_root_must_not_be_conflated": true
+  },
+  "external_routing_input_missing": {
+    "webserver_rewrite_in_qa65_inner": false,
+    "webserver_rewrite_in_qa72_commerce_archive": false,
+    "test_only_lighttpd_rewrite_present": true,
+    "meaning": "Declared application URI route exists, but neither a production/native Apache attachment nor its live execution was accepted.",
+    "full_qa65_package_search": "QA742-COMMERCE-ROUTING-SEARCH-COVERAGE.json",
+    "qa65_assembler_active_webroot_overlay": false,
+    "qa65_source_component_placement": "components/p55-p59/source/"
+  }
+}

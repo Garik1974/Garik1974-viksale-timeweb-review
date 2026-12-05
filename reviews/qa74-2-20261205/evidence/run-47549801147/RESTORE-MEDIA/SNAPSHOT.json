@@ -1,0 +1,77 @@
+{
+  "schema": "viksale.qa742.synthetic-snapshot/v1",
+  "provenance": "PREPARED_LOCAL_SYNTHETIC_ONLY",
+  "production_data_read": false,
+  "historical_qa73_rows_reconstructed": false,
+  "native_creation_or_moderation_reexecuted": false,
+  "fixture_timestamp_utc": "2026-12-05 00:00:00",
+  "ids": {
+    "listing": 74201,
+    "draft": 74202,
+    "photo": 74203,
+    "moderation": 74204,
+    "owner": 74211,
+    "staff": 74212,
+    "category": 33002,
+    "settlement": 33001
+  },
+  "title": "QA742 prepared synthetic restore listing",
+  "sql": {
+    "path": "board-data.sql",
+    "bytes": 5272,
+    "sha256": "0f6a79024e70a50c15e16121c2e30315b8c343793bb3562fd89cb852f33c7a3b"
+  },
+  "media": [
+    {
+      "path": "media/original.png",
+      "bytes": 278,
+      "sha256": "76a3f0b38c3d540d1a46765fffadf62486016c7f223b3079ecaf95510d340026",
+      "role": "original_png",
+      "storage_name": null,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "path": "media/74200000000000000000000000000001.webp",
+      "bytes": 148,
+      "sha256": "cca67a55f9fd12b5b2f2f02967054d1fe21579319acd7b96808cc1f63d2c29e7",
+      "role": "source_webp",
+      "storage_name": "74200000000000000000000000000001.webp",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "path": "media/74200000000000000000000000000002.webp",
+      "bytes": 136,
+      "sha256": "d9313bbc034c921cac3fc25e09e6f4808a9249c1361be44fd4dab0d122e15ca8",
+      "role": "approved_webp",
+      "storage_name": "74200000000000000000000000000002.webp",
+      "width": 64,
+      "height": 64
+    }
+  ],
+  "generator": {
+    "png": "exact QA73 board_http.py::png_fixture algorithm",
+    "pillow": "13.0.0",
+    "webp": "1.6.0",
+    "source_quality": 90,
+    "approved_quality": 88,
+    "runtime_regeneration_required": false,
+    "native_image_encoder_claimed": false
+  },
+  "expected_counts": {
+    "ads": 1,
+    "vs_addad_drafts": 1,
+    "vs_addad_photos": 1,
+    "ad_moderation": 1,
+    "vs_ad_review_photos": 1,
+    "vs_listing_ext": 1,
+    "vs_placement_quota": 1,
+    "vs_addad_creation_receipts": 1
+  },
+  "limitations": [
+    "Minimal published-listing restore fixture; not a whole working site backup",
+    "Prepared image bytes are independent synthetic data, not historical QA73 media",
+    "No reusable login sessions, usable identity passwords, external delivery or payments"
+  ]
+}

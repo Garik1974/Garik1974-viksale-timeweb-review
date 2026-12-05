@@ -1,0 +1,201 @@
+{
+  "schema": "viksale.qa742.restore-audit/v1",
+  "status": "PASS_INPUT_PREPARATION_ONLY",
+  "runtime_status": "NOT_EXECUTED",
+  "new_attachment_visible": false,
+  "authoritative_existing_instruction": [
+    {
+      "role": "qa74_handoff",
+      "local_path": "output/VikSale-QA74-Timeweb-Readiness/HANDOFF.md",
+      "bytes": 6500,
+      "sha256": "4db8cd47cc0c58e6d52364a624914756af9293209e953c2fc9e4df9b8afb8310",
+      "commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+      "repository_path": "reviews/qa74-timeweb-readiness-20261205/HANDOFF.md"
+    },
+    {
+      "role": "qa74_restore_audit",
+      "local_path": "output/VikSale-QA74-Timeweb-Readiness/restore/RESTORE-READINESS.md",
+      "bytes": 14356,
+      "sha256": "3bb6a8eac1fdbf726b7c2b83ddd598b58fcd93b7208ac811c069dd40676725c3",
+      "commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+      "repository_path": "reviews/qa74-timeweb-readiness-20261205/restore/RESTORE-READINESS.md"
+    }
+  ],
+  "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+  "archive_materialization": [
+    {
+      "role": "native",
+      "package_path": "archives/native.zip",
+      "original_name": "qa73-native-account-input.zip",
+      "bytes": 1384375,
+      "sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+      "materialized_files": 405,
+      "separate_root": true,
+      "archive_verified": true
+    },
+    {
+      "role": "board",
+      "package_path": "archives/board.zip",
+      "original_name": "qa73-board-input-003.zip",
+      "bytes": 1325553,
+      "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "materialized_files": 407,
+      "separate_root": true,
+      "archive_verified": true
+    },
+    {
+      "role": "shop",
+      "package_path": "archives/shop.zip",
+      "original_name": "qa73-commerce-concurrency-input-002.zip",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "materialized_files": 83,
+      "separate_root": true,
+      "archive_verified": true
+    },
+    {
+      "role": "mail",
+      "package_path": "archives/mail.zip",
+      "original_name": "qa741-mail-input.zip",
+      "bytes": 21355,
+      "sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81",
+      "materialized_files": 11,
+      "separate_root": true,
+      "archive_verified": true
+    }
+  ],
+  "internal_manifests": {
+    "native": {
+      "file_pins": 404,
+      "app_file_pins": 383,
+      "runtime_executed": false
+    },
+    "board": {
+      "app_file_pins": 382,
+      "ddl_file_pins": 15,
+      "config_file_pins": 2
+    },
+    "shop": {
+      "app_file_pins": 47,
+      "ddl_file_pins": 27,
+      "checkout_executed": false
+    },
+    "mail": {
+      "file_pins": 10,
+      "archive_members": 11,
+      "callback_activated": false,
+      "mail_executed": false
+    }
+  },
+  "prepared_snapshot": {
+    "schema": "viksale.qa742.synthetic-snapshot/v1",
+    "provenance": "PREPARED_LOCAL_SYNTHETIC_ONLY",
+    "production_data_read": false,
+    "historical_qa73_rows_reconstructed": false,
+    "native_creation_or_moderation_reexecuted": false,
+    "fixture_timestamp_utc": "2026-12-05 00:00:00",
+    "ids": {
+      "listing": 74201,
+      "draft": 74202,
+      "photo": 74203,
+      "moderation": 74204,
+      "owner": 74211,
+      "staff": 74212,
+      "category": 33002,
+      "settlement": 33001
+    },
+    "title": "QA742 prepared synthetic restore listing",
+    "sql": {
+      "path": "board-data.sql",
+      "bytes": 5272,
+      "sha256": "0f6a79024e70a50c15e16121c2e30315b8c343793bb3562fd89cb852f33c7a3b"
+    },
+    "media": [
+      {
+        "path": "media/original.png",
+        "bytes": 278,
+        "sha256": "76a3f0b38c3d540d1a46765fffadf62486016c7f223b3079ecaf95510d340026",
+        "role": "original_png",
+        "storage_name": null,
+        "width": 64,
+        "height": 64
+      },
+      {
+        "path": "media/74200000000000000000000000000001.webp",
+        "bytes": 148,
+        "sha256": "cca67a55f9fd12b5b2f2f02967054d1fe21579319acd7b96808cc1f63d2c29e7",
+        "role": "source_webp",
+        "storage_name": "74200000000000000000000000000001.webp",
+        "width": 64,
+        "height": 64
+      },
+      {
+        "path": "media/74200000000000000000000000000002.webp",
+        "bytes": 136,
+        "sha256": "d9313bbc034c921cac3fc25e09e6f4808a9249c1361be44fd4dab0d122e15ca8",
+        "role": "approved_webp",
+        "storage_name": "74200000000000000000000000000002.webp",
+        "width": 64,
+        "height": 64
+      }
+    ],
+    "generator": {
+      "png": "exact QA73 board_http.py::png_fixture algorithm",
+      "pillow": "13.0.0",
+      "webp": "1.6.0",
+      "source_quality": 90,
+      "approved_quality": 88,
+      "runtime_regeneration_required": false,
+      "native_image_encoder_claimed": false
+    },
+    "expected_counts": {
+      "ads": 1,
+      "vs_addad_drafts": 1,
+      "vs_addad_photos": 1,
+      "ad_moderation": 1,
+      "vs_ad_review_photos": 1,
+      "vs_listing_ext": 1,
+      "vs_placement_quota": 1,
+      "vs_addad_creation_receipts": 1
+    },
+    "limitations": [
+      "Minimal published-listing restore fixture; not a whole working site backup",
+      "Prepared image bytes are independent synthetic data, not historical QA73 media",
+      "No reusable login sessions, usable identity passwords, external delivery or payments"
+    ]
+  },
+  "package": {
+    "schema": "viksale.qa742.restore-harness-package/v1",
+    "status": "PREPARED_NOT_EXECUTED",
+    "archive": "qa742-restore-harness-input.zip",
+    "bytes": 22896,
+    "sha256": "b7d4062bbd5ad215e46a92f6dc4df099efe0bcdebb1d74606a1eeab08cff61f4",
+    "git_blob_sha1": "95ada15dc862e80f8144f4df819ed43ecc2d80c5",
+    "files": 9,
+    "expanded_bytes": 60773,
+    "manifest_sha256": "2be2c8811683d3f4dcbb9b89a4ab17cd116d5994c070b81675aae42ab7b07c59",
+    "harness_sha256": "607bad5bfc47f629c58f81dc73429c48e568f70a4247c7aa655b6bce49a2a474",
+    "entry": "harness/restore.py",
+    "result_schema": "viksale.qa742.clean-restore/v1",
+    "result": "QA742-RESTORE-RESULT.json",
+    "execution_authority": "root coordinator only; current Sandbox v1 protocol required",
+    "timeweb_actions": 0
+  },
+  "independent_review_paths": [
+    "QA742-SNAPSHOT-INDEPENDENT-REVIEW.json",
+    "QA742-RESTORE-INDEPENDENT-REVIEW.json"
+  ],
+  "previous_acceptance_reused": true,
+  "php_mysql_http_started_in_preparation": false,
+  "production_data_read": false,
+  "timeweb_actions": 0,
+  "full_working_site_backup_claimed": false,
+  "offline_os_replay_claimed": false,
+  "nearest_step": "Coordinator executes one new pinned disposable task; retain SQL/media/versions and inner+outer cleanup receipts.",
+  "missing_for_other_scopes": [
+    "New attachment text/version not visible",
+    "No historical or working database/media backup supplied or requested",
+    "No offline rootfs/package cache",
+    "Timeweb deployment bindings and approval remain a separate task"
+  ]
+}

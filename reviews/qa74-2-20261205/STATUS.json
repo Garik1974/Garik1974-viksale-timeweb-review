@@ -1,0 +1,63 @@
+{
+  "schema": "viksale.qa742.final-status/v1",
+  "status": "PASS_WITH_LIMITS",
+  "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+  "accepted_qa73_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+  "candidate_freeze": "PASS",
+  "clean_synthetic_restore": "PASS",
+  "restore_steps": 6,
+  "mail_qa741_credit": "PASS_9_OF_9_ORIGINAL_PROFILE_ONLY",
+  "qa73_matrix_repeated": false,
+  "target_installation_admission": "BLOCKED",
+  "timeweb_actions": 0,
+  "production_database_read": false,
+  "production_database_dumped": false,
+  "external_mail_sent": 0,
+  "real_payments": false,
+  "input_commit": "701ddf5fbc4bb546f9a33c113e84cf684f0ad64b",
+  "submission_commit": "f36f6cc775fd81342512c457d256add69b34136d",
+  "results_commit": "ce9afd602bf4fb8cada3342ada16e49a184715b7",
+  "run_id": 47549801147,
+  "run_attempt": 1,
+  "max_retries": 0,
+  "runtime_started_at_utc": "2026-12-05T17:49:26.438636Z",
+  "runtime_finished_at_utc": "2026-12-05T17:50:11.331553Z",
+  "executor_finished_at_utc": "2026-12-05T17:50:22.346402+00:00",
+  "php_cli": "8.3.6",
+  "php_cgi": "8.3.6",
+  "mysql": "8.0.46-0ubuntu0.24.04.5",
+  "native_files_only": true,
+  "mail_files_only": true,
+  "board_prepared_snapshot_restore": true,
+  "shop_schema_and_seed_only": true,
+  "same_id": {
+    "listing": 74201,
+    "photo": 74203,
+    "get_statuses": [
+      200,
+      200
+    ],
+    "photo_sha256": "d9313bbc034c921cac3fc25e09e6f4808a9249c1361be44fd4dab0d122e15ca8"
+  },
+  "cleanup_inner": true,
+  "cleanup_wsl": true,
+  "artifacts": {
+    "total": 116,
+    "exact_git_blob_checks": 116,
+    "exact_pre_git_persistence_matches": 99,
+    "newline_only_reconciled": 17
+  },
+  "full_working_site_backup_claimed": false,
+  "offline_os_replay_claimed": false,
+  "new_instruction_attachment_visible": false,
+  "instruction_source_commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+  "publication_destination": {
+    "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+    "private_verified": true,
+    "branch": "main",
+    "stage_path": "reviews/qa74-2-20261205",
+    "receipt": "runtime/PRIVATE-DESTINATION.json",
+    "copy_viksale_writes": 0,
+    "sandbox_rerun_after_interruption": false
+  }
+}

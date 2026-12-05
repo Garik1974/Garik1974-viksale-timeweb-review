@@ -1,0 +1,45 @@
+{
+  "schema": "viksale.qa742.restore-independent-source-review/v1",
+  "reviewer": "native_account",
+  "status": "PASS_WITH_LIMITS",
+  "reviewed_file": "input/harness/restore.py",
+  "bytes": 41565,
+  "sha256": "607bad5bfc47f629c58f81dc73429c48e568f70a4247c7aa655b6bce49a2a474",
+  "must_fix": [],
+  "observations": [
+    "Four exact pinned archives are read into separate fresh roots. Native/member/application, Board DDL/config, commerce file/DDL and mail input manifests are verified.",
+    "No prior run.py, board_http.py, concurrency, login, upload, publish or moderation scenario is imported or invoked. Only the exact pinned runtime utility module is imported.",
+    "Prepared local synthetic snapshot and three media inputs are pinned before use. They are explicitly not a historical QA73 row/media reconstruction or a working database dump.",
+    "MySQL is initialized into a new owned private directory, has a private socket and loopback bind, disables local infile/event scheduler/binary logging, and verifies its actual datadir and port.",
+    "Board15 and Shop27 exact source DDL are imported into distinct generated schemas. Board replaces only fixed source binding identifiers; script/file/schema escape guards are applied to all submitted source SQL.",
+    "The SQL guard includes the reviewed exception for a source ENUM column; it is not advertised as a general SQL parser. Source/archive pins and the reviewed input manifest are the trust boundary.",
+    "Authentication literals are removed from retained SQL; generated schema/principal identities use stable labels. Raw SQL errors, child stdout and private config values are not exported. The ledger labels normalized/aliased copies rather than asserting exact executed bytes.",
+    "The generated public_html/config/database.php path is absent from the pinned Board app manifest; its exclusive create does not overwrite a source file.",
+    "Board readback starts only the owned loopback TLS/CGI server and issues two fixed anonymous GET requests for the restored card/photo. No login sessions are seeded; mail is disabled; SMTP listener remains unset.",
+    "PHP source capability gate and separate php-cgi -n -v observation are bounded and export only version/SAPI projections. Timeweb historical version is removed from the reused safe_versions object.",
+    "Readback checks exact snapshot image bytes, one listing linkage and counts before/after. This is snapshot restore verification, not new creation/moderation acceptance.",
+    "Cleanup closes owned server/database processes, clears the unused inbox and removes only new private/input trees. Full WSL removal remains a required independent executor receipt."
+  ],
+  "inspected_dependency": {
+    "archive": "qa73-board-input-003.zip",
+    "archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+    "member": "runtime/native_runtime.py",
+    "methods": ["__init__", "_env", "_run", "admin", "safe_versions", "start_site", "exchange", "close", "__exit__"],
+    "scope": "read source only; no import/evaluation"
+  },
+  "snapshot_sql": {
+    "path": "input/snapshot/board-data.sql",
+    "bytes": 5272,
+    "sha256": "0f6a79024e70a50c15e16121c2e30315b8c343793bb3562fd89cb852f33c7a3b"
+  },
+  "limits": [
+    "Review is source-only; PHP/MySQL/HTTP were not executed by the reviewer.",
+    "Fresh disposable WSL ownership, secret stripping in the outer wrapper and runtime cleanup are independent preconditions/results.",
+    "Network function disabling and fixed local connections do not constitute a kernel egress firewall claim.",
+    "The four scenario packages and minimal synthetic snapshot are not a complete working-site backup.",
+    "Native/mail file materialization is not acceptance of new HTTP callback wiring; Shop schema/seed restore is not a new P55/P59 checkout acceptance."
+  ],
+  "source_modified_by_reviewer": false,
+  "php_mysql_http_or_jobs_executed_by_reviewer": false,
+  "target_accessed_by_reviewer": false
+}

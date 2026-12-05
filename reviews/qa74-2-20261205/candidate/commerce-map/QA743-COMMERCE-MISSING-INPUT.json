@@ -1,0 +1,33 @@
+{
+  "schema": "viksale.qa74-3.commerce-required-input/v1",
+  "status": "BLOCKED_EXTERNAL_NATIVE_ATTACHMENT_UNFROZEN",
+  "retain_qa73_concurrency_pass": true,
+  "no_new_jobs_requested": true,
+  "required_inputs": [
+    {
+      "id": "EXTERNAL_ROUTING",
+      "exact_fact": "Frozen external webserver route attachment for the intended P55 origin/document root, preserving URI/method/query/HTTPS/session context into the pinned native index.php. QA72 Board reference .htaccess and QA73 test adapter are different chains.",
+      "minimum_artifact": "Reviewed routing file/source pin + exact allowed route list + source-to-webroot package manifest."
+    },
+    {
+      "id": "UI_ROUTE_SCOPE",
+      "exact_fact": "Candidate scope for native UI deep links and JS-requested actions: 18 native actions versus 58 endpoint actions; quote/checkout-info/cart-guest and cart/done pages need an explicit source decision before claiming full storefront checkout.",
+      "minimum_artifact": "Frozen scope matrix stating which paths are included and which remain unsupported; any routing change as separately reviewed candidate bytes, not blanket exposure."
+    },
+    {
+      "id": "FRONTEND_BUNDLE",
+      "exact_fact": "P55 template references JS/CSS absent from 47-file API harness but available in the separately pinned QA65 component; UI candidate needs their full verified placement.",
+      "minimum_artifact": "Source-only assembled asset pins from existing 136-file archive; no regeneration/minification needed."
+    },
+    {
+      "id": "NATIVE_SESSION_AND_ENVIRONMENT",
+      "exact_fact": "P55 uid/CSRF/verified-contact context and P59 admin context must bind to the same admitted isolated schema through the actual native controller; neither Board /shop static HTML nor separate native Shop factory is this P55 factory.",
+      "minimum_artifact": "Exact selected app/session/environment source map plus isolated runtime profile and closed sinks; no live values or PII."
+    },
+    {
+      "id": "NATIVE_HTTP_ACCEPTANCE_GAP",
+      "exact_fact": "QA73 P55 acceptance entered shop.php directly through test shim; native index->VsPublicBrowse->lk-pro-sitelink->shop path and external rewrite were not accepted by it.",
+      "minimum_artifact": "A later admitted isolated native-route observation over the selected frozen routing bytes; keep old concurrency result and avoid repeating it."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "viksale.qa742.p55-source-privacy-review/v1",
+  "status": "FULL_SOURCE_DIRECT_REPUBLICATION_BLOCKED",
+  "review_kind": "LOCAL_SOURCE_ONLY_NO_EXECUTION",
+  "source": {
+    "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+    "commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+    "path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+    "outer_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+    "outer_git_blob_sha1": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+    "inner_member": "extras/p55-source-136.zip",
+    "inner_bytes": 1294689,
+    "inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7"
+  },
+  "config59": {
+    "classification": "LITERAL_STATIC_TABLE_UI_PERMISSION_POLICY_NOT_OPERATIONAL_DB_OR_MAIL_CREDENTIALS",
+    "literal_const_count": 16,
+    "credential_named_constants_or_mapkeys": 0,
+    "calls_includes_interpolation": 0,
+    "same_exact_bytes_in_accepted_qa73_47_file_component": true,
+    "receipt": "commerce-map/QA742-P55-CONFIG59-PRIVACY-SHAPE.json"
+  },
+  "extra_members_vs_qa73_app": {
+    "count": 90,
+    "types": {
+      "css": 32,
+      "js": 40,
+      "webp": 7,
+      "svg": 8,
+      "html": 3
+    },
+    "new_php_config_or_database_carriers": 0
+  },
+  "findings": [
+    {
+      "path": "admin2/assets/vs-dash-docs.min.js",
+      "bytes": 111300,
+      "sha256": "6e86438b79e478f52ac596b895a3bfefb7e54e5bd62f5ccdf76fb5d1b045be96",
+      "original_member": "admin2/assets/vs-dash-docs.min.js",
+      "target_relative_path": "public_html/admin2/assets/vs-dash-docs.min.js",
+      "reason": "HARDCODED_OPERATOR_REQUISITES_AND_CONTACT",
+      "scope": "FULL_SOURCE_ARCHIVE_REPUBLICATION",
+      "values_in_receipt": false,
+      "values_authenticity_not_verified": true,
+      "action": "ORIGIN_POINTER_ONLY_NO_NEW_DIRECT_COPY_NO_MASKED_SOURCE"
+    },
+    {
+      "path": "js/vs-suggest.min.js",
+      "bytes": 63798,
+      "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+      "original_member": "js/vs-suggest.min.js",
+      "target_relative_path": "public_html/js/vs-suggest.min.js",
+      "reason": "HARDCODED_TEL_CONTACT_LITERAL",
+      "scope": "REQUIRED_FRONTEND_ASSET_REPUBLICATION",
+      "values_in_receipt": false,
+      "values_authenticity_not_verified": true,
+      "action": "ORIGIN_POINTER_ONLY_NO_NEW_DIRECT_COPY_NO_MASKED_SOURCE"
+    }
+  ],
+  "selected_frontend": {
+    "required": 12,
+    "included_exact": 11,
+    "withheld_pointer_only": 1,
+    "value_based_edit_or_masking_performed": false,
+    "included_asset_indicator_checks": [
+      "no email-shape matches",
+      "no IPv4-shape matches",
+      "no private-key headers",
+      "no known credential token prefixes",
+      "no literal secret/password/API-key assignment candidates",
+      "no tax/registration identifier contexts"
+    ],
+    "long_numeric_matches_in_included_assets": "six CSS z-index declarations only; not contact or tax identifiers"
+  },
+  "original_source_archives_modified": false,
+  "operational_configuration_or_database_rows_read": false,
+  "full_archive_file_is_excluded_from_candidate_delivery": true,
+  "values_in_this_receipt": false,
+  "limits": [
+    "Source-literal classification does not establish whether an embedded operator/contact value is currently active or authentic.",
+    "This is a bounded source privacy review, not a universal proof that every possible personal name or secret pattern is absent.",
+    "The exact authorized parent archive/member remains the source reference; no original source bytes are changed."
+  ]
+}

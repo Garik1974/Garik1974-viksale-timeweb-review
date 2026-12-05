@@ -1,0 +1,40 @@
+{
+  "schema": "viksale.qa73.native-artifact-verification/v1",
+  "status": "PASS_WITH_DOCUMENTED_EOL_NORMALIZATION",
+  "run_id": 47532889516,
+  "attempt": 1,
+  "source_commit": "8fdfdae7a395a3ce2434dbebb403476e75ed9911",
+  "verified_files": [
+    {
+      "path": "tasks/qa73-native-account-20261205-001/artifacts/QA73-NATIVE-CONTINUATION.json",
+      "git_blob_sha1": "930e7e04cebe76a39b7a9bd6608da17e9f166088",
+      "repository_lf_bytes": 9289,
+      "repository_lf_sha256": "4e7024b4243dc903d73eab16e3a764d550c0052bbb141ca7946899154aff9d93",
+      "manifest_windows_crlf_bytes": 9559,
+      "manifest_windows_crlf_sha256": "3b574dbccefeb9fbc5b66d5f5c4b6f967bd0c862cc1fef085ff6340f39fc3c9d",
+      "verification": "PASS_EXACT_GIT_BLOB_AND_REVERSIBLE_EOL_NORMALIZATION_TO_MANIFEST"
+    },
+    {
+      "path": "tasks/qa73-native-account-20261205-001/artifacts/QA73-NATIVE-INPUT-RECEIPT.json",
+      "git_blob_sha1": "a2b65070e9bd68e525e383c905c41820091d2627",
+      "repository_lf_bytes": 607,
+      "repository_lf_sha256": "98f80737a996b21d310f59da380d86760f37554b790f9a3d84b9fa5e0e19d094",
+      "manifest_windows_crlf_bytes": 619,
+      "manifest_windows_crlf_sha256": "78a4c1773be540be358a732cc893c65f56ce7777182a5d9d9fa8100042f460fb",
+      "verification": "PASS_EXACT_GIT_BLOB_AND_REVERSIBLE_EOL_NORMALIZATION_TO_MANIFEST"
+    },
+    {
+      "path": "tasks/qa73-native-account-20261205-001/result.json",
+      "git_blob_sha1": "e431b90715878ea0b891ec6d79376dca31d57000",
+      "repository_lf_bytes": 1063,
+      "repository_lf_sha256": "a5cfd52b75b5bf03aadc4853c5b59a2a0902284ede5f1c81b37fe1949993e8f4",
+      "manifest_windows_crlf_bytes": 1087,
+      "manifest_windows_crlf_sha256": "e8817c7915e8d754877731a77c99db657020d56b8a8a4a96d46c71a3b38cd296",
+      "verification": "PASS_EXACT_GIT_BLOB_AND_REVERSIBLE_EOL_NORMALIZATION_TO_MANIFEST"
+    }
+  ],
+  "receipt_and_result_archive_pin_match": true,
+  "application_files_changed": 0,
+  "scope": "Native branch 3 artifact files; not whole run 18 files",
+  "limitation": "Git durable publication normalizes Windows CRLF to LF. Raw repository SHA differs from prepublication manifest; reversible conversion matches every byte count and SHA of 3 relevant files. Actions ZIP not independently downloaded."
+}

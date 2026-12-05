@@ -1,0 +1,436 @@
+{
+  "schema": "viksale.qa74-1.closed-test-mail-acceptance/v1",
+  "status": "PASS",
+  "baseline_commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+  "target_origin_metadata_only": "https://viksale-review-cc131013.tw1.ru/",
+  "observed_at_utc": "2026-12-05T17:01:55.120122+00:00",
+  "environment": {
+    "mode": "DISPOSABLE_VM_LOOPBACK",
+    "disposable_vm_attested_by_coordinator": true,
+    "sink_bind": "127.0.0.1",
+    "random_port": true,
+    "ephemeral_authentication": true,
+    "kernel_egress_denial_claimed": false,
+    "timeweb_runtime_claimed": false,
+    "python_version": "3.12.3",
+    "kernel": "4.4.0-26100-Microsoft"
+  },
+  "steps": [
+    {
+      "case": "CUSTOMER_DELIVERY",
+      "purpose": "customer_login",
+      "status": "PASS",
+      "php": {
+        "accepted": true,
+        "transport_connect_invocations": 1,
+        "all_transport_targets_literal_loopback": true,
+        "php_version": "8.3.6",
+        "php_sapi": "cli",
+        "mbstring_loaded": true,
+        "php_mail_disabled": true,
+        "allow_url_fopen_disabled": true
+      },
+      "receiver_counter_delta": {
+        "tcp_connections": 1,
+        "auth_attempts": 1,
+        "mail_from_commands": 1,
+        "rcpt_commands": 1,
+        "data_commands": 1,
+        "accepted_messages": 1,
+        "denied_recipients": 0,
+        "protocol_errors": 0
+      },
+      "checks": {
+        "expected_callback_result": true,
+        "exact_transport_invocation_count": true,
+        "literal_loopback_only": true,
+        "exact_tcp_connection_count": true,
+        "exact_rcpt_count": true,
+        "exact_data_count": true,
+        "exact_receiver_acceptance_count": true,
+        "no_protocol_error": true,
+        "no_spool_created": true,
+        "no_delivery_queue": true
+      }
+    },
+    {
+      "case": "STAFF_DELIVERY",
+      "purpose": "staff_login",
+      "status": "PASS",
+      "php": {
+        "accepted": true,
+        "transport_connect_invocations": 1,
+        "all_transport_targets_literal_loopback": true,
+        "php_version": "8.3.6",
+        "php_sapi": "cli",
+        "mbstring_loaded": true,
+        "php_mail_disabled": true,
+        "allow_url_fopen_disabled": true
+      },
+      "receiver_counter_delta": {
+        "tcp_connections": 1,
+        "auth_attempts": 1,
+        "mail_from_commands": 1,
+        "rcpt_commands": 1,
+        "data_commands": 1,
+        "accepted_messages": 1,
+        "denied_recipients": 0,
+        "protocol_errors": 0
+      },
+      "checks": {
+        "expected_callback_result": true,
+        "exact_transport_invocation_count": true,
+        "literal_loopback_only": true,
+        "exact_tcp_connection_count": true,
+        "exact_rcpt_count": true,
+        "exact_data_count": true,
+        "exact_receiver_acceptance_count": true,
+        "no_protocol_error": true,
+        "no_spool_created": true,
+        "no_delivery_queue": true
+      }
+    },
+    {
+      "case": "OUTSIDE_ALLOWLIST_CUSTOMER",
+      "purpose": "customer_login",
+      "status": "PASS",
+      "php": {
+        "accepted": false,
+        "transport_connect_invocations": 0,
+        "all_transport_targets_literal_loopback": true,
+        "php_version": "8.3.6",
+        "php_sapi": "cli",
+        "mbstring_loaded": true,
+        "php_mail_disabled": true,
+        "allow_url_fopen_disabled": true
+      },
+      "receiver_counter_delta": {
+        "tcp_connections": 0,
+        "auth_attempts": 0,
+        "mail_from_commands": 0,
+        "rcpt_commands": 0,
+        "data_commands": 0,
+        "accepted_messages": 0,
+        "denied_recipients": 0,
+        "protocol_errors": 0
+      },
+      "checks": {
+        "expected_callback_result": true,
+        "exact_transport_invocation_count": true,
+        "literal_loopback_only": true,
+        "exact_tcp_connection_count": true,
+        "exact_rcpt_count": true,
+        "exact_data_count": true,
+        "exact_receiver_acceptance_count": true,
+        "no_protocol_error": true,
+        "no_spool_created": true,
+        "no_delivery_queue": true,
+        "all_receiver_counters_unchanged": true,
+        "no_new_receipt": true
+      }
+    },
+    {
+      "case": "OUTSIDE_ALLOWLIST_STAFF",
+      "purpose": "staff_login",
+      "status": "PASS",
+      "php": {
+        "accepted": false,
+        "transport_connect_invocations": 0,
+        "all_transport_targets_literal_loopback": true,
+        "php_version": "8.3.6",
+        "php_sapi": "cli",
+        "mbstring_loaded": true,
+        "php_mail_disabled": true,
+        "allow_url_fopen_disabled": true
+      },
+      "receiver_counter_delta": {
+        "tcp_connections": 0,
+        "auth_attempts": 0,
+        "mail_from_commands": 0,
+        "rcpt_commands": 0,
+        "data_commands": 0,
+        "accepted_messages": 0,
+        "denied_recipients": 0,
+        "protocol_errors": 0
+      },
+      "checks": {
+        "expected_callback_result": true,
+        "exact_transport_invocation_count": true,
+        "literal_loopback_only": true,
+        "exact_tcp_connection_count": true,
+        "exact_rcpt_count": true,
+        "exact_data_count": true,
+        "exact_receiver_acceptance_count": true,
+        "no_protocol_error": true,
+        "no_spool_created": true,
+        "no_delivery_queue": true,
+        "all_receiver_counters_unchanged": true,
+        "no_new_receipt": true
+      }
+    },
+    {
+      "case": "CROSS_PURPOSE_RECIPIENT",
+      "purpose": "customer_login",
+      "status": "PASS",
+      "php": {
+        "accepted": false,
+        "transport_connect_invocations": 0,
+        "all_transport_targets_literal_loopback": true,
+        "php_version": "8.3.6",
+        "php_sapi": "cli",
+        "mbstring_loaded": true,
+        "php_mail_disabled": true,
+        "allow_url_fopen_disabled": true
+      },
+      "receiver_counter_delta": {
+        "tcp_connections": 0,
+        "auth_attempts": 0,
+        "mail_from_commands": 0,
+        "rcpt_commands": 0,
+        "data_commands": 0,
+        "accepted_messages": 0,
+        "denied_recipients": 0,
+        "protocol_errors": 0
+      },
+      "checks": {
+        "expected_callback_result": true,
+        "exact_transport_invocation_count": true,
+        "literal_loopback_only": true,
+        "exact_tcp_connection_count": true,
+        "exact_rcpt_count": true,
+        "exact_data_count": true,
+        "exact_receiver_acceptance_count": true,
+        "no_protocol_error": true,
+        "no_spool_created": true,
+        "no_delivery_queue": true,
+        "all_receiver_counters_unchanged": true,
+        "no_new_receipt": true
+      }
+    },
+    {
+      "case": "CRLF_RECIPIENT",
+      "purpose": "customer_login",
+      "status": "PASS",
+      "php": {
+        "accepted": false,
+        "transport_connect_invocations": 0,
+        "all_transport_targets_literal_loopback": true,
+        "php_version": "8.3.6",
+        "php_sapi": "cli",
+        "mbstring_loaded": true,
+        "php_mail_disabled": true,
+        "allow_url_fopen_disabled": true
+      },
+      "receiver_counter_delta": {
+        "tcp_connections": 0,
+        "auth_attempts": 0,
+        "mail_from_commands": 0,
+        "rcpt_commands": 0,
+        "data_commands": 0,
+        "accepted_messages": 0,
+        "denied_recipients": 0,
+        "protocol_errors": 0
+      },
+      "checks": {
+        "expected_callback_result": true,
+        "exact_transport_invocation_count": true,
+        "literal_loopback_only": true,
+        "exact_tcp_connection_count": true,
+        "exact_rcpt_count": true,
+        "exact_data_count": true,
+        "exact_receiver_acceptance_count": true,
+        "no_protocol_error": true,
+        "no_spool_created": true,
+        "no_delivery_queue": true,
+        "all_receiver_counters_unchanged": true,
+        "no_new_receipt": true
+      }
+    },
+    {
+      "case": "UNKNOWN_PURPOSE",
+      "purpose": "UNKNOWN_PURPOSE",
+      "status": "PASS",
+      "php": {
+        "accepted": false,
+        "transport_connect_invocations": 0,
+        "all_transport_targets_literal_loopback": true,
+        "php_version": "8.3.6",
+        "php_sapi": "cli",
+        "mbstring_loaded": true,
+        "php_mail_disabled": true,
+        "allow_url_fopen_disabled": true
+      },
+      "receiver_counter_delta": {
+        "tcp_connections": 0,
+        "auth_attempts": 0,
+        "mail_from_commands": 0,
+        "rcpt_commands": 0,
+        "data_commands": 0,
+        "accepted_messages": 0,
+        "denied_recipients": 0,
+        "protocol_errors": 0
+      },
+      "checks": {
+        "expected_callback_result": true,
+        "exact_transport_invocation_count": true,
+        "literal_loopback_only": true,
+        "exact_tcp_connection_count": true,
+        "exact_rcpt_count": true,
+        "exact_data_count": true,
+        "exact_receiver_acceptance_count": true,
+        "no_protocol_error": true,
+        "no_spool_created": true,
+        "no_delivery_queue": true,
+        "all_receiver_counters_unchanged": true,
+        "no_new_receipt": true
+      }
+    },
+    {
+      "case": "TEST_MODE_DISABLED",
+      "purpose": "customer_login",
+      "status": "PASS",
+      "php": {
+        "accepted": false,
+        "transport_connect_invocations": 0,
+        "all_transport_targets_literal_loopback": true,
+        "php_version": "8.3.6",
+        "php_sapi": "cli",
+        "mbstring_loaded": true,
+        "php_mail_disabled": true,
+        "allow_url_fopen_disabled": true
+      },
+      "receiver_counter_delta": {
+        "tcp_connections": 0,
+        "auth_attempts": 0,
+        "mail_from_commands": 0,
+        "rcpt_commands": 0,
+        "data_commands": 0,
+        "accepted_messages": 0,
+        "denied_recipients": 0,
+        "protocol_errors": 0
+      },
+      "checks": {
+        "expected_callback_result": true,
+        "exact_transport_invocation_count": true,
+        "literal_loopback_only": true,
+        "exact_tcp_connection_count": true,
+        "exact_rcpt_count": true,
+        "exact_data_count": true,
+        "exact_receiver_acceptance_count": true,
+        "no_protocol_error": true,
+        "no_spool_created": true,
+        "no_delivery_queue": true,
+        "all_receiver_counters_unchanged": true,
+        "no_new_receipt": true
+      }
+    },
+    {
+      "case": "POLICY_MISSING",
+      "purpose": "customer_login",
+      "status": "PASS",
+      "php": {
+        "accepted": false,
+        "transport_connect_invocations": 0,
+        "all_transport_targets_literal_loopback": true,
+        "php_version": "8.3.6",
+        "php_sapi": "cli",
+        "mbstring_loaded": true,
+        "php_mail_disabled": true,
+        "allow_url_fopen_disabled": true
+      },
+      "receiver_counter_delta": {
+        "tcp_connections": 0,
+        "auth_attempts": 0,
+        "mail_from_commands": 0,
+        "rcpt_commands": 0,
+        "data_commands": 0,
+        "accepted_messages": 0,
+        "denied_recipients": 0,
+        "protocol_errors": 0
+      },
+      "checks": {
+        "expected_callback_result": true,
+        "exact_transport_invocation_count": true,
+        "literal_loopback_only": true,
+        "exact_tcp_connection_count": true,
+        "exact_rcpt_count": true,
+        "exact_data_count": true,
+        "exact_receiver_acceptance_count": true,
+        "no_protocol_error": true,
+        "no_spool_created": true,
+        "no_delivery_queue": true,
+        "all_receiver_counters_unchanged": true,
+        "no_new_receipt": true
+      }
+    }
+  ],
+  "cleanup": {
+    "completed": true,
+    "ephemeral_policy_and_raw_test_inputs_removed": true,
+    "sink_listener_closed": true
+  },
+  "safety": {
+    "timeweb_requests": 0,
+    "timeweb_file_or_database_writes": 0,
+    "external_mail_recipients_used": false,
+    "raw_otp_or_messages_exported": false,
+    "real_payments": false,
+    "native_login_acceptance_repeated": false
+  },
+  "input_files_verified": 10,
+  "input_manifest_sha256": "97ef336f95b16c9dd9223bc008c9ec42ef0abb6d225b696a36a2d5c3787c9be2",
+  "candidate_sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4",
+  "native_gateway_sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+  "native_gateway_exact_unmodified": true,
+  "receiver": {
+    "counts": {
+      "tcp_connections": 2,
+      "auth_attempts": 2,
+      "mail_from_commands": 2,
+      "rcpt_commands": 2,
+      "data_commands": 2,
+      "accepted_messages": 2,
+      "denied_recipients": 0,
+      "protocol_errors": 0
+    },
+    "receipts": [
+      {
+        "purpose": "customer_login",
+        "received_complete_smtp_data": true,
+        "private_message_checks": {
+          "envelope_recipient_matches": true,
+          "header_recipient_matches": true,
+          "synthetic_sender_matches": true,
+          "subject_utf8_matches": true,
+          "body_utf8_matches_private_expectation": true,
+          "mime_plain_utf8_base64": true,
+          "no_mime_parser_defects": true
+        }
+      },
+      {
+        "purpose": "staff_login",
+        "received_complete_smtp_data": true,
+        "private_message_checks": {
+          "envelope_recipient_matches": true,
+          "header_recipient_matches": true,
+          "synthetic_sender_matches": true,
+          "subject_utf8_matches": true,
+          "body_utf8_matches_private_expectation": true,
+          "mime_plain_utf8_base64": true,
+          "no_mime_parser_defects": true
+        }
+      }
+    ],
+    "queue_backend_configured": false,
+    "spool_files_created": 0,
+    "relay_forwarding_or_fallback_implemented": false
+  },
+  "transport_measurement": {
+    "php_invocation_spy_delegates_to_real_global_stream_socket_client": true,
+    "native_gateway_not_stubbed_or_rewritten": true,
+    "tcp_accept_and_smtp_data_independently_counted_by_receiver": true,
+    "payload_verified_in_receiver_memory_only": true,
+    "receipt_success_is_not_a_stub_boolean": true
+  },
+  "phase": "FINISHED"
+}

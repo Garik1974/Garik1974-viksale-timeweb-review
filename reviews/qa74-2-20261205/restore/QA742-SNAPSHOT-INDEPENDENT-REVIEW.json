@@ -1,0 +1,325 @@
+{
+  "schema": "viksale.qa742.synthetic-snapshot-source-review/v1",
+  "status": "PASS_STATIC_ONLY",
+  "runtime_executed": false,
+  "reviewer": "shop_concurrency",
+  "must_fix": [],
+  "files": [
+    {
+      "path": "qa74-2/restore-audit/input/snapshot/board-data.sql",
+      "bytes": 5272,
+      "sha256": "0f6a79024e70a50c15e16121c2e30315b8c343793bb3562fd89cb852f33c7a3b"
+    },
+    {
+      "path": "qa74-2/restore-audit/input/snapshot/SNAPSHOT.json",
+      "bytes": 2351,
+      "sha256": "6bdf572fd345602ffae179e501efdeae64944dcf714cce25e722ee43c423c593"
+    },
+    {
+      "path": "qa74/restore/audit-work/board/inputs/ddl/schema.local.sql",
+      "bytes": 61857,
+      "sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77"
+    },
+    {
+      "path": "qa74/restore/audit-work/board/inputs/ddl/release/board_draft_settlements.sql",
+      "bytes": 4596,
+      "sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484"
+    },
+    {
+      "path": "qa74/restore/audit-work/board/inputs/ddl/release/board_reviewed_photos.sql",
+      "bytes": 1194,
+      "sha256": "36565ef0826d4eaa3a663523683797f96be684e1676fcba4a55e7a52698c0ead"
+    },
+    {
+      "path": "qa74/restore/audit-work/board/inputs/ddl/public-grants.local.sql",
+      "bytes": 4678,
+      "sha256": "a41959d0cf55bd87369d25b8538b59c3552e01e793d7d1a0e23847504cf76f99"
+    },
+    {
+      "path": "qa74/restore/audit-work/board/inputs/ddl/public-local-test-photo-view.local.sql",
+      "bytes": 1391,
+      "sha256": "bbdbb247c7c0c329e5f498f567afde44520337161a99fb592c5a79b15d27cd7b"
+    },
+    {
+      "path": "qa74/restore/audit-work/board/inputs/ddl/public-approved-photos.local.sql",
+      "bytes": 2725,
+      "sha256": "3293d3db4e943701b1c16a1a561fb153f41c760c03d10f88d58a9dcc4efabc51"
+    },
+    {
+      "path": "qa74/restore/audit-work/board/inputs/app/public_html/src/PublicAdProvider.php",
+      "bytes": 15094,
+      "sha256": "9132502742a094a4a22bfb996eb8791075176af5e077f367b2aa36858b6ea917"
+    },
+    {
+      "path": "qa74/restore/audit-work/board/inputs/app/public_html/src/PublishedListingPhotos.php",
+      "bytes": 3721,
+      "sha256": "ef0527f1e88ab1c38f445c8ae3f22e8aafb28908899bab0b6d4a1d0a3cd1ed29"
+    }
+  ],
+  "insert_column_coverage": [
+    {
+      "table": "ad_categories",
+      "insert_columns": [
+        "id",
+        "is_active",
+        "level",
+        "parent_id",
+        "path",
+        "slug",
+        "title"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "geo_areas",
+      "insert_columns": [
+        "id",
+        "kind",
+        "name",
+        "name_norm",
+        "name_show",
+        "parent_id",
+        "region_code"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "geo_settlements",
+      "insert_columns": [
+        "city_id",
+        "district_id",
+        "id",
+        "level",
+        "name",
+        "name_norm",
+        "region_code",
+        "region_name",
+        "region_norm",
+        "status",
+        "suggest_off",
+        "type_gar",
+        "type_short"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "user_accounts",
+      "insert_columns": [
+        "created_at",
+        "display_name",
+        "email",
+        "email_verified_at",
+        "id",
+        "is_active",
+        "password_hash",
+        "seller_type",
+        "updated_at"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "users",
+      "insert_columns": [
+        "created_at",
+        "email",
+        "id",
+        "is_active",
+        "name",
+        "password_hash",
+        "role",
+        "updated_at",
+        "username"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "vs_admin_roles",
+      "insert_columns": [
+        "admin_id",
+        "role"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "ads",
+      "insert_columns": [
+        "category_id",
+        "chat_only_private",
+        "created_at",
+        "custom_data",
+        "description",
+        "expires_at",
+        "id",
+        "price",
+        "price_type",
+        "publish_at",
+        "settlement_id",
+        "slug",
+        "status",
+        "title",
+        "updated_at",
+        "user_account_id"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "vs_addad_drafts",
+      "insert_columns": [
+        "create_nonce",
+        "created_at",
+        "data",
+        "id",
+        "kind",
+        "listing_id",
+        "updated_at",
+        "user_id"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "vs_addad_creation_receipts",
+      "insert_columns": [
+        "create_nonce",
+        "created_at",
+        "draft_id",
+        "user_id"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "vs_addad_photos",
+      "insert_columns": [
+        "created_at",
+        "draft_id",
+        "file",
+        "file_sha256",
+        "id",
+        "listing_id",
+        "upload_nonce",
+        "user_id"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "ad_moderation",
+      "insert_columns": [
+        "action",
+        "ad_id",
+        "created_at",
+        "id",
+        "moderator_id",
+        "reason"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "vs_ad_review_photos",
+      "insert_columns": [
+        "ad_id",
+        "created_at",
+        "draft_id",
+        "file",
+        "file_sha256",
+        "moderation_id",
+        "owner_id",
+        "photo_id",
+        "photo_position",
+        "source_rotation",
+        "source_sha256"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "vs_listing_ext",
+      "insert_columns": [
+        "biz_group",
+        "first_published_at",
+        "launch_group",
+        "limit_key",
+        "listing_id",
+        "placement_source",
+        "price_group",
+        "seller_kind",
+        "updated_at",
+        "user_id"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    },
+    {
+      "table": "vs_placement_quota",
+      "insert_columns": [
+        "biz_group",
+        "counts_until",
+        "created_at",
+        "id",
+        "limit_key",
+        "listing_id",
+        "price_group",
+        "profile_type",
+        "published_at",
+        "source",
+        "status",
+        "user_id"
+      ],
+      "missing_base_required_columns": [],
+      "unknown_columns_not_in_reviewed_create_or_alter": []
+    }
+  ],
+  "native_public_gates": [
+    {
+      "check": "ads active and no expiry",
+      "satisfied_by": "status=active; expires_at=NULL"
+    },
+    {
+      "check": "approved photo owner/draft/listing linkage",
+      "satisfied_by": "listing74201 owner74211 draft74202 photo74203 aligned across ads/draft/photo/review"
+    },
+    {
+      "check": "latest moderation approve",
+      "satisfied_by": "single ad_moderation74204 action=approve; review.moderation_id74204"
+    },
+    {
+      "check": "JSON pending_photos ordinal and rotation",
+      "satisfied_by": "one entry id74203 rot0; review photo_position1 source_rotation0"
+    },
+    {
+      "check": "source and reviewed file integrity",
+      "satisfied_by": "source_sha256 equals photo.file_sha256 and source media; reviewed file_sha256 equals approved media; pins verified"
+    },
+    {
+      "check": "normal approved-photo branch",
+      "satisfied_by": "chat_only_private=1; local_test=false; no local_active_photos branch needed"
+    },
+    {
+      "check": "public detail dependencies",
+      "satisfied_by": "all mandatory views installed by exact15DDL; active category chain present; ad_images empty permits PublishedListingPhotos fallback; public settlement is intentionally hidden for chat_only_private"
+    },
+    {
+      "check": "optional message/spec data",
+      "satisfied_by": "category komnatnye-rasteniya has no specification view; missing local chat view handled by native PDOException catch"
+    },
+    {
+      "check": "photo bytes",
+      "satisfied_by": "prepared reviewed WEBP in private draft-photo storage; source reader validates path/hash and returns rotation0 exact bytes"
+    }
+  ],
+  "scope_limits": [
+    "Static compatibility only, no SQL/PHP/server execution",
+    "No historical QA73 row/media reconstruction claim",
+    "Does not replay login/create/upload/moderation acceptance",
+    "No test-target or production database accessed"
+  ]
+}

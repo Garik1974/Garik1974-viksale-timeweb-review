@@ -1,0 +1,1 @@
+SELECT (SELECT COUNT(*) FROM ads),(SELECT COUNT(*) FROM vs_addad_drafts),(SELECT COUNT(*) FROM vs_addad_photos),(SELECT COUNT(*) FROM ad_moderation),(SELECT COUNT(*) FROM vs_ad_review_photos),(SELECT COUNT(*) FROM vs_listing_ext),(SELECT COUNT(*) FROM vs_placement_quota),(SELECT COUNT(*) FROM vs_addad_creation_receipts);

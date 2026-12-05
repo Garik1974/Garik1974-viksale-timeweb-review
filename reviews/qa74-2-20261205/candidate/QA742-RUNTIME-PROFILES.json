@@ -1,0 +1,206 @@
+{
+  "schema": "viksale.qa742.profile-comparison/v1",
+  "status": "PASS_SOURCE_AND_ACCEPTED_PROFILE_COMPARISON",
+  "no_new_runtime_tests": true,
+  "baseline_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+  "native_login": {
+    "accepted_actions_run_id": 47532889516,
+    "input_sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+    "measured_php": "8.3.6",
+    "measured_web_handler": "UBUNTU_PHP_8_3_CGI",
+    "measured_mysql": "8.0.46-0ubuntu0.24.04.5",
+    "measured_chrome": "158.0.8127.89",
+    "measured_playwright": "1.65.3",
+    "measured_package_versions": {
+      "apache2-bin": "2.4.58-1ubuntu8.20",
+      "ca-certificates": "20261130ubuntu0.24.04.1",
+      "lighttpd": "1.4.74-1ubuntu3",
+      "lighttpd-mod-openssl": "1.4.74-1ubuntu3",
+      "mysql-client-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "mysql-server-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "openssl": "3.0.13-0ubuntu3.18",
+      "php8.3-cgi": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-cli": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mbstring": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mysql": "8.3.6-0ubuntu0.24.04.14"
+    },
+    "profile": "WSL1_SYNTHETIC",
+    "required_php_version_by_frozen_harness": "8.3.x; accepted observation is 8.3.6",
+    "project_wide_minimum_php_not_claimed": true,
+    "required_php_extensions_checked_in_successful_runtime_gate": [
+      "PDO",
+      "pdo_mysql",
+      "mbstring",
+      "ctype",
+      "json",
+      "session",
+      "hash",
+      "openssl",
+      "filter",
+      "fileinfo"
+    ],
+    "gate_source": "qa73_native:runtime/native_runtime.py PHP_CAPABILITIES",
+    "gate_proof_kind": "SOURCE_GUARD_PLUS_COMPLETED_ACCEPTED_RUNTIME_NOT_INDEPENDENT_MODULE_DUMP",
+    "php_extension_load_arguments": [
+      "pdo",
+      "mysqlnd",
+      "pdo_mysql",
+      "mbstring",
+      "ctype",
+      "fileinfo",
+      "iconv"
+    ],
+    "native_db_source_requirements": {
+      "source": "private/hosting/FullBoardEnvironment.php::vsFullBoardMysqlVersionAllowed / vsFullBoardAssertDatabase",
+      "mysql_version_at_least": "8.0",
+      "mariadb_rejected": true,
+      "configured_server_version_must_equal_actual": true,
+      "driver": "mysql",
+      "emulate_prepares": false,
+      "persistent": false,
+      "errmode": "EXCEPTION",
+      "expected_schema_account_port_compared_in_native_gateway": true
+    },
+    "source_apis_for_login": [
+      "mb_check_encoding",
+      "mb_strtolower",
+      "mb_substr",
+      "random_bytes",
+      "random_int",
+      "hash_hmac",
+      "hash_equals",
+      "password_verify",
+      "session_start",
+      "session_regenerate_id",
+      "PDO::prepare",
+      "JSON_THROW_ON_ERROR"
+    ],
+    "prior_mail_transport": "PHP_MAIL_TO_OWNED_PROCESS_TO_LOOPBACK_SMTP",
+    "closed_test_mail_candidate_used_by_qa73_native_http": false,
+    "accepted_scope": "native customer account, logout button, guest denial; original OTP setup reused",
+    "staff_full_http_not_credited": true
+  },
+  "board_same_id": {
+    "accepted_status": "PASS_NATIVE_HTTP_AND_SQL",
+    "measured_php": "8.3.6",
+    "measured_mysql": "8.0.46-0ubuntu0.24.04.5",
+    "measured_gd_webp_capability": true,
+    "source_photo_requirement": "gd with WEBP; measured in QA73 Board primary result",
+    "native_login_exercised": false,
+    "scope": "separate Board schema and synthetic fixtures, not a commerce root or the new mail overlay"
+  },
+  "closed_mail": {
+    "accepted_actions_run_id": 47545143550,
+    "observed_at_utc": "2026-12-05T17:01:55.120122+00:00",
+    "workflow_commit": "77421c5f578be7403ba079fdaef57dff73ad49ad",
+    "input_archive_sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81",
+    "candidate_sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4",
+    "native_gateway_sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+    "same_native_gateway_as_qa73": true,
+    "measured_php": "8.3.6",
+    "measured_sapi": "cli",
+    "all_nine_observations_same_php_profile": true,
+    "mbstring_loaded": true,
+    "php_mail_disabled": true,
+    "allow_url_fopen_disabled": true,
+    "source_function_requirements": [
+      "vsFullBoardConfig",
+      "mb_check_encoding",
+      "mb_strcut",
+      "stream_socket_client",
+      "array_is_list",
+      "str_starts_with",
+      "str_ends_with",
+      "filter_var"
+    ],
+    "mysql_required_or_tested": false,
+    "environment": {
+      "mode": "DISPOSABLE_VM_LOOPBACK",
+      "disposable_vm_attested_by_coordinator": true,
+      "sink_bind": "127.0.0.1",
+      "random_port": true,
+      "ephemeral_authentication": true,
+      "kernel_egress_denial_claimed": false,
+      "timeweb_runtime_claimed": false,
+      "python_version": "3.12.3",
+      "kernel": "4.4.0-26100-Microsoft"
+    },
+    "windows_version": "10.0.26100",
+    "windows_python_version": "3.12.10",
+    "rootfs_sha256": "2a790896740b14d637dbdc583cce1ba081ac53b9e9cdb46dc09a2f73abbd9934",
+    "passed_cases": [
+      "CUSTOMER_DELIVERY",
+      "STAFF_DELIVERY",
+      "OUTSIDE_ALLOWLIST_CUSTOMER",
+      "OUTSIDE_ALLOWLIST_STAFF",
+      "CROSS_PURPOSE_RECIPIENT",
+      "CRLF_RECIPIENT",
+      "UNKNOWN_PURPOSE",
+      "TEST_MODE_DISABLED",
+      "POLICY_MISSING"
+    ],
+    "accepted_message_count": 2,
+    "credit_condition": "exact candidate/gateway/input and measured PHP8.3.6 CLI mbstring configuration only; no carryover to a changed profile or future HTTP wiring",
+    "full_customer_or_staff_http_login_tested_in_qa741": false,
+    "callback_selected_in_existing_native_http_package": false
+  },
+  "target_timeweb_php_or_bindings_remeasured": false,
+  "future_profile_rule": "New version/SAPI/server/module/wiring combination must be recorded separately; prior PASS is not a new runtime result.",
+  "evidence": [
+    {
+      "path": "evidence/QA73-NATIVE-CONTINUATION.json",
+      "bytes": 9289,
+      "sha256": "4e7024b4243dc903d73eab16e3a764d550c0052bbb141ca7946899154aff9d93",
+      "git_blob_sha1": "930e7e04cebe76a39b7a9bd6608da17e9f166088",
+      "matches_baseline_blob": true,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa73-main33-continuation-20261205/evidence/native/QA73-NATIVE-CONTINUATION.json"
+    },
+    {
+      "path": "evidence/QA73-NATIVE-INPUT-RECEIPT.json",
+      "bytes": 607,
+      "sha256": "98f80737a996b21d310f59da380d86760f37554b790f9a3d84b9fa5e0e19d094",
+      "git_blob_sha1": "a2b65070e9bd68e525e383c905c41820091d2627",
+      "matches_baseline_blob": true,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa73-main33-continuation-20261205/evidence/native/QA73-NATIVE-INPUT-RECEIPT.json"
+    },
+    {
+      "path": "evidence/QA73-NATIVE-ARTIFACT-VERIFICATION.json",
+      "bytes": 2259,
+      "sha256": "4ee1b1d83941777b0d41cd4aa902ee52f9c8a6898afbffdd259986e6dd15fe70",
+      "git_blob_sha1": "571bbb38fa80a5f36704d5022ac818528ca0e3c2",
+      "matches_baseline_blob": true,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa73-main33-continuation-20261205/evidence/native/QA73-NATIVE-ARTIFACT-VERIFICATION.json"
+    },
+    {
+      "path": "evidence/qa73-board.json",
+      "bytes": 10636,
+      "sha256": "0548cfa9a345e078f3f2d6e4d3b7ca5ce0eff0eae33c0b2dd741ccfc756a45d2",
+      "git_blob_sha1": "c7976860f9cc872296980c9e08cefd739e53f916",
+      "matches_baseline_blob": true,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa73-main33-continuation-20261205/evidence/board/003/qa73-board.json"
+    },
+    {
+      "path": "evidence/QA741-MAIL-RESULT.json",
+      "bytes": 13827,
+      "sha256": "fdcde1eed03ec44777323d6008ce7e03c1b7ab518c6da984b87e504b1067d575",
+      "git_blob_sha1": "cbfe8b73d811897dd9c426c4b2c3906bab6fd734",
+      "matches_baseline_blob": true,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/mail/evidence/run-47545143550/QA741-MAIL-RESULT.json"
+    },
+    {
+      "path": "evidence/QA741-EXECUTOR-RESULT.json",
+      "bytes": 956,
+      "sha256": "bf9026b8cc5746ca826a653984fb0d18864ed5cd6a9742c1095432e70f7f08da",
+      "git_blob_sha1": "cf9ed954435addb521e0e67dd62d86dbb3de7d2a",
+      "matches_baseline_blob": true,
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/mail/evidence/run-47545143550/QA741-EXECUTOR-RESULT.json"
+    }
+  ],
+  "line_endings": {
+    "native_git_lf_sha256": "4e7024b4243dc903d73eab16e3a764d550c0052bbb141ca7946899154aff9d93",
+    "native_runtime_crlf_sha256": "3b574dbccefeb9fbc5b66d5f5c4b6f967bd0c862cc1fef085ff6340f39fc3c9d",
+    "verification_receipt": "evidence/QA73-NATIVE-ARTIFACT-VERIFICATION.json",
+    "copied_evidence_matches_git_bytes": true,
+    "original_runtime_hash_not_assigned_to_lf_copy": true
+  }
+}

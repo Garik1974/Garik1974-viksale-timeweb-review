@@ -1,0 +1,1 @@
+SELECT @@datadir, @@port;

@@ -1,0 +1,48 @@
+{
+  "operation": "qa66-guest-route-20261205-001",
+  "mode": "apply",
+  "test_root": "/home/c/cc131013/viksale-review-20261203",
+  "backup_directory": "/home/c/cc131013/viksale-review-20261203/qa66-rollback-20261205-001",
+  "status": "DEPLOYED_VERIFIED",
+  "application_executed": false,
+  "sql_executed": false,
+  "http_executed": false,
+  "protected_config_db_accessed": false,
+  "target_files_written": true,
+  "files": [
+    {
+      "path": "public_html/__viksale_dispatch.php",
+      "bytes": 1530,
+      "sha256": "83c8ae624d50a6984b5b726b22808cab8d29e0cfad1809855c1dfa156781ee31",
+      "mode": "0o644",
+      "uid": 24227,
+      "gid": 600,
+      "device": 39,
+      "inode": 212651710,
+      "nlink": 1
+    },
+    {
+      "path": "config/source-pins.json",
+      "bytes": 73843,
+      "sha256": "93ceda5c1b29ed47abf46bf0be95862bd3d253d814a50c6ab54b4a1799e958cb",
+      "mode": "0o600",
+      "uid": 24227,
+      "gid": 600,
+      "device": 39,
+      "inode": 212651714,
+      "nlink": 1
+    },
+    {
+      "path": "public_html/.htaccess",
+      "bytes": 5293,
+      "sha256": "7905f296dfb067b2444611ea02acf1836b83fd51dc3710ac58776ecd83181dab",
+      "mode": "0o644",
+      "uid": 24227,
+      "gid": 600,
+      "device": 39,
+      "inode": 212651718,
+      "nlink": 1
+    }
+  ],
+  "php_n_l_exit_code": 0
+}

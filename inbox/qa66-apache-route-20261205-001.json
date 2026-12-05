@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "VikSale QA66 exact Apache route-only validation and three-file patch package",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "qa66-apache-route-20261205-001",
+      "name": "Real loopback Apache rewrite before/after/rollback; no PHP, DB or Timeweb requests",
+      "code": "\"\"\"QA66 Apache route-only entrypoint for the unchanged standard inbox workflow.\"\"\"\nimport hashlib\nimport json\nimport os\nfrom pathlib import Path\nimport re\nimport subprocess\nimport sys\nimport zipfile\n\nTASK_ID = \"qa66-apache-route-20261205-001\"\n\n\ndef main():\n    if sys.platform != \"win32\" or Path(__file__).name != \"_cloud_task.py\":\n        raise RuntimeError(\"EXISTING_WINDOWS_INBOX_REQUIRED\")\n    artifacts = Path(os.environ.get(\"CLOUD_TASK_ARTIFACTS\", \"\")).resolve()\n    if artifacts.name != \"artifacts\" or artifacts.parent.name != TASK_ID:\n        raise RuntimeError(\"INBOX_CONTEXT_MISMATCH\")\n    archive = Path(\"qa66-apache-route-inputs.zip\").resolve(strict=True)\n    pin = os.environ.get(\"QA66_INPUTS_SHA256\", \"\")\n    if (not re.fullmatch(r\"[a-f0-9]{64}\", pin) or archive.stat().st_size > 2 * 1024 * 1024\n            or hashlib.sha256(archive.read_bytes()).hexdigest() != pin):\n        raise RuntimeError(\"INPUT_PACKAGE_PIN_MISMATCH\")\n    selected = (\"runtime/windows_route.py\", \"runtime/wsl_bootstrap.py\")\n    tools = Path(\"qa66-route-tools\")\n    tools.mkdir(mode=0o700)\n    with zipfile.ZipFile(archive) as z:\n        names = z.namelist()\n        if len(names) != len(set(names)) or len(names) > 64:\n            raise RuntimeError(\"INPUT_PACKAGE_MEMBERS\")\n        for name in selected:\n            raw = z.read(name)\n            if len(raw) > 30000:\n                raise RuntimeError(\"BRIDGE_SOURCE_LIMIT\")\n            with (tools / Path(name).name).open(\"xb\") as out:\n                out.write(raw)\n    allowed = {\"PATH\", \"SYSTEMROOT\", \"WINDIR\", \"TEMP\", \"TMP\", \"COMSPEC\", \"PATHEXT\",\n               \"USERPROFILE\", \"LOCALAPPDATA\", \"APPDATA\", \"PROGRAMDATA\", \"PROGRAMFILES\",\n               \"PROGRAMFILES(X86)\", \"PROCESSOR_ARCHITECTURE\", \"PROCESSOR_ARCHITEW6432\",\n               \"CLOUD_TASK_WORKSPACE\", \"CLOUD_TASK_ARTIFACTS\", \"CLOUD_SHARED_WORKSPACE\",\n               \"CLOUD_SANDBOX_HELPERS\", \"GITHUB_WORKSPACE\", \"GITHUB_SHA\"}\n    environment = {k: v for k, v in os.environ.items() if k.upper() in allowed}\n    helpers = Path(os.environ[\"CLOUD_SANDBOX_HELPERS\"]).resolve()\n    checkout = subprocess.run([\"git\", \"-C\", str(helpers.parent), \"rev-parse\", \"HEAD\"],\n                              stdin=subprocess.DEVNULL, capture_output=True, env=environment, timeout=15)\n    commit = checkout.stdout.decode(\"ascii\").strip()\n    if (checkout.returncode != 0 or not re.fullmatch(r\"[a-f0-9]{40}\", commit)\n            or (os.environ.get(\"GITHUB_SHA\") and os.environ[\"GITHUB_SHA\"] != commit)):\n        raise RuntimeError(\"CHECKOUT_COMMIT_MISMATCH\")\n    environment[\"QA66_VERIFIED_COMMIT\"] = commit\n    process = subprocess.run([sys.executable, \"-I\", str(tools / \"windows_route.py\"),\n                              \"--input-archive\", str(archive), \"--sha256\", pin],\n                             stdin=subprocess.DEVNULL, capture_output=True, env=environment, timeout=1700)\n    if len(process.stdout) > 4096:\n        raise RuntimeError(\"BRIDGE_SUMMARY_LIMIT\")\n    try:\n        summary = json.loads(process.stdout.decode(\"utf-8\"))\n    except Exception:\n        raise RuntimeError(\"BRIDGE_SUMMARY_INVALID\") from None\n    print(json.dumps({\"task_id\": TASK_ID, \"status\": summary.get(\"status\"), \"exit_code\": process.returncode,\n                      \"workflow_commit\": commit, \"input_package_sha256\": pin,\n                      \"timeweb_deployed\": False, \"guest_401_acceptance\": False}, separators=(\",\", \":\")))\n    return process.returncode\n\n\nif __name__ == \"__main__\":\n    try:\n        raise SystemExit(main())\n    except Exception as error:\n        reason = str(error) if isinstance(error, RuntimeError) and re.fullmatch(r\"[A-Z0-9_]+\", str(error)) else \"INBOX_ENTRYPOINT_FAILED\"\n        print(json.dumps({\"task_id\": TASK_ID, \"status\": \"BLOCKED\", \"reason\": reason}, separators=(\",\", \":\")))\n        raise SystemExit(2)\n",
+      "files": {
+        "qa66-apache-route-inputs.zip": {
+          "repository_path": "uploads/qa66-apache-route-20261205-001/qa66-apache-route-inputs.zip"
+        }
+      },
+      "env": {
+        "QA66_INPUTS_SHA256": "b52f479c922137fd185c9a01ae70b5c4cd08e382449ed2f8b31bc9612d9018d2"
+      },
+      "timeout_seconds": 1800,
+      "max_retries": 0
+    }
+  ]
+}

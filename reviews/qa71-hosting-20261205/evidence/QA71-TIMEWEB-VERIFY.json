@@ -1,0 +1,45 @@
+{
+  "schema": "viksale.qa71.host-three-file-result/v1",
+  "operation": "qa71-native-login-enable-20261205-001",
+  "mode": "verify",
+  "status": "VERIFIED_AFTER",
+  "fixture": false,
+  "algorithm": "PRIVATE_CAPTURE_LINK_RELEASE",
+  "temporary_target_absence_possible": true,
+  "whole_pair_atomic": false,
+  "application_executed": false,
+  "sql_executed": false,
+  "http_executed": false,
+  "mail_executed": false,
+  "service_calls_executed": false,
+  "protected_config_db_accessed": false,
+  "host_config_values_exported": false,
+  "database_isolation": "PARTIAL_UNCHANGED",
+  "files": [
+    {
+      "path": "config/full-board.php",
+      "state": "AFTER",
+      "expected_pin_matches": true
+    },
+    {
+      "path": "config/source-pins.json",
+      "state": "AFTER",
+      "expected_pin_matches": true
+    },
+    {
+      "path": "private/customer-mail/CustomerLoginMail.php",
+      "state": "AFTER",
+      "expected_pin_matches": true
+    }
+  ],
+  "phase": "READ_ONLY_VERIFY",
+  "target_files_written": false,
+  "target_mutation_attempted": false,
+  "effect_unknown": false,
+  "callback_directory_created": false,
+  "callback_directory_retained_in_backup": false,
+  "backup_retained": true,
+  "unknown_race_compensated": false,
+  "journal_revision": 10,
+  "filesystem_calls": []
+}

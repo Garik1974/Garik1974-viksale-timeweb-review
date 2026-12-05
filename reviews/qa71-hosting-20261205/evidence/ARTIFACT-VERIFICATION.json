@@ -1,0 +1,33 @@
+{
+  "schema": "viksale.qa71.artifact-verification/v1",
+  "status": "PASS",
+  "run_id": 47519200402,
+  "head_sha": "c732f8235c44daf2828c945906b06306c689f055",
+  "run_attempt": 1,
+  "outer_artifact_bytes": 213765,
+  "outer_artifact_sha256": "bd8a28d73d0353a93e400fd2c60b40119055d96f86c36337f7cf1f4d136457dc",
+  "artifact_files_verified": 15,
+  "git_persisted_files": 15,
+  "artifact_only_files": 0,
+  "inner_package": "VikSale-QA71-Three-file-installation.zip",
+  "inner_package_bytes": 104921,
+  "inner_package_sha256": "e5b85de7f9967cf7e501ecceef7adedd143196abf711522814707dc8334f9228",
+  "inner_entries_verified": 33,
+  "input_bundle_exact_match": true,
+  "executed_entrypoint_matches_lf_normalized": true,
+  "executed_bridge_exact_match": true,
+  "installer_source_sha256": "55156cf1fc1803162ad6466154d638ac5d26afe79707b5f11ec054e6142a95c7",
+  "transaction_cases_passed": 8,
+  "private_fixture_cleanup": {
+    "own_private_roots_removed": true
+  },
+  "wsl_cleanup_ok": true,
+  "full_linux_kernel": true,
+  "guest_tmpfs": true,
+  "qemu_cleanup_ok": true,
+  "guest_private_cleanup_ok": true,
+  "task_duration_seconds": 188.659,
+  "task_started_at_utc": "2026-12-05T12:21:45.786721+00:00",
+  "task_finished_at_utc": "2026-12-05T12:24:54.448803+00:00",
+  "host_changed_by_actions": false
+}

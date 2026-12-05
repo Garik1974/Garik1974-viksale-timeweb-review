@@ -1,0 +1,33 @@
+{
+  "schema": "viksale.qa70.current-static-entrypoint-pins/v1",
+  "status": "PASS_STATIC_SOURCE_PINS",
+  "files": [
+    {
+      "path": "private/hosting/FullBoardEnvironment.php",
+      "expected_pin_matches": true,
+      "regular_owned_single_link": true,
+      "read_stable": true
+    },
+    {
+      "path": "public_html/__viksale_dispatch.php",
+      "expected_pin_matches": true,
+      "regular_owned_single_link": true,
+      "read_stable": true
+    },
+    {
+      "path": "private/board-database.php",
+      "expected_pin_matches": true,
+      "regular_owned_single_link": true,
+      "read_stable": true
+    }
+  ],
+  "config_db_accessed": false,
+  "config_values_read": false,
+  "php_sql_http_mail_executed": false,
+  "files_written": false,
+  "directory_listings": false,
+  "unknown_hashes_or_values_exported": false,
+  "atomic_global_snapshot": false,
+  "live_http_behavior_verified": false,
+  "anchors_stable": true
+}

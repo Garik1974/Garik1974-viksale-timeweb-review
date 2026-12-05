@@ -1,0 +1,173 @@
+{
+  "schema": "viksale.qa71.host-three-file-result/v1",
+  "operation": "qa71-native-login-enable-20261205-001",
+  "mode": "apply",
+  "status": "DEPLOYED_VERIFIED",
+  "fixture": false,
+  "algorithm": "PRIVATE_CAPTURE_LINK_RELEASE",
+  "temporary_target_absence_possible": true,
+  "whole_pair_atomic": false,
+  "application_executed": false,
+  "sql_executed": false,
+  "http_executed": false,
+  "mail_executed": false,
+  "service_calls_executed": false,
+  "protected_config_db_accessed": false,
+  "host_config_values_exported": false,
+  "database_isolation": "PARTIAL_UNCHANGED",
+  "phase": "VERIFY_AFTER_SINGLE_LINK",
+  "target_files_written": true,
+  "target_mutation_attempted": true,
+  "effect_unknown": false,
+  "callback_directory_created": true,
+  "callback_directory_retained_in_backup": false,
+  "backup_retained": true,
+  "unknown_race_compensated": false,
+  "journal_revision": 10,
+  "filesystem_calls": [
+    {
+      "stage": "CAPABILITY_LINK_EXISTING",
+      "kind": "LINK_PUBLISH",
+      "return_code": -1,
+      "errno": 17
+    },
+    {
+      "stage": "CAPABILITY_LINK_ABSENT",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "CAPABILITY_PRIVATE_RELEASE_A",
+      "kind": "PRIVATE_LINK_RELEASE",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "CAPABILITY_PRIVATE_CAPTURE",
+      "kind": "PRIVATE_CAPTURE",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "CAPABILITY_LINK_BACK",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "CAPABILITY_PRIVATE_RELEASE_B",
+      "kind": "PRIVATE_LINK_RELEASE",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "PUBLISH_STAGED_VERIFIED",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "PUBLISH_INTENT_DIRECTORY",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "PUBLISH_COMMITTED_DIRECTORY",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "PUBLISH_INTENT_CALLBACK",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "INSTALL_CALLBACK",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "RELEASE_AFTER_CALLBACK",
+      "kind": "PRIVATE_LINK_RELEASE",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "PUBLISH_COMMITTED_CALLBACK",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "PUBLISH_INTENT_REPLACE_MANIFEST",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "CAPTURE_MANIFEST",
+      "kind": "PRIVATE_CAPTURE",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "INSTALL_MANIFEST",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "RELEASE_AFTER_MANIFEST",
+      "kind": "PRIVATE_LINK_RELEASE",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "PUBLISH_COMMITTED_REPLACE_MANIFEST",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "PUBLISH_INTENT_REPLACE_LOADER",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "CAPTURE_LOADER",
+      "kind": "PRIVATE_CAPTURE",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "INSTALL_LOADER",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "RELEASE_AFTER_LOADER",
+      "kind": "PRIVATE_LINK_RELEASE",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "PUBLISH_COMMITTED_REPLACE_LOADER",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    },
+    {
+      "stage": "PUBLISH_DEPLOYED_VERIFIED",
+      "kind": "LINK_PUBLISH",
+      "return_code": 0,
+      "errno": 0
+    }
+  ]
+}

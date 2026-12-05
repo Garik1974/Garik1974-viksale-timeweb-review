@@ -1,0 +1,57 @@
+{
+  "schema": "viksale.qa7410.independent-candidate-baseline/v1",
+  "status": "PASS_BASELINE_AND_DERIVED_EXPECTATION",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T23:32:57.120636+00:00",
+  "checked_at_moscow": "2026-12-06T02:32:57.120636+03:00",
+  "baseline_remote_read": {
+    "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+    "commit": "34fd008722d29e4439fcf76f853f04951302b502",
+    "path": "candidates/qa74-8-20261206/CANDIDATE-PINS.json",
+    "bytes": 27798,
+    "sha256": "1b10df0cf61031d0d350b2a62bf33915c9f73ee71656148f5553dc24bf2ac404",
+    "git_blob": "e5e6d51d853fc84212c444cdabc434f1b017a9a1",
+    "local_blob_matches_fresh_remote": true
+  },
+  "reconstruction": {
+    "archive_bytes": 2849929,
+    "archive_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+    "inner_member": "extras/p55-source-136.zip",
+    "inner_bytes": 1294689,
+    "inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+    "base_files": 136,
+    "overlay_files": 6,
+    "native_files": 140,
+    "all140_descriptors_exact": true,
+    "native_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "extracted_to_filesystem": false
+  },
+  "derived_new_candidate": {
+    "status": "EXPECTED_DESCRIPTORS_ONLY_PENDING_NEW_PHYSICAL_CANDIDATE_GATE",
+    "native_files": 141,
+    "native_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "sole_delta": {
+      "path": "public_html/assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684"
+    },
+    "root_favicon_alias": false,
+    "synthetic_media_outside_native_tree": [
+      {
+        "path": "uploads/biz/p/qa32-sample.webp",
+        "bytes": 448,
+        "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+        "kind": "explicit synthetic test media; not native product visual"
+      }
+    ]
+  },
+  "native_consumer": {
+    "path": "public_html/lib_layout.php",
+    "bytes": 13787,
+    "sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579",
+    "exact_native_icon_link": true,
+    "base_prefix_contract": true
+  },
+  "runtime_acceptance_claimed": false,
+  "application_SQL_browser_execution": 0
+}

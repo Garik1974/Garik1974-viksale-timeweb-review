@@ -1,0 +1,110 @@
+{
+  "schema": "viksale.qa7410.favicon-source-pins/v1",
+  "checked_at_utc": "2026-12-05T23:37:26+00:00",
+  "checked_at_moscow": "2026-12-06T02:37:26+03:00",
+  "baseline_candidate_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "baseline_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "status": "PASS_PINNED_SOURCE_AND_ISOLATED_OVERLAY",
+  "original_binary": {
+    "repository": "Garik1974/COPY-VikSale",
+    "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "path": "assets/img/favicon/favicon.ico",
+    "bytes": 7522,
+    "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+    "git_blob": "7de9cb3ff98de76a6ff374386a2e977e66898b6e",
+    "method": "Fresh connected GitHub base64 file read; decoded SHA256/Git blob/ICO checked; exact bytes copied into isolated candidate overlay.",
+    "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/assets/img/favicon/favicon.ico"
+  },
+  "baseline_manifest": {
+    "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+    "ref": "34fd008722d29e4439fcf76f853f04951302b502",
+    "path": "candidates/qa74-8-20261206/CANDIDATE-PINS.json",
+    "bytes": 27798,
+    "sha256": "1b10df0cf61031d0d350b2a62bf33915c9f73ee71656148f5553dc24bf2ac404",
+    "git_blob": "e5e6d51d853fc84212c444cdabc434f1b017a9a1"
+  },
+  "fresh_QA749_readbacks": [
+    {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "ref": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "path": "reviews/qa74-9-20261206/appearance/FAVICON-CONTRACT.json",
+      "bytes": 2976,
+      "sha256": "cb4b8c2f09bb421e7bb4b9ae098ab513169365a012478ee94697b93ec72ca61f",
+      "git_blob": "9b0b8fb602c03d77634277d8f1276d1a2d1f5d44",
+      "local_exact": true
+    },
+    {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "ref": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "path": "reviews/qa74-9-20261206/appearance/SOURCE-PINS.json",
+      "bytes": 20152,
+      "sha256": "83d5e8b3046a326787ee2ed7e6de86067489ce2611f7ed72da6a50546bab4bd1",
+      "git_blob": "b4ca4b0cf90cdd1176941410b97b6c08caaa4ad0",
+      "local_exact": true
+    },
+    {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "ref": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "path": "reviews/qa74-9-20261206/appearance/REPORT.md",
+      "bytes": 15972,
+      "sha256": "82c607d7279827f0cf4dc2ff67c6dab9b9fe6489085d43e46d10517049074dbd",
+      "git_blob": "266b0d7f461a949390c4f6f34f58a50725a79962",
+      "local_exact": true
+    },
+    {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "ref": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "path": "reviews/qa74-9-20261206/QA74-9-REPORT.md",
+      "bytes": 12385,
+      "sha256": "726bce2110b03870eb8c057c6a60fa8b9396bb737adee997560604f429c4a876",
+      "git_blob": "3d10200d97404583bb9773fb87012132daf4a0e0",
+      "local_exact": true
+    }
+  ],
+  "native_consumers": [
+    {
+      "path": "lib_layout.php",
+      "source": "accepted FULL136",
+      "bytes": 13787,
+      "sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579"
+    },
+    {
+      "path": "templates/market.php",
+      "source": "accepted FULL136",
+      "bytes": 7844,
+      "sha256": "5c793fcece6b81ff1df9b117742f699044e619acc11e5b6d0f1951e91e83e30a"
+    },
+    {
+      "path": "lib/VsPublicBrowse.php",
+      "source": "accepted QA748 candidate",
+      "bytes": 8187,
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4"
+    }
+  ],
+  "baseline_browser_harness": {
+    "member": "webdriver.py",
+    "executed_input_sha256": "1dbe6958bae02c346c01fc55640a801005e927c509c93972162c328d0ed67255",
+    "existing_local_exact": true,
+    "bytes": 18621,
+    "sha256": "0a9768fecbefd8770e8215ecc5332e58abf9f4c3086f2ed46049c01aa7e79499"
+  },
+  "new_manifest": {
+    "path": "candidate/CANDIDATE-PINS.json",
+    "bytes": 29863,
+    "sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45"
+  },
+  "native_delta": {
+    "added": 1,
+    "changed": 0,
+    "deleted": 0,
+    "unchanged_base_files": 140,
+    "receipt": "BASELINE-PRESERVATION.json"
+  },
+  "raw_source_code_copies_newly_written": 0,
+  "original_ICO_asset_copies_newly_written": 1,
+  "protected_settings_read": false,
+  "live_Timeweb_requests": 0,
+  "external_mail_or_payments": 0,
+  "remote_runtime_or_Actions_launched_by_direction_author": false
+}

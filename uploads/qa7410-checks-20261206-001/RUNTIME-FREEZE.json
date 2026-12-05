@@ -1,0 +1,44 @@
+{
+  "schema": "viksale.qa7410.runtime-freeze/v1",
+  "revision": "001",
+  "status": "PREPARED_AWAITING_INDEPENDENT_PREEXECUTION_GATE",
+  "executed": false,
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "files": [
+    {
+      "path": "dispatch.py",
+      "bytes": 7962,
+      "sha256": "06682d67005ee1ffa01530ea31ce927406a1af931224a129369146e4573de6a8"
+    },
+    {
+      "path": "run_cases.py",
+      "bytes": 12365,
+      "sha256": "eeca6155ff8507a0d4467cfdb8449f5e2c105caade691a2930f4ea4616b07cfa"
+    },
+    {
+      "path": "qa7410-no-install.yml",
+      "bytes": 1213,
+      "sha256": "35eb5bdcd94b9d04904607f6aefd1d857a04c9be6bde732cd3b8af29cfa90ab7"
+    },
+    {
+      "path": "INPUT-MANIFEST.json",
+      "bytes": 8677,
+      "sha256": "a37f69587aa5062004b9131703fc8ece503dc37ec9c2ae4d5a2f5eba5809e946"
+    },
+    {
+      "path": "qa7410-input.zip",
+      "bytes": 264053,
+      "sha256": "b122a5183f10a2efaf9480409b94958ca9db9ca46be77571ad1c9441654a920f"
+    }
+  ],
+  "deadline_budget": {
+    "worker_deadlines_seconds": 2140,
+    "all_timeout_graces_seconds_max": 440,
+    "namespace_cleanup_seconds_max": 108,
+    "reap_seconds_max": 22,
+    "remaining_preflight_extract_final_publish_margin_seconds": 590,
+    "dispatcher_seconds": 3300,
+    "workflow_seconds": 3600,
+    "reason": "All11independentcasesfitincludingtheirboundedtimeoutcleanup;actualrunexpectedmuchshorter."
+  }
+}

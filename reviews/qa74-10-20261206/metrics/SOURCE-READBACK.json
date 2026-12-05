@@ -1,0 +1,138 @@
+{
+  "schema": "viksale.qa7410.metrics-source-readback/v1",
+  "checked_at_utc": "2026-12-05 23:32:54 UTC",
+  "plan_commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+  "plan_repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "origin_repository": "Garik1974/COPY-VikSale",
+  "origin_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "published_inputs": [
+    {
+      "name": "ISOLATED-TEST-PLAN.json",
+      "path": "reviews/qa74-9-20261206/metrics/ISOLATED-TEST-PLAN.json",
+      "ref": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "bytes": 34215,
+      "sha256": "5a16580452ed16a8acd5389552dfd8e1231bf451478978393368e3bdc8fbc689",
+      "git_blob": "1a12ed158ca78fc14b6c4213a36d22e8a8084247"
+    },
+    {
+      "name": "SCHEMA-BLOCKS.json",
+      "path": "reviews/qa74-9-20261206/metrics/SCHEMA-BLOCKS.json",
+      "ref": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "bytes": 10843,
+      "sha256": "54c1c234aef432c395b2c24982c4f48d9c303c01ccf941e783ba2fbc2e3fd7d1",
+      "git_blob": "f66c03ca8d2bdfd29c5bb0b5c6dfd2de7096beb2"
+    },
+    {
+      "name": "DELIVERY-FREEZE.json",
+      "path": "reviews/qa74-9-20261206/metrics/DELIVERY-FREEZE.json",
+      "ref": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "bytes": 2985,
+      "sha256": "876900a665a376e6d2be3c0b8eaa0877a4b87992236c133340653d000a3bebc0",
+      "git_blob": "41e62c9d43b0265a62731c47117f410d614f3cc9"
+    },
+    {
+      "name": "SOURCE-PINS.json",
+      "path": "reviews/qa74-9-20261206/metrics/SOURCE-PINS.json",
+      "ref": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "bytes": 41732,
+      "sha256": "45b596134fdda4190f7b72ec7aec83600f67a9ab85ad4cbb94f442587dd19ed9",
+      "git_blob": "9beb2171300de281a7f6dac7bba801a9cbc921be"
+    }
+  ],
+  "native_sources": [
+    {
+      "path": "lib/growth/Stat.php",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 36060,
+      "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+      "git_blob": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948",
+      "staged": true,
+      "loaded_for_execution": true,
+      "payload_path": "src/lib/growth/Stat.php"
+    },
+    {
+      "path": "bootstrap.php",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "git_blob": "daaea61933308bf40f21d3256cb847e5a0804ded",
+      "staged": false,
+      "loaded_for_execution": false,
+      "payload_path": null
+    },
+    {
+      "path": "lib/dash/config59.php",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+      "git_blob": "f077ae18a3d0b8a9f6de7d686db0bc3eae64afd0",
+      "staged": true,
+      "loaded_for_execution": true,
+      "payload_path": "src/lib/dash/config59.php"
+    },
+    {
+      "path": "api/v7/lk-addad.php",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 6429,
+      "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223",
+      "git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "staged": false,
+      "loaded_for_execution": false,
+      "payload_path": null
+    },
+    {
+      "path": "api/v7/lk-enter.php",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260",
+      "git_blob": "0d50848591a4158a3b12daea3041a7e60d5845fa",
+      "staged": false,
+      "loaded_for_execution": false,
+      "payload_path": null
+    },
+    {
+      "path": "lib/listings/VsListingForm.php",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 30637,
+      "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366",
+      "git_blob": "e97c071d51e304a3f53f30f4f3be066854256435",
+      "staged": false,
+      "loaded_for_execution": false,
+      "payload_path": null
+    },
+    {
+      "path": "lib/listings/VsListingPublish.php",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 15508,
+      "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c",
+      "git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "staged": false,
+      "loaded_for_execution": false,
+      "payload_path": null
+    },
+    {
+      "path": "lib/growth/Core.php",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 21010,
+      "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+      "git_blob": "020174acd982780b377117161533df22ad056c50",
+      "staged": true,
+      "loaded_for_execution": true,
+      "payload_path": "src/lib/growth/Core.php"
+    },
+    {
+      "path": "lib/dash/VsDash.php",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "git_blob": "b6998cabc6fc577008be5667b84661fbb4acc5e7",
+      "staged": true,
+      "loaded_for_execution": true,
+      "payload_path": "src/lib/dash/VsDash.php"
+    }
+  ],
+  "status": "PASS_EXACT_PINNED_READ_ONLY_READBACK",
+  "email_literals_in_executable_sources": 0,
+  "protected_config_read_or_copied": false,
+  "candidate_changed": false
+}

@@ -1,0 +1,221 @@
+{
+  "schema": "viksale.qa7410.metrics-case-manifest/v1",
+  "plan_commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+  "inputs": {
+    "ISOLATED-TEST-PLAN.json": {
+      "path": "inputs/ISOLATED-TEST-PLAN.json",
+      "bytes": 34215,
+      "sha256": "5a16580452ed16a8acd5389552dfd8e1231bf451478978393368e3bdc8fbc689"
+    },
+    "SCHEMA-BLOCKS.json": {
+      "path": "inputs/SCHEMA-BLOCKS.json",
+      "bytes": 10843,
+      "sha256": "54c1c234aef432c395b2c24982c4f48d9c303c01ccf941e783ba2fbc2e3fd7d1"
+    },
+    "DELIVERY-FREEZE.json": {
+      "path": "inputs/DELIVERY-FREEZE.json",
+      "bytes": 2985,
+      "sha256": "876900a665a376e6d2be3c0b8eaa0877a4b87992236c133340653d000a3bebc0"
+    }
+  },
+  "native_sources": [
+    {
+      "path": "src/lib/growth/Stat.php",
+      "bytes": 36060,
+      "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+      "origin_path": "lib/growth/Stat.php"
+    },
+    {
+      "path": "src/lib/dash/config59.php",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+      "origin_path": "lib/dash/config59.php"
+    },
+    {
+      "path": "src/lib/growth/Core.php",
+      "bytes": 21010,
+      "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+      "origin_path": "lib/growth/Core.php"
+    },
+    {
+      "path": "src/lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "origin_path": "lib/dash/VsDash.php"
+    }
+  ],
+  "cases": [
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "db_prefix": "qa7410_m_act_positive_",
+      "db_suffix_regex": "[a-f0-9]{12}",
+      "separate_db_instance": true,
+      "separate_php_process": true
+    },
+    {
+      "case": "ACT-01",
+      "variant": "bot",
+      "db_prefix": "qa7410_m_act_bot_",
+      "db_suffix_regex": "[a-f0-9]{12}",
+      "separate_db_instance": true,
+      "separate_php_process": true
+    },
+    {
+      "case": "ACT-01",
+      "variant": "no_session",
+      "db_prefix": "qa7410_m_act_no_session_",
+      "db_suffix_regex": "[a-f0-9]{12}",
+      "separate_db_instance": true,
+      "separate_php_process": true
+    },
+    {
+      "case": "ACT-01",
+      "variant": "absent",
+      "db_prefix": "qa7410_m_act_absent_",
+      "db_suffix_regex": "[a-f0-9]{12}",
+      "separate_db_instance": true,
+      "separate_php_process": true
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "db_prefix": "qa7410_m_adsrc_positive_",
+      "db_suffix_regex": "[a-f0-9]{12}",
+      "separate_db_instance": true,
+      "separate_php_process": true
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "db_prefix": "qa7410_m_growth_positive_",
+      "db_suffix_regex": "[a-f0-9]{12}",
+      "separate_db_instance": true,
+      "separate_php_process": true
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "legacy_only",
+      "db_prefix": "qa7410_m_growth_legacy_only_",
+      "db_suffix_regex": "[a-f0-9]{12}",
+      "separate_db_instance": true,
+      "separate_php_process": true
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "anonymous_only",
+      "db_prefix": "qa7410_m_growth_anonymous_only_",
+      "db_suffix_regex": "[a-f0-9]{12}",
+      "separate_db_instance": true,
+      "separate_php_process": true
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "time_flag_off",
+      "db_prefix": "qa7410_m_growth_time_flag_off_",
+      "db_suffix_regex": "[a-f0-9]{12}",
+      "separate_db_instance": true,
+      "separate_php_process": true
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "valid_zero",
+      "db_prefix": "qa7410_m_growth_valid_zero_",
+      "db_suffix_regex": "[a-f0-9]{12}",
+      "separate_db_instance": true,
+      "separate_php_process": true
+    }
+  ],
+  "growth_spool_fixtures": {
+    "positive": [
+      {
+        "name": "ev-202612052110.log",
+        "path": "fixtures/GROWTH-01/positive/ev-202612052110.log",
+        "bytes": 622,
+        "sha256": "0da1120b45644c8950b762677645daf417a7fe01741af5fee4a682c3fdbd83d8",
+        "records": 5
+      },
+      {
+        "name": "ev-202612052111.log",
+        "path": "fixtures/GROWTH-01/positive/ev-202612052111.log",
+        "bytes": 376,
+        "sha256": "afceada637b68b4ebde09c6eaf14f2d3e872fdc88770b5ecf79b03b42bf19490",
+        "records": 3
+      },
+      {
+        "name": "ev-202612052112.log",
+        "path": "fixtures/GROWTH-01/positive/ev-202612052112.log",
+        "bytes": 267,
+        "sha256": "a65978468bcbb508e0bf18d7b1ba3a83d2d9e6d7b911c1b990dd22afed90722c",
+        "records": 2
+      }
+    ],
+    "legacy_only": [
+      {
+        "name": "ev-202612052110.log",
+        "path": "fixtures/GROWTH-01/legacy_only/ev-202612052110.log",
+        "bytes": 122,
+        "sha256": "2c3472d9f4efd6742d7e55690ce2960e574d42102afa9bb1fa3e320d3d83703d",
+        "records": 1
+      },
+      {
+        "name": "ev-202612052112.log",
+        "path": "fixtures/GROWTH-01/legacy_only/ev-202612052112.log",
+        "bytes": 130,
+        "sha256": "9969dfcfae5a376e0539571df0e4f5ef4ea46b589be040bdca34c263380c9552",
+        "records": 1
+      }
+    ],
+    "anonymous_only": [
+      {
+        "name": "ev-202612052110.log",
+        "path": "fixtures/GROWTH-01/anonymous_only/ev-202612052110.log",
+        "bytes": 113,
+        "sha256": "0e73e8af0d6a2dfb06f6d2d8cf3d91558505445bde96d68b033bdfcbd13f1459",
+        "records": 1
+      },
+      {
+        "name": "ev-202612052111.log",
+        "path": "fixtures/GROWTH-01/anonymous_only/ev-202612052111.log",
+        "bytes": 120,
+        "sha256": "a3211275cdab08a74d13c529cdeaf2095a3707818e7e7a08c06c10f1ed11c47c",
+        "records": 1
+      }
+    ],
+    "time_flag_off": [
+      {
+        "name": "ev-202612052110.log",
+        "path": "fixtures/GROWTH-01/time_flag_off/ev-202612052110.log",
+        "bytes": 622,
+        "sha256": "0da1120b45644c8950b762677645daf417a7fe01741af5fee4a682c3fdbd83d8",
+        "records": 5
+      },
+      {
+        "name": "ev-202612052111.log",
+        "path": "fixtures/GROWTH-01/time_flag_off/ev-202612052111.log",
+        "bytes": 376,
+        "sha256": "afceada637b68b4ebde09c6eaf14f2d3e872fdc88770b5ecf79b03b42bf19490",
+        "records": 3
+      },
+      {
+        "name": "ev-202612052112.log",
+        "path": "fixtures/GROWTH-01/time_flag_off/ev-202612052112.log",
+        "bytes": 267,
+        "sha256": "a65978468bcbb508e0bf18d7b1ba3a83d2d9e6d7b911c1b990dd22afed90722c",
+        "records": 2
+      }
+    ],
+    "valid_zero": [
+      {
+        "name": "ev-202612052110.log",
+        "path": "fixtures/GROWTH-01/valid_zero/ev-202612052110.log",
+        "bytes": 129,
+        "sha256": "2509d6e6ece3fdab4373fead26ed3a863b225e87bfcf0c0934166266c577a516",
+        "records": 1
+      }
+    ]
+  },
+  "execution_authorization": "QA74-10 explicitly authorizes only the three previously prepared bounded cases and their named variants; prior PREPARED_ONLY artifact is preserved unchanged.",
+  "application_candidate_changed": false,
+  "native_source_changed": false
+}

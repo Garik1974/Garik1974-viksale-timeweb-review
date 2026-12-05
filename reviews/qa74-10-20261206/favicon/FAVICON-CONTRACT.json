@@ -1,0 +1,87 @@
+{
+  "schema": "viksale.qa7410.favicon-contract/v1",
+  "checked_at_utc": "2026-12-05T23:37:26+00:00",
+  "checked_at_moscow": "2026-12-06T02:37:26+03:00",
+  "baseline_candidate_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "baseline_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "status": "PASS_SOURCE_CANDIDATE_READY_RUNTIME_PENDING",
+  "canonical": {
+    "source": {
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+      "git_blob": "7de9cb3ff98de76a6ff374386a2e977e66898b6e",
+      "method": "Fresh connected GitHub base64 file read; decoded SHA256/Git blob/ICO checked; exact bytes copied into isolated candidate overlay.",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/assets/img/favicon/favicon.ico"
+    },
+    "candidate_path": "candidate/assets/img/favicon/favicon.ico",
+    "request_path": "/assets/img/favicon/favicon.ico"
+  },
+  "original_ICO_format": {
+    "reserved": 0,
+    "type": 1,
+    "image_count": 3,
+    "embedded_PNG_sizes": [
+      16,
+      32,
+      48
+    ],
+    "bit_depth": 32,
+    "entry_bounds_valid": true
+  },
+  "native_HTML": {
+    "route": "/market/",
+    "guest": true,
+    "native_root_selector": "#vss[data-api=\"/api/v7/shop/\"]",
+    "dispatch_chain": [
+      "accepted lib/VsPublicBrowse.php vsBrowseDispatch",
+      "templates/market.php",
+      "vsBrowseRenderPage",
+      "lib_layout.php vsPage"
+    ],
+    "icon_link": {
+      "rel": "icon",
+      "href": "/assets/img/favicon/favicon.ico",
+      "sizes": "48x48"
+    },
+    "source_expression": "$basePrefix = rtrim(VS_BASE_PATH, '/') . '/'; <link rel=\"icon\" href=\"<?= $basePrefix ?>assets/img/favicon/favicon.ico\" sizes=\"48x48\">",
+    "consumer_files_unchanged": true,
+    "login_or_OTP_required": false,
+    "runtime_HTML_200_not_yet_claimed": true
+  },
+  "root_route": {
+    "path": "/favicon.ico",
+    "changed": false,
+    "alias_created": false,
+    "status": "BLOCKED_ORIGINAL_ROUTE_MAPPING_NOT_ESTABLISHED",
+    "observed_browser_requests_will_be_recorded_separately": true
+  },
+  "browser_receipt": {
+    "probe": "browser_probe.py",
+    "entry_point": "run_favicon_probe(browser, runtime, report, out)",
+    "using_existing_QA748_Browser": true,
+    "required_gates": [
+      "FAVICON_NATIVE_HTML_LINK",
+      "FAVICON_AUTOMATIC_BROWSER_REQUEST",
+      "FAVICON_BROWSER_RESPONSE_BYTES",
+      "FAVICON_GATEWAY_CORRELATION"
+    ],
+    "actual_MIME_reported": true,
+    "accepted_ICO_MIME_types": [
+      "image/vnd.microsoft.icon",
+      "image/x-icon"
+    ],
+    "automatic_loading_and_diagnostic_fetch_distinct": true,
+    "automatic_absence_blocks_aggregate": true,
+    "allowed_diagnostic_fallback": "One same-origin browser GET of the exact native link after auto wait/body-capture limitation, separately labeled; cannot close missing auto gate.",
+    "response_body_source": "CDP Network.getResponseBody for recorded requestId; diagnostic fetch also compares browser WebCrypto SHA256 when used.",
+    "raw_HTML_and_binary_response_persistence": false
+  },
+  "source_validation": "PASS",
+  "browser_runtime_status": "PENDING_ROOT_OWNED_ISOLATED_EXECUTION",
+  "unrelated_auth_theme_green_reference_gaps_unchanged": true,
+  "production_Timeweb_or_domain_changes": false
+}

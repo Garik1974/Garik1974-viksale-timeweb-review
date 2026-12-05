@@ -1,0 +1,85 @@
+{
+  "schema": "viksale.qa7410.independent-frozen-input-verification/v1",
+  "status": "PASS_EXACT_FROZEN_ARTIFACTS",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T23:45:42.663086+00:00",
+  "checked_at_moscow": "2026-12-06T02:45:42.663086+03:00",
+  "root_freeze": {
+    "path": "runtime/RUNTIME-FREEZE.json",
+    "bytes": 1441,
+    "sha256": "55ae55481483eaa4eccb334f472a8e7cc7bb0a98ee426403afb1b0c00dd32882"
+  },
+  "frozen_files": [
+    {
+      "path": "runtime/dispatch.py",
+      "bytes": 7962,
+      "sha256": "06682d67005ee1ffa01530ea31ce927406a1af931224a129369146e4573de6a8"
+    },
+    {
+      "path": "runtime/run_cases.py",
+      "bytes": 12365,
+      "sha256": "eeca6155ff8507a0d4467cfdb8449f5e2c105caade691a2930f4ea4616b07cfa"
+    },
+    {
+      "path": "runtime/qa7410-no-install.yml",
+      "bytes": 1213,
+      "sha256": "35eb5bdcd94b9d04904607f6aefd1d857a04c9be6bde732cd3b8af29cfa90ab7"
+    },
+    {
+      "path": "runtime/INPUT-MANIFEST.json",
+      "bytes": 8677,
+      "sha256": "a37f69587aa5062004b9131703fc8ece503dc37ec9c2ae4d5a2f5eba5809e946"
+    },
+    {
+      "path": "runtime/qa7410-input.zip",
+      "bytes": 264053,
+      "sha256": "b122a5183f10a2efaf9480409b94958ca9db9ca46be77571ad1c9441654a920f"
+    }
+  ],
+  "request": {
+    "path": "runtime/REQUEST-001.json",
+    "bytes": 287,
+    "sha256": "2e8b8405b4ce05e29491d0164f2556bb288179ddcf21665ae28aea23f865924a"
+  },
+  "archive_total_entries": 44,
+  "archive_payload_members": 43,
+  "archive_uncompressed_total_bytes": 687845,
+  "member_bytes_equal_package": true,
+  "python_AST_files": [
+    "browser_probe.py",
+    "environment/baseline_shop_runtime.py",
+    "environment/linux_flow.py",
+    "environment/mail_receiver.py",
+    "favicon_worker.py",
+    "metrics_worker.py",
+    "webdriver.py",
+    "dispatch.py",
+    "run_cases.py"
+  ],
+  "author_freezes": [
+    {
+      "path": "favicon/DELIVERY-FREEZE.json",
+      "bytes": 2267,
+      "sha256": "c2fae42213a5bdadf8fc2eb7710e44cb6cde5edc0aa61d7ebedc40d8ac3ed52d"
+    },
+    {
+      "path": "metrics/DELIVERY-MANIFEST.json",
+      "bytes": 4687,
+      "sha256": "69a525ab371b562e91b999399cbaf0095f9966d12405d4836adea81ee0e54739"
+    }
+  ],
+  "author_metrics_payload_exact_files": 24,
+  "author_favicon_probe_and_candidate_manifest_exact": true,
+  "new_candidate_native_files": 141,
+  "new_candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "unchanged_baseline_native_files": 140,
+  "QA748_gateway_and_webdriver_byte_unchanged": true,
+  "metric_case_variants": 10,
+  "guest_favicon_case": 1,
+  "dispatcher_and_workflow_seconds": [
+    3300,
+    3600
+  ],
+  "application_or_runtime_execution_by_reviewer": 0,
+  "raw_application_or_secret_source_exported": false
+}

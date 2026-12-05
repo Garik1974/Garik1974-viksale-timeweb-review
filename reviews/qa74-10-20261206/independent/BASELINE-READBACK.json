@@ -1,0 +1,368 @@
+{
+  "schema": "viksale.qa7410.independent-baseline-readback/v1",
+  "status": "PASS_SOURCE_IDENTITIES_ONLY",
+  "reviewer": "/root/device",
+  "baseline_report_commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+  "review_repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "baseline_candidate_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "baseline_candidate_native_files": 140,
+  "baseline_candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "read_windows": {
+    "baseline": {
+      "start_utc": "2026-12-05 23:29:49 UTC",
+      "end_utc": "2026-12-05 23:29:50 UTC"
+    },
+    "native": {
+      "start_utc": "2026-12-05 23:30:23 UTC",
+      "end_utc": "2026-12-05 23:30:23 UTC"
+    }
+  },
+  "method": "Fresh connector full-file reads at immutable commits; decoded UTF-8/base64 byte length and SHA-256 independently computed. Native file bytes, SHA and Git blob compared to published QA749 pins. No application, SQL or browser execution.",
+  "baseline_files": [
+    {
+      "path": "QA74-9-REPORT.md",
+      "bytes": 12385,
+      "sha256": "726bce2110b03870eb8c057c6a60fa8b9396bb737adee997560604f429c4a876",
+      "git_blob": "3d10200d97404583bb9773fb87012132daf4a0e0",
+      "encoding": "utf-8",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "repository_path": "reviews/qa74-9-20261206/QA74-9-REPORT.md"
+    },
+    {
+      "path": "SOURCE-AND-INPUT-INDEX.json",
+      "bytes": 3076,
+      "sha256": "835e81dfb836e5b4d353a39a7c62fbe6e6abdd2e93cac7c57c8b090316db5e7f",
+      "git_blob": "77bfcb2b3f73d01cdff23734623ae247198b082d",
+      "encoding": "utf-8",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "repository_path": "reviews/qa74-9-20261206/SOURCE-AND-INPUT-INDEX.json"
+    },
+    {
+      "path": "metrics/ISOLATED-TEST-PLAN.json",
+      "bytes": 34215,
+      "sha256": "5a16580452ed16a8acd5389552dfd8e1231bf451478978393368e3bdc8fbc689",
+      "git_blob": "1a12ed158ca78fc14b6c4213a36d22e8a8084247",
+      "encoding": "utf-8",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "repository_path": "reviews/qa74-9-20261206/metrics/ISOLATED-TEST-PLAN.json"
+    },
+    {
+      "path": "metrics/CONTRACTS.json",
+      "bytes": 28794,
+      "sha256": "18a48b595c8ff11e952f9ad0ac4c79141aa51f0ed25aad495cdfe8aec0fbe3e8",
+      "git_blob": "741262b23e8e9c9ac1c9c85e3aa229ba125c9f7f",
+      "encoding": "utf-8",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "repository_path": "reviews/qa74-9-20261206/metrics/CONTRACTS.json"
+    },
+    {
+      "path": "metrics/SCHEMA-BLOCKS.json",
+      "bytes": 10843,
+      "sha256": "54c1c234aef432c395b2c24982c4f48d9c303c01ccf941e783ba2fbc2e3fd7d1",
+      "git_blob": "f66c03ca8d2bdfd29c5bb0b5c6dfd2de7096beb2",
+      "encoding": "utf-8",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "repository_path": "reviews/qa74-9-20261206/metrics/SCHEMA-BLOCKS.json"
+    },
+    {
+      "path": "metrics/SOURCE-PINS.json",
+      "bytes": 41732,
+      "sha256": "45b596134fdda4190f7b72ec7aec83600f67a9ab85ad4cbb94f442587dd19ed9",
+      "git_blob": "9beb2171300de281a7f6dac7bba801a9cbc921be",
+      "encoding": "utf-8",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "repository_path": "reviews/qa74-9-20261206/metrics/SOURCE-PINS.json"
+    },
+    {
+      "path": "metrics/DELIVERY-FREEZE.json",
+      "bytes": 2985,
+      "sha256": "876900a665a376e6d2be3c0b8eaa0877a4b87992236c133340653d000a3bebc0",
+      "git_blob": "41e62c9d43b0265a62731c47117f410d614f3cc9",
+      "encoding": "utf-8",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "repository_path": "reviews/qa74-9-20261206/metrics/DELIVERY-FREEZE.json"
+    },
+    {
+      "path": "appearance/FAVICON-CONTRACT.json",
+      "bytes": 2976,
+      "sha256": "cb4b8c2f09bb421e7bb4b9ae098ab513169365a012478ee94697b93ec72ca61f",
+      "git_blob": "9b0b8fb602c03d77634277d8f1276d1a2d1f5d44",
+      "encoding": "utf-8",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "repository_path": "reviews/qa74-9-20261206/appearance/FAVICON-CONTRACT.json"
+    },
+    {
+      "path": "appearance/SOURCE-PINS.json",
+      "bytes": 20152,
+      "sha256": "83d5e8b3046a326787ee2ed7e6de86067489ce2611f7ed72da6a50546bab4bd1",
+      "git_blob": "b4ca4b0cf90cdd1176941410b97b6c08caaa4ad0",
+      "encoding": "utf-8",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "repository_path": "reviews/qa74-9-20261206/appearance/SOURCE-PINS.json"
+    },
+    {
+      "path": "appearance/DELIVERY-FREEZE.json",
+      "bytes": 2324,
+      "sha256": "486ff04008b26ff7d690133d71d72c681114bf31b40ce88a2c1bcdeaa5739d67",
+      "git_blob": "ef22980f83c8fb81e3d48c770e6c94c1885a720a",
+      "encoding": "utf-8",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "repository_path": "reviews/qa74-9-20261206/appearance/DELIVERY-FREEZE.json"
+    }
+  ],
+  "native_files": [
+    {
+      "path": "lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "git_blob": "b6998cabc6fc577008be5667b84661fbb4acc5e7",
+      "encoding": "utf-8",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "expected_pin_match": true
+    },
+    {
+      "path": "lib/dash/config59.php",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+      "git_blob": "f077ae18a3d0b8a9f6de7d686db0bc3eae64afd0",
+      "encoding": "utf-8",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "expected_pin_match": true
+    },
+    {
+      "path": "lib/growth/Core.php",
+      "bytes": 21010,
+      "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+      "git_blob": "020174acd982780b377117161533df22ad056c50",
+      "encoding": "utf-8",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "expected_pin_match": true
+    },
+    {
+      "path": "lib/growth/Stat.php",
+      "bytes": 36060,
+      "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+      "git_blob": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948",
+      "encoding": "utf-8",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "expected_pin_match": true
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "bytes": 15805,
+      "sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+      "git_blob": "cc34305f54416b603d3b0113f5174ae1a52263cd",
+      "encoding": "utf-8",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "expected_pin_match": true
+    },
+    {
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "bytes": 13866,
+      "sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "git_blob": "4379d2a0134d326322402c8481633e9c293ddc5d",
+      "encoding": "utf-8",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "expected_pin_match": true
+    },
+    {
+      "path": "assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+      "git_blob": "7de9cb3ff98de76a6ff374386a2e977e66898b6e",
+      "encoding": "base64",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "expected_pin_match": true
+    }
+  ],
+  "exact_selected_DDL_checks": [
+    {
+      "table": "vs_dash_online",
+      "source_path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+      "start_line": 7,
+      "end_line": 12,
+      "bytes": 512,
+      "sha256": "4f71b52e10db06f9df63fd4cbdcb7450f49512a18e87e8bbb126406866c59800",
+      "exact": true
+    },
+    {
+      "table": "vs_dash_seen_day",
+      "source_path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+      "start_line": 15,
+      "end_line": 19,
+      "bytes": 218,
+      "sha256": "c67affff3cb9f91a0fc23c2c7cf4e65fe7fc6b4ec4a2389fd89512f0838bacd7",
+      "exact": true
+    },
+    {
+      "table": "vs_dash_ad_src",
+      "source_path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+      "start_line": 22,
+      "end_line": 28,
+      "bytes": 360,
+      "sha256": "690ce7780813db4f850d34d3dc150921d4e03215a6be7627e587dc40c0caad36",
+      "exact": true
+    },
+    {
+      "table": "vsg_settings",
+      "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 7,
+      "end_line": 12,
+      "bytes": 282,
+      "sha256": "853a24f6f5a3f32843af2641b2d5df1b6bbc70c75e2ca6211e53d7e9ae722569",
+      "exact": true
+    },
+    {
+      "table": "vsg_stat_day",
+      "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 158,
+      "end_line": 166,
+      "bytes": 812,
+      "sha256": "7810634155c1c9371b19929fd4bcfccfd43ac14d349da3c06eca2d9c8187cd10",
+      "exact": true
+    },
+    {
+      "table": "vsg_stat_vis",
+      "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 168,
+      "end_line": 173,
+      "bytes": 375,
+      "sha256": "f2517cc2b40d58f7e571ce5af4a4060a9b850553b53e66a71a64e524cb9c6978",
+      "exact": true
+    },
+    {
+      "table": "vsg_stat_pv",
+      "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 175,
+      "end_line": 183,
+      "bytes": 594,
+      "sha256": "7d949919589e5612f2834fbf78fea7561b86bd8e30ac194075be06dd4c321f65",
+      "exact": true
+    },
+    {
+      "table": "vsg_stat_game",
+      "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 185,
+      "end_line": 192,
+      "bytes": 337,
+      "sha256": "4bc82d77f061ca1e0bc165b76e9ce4e2c4134ced09e576a3d9050550e78b5b57",
+      "exact": true
+    },
+    {
+      "table": "vsg_stat_src",
+      "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 194,
+      "end_line": 200,
+      "bytes": 339,
+      "sha256": "bfcf3aa6924eca875bddc9596335a6739b3a291a76ed00c056b8c139a55c1a3f",
+      "exact": true
+    },
+    {
+      "table": "vsg_stat_pages",
+      "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 202,
+      "end_line": 208,
+      "bytes": 435,
+      "sha256": "bef914302d256a26198468c4fe09ab537ec198eceb019bc7c30223e25552d2e1",
+      "exact": true
+    },
+    {
+      "table": "vsg_stat_health",
+      "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 229,
+      "end_line": 239,
+      "bytes": 668,
+      "sha256": "3650d2258ca07f2b8ebb5fdf302cc063acb29c34ec21aaad625b17c17e97eed3",
+      "exact": true
+    }
+  ],
+  "synthetic_spool_checks": [
+    {
+      "name": "ev-202612052110.log",
+      "bytes": 622,
+      "sha256": "0da1120b45644c8950b762677645daf417a7fe01741af5fee4a682c3fdbd83d8",
+      "record_count": 5,
+      "exact": true
+    },
+    {
+      "name": "ev-202612052111.log",
+      "bytes": 376,
+      "sha256": "afceada637b68b4ebde09c6eaf14f2d3e872fdc88770b5ecf79b03b42bf19490",
+      "record_count": 3,
+      "exact": true
+    },
+    {
+      "name": "ev-202612052112.log",
+      "bytes": 267,
+      "sha256": "a65978468bcbb508e0bf18d7b1ba3a83d2d9e6d7b911c1b990dd22afed90722c",
+      "record_count": 2,
+      "exact": true
+    }
+  ],
+  "authorization_boundary": {
+    "historical_plan_status": "PREPARED_ONLY_NOT_EXECUTED",
+    "current_user_authorization": [
+      "ACT-01",
+      "ADSRC-01",
+      "GROWTH-01",
+      "native canonical favicon browser check"
+    ],
+    "historical_status_does_not_require_new_permission": true,
+    "preexecution_gate": "PENDING_FROZEN_RUNTIME_AND_CANDIDATE",
+    "runtime_execution_delegated_to": "/root",
+    "runtime_execution_by_reviewer": 0
+  },
+  "favicon_boundary": {
+    "only_candidate_delta": "assets/img/favicon/favicon.ico",
+    "bytes": 7522,
+    "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+    "root_favicon_alias_allowed": false,
+    "expected_native_HTML_link": "<link rel=\"icon\" href=\"<?= $basePrefix ?>assets/img/favicon/favicon.ico\" sizes=\"48x48\">",
+    "auto_browser_load_and_explicit_fetch_must_be_separate": true
+  },
+  "operational_claims": {
+    "new_full_P59_metric_availability": false,
+    "new_original_device_policy_coverage": false,
+    "Timeweb": "HOLD"
+  },
+  "actions": {
+    "application_runs": 0,
+    "browser_runs": 0,
+    "SQL_execution": 0,
+    "database_changes": 0,
+    "candidate_edits": 0,
+    "software_installations": 0,
+    "remote_dispatch": 0,
+    "Timeweb_actions": 0,
+    "external_delivery": 0,
+    "payments": 0
+  }
+}

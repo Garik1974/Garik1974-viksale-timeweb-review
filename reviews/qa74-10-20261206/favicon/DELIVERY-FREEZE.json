@@ -1,0 +1,65 @@
+{
+  "schema": "viksale.qa7410.favicon-delivery-freeze/v1",
+  "status": "FROZEN_SOURCE_OVERLAY_AND_PROBE_FOR_ROOT_REVIEW",
+  "owner": "/root/panel",
+  "frozen_at_utc": "2026-12-05T23:39:15+00:00",
+  "frozen_at_moscow": "2026-12-06T02:39:15+03:00",
+  "baseline_candidate_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "baseline_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "native_delta_files": 1,
+  "baseline_files_byte_preserved": 140,
+  "candidate_native_files": 141,
+  "files": [
+    {
+      "path": "BASELINE-PRESERVATION.json",
+      "bytes": 2447,
+      "sha256": "1313564f0c67374d3ed6814e7ba10dba3ab487310fb9122c7b3b691cb0c7457a"
+    },
+    {
+      "path": "FAVICON-CONTRACT.json",
+      "bytes": 3592,
+      "sha256": "cce2d70b1ddbe5dc3f58e52bfae6f6f4d28aa94eba62c32177d8eb39e98cb879"
+    },
+    {
+      "path": "PROBE-CONTRACT.md",
+      "bytes": 7335,
+      "sha256": "1dc18b87fb80e62a6adcf64d461aba5aaa75095f04bd05ae93e049c55db3bc28"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 6597,
+      "sha256": "c10ef9a7e6122fbd6da5d68b0e90c5a41ca13bc0c20f1e66c86b1893faeef939"
+    },
+    {
+      "path": "SOURCE-PINS.json",
+      "bytes": 4569,
+      "sha256": "4d1d5b4f5ca07bea3c7ea5207f0e46fef7baaed8911b6ae711b8572438e1d908"
+    },
+    {
+      "path": "VALIDATION.json",
+      "bytes": 281,
+      "sha256": "a72ad35b27a76ced2d5947ad90c39cf3e3a82190df159d9994e6c9559b9f2542"
+    },
+    {
+      "path": "browser_probe.py",
+      "bytes": 24256,
+      "sha256": "67c99830d31985b86330d80306ae1a8b590f5f9cbdd0aaac232a905b790031d2"
+    },
+    {
+      "path": "candidate/CANDIDATE-PINS.json",
+      "bytes": 29863,
+      "sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45"
+    },
+    {
+      "path": "candidate/assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684"
+    }
+  ],
+  "browser_runtime_status": "PENDING_ROOT_OWNED_EXECUTION",
+  "runtime_or_Actions_launched_by_author": false,
+  "independent_review_of_own_work_claimed": false,
+  "root_favicon_alias_created": false,
+  "Timeweb": "HOLD_NO_REQUESTS"
+}

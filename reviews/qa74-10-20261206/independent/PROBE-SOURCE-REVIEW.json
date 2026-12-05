@@ -1,0 +1,279 @@
+{
+  "schema": "viksale.qa7410.independent-probe-source-review/v1",
+  "status": "PASS_SCOPED_STATIC_REVIEW_PENDING_ROOT_RUNTIME_GATE",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T23:39:37.646693+00:00",
+  "checked_at_moscow": "2026-12-06T02:39:37.646693+03:00",
+  "metrics_freeze": {
+    "path": "metrics/DELIVERY-MANIFEST.json",
+    "bytes": 4687,
+    "sha256": "69a525ab371b562e91b999399cbaf0095f9966d12405d4836adea81ee0e54739"
+  },
+  "metrics_helper": {
+    "path": "metrics/run_case.php",
+    "bytes": 28147,
+    "sha256": "4ca1f5a7ec2553b360cba2e8473ff6a801a1d22f095a15df7c7c67ccdfb27412"
+  },
+  "metrics_files_exact": [
+    {
+      "path": "CASE-MANIFEST.json",
+      "bytes": 7086,
+      "sha256": "a59991be0f63f4e34edbd5e317223b9de5a6b0fff0c569e7b50da21df73b399c",
+      "exact": true
+    },
+    {
+      "path": "PREPARATION-CHECK.json",
+      "bytes": 792,
+      "sha256": "652ccd9fb77fe1575ac324226584508fbbea6fd4dc66d32eb6f53e030e716428",
+      "exact": true
+    },
+    {
+      "path": "README.md",
+      "bytes": 5316,
+      "sha256": "e666af1e10e216e7c520ebdadcb77819ed317654091fd705a1156f8d6828e49d",
+      "exact": true
+    },
+    {
+      "path": "SOURCE-READBACK.json",
+      "bytes": 5328,
+      "sha256": "6b45de4d00ee8e7bd10581c0d9ab717175b47532e136e0dc0e70f897ebf7ef6b",
+      "exact": true
+    },
+    {
+      "path": "fixtures/GROWTH-01/anonymous_only/ev-202612052110.log",
+      "bytes": 113,
+      "sha256": "0e73e8af0d6a2dfb06f6d2d8cf3d91558505445bde96d68b033bdfcbd13f1459",
+      "exact": true
+    },
+    {
+      "path": "fixtures/GROWTH-01/anonymous_only/ev-202612052111.log",
+      "bytes": 120,
+      "sha256": "a3211275cdab08a74d13c529cdeaf2095a3707818e7e7a08c06c10f1ed11c47c",
+      "exact": true
+    },
+    {
+      "path": "fixtures/GROWTH-01/legacy_only/ev-202612052110.log",
+      "bytes": 122,
+      "sha256": "2c3472d9f4efd6742d7e55690ce2960e574d42102afa9bb1fa3e320d3d83703d",
+      "exact": true
+    },
+    {
+      "path": "fixtures/GROWTH-01/legacy_only/ev-202612052112.log",
+      "bytes": 130,
+      "sha256": "9969dfcfae5a376e0539571df0e4f5ef4ea46b589be040bdca34c263380c9552",
+      "exact": true
+    },
+    {
+      "path": "fixtures/GROWTH-01/positive/ev-202612052110.log",
+      "bytes": 622,
+      "sha256": "0da1120b45644c8950b762677645daf417a7fe01741af5fee4a682c3fdbd83d8",
+      "exact": true
+    },
+    {
+      "path": "fixtures/GROWTH-01/positive/ev-202612052111.log",
+      "bytes": 376,
+      "sha256": "afceada637b68b4ebde09c6eaf14f2d3e872fdc88770b5ecf79b03b42bf19490",
+      "exact": true
+    },
+    {
+      "path": "fixtures/GROWTH-01/positive/ev-202612052112.log",
+      "bytes": 267,
+      "sha256": "a65978468bcbb508e0bf18d7b1ba3a83d2d9e6d7b911c1b990dd22afed90722c",
+      "exact": true
+    },
+    {
+      "path": "fixtures/GROWTH-01/time_flag_off/ev-202612052110.log",
+      "bytes": 622,
+      "sha256": "0da1120b45644c8950b762677645daf417a7fe01741af5fee4a682c3fdbd83d8",
+      "exact": true
+    },
+    {
+      "path": "fixtures/GROWTH-01/time_flag_off/ev-202612052111.log",
+      "bytes": 376,
+      "sha256": "afceada637b68b4ebde09c6eaf14f2d3e872fdc88770b5ecf79b03b42bf19490",
+      "exact": true
+    },
+    {
+      "path": "fixtures/GROWTH-01/time_flag_off/ev-202612052112.log",
+      "bytes": 267,
+      "sha256": "a65978468bcbb508e0bf18d7b1ba3a83d2d9e6d7b911c1b990dd22afed90722c",
+      "exact": true
+    },
+    {
+      "path": "fixtures/GROWTH-01/valid_zero/ev-202612052110.log",
+      "bytes": 129,
+      "sha256": "2509d6e6ece3fdab4373fead26ed3a863b225e87bfcf0c0934166266c577a516",
+      "exact": true
+    },
+    {
+      "path": "inputs/DELIVERY-FREEZE.json",
+      "bytes": 2985,
+      "sha256": "876900a665a376e6d2be3c0b8eaa0877a4b87992236c133340653d000a3bebc0",
+      "exact": true
+    },
+    {
+      "path": "inputs/ISOLATED-TEST-PLAN.json",
+      "bytes": 34215,
+      "sha256": "5a16580452ed16a8acd5389552dfd8e1231bf451478978393368e3bdc8fbc689",
+      "exact": true
+    },
+    {
+      "path": "inputs/SCHEMA-BLOCKS.json",
+      "bytes": 10843,
+      "sha256": "54c1c234aef432c395b2c24982c4f48d9c303c01ccf941e783ba2fbc2e3fd7d1",
+      "exact": true
+    },
+    {
+      "path": "run_case.php",
+      "bytes": 28147,
+      "sha256": "4ca1f5a7ec2553b360cba2e8473ff6a801a1d22f095a15df7c7c67ccdfb27412",
+      "exact": true
+    },
+    {
+      "path": "src/lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "exact": true
+    },
+    {
+      "path": "src/lib/dash/config59.php",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+      "exact": true
+    },
+    {
+      "path": "src/lib/growth/Core.php",
+      "bytes": 21010,
+      "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+      "exact": true
+    },
+    {
+      "path": "src/lib/growth/Stat.php",
+      "bytes": 36060,
+      "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+      "exact": true
+    }
+  ],
+  "fixture_plan_projections": [
+    {
+      "variant": "positive",
+      "name": "ev-202612052110.log",
+      "bytes": 622,
+      "sha256": "0da1120b45644c8950b762677645daf417a7fe01741af5fee4a682c3fdbd83d8",
+      "exact_plan_projection": true
+    },
+    {
+      "variant": "positive",
+      "name": "ev-202612052111.log",
+      "bytes": 376,
+      "sha256": "afceada637b68b4ebde09c6eaf14f2d3e872fdc88770b5ecf79b03b42bf19490",
+      "exact_plan_projection": true
+    },
+    {
+      "variant": "positive",
+      "name": "ev-202612052112.log",
+      "bytes": 267,
+      "sha256": "a65978468bcbb508e0bf18d7b1ba3a83d2d9e6d7b911c1b990dd22afed90722c",
+      "exact_plan_projection": true
+    },
+    {
+      "variant": "legacy_only",
+      "name": "ev-202612052110.log",
+      "bytes": 122,
+      "sha256": "2c3472d9f4efd6742d7e55690ce2960e574d42102afa9bb1fa3e320d3d83703d",
+      "exact_plan_projection": true
+    },
+    {
+      "variant": "legacy_only",
+      "name": "ev-202612052112.log",
+      "bytes": 130,
+      "sha256": "9969dfcfae5a376e0539571df0e4f5ef4ea46b589be040bdca34c263380c9552",
+      "exact_plan_projection": true
+    },
+    {
+      "variant": "anonymous_only",
+      "name": "ev-202612052110.log",
+      "bytes": 113,
+      "sha256": "0e73e8af0d6a2dfb06f6d2d8cf3d91558505445bde96d68b033bdfcbd13f1459",
+      "exact_plan_projection": true
+    },
+    {
+      "variant": "anonymous_only",
+      "name": "ev-202612052111.log",
+      "bytes": 120,
+      "sha256": "a3211275cdab08a74d13c529cdeaf2095a3707818e7e7a08c06c10f1ed11c47c",
+      "exact_plan_projection": true
+    },
+    {
+      "variant": "time_flag_off",
+      "name": "ev-202612052110.log",
+      "bytes": 622,
+      "sha256": "0da1120b45644c8950b762677645daf417a7fe01741af5fee4a682c3fdbd83d8",
+      "exact_plan_projection": true
+    },
+    {
+      "variant": "time_flag_off",
+      "name": "ev-202612052111.log",
+      "bytes": 376,
+      "sha256": "afceada637b68b4ebde09c6eaf14f2d3e872fdc88770b5ecf79b03b42bf19490",
+      "exact_plan_projection": true
+    },
+    {
+      "variant": "time_flag_off",
+      "name": "ev-202612052112.log",
+      "bytes": 267,
+      "sha256": "a65978468bcbb508e0bf18d7b1ba3a83d2d9e6d7b911c1b990dd22afed90722c",
+      "exact_plan_projection": true
+    },
+    {
+      "variant": "valid_zero",
+      "name": "ev-202612052110.log",
+      "bytes": 129,
+      "sha256": "2509d6e6ece3fdab4373fead26ed3a863b225e87bfcf0c0934166266c577a516",
+      "exact_plan_projection": true
+    }
+  ],
+  "native_exact_sources": 4,
+  "cases": 10,
+  "native_DDL_blocks_independently_verified": 11,
+  "helper_review": {
+    "native_function_boundary": "ACT:vsdTouch→native SELECT; ADSRC:vsdAdSource→vsdSuspicious network branch; GROWTH:exact root Stat/Core→vsdAverageTime. No application bootstrap/login/publication/receiver/cron/notifications/payments.",
+    "new_access_fixture": false,
+    "negative_variants": "ACT bot/no-session/absent and GROWTH legacy/anonymous/time-off/valid-zero preserved.",
+    "safe_output": "Scoped private result path checked before pin stage; raw warnings/errors/identifiers omitted.60k JSON bound; fixed source_file and SQLSTATE/numeric code projection.",
+    "cleanup_boundary": "Helper removes owned sessions/spool/www/errorlog. DB/server/process/network cleanup must still be checked in root wrapper.",
+    "namespace_claim": "REQUIRED_FROM_ROOT_WRAPPER; no fabricated measured proof.",
+    "PHP_or_SQL_executed_by_reviewer": false
+  },
+  "favicon_candidate": {
+    "manifest": {
+      "path": "favicon/candidate/CANDIDATE-PINS.json",
+      "bytes": 29863,
+      "sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45"
+    },
+    "icon": {
+      "path": "favicon/candidate/assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684"
+    },
+    "new_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "native_files": 141,
+    "unchanged_base_descriptors": 140,
+    "only_new_native_path": "public_html/assets/img/favicon/favicon.ico",
+    "root_alias": false
+  },
+  "favicon_probe": {
+    "pin": {
+      "path": "favicon/browser_probe.py",
+      "bytes": 24256,
+      "sha256": "67c99830d31985b86330d80306ae1a8b590f5f9cbdd0aaac232a905b790031d2"
+    },
+    "freeze_status": "DRAFT_AUTHOR_DOCUMENTATION_PENDING",
+    "python_AST": "PASS",
+    "reviewed": "Guest native market route and accepted layout root/link; native HTML body+DOM match; auto request separate from diagnostic fetch; status/MIME/CDP body/pinned gateway hashes; bounded output and finite enums; no login/DOM mutations.",
+    "evidence_boundary": "If automatic CDP body unavailable, diagnostic body is explicitly a different request. Do not describe its SHA as the automatic response SHA. Auto absence stays BLOCKED.",
+    "browser_executed_by_reviewer": false
+  },
+  "preexecution_gate": "PENDING_ROOT_WORKFLOW_CAPABILITY_NAMESPACE_COORDINATOR_GUEST_FIXTURE_CLEANUP_AND_FROZEN_PACKAGE",
+  "remaining_component_blockers": []
+}

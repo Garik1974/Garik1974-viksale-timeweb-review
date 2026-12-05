@@ -1,0 +1,36 @@
+{
+  "schema": "viksale.qa744.readonly-actions/v1",
+  "compiled_at_utc": "2026-12-05T19:20:44.964049+00:00",
+  "route": "EXISTING_CONNECTED_EDGE_AUTHENTICATED_TIMEWEB_PANEL",
+  "read_pages": [
+    "https://hosting.timeweb.ru/sites",
+    "https://hosting.timeweb.ru/mysql",
+    "https://hosting.timeweb.ru/crontab",
+    "https://hosting.timeweb.ru/backup",
+    "https://hosting.timeweb.ru/mailman"
+  ],
+  "recovery": "Existing site-tab operation exceeded dispatch deadline; fresh agent tab in the same connected browser succeeded; failed attempt is not target evidence.",
+  "credential_requests": 0,
+  "new_access_or_permissions": 0,
+  "target_application_http_requests": 0,
+  "handler_capability_requests": 0,
+  "ssh_commands": 0,
+  "sql_connections": 0,
+  "business_database_rows_read": 0,
+  "file_database_or_setting_writes": 0,
+  "mail_sent_or_queued": 0,
+  "backup_create_download_or_restore": 0,
+  "domain_switches": 0,
+  "new_sandbox_or_actions_runs": 0,
+  "read_only_panel_views_performed": true,
+  "safe_projection_only_published": true,
+  "raw_browser_snapshots_published": false,
+  "unknown_private_configuration_or_content_read": false,
+  "limits": [
+    "No API/CLI equivalence to web context is inferred.",
+    "Six database DOM rows/four tables are not database counts.",
+    "Zero visible Cron rows is not a complete consumer registry.",
+    "Backup dates were not recognized; their absence is not established.",
+    "No mail labels in the selected projection does not establish absence of a closed route."
+  ]
+}

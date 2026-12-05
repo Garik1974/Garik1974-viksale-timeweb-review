@@ -1,0 +1,263 @@
+{
+  "schema": "viksale.qa744.independent.final-review/v1",
+  "status": "PASS",
+  "reviewer": "qa744_independent",
+  "reviewed_at_utc": "2026-12-05T19:24:29.961766+00:00",
+  "reviewed_at_moscow": "2026-12-05T22:24:29.961766+03:00",
+  "decision": "HOLD",
+  "installation_admission": "BLOCKED",
+  "must_fix": [],
+  "review_scope": "Final root decision report,matrix,HOLD gates,exact inputs/read-only actions/status,journal and supplied baseline/live evidence; document and byte review only, no target browser access or runtime test replay.",
+  "reviewed_input_count": 20,
+  "reviewed_inputs": [
+    {
+      "local_relative_path": "BUILD-JOURNAL-ENTRY.md",
+      "intended_repository_path": "reviews/qa74-4-20261205/BUILD-JOURNAL-ENTRY.md",
+      "bytes": 3757,
+      "sha256": "00ba8c52945d54a3ccad4c701741fe53bf03f4c27d1018d569fc7ef31bd130af"
+    },
+    {
+      "local_relative_path": "BUILD-JOURNAL-QA72.md",
+      "intended_repository_path": "reviews/qa72-main32-20261205/BUILD-JOURNAL-QA72.md",
+      "bytes": 53100,
+      "sha256": "56de27a88eb18223dc736f2e816cc0b86393c805079f80dd6d5a9c7acb8ce9b2"
+    },
+    {
+      "local_relative_path": "EXACT-INPUTS-AND-ROLLBACK-SCOPE.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/EXACT-INPUTS-AND-ROLLBACK-SCOPE.json",
+      "bytes": 9659,
+      "sha256": "5b6d29944c949a30536f199705dd58e8463453fd39f6fd2458d759daac998bc0"
+    },
+    {
+      "local_relative_path": "HOLD-REQUIRED-EVIDENCE.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/HOLD-REQUIRED-EVIDENCE.json",
+      "bytes": 10305,
+      "sha256": "f24bf952232de26d57551b06b1c57df0e1601b03bd37850aad34fb16112c2e4e"
+    },
+    {
+      "local_relative_path": "JOURNAL-PREFIX-VERIFICATION.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/JOURNAL-PREFIX-VERIFICATION.json",
+      "bytes": 577,
+      "sha256": "093b03b21273845dc4c81ac7c6f7cc9b94091dae89e623844207d4ddc528866b"
+    },
+    {
+      "local_relative_path": "QA74-4-ADMISSION-REPORT.md",
+      "intended_repository_path": "reviews/qa74-4-20261205/QA74-4-ADMISSION-REPORT.md",
+      "bytes": 33026,
+      "sha256": "f35b73b34ba41adcd5ca1631de763e1047a99850b9d798f82c3182820695ef26"
+    },
+    {
+      "local_relative_path": "READ-ONLY-ACTIONS.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/READ-ONLY-ACTIONS.json",
+      "bytes": 1527,
+      "sha256": "0b0aa863986bb70d1e70e697dc84988efdf88e6c63cd0c9213dc3a5f758e3e93"
+    },
+    {
+      "local_relative_path": "READINESS-MATRIX.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/READINESS-MATRIX.json",
+      "bytes": 30209,
+      "sha256": "3500142a0ef8f6b050eab0723a902d8d81d27b3053486565d447a19020821f31"
+    },
+    {
+      "local_relative_path": "STATUS.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/STATUS.json",
+      "bytes": 843,
+      "sha256": "9a3209e1dc2eb0a87c57b5f95d9da5b8ee7563eb13222567c618716894c70510"
+    },
+    {
+      "local_relative_path": "independent/BASELINE-INDEPENDENT-REVIEW.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/independent/BASELINE-INDEPENDENT-REVIEW.json",
+      "bytes": 23517,
+      "sha256": "cbf9eb84c1e707c9b2275f65170af80a851c582ab14fdd9a0cce092ad67a5aa9"
+    },
+    {
+      "local_relative_path": "independent/BASELINE-INDEPENDENT-REVIEW.md",
+      "intended_repository_path": "reviews/qa74-4-20261205/independent/BASELINE-INDEPENDENT-REVIEW.md",
+      "bytes": 5797,
+      "sha256": "d2a56ddae2cf5b88657b273e9f376a84815f1563e673628aa3816e9f35f1ff52"
+    },
+    {
+      "local_relative_path": "independent/HASH-AND-ROLLBACK-REVIEW.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/independent/HASH-AND-ROLLBACK-REVIEW.json",
+      "bytes": 8942,
+      "sha256": "e5ef9403dbfb383904dff9a17da8652af67865cd4184a21473d42611fe447343"
+    },
+    {
+      "local_relative_path": "independent/LIVE-READONLY-INDEPENDENT-REVIEW.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/independent/LIVE-READONLY-INDEPENDENT-REVIEW.json",
+      "bytes": 6119,
+      "sha256": "670866eb5039f9e2cd2adc0ea2a7d5d7004613ab20b994b82022c83b068e3b10"
+    },
+    {
+      "local_relative_path": "independent/PUBLISHED-BYTE-VERIFICATION.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/independent/PUBLISHED-BYTE-VERIFICATION.json",
+      "bytes": 114893,
+      "sha256": "d87bba277a94197582f6b779642f4e7dd1e4a21ed188acc41e66daca3048e098"
+    },
+    {
+      "local_relative_path": "live/BACKUP_PANEL-READONLY.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/live/BACKUP_PANEL-READONLY.json",
+      "bytes": 861,
+      "sha256": "739ebb9af8ccf41852ced5abc6fb4e398d2831cffc83d6dd1138196e30eec706"
+    },
+    {
+      "local_relative_path": "live/BACKUP_VISIBLE_DATES-READONLY.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/live/BACKUP_VISIBLE_DATES-READONLY.json",
+      "bytes": 783,
+      "sha256": "048aef9131e5343f7f4d5571db210e4575e23ff6b94582967120c14f1209d804"
+    },
+    {
+      "local_relative_path": "live/CRON_PANEL-READONLY.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/live/CRON_PANEL-READONLY.json",
+      "bytes": 541,
+      "sha256": "bee114fff7d15580f855e2610155a669b733a7156b50a7335f91600ec2293ef4"
+    },
+    {
+      "local_relative_path": "live/DATABASE_PANEL-READONLY.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/live/DATABASE_PANEL-READONLY.json",
+      "bytes": 813,
+      "sha256": "f9470ea61cfee83b0dd7b1e707edc7d385097f9d98b0e85cbbdadcb50a4ec2a1"
+    },
+    {
+      "local_relative_path": "live/MAIL_PANEL-READONLY.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/live/MAIL_PANEL-READONLY.json",
+      "bytes": 661,
+      "sha256": "e60a1182cfa1003fe9d7fa794bdedbdc65e6ca2ccceafd667afb677fdf8258d0"
+    },
+    {
+      "local_relative_path": "live/SITES-READONLY.json",
+      "intended_repository_path": "reviews/qa74-4-20261205/live/SITES-READONLY.json",
+      "bytes": 1033,
+      "sha256": "f58a5d4ad14572706d8f79c3bdb7a3c76147cf70f3039e6df70c3011f1a47c92"
+    }
+  ],
+  "condition_counts": {
+    "PASS": 13,
+    "BLOCKED": 6,
+    "N/A": 1
+  },
+  "mandatory_gate_ids": [
+    "TARGET_EFFECTIVE_WEB_PHP",
+    "BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+    "SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+    "BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT",
+    "TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL",
+    "TARGET_RELEASE_AND_ROLLBACK_READINESS"
+  ],
+  "checks": [
+    {
+      "id": "SOURCE_PROVENANCE",
+      "status": "PASS",
+      "finding": "Immutable b6a0dd6/93449b4/e303f6c and primary artifacts distinguished;413/413 source files independently byte-verified."
+    },
+    {
+      "id": "ENVIRONMENT_AND_TIME",
+      "status": "PASS",
+      "finding": "Every20condition has environment,date,actual observation,evidence and rationale; inherited and fresh observations remain dated separately."
+    },
+    {
+      "id": "TARGET_WEB_PHP_BOUNDARY",
+      "status": "PASS",
+      "finding": "Provider8.4.28/CLI8.4.28/panel8.4 are not presented as effective target version/SAPI/identity/modules."
+    },
+    {
+      "id": "DATABASE_BOUNDARIES",
+      "status": "PASS",
+      "finding": "Board shared static tuple and schema wildcard are qualified; no working-DB access inferred; Shop schema/principal and native/P55/static contexts separated."
+    },
+    {
+      "id": "BACKGROUND_BOUNDARIES",
+      "status": "PASS",
+      "finding": "Visible Cron0 and prior partial snapshot/gates do not establish exhaustive account/service/external consumer scope."
+    },
+    {
+      "id": "BACKUP_METADATA_BOUNDARY",
+      "status": "PASS",
+      "finding": "26copies is an account-level label; generic DOM rows not backup count; unmatched dates are not declared absent."
+    },
+    {
+      "id": "MAIL_BOUNDARIES",
+      "status": "PASS",
+      "finding": "Customer and staff target routes remain separately BLOCKED;9/9CLI and real nativeHTTP sandbox delivery accepted only in their actual environments."
+    },
+    {
+      "id": "OTP_ORIGIN",
+      "status": "PASS",
+      "finding": "Resolved correction: OTPs are native-generated and received/consumed through closed sink RAM; sink is not claimed to generate them."
+    },
+    {
+      "id": "ACCEPTED_PRIOR_RUNS",
+      "status": "PASS",
+      "finding": "Restore6/6,Board8/8+20HTTP,Shop8/8+8HTTP and prior mail9/9 are credited without reruns;Shop synthetic sessions/on_receipt/API-only limitations retained."
+    },
+    {
+      "id": "INPUT_AND_ROLLBACK_SCOPE",
+      "status": "PASS",
+      "finding": "Eight archive hashes,callback hash and8before/after member hashes agree with independent proof;QA72four-file fixture rollback is not promoted to full target rollback."
+    },
+    {
+      "id": "HOLD_CLOSURE_STEPS",
+      "status": "PASS",
+      "finding": "Exactly6mandatory gates match across matrix,HOLD,report,status and journal;each has stop,missing fact,precise read check,minimal safe step and measurable close criterion."
+    },
+    {
+      "id": "NA_NOT_WAIVER",
+      "status": "PASS",
+      "finding": "N/A applies only to currently prohibited stateful execution; no mandatory readiness gate is waived."
+    },
+    {
+      "id": "READ_ONLY_CLAIMS",
+      "status": "PASS",
+      "finding": "Action receipt is consistent with six safe panel observations and written scope; no new application/SQL/SSH/mail/install/payment/domain/backup action is asserted. Reviewer did not replay live browser activity."
+    },
+    {
+      "id": "JOURNAL_PREFIX",
+      "status": "PASS",
+      "finding": "Canonical old49343bytes plus3757byte entry exactly yields53100bytes; old prefix is unchanged."
+    },
+    {
+      "id": "DOCUMENT_LINKS",
+      "status": "PASS",
+      "finding": "Relative links resolve except expected final-review file awaiting copy;immutable baseline URLs are pinned."
+    }
+  ],
+  "resolved_findings": [
+    {
+      "id": "OTP_ORIGIN_WORDING",
+      "severity": "FACTUAL_WORDING",
+      "original": "sink-generated OTPs",
+      "corrected": "native-generated OTPs received by the closed sink and consumed from RAM",
+      "verified_in": [
+        "READINESS-MATRIX.json",
+        "independent/BASELINE-INDEPENDENT-REVIEW.json"
+      ],
+      "application_or_evidence_bytes_changed": false
+    }
+  ],
+  "journal_review": {
+    "prior_bytes": 49343,
+    "entry_bytes": 3757,
+    "combined_bytes": 53100,
+    "prefix_exact": true,
+    "prior_sha256": "b55b1e2eb1cde87d840249ca2457100364b64226421935b803e1a6b1058aabca",
+    "combined_sha256": "56de27a88eb18223dc736f2e816cc0b86393c805079f80dd6d5a9c7acb8ce9b2",
+    "intended_publication": "Full combined journal only at canonical path; new stage contains entry and prefix receipt."
+  },
+  "observational_limit": "No independent live action transcript is reconstructed; read-only compliance is assessed for consistency from preserved safe primary UI projections and root action receipt. Future publication visibility and bytes must be checked by publisher.",
+  "scope_preserved": [
+    "No transfer of sandbox PASS to Timeweb",
+    "No transfer of provider PHP to target web worker",
+    "No inference of nonexistent backups/receivers from absent DOM matches",
+    "No conflation of synthetic restore with target rollback",
+    "No install approval or ready-to-apply order issued"
+  ],
+  "new_sandbox_or_acceptance_runs_by_reviewer": 0,
+  "timeweb_requests_by_reviewer": 0,
+  "external_writes_by_reviewer": 0,
+  "not_part_of_reviewed_20_files": [
+    "Publisher PUBLICATION-PRECHECK.json",
+    "Later delivery manifest/checksums",
+    "This review itself"
+  ],
+  "publication_condition": "Publish only these reviewed document bytes plus this review/manifest/receipt into the agreed private repository; changed core documents require a focused new review."
+}

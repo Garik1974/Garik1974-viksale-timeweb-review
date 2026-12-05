@@ -1,0 +1,117 @@
+{
+  "schema": "viksale.qa744.independent.live-readonly-review/v1",
+  "status": "PASS",
+  "reviewed_at_utc": "2026-12-05T19:15:25.072074+00:00",
+  "reviewer": "qa744_independent",
+  "read_method": "Local preserved safe UI JSON only; reviewer did not access Timeweb or browser",
+  "decision": "HOLD",
+  "mandatory_gates_closed_by_these_observations": [],
+  "mandatory_blockers_unchanged": [
+    "TARGET_EFFECTIVE_WEB_PHP",
+    "BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+    "SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+    "BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT",
+    "TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL",
+    "TARGET_RELEASE_AND_ROLLBACK_READINESS"
+  ],
+  "observed_window_utc": {
+    "first": "2026-12-05T19:09:13.695Z",
+    "last": "2026-12-05T19:12:35.145Z"
+  },
+  "sources": [
+    {
+      "artifact": "live/SITES-READONLY.json",
+      "bytes": 1033,
+      "sha256": "f58a5d4ad14572706d8f79c3bdb7a3c76147cf70f3039e6df70c3011f1a47c92",
+      "observed_at_utc": "2026-12-05T19:12:35.145Z",
+      "context": "AUTHENTICATED_PANEL_SITES_DOM",
+      "observation_review_status": "PASS",
+      "accepted": "PASS for fresh panel association and PHP setting8.4 for Board and separate nativeShop; actual href establishes Shop origin link.",
+      "does_not_close": [
+        "TARGET_EFFECTIVE_WEB_PHP",
+        "BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+        "SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS"
+      ],
+      "limits": "No target application execution, version patch/SAPI/worker identity/module evidence. Current receipt does not remeasure document-root file metadata; use previous exact-root proof with its original date."
+    },
+    {
+      "artifact": "live/DATABASE_PANEL-READONLY.json",
+      "bytes": 813,
+      "sha256": "f9470ea61cfee83b0dd7b1e707edc7d385097f9d98b0e85cbbdadcb50a4ec2a1",
+      "observed_at_utc": "2026-12-05T19:09:13.695Z",
+      "context": "AUTHENTICATED_PANEL_DATABASE_LIST",
+      "observation_review_status": "PASS",
+      "accepted": "PASS for observing a database-management listing without disclosed connection values or database connections.",
+      "does_not_close": [
+        "BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+        "SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS"
+      ],
+      "limits": "Generic DOM row/table counts are not database inventory counts, application-to-database bindings, identities or grants. No explicit target/domain association or grant metadata was obtained."
+    },
+    {
+      "artifact": "live/CRON_PANEL-READONLY.json",
+      "bytes": 541,
+      "sha256": "bee114fff7d15580f855e2610155a669b733a7156b50a7335f91600ec2293ef4",
+      "observed_at_utc": "2026-12-05T19:09:40.558Z",
+      "context": "VISIBLE_PANEL_CRONTAB_ONLY",
+      "observation_review_status": "PASS",
+      "accepted": "PASS for fixed visible DOM projection: relevant table headers present and zero observed data rows.",
+      "does_not_close": [
+        "BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT"
+      ],
+      "limits": "Empty-state phrase/control was not recognized; do not promote observed rowcount to authoritative emptiness or full scheduler scope. No service/external/dormant inventory or native consumer environment."
+    },
+    {
+      "artifact": "live/BACKUP_PANEL-READONLY.json",
+      "bytes": 861,
+      "sha256": "739ebb9af8ccf41852ced5abc6fb4e398d2831cffc83d6dd1138196e30eec706",
+      "observed_at_utc": "2026-12-05T19:10:30.433Z",
+      "context": "AUTHENTICATED_PANEL_BACKUP_METADATA_ONLY",
+      "observation_review_status": "PASS",
+      "accepted": "PASS for visible account-level backup UI heading26copies and section labels, without opening/downloading/restoring backup contents.",
+      "does_not_close": [
+        "TARGET_RELEASE_AND_ROLLBACK_READINESS"
+      ],
+      "limits": "The heading does not bind26copies to this target, exact current before-state, consistency time, required components or hashes; six DOM rows are not six validated backups. No exact rollback proof."
+    },
+    {
+      "artifact": "live/BACKUP_VISIBLE_DATES-READONLY.json",
+      "bytes": 783,
+      "sha256": "048aef9131e5343f7f4d5571db210e4575e23ff6b94582967120c14f1209d804",
+      "observed_at_utc": "2026-12-05T19:10:54.749Z",
+      "context": "PANEL_BACKUP_LIST_ONLY",
+      "observation_review_status": "PASS",
+      "accepted": "PASS for bounded date-extraction result: no date tokens matched selected projections.",
+      "does_not_close": [
+        "TARGET_RELEASE_AND_ROLLBACK_READINESS"
+      ],
+      "limits": "An empty date-match result is a capture/parser limit, not proof backup timestamps or target copies do not exist. No content or restore operation was performed."
+    },
+    {
+      "artifact": "live/MAIL_PANEL-READONLY.json",
+      "bytes": 661,
+      "sha256": "e60a1182cfa1003fe9d7fa794bdedbdc65e6ca2ccceafd667afb677fdf8258d0",
+      "observed_at_utc": "2026-12-05T19:11:25.209Z",
+      "context": "AUTHENTICATED_PANEL_MAIL_METADATA_ONLY",
+      "observation_review_status": "PASS",
+      "accepted": "PASS for a bounded mail UI metadata projection with no message/address opening, sending or settings changes.",
+      "does_not_close": [
+        "TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL"
+      ],
+      "limits": "No native client/staff callback, allowlist, MTA/receiver or external-forwarding policy was established. Missing labels in selected DOM are not proof those systems do not exist."
+    }
+  ],
+  "must_fix": [],
+  "publication_wording_constraints": [
+    "Panel PHP8.4 is a selected setting, not measured target PHP_VERSION/PHP_SAPI.",
+    "Do not count generic database DOM rows/tables as actual databases.",
+    "Cron rowcount0 does not prove complete emptiness or absence of all consumers.",
+    "Backup26copies is an account-level label; dates were not recognized, not proved absent.",
+    "No explicit target binding in the projection means unproven, not absent.",
+    "Mail route metadata was not established; do not infer missing receiver or absent restrictions from missing labels."
+  ],
+  "new_tests": 0,
+  "timeweb_requests_by_reviewer": 0,
+  "external_writes_by_reviewer": 0,
+  "root_final_report_review_pending": true
+}

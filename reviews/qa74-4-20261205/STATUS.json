@@ -1,0 +1,23 @@
+{
+  "schema": "viksale.qa744.status/v1",
+  "compiled_at_utc": "2026-12-05T19:20:44.964049+00:00",
+  "decision": "HOLD",
+  "installation_admission": "BLOCKED",
+  "mandatory_blocker_groups": 6,
+  "accepted_existing_runs": {
+    "qa741_mail": "PASS9/9 CLI sandbox",
+    "qa742_restore": "PASS6/6 clean synthetic restore",
+    "qa743_board": "PASS8/8 native HTTP sandbox",
+    "qa743_shop": "PASS8/8 P55/P59 HTTP sandbox",
+    "qa72_rollback": "PASS6/6 four-file local fixture only"
+  },
+  "new_test_runs": 0,
+  "published_source_files_verified": 413,
+  "source_byte_mismatches": 0,
+  "target_readonly_panel_review": true,
+  "target_mutations": 0,
+  "reviewed_candidate_or_source_bytes_changed": false,
+  "decision_report": "QA74-4-ADMISSION-REPORT.md",
+  "full_matrix": "READINESS-MATRIX.json",
+  "next_evidence": "HOLD-REQUIRED-EVIDENCE.json"
+}

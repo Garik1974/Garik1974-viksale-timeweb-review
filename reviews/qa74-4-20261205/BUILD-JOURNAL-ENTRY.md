@@ -1,0 +1,14 @@
+
+## QA74-4 — 2026-12-05, решение о допуске: HOLD
+
+Основания: QA74-1 `b6a0dd66855619a27188d5a808480c294fdaa397`, QA74-2 `93449b4e27d460b40b1834c1d9051a5a61401bf5`, QA74-3 `e303f6cca0140c5903c2f95ac9d259ceca3c368d`. Независимый subagent qa744_independent сверил413/413 опубликованных файлов (80+237+96), расхождений0. Зачтены mail9/9, restore6/6, BoardHTTP8/8 иShopHTTP8/8 в их точных PHP8.3.6/одноразовых средах; новых запусков0.
+
+Новые safe UI receipts 22:09:13–22:12:35 МСК: штатная подключённая Edge-панель, только чтение Sites/MySQL/Crontab/backup/mailman. Board binding и отдельный nativeShop href подтверждены; оба panel PHP8.4. Effective web PHP/SAPI/identity не измерены. DB-list не установил native web bindings/grants; DOM row counts не являются числом БД. Cron0 — только видимые строки. Backup UI показывает26копий аккаунта; exact target-before-state/component coverage/hash не установлен, даты не распознаны (не объявлены отсутствующими). Mail UI не установил callback/allowlist/MTA/receiver policy; отсутствие надписей не доказывает отсутствие механизмов.
+
+**HOLD / installation BLOCKED:** фактический webPHP; effective Board bindings+rights (в прежнем CLI grants schema pattern сwildcard); selected Shop mapping+собственные rights; полный background registry+environment; отдельно customer/staff closed-mail route+external denial; полный target release+rollback. Не смешиваются статический /shop/ Доски, отдельный nativeShop и P55/P59 sandbox component.
+
+QA72 rollback6/6 принят только для4файлов в локальной фикстуре. QA742 restore6/6 не является откатом установки. Точные8архивов, callback SHA и before/after pins сохранены; единый target-specific allowlist/before-state/обратные шаги для новых mail/HTTP/DB изменений не утверждены. Выполнение установки/писем/отката сейчас N/A по read-only заданию; это не снимает mandatory blockers.
+
+На Timeweb: прикладных HTTP/handler вызовов0, SSH/PDO0, file/DB/settings writes0, рабочих строк/дампов0, писем0, backup-create/download/restore0, доменных переключений0. Новых sandbox/Actions0. Публикация только в согласованном Private repo; COPY-VikSale не менялся.
+
+[Решение о допуске](https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/main/reviews/qa74-4-20261205/QA74-4-ADMISSION-REPORT.md), [матрица условий](https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/main/reviews/qa74-4-20261205/READINESS-MATRIX.json), [точные входы и scope отката](https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/main/reviews/qa74-4-20261205/EXACT-INPUTS-AND-ROLLBACK-SCOPE.json), [точные шаги снятия HOLD](https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/main/reviews/qa74-4-20261205/HOLD-REQUIRED-EVIDENCE.json), [независимая финальная сверка](https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/main/reviews/qa74-4-20261205/independent/FINAL-INDEPENDENT-REVIEW.json).

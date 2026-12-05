@@ -1,0 +1,38 @@
+{
+  "schema": "viksale.qa744.panel-sites/v1",
+  "observed_at_utc": "2026-12-05T19:12:35.145Z",
+  "context": "AUTHENTICATED_PANEL_SITES_DOM",
+  "target": "viksale-review-cc131013.tw1.ru",
+  "separate_native_shop": "viksale-shop-review-cc131013.tw1.ru",
+  "board_domain_association_observed": true,
+  "native_shop_binding": {
+    "matched_expected_host": [
+      {
+        "href": "https://viksale-shop-review-cc131013.tw1.ru",
+        "text_exact": false
+      }
+    ],
+    "native_row_expanded": [
+      {
+        "collapse_label_present": true,
+        "expected_host_in_row_markup": true
+      }
+    ],
+    "source": "expanded exact native-Shop row; actual href",
+    "native_application_request_made": false
+  },
+  "php_panel_fields": [
+    {
+      "php_panel": "8.4",
+      "role": "BOARD"
+    },
+    {
+      "php_panel": "8.4",
+      "role": "NATIVE_SHOP"
+    }
+  ],
+  "effective_web_php_executed": false,
+  "settings_changed": false,
+  "site_requests_made": false,
+  "raw_roots_config_or_private_identifiers_exported": false
+}

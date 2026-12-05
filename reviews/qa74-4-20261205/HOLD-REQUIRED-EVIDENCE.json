@@ -1,0 +1,70 @@
+{
+  "schema": "viksale.qa744.hold-gates/v1",
+  "decision": "HOLD",
+  "as_of_utc": "2026-12-05T19:20:44.964049+00:00",
+  "gates": [
+    {
+      "id": "TARGET_EFFECTIVE_WEB_PHP",
+      "status": "BLOCKED",
+      "environment": "WEB_TARGET",
+      "stop_step": "Перед запросом site-specific runtime metadata: в Sites получена лишь выбранная версия 8.4. Изученный handler capabilities имеет ensure/migrate/chmod/GC до полезного чтения; такой вызов не выполнен.",
+      "missing_fact": "PHP_VERSION, PHP_SAPI, нужные модули и связь vhost→pool/worker identity именно тестовой Доски и выбранного Магазина.",
+      "exact_read_check": "В существующем штатном site-specific источнике сверить target host с реально исполняемым PHP и worker/pool; сохранить только версии, модули и обезличенные equality/scope labels.",
+      "minimum_safe_step": "Открыть доступный read-only источник этих site-specific метаданных или его уже существующую квитанцию. В просмотренных страницах такой источник не установлен; если его нет в доступном наборе прав, зафиксировать требуемый read-only доступ. Новый PHP-файл/endpoint сейчас не создавать.",
+      "pass_criteria": "Для каждого выбранного web entrypoint есть датированная связь с PHP_VERSION/SAPI/modules/identity; профиль сопоставлен с принятым PHP8.3.6 без подмены CLI/provider сведениями."
+    },
+    {
+      "id": "BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+      "status": "BLOCKED",
+      "environment": "WEB_TARGET_BOARD_DB",
+      "stop_step": "После прежней static/CLI metadata-проверки. Текущий список БД не связывает web-роли с SQL identity и полной областью прав.",
+      "missing_fact": "Effective bindings public/client/security_writer/staff/placement и полная прямая/ролевая/definer область именно тестовых учёток.",
+      "exact_read_check": "Сверить web-role→SQL identity/schema equality, own grants, active/applicable roles, grant option, partial_revokes и callable definer scope из подтверждённого test context.",
+      "minimum_safe_step": "Получить scoped metadata подтверждённых тестовых учёток через уже разрешённое чтение. Отдельно разобрать имеющуюся wildcard-маску против разрешённой тестовой границы; не проверять доступ к рабочим схемам. Исправление grants, если оно потребуется, вынести в отдельное решение.",
+      "pass_criteria": "Известна identity каждой нужной роли и явно доказан допустимый тестовый scope, включая шаблоны и транзитивные права; ни одна рабочая БД не использовалась для проверки."
+    },
+    {
+      "id": "SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+      "status": "BLOCKED",
+      "environment": "SELECTED_TARGET_SHOP_DB",
+      "stop_step": "После panel/source/static input. Native Shop имеет отдельный корень/код и отличающиеся schema+principal; P55/P59 песочницы не устанавливают эту привязку.",
+      "missing_fact": "Выбранная реализация магазина, её target/document-root mapping, актуальная цепочка settings/factory и собственные test SQL identity/grants.",
+      "exact_read_check": "Сопоставить закреплённый P55/P59-компонент либо отдельный native Shop с однозначным target manifest; затем проверить только metadata его подтверждённой тестовой учётки.",
+      "minimum_safe_step": "Зафиксировать выбор реализации и разрешённые source pins в target deployment manifest; получить независимое подтверждение тестового назначения schema/principal из существующих метаданных. До этого неизвестный settings loader не исполнять и PDO не открывать.",
+      "pass_criteria": "Нет смешения трёх контекстов — статического /shop/ Доски, отдельного native Shop и P55/P59-компонента; права выбранного test account подтверждены отдельно от Доски."
+    },
+    {
+      "id": "BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT",
+      "status": "BLOCKED",
+      "environment": "TARGET_ACCOUNT_SERVICE_EXTERNAL_CONSUMERS",
+      "stop_step": "После видимого Cron0, прежнего current-EUID snapshot и трёх выключенных maintenance gates.",
+      "missing_fact": "Полный реестр scheduled/service/queue/manual/push consumers с явными границами полноты и их PHP/root/DB/mail environment bindings.",
+      "exact_read_check": "Прочитать существующий реестр по каждому классу; enabled/active, trigger, target root, runtime profile, test DB role и mail route — без args/env/секретов.",
+      "minimum_safe_step": "Предоставить уже существующую read-only registry view или сохранённый реестр с указанным охватом. GET /tasks допустим лишь у заранее идентифицированного работающего экземпляра; запускать queue bootstrap для осмотра нельзя.",
+      "pass_criteria": "Каждый класс охвачен авторитетным источником либо доказанно неприменим; для каждого включённого consumer задан изолированный тестовый контекст."
+    },
+    {
+      "id": "TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL",
+      "status": "BLOCKED",
+      "environment": "TARGET_WEB_CUSTOMER_AND_STAFF_MAIL",
+      "stop_step": "До любого отправления и до выбора нового callback. UI Почта не установил связь native web→MTA/receiver.",
+      "missing_fact": "Для customer_login и staff_login отдельно: effective callback, непересекающиеся test allowlists, закрытый receiver и ограничения всех внешних fallback/relay/queue ветвей.",
+      "exact_read_check": "Сверить текущий web callback/policy selector и downstream route с существующей конфигурационной метаинформацией, выводя только назначение, equality, enabled/deny и scope labels.",
+      "minimum_safe_step": "Получить read-only metadata текущей политики и приёмника; не отправлять проверочные коды. Если нужен выбор кандидата QA741 или изменение доставки, это отдельное последующее решение владельца, а не действие QA744.",
+      "pass_criteria": "Для обеих ролей подтверждена безопасная тестовая маршрутизация и запрет внешней доставки; callback/policy привязаны к выбранному кандидату и целевому vhost."
+    },
+    {
+      "id": "TARGET_RELEASE_AND_ROLLBACK_READINESS",
+      "status": "BLOCKED",
+      "environment": "EXACT_TARGET_RELEASE_AND_BEFORE_STATE",
+      "stop_step": "После сверки точных архивов и старого четырёхфайлового rollback. Единого выбранного target deployment manifest и покрытия откатом всех новых изменений нет.",
+      "missing_fact": "Target-specific allowlist изменений, fresh before hashes/metadata, закрытая согласованная копия затрагиваемых объектов, обратные действия для каждого файла/DDL/media/policy и критерии контроля OPcache/mixed-version окна.",
+      "exact_read_check": "Сопоставить каждый accepted source SHA с целевым путём/действием и paired before/after pin; прочитать metadata уже существующей target backup-квитанции и доказать component coverage без выгрузки рабочих таблиц.",
+      "minimum_safe_step": "Подготовить TARGET-DEPLOYMENT-MANIFEST с выбором Shop/маршрутов и перечнем изменений, затем выполнить разрешённое чтение before-state/существующих backup metadata. Создание новой копии, пробная замена, DDL и rehearsal на Timeweb требуют отдельного решения и сейчас не выполняются.",
+      "pass_criteria": "100% планируемых изменений имеют точный вход, before/after state и обратный шаг; backup scope/hash/доступность подтверждены; расписаны проверки неизменности незатронутых объектов и согласованного восстановления."
+    }
+  ],
+  "owner_execution_decision_requested_now": false,
+  "ready_to_apply_order_issued": false,
+  "target_mutations_authorized": false
+}

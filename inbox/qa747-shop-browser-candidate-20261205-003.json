@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "QA74-7 native COD continuation with observed UI completion",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "qa747-shop-browser-candidate-20261205-003",
+      "name": "QA747 continuation003 same candidate native COD chain and targeted rendering",
+      "code": "\"\"\"QA746 owned sandbox entry. Inherited connector credentials are not forwarded.\"\"\"\nimport hashlib\nimport json\nimport os\nfrom pathlib import Path\nimport re\nimport subprocess\nimport sys\n\nTASK='qa747-shop-browser-candidate-20261205-003'\nPINS={'qa73-commerce-concurrency-input-002.zip': '7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6', 'qa65-inputs-v2.zip': '41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0', 'wsl_bootstrap.py': 'a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415', 'windows_owned.py': '37e1f9418a9242f2f7acac732524f657eeb52184c58391f747af79fbed9003ae', 'qa747-attachment.zip': '3a73dec592dbf19d7112071230dad4113298e901796e6e67958424804c69116a', 'run_qa747.py': '808b1a6d6a39b8b01871901f1785590dee0a7ff7f57a547d7bc6d9bf177daadc'}\n\ndef require(ok,reason):\n    if not ok:raise RuntimeError(reason)\n\ndef main():\n    require(sys.platform=='win32' and Path(__file__).name=='_cloud_task.py','WINDOWS_INBOX_REQUIRED')\n    root=Path.cwd().resolve();target=Path(os.environ['CLOUD_TASK_ARTIFACTS']).resolve()\n    require(target.name=='artifacts' and target.parent.name==TASK,'INBOX_TASK_CONTEXT')\n    require(len(PINS)==6,'FINALIZED_INPUTS_REQUIRED')\n    for name,pin in PINS.items():\n        path=root/name\n        require(path.is_file() and not path.is_symlink() and 0<path.stat().st_size<4000000,'INPUT_BOUND')\n        require(hashlib.sha256(path.read_bytes()).hexdigest()==pin,'INPUT_PIN')\n    allowed={'PATH','SYSTEMROOT','WINDIR','TEMP','TMP','COMSPEC','PATHEXT','USERPROFILE','LOCALAPPDATA','APPDATA',\n        'PROGRAMDATA','PROGRAMFILES','PROGRAMFILES(X86)','PROCESSOR_ARCHITECTURE','PROCESSOR_ARCHITEW6432',\n        'CLOUD_TASK_WORKSPACE','CLOUD_TASK_ARTIFACTS','CLOUD_SANDBOX_HELPERS','GITHUB_WORKSPACE','GITHUB_SHA'}\n    env={k:v for k,v in os.environ.items() if k.upper() in allowed}\n    checkout=Path(os.environ['CLOUD_SANDBOX_HELPERS']).resolve().parent\n    result=subprocess.run(['git','-C',str(checkout),'rev-parse','HEAD'],stdin=subprocess.DEVNULL,\n        stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,env=env,timeout=15)\n    commit=result.stdout.decode('ascii').strip()\n    require(result.returncode==0 and re.fullmatch(r'[a-f0-9]{40}',commit) and\n        (not os.environ.get('GITHUB_SHA') or os.environ['GITHUB_SHA']==commit),'CHECKOUT_COMMIT_PIN')\n    env['QA746_VERIFIED_COMMIT']=commit\n    result=subprocess.run([sys.executable,'-I','-B',str(root/'run_qa747.py')],cwd=root,\n        stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,env=env,timeout=1725)\n    require(len(result.stdout)<=2048,'WORKER_SUMMARY_BOUND')\n    summary=json.loads(result.stdout)\n    require(set(summary)=={'task_id','status','phase','wsl_cleanup_ok'} and summary['task_id']==TASK,'WORKER_SUMMARY_SHAPE')\n    print(json.dumps(summary,separators=(',',':')))\n    return result.returncode\n\nif __name__=='__main__':\n    try:raise SystemExit(main())\n    except Exception as error:\n        label=str(error) if isinstance(error,RuntimeError) and re.fullmatch(r'[A-Z0-9_]{1,100}',str(error)) else 'INBOX_PRIVATE_ERROR_NO_RAW_OUTPUT'\n        print(json.dumps({'task_id':TASK,'status':'BLOCKED','reason':label},separators=(',',':')))\n        raise SystemExit(2)\n",
+      "files": {
+        "qa73-commerce-concurrency-input-002.zip": {
+          "repository_path": "uploads/qa743-shop-http-20261205-002/qa73-commerce-concurrency-input-002.zip"
+        },
+        "qa65-inputs-v2.zip": {
+          "repository_path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip"
+        },
+        "wsl_bootstrap.py": {
+          "repository_path": "uploads/qa743-shop-http-20261205-002/wsl_bootstrap.py"
+        },
+        "windows_owned.py": {
+          "repository_path": "uploads/qa746-shop-login-browser-20261205-001/windows_owned.py"
+        },
+        "qa747-attachment.zip": {
+          "repository_path": "uploads/qa747-shop-browser-candidate-20261205-003/qa747-attachment.zip"
+        },
+        "run_qa747.py": {
+          "repository_path": "uploads/qa747-shop-browser-candidate-20261205-003/run_qa747.py"
+        }
+      },
+      "env": {},
+      "max_retries": 0,
+      "timeout_seconds": 1800
+    }
+  ]
+}

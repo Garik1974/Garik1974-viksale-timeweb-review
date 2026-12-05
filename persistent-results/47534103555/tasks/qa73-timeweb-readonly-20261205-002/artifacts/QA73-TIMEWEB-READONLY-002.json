@@ -1,0 +1,39 @@
+{
+  "schema": "viksale.qa73.timeweb-readonly-runtime/v2",
+  "origin": "https://viksale-review-cc131013.tw1.ru",
+  "observed_utc": "2026-12-05T15:05:14.221958+00:00",
+  "status": "BLOCKED",
+  "phase": "CLIENT_LOCAL_DIAGNOSTICS",
+  "requests": [],
+  "request_attempt_count": 0,
+  "metadata_observation": "BLOCKED",
+  "credentials_emitted": false,
+  "key_or_config_hostnames_emitted": false,
+  "api_key_environment_present": true,
+  "api_key_nonempty": false,
+  "api_key_format_valid": false,
+  "api_key_matches_exact_target": false,
+  "endpoint_matches_exact_target": false,
+  "business_rows_requested": false,
+  "database_queries_requested": false,
+  "temporary_php_uploaded": false,
+  "site_files_write_requested": false,
+  "site_database_write_requested": false,
+  "mail_send_requested": false,
+  "protected_config_content_requested": false,
+  "native_application_bindings_observed": false,
+  "closed_mail_route_observed": false,
+  "limits": [
+    "API key validity is structural only; server authentication is observed only if the metadata request succeeds.",
+    "Handler capability metadata is not evidence of Board/shop/background native DB identity or grant scope.",
+    "Handler capability metadata is not evidence of a test-only MTA receiver or absence of external forwarding.",
+    "No execute_php, native factory invocation, DB query, configuration-file read, site write or mail call."
+  ],
+  "missing_facts": [
+    "Board and shop web-PHP effective native schema/principal and resolved complete grant scope.",
+    "Every background producer/scheduler entrypoint and its actual connection identity.",
+    "Web-PHP native mail route to a test-only receiver without external relay, forwarding or fallback."
+  ],
+  "exception_class": "RuntimeError",
+  "reason": "API_KEY_MISSING_OR_EMPTY"
+}

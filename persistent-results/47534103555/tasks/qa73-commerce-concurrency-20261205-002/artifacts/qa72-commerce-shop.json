@@ -1,0 +1,206 @@
+{
+  "schema": "viksale.qa72.commerce.shop/v1",
+  "status": "PASS_NATIVE_HTTP_AND_SQL",
+  "phase": "FINISHED",
+  "secrets_emitted": false,
+  "timeweb_requests": 0,
+  "external_mail_transport": false,
+  "real_payment_requested": false,
+  "browser_double_click_exercised": false,
+  "fixture_sessions": [
+    "synthetic buyer after verification",
+    "synthetic staff after pass and acknowledgment"
+  ],
+  "p55_router": "bounded test-only dispatch to unchanged P55 PHP endpoint",
+  "p59_router": "exact application front controller and authentication guard",
+  "native_endpoints_executed": true,
+  "continuation": "QA73_CONCURRENT_CHECKOUT",
+  "passed_QA72_tests_repeated": false,
+  "payments": "on_receipt_only",
+  "environment": {
+    "php": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+    "tls_verification": true,
+    "php_linted_files": 46,
+    "matches_timeweb_php_version": false,
+    "timeweb_php_observed": "8.4.28",
+    "connections": "LOOPBACK_ONLY",
+    "mysql_datadir": "FRESH_EMPTY",
+    "mysql_native_aio": false,
+    "profile": "WSL1_SYNTHETIC"
+  },
+  "cart_http": 200,
+  "p55_adapter_dispatched": true,
+  "concurrency": {
+    "session_context": "two independent synthetic PHP sessions of one buyer",
+    "same_buyer": true,
+    "same_idempotency_key": true,
+    "same_request_body": true,
+    "server": "lighttpd mod_cgi with independent PHP-CGI processes",
+    "application_php_modified": false,
+    "gate": "temporary lock of one synthetic stock row by a separate local test connection",
+    "overlap_proven": true,
+    "owner_resolution": "ENGINE_TRANSACTION_ID -> INNODB_TRX.TRX_MYSQL_THREAD_ID; P_S THREAD_ID identifies lock-object creator",
+    "request_body_sha256": [
+      "eced97c575ede00c1bb6299f9c9f90e32a3635d05f71e62f55546c22309dd562",
+      "eced97c575ede00c1bb6299f9c9f90e32a3635d05f71e62f55546c22309dd562"
+    ],
+    "controller_connection_id": 42,
+    "snapshot_observed_ms": 147.638,
+    "lock_waits_snapshot": [
+      {
+        "requesting_connection_id": 44,
+        "blocking_connection_id": 42,
+        "object": "vs_biz_stock",
+        "index": "PRIMARY",
+        "lock_type": "RECORD",
+        "lock_mode": "X",
+        "lock_status": "WAITING",
+        "schema_scope": "CURRENT_FIXTURE",
+        "requesting_role": "APP",
+        "requesting_transaction_id": "2596",
+        "blocking_transaction_id": "2591",
+        "requested_lock_transaction_id": "2596",
+        "blocking_lock_transaction_id": "2591",
+        "requesting_transaction_state": "LOCK WAIT",
+        "blocking_transaction_state": "RUNNING",
+        "blocking_object": "vs_biz_stock",
+        "blocking_index": "PRIMARY",
+        "blocking_lock_type": "RECORD",
+        "blocking_lock_mode": "X,REC_NOT_GAP",
+        "blocking_lock_status": "GRANTED",
+        "requesting_lock_creator_thread_id": "171",
+        "blocking_lock_creator_thread_id": "169",
+        "blocking_role": "CONTROLLER"
+      },
+      {
+        "requesting_connection_id": 45,
+        "blocking_connection_id": 44,
+        "object": "vs_shop_checkouts",
+        "index": "uq_idem",
+        "lock_type": "RECORD",
+        "lock_mode": "S",
+        "lock_status": "WAITING",
+        "schema_scope": "CURRENT_FIXTURE",
+        "requesting_role": "APP",
+        "requesting_transaction_id": "2597",
+        "blocking_transaction_id": "2596",
+        "requested_lock_transaction_id": "2597",
+        "blocking_lock_transaction_id": "2596",
+        "requesting_transaction_state": "LOCK WAIT",
+        "blocking_transaction_state": "LOCK WAIT",
+        "blocking_object": "vs_shop_checkouts",
+        "blocking_index": "uq_idem",
+        "blocking_lock_type": "RECORD",
+        "blocking_lock_mode": "X,REC_NOT_GAP",
+        "blocking_lock_status": "GRANTED",
+        "requesting_lock_creator_thread_id": "172",
+        "blocking_lock_creator_thread_id": "172",
+        "blocking_role": "APP"
+      }
+    ],
+    "snapshot_contains_two_app_connections": true,
+    "session_lock_did_not_serialize": true,
+    "unique_key_contention_observed": true,
+    "gate_released_ms": 148.57,
+    "http_request_timings": [
+      {
+        "request_started_ms": 0.996,
+        "http_status": 409,
+        "request_finished_ms": 196.374
+      },
+      {
+        "request_started_ms": 1.443,
+        "http_status": 200,
+        "request_finished_ms": 211.174
+      }
+    ],
+    "gate_release_requested_in_finally": true,
+    "controller_stopped_in_finally": true,
+    "controller_exit_code": 0
+  },
+  "checkout_http": [
+    409,
+    200
+  ],
+  "checkout_codes": [
+    "IN_PROGRESS",
+    null
+  ],
+  "checkout_response_summaries": [
+    {
+      "http": 409,
+      "checkout_id": null,
+      "orders": [],
+      "pay_need": null,
+      "error_code": "IN_PROGRESS"
+    },
+    {
+      "http": 200,
+      "checkout_id": 1,
+      "orders": [
+        {
+          "id": 1,
+          "number": "VS-261205-73255"
+        }
+      ],
+      "pay_need": false,
+      "error_code": null
+    }
+  ],
+  "before_counts": {
+    "checkouts": 0,
+    "orders": 0,
+    "items": 0,
+    "creation_events": 0,
+    "reserved": 0
+  },
+  "after_counts": {
+    "checkouts": 1,
+    "orders": 1,
+    "items": 1,
+    "creation_events": 1,
+    "reserved": 2
+  },
+  "sql_orders_observed": [
+    {
+      "id": 1,
+      "number": "VS-261205-73255",
+      "status": "new",
+      "pay": "on_receipt",
+      "total_kop": 344800
+    }
+  ],
+  "reservation": {
+    "stock_rows_reserved": 1,
+    "reserved_units": 2
+  },
+  "p55_read_http": 200,
+  "p55_items_observed": 1,
+  "p55_observed": {
+    "id": 1,
+    "number": "VS-261205-73255",
+    "status": "new"
+  },
+  "p59_read_http": 200,
+  "p59_adapter_dispatched": true,
+  "p59_observed": {
+    "id": "VS-261205-73255",
+    "status": "new",
+    "qty": 2
+  },
+  "p59_id_semantics": "order number, not numeric SQL id",
+  "p59_money_fields_absent": true,
+  "postconditions_collected_after_gate_release": true,
+  "order": {
+    "id": 1,
+    "number": "VS-261205-73255",
+    "status": "new",
+    "qty": 2,
+    "total_kop": 344800
+  },
+  "concurrent_checkout_no_duplicate": true,
+  "p55_p59_number_status_match": true,
+  "cleanup_ok": true
+}

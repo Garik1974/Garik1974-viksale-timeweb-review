@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T18:48:48.502626+00:00",
+  "finished_at_utc": "2026-12-05T18:52:06.539127+00:00",
+  "total_duration_seconds": 198.039,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "qa743-shop-http-20261205-002",
+      "name": "QA743 shop: native HTTP synthetic acceptance",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 198.021,
+      "started_at_utc": "2026-12-05T18:48:48.516969+00:00",
+      "finished_at_utc": "2026-12-05T18:52:06.537105+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa743-shop-http-20261205-002\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/qa743-shop-http-20261205-002/workspace",
+      "stdout": "tasks/qa743-shop-http-20261205-002/stdout.log",
+      "stderr": "tasks/qa743-shop-http-20261205-002/stderr.log",
+      "artifacts": [
+        "tasks/qa743-shop-http-20261205-002/artifacts/QA743-SHOP-EXECUTOR.json",
+        "tasks/qa743-shop-http-20261205-002/artifacts/QA743-SHOP-RESULT.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

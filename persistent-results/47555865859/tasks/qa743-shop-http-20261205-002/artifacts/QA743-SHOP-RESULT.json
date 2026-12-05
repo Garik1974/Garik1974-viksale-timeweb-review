@@ -1,0 +1,1329 @@
+{
+  "schema": "viksale.qa743.shop-http/v1",
+  "status": "PASS",
+  "started_utc": "2026-12-05T18:51:21.005193+00:00",
+  "phase": "IMMUTABLE_NATIVE_CHAIN_AND_PARALLEL_WORKERS",
+  "outcome": {
+    "steps": [
+      {
+        "name": "PINNED_COMPONENT_TO_NATIVE_WEBROOT",
+        "status": "PASS"
+      },
+      {
+        "name": "FRESH_RUNTIME_AND_SYNTHETIC_SCHEMA",
+        "status": "PASS"
+      },
+      {
+        "name": "NATIVE_AUTH_AND_CSRF_GATES",
+        "status": "PASS"
+      },
+      {
+        "name": "NATIVE_CART",
+        "status": "PASS"
+      },
+      {
+        "name": "CONCURRENT_NATIVE_CHECKOUT",
+        "status": "PASS"
+      },
+      {
+        "name": "ORDER_RESERVE_AND_P55_P59",
+        "status": "PASS"
+      },
+      {
+        "name": "IMMUTABLE_NATIVE_CHAIN_AND_PARALLEL_WORKERS",
+        "status": "PASS"
+      },
+      {
+        "name": "OWNED_RUNTIME_CLEANUP",
+        "status": "PASS"
+      }
+    ]
+  },
+  "timeweb_requests": 0,
+  "production_data_read": false,
+  "production_database_dumped": false,
+  "external_mail_sent": 0,
+  "real_payments": false,
+  "native_external_route_acceptance": true,
+  "secrets_emitted": false,
+  "authentication": {
+    "method": "EXPLICIT_SYNTHETIC_SESSION_SEEDS_NOT_LOGIN",
+    "buyer_sessions": 2,
+    "same_synthetic_buyer_id": 32002,
+    "staff_id": 32003,
+    "staff_prerequisites": "seeded role, pass, policy acknowledgment, device hash, 2FA and recent login-code stamp",
+    "login_or_2fa_delivery_exercised": false,
+    "native_guards_unmodified": true
+  },
+  "payment": {
+    "choice": "on_receipt",
+    "online_and_integration_features": false,
+    "provider_configured": false,
+    "handler_executed": false,
+    "payment_execution_acceptance": false,
+    "expected_order_status": "new",
+    "expected_pay_need": false,
+    "gate_receipt": {
+      "column_type": "JSON",
+      "expected_rows": 2,
+      "observed_rows": 2,
+      "rows": [
+        {
+          "flag": "feature.integrations_goods_allowed",
+          "json_type": "BOOLEAN",
+          "strict_json_false": true,
+          "legacy_sql_string_equality": false
+        },
+        {
+          "flag": "feature.shop.pay_online",
+          "json_type": "BOOLEAN",
+          "strict_json_false": true,
+          "legacy_sql_string_equality": false
+        }
+      ],
+      "raw_values_exported": false
+    }
+  },
+  "source_archive": {
+    "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+    "bytes": 1362514,
+    "baseline": "93449b4e27d460b40b1834c1d9051a5a61401bf5"
+  },
+  "scope": {
+    "native_external_api_only": true,
+    "full_QA73_repeated": false,
+    "frontend_assets_fetched": false,
+    "browser_ui_exercised": false,
+    "timeweb_readiness_claimed": false
+  },
+  "bundle_files": [
+    {
+      "path": "COMPONENT-TO-WEBROOT.json",
+      "bytes": 17972,
+      "sha256": "3b60a396429414f2d28d74f31fbbb329850448b391c1126881d9006d19539535"
+    },
+    {
+      "path": "harness/concurrency.py",
+      "bytes": 12946,
+      "sha256": "f3c47b0b48d16a4d350c0203bc7ed989676815ff7874c0dc6ac1bf5a727b12bc"
+    },
+    {
+      "path": "harness/payment-disabled.sql",
+      "bytes": 234,
+      "sha256": "668309b97b5487fc01a250f9906ddf69d502aee64481841cc5fef5e26f3a2070"
+    },
+    {
+      "path": "harness/run.py",
+      "bytes": 27355,
+      "sha256": "bebeaa970055c5856d5b0d6d070e3200861187bdcf53192443466f31aa79cc31"
+    },
+    {
+      "path": "harness/shop_runtime.py",
+      "bytes": 11745,
+      "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97"
+    },
+    {
+      "path": "routing/lighttpd.conf.in",
+      "bytes": 476,
+      "sha256": "fa59353e728be0ccacbf72f1c0e7657916c232d2ff26f145ed36b55c37df4716"
+    },
+    {
+      "path": "routing/native-observer.php",
+      "bytes": 4134,
+      "sha256": "59ef498a87d81ade0ceccf4c41edafd91b4c4b2f9e31856e95bc9b8f1140a8d9"
+    }
+  ],
+  "component_attachment": {
+    "schema": "viksale.qa743.component-webroot/v1",
+    "source_parent": {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "baseline_commit": "93449b4e27d460b40b1834c1d9051a5a61401bf5",
+      "qa73_input_commit": "7846cbc8fd396e9ec6976e241adb48584e86564e",
+      "qa73_accepted_run": 47534103555,
+      "archive": "archives/commerce.zip",
+      "source_archive_origin": "reviews/qa74-2-20261205/candidate/inputs/qa73-commerce-concurrency-input-002.zip",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "source_archive_origin_commit": "93449b4e27d460b40b1834c1d9051a5a61401bf5"
+    },
+    "attachment": {
+      "classification": "NEW_TEST_SERVER_ATTACHMENT_TO_UNCHANGED_NATIVE_INDEX",
+      "server": "lighttpd mod_cgi",
+      "source": "routing/lighttpd.conf.in",
+      "external_origin": "https://qa743-shop.example.test",
+      "bind": "127.0.0.1",
+      "webroot": "owned runtime app/public_html",
+      "preserve_original_request_uri": true,
+      "preserve_query_string": true,
+      "cgi_target": "public_html/index.php",
+      "independent_cgi_processes_required": 2,
+      "stock_lock_chain_required": true,
+      "on_timeweb_installed": false,
+      "frontend_assets_required_for_this_api_scenario": false
+    },
+    "routes": [
+      {
+        "method": "POST",
+        "path": "/api/v7/shop/cart-set",
+        "role": "synthetic buyer",
+        "native_chain": [
+          "index.php",
+          "bootstrap.php",
+          "lib/VsPublicBrowse.php::vsBrowseRoute/vsBrowseDispatch",
+          "api/v7/lk-pro-sitelink.php",
+          "api/v7/shop.php::vssA_cart_set"
+        ],
+        "gates": [
+          "shop.enabled",
+          "vslUid/currentUserId",
+          "vslInput/csrfCheck",
+          "vslRate",
+          "product availability"
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/api/v7/shop/checkout",
+        "role": "two synthetic buyer sessions, one uid",
+        "native_chain": [
+          "index.php",
+          "bootstrap.php",
+          "lib/VsPublicBrowse.php::vsBrowseRoute/vsBrowseDispatch",
+          "api/v7/lk-pro-sitelink.php",
+          "api/v7/shop.php::vssA_checkout",
+          "api/v7/_shop_lib.php::vssCheckout"
+        ],
+        "gates": [
+          "shop.enabled",
+          "vslUid/currentUserId",
+          "vslInput/csrfCheck",
+          "agree=true; expected total; verified phone via vsbUserContacts/userVerifiedContacts",
+          "transactional stock and uq_idem"
+        ],
+        "native_source_modified": false
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/orders",
+        "role": "same synthetic buyer",
+        "native_chain": [
+          "index.php",
+          "bootstrap.php",
+          "lib/VsPublicBrowse.php::vsBrowseRoute/vsBrowseDispatch",
+          "api/v7/shop.php::vssA_orders"
+        ],
+        "response_projection": [
+          "id",
+          "number",
+          "status"
+        ]
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/admin/dash-shop",
+        "query": {
+          "action": "order",
+          "id": "ORDER_NUMBER"
+        },
+        "role": "synthetic support staff with prerequisites",
+        "native_chain": [
+          "index.php",
+          "bootstrap.php",
+          "lib/dash/VsAdminGuard.php",
+          "lib/dash/VsAdminSessionBridge.php",
+          "index.php native /api/v7/admin/<name> dispatch",
+          "api/v7/admin-dash-shop.php",
+          "lib/dash/VsDashShop.php::vsdsOrder"
+        ],
+        "gates": [
+          "dash.enabled",
+          "dash.iso",
+          "dash.shop_module",
+          "vsagGate/vsagCurrent",
+          "vsdAdmin/2FA/vsagCheck",
+          "section pass/policy acknowledgment",
+          "vsdGate recent login code",
+          "vsdsNeed orders role"
+        ],
+        "response_projection": [
+          "id (ORDER_NUMBER)",
+          "status",
+          "qty"
+        ],
+        "legacy_alias_not_used": "/admin2/api/dash-shop"
+      }
+    ],
+    "sessions": {
+      "method": "TEST_SEED_NOT_LOGIN",
+      "public_cookie_name": "vssid",
+      "staff_cookie_name": "vs_adm",
+      "public_session_paths_separate": true,
+      "same_buyer_id": 32002,
+      "staff_id": 32003,
+      "session_values_emitted": false,
+      "native_session_guard_replaced": false
+    },
+    "payment": {
+      "fixture_source": "harness/payment-disabled.sql",
+      "online_and_integration_features": false,
+      "selected": "on_receipt",
+      "provider_handler_executed": false,
+      "expected_status": "new",
+      "expected_pay_need": false,
+      "real_payment_acceptance": false
+    },
+    "observer": {
+      "source": "routing/native-observer.php",
+      "attachment": "auto_prepend_file outside webroot",
+      "application_dispatch_performed": false,
+      "authentication_modified": false,
+      "projection": [
+        "known request label",
+        "method",
+        "route",
+        "index filename label",
+        "source pin equality",
+        "included known source paths",
+        "PID",
+        "monotonic begin/end",
+        "HTTP status",
+        "PHP SAPI/version/modules",
+        "fatal numeric type only"
+      ],
+      "private_env_values_read_by_observer": false,
+      "unknown_includes_must_equal": 0,
+      "raw_bodies_cookies_keys_logs_emitted": false
+    },
+    "excluded_adapter": {
+      "path": "public_html/__viksale_dispatch.php",
+      "sha256": "a48e96b3b556c93a949f235967397e07de558071d60859fadffe9dac9efd2056",
+      "present_in_input_archive": true,
+      "copied_into_webroot": false,
+      "executed": false
+    },
+    "pinned_key_sources": [
+      {
+        "path": "public_html/index.php",
+        "sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a",
+        "bytes": 59654,
+        "size": 59654
+      },
+      {
+        "path": "public_html/bootstrap.php",
+        "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+        "bytes": 11381,
+        "size": 11381
+      },
+      {
+        "path": "public_html/lib/VsPublicBrowse.php",
+        "sha256": "cd2ee989336725dc9f544668ff57da34c0c76760af2a9905d70beb8d0ae7b37c",
+        "bytes": 7927,
+        "size": 7927
+      },
+      {
+        "path": "public_html/lib_layout.php",
+        "sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579",
+        "bytes": 13787,
+        "size": 13787
+      },
+      {
+        "path": "public_html/api/v7/shop.php",
+        "sha256": "70b3c9e9c57b7c518bbc6ecb3e9ccdf834b7111d11d414b28b830325bd888887",
+        "bytes": 72158,
+        "size": 72158
+      },
+      {
+        "path": "public_html/api/v7/admin-dash-shop.php",
+        "sha256": "341291d490acdd2ba44ed02ee90aa63e846169be97b975f2f847538bb10d52af",
+        "bytes": 8418,
+        "size": 8418
+      },
+      {
+        "path": "public_html/api/v7/_lk_common.php",
+        "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e",
+        "bytes": 27230,
+        "size": 27230
+      },
+      {
+        "path": "public_html/api/v7/_shop_lib.php",
+        "sha256": "f0c4d3192430e6eb7c372dc8eb26e9dafc606669685d03dba715cc3b4b257076",
+        "bytes": 57717,
+        "size": 57717
+      },
+      {
+        "path": "public_html/api/v7/_biz_lib.php",
+        "sha256": "21026d3c1d2141d54759a05e1d1ba3f425c82fc69c2e79325e6215174d068db6",
+        "bytes": 80104,
+        "size": 80104
+      },
+      {
+        "path": "public_html/api/v7/lk-pro-sitelink.php",
+        "sha256": "ad3b6fceb02fef6c56dd0d40756cd8d915b01d2581f1d2616307c56d10952248",
+        "bytes": 76148,
+        "size": 76148
+      },
+      {
+        "path": "public_html/lib/dash/VsAdminGuard.php",
+        "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b",
+        "bytes": 84770,
+        "size": 84770
+      },
+      {
+        "path": "public_html/lib/dash/VsAdminSessionBridge.php",
+        "sha256": "6e6c61db526f6c15930616bd26572fcdeb9a4c00fa1289a47de22b18e5bb48cc",
+        "bytes": 6623,
+        "size": 6623
+      },
+      {
+        "path": "public_html/lib/dash/VsDashShop.php",
+        "sha256": "7439c36a624bb59097c94be56ea35ea3eb575a2e096701046b3ddbb25dc300f6",
+        "bytes": 115023,
+        "size": 115023
+      },
+      {
+        "path": "public_html/lib/dash/VsDash.php",
+        "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+        "bytes": 65984,
+        "size": 65984
+      },
+      {
+        "path": "public_html/lib/dash/VsDashAccess.php",
+        "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18",
+        "bytes": 42969,
+        "size": 42969
+      },
+      {
+        "path": "public_html/lib/dash/config59.php",
+        "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+        "bytes": 29398,
+        "size": 29398
+      }
+    ],
+    "immutable_webroot_files": [
+      {
+        "path": "public_html/admin/shop.php",
+        "sha256": "575eb8b13ca0eaa3481c55688291ec864e5fc35959525224e01b6329c97b1c10",
+        "bytes": 1815,
+        "size": 1815
+      },
+      {
+        "path": "public_html/admin2/_layout.php",
+        "sha256": "db2f089bbcd7d50dbf446c8104f5de2ab4c7e8596f203c046559b9449d25d697",
+        "bytes": 17293,
+        "size": 17293
+      },
+      {
+        "path": "public_html/admin2/code.php",
+        "sha256": "6e77a3cf46900c304044150a320710314d9eb30c1cc47a3817251387a66ac5a7",
+        "bytes": 2084,
+        "size": 2084
+      },
+      {
+        "path": "public_html/admin2/index.php",
+        "sha256": "8e1259ecb899fa268e46ed30f546e54c3f47299b0e1310f983b0b7b5ca6d23e0",
+        "bytes": 9579,
+        "size": 9579
+      },
+      {
+        "path": "public_html/admin2/login.php",
+        "sha256": "e5ed58f411e7808f6b47432e7297ce2859b6480967f80b1a4508a1d7efeb435f",
+        "bytes": 2295,
+        "size": 2295
+      },
+      {
+        "path": "public_html/api/v7/_biz_lib.php",
+        "sha256": "21026d3c1d2141d54759a05e1d1ba3f425c82fc69c2e79325e6215174d068db6",
+        "bytes": 80104,
+        "size": 80104
+      },
+      {
+        "path": "public_html/api/v7/_lk_common.php",
+        "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e",
+        "bytes": 27230,
+        "size": 27230
+      },
+      {
+        "path": "public_html/api/v7/_shop_lib.php",
+        "sha256": "f0c4d3192430e6eb7c372dc8eb26e9dafc606669685d03dba715cc3b4b257076",
+        "bytes": 57717,
+        "size": 57717
+      },
+      {
+        "path": "public_html/api/v7/admin-biz.php",
+        "sha256": "6beac7bf0a99c05df08d7d355623fd5fac460098f40ae0527b4a0a9cc0817fd3",
+        "bytes": 19420,
+        "size": 19420
+      },
+      {
+        "path": "public_html/api/v7/admin-dash-shop.php",
+        "sha256": "341291d490acdd2ba44ed02ee90aa63e846169be97b975f2f847538bb10d52af",
+        "bytes": 8418,
+        "size": 8418
+      },
+      {
+        "path": "public_html/api/v7/admin-login.php",
+        "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02",
+        "bytes": 17161,
+        "size": 17161
+      },
+      {
+        "path": "public_html/api/v7/admin-sec.php",
+        "sha256": "9f779ec6eaafc57e3f9d043cc267f69cf085712f418839259c5803d98d215051",
+        "bytes": 6541,
+        "size": 6541
+      },
+      {
+        "path": "public_html/api/v7/admin-shop.php",
+        "sha256": "4c12824386430053bcfb789815b2190113f6e582c829a0a2fe41fe4b1bcfcfa0",
+        "bytes": 29305,
+        "size": 29305
+      },
+      {
+        "path": "public_html/api/v7/lk-enter-lib.php",
+        "sha256": "bb17b6dcd7ab38a98bdfd4e24096a56701c96c5a8c86246a36d5813a46a7c7cd",
+        "bytes": 13416,
+        "size": 13416
+      },
+      {
+        "path": "public_html/api/v7/lk-enter.php",
+        "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260",
+        "bytes": 18468,
+        "size": 18468
+      },
+      {
+        "path": "public_html/api/v7/lk-pro-sitelink.php",
+        "sha256": "ad3b6fceb02fef6c56dd0d40756cd8d915b01d2581f1d2616307c56d10952248",
+        "bytes": 76148,
+        "size": 76148
+      },
+      {
+        "path": "public_html/api/v7/lk-register-lib.php",
+        "sha256": "0e0ebface7e35e1ee314b4a458d7638e06162f359f07b246865120d3dd6a4228",
+        "bytes": 50686,
+        "size": 50686
+      },
+      {
+        "path": "public_html/api/v7/shop.php",
+        "sha256": "70b3c9e9c57b7c518bbc6ecb3e9ccdf834b7111d11d414b28b830325bd888887",
+        "bytes": 72158,
+        "size": 72158
+      },
+      {
+        "path": "public_html/bootstrap.php",
+        "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+        "bytes": 11381,
+        "size": 11381
+      },
+      {
+        "path": "public_html/index.php",
+        "sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a",
+        "bytes": 59654,
+        "size": 59654
+      },
+      {
+        "path": "public_html/lib/VsCategoryPage.php",
+        "sha256": "d09341406044a3730312c95fe09fc8e975a1cb690eba63f1aad9339ac86282e2",
+        "bytes": 20985,
+        "size": 20985
+      },
+      {
+        "path": "public_html/lib/VsMailSystem.php",
+        "sha256": "6948d2822334ebddfb300a24d88a96c6040ec3268d41dadd5d21a1c6e90097f7",
+        "bytes": 9683,
+        "size": 9683
+      },
+      {
+        "path": "public_html/lib/VsOwnerCfg.php",
+        "sha256": "671618465b3b9d1dd46d79a75516beaaa9aff1bc6a036762aec5986866b2ee07",
+        "bytes": 9539,
+        "size": 9539
+      },
+      {
+        "path": "public_html/lib/VsPublicBrowse.php",
+        "sha256": "cd2ee989336725dc9f544668ff57da34c0c76760af2a9905d70beb8d0ae7b37c",
+        "bytes": 7927,
+        "size": 7927
+      },
+      {
+        "path": "public_html/lib/VsPublicShell.php",
+        "sha256": "be39631fe8679f7a65e9952803920969e8115874d2adc4d067730a52cb79e45f",
+        "bytes": 2802,
+        "size": 2802
+      },
+      {
+        "path": "public_html/lib/auth/VsAuthOriginalPolicy.php",
+        "sha256": "b614891e3e7eb300f7d2901ae822ece51a5af7c3aa42b0a286f6f6d778af0aba",
+        "bytes": 7299,
+        "size": 7299
+      },
+      {
+        "path": "public_html/lib/auth/VsPublicAuthAdapter.php",
+        "sha256": "000b2fa2bd321fba59f775a97f13cf8b0bbd79b380980d4ac7991e52da2794dd",
+        "bytes": 12578,
+        "size": 12578
+      },
+      {
+        "path": "public_html/lib/bonus/VsBonusRead.php",
+        "sha256": "2d1c394b39639190abd13291ea0ea8fd1631f47e046a2c15466c5ce6276b89c3",
+        "bytes": 8350,
+        "size": 8350
+      },
+      {
+        "path": "public_html/lib/dash/VsAdminGuard.php",
+        "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b",
+        "bytes": 84770,
+        "size": 84770
+      },
+      {
+        "path": "public_html/lib/dash/VsAdminSessionBridge.php",
+        "sha256": "6e6c61db526f6c15930616bd26572fcdeb9a4c00fa1289a47de22b18e5bb48cc",
+        "bytes": 6623,
+        "size": 6623
+      },
+      {
+        "path": "public_html/lib/dash/VsDash.php",
+        "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+        "bytes": 65984,
+        "size": 65984
+      },
+      {
+        "path": "public_html/lib/dash/VsDashAccess.php",
+        "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18",
+        "bytes": 42969,
+        "size": 42969
+      },
+      {
+        "path": "public_html/lib/dash/VsDashShop.php",
+        "sha256": "7439c36a624bb59097c94be56ea35ea3eb575a2e096701046b3ddbb25dc300f6",
+        "bytes": 115023,
+        "size": 115023
+      },
+      {
+        "path": "public_html/lib/dash/config59.php",
+        "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+        "bytes": 29398,
+        "size": 29398
+      },
+      {
+        "path": "public_html/lib/dash/menu59.json",
+        "sha256": "9eb93cc917a513f6e408f9129137d07b7ed638c38d9f913be1d539c19ea5ca6d",
+        "bytes": 77996,
+        "size": 77996
+      },
+      {
+        "path": "public_html/lib/prices-tariff.php",
+        "sha256": "600e23ac94d5510335ae97c93c19204c2d4cacc3b1fbc5c6a5e9a4384ea17c9d",
+        "bytes": 8412,
+        "size": 8412
+      },
+      {
+        "path": "public_html/lib/shop/VsVerifiedContacts.php",
+        "sha256": "1d287fef03abb476148bea4b0fcbc521c5a017a5af10cbf5f2164f1bf0c59495",
+        "bytes": 643,
+        "size": 643
+      },
+      {
+        "path": "public_html/lib_layout.php",
+        "sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579",
+        "bytes": 13787,
+        "size": 13787
+      },
+      {
+        "path": "public_html/pay/support-gifts.php",
+        "sha256": "3251675d8afe3071c749ad3401d2dbb31bbde34d14630c89312bed93458dfa75",
+        "bytes": 43644,
+        "size": 43644
+      },
+      {
+        "path": "public_html/templates/account-gifts.php",
+        "sha256": "d57297cea50a271d5448363228f7460b0ae729350332bd6100a34209e973a319",
+        "bytes": 4500,
+        "size": 4500
+      },
+      {
+        "path": "public_html/templates/account-purchases.php",
+        "sha256": "3f565d3cfc59f74987d9a4c23c92587250ee930110befc5c6ec131f8a056426d",
+        "bytes": 1227,
+        "size": 1227
+      },
+      {
+        "path": "public_html/templates/auth-original-page.php",
+        "sha256": "2dfb5262b915bea42133b7b9818efec89b67270eae902f8b2d39c0bf701dca75",
+        "bytes": 1817,
+        "size": 1817
+      },
+      {
+        "path": "public_html/templates/lk-nav.php",
+        "sha256": "265947393065ffbf739f741370c2de02ab9e5047e39023cd97dd4e79224fdd56",
+        "bytes": 5425,
+        "size": 5425
+      },
+      {
+        "path": "public_html/templates/login-page.php",
+        "sha256": "0fabb26d6c370bc408abdadf16a00d24fb0b5ad71657669dd629d79c913d0bfa",
+        "bytes": 3970,
+        "size": 3970
+      },
+      {
+        "path": "public_html/templates/market.php",
+        "sha256": "5c793fcece6b81ff1df9b117742f699044e619acc11e5b6d0f1951e91e83e30a",
+        "bytes": 7844,
+        "size": 7844
+      },
+      {
+        "path": "public_html/templates/shop.php",
+        "sha256": "f3d16b63bb8b305591b327ea23c5b8f219794c9d8d1042f795566f9c2747a6b8",
+        "bytes": 20786,
+        "size": 20786
+      }
+    ],
+    "runtime_source": {
+      "member": "runtime/native_runtime.py",
+      "bytes": 23917,
+      "sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80",
+      "reuse": "explicit-env child execution, loopback verified TLS HTTP, owned process stop/private-tree cleanup only; __enter__, source copy and server routing overridden"
+    },
+    "limitations": [
+      "Prepared test attachment does not prove Timeweb attachment or permissions.",
+      "HTTP client session seeds do not prove native login, OTP/2FA delivery, or browser interaction.",
+      "Cash-on-receipt choice does not execute or validate a payment provider.",
+      "Only the four listed API routes are in scope; no full storefront/UI/assets acceptance.",
+      "No Board database, root, source adapter or live configuration is used."
+    ],
+    "preparation_status": "PINNED_NOT_EXECUTED"
+  },
+  "environment": {
+    "profile": "FRESH_WSL1_SYNTHETIC_SHOP",
+    "php_cli": {
+      "version": "8.3.6",
+      "sapi": "cli",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "host_ini_loaded": false
+    },
+    "php_cgi": {
+      "php_version": "8.3.6",
+      "php_sapi": "cgi-fcgi",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true
+    },
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "mysql_datadir": "FRESH_EMPTY",
+    "mysql_native_aio": false,
+    "php_linted_original_files": 45,
+    "smtp_listener_started": false,
+    "tls_verification": true,
+    "connections": "LOOPBACK_ONLY",
+    "external_php_network_functions_disabled": true,
+    "real_provider_configuration": false
+  },
+  "guards": {
+    "guest_checkout": {
+      "http": 401,
+      "code": "AUTH"
+    },
+    "wrong_csrf": {
+      "http": 403,
+      "code": "CSRF"
+    },
+    "guest_admin": {
+      "http": 404
+    }
+  },
+  "before_counts": {
+    "checkouts": 0,
+    "orders": 0,
+    "items": 0,
+    "creation_events": 0,
+    "reserved": 0
+  },
+  "cart_http": 200,
+  "checkout_http": [
+    200,
+    409
+  ],
+  "concurrency": {
+    "session_context": "two independent synthetic PHP sessions of one buyer",
+    "same_buyer": true,
+    "same_idempotency_key": true,
+    "same_request_body": true,
+    "server": "lighttpd mod_cgi with independent PHP-CGI processes",
+    "application_php_modified": false,
+    "gate": "temporary lock of one synthetic stock row by a separate local test connection",
+    "overlap_proven": true,
+    "owner_resolution": "ENGINE_TRANSACTION_ID -> INNODB_TRX.TRX_MYSQL_THREAD_ID; P_S THREAD_ID identifies lock-object creator",
+    "request_body_sha256": [
+      "eced97c575ede00c1bb6299f9c9f90e32a3635d05f71e62f55546c22309dd562",
+      "eced97c575ede00c1bb6299f9c9f90e32a3635d05f71e62f55546c22309dd562"
+    ],
+    "controller_connection_id": 47,
+    "snapshot_observed_ms": 148.696,
+    "lock_waits_snapshot": [
+      {
+        "requesting_connection_id": 49,
+        "blocking_connection_id": 47,
+        "object": "vs_biz_stock",
+        "index": "PRIMARY",
+        "lock_type": "RECORD",
+        "lock_mode": "X",
+        "lock_status": "WAITING",
+        "schema_scope": "CURRENT_FIXTURE",
+        "requesting_role": "APP",
+        "requesting_transaction_id": "2597",
+        "blocking_transaction_id": "2592",
+        "requested_lock_transaction_id": "2597",
+        "blocking_lock_transaction_id": "2592",
+        "requesting_transaction_state": "LOCK WAIT",
+        "blocking_transaction_state": "RUNNING",
+        "blocking_object": "vs_biz_stock",
+        "blocking_index": "PRIMARY",
+        "blocking_lock_type": "RECORD",
+        "blocking_lock_mode": "X,REC_NOT_GAP",
+        "blocking_lock_status": "GRANTED",
+        "requesting_lock_creator_thread_id": "176",
+        "blocking_lock_creator_thread_id": "174",
+        "blocking_role": "CONTROLLER"
+      },
+      {
+        "requesting_connection_id": 50,
+        "blocking_connection_id": 49,
+        "object": "vs_shop_checkouts",
+        "index": "uq_idem",
+        "lock_type": "RECORD",
+        "lock_mode": "S",
+        "lock_status": "WAITING",
+        "schema_scope": "CURRENT_FIXTURE",
+        "requesting_role": "APP",
+        "requesting_transaction_id": "2598",
+        "blocking_transaction_id": "2597",
+        "requested_lock_transaction_id": "2598",
+        "blocking_lock_transaction_id": "2597",
+        "requesting_transaction_state": "LOCK WAIT",
+        "blocking_transaction_state": "LOCK WAIT",
+        "blocking_object": "vs_shop_checkouts",
+        "blocking_index": "uq_idem",
+        "blocking_lock_type": "RECORD",
+        "blocking_lock_mode": "X,REC_NOT_GAP",
+        "blocking_lock_status": "GRANTED",
+        "requesting_lock_creator_thread_id": "177",
+        "blocking_lock_creator_thread_id": "177",
+        "blocking_role": "APP"
+      }
+    ],
+    "snapshot_contains_two_app_connections": true,
+    "session_lock_did_not_serialize": true,
+    "unique_key_contention_observed": true,
+    "gate_released_ms": 149.434,
+    "http_request_timings": [
+      {
+        "request_started_ms": 1.077,
+        "http_status": 200,
+        "request_finished_ms": 197.106
+      },
+      {
+        "request_started_ms": 1.267,
+        "http_status": 409,
+        "request_finished_ms": 188.476
+      }
+    ],
+    "gate_release_requested_in_finally": true,
+    "controller_stopped_in_finally": true,
+    "controller_exit_code": 0,
+    "two_distinct_overlapping_cgi_processes": true,
+    "server_overlap_ns": 120210500
+  },
+  "checkout_codes": [
+    null,
+    "IN_PROGRESS"
+  ],
+  "checkout_response_summaries": [
+    {
+      "http": 200,
+      "checkout_id": 1,
+      "orders": [
+        {
+          "id": 1,
+          "number": "VS-261205-69904"
+        }
+      ],
+      "pay_need": false,
+      "error_code": null
+    },
+    {
+      "http": 409,
+      "checkout_id": null,
+      "orders": [],
+      "pay_need": null,
+      "error_code": "IN_PROGRESS"
+    }
+  ],
+  "after_counts": {
+    "checkouts": 1,
+    "orders": 1,
+    "items": 1,
+    "creation_events": 1,
+    "reserved": 2
+  },
+  "sql_orders_observed": [
+    {
+      "id": 1,
+      "number": "VS-261205-69904",
+      "status": "new",
+      "pay": "on_receipt",
+      "total_kop": 344800
+    }
+  ],
+  "reservation": {
+    "stock_rows_reserved": 1,
+    "reserved_units": 2
+  },
+  "p55_read_http": 200,
+  "p55_items_observed": 1,
+  "p55_observed": {
+    "id": 1,
+    "number": "VS-261205-69904",
+    "status": "new"
+  },
+  "p59_read_http": 200,
+  "p59_observed": {
+    "id": "VS-261205-69904",
+    "status": "new",
+    "qty": 2
+  },
+  "p59_id_semantics": "ORDER_NUMBER_NOT_SQL_ID",
+  "p59_money_fields_absent": true,
+  "postconditions_collected_after_gate_release": true,
+  "p55_p59_number_status_match": true,
+  "native_http_trace": [
+    {
+      "probe": "guest-checkout",
+      "method": "POST",
+      "route": "/api/v7/shop/checkout",
+      "started_monotonic_ns": 106317658800,
+      "finished_monotonic_ns": 106347416900,
+      "pid": 12776,
+      "http": 401,
+      "entry": "public_html/index.php",
+      "transport_and_route_guard": true,
+      "included_source_paths": [
+        "public_html/api/v7/_biz_lib.php",
+        "public_html/api/v7/_lk_common.php",
+        "public_html/api/v7/_shop_lib.php",
+        "public_html/api/v7/lk-pro-sitelink.php",
+        "public_html/api/v7/shop.php",
+        "public_html/bootstrap.php",
+        "public_html/index.php",
+        "public_html/lib/VsMailSystem.php",
+        "public_html/lib/VsOwnerCfg.php",
+        "public_html/lib/VsPublicBrowse.php",
+        "public_html/lib/VsPublicShell.php",
+        "public_html/lib/bonus/VsBonusRead.php",
+        "public_html/lib/prices-tariff.php",
+        "public_html/lib/shop/VsVerifiedContacts.php",
+        "public_html/lib_layout.php"
+      ],
+      "included_pins_match": true,
+      "unknown_includes": 0,
+      "legacy_adapter_included": false,
+      "php_version": "8.3.6",
+      "php_sapi": "cgi-fcgi",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "fatal_error_type": null
+    },
+    {
+      "probe": "csrf-denial",
+      "method": "POST",
+      "route": "/api/v7/shop/checkout",
+      "started_monotonic_ns": 106382815400,
+      "finished_monotonic_ns": 106404509800,
+      "pid": 12777,
+      "http": 403,
+      "entry": "public_html/index.php",
+      "transport_and_route_guard": true,
+      "included_source_paths": [
+        "public_html/api/v7/_biz_lib.php",
+        "public_html/api/v7/_lk_common.php",
+        "public_html/api/v7/_shop_lib.php",
+        "public_html/api/v7/lk-pro-sitelink.php",
+        "public_html/api/v7/shop.php",
+        "public_html/bootstrap.php",
+        "public_html/index.php",
+        "public_html/lib/VsMailSystem.php",
+        "public_html/lib/VsOwnerCfg.php",
+        "public_html/lib/VsPublicBrowse.php",
+        "public_html/lib/VsPublicShell.php",
+        "public_html/lib/bonus/VsBonusRead.php",
+        "public_html/lib/prices-tariff.php",
+        "public_html/lib/shop/VsVerifiedContacts.php",
+        "public_html/lib_layout.php"
+      ],
+      "included_pins_match": true,
+      "unknown_includes": 0,
+      "legacy_adapter_included": false,
+      "php_version": "8.3.6",
+      "php_sapi": "cgi-fcgi",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "fatal_error_type": null
+    },
+    {
+      "probe": "guest-admin",
+      "method": "GET",
+      "route": "/api/v7/admin/dash-shop",
+      "started_monotonic_ns": 106440830200,
+      "finished_monotonic_ns": 106462014200,
+      "pid": 12778,
+      "http": 404,
+      "entry": "public_html/index.php",
+      "transport_and_route_guard": true,
+      "included_source_paths": [
+        "public_html/api/v7/_lk_common.php",
+        "public_html/bootstrap.php",
+        "public_html/index.php",
+        "public_html/lib/VsMailSystem.php",
+        "public_html/lib/VsOwnerCfg.php",
+        "public_html/lib/VsPublicBrowse.php",
+        "public_html/lib/bonus/VsBonusRead.php",
+        "public_html/lib/dash/VsAdminGuard.php",
+        "public_html/lib/dash/VsAdminSessionBridge.php",
+        "public_html/lib/dash/VsDash.php",
+        "public_html/lib/dash/VsDashAccess.php",
+        "public_html/lib/dash/config59.php",
+        "public_html/lib/prices-tariff.php"
+      ],
+      "included_pins_match": true,
+      "unknown_includes": 0,
+      "legacy_adapter_included": false,
+      "php_version": "8.3.6",
+      "php_sapi": "cgi-fcgi",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "fatal_error_type": null
+    },
+    {
+      "probe": "cart",
+      "method": "POST",
+      "route": "/api/v7/shop/cart-set",
+      "started_monotonic_ns": 106570355500,
+      "finished_monotonic_ns": 106614671900,
+      "pid": 12780,
+      "http": 200,
+      "entry": "public_html/index.php",
+      "transport_and_route_guard": true,
+      "included_source_paths": [
+        "public_html/api/v7/_biz_lib.php",
+        "public_html/api/v7/_lk_common.php",
+        "public_html/api/v7/_shop_lib.php",
+        "public_html/api/v7/lk-pro-sitelink.php",
+        "public_html/api/v7/shop.php",
+        "public_html/bootstrap.php",
+        "public_html/index.php",
+        "public_html/lib/VsMailSystem.php",
+        "public_html/lib/VsOwnerCfg.php",
+        "public_html/lib/VsPublicBrowse.php",
+        "public_html/lib/VsPublicShell.php",
+        "public_html/lib/bonus/VsBonusRead.php",
+        "public_html/lib/prices-tariff.php",
+        "public_html/lib/shop/VsVerifiedContacts.php",
+        "public_html/lib_layout.php"
+      ],
+      "included_pins_match": true,
+      "unknown_includes": 0,
+      "legacy_adapter_included": false,
+      "php_version": "8.3.6",
+      "php_sapi": "cgi-fcgi",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "fatal_error_type": null
+    },
+    {
+      "probe": "checkout-b",
+      "method": "POST",
+      "route": "/api/v7/shop/checkout",
+      "started_monotonic_ns": 106725090900,
+      "finished_monotonic_ns": 106845321100,
+      "pid": 12786,
+      "http": 409,
+      "entry": "public_html/index.php",
+      "transport_and_route_guard": true,
+      "included_source_paths": [
+        "public_html/api/v7/_biz_lib.php",
+        "public_html/api/v7/_lk_common.php",
+        "public_html/api/v7/_shop_lib.php",
+        "public_html/api/v7/lk-pro-sitelink.php",
+        "public_html/api/v7/shop.php",
+        "public_html/bootstrap.php",
+        "public_html/index.php",
+        "public_html/lib/VsMailSystem.php",
+        "public_html/lib/VsOwnerCfg.php",
+        "public_html/lib/VsPublicBrowse.php",
+        "public_html/lib/VsPublicShell.php",
+        "public_html/lib/bonus/VsBonusRead.php",
+        "public_html/lib/prices-tariff.php",
+        "public_html/lib/shop/VsVerifiedContacts.php",
+        "public_html/lib_layout.php"
+      ],
+      "included_pins_match": true,
+      "unknown_includes": 0,
+      "legacy_adapter_included": false,
+      "php_version": "8.3.6",
+      "php_sapi": "cgi-fcgi",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "fatal_error_type": null
+    },
+    {
+      "probe": "checkout-a",
+      "method": "POST",
+      "route": "/api/v7/shop/checkout",
+      "started_monotonic_ns": 106714801800,
+      "finished_monotonic_ns": 106845301400,
+      "pid": 12785,
+      "http": 200,
+      "entry": "public_html/index.php",
+      "transport_and_route_guard": true,
+      "included_source_paths": [
+        "public_html/api/v7/_biz_lib.php",
+        "public_html/api/v7/_lk_common.php",
+        "public_html/api/v7/_shop_lib.php",
+        "public_html/api/v7/lk-pro-sitelink.php",
+        "public_html/api/v7/shop.php",
+        "public_html/bootstrap.php",
+        "public_html/index.php",
+        "public_html/lib/VsMailSystem.php",
+        "public_html/lib/VsOwnerCfg.php",
+        "public_html/lib/VsPublicBrowse.php",
+        "public_html/lib/VsPublicShell.php",
+        "public_html/lib/bonus/VsBonusRead.php",
+        "public_html/lib/prices-tariff.php",
+        "public_html/lib/shop/VsVerifiedContacts.php",
+        "public_html/lib_layout.php"
+      ],
+      "included_pins_match": true,
+      "unknown_includes": 0,
+      "legacy_adapter_included": false,
+      "php_version": "8.3.6",
+      "php_sapi": "cgi-fcgi",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "fatal_error_type": null
+    },
+    {
+      "probe": "p55-orders",
+      "method": "GET",
+      "route": "/api/v7/shop/orders",
+      "started_monotonic_ns": 107061145800,
+      "finished_monotonic_ns": 107093073100,
+      "pid": 12793,
+      "http": 200,
+      "entry": "public_html/index.php",
+      "transport_and_route_guard": true,
+      "included_source_paths": [
+        "public_html/api/v7/_biz_lib.php",
+        "public_html/api/v7/_lk_common.php",
+        "public_html/api/v7/_shop_lib.php",
+        "public_html/api/v7/lk-pro-sitelink.php",
+        "public_html/api/v7/shop.php",
+        "public_html/bootstrap.php",
+        "public_html/index.php",
+        "public_html/lib/VsMailSystem.php",
+        "public_html/lib/VsOwnerCfg.php",
+        "public_html/lib/VsPublicBrowse.php",
+        "public_html/lib/VsPublicShell.php",
+        "public_html/lib/bonus/VsBonusRead.php",
+        "public_html/lib/prices-tariff.php",
+        "public_html/lib/shop/VsVerifiedContacts.php",
+        "public_html/lib_layout.php"
+      ],
+      "included_pins_match": true,
+      "unknown_includes": 0,
+      "legacy_adapter_included": false,
+      "php_version": "8.3.6",
+      "php_sapi": "cgi-fcgi",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "fatal_error_type": null
+    },
+    {
+      "probe": "p59-order",
+      "method": "GET",
+      "route": "/api/v7/admin/dash-shop",
+      "started_monotonic_ns": 107139349000,
+      "finished_monotonic_ns": 107213109800,
+      "pid": 12794,
+      "http": 200,
+      "entry": "public_html/index.php",
+      "transport_and_route_guard": true,
+      "included_source_paths": [
+        "public_html/api/v7/_biz_lib.php",
+        "public_html/api/v7/_lk_common.php",
+        "public_html/api/v7/_shop_lib.php",
+        "public_html/api/v7/admin-dash-shop.php",
+        "public_html/bootstrap.php",
+        "public_html/index.php",
+        "public_html/lib/VsMailSystem.php",
+        "public_html/lib/VsOwnerCfg.php",
+        "public_html/lib/VsPublicBrowse.php",
+        "public_html/lib/VsPublicShell.php",
+        "public_html/lib/bonus/VsBonusRead.php",
+        "public_html/lib/dash/VsAdminGuard.php",
+        "public_html/lib/dash/VsAdminSessionBridge.php",
+        "public_html/lib/dash/VsDash.php",
+        "public_html/lib/dash/VsDashAccess.php",
+        "public_html/lib/dash/VsDashShop.php",
+        "public_html/lib/dash/config59.php",
+        "public_html/lib/prices-tariff.php",
+        "public_html/lib_layout.php"
+      ],
+      "included_pins_match": true,
+      "unknown_includes": 0,
+      "legacy_adapter_included": false,
+      "php_version": "8.3.6",
+      "php_sapi": "cgi-fcgi",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "fatal_error_type": null
+    }
+  ],
+  "http_requests_observed": 8,
+  "cleanup": {
+    "attempted": true,
+    "processes_stopped": true,
+    "private_tree_removed": true,
+    "otp_ram_cleared": true,
+    "staging_removed": true,
+    "completed": true
+  },
+  "finished_utc": "2026-12-05T18:51:52.518580+00:00"
+}

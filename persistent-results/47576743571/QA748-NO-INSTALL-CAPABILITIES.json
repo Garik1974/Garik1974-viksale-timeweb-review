@@ -1,0 +1,102 @@
+{
+  "schema": "viksale.qa748.no-install-preflight/v1",
+  "status": "BLOCKED",
+  "started_utc": "2026-12-05T22:24:54.322483+00:00",
+  "installations": 0,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "original_inbox_dispatcher_used": false,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "request": "qa748-requests/qa748-regression-20261206-002.json",
+  "checkout_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+  "capabilities": {
+    "status": "PASS",
+    "scope": "READ_ONLY_EXISTING_COMPONENTS_AND_PHP_CLI_ONLY",
+    "components": {
+      "php_cli": {
+        "path": "/usr/bin/php8.3",
+        "exists": true,
+        "version": "PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)"
+      },
+      "php_cgi": {
+        "path": "/usr/bin/php-cgi8.3",
+        "exists": true,
+        "version": "PHP 8.3.6 (cgi-fcgi) (built: Nov 18 2026 23:42:07)"
+      },
+      "mysql": {
+        "path": "/usr/bin/mysql",
+        "exists": true,
+        "version": "/usr/bin/mysql  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+      },
+      "mysqld": {
+        "path": "/usr/sbin/mysqld",
+        "exists": true,
+        "version": "/usr/sbin/mysqld  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+      },
+      "openssl": {
+        "path": "/usr/bin/openssl",
+        "exists": true,
+        "version": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)"
+      },
+      "python": {
+        "path": "/usr/bin/python3",
+        "exists": true
+      },
+      "chrome": {
+        "path": "/usr/bin/google-chrome",
+        "exists": true,
+        "version": "Google Chrome 158.0.8127.88"
+      },
+      "chromedriver": {
+        "path": "/usr/bin/chromedriver",
+        "exists": true,
+        "version": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})"
+      }
+    },
+    "installations": 0,
+    "downloads": 0,
+    "services_started": 0,
+    "database_writes": 0,
+    "browser_launched": false,
+    "web_cgi_profile_tested": false,
+    "chrome_driver_session_tested": false,
+    "stage": "COMPLETE",
+    "php_explicit_ini_profile": {
+      "version": "8.3.6",
+      "sapi": "cli",
+      "required": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "sodium_secretbox": true
+    },
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "python_version": "3.12.3"
+  },
+  "regression": {
+    "status": "BLOCKED",
+    "primary_sha256": "5b03a68c1daa3d04b048360428e40502be152a3a8657cc07a6624bf7fe7cbd6e",
+    "primary_bytes": 6177,
+    "case_count": 4,
+    "return_code": 2
+  },
+  "reason": "REGRESSION_SCENARIOS_BLOCKED",
+  "finished_utc": "2026-12-05T22:26:12.570427+00:00"
+}

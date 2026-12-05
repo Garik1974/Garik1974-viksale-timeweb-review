@@ -1,0 +1,3905 @@
+{
+  "schema": "viksale.qa748.scenario/v1",
+  "case": "baseline-race",
+  "status": "PASS",
+  "started_utc": "2026-12-05T22:25:01.408988+00:00",
+  "checkout_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+  "steps": [
+    {
+      "step": "CUSTOMER_NATIVE_FORM",
+      "status": "PASS",
+      "started_utc": "2026-12-05T22:25:22.111096+00:00",
+      "attempted": true,
+      "facts": {
+        "native_form": true,
+        "empty_browser_profile": true,
+        "prepared_session": false
+      },
+      "finished_utc": "2026-12-05T22:25:22.919908+00:00"
+    },
+    {
+      "step": "CUSTOMER_NATIVE_LOGIN_AND_STOREFRONT",
+      "status": "PASS",
+      "started_utc": "2026-12-05T22:25:22.919931+00:00",
+      "attempted": true,
+      "facts": {
+        "native_code_autosubmit": true,
+        "native_session": true,
+        "native_me_http": 200,
+        "local_delivery": true,
+        "ui_home_ready": true
+      },
+      "finished_utc": "2026-12-05T22:25:26.132733+00:00"
+    },
+    {
+      "step": "P55_NATIVE_PRODUCT",
+      "status": "PASS",
+      "started_utc": "2026-12-05T22:25:26.132755+00:00",
+      "attempted": true,
+      "facts": {
+        "native_product": true,
+        "pid": 32055,
+        "fresh_cart": true
+      },
+      "finished_utc": "2026-12-05T22:25:27.074844+00:00"
+    },
+    {
+      "step": "BASELINE_FAST_RACE_REPRODUCTION",
+      "status": "PASS",
+      "started_utc": "2026-12-05T22:25:27.534117+00:00",
+      "attempted": true,
+      "facts": {
+        "baseline_defect_reproduced": true,
+        "application_behavior": "FAIL_EXPECTED_BASELINE",
+        "same_probe_as_candidate": true,
+        "one_sequence_no_pause": true
+      },
+      "finished_utc": "2026-12-05T22:25:27.534139+00:00"
+    },
+    {
+      "step": "P55_NATIVE_QUOTE_SHORT_REGRESSION",
+      "status": "PASS",
+      "started_utc": "2026-12-05T22:25:27.534142+00:00",
+      "attempted": true,
+      "facts": {
+        "http": 200,
+        "pid": 32055,
+        "qty": 1,
+        "totals": {
+          "n": 1,
+          "items_full": 1599,
+          "disc": 0,
+          "promo": 0,
+          "delivery": 0,
+          "total": 1599
+        },
+        "stage": 2,
+        "cod_available": true,
+        "private_service_fields_absent": true
+      },
+      "finished_utc": "2026-12-05T22:25:27.565935+00:00"
+    },
+    {
+      "step": "P55_CART_NATIVE_WRITE_SQL_READBACK",
+      "status": "PASS",
+      "started_utc": "2026-12-05T22:25:27.565950+00:00",
+      "attempted": true,
+      "facts": {
+        "user_id": 32002,
+        "product_id": 32055,
+        "qty": 1,
+        "is_on": true,
+        "seen_price_kop": 159900,
+        "rows": 1,
+        "same_scenario_database": true
+      },
+      "finished_utc": "2026-12-05T22:25:27.582715+00:00"
+    }
+  ],
+  "environment": "EXISTING_UBUNTU_2404_COMPONENTS_OWNED_FRESH_MYSQL_NATIVE_CGI_CHROME",
+  "installations": 0,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "access_policy_changed": false,
+  "default_device_policy_deployed": false,
+  "full_order_chain_repeated": false,
+  "historical_order_003_preserved": true,
+  "sources": {
+    "qa745_commit": "091b28cd09cf3536104310331c02996f45da9808",
+    "commerce_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+    "full_source_outer_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+    "full_source_inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+    "full_source_files": 136,
+    "accepted_native_overlap": 46,
+    "native_runtime_sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80",
+    "application_bytes_modified": true,
+    "original_contact_bearing_source_republished": false,
+    "synthetic_sql_supplement_explicit": true,
+    "target_schema_compatibility": "BLOCKED",
+    "native_baseline_verified_files": 136,
+    "candidate_files": 140,
+    "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "candidate_changes": [
+      {
+        "path": "lib/VsPublicBrowse.php",
+        "operation": "replace",
+        "before_sha256": "cd2ee989336725dc9f544668ff57da34c0c76760af2a9905d70beb8d0ae7b37c",
+        "bytes": 8177,
+        "sha256": "e31998e08d799a77be2d2a50d7c44435542455c0ab85c36b9cbba571e5ec9bdc",
+        "kind": "source-supported routing integration",
+        "source_evidence": "quote/SOURCE-PINS.json"
+      },
+      {
+        "path": "api/v7/admin-dash.php",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 29974,
+        "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0",
+        "kind": "exact native dependency recovery",
+        "source_evidence": "panel/SOURCE-PINS.json"
+      },
+      {
+        "path": "lib/dash/VsDashLegacy.php",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 5808,
+        "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61",
+        "kind": "exact native dependency recovery",
+        "source_evidence": "panel/SOURCE-PINS.json"
+      },
+      {
+        "path": "admin2/assets/viksale-logo-text-293x88-light.png",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 21173,
+        "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+        "kind": "exact native appearance dependency recovery",
+        "source_evidence": "appearance/SOURCE-PINS.json"
+      },
+      {
+        "path": "admin2/assets/viksale-logo-text-293x88.png",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 28332,
+        "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+        "kind": "exact native appearance dependency recovery",
+        "source_evidence": "appearance/SOURCE-PINS.json"
+      }
+    ],
+    "source_lineage_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "native_auth_code_modified": false,
+    "synthetic_media_fixtures": [
+      {
+        "path": "uploads/biz/p/qa32-sample.webp",
+        "bytes": 448,
+        "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+        "kind": "explicit synthetic test media; not native product visual"
+      }
+    ]
+  },
+  "phase": "SYNTHETIC_PRINCIPAL_AND_PRIVATE_CONFIG",
+  "fixture": {
+    "fresh_database": true,
+    "source_ddl_count": 27,
+    "auth_create_tables": 5,
+    "explicit_synthetic_users_supplement": true,
+    "native_users_migration_claimed": false,
+    "synthetic_accounts": 2,
+    "customer_verified_contact": true,
+    "staff_role": "moderator",
+    "staff_active_pass": true,
+    "setup_mode": false,
+    "sms_enabled": false,
+    "staff_policy_measured_from_synthetic_database": true,
+    "staff_policy": "EXPLICIT_NATIVE_PASSWORD_AND_OWN_LOGIN_OTP",
+    "additional_owner_device_challenge": false,
+    "default_device_policy_001_result": "BLOCKED_NOT_REPLACED",
+    "native_security_code_changed": false,
+    "seeded_sessions": false,
+    "initial_session_files": 0,
+    "payment": "on_receipt_only",
+    "online_payment_flags_disabled": true,
+    "database_transport": "LITERAL_IPV4_LOOPBACK",
+    "credentials_exported": false,
+    "sql_ledger": [
+      {
+        "source": "ddl/qa33/biz_install.sql",
+        "sha256": "3ecb76358e6727acbaa19d45b698c6d792c19cea362a3e744cdb9b59735a144a"
+      },
+      {
+        "source": "ddl/qa33/shop_install.sql",
+        "sha256": "f95cd731b4ae481f79ad229260f374aed3cc14fa93c425819486be534924f23d"
+      },
+      {
+        "source": "ddl/qa33/shop_brand_install.sql",
+        "sha256": "3d63ece79c5a973c6230913af7681beac038e42354c356216a251340fdeef8fb"
+      },
+      {
+        "source": "ddl/qa33/core-dependencies.sql",
+        "sha256": "6af895da8c0a21af77aaeb5f9b8b0160e90ee1515f0847a3de05a64679221e02"
+      },
+      {
+        "source": "ddl/qa33/note.sql",
+        "sha256": "8aecac5130fad18c664f32143b976f6de058140f433db60b984def295cb87311"
+      },
+      {
+        "source": "ddl/qa33/case.sql",
+        "sha256": "20b21aca08e99fcc9d00a0f72053af7a542b00c28a2ef7ab5a1c17bf3f2245f7"
+      },
+      {
+        "source": "ddl/qa33/complaints-structure.sql",
+        "sha256": "921d1f47d0e51e56086b88c544d17ebab45a4d1db3d4c9d01d6af28bf3022399"
+      },
+      {
+        "source": "ddl/qa33/local-synthetic-seed.sql",
+        "sha256": "65fa83e0b81c970e32dbd6b713b33120cdf56bc69d33ee9a5cf240d0a805c768"
+      },
+      {
+        "source": "ddl/qa63-users.sql",
+        "sha256": "e0b7db5a86c8bcf24877588f3fc27be495afbda21ff92b5bec541e9fdfe85035"
+      },
+      {
+        "source": "ddl/qa58/admins.sql",
+        "sha256": "2b8a5e936b7368974a9625f875707ee0bd9d65ff3bfb4c53939e44c54fc8a577"
+      },
+      {
+        "source": "ddl/qa58/vs_admin_roles.sql",
+        "sha256": "9b0212e6726bc9c71c5db3adcf959b4bf292c35564b0eca1746d3a7e3801df90"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_devices.sql",
+        "sha256": "e8eff0cdb9171b4a8d7d9a6e605e8570bf27b4257eab8bfb95251717d088d5b6"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_log.sql",
+        "sha256": "6b7eb05b0a8c04303973dfca242212a8ec04e6bcf541bf5591667bf1b84b6d0a"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_login_codes.sql",
+        "sha256": "14d6c99ccc37062223ac9b9ccb4953cacd379e9984769df87f1590cd102e021c"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_login_fail.sql",
+        "sha256": "7d986bb6d96459390363398d63c1ca270862bbddbab3f37565cff4fc2851258d"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_owner_audit.sql",
+        "sha256": "430951bcf003fe84d6e1a6a91e34cad68ebf5248b4a8edad794b64a944fa6914"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_settings.sql",
+        "sha256": "206a9bf63b66e2d04d2ffde9d11e212afdd54e935b0fd5b10bb19b87ab190663"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_staff.sql",
+        "sha256": "7313683361ff1002ce91cbfdcc7f851a469bfdcdfa5e2eac2b032eccbec5b17d"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_ack.sql",
+        "sha256": "1666b74730284dc53a2f227b3e88151e617ea26e7aa1d356539e9fba69a6cd56"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_events.sql",
+        "sha256": "68acc7663f25e1c5e09f9ee9c4051f214d2a64cb41e887befc0cac2b4fd178d5"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_geo.sql",
+        "sha256": "3fb9dcfce3b981c025fe79a461170c09cc165ef0d24352532e24c6c73edd3180"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_links.sql",
+        "sha256": "01582d14826934a93acc223824c358223b4dc610981ee92f078fa0860dc2028d"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_owner_reset.sql",
+        "sha256": "1eaf7730471fd9daab9784ca74f384634a3932f9e4c02f3e85e54583eca46afe"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_passes.sql",
+        "sha256": "46613a140211dc1e849d2646f0fecc25dcedd36d341c16a76999386ec0d615db"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_pwver.sql",
+        "sha256": "44326f848b4692d3bdc69de368552778bb31dbe3a386b28dae0a1f76bf7a65f7"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_sessions.sql",
+        "sha256": "693a0aa89a01e81b4887051c45042f33170ade85ff8ae8512a0211ae56c078aa"
+      },
+      {
+        "source": "ddl/qa72-synthetic.sql",
+        "sha256": "fff309c1dd7099686201c07232222369ef26db3b0053f30edb0cb11c63ff91a2"
+      },
+      {
+        "test_attachment": "customer-auth-ddl.sql",
+        "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2"
+      },
+      {
+        "test_attachment": "synthetic-fixture-supplement.sql",
+        "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b"
+      }
+    ]
+  },
+  "environment_versions": {
+    "php_cli": {
+      "version": "8.3.6",
+      "sapi": "cli",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "host_ini_loaded": false
+    },
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "php_lint_files": 47
+  },
+  "database_isolation": {
+    "fresh_private_datadir": true,
+    "scenario": "baseline-race",
+    "database_fingerprint": "9d62304e631660c088b491cb939d0c4597bec233b1ed0ff263866258631aa95c",
+    "shared_with_other_scenario": false
+  },
+  "mail_preflight": {
+    "schema": "viksale.qa746.mail-preflight/v1",
+    "php": "8.3.6",
+    "sapi": "cgi-fcgi",
+    "modules": {
+      "PDO": true,
+      "pdo_mysql": true,
+      "mbstring": true,
+      "ctype": true,
+      "json": true,
+      "session": true,
+      "hash": true,
+      "openssl": true,
+      "filter": true,
+      "fileinfo": true,
+      "iconv": true,
+      "sodium": true
+    },
+    "sodium_secretbox": true,
+    "disabled_functions": {
+      "mail": true,
+      "mb_send_mail": true,
+      "fsockopen": true,
+      "pfsockopen": true,
+      "stream_socket_client": true,
+      "stream_socket_server": true,
+      "stream_socket_accept": true,
+      "socket_create": true,
+      "socket_create_listen": true,
+      "socket_connect": true,
+      "socket_send": true,
+      "socket_sendto": true,
+      "socket_sendmsg": true,
+      "curl_exec": true,
+      "curl_multi_exec": true,
+      "exec": true,
+      "passthru": true,
+      "shell_exec": true,
+      "system": true,
+      "popen": true,
+      "proc_open": true,
+      "pcntl_exec": true
+    },
+    "allow_url_fopen_disabled": true,
+    "allow_url_include_disabled": true,
+    "sendmail_path_disabled": true,
+    "adapter_selected": true,
+    "local_fifo_pair_type_owner_mode": true,
+    "purposes": {
+      "customer": {
+        "allowed_synthetic_policy": true,
+        "outside_allowlist_denied": true,
+        "cross_purpose_denied": true,
+        "outside_send_denied_before_transport": true,
+        "external_domain_denied": true
+      },
+      "staff": {
+        "allowed_synthetic_policy": true,
+        "outside_allowlist_denied": true,
+        "cross_purpose_denied": true,
+        "outside_send_denied_before_transport": true,
+        "external_domain_denied": true
+      }
+    },
+    "outbound_transport_calls": 0,
+    "receiver": {
+      "transport": "LOCAL_FIFO_RECEIVER",
+      "address_family": "NONE",
+      "tcp_listener": false,
+      "relay": false,
+      "forwarding": false,
+      "queue_or_spool": false,
+      "persistent_message_storage": false,
+      "directory_owner_matches_runtime": true,
+      "directory_mode_private": true,
+      "private_fifo_pairs_verified": true,
+      "channels_created": 1,
+      "accepted_by_purpose": {
+        "auth_code": 0,
+        "login_code": 0
+      },
+      "rejected": 0,
+      "protocol_errors": 0,
+      "native_calls": [],
+      "otp_storage": "RAM_ONLY",
+      "raw_mail_or_otp_exported": false
+    },
+    "native_call_source_pin_confirmed": true,
+    "scope": "PHP web-CGI transport capabilities plus closed FIFO receiver; no host-wide kernel firewall claim",
+    "observed_at_utc": "2026-12-05T22:25:10.397615+00:00",
+    "status": "PASS"
+  },
+  "fast_navigation": {
+    "schema": "viksale.qa748.native-fast-navigation/v1",
+    "status": "BLOCKED",
+    "mechanism": "ONE_W3C_POINTER_ACTIONS_COMMAND",
+    "software_installed": false,
+    "injected_click_or_fetch": false,
+    "network_interception": false,
+    "wait_between_add_and_cart": false,
+    "synthetic_quote_or_dom_replacement": false,
+    "checkout_attempted": false,
+    "native_business_javascript_replaced_by_probe": false,
+    "preconditions": {
+      "add": {
+        "x": 1078,
+        "y": 318
+      },
+      "add_busy": false,
+      "cart": {
+        "x": 1133,
+        "y": 76
+      },
+      "existing_stepper": false,
+      "path": "/market/p/qa32-32055/",
+      "product_present": true
+    },
+    "observation": {
+      "cart_container": false,
+      "observer_present": true,
+      "order_control_visible": false,
+      "origin_matches": true,
+      "path": "/market/cart/",
+      "product_present": true,
+      "quantity": null,
+      "resources": [
+        {
+          "end": 1092.9000000000015,
+          "path": "/api/v7/shop/cart-set",
+          "start": 984.2000000000044
+        },
+        {
+          "end": 1230.5999999999985,
+          "path": "/api/v7/shop/cart",
+          "start": 1115.5999999999985
+        },
+        {
+          "end": 1253.7000000000044,
+          "path": "/api/v7/shop/cart-count",
+          "start": 1146
+        },
+        {
+          "end": 1342.5,
+          "path": "/api/v7/shop/quote",
+          "start": 1234.7000000000044
+        }
+      ],
+      "selected_synthetic_item": false,
+      "state": {
+        "cart_shell_observed": true,
+        "errors": [
+          {
+            "category": "NULL_PROPERTY_SET",
+            "column": 226,
+            "line": 210,
+            "name": "TypeError"
+          }
+        ],
+        "events": [
+          {
+            "at": 981.8000000000029,
+            "event": "ADD_CLICK",
+            "route": "product",
+            "trusted": true
+          },
+          {
+            "at": 993.9000000000015,
+            "cart": false,
+            "event": "DOM",
+            "product": true,
+            "route": "product"
+          },
+          {
+            "at": 994.2000000000044,
+            "cart": false,
+            "event": "DOM",
+            "product": true,
+            "route": "product"
+          },
+          {
+            "at": 1113,
+            "event": "CART_CLICK",
+            "route": "product",
+            "trusted": true
+          },
+          {
+            "at": 1115.300000000003,
+            "cart": true,
+            "event": "DOM",
+            "product": false,
+            "route": "cart"
+          },
+          {
+            "at": 1260.5999999999985,
+            "cart": false,
+            "event": "DOM",
+            "product": true,
+            "route": "cart"
+          },
+          {
+            "at": 1260.7000000000044,
+            "event": "NATIVE_ADD_CALLBACK"
+          },
+          {
+            "at": 1387.800000000003,
+            "cart": false,
+            "event": "DOM",
+            "product": true,
+            "route": "cart"
+          },
+          {
+            "at": 1390.800000000003,
+            "cart": false,
+            "event": "DOM",
+            "product": true,
+            "route": "cart"
+          }
+        ],
+        "native_add_callback_at": 1260.7000000000044,
+        "native_add_callback_observed": true,
+        "stale_product_render": true,
+        "start": 953.9000000000015
+      },
+      "total": null
+    },
+    "trusted_native_click_pair": true,
+    "cart_click_before_native_count_completion": true,
+    "correlated_native_cart_set_count": 1,
+    "correlated_native_cart_count_count": 1,
+    "native_add_callback_observed": true,
+    "native_errors": [
+      {
+        "category": "NULL_PROPERTY_SET",
+        "column": 226,
+        "line": 210,
+        "name": "TypeError"
+      }
+    ],
+    "stale_product_render_observed": true,
+    "reason": "NATIVE_STALE_REPAINT_OR_SCRIPT_ERROR",
+    "observer_removed": true,
+    "pointer_actions_released": true
+  },
+  "browser_receipts": [
+    {
+      "actor": "customer",
+      "http": [
+        {
+          "actor": "customer",
+          "path": "/login",
+          "method": "GET",
+          "action": null,
+          "request_t": 48.90135,
+          "status": 200,
+          "mime_type": "text/html",
+          "response_t": 49.141508,
+          "cache_control": "no-store",
+          "finished_t": 49.12333
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/auth-original/original-shell.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 49.195847,
+          "status": 404,
+          "mime_type": "text/html",
+          "response_t": 49.303204,
+          "cache_control": "no-store, no-cache, must-revalidate",
+          "failed": true,
+          "canceled": true,
+          "network_error": "ERR_ABORTED"
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/auth-original/logo-text.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 49.196336,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 49.221076,
+          "finished_t": 49.222514
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/auth-original/logo-text-light.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 49.196404,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 49.234972,
+          "finished_t": 49.241038
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/auth-original/vs-ui-original.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 49.196452,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 49.241201,
+          "finished_t": 49.237418
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-enter.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 49.196479,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 49.260184,
+          "finished_t": 49.245182
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/auth-original/theme-button.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 49.196498,
+          "status": 404,
+          "mime_type": "text/html",
+          "response_t": 49.395892,
+          "cache_control": "no-store, no-cache, must-revalidate",
+          "failed": true,
+          "canceled": true,
+          "network_error": "ERR_ABORTED"
+        },
+        {
+          "actor": "customer",
+          "path": "/favicon.ico",
+          "method": "GET",
+          "action": null,
+          "request_t": 49.613168,
+          "status": 404,
+          "mime_type": "text/html",
+          "response_t": 49.723944,
+          "cache_control": "no-store, no-cache, must-revalidate",
+          "finished_t": 49.718315
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/auth/enter/send",
+          "method": "POST",
+          "action": null,
+          "request_t": 50.371455,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 50.585396,
+          "cache_control": "no-store",
+          "finished_t": 50.584831
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/auth/enter/check",
+          "method": "POST",
+          "action": null,
+          "request_t": 50.663566,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 50.772302,
+          "cache_control": "no-store",
+          "finished_t": 50.771764
+        },
+        {
+          "actor": "customer",
+          "path": "/market/",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.002461,
+          "status": 200,
+          "mime_type": "text/html",
+          "response_t": 52.108849,
+          "cache_control": "private, no-store",
+          "finished_t": 52.108269
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/home-a.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.116336,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.136841,
+          "finished_t": 52.125756
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-ui.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.116535,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.13972,
+          "finished_t": 52.134581
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-unified-style.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.116567,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.141224,
+          "finished_t": 52.141448
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-lk-core.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.116595,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.14147,
+          "finished_t": 52.141903
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/css/vs-site38.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.116623,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.179726,
+          "finished_t": 52.151062
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-suggest.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.116646,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.179159,
+          "finished_t": 52.152114
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-acct.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.116677,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.145412,
+          "finished_t": 52.147181
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-fav.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.116716,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.179537,
+          "finished_t": 52.15247
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-infeed.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.116746,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.182286,
+          "finished_t": 52.157263
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/css/vs-theme-fix.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117114,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.182472,
+          "finished_t": 52.166785
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/js/vs-site38.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117159,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 52.211473,
+          "finished_t": 52.183127
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-suggest.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117201,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 52.212119,
+          "finished_t": 52.183529
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-city-boot.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117223,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 52.211255,
+          "finished_t": 52.176873
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-lk-core.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117256,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.182898,
+          "finished_t": 52.167659
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-pick.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117311,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.182783,
+          "finished_t": 52.165678
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-gallery.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117338,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.187985,
+          "finished_t": 52.168045
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-call.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117368,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.197249,
+          "finished_t": 52.169498
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-shop.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117396,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.197404,
+          "finished_t": 52.170792
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-lk-core.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117427,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 52.213044,
+          "finished_t": 52.184676
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-pick.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117453,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 52.211628,
+          "finished_t": 52.18434
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-gallery.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117473,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 52.211688,
+          "finished_t": 52.18532
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-call.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117492,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 52.213344,
+          "finished_t": 52.203302
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-shop.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117518,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 52.214188,
+          "finished_t": 52.204655
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/theme-boot.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117537,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 52.213221,
+          "finished_t": 52.202946
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-ui.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117557,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 52.213168,
+          "finished_t": 52.204225
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-acct.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.117586,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 52.213443,
+          "finished_t": 52.209804
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-suggest.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.21406,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 52.222491,
+          "finished_t": 52.222816
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-suggest.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.224566,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 52.298235,
+          "finished_t": 52.230964
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/logo-text.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.297586,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 52.356949,
+          "finished_t": 52.326537
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/vk-logo.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.297698,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 52.357383,
+          "finished_t": 52.325401
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/telegram-logo.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.297739,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 52.358607,
+          "finished_t": 52.325769
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/rutube-logo.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.297785,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 52.359696,
+          "finished_t": 52.325995
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/vkvideo-logo.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.297811,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 52.360613,
+          "finished_t": 52.32798
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-rustore.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.297833,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 52.361465,
+          "finished_t": 52.328819
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-googleplay.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.297857,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 52.362231,
+          "finished_t": 52.339941
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-appgallery.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.298015,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 52.363026,
+          "finished_t": 52.339032
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-galaxy.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.298044,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 52.369513,
+          "finished_t": 52.340657
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-appstore.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.298071,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 52.36371,
+          "finished_t": 52.34051
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/logo-text.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.385433,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 52.44854,
+          "finished_t": 52.403239
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/logo-text-light.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.3882,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 52.449857,
+          "finished_t": 52.411708
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-rustore.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.388485,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 52.448852,
+          "finished_t": 52.40422
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-googleplay.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.388545,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 52.451772,
+          "finished_t": 52.411198
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-appgallery.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.388588,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 52.450619,
+          "finished_t": 52.410302
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-galaxy.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.38863,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 52.452597,
+          "finished_t": 52.417024
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-appstore.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.388667,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 52.452952,
+          "finished_t": 52.418936
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/me",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.389325,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 52.500686,
+          "cache_control": "no-store",
+          "finished_t": 52.501303
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/favicon/favicon.ico",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.482141,
+          "status": 404,
+          "mime_type": "text/html",
+          "response_t": 52.593493,
+          "cache_control": "no-store, no-cache, must-revalidate",
+          "finished_t": 52.592471
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/cart-count",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.502961,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 52.61373,
+          "cache_control": "no-store",
+          "finished_t": 52.612661
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/fav-ids",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.503416,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 52.623535,
+          "cache_control": "no-store",
+          "finished_t": 52.617334
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/tree",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.629492,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 52.756964,
+          "cache_control": "no-store",
+          "finished_t": 52.752708
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/home",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.630469,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 52.857141,
+          "cache_control": "no-store",
+          "finished_t": 52.85591
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/me",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.725182,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 52.842862,
+          "cache_control": "no-store",
+          "finished_t": 52.842652
+        },
+        {
+          "actor": "customer",
+          "path": "/market/p/qa32-32055/",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.052876,
+          "status": 200,
+          "mime_type": "text/html",
+          "response_t": 53.161165,
+          "cache_control": "private, no-store",
+          "finished_t": 53.160288
+        },
+        {
+          "actor": "customer",
+          "path": "/uploads/biz/p/qa32-sample.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 52.924103,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 52.937083,
+          "finished_t": 52.929637
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/home-a.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.169651,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.19952,
+          "finished_t": 53.204721
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-ui.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.169849,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.199598,
+          "finished_t": 53.202879
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-unified-style.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.16989,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.19624,
+          "finished_t": 53.19695
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-lk-core.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.169916,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.197302,
+          "finished_t": 53.199402
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/css/vs-site38.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.169944,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.204809,
+          "finished_t": 53.207496
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-suggest.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.169965,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.202826,
+          "finished_t": 53.20841
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-acct.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170042,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.214194,
+          "finished_t": 53.210512
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-fav.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170073,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.216047,
+          "finished_t": 53.212893
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-infeed.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170104,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.220074,
+          "finished_t": 53.220169
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/css/vs-theme-fix.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170127,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.22195,
+          "finished_t": 53.231481
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/js/vs-site38.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170156,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 53.26127,
+          "finished_t": 53.258662
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-suggest.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170178,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 53.27471,
+          "finished_t": 53.263855
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-city-boot.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170203,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 53.259498,
+          "finished_t": 53.257161
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-lk-core.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170225,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.229042,
+          "finished_t": 53.232685
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-pick.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170258,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.228723,
+          "finished_t": 53.225801
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-gallery.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170295,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.229149,
+          "finished_t": 53.229796
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-call.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170345,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.237395,
+          "finished_t": 53.233891
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-shop.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170397,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.237676,
+          "finished_t": 53.235978
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-lk-core.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170429,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 53.273783,
+          "finished_t": 53.267642
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-pick.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170485,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 53.275522,
+          "finished_t": 53.269856
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-gallery.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170515,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 53.311288,
+          "finished_t": 53.282375
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-call.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.17054,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 53.311736,
+          "finished_t": 53.292872
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-shop.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170563,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 53.316654,
+          "finished_t": 53.294679
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/theme-boot.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170585,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 53.311643,
+          "finished_t": 53.291532
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-ui.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.170609,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 53.311942,
+          "finished_t": 53.294108
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-acct.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.17063,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 53.31186,
+          "finished_t": 53.293612
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-suggest.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.243081,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 53.264318,
+          "finished_t": 53.265578
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-suggest.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.272836,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 53.317556,
+          "finished_t": 53.299743
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/logo-text.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.303685,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 53.324708,
+          "finished_t": 53.331298
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/vk-logo.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.303801,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 53.386818,
+          "finished_t": 53.338427
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/telegram-logo.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.303837,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 53.384742,
+          "finished_t": 53.335405
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/rutube-logo.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.303869,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 53.388092,
+          "finished_t": 53.338653
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/vkvideo-logo.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.303914,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 53.389668,
+          "finished_t": 53.342417
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-rustore.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.303958,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 53.390957,
+          "finished_t": 53.346465
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-googleplay.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.30399,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 53.392593,
+          "finished_t": 53.35511
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-appgallery.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.307543,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 53.393315,
+          "finished_t": 53.355502
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-galaxy.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.307619,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 53.392269,
+          "finished_t": 53.35425
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-appstore.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.30766,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 53.394937,
+          "finished_t": 53.361872
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/logo-text.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.321833,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 53.396505,
+          "finished_t": 53.364474
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/logo-text-light.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.321987,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 53.39715,
+          "finished_t": 53.369143
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-rustore.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.322203,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 53.399741,
+          "finished_t": 53.371183
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-googleplay.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.322239,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 53.397868,
+          "finished_t": 53.37024
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-appgallery.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.322269,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 53.401028,
+          "finished_t": 53.375821
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-galaxy.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.322295,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 53.402028,
+          "finished_t": 53.376052
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-appstore.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.322326,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 53.402199,
+          "finished_t": 53.379855
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/me",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.322682,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 53.440827,
+          "cache_control": "no-store",
+          "finished_t": 53.440531
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/cart-count",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.441895,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 53.5528,
+          "cache_control": "no-store",
+          "finished_t": 53.552207
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/fav-ids",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.442134,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 53.551153,
+          "cache_control": "no-store",
+          "finished_t": 53.549751
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/product",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.553816,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 53.659257,
+          "cache_control": "no-store",
+          "finished_t": 53.658881
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/reviews",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.716604,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 53.839569,
+          "cache_control": "no-store",
+          "finished_t": 53.830252
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/questions",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.716824,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 53.840626,
+          "cache_control": "no-store",
+          "finished_t": 53.831836
+        },
+        {
+          "actor": "customer",
+          "path": "/uploads/biz/p/qa32-sample.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.717084,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 53.741704,
+          "finished_t": 53.730991
+        },
+        {
+          "actor": "customer",
+          "path": "/uploads/biz/p/qa32-sample.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.741484,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 53.770919,
+          "finished_t": 53.761644
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/cart-set",
+          "method": "POST",
+          "action": null,
+          "request_t": 53.832702,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 53.98051,
+          "cache_control": "no-store",
+          "finished_t": 53.941509
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/cart",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.964185,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 54.08077,
+          "cache_control": "no-store",
+          "finished_t": 54.07914
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/cart-count",
+          "method": "GET",
+          "action": null,
+          "request_t": 53.994528,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 54.103624,
+          "cache_control": "no-store",
+          "finished_t": 54.102296
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/quote",
+          "method": "POST",
+          "action": null,
+          "request_t": 54.08326,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 54.190684,
+          "cache_control": "no-store",
+          "finished_t": 54.19114
+        },
+        {
+          "actor": "customer",
+          "path": "/uploads/biz/p/qa32-sample.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 54.106332,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 54.144271,
+          "finished_t": 54.123427
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/reviews",
+          "method": "GET",
+          "action": null,
+          "request_t": 54.10764,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 54.233263,
+          "cache_control": "no-store",
+          "finished_t": 54.22786
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/questions",
+          "method": "GET",
+          "action": null,
+          "request_t": 54.107818,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 54.238455,
+          "cache_control": "no-store",
+          "finished_t": 54.237646
+        },
+        {
+          "actor": "customer",
+          "path": "/uploads/biz/p/qa32-sample.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 54.138807,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 54.167409,
+          "finished_t": 54.163195
+        }
+      ],
+      "http_truncated": false,
+      "observations": {
+        "clock": "DOCUMENT_PERFORMANCE_TIME",
+        "errors": [
+          {
+            "name": "TypeError",
+            "type": "unhandledrejection"
+          }
+        ],
+        "resources": [
+          {
+            "duration": 110.19999999999709,
+            "path": "/api/v7/shop/cart-count",
+            "responseEnd": 703.5999999999985,
+            "startTime": 593.4000000000015
+          },
+          {
+            "duration": 108.69999999999709,
+            "path": "/api/v7/shop/cart-set",
+            "responseEnd": 1092.9000000000015,
+            "startTime": 984.2000000000044
+          },
+          {
+            "duration": 107.70000000000437,
+            "path": "/api/v7/shop/cart-count",
+            "responseEnd": 1253.7000000000044,
+            "startTime": 1146
+          },
+          {
+            "duration": 107.79999999999563,
+            "path": "/api/v7/shop/quote",
+            "responseEnd": 1342.5,
+            "startTime": 1234.7000000000044
+          }
+        ],
+        "rows": [
+          {
+            "checkout": false,
+            "kind": "main_shape",
+            "order": false,
+            "path": "/market/p/qa32-32055/",
+            "signature": "false|false|false|false",
+            "t": 555.9000000000015
+          },
+          {
+            "checkout": false,
+            "kind": "main_shape",
+            "order": false,
+            "path": "/market/p/qa32-32055/",
+            "signature": "false|true|false|false",
+            "t": 868.8000000000029
+          },
+          {
+            "kind": "native_click",
+            "path": "/market/p/qa32-32055/",
+            "t": 981.5999999999985,
+            "target": "add",
+            "trusted": true
+          },
+          {
+            "kind": "native_click",
+            "path": "/market/p/qa32-32055/",
+            "t": 1113,
+            "target": "cart",
+            "trusted": true
+          },
+          {
+            "checkout": true,
+            "kind": "main_shape",
+            "order": false,
+            "path": "/market/cart/",
+            "signature": "true|false|false|false",
+            "t": 1115.300000000003
+          },
+          {
+            "checkout": false,
+            "kind": "main_shape",
+            "order": false,
+            "path": "/market/cart/",
+            "signature": "false|true|false|false",
+            "t": 1260.4000000000015
+          }
+        ]
+      },
+      "observation_scope": "CURRENT_DOCUMENT_ONLY",
+      "webdriver_command_errors": [],
+      "browser_javascript_errors": [
+        {
+          "category": "TypeError",
+          "level": "SEVERE",
+          "source": "javascript"
+        }
+      ],
+      "browser_javascript_error_count": 1,
+      "browser_javascript_errors_truncated": false,
+      "versions": {
+        "browser": "158.0.8127.88",
+        "driver": "158.0.8127.88",
+        "automation": "W3C WebDriver HTTP through Python standard library",
+        "responsive_emulation": true,
+        "physical_phone": false,
+        "chrome_sandbox": "disabled inside disposable owned GitHub VM; no host sandbox claim"
+      },
+      "transport": {
+        "mode": "FIXED_CONNECT_PROXY_TO_OWNED_IPV4_LOOPBACK",
+        "allowed_target": "qa746-shop.example.test:443",
+        "accepted_connections": 127,
+        "denied_other_connections": 7,
+        "forwarded_nonloopback": 0,
+        "tls_exception": "ONLY_OWNED_CERTIFICATE_SPKI",
+        "host_wide_kernel_firewall_claimed": false
+      }
+    }
+  ],
+  "safe_php_diagnostics": {
+    "sqlstates": [],
+    "vendor_numbers": [],
+    "labels": [],
+    "raw_log_exported": false,
+    "messages_paths_query_values_exported": false
+  },
+  "database_postconditions": {
+    "orders": [],
+    "counts": {
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0
+    },
+    "concurrency_test_repeated": false,
+    "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+  },
+  "native_http": {
+    "requests": 29,
+    "all_source_pins_match": true,
+    "unknown_includes": 0,
+    "fatal_requests": 0,
+    "profiles": [
+      [
+        "8.3.6",
+        "cgi-fcgi"
+      ]
+    ],
+    "included_source_paths_union": [
+      "api/v7/_biz_lib.php",
+      "api/v7/_lk_common.php",
+      "api/v7/_shop_lib.php",
+      "api/v7/lk-enter-lib.php",
+      "api/v7/lk-enter.php",
+      "api/v7/lk-pro-sitelink.php",
+      "api/v7/lk-register-lib.php",
+      "api/v7/shop.php",
+      "bootstrap.php",
+      "index.php",
+      "lib/VsCategoryPage.php",
+      "lib/VsOwnerCfg.php",
+      "lib/VsPublicBrowse.php",
+      "lib/VsPublicShell.php",
+      "lib/auth/VsAuthOriginalPolicy.php",
+      "lib/auth/VsPublicAuthAdapter.php",
+      "lib/bonus/VsBonusRead.php",
+      "lib/dash/VsDash.php",
+      "lib/dash/config59.php",
+      "lib/prices-tariff.php",
+      "lib/shop/VsVerifiedContacts.php",
+      "lib_layout.php",
+      "templates/auth-original-page.php",
+      "templates/market.php"
+    ],
+    "traces": [
+      {
+        "event": "HTTP_FINISH",
+        "path": "/__qa746_preflight.php",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 0
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/login",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 8
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/assets/auth-original/original-shell.css",
+        "status": 404,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 8
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/assets/auth-original/theme-button.js",
+        "status": 404,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 8
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/favicon.ico",
+        "status": 404,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 8
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/auth/enter/send",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/auth/enter/check",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/market/",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 15
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/me",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/assets/img/favicon/favicon.ico",
+        "status": 404,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 8
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/cart-count",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/fav-ids",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/tree",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/home",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/me",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/market/p/32055/",
+        "status": 301,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 15
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/market/p/qa32-32055/",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 15
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/me",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/fav-ids",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/cart-count",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/product",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/questions",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/reviews",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/cart-set",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/cart",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/cart-count",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/quote",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/questions",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/reviews",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      }
+    ],
+    "traces_truncated": false,
+    "environment_PASS_scope": "input/runtime/local delivery only; browser scenarios have independent step statuses"
+  },
+  "mail_events": [
+    {
+      "event": "MAIL_DENIED",
+      "purpose": "auth_code",
+      "reason": "RECIPIENT_OR_PURPOSE",
+      "before_transport": true
+    },
+    {
+      "event": "MAIL_DENIED",
+      "purpose": "login_code",
+      "reason": "RECIPIENT_OR_PURPOSE",
+      "before_transport": true
+    },
+    {
+      "event": "MAIL_RESULT",
+      "purpose": "auth_code",
+      "accepted": true,
+      "transport": "LOCAL_FIFO_RECEIVER",
+      "native_callers": [
+        "vsMailSystem",
+        "vseMailSend",
+        "vsaoNativeMailCodeSend",
+        "vsaoWithMailLocks",
+        "vseMailCodeSend",
+        "require"
+      ],
+      "source_caller_pin_match": true
+    }
+  ],
+  "mail_receiver": {
+    "transport": "LOCAL_FIFO_RECEIVER",
+    "address_family": "NONE",
+    "tcp_listener": false,
+    "relay": false,
+    "forwarding": false,
+    "queue_or_spool": false,
+    "persistent_message_storage": false,
+    "directory_owner_matches_runtime": true,
+    "directory_mode_private": true,
+    "private_fifo_pairs_verified": true,
+    "channels_created": 29,
+    "accepted_by_purpose": {
+      "auth_code": 1,
+      "login_code": 0
+    },
+    "rejected": 0,
+    "protocol_errors": 0,
+    "native_calls": [
+      {
+        "purpose": "auth_code",
+        "native_callers": [
+          "vsMailSystem",
+          "vseMailSend",
+          "vsaoNativeMailCodeSend",
+          "vsaoWithMailLocks",
+          "vseMailCodeSend",
+          "require"
+        ],
+        "accepted": true
+      }
+    ],
+    "otp_storage": "RAM_ONLY",
+    "raw_mail_or_otp_exported": false
+  },
+  "gateway": {
+    "application_route_delta_pinned": true,
+    "requests": 127,
+    "request_capture_limit": 800,
+    "request_capture_truncated": false,
+    "rows": [
+      {
+        "method": "GET",
+        "path": "/login",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/assets/auth-original/logo-text.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 8816,
+          "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/auth-original/logo-text-light.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 15130,
+          "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/auth-original/vs-ui-original.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 25359,
+          "sha256": "268294fb1e02ec02a58466f6ea315b64e028e4242cc367f5f10b6d390b3201d3",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-enter.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 36542,
+          "sha256": "aceee0e1b31c352337a3c6c1b01458f64669d6bb32972f338f41cb8c8fb78a16",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/auth-original/original-shell.css",
+        "status": 404,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/assets/auth-original/theme-button.js",
+        "status": 404,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/favicon.ico",
+        "status": 404,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "POST",
+        "path": "/api/v7/auth/enter/send",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "POST",
+        "path": "/api/v7/auth/enter/check",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/market/",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/assets/home-a.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 42425,
+          "sha256": "417bba926aee24932e3c408e661240fde90674f1e1bf24b623092684c19eef2e",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-ui.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 16157,
+          "sha256": "54ce13d394f2f0fe616b83c6437a6d5e2ca8f84114dafbd1f2896616f39ecc8a",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-unified-style.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 12576,
+          "sha256": "86ed472f92090a81cbf18a595dceec6c6e92b88a7b50280fda5967c167eb9f88",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-lk-core.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 50304,
+          "sha256": "6677cbc0dbe1b574c06a5cdc7180446d1989a1bfb35d4f26a579832599ba8707",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-suggest.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 11188,
+          "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-acct.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2315,
+          "sha256": "2b0df55c0bf4a2251c6dae74ae99074c09f7037c4f587200c1a15f48691ba56e",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/css/vs-site38.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 30373,
+          "sha256": "562e2b1e1b0c4ca13cbd83dc2678e58735b0a78a63a5870554f96c549a969845",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-fav.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 4338,
+          "sha256": "ef0d0f79629c1f451ee8430be95d0ca868b190a318820d136771fc41bfa43d16",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-infeed.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1237,
+          "sha256": "e6ffce6a6f36901e9f21f14e6a70207392ce2b32000bc23a41bc5679b75897fd",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/css/vs-theme-fix.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 9231,
+          "sha256": "0392373db09ebc9275af039c750e0529ad40587bfac266f34bc639cb84cdcd83",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-pick.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2647,
+          "sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-lk-core.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 49262,
+          "sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-gallery.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2798,
+          "sha256": "eee9d2f4c66a414e206fc78d3e998163660398b65d7a07bab8b6b6a1448d24e2",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-call.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2175,
+          "sha256": "2d73dc75b435fd23ad309ba5f18118dbd667e19bd4dfdcf9cd9b23f31b64470c",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-shop.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 31012,
+          "sha256": "0f25255962dfaa7fff9c74e5273b20dd6b301f3798ef4be0028cd474c1f4fae2",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-city-boot.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2440,
+          "sha256": "b57e641ea4ed4ba08409f568ef51af348ab7a62a79434d68da65bd5513b69ee0",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-lk-core.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 71026,
+          "sha256": "d9429c3df11796991ba9006185144557c99ae9ef132a90fd59a2be06fca77848",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/js/vs-site38.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 13654,
+          "sha256": "acd0ff3cc9e0de774c0d40e889db736d6b64fb5b275fe0b5e1044c347e888f04",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-suggest.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 63798,
+          "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-pick.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 14462,
+          "sha256": "3d4e199552c343cd4892824e82582b3f53c9bb2ae5041f972a5e7e70dfdaadad",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-gallery.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 7759,
+          "sha256": "99e9c8c02e61f7dd5b67297038d0e37f9db14ed4acfd11f204696977fe747c02",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-call.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 9385,
+          "sha256": "9cce3d0abe003bb7bebf4e04728e86e7c323ce51cfdf6d7703e936de8cc578f5",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/theme-boot.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1978,
+          "sha256": "3cb39b293a3ded453ba5db1586d24e19f048c7d749ee09d028343ae001ac7cf9",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-ui.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 28174,
+          "sha256": "ccba333234542ae3f46b674a817488724e29b0ad3cc4abece796018824e05864",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-shop.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 138590,
+          "sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-acct.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2768,
+          "sha256": "f73f3c929125de561f1d41c83d6d6bf52d7d0ee90727c293080317eda4a0f083",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-suggest.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 11188,
+          "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-suggest.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 63798,
+          "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/logo-text.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 8816,
+          "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/vk-logo.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 759,
+          "sha256": "1811053dc0f3b262fe387618d3497f596aa7caff78f4bf8ea792c16c36a67ac2",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/telegram-logo.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1546,
+          "sha256": "8c7ce44ab84c5b5f01b8f116837a5487ca79a1291c03f5e2c52b783d6996375c",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/rutube-logo.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 762,
+          "sha256": "d271433e7ef7d4e4675dd6a1f33008254996549861b04d5f7dae4c6ed627174b",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/vkvideo-logo.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 762,
+          "sha256": "b4ef19ed1781aaab83534fab1924c8ab3cb245445e3e123dba26fab67fc35bc8",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-rustore.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1239,
+          "sha256": "dfe6b70dfb7ee68b44ac625b92a08311c8ac69c434809e66fd06e23a8ffed610",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-appgallery.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1467,
+          "sha256": "997c9ced55297e71ee1429465685624f9a72302310509bd62d1ba8ab72a02790",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-googleplay.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 534,
+          "sha256": "4277a35ec9954283d5537cf069cb142a6933704938b9b33fea2658d85dc08dd4",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-appstore.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 3241,
+          "sha256": "830a29325498c8d7a4140f6abc0bc1d91e3693f92321b60a1d267b36271470ea",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-galaxy.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2690,
+          "sha256": "dbf3a77d33c8e1def64b46e23e68480d4960a037381c590581b0e4a951ae7a6b",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/logo-text.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 8816,
+          "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-rustore.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1239,
+          "sha256": "dfe6b70dfb7ee68b44ac625b92a08311c8ac69c434809e66fd06e23a8ffed610",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/logo-text-light.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 15130,
+          "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-appgallery.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1467,
+          "sha256": "997c9ced55297e71ee1429465685624f9a72302310509bd62d1ba8ab72a02790",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-googleplay.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 534,
+          "sha256": "4277a35ec9954283d5537cf069cb142a6933704938b9b33fea2658d85dc08dd4",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-galaxy.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2690,
+          "sha256": "dbf3a77d33c8e1def64b46e23e68480d4960a037381c590581b0e4a951ae7a6b",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-appstore.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 3241,
+          "sha256": "830a29325498c8d7a4140f6abc0bc1d91e3693f92321b60a1d267b36271470ea",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/me",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/favicon/favicon.ico",
+        "status": 404,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/cart-count",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/fav-ids",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/tree",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/me",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/home",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/uploads/biz/p/qa32-sample.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 448,
+          "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/market/p/32055/",
+        "status": 301,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/market/p/qa32-32055/",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-unified-style.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 12576,
+          "sha256": "86ed472f92090a81cbf18a595dceec6c6e92b88a7b50280fda5967c167eb9f88",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-lk-core.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 50304,
+          "sha256": "6677cbc0dbe1b574c06a5cdc7180446d1989a1bfb35d4f26a579832599ba8707",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/css/vs-site38.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 30373,
+          "sha256": "562e2b1e1b0c4ca13cbd83dc2678e58735b0a78a63a5870554f96c549a969845",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/home-a.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 42425,
+          "sha256": "417bba926aee24932e3c408e661240fde90674f1e1bf24b623092684c19eef2e",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-ui.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 16157,
+          "sha256": "54ce13d394f2f0fe616b83c6437a6d5e2ca8f84114dafbd1f2896616f39ecc8a",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-suggest.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 11188,
+          "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-acct.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2315,
+          "sha256": "2b0df55c0bf4a2251c6dae74ae99074c09f7037c4f587200c1a15f48691ba56e",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-fav.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 4338,
+          "sha256": "ef0d0f79629c1f451ee8430be95d0ca868b190a318820d136771fc41bfa43d16",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/css/vs-theme-fix.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 9231,
+          "sha256": "0392373db09ebc9275af039c750e0529ad40587bfac266f34bc639cb84cdcd83",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-infeed.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1237,
+          "sha256": "e6ffce6a6f36901e9f21f14e6a70207392ce2b32000bc23a41bc5679b75897fd",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-pick.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2647,
+          "sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-lk-core.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 49262,
+          "sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-gallery.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2798,
+          "sha256": "eee9d2f4c66a414e206fc78d3e998163660398b65d7a07bab8b6b6a1448d24e2",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-call.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2175,
+          "sha256": "2d73dc75b435fd23ad309ba5f18118dbd667e19bd4dfdcf9cd9b23f31b64470c",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-shop.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 31012,
+          "sha256": "0f25255962dfaa7fff9c74e5273b20dd6b301f3798ef4be0028cd474c1f4fae2",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/js/vs-site38.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 13654,
+          "sha256": "acd0ff3cc9e0de774c0d40e889db736d6b64fb5b275fe0b5e1044c347e888f04",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-suggest.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 63798,
+          "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-city-boot.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2440,
+          "sha256": "b57e641ea4ed4ba08409f568ef51af348ab7a62a79434d68da65bd5513b69ee0",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-lk-core.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 71026,
+          "sha256": "d9429c3df11796991ba9006185144557c99ae9ef132a90fd59a2be06fca77848",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-suggest.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 11188,
+          "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-pick.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 14462,
+          "sha256": "3d4e199552c343cd4892824e82582b3f53c9bb2ae5041f972a5e7e70dfdaadad",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-gallery.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 7759,
+          "sha256": "99e9c8c02e61f7dd5b67297038d0e37f9db14ed4acfd11f204696977fe747c02",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-call.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 9385,
+          "sha256": "9cce3d0abe003bb7bebf4e04728e86e7c323ce51cfdf6d7703e936de8cc578f5",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-shop.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 138590,
+          "sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/theme-boot.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1978,
+          "sha256": "3cb39b293a3ded453ba5db1586d24e19f048c7d749ee09d028343ae001ac7cf9",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-ui.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 28174,
+          "sha256": "ccba333234542ae3f46b674a817488724e29b0ad3cc4abece796018824e05864",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-acct.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2768,
+          "sha256": "f73f3c929125de561f1d41c83d6d6bf52d7d0ee90727c293080317eda4a0f083",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-suggest.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 63798,
+          "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/logo-text.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 8816,
+          "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/telegram-logo.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1546,
+          "sha256": "8c7ce44ab84c5b5f01b8f116837a5487ca79a1291c03f5e2c52b783d6996375c",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/rutube-logo.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 762,
+          "sha256": "d271433e7ef7d4e4675dd6a1f33008254996549861b04d5f7dae4c6ed627174b",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/vk-logo.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 759,
+          "sha256": "1811053dc0f3b262fe387618d3497f596aa7caff78f4bf8ea792c16c36a67ac2",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/vkvideo-logo.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 762,
+          "sha256": "b4ef19ed1781aaab83534fab1924c8ab3cb245445e3e123dba26fab67fc35bc8",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-rustore.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1239,
+          "sha256": "dfe6b70dfb7ee68b44ac625b92a08311c8ac69c434809e66fd06e23a8ffed610",
+          "content_type": "image/svg+xml"
+        }
+      }
+    ],
+    "rows_truncated": true,
+    "changed_static_assets": [
+      {
+        "method": "GET",
+        "path": "/uploads/biz/p/qa32-sample.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 448,
+          "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/uploads/biz/p/qa32-sample.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 448,
+          "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/uploads/biz/p/qa32-sample.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 448,
+          "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/uploads/biz/p/qa32-sample.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 448,
+          "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/uploads/biz/p/qa32-sample.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 448,
+          "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+          "content_type": "image/webp"
+        }
+      }
+    ],
+    "errors": [],
+    "error_diagnostics": [],
+    "listener_queue_size": 128,
+    "tls_handshake_in_worker": true,
+    "tls_handshake_timeout_seconds": 8,
+    "native_index_unchanged": true,
+    "missing_api_routes_added": false,
+    "direct_handler_fallbacks_added": false
+  },
+  "source_after_run": {
+    "files": 141,
+    "all_exact": true,
+    "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+  },
+  "cleanup": {
+    "native": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true
+    },
+    "browsers_closed": true,
+    "browser_details": [
+      {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      }
+    ],
+    "staging_removed": true,
+    "completed": true
+  },
+  "terminated": false,
+  "finished_utc": "2026-12-05T22:25:29.702750+00:00"
+}

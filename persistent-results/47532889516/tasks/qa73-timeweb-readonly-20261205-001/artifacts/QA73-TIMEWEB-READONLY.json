@@ -1,0 +1,32 @@
+{
+  "schema": "viksale.qa73.timeweb-readonly-runtime/v1",
+  "origin": "https://viksale-review-cc131013.tw1.ru",
+  "observed_utc": "2026-12-05T14:52:06.037727+00:00",
+  "status": "BLOCKED",
+  "mode": "documented handler_capabilities_v2 read-only metadata",
+  "requests": [],
+  "business_rows_requested": false,
+  "database_queries_requested": false,
+  "temporary_php_uploaded": false,
+  "site_files_write_requested": false,
+  "site_database_write_requested": false,
+  "mail_send_requested": false,
+  "protected_config_content_requested": false,
+  "credentials_emitted": false,
+  "native_application_bindings_observed": false,
+  "closed_mail_route_observed": false,
+  "limits": [
+    "The handler runtime is not proof of the Board or shop native factory bindings.",
+    "The documented capability response does not return native DB principal/grant scope or MTA routing.",
+    "execute_php writes a temporary script and was excluded by the current no-write instruction."
+  ],
+  "missing_facts": [
+    "Board web-PHP native client and security writer: effective selected schema/principal and resolved grant patterns.",
+    "Shop web-PHP config/shop.php native connection: effective selected schema/principal and complete grant scope.",
+    "Background producer/scheduler coverage and actual connection identity for every active entrypoint.",
+    "Web-PHP customer/staff mail transport to a test-only receiver with recipient restriction and no external relay, forwarding or fallback."
+  ],
+  "metadata_observation": "BLOCKED",
+  "exception_class": "ValueError",
+  "reason": "DOCUMENTED_METADATA_REQUEST_UNAVAILABLE"
+}

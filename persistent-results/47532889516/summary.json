@@ -1,0 +1,69 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T14:52:05.847854+00:00",
+  "finished_at_utc": "2026-12-05T14:55:48.223481+00:00",
+  "total_duration_seconds": 222.376,
+  "task_count": 2,
+  "workers_requested": 2,
+  "max_simultaneous_tasks": 2,
+  "counts": {
+    "success": 2,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "qa73-native-account-20261205-001",
+      "name": "QA73 native account, observed CSP exception, logout button and guest denial",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 222.355,
+      "started_at_utc": "2026-12-05T14:52:05.865276+00:00",
+      "finished_at_utc": "2026-12-05T14:55:48.221453+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa73-native-account-20261205-001\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/qa73-native-account-20261205-001/workspace",
+      "stdout": "tasks/qa73-native-account-20261205-001/stdout.log",
+      "stderr": "tasks/qa73-native-account-20261205-001/stderr.log",
+      "artifacts": [
+        "tasks/qa73-native-account-20261205-001/artifacts/QA73-NATIVE-CONTINUATION.json",
+        "tasks/qa73-native-account-20261205-001/artifacts/QA73-NATIVE-INPUT-RECEIPT.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "qa73-timeweb-readonly-20261205-001",
+      "name": "Read existing handler metadata without native application writes",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 0.2,
+      "started_at_utc": "2026-12-05T14:52:05.857420+00:00",
+      "finished_at_utc": "2026-12-05T14:52:06.057473+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa73-timeweb-readonly-20261205-001\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/qa73-timeweb-readonly-20261205-001/workspace",
+      "stdout": "tasks/qa73-timeweb-readonly-20261205-001/stdout.log",
+      "stderr": "tasks/qa73-timeweb-readonly-20261205-001/stderr.log",
+      "artifacts": [
+        "tasks/qa73-timeweb-readonly-20261205-001/artifacts/QA73-TIMEWEB-READONLY.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

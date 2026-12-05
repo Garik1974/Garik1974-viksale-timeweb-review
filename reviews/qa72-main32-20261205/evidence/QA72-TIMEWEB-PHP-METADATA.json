@@ -1,0 +1,96 @@
+{
+  "schema": "viksale.qa72.php-executable-metadata/v1",
+  "status": "METADATA_OBSERVATION_ONLY",
+  "paths": [
+    {
+      "path": "/usr/bin/php",
+      "status": "OBSERVED_METADATA_ONLY",
+      "link_chain": [
+        {
+          "path": "/usr/bin/php",
+          "target": "/opt/php84/bin/php"
+        }
+      ],
+      "resolved_path": "/opt/php84/bin/php",
+      "resolved_type": "REGULAR",
+      "root_owned": true,
+      "group_or_other_writable": false,
+      "executable_for_effective_user": true,
+      "ancestors_root_owned_not_group_or_other_writable": true,
+      "metadata_stable": true,
+      "same_executable_as_current": true,
+      "unique_distinct_executable_candidate": false
+    },
+    {
+      "path": "/opt/php83/bin/php",
+      "status": "OBSERVED_METADATA_ONLY",
+      "link_chain": [],
+      "resolved_path": "/opt/php83/bin/php",
+      "resolved_type": "REGULAR",
+      "root_owned": true,
+      "group_or_other_writable": false,
+      "executable_for_effective_user": true,
+      "ancestors_root_owned_not_group_or_other_writable": true,
+      "metadata_stable": true,
+      "same_executable_as_current": false,
+      "unique_distinct_executable_candidate": true
+    },
+    {
+      "path": "/opt/php8.3/bin/php",
+      "status": "OBSERVED_METADATA_ONLY",
+      "link_chain": [
+        {
+          "path": "/opt/php8.3",
+          "target": "/opt/php83"
+        }
+      ],
+      "resolved_path": "/opt/php83/bin/php",
+      "resolved_type": "REGULAR",
+      "root_owned": true,
+      "group_or_other_writable": false,
+      "executable_for_effective_user": true,
+      "ancestors_root_owned_not_group_or_other_writable": true,
+      "metadata_stable": true,
+      "same_executable_as_current": false,
+      "unique_distinct_executable_candidate": false
+    },
+    {
+      "path": "/opt/php84/bin/php",
+      "status": "OBSERVED_METADATA_ONLY",
+      "link_chain": [],
+      "resolved_path": "/opt/php84/bin/php",
+      "resolved_type": "REGULAR",
+      "root_owned": true,
+      "group_or_other_writable": false,
+      "executable_for_effective_user": true,
+      "ancestors_root_owned_not_group_or_other_writable": true,
+      "metadata_stable": true,
+      "same_executable_as_current": true,
+      "unique_distinct_executable_candidate": false
+    },
+    {
+      "path": "/opt/php8.4/bin/php",
+      "status": "OBSERVED_METADATA_ONLY",
+      "link_chain": [
+        {
+          "path": "/opt/php8.4",
+          "target": "/opt/php84"
+        }
+      ],
+      "resolved_path": "/opt/php84/bin/php",
+      "resolved_type": "REGULAR",
+      "root_owned": true,
+      "group_or_other_writable": false,
+      "executable_for_effective_user": true,
+      "ancestors_root_owned_not_group_or_other_writable": true,
+      "metadata_stable": true,
+      "same_executable_as_current": true,
+      "unique_distinct_executable_candidate": false
+    }
+  ],
+  "distinct_candidate_found": true,
+  "php_executed": false,
+  "file_contents_read": false,
+  "site_or_config_accessed": false,
+  "atomic_global_snapshot": false
+}

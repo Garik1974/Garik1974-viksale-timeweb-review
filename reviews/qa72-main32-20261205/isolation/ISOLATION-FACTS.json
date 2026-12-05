@@ -1,0 +1,676 @@
+{
+  "schema": "viksale.qa72.isolation-and-acceptance-facts/v1",
+  "as_of_date_moscow": "2026-12-05",
+  "status": "PLAN_PREPARED_SOURCE_ONLY",
+  "isolation_verdict": "PARTIAL",
+  "stateful_timeweb_execution_admitted": false,
+  "supersedes": {
+    "path": "qa71/NEXT-HOST-ACCEPTANCE.md",
+    "prior_plan": "ONE_REAL_OWNER_EMAIL_SEND",
+    "new_plan": "CONFIRMED_ISOLATION_AND_CLOSED_RECEIVER_ONLY",
+    "historical_file_modified": false
+  },
+  "scope": {
+    "new_actions_runs": 0,
+    "php_or_application_executions": 0,
+    "sql_executions": 0,
+    "host_http_requests": 0,
+    "mail_sends": 0,
+    "timeweb_mutations": 0,
+    "github_mutations": 0,
+    "protected_config_db": "EXCLUDED_FROM_STAT_READ_HASH_COPY_EXECUTION_DIRECT_AND_INDIRECT",
+    "production_domain_or_work_records_accessed": false,
+    "secrets_or_actual_db_names_exported": false,
+    "qa67_through_qa71_rerun": false,
+    "new_schema_or_grants_created": false
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "source": {
+        "path": "qa64/native-binding-result.json",
+        "bytes": 1729,
+        "sha256": "d32cf15d54b0e5829804834a1f49d8c597138a0318a369ad9fcb25309bdc1425"
+      },
+      "observed": {
+        "status": "COMPLETE",
+        "native_connection_guard": true,
+        "configured_schema_matches_connected": true,
+        "database_panel_alias": "DB_2",
+        "public_client_same_configured_schema": true,
+        "public_client_same_username": true,
+        "main_binding_observed": false,
+        "same_schema_as_main": null,
+        "permission_isolation_verified": false,
+        "isolation_result": "PARTIAL",
+        "blocker": "MAIN_EFFECTIVE_DATABASE_BINDING_NOT_OBSERVED"
+      },
+      "interpretation": "Historical native client is DB_2; production separation remains unproven.",
+      "limits": [
+        "DB_2 is a temporary panel-row alias, not a persistent identity.",
+        "Does not identify shop, moderation, photo/submission or all other role bindings."
+      ]
+    },
+    {
+      "id": "F02",
+      "source": {
+        "path": "qa64/panel-observations.json",
+        "bytes": 1949,
+        "sha256": "1c9db0e6b06da0039cd73452109d9fc3f42debcb9b8efb2231e74a075609e2eb"
+      },
+      "observed": {
+        "database_count": 3,
+        "database_labels": [
+          "DB_1",
+          "DB_2",
+          "DB_3"
+        ],
+        "site_count": 3,
+        "explicit_application_database_mapping_seen": false,
+        "database_isolation_proven_by_lists": false
+      },
+      "interpretation": "Panel inventory does not map applications to databases.",
+      "limits": [
+        "No production-domain or business-data observation in QA72."
+      ]
+    },
+    {
+      "id": "F03",
+      "source": {
+        "path": "qa64/database-isolation-decision.json",
+        "bytes": 3718,
+        "sha256": "f17a40b8f9de88195532e47dcc2642b17878410f323a385916be6645b53e1735"
+      },
+      "observed": {
+        "result": "PARTIAL",
+        "blocker": "MAIN_EFFECTIVE_DATABASE_BINDING_NOT_OBSERVED",
+        "web_process_environment_observed": false,
+        "whole_application_connection_closure_complete": false,
+        "main_database_connection_attempted": false
+      },
+      "interpretation": "Static environment-file selection does not prove effective production web binding.",
+      "historical_next_step_support_draft": "SUPERSEDED_NOT_REQUESTED_OR_SENT_BY_QA72"
+    },
+    {
+      "id": "F04",
+      "source": {
+        "path": "qa64/recovered/VikSale-QA63/root/evidence/timeweb-native-client.json",
+        "bytes": 557,
+        "sha256": "d0db4e53bbd20c9bf3e1f565b57a6f94c70e232c1641c268442bf1796ff1579a"
+      },
+      "observed": {
+        "status": "COMPLETE",
+        "guard_pass": true,
+        "queries": [
+          {
+            "driver_code": null,
+            "id": "Q1_OWNER_COLUMN",
+            "ok": true,
+            "rows_zero": true,
+            "sqlstate": null
+          },
+          {
+            "driver_code": null,
+            "id": "Q2_STATUS_COLUMN",
+            "ok": true,
+            "rows_zero": true,
+            "sqlstate": null
+          },
+          {
+            "driver_code": 1146,
+            "id": "Q3_OWNER_STATUS_SOURCE",
+            "ok": false,
+            "rows_zero": null,
+            "sqlstate": "42S02"
+          }
+        ]
+      },
+      "interpretation": "Historical zero-row query-shape observation, not current functional acceptance.",
+      "limits": [
+        "Local 1143 must not be reasserted as current Timeweb error.",
+        "No historical test rerun in QA72."
+      ]
+    },
+    {
+      "id": "F05",
+      "source": {
+        "path": "qa64/recovered/VikSale-QA63/root/evidence/timeweb-overview-shape.json",
+        "bytes": 474,
+        "sha256": "5f14f5be80ec1a52c630de78358ff46dca737f997e82f2bb626eab1444d8b2c8"
+      },
+      "observed": {
+        "status": "COMPLETE",
+        "guard_pass": true,
+        "queries": [
+          {
+            "driver_code": null,
+            "id": "Q4_OVERVIEW_AGGREGATE_SHAPE",
+            "ok": true,
+            "rows_zero": true,
+            "sqlstate": null
+          },
+          {
+            "driver_code": null,
+            "id": "Q5_BOUND_REFS_SHAPE",
+            "ok": true,
+            "rows_zero": true,
+            "sqlstate": null
+          }
+        ]
+      },
+      "interpretation": "Historical zero-row query-shape observation, not current functional acceptance.",
+      "limits": [
+        "Local 1143 must not be reasserted as current Timeweb error.",
+        "No historical test rerun in QA72."
+      ]
+    },
+    {
+      "id": "F06",
+      "source": {
+        "path": "qa68/host-readiness/TIMEWEB-SECURITY-METADATA.json",
+        "bytes": 3372,
+        "sha256": "0d07d522d42be4de41eee779cd078ba345475996d6098cc32bcfce9a7d5660a5"
+      },
+      "observed": {
+        "status": "COMPLETE_METADATA_OBSERVATION",
+        "native_security_metadata_requirements_match": true,
+        "reviewed_profile": {
+          "enabled": true,
+          "device_actions": false,
+          "login_review": false
+        },
+        "match_scope": "VISIBLE_TABLE_COLUMN_INDEX_AND_DIRECT_PRIVILEGE_PREREQUISITES_ONLY",
+        "distinct_sql_principal_required_by_native": false,
+        "actual_native_security_write_tested": false,
+        "database_isolation_verified": false,
+        "schema_requirements": {
+          "vs_user_sessions": {
+            "base_innodb_table_visible": true,
+            "required_columns_visible_and_compatible": true,
+            "omitted_visible_columns_allow_native_insert": true,
+            "primary_id_index_matches": true,
+            "native_token_unique_index_matches": true,
+            "unreviewed_extra_unique_indexes": false
+          },
+          "vs_login_log": {
+            "base_innodb_table_visible": true,
+            "required_columns_visible_and_compatible": true,
+            "omitted_visible_columns_allow_native_insert": true,
+            "primary_id_index_matches": true,
+            "native_token_unique_index_matches": true,
+            "unreviewed_extra_unique_indexes": false
+          }
+        },
+        "privileges": {
+          "direct_table_operation_coverage": {
+            "vs_user_sessions": {
+              "SELECT": true,
+              "INSERT": true,
+              "UPDATE": true
+            },
+            "vs_login_log": {
+              "SELECT": true,
+              "INSERT": true
+            }
+          },
+          "role_assignments_present": false,
+          "partial_revokes_present": false,
+          "uninterpreted_grant_forms_present": false,
+          "raw_grants_exported": false,
+          "role_expansion_or_foreign_account_queries": false
+        }
+      },
+      "interpretation": "Visible prerequisites for two security tables passed for existing client only.",
+      "limits": [
+        "Does not prove isolation of complete grants or trigger/FK/routine behavior.",
+        "Does not establish all ad/order schemas."
+      ]
+    },
+    {
+      "id": "F07",
+      "source": {
+        "path": "qa71/host/QA71-TIMEWEB-APPLY.json",
+        "bytes": 4004,
+        "sha256": "9ad8c2540e2c8bde3f012b28f0a4385bc5b0a5c49e3ab1125cbb49c7173255d3"
+      },
+      "observed": {
+        "status": "DEPLOYED_VERIFIED",
+        "operation": "qa71-native-login-enable-20261205-001",
+        "fixture": false,
+        "database_isolation": "PARTIAL_UNCHANGED",
+        "application_executed": false,
+        "sql_executed": false,
+        "http_executed": false,
+        "mail_executed": false,
+        "protected_config_db_accessed": false
+      },
+      "interpretation": "QA71 installation and byte readback passed; filesystem trial is separate from application acceptance.",
+      "limits": [
+        "Not a database isolation, native login, mail delivery or order proof."
+      ]
+    },
+    {
+      "id": "F08",
+      "source": {
+        "path": "qa71/host/QA71-TIMEWEB-VERIFY.json",
+        "bytes": 1284,
+        "sha256": "a208aa14ed44e7daa54669abd9e819bc69e4bd3e2a3cd897733c8b22cb9f2b18"
+      },
+      "observed": {
+        "status": "VERIFIED_AFTER",
+        "files": [
+          {
+            "path": "config/full-board.php",
+            "state": "AFTER",
+            "expected_pin_matches": true
+          },
+          {
+            "path": "config/source-pins.json",
+            "state": "AFTER",
+            "expected_pin_matches": true
+          },
+          {
+            "path": "private/customer-mail/CustomerLoginMail.php",
+            "state": "AFTER",
+            "expected_pin_matches": true
+          }
+        ],
+        "database_isolation": "PARTIAL_UNCHANGED",
+        "target_files_written": false,
+        "target_mutation_attempted": false
+      },
+      "interpretation": "QA71 installation and byte readback passed; filesystem trial is separate from application acceptance.",
+      "limits": [
+        "Not a database isolation, native login, mail delivery or order proof."
+      ]
+    },
+    {
+      "id": "F09",
+      "source": {
+        "path": "qa71/ARTIFACT-VERIFICATION.json",
+        "bytes": 1288,
+        "sha256": "061ad77d7b9871a57aa6d84a65dc68aad2fdde2baaf8bfd5f9c403deb41e3ac0"
+      },
+      "observed": {
+        "status": "PASS",
+        "run_id": 47519200402,
+        "head_sha": "c732f8235c44daf2828c945906b06306c689f055",
+        "run_attempt": 1,
+        "installer_source_sha256": "55156cf1fc1803162ad6466154d638ac5d26afe79707b5f11ec054e6142a95c7",
+        "transaction_cases_passed": 8,
+        "host_changed_by_actions": false
+      },
+      "interpretation": "QA71 installation and byte readback passed; filesystem trial is separate from application acceptance.",
+      "limits": [
+        "Not a database isolation, native login, mail delivery or order proof."
+      ]
+    },
+    {
+      "id": "F10",
+      "source": {
+        "path": "qa71/host/QA71-TIMEWEB-EFFECTIVE-CONFIG.json",
+        "bytes": 902,
+        "sha256": "56b6293f88f95f1c449313555b98e090065b86d1917944130eae1ee4504fdb81"
+      },
+      "observed": {
+        "status": "BLOCKED",
+        "reason": "NO_SERVICE_CAPABILITIES_REQUIRED",
+        "phase": "GUARDS",
+        "configuration_evaluation_attempted": false,
+        "configuration_loaded": false,
+        "pure_data_dependency_closure_verified": true,
+        "fixed_files_checked": 9,
+        "database_isolation_verified": false
+      },
+      "interpretation": "The first effective-config verifier stopped at its service-capability guard before evaluating config.",
+      "limits": [
+        "Strict guards remain unchanged; later PHP work is owned by root/peer and outside QA72.",
+        "No claim that host config is faulty or that effective config has passed."
+      ]
+    },
+    {
+      "id": "F11",
+      "source": {
+        "path": "qa65/p55-p59/QA65-P55-P59-NATIVE-PINNED-ASSEMBLY.json",
+        "bytes": 45482,
+        "sha256": "a00364426708771ae339fdc7fac535e6327981eaad6ea138ce27e299568dae03"
+      },
+      "observed": {
+        "status": "PASS_SOURCE_136",
+        "final_files": 136,
+        "active_shop_compatibility": "UNCONFIRMED",
+        "runtime_acceptance": "NOT_RUN",
+        "tree_sha256": "7c285937ae8fd6640d8493780bd21f31dc1fadd28680d1d09f1e053cc0fae2f0",
+        "stock_qa58_optional_mode_invoked": false,
+        "stock_qa58_assembler_and_guard_modified": false
+      },
+      "interpretation": "Separate 136-file source component, not deployed active-shop proof.",
+      "limits": [
+        "Source assembly does not establish routes, DB binding or live schema."
+      ]
+    },
+    {
+      "id": "F12",
+      "source": {
+        "path": "qa65/p55-p59/QA65-P55-P59-BUILD-MAP.json",
+        "bytes": 23872,
+        "sha256": "8459b593766155048582a59bad2fa2d86e8eda365e55adf19e7f3d8c565490f5"
+      },
+      "observed": {
+        "active_shop_compatibility": "UNCONFIRMED",
+        "direct_qa58_missing_count": 17,
+        "native_shop_tree_exists": true,
+        "live_database_metadata": "NOT_OBSERVED",
+        "path_rebase_without_mapping_allowed": false,
+        "acceptance_contract": {
+          "new_live_order_created": false,
+          "historical_isolated_order": {
+            "numeric_id": 2,
+            "number": "VS-261204-00385",
+            "status": "new"
+          },
+          "required_future_identity": [
+            "P55 numeric id = SQL vs_biz_orders.id",
+            "P55 number = SQL number = P59 id = visible P59 number",
+            "Fresh P55 status = SQL status = P59 status"
+          ],
+          "P59_api_numeric_id_field": false,
+          "P59_api_id_is_order_number": true,
+          "P59_n_projection": "numeric_id % 8",
+          "read_order_view_has_audit_write": true,
+          "live_acceptance": "PENDING"
+        },
+        "conditional_scope_device": {
+          "live_schema_observed": false,
+          "before_enum": [
+            "admin",
+            "journal",
+            "accounting",
+            "login",
+            "confirm"
+          ],
+          "after_enum": [
+            "admin",
+            "journal",
+            "accounting",
+            "login",
+            "confirm",
+            "device"
+          ],
+          "guards_must_not_be_retargeted": true
+        }
+      },
+      "interpretation": "Shop source mapping, isolated binding and live schema remain prerequisites.",
+      "limits": [
+        "Historical synthetic order is not a new server order.",
+        "Viewing P59 order can write audit."
+      ]
+    },
+    {
+      "id": "F13",
+      "source": {
+        "path": "qa64/recovered/VikSale-QA63/p55-p59/QA63-P55-P59-LIVE.md",
+        "bytes": 10977,
+        "sha256": "6261db4f879193580f4f24d229cf7b1561d6a90a641c1bf339489c7d70a35422"
+      },
+      "interpretation": "Historical on-disk routing/source observation only; active HTTP/DB compatibility not established."
+    },
+    {
+      "id": "F14",
+      "source": {
+        "path": "qa68/ARTIFACT-VERIFICATION.json",
+        "bytes": 1119,
+        "sha256": "e40167cacc09a0db662444a53d091a23b12f4df643873eb076cae96d7f3d6f7d"
+      },
+      "observed": {
+        "status": "PASS",
+        "run_id": 47505330363,
+        "head_sha": "e0dbd3eca57e3156fc52bb82bb6ca083fe3d0aae",
+        "native_status": "PASS",
+        "host_deployable": false
+      },
+      "interpretation": "Historical closed-receiver native mail trial passed in isolated environment.",
+      "limits": [
+        "No Timeweb closed-mail-route or real delivery evidence."
+      ]
+    },
+    {
+      "id": "F15",
+      "source": {
+        "path": "qa68/harness/README.md",
+        "bytes": 8120,
+        "sha256": "fe7ab3677959cdcb023aefe21bd79ed021ce49c316c6391ffa13bd849d589bb0"
+      },
+      "interpretation": "Existing native PHP mail -> owned local sendmail -> loopback SMTP sink pattern; no external messages in that fixture.",
+      "not_reexecuted_in_qa72": true
+    }
+  ],
+  "board_flow_source_evidence": {
+    "archive": "qa65/VikSale-QA65-Site-candidate-v2.zip",
+    "members": [
+      {
+        "path": "public_html/client-submit-entry.php",
+        "archive_member": "VikSale-QA65/site/public_html/client-submit-entry.php",
+        "bytes": 8281,
+        "sha256": "93ef176247d541a90a22d7078fab1ff4f8886a3f04835e9ae32844ef5ea0d435"
+      },
+      {
+        "path": "public_html/client-photo-http-entry.php",
+        "archive_member": "VikSale-QA65/site/public_html/client-photo-http-entry.php",
+        "bytes": 4999,
+        "sha256": "1d283eb7e38bf0632db982591d92d86b265534ce4153c4ed91beaed4e84fc3b3"
+      },
+      {
+        "path": "public_html/admin2/review.php",
+        "archive_member": "VikSale-QA65/site/public_html/admin2/review.php",
+        "bytes": 17001,
+        "sha256": "cb46fb27e405e4a5d0ed98e5258b74885cd25b26bbe78dd67768379e994dbe12"
+      },
+      {
+        "path": "private/AdModeration.php",
+        "archive_member": "VikSale-QA65/site/private/AdModeration.php",
+        "bytes": 9492,
+        "sha256": "1a70dcaea011873ef7224a084a4a701fb85d8a75f579490351e7273944bb9851"
+      },
+      {
+        "path": "private/placement-photos/PlacementPhotoModeration.php",
+        "archive_member": "VikSale-QA65/site/private/placement-photos/PlacementPhotoModeration.php",
+        "bytes": 3198,
+        "sha256": "437ddb16514c97f4b9d0b43e99f05315b60b1ceb355f97b874bf5cc359e47c80"
+      }
+    ],
+    "execution": false,
+    "role_or_live_routing_confirmation": false
+  },
+  "isolation_definition": {
+    "schema_identity": "authoritative MySQL instance/cluster identity plus schema, compared only in RAM",
+    "test_set": "T",
+    "production_set": "P",
+    "required": [
+      "test scenario connection closure complete",
+      "T intersects P is empty with sufficient authoritative consumer coverage",
+      "effective test principal access confined to approved T",
+      "no unaccounted cross-schema/external/definer paths for exact scenario objects",
+      "no known production site/job/shared-config consumer of T"
+    ],
+    "shared_test_schema_allowed": true,
+    "multiple_test_schemas_allowed_if_native_mapping_proven": true,
+    "different_username_is_sufficient": false,
+    "different_primary_schema_alone_is_sufficient": false,
+    "panel_row_count_is_sufficient": false,
+    "invisible_metadata_means_absent": false,
+    "config_file_bytes_equal_effective_web_binding": false,
+    "unknown_any_required_condition": "PARTIAL_OR_UNKNOWN_NO_STATEFUL_RUN"
+  },
+  "required_gates": [
+    {
+      "id": "ISO_TEST_ROLE_CLOSURE",
+      "status": "PARTIAL",
+      "required": "All actual scenario-role connections resolved into approved test schema set, including Board write/moderation/public and P55/P59."
+    },
+    {
+      "id": "ISO_PRODUCTION_CONSUMER_MAP",
+      "status": "UNKNOWN",
+      "required": "Authoritative current binding/consumer inventory proves test schema identities disjoint from production and not consumed by known production additional connections or jobs."
+    },
+    {
+      "id": "ISO_SHOP_BINDING",
+      "status": "UNKNOWN",
+      "required": "Actual active shop route/source and native connection identity known; same order store resolved for P55 and P59."
+    },
+    {
+      "id": "ISO_RIGHTS_AND_CROSS_REFERENCES",
+      "status": "UNKNOWN",
+      "required": "Effective test principal privileges confined to test set; exact scenario objects have no unaccounted external/schema/definer transitions; visibility sufficient."
+    },
+    {
+      "id": "DATASET_PROVENANCE",
+      "status": "UNKNOWN",
+      "required": "Controlled test-only dataset provenance and explicit synthetic fixture manifest, without reading production records."
+    },
+    {
+      "id": "SHOP_QA58_COMPATIBILITY",
+      "status": "UNKNOWN",
+      "required": "Live source mapping and schema/auth contracts compatible, no blind overlay or old migration retargeting."
+    },
+    {
+      "id": "CLOSED_MAIL_ROUTE",
+      "status": "UNKNOWN_ON_TIMEWEB",
+      "required": "Actual native customer/staff mail routes terminate at private receiver; no external relay/fallback; accepted message observed privately."
+    },
+    {
+      "id": "CONFIG_AND_STORAGE_READY",
+      "status": "PARTIAL",
+      "required": "Strict effective-config check and distinct private session/photo/tmp/audit stores; QA71 byte-level apply and readback already PASS."
+    }
+  ],
+  "planned_readonly_observation": {
+    "status": "NOT_EXECUTED",
+    "fixed_allowlist_and_budget_required_before_run": true,
+    "phases": [
+      "authoritative control-plane binding and consumer metadata",
+      "fixed test route/source/role closure",
+      "one identity observation per distinct effective test connection",
+      "bounded exact-table privileges and object-dependency metadata",
+      "redacted decision with explicit UNKNOWN"
+    ],
+    "no_business_rows_or_counts": true,
+    "no_production_app_execution": true,
+    "no_automatic_include_unknown_or_protected_dependency": true,
+    "comparison_values_in_ram_only": true,
+    "raw_grants_or_definitions_exported": false,
+    "identity_factory_side_effect_if_used": {
+      "identity_selects_per_distinct_factory_connection": 1,
+      "session_timezone_sets_per_distinct_factory_connection": 1,
+      "other_set_ddl_grant_transaction_or_writes": 0
+    },
+    "same_connection_aliases_deduplicated": true,
+    "historical_security_table_check_not_rerun_without_new_reason": true
+  },
+  "planned_profiles": [
+    {
+      "alias": "A",
+      "purpose": "synthetic Board owner for full flow"
+    },
+    {
+      "alias": "B",
+      "purpose": "different synthetic owner for access separation and optional control listing"
+    },
+    {
+      "alias": "C",
+      "purpose": "empty synthetic Board account"
+    },
+    {
+      "alias": "G",
+      "purpose": "guest context"
+    },
+    {
+      "alias": "M",
+      "purpose": "native permitted moderation staff"
+    },
+    {
+      "alias": "S",
+      "purpose": "native permitted order-view staff"
+    },
+    {
+      "alias": "BUYER",
+      "purpose": "synthetic P55 buyer; reuse A only after native linkage is proven"
+    }
+  ],
+  "closed_receiver_gate": {
+    "required_before_any_send_check": true,
+    "actual_timeweb_status": "UNKNOWN",
+    "native_callback_must_deliver": true,
+    "function_returning_true_stub_allowed": false,
+    "external_relay_or_fallback_allowed": false,
+    "otp_mime_contacts_cookies_in_artifacts": false,
+    "receiver_acceptance_is_not_only_sent_true": true,
+    "historical_pattern_evidence": [
+      "F14",
+      "F15"
+    ]
+  },
+  "board_acceptance": {
+    "status": "PLANNED_NOT_EXECUTED",
+    "phases": [
+      "native login",
+      "draft and synthetic photo",
+      "native publish to pending",
+      "native photo review and moderation approve",
+      "same-id public card on test domain",
+      "owner separation and empty account checks"
+    ],
+    "objects": {
+      "one_full_cycle_listing_for_A": 1,
+      "optional_separately_agreed_control_listing_for_B": 1,
+      "C_listing_count": 0
+    },
+    "identity_contract": {
+      "ad_id_equal": [
+        "ads.id",
+        "vs_addad_drafts.listing_id",
+        "vs_addad_photos.listing_id",
+        "ad_moderation.ad_id",
+        "public_card.id"
+      ],
+      "photo_id_equals_draft_id_or_ad_id_required": false,
+      "owner_identity_agrees": true,
+      "native_photo_revision_agrees": true
+    },
+    "production_publication_allowed": false,
+    "static_reference_card_counts_as_pass": false,
+    "unavailable_count_replaced_with_zero": false,
+    "auth_session_preseed_allowed": false
+  },
+  "order_acceptance": {
+    "status": "PLANNED_NOT_EXECUTED",
+    "new_synthetic_order_count": 1,
+    "numeric_id_contract": "P55 numeric id = vs_biz_orders.id",
+    "number_contract": "P55 number = stored number = P59 API id = visible P59 number",
+    "status_contract": "fresh P55 status = stored status = P59 status",
+    "p59_api_id_is_number": true,
+    "p59_n_is_primary_id": false,
+    "p59_n_projection": "numeric_id % 8",
+    "historical_order_reused_as_new": false,
+    "real_payment_or_provider_webhook_allowed": false,
+    "mandatory_external_payment_outcome": "BLOCKED",
+    "direct_status_update_to_force_pass": false,
+    "order_view_can_write_audit": true
+  },
+  "schema_policy": {
+    "qa58_scope_device": "metadata first; no ALTER if compatible",
+    "old_migration_guard_retargeting_allowed": false,
+    "live_migration_in_this_plan": false,
+    "file_or_enum_rollback_cancels_business_or_auth_records": false
+  },
+  "execution_and_evidence": {
+    "new_explicit_tests_via_existing_workflow": true,
+    "run_commit_completion_artifact_result_required": true,
+    "sandbox_and_timeweb_results_separate": true,
+    "raw_logs_or_records_exported": false,
+    "only_synthetic_ids_and_redacted_booleans_allowed": true,
+    "automatic_stateful_retries": false,
+    "cleanup": "Only pre-agreed synthetic IDs/retention or entire approved disposable environment; no blanket audit/log cleanup"
+  },
+  "next_action": "Prepare missing authoritative bindings and bounded metadata manifest; do not install again or execute stateful scenarios until gates pass."
+}

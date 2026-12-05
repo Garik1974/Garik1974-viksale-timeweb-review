@@ -1,0 +1,108 @@
+{
+  "schema": "viksale.qa72.php-guard-decision/v1",
+  "status": "BLOCKED_NATIVE_CONFIGURATION_EVALUATION",
+  "reviewer": "db_binding_probe",
+  "local_actual_evidence_read": [
+    {
+      "path": "qa71/host/QA71-TIMEWEB-PHP-CAPABILITIES.json",
+      "bytes": 540,
+      "sha256": "0171b3c8e532eef1de540d31582d8fe916d36937275a1bee30a5d6cf2cccee0a"
+    },
+    {
+      "path": "qa71/host/QA71-TIMEWEB-EFFECTIVE-CONFIG.json",
+      "bytes": 902,
+      "sha256": "56b6293f88f95f1c449313555b98e090065b86d1917944130eae1ee4504fdb81"
+    },
+    {
+      "path": "qa72/host/QA72-TIMEWEB-PHP-METADATA.json",
+      "bytes": 3034,
+      "sha256": "05c5baea68849aa6703856caa553fe8ff1ad9165a315dc66034304bf5e7802a4"
+    },
+    {
+      "path": "qa72/host/QA72-TIMEWEB-PHP83-CAPABILITIES.json",
+      "bytes": 540,
+      "sha256": "129e62ce3a0ee137f436f6803903706cc411cb557d284c57cbd245c6ea32bb6d"
+    }
+  ],
+  "observed_cli": [
+    {
+      "canonical_path": "/opt/php84/bin/php",
+      "version_id": 80428,
+      "sapi": "cli",
+      "pdo_present": true,
+      "sqlite3_present": true,
+      "pdo_driver_list_empty": false,
+      "original_guard_would_block": true
+    },
+    {
+      "canonical_path": "/opt/php83/bin/php",
+      "version_id": 80337,
+      "sapi": "cli",
+      "pdo_present": true,
+      "sqlite3_present": true,
+      "pdo_driver_list_empty": false,
+      "original_guard_would_block": true
+    }
+  ],
+  "decision": [
+    "Keep the frozen verifier and all its capability guards unchanged.",
+    "The documented distinct existing PHP 8.3 CLI has the same blocking classes as the current PHP 8.4 CLI; the investigated alternative does not enable safe native evaluation under the unchanged guard.",
+    "Do not use disable_classes as a substitute: PHP documents that it does not unregister class entries, so class_exists remains true, and it is not a sufficient security boundary.",
+    "No repeated installation, guard relaxation, new PHP build, new software or syscall sandbox is proposed.",
+    "Continue source-level application assembly independently, with effective configuration runtime verification explicitly remaining blocked."
+  ],
+  "static_native_closure": [
+    {
+      "path": "qa68/inputs/narrow-http-app/private/hosting/FullBoardEnvironment.php",
+      "bytes": 14761,
+      "sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+      "facts": [
+        "vsFullBoardConfig lines26-38 requires the fixed full-board.php loader and validates/caches its returned enabled configuration array.",
+        "vsFullBoardDatabaseAccount lines158-177 only resolves and validates configuration values; the PDO factory is a separate function at206-223.",
+        "vsFullBoardMailReady lines282-285 only inspects the enabled flag and Closure; mail callback invocation is separate at288-297."
+      ]
+    },
+    {
+      "path": "qa68/candidate/private/customer-mail/CustomerLoginMail.php",
+      "bytes": 2247,
+      "sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe",
+      "facts": [
+        "Including the file returns a Closure; the mail call atline59 is inside the Closure body and does not execute at inclusion."
+      ]
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://www.php.net/manual/en/features.commandline.options.php",
+      "supports": "-n ignores php.ini; it is not a command to remove compiled extensions."
+    },
+    {
+      "url": "https://www.php.net/manual/en/pdo.installation.php",
+      "supports": "PDO can be statically built; disabling it is a compile-time option."
+    },
+    {
+      "url": "https://www.php.net/manual/en/sqlite3.installation.php",
+      "supports": "SQLite3 is enabled by default and has a compile-time disable option."
+    },
+    {
+      "url": "https://www.php.net/manual/en/ini.core.php#ini.disable-classes",
+      "supports": "disable_classes does not provide a sufficient security boundary."
+    },
+    {
+      "url": "https://wiki.php.net/rfc/deprecations_php_8_5#remove_disable_classes_ini_setting",
+      "supports": "The PHP project explicitly describes retained class registration under disable_classes."
+    },
+    {
+      "url": "https://timeweb.com/ru/docs/virtualnyj-hosting/php/izmenenie-versii-php/",
+      "supports": "Existing CLI paths use /opt/phpXX/bin/php or dotted version aliases; CLI version selection is separate from site panel settings."
+    }
+  ],
+  "limits": [
+    "These observations describe CLI processes, not the web PHP SAPI/version or a real web request.",
+    "The driver-list observation proves only non-emptiness; it does not identify a MySQL driver or prove any connection.",
+    "Static source closure and deployed file-pin verification are separate from successful runtime configuration evaluation, authentication and external mail delivery.",
+    "No configuration data or protected config/db.php was read by this source review."
+  ],
+  "reviewer_executed_php_sql_http_mail_host_or_tests": false,
+  "reviewer_modified_frozen_verifier_or_installation": false
+}

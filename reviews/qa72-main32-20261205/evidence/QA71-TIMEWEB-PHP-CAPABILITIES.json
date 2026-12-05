@@ -1,0 +1,21 @@
+{
+  "schema": "viksale.qa71.php-capabilities-readonly/v1",
+  "status": "OBSERVED_PHP_CAPABILITIES_ONLY",
+  "SAPI": "cli",
+  "PHP_VERSION_ID": 80428,
+  "guard_components": {
+    "SAPI_not_cli": false,
+    "PDO": true,
+    "mysqli": false,
+    "SQLite3": true,
+    "mail": false,
+    "mb_send_mail": false,
+    "session_start": false,
+    "stream_socket_client": false,
+    "proc_open": false,
+    "file_put_contents": false
+  },
+  "original_guard_would_block": true,
+  "PDO_driver_inspection_completed": true,
+  "PDO_drivers_empty": false
+}

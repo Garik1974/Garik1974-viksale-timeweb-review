@@ -1,0 +1,131 @@
+{
+  "schema": "viksale.qa72.login-source-inspection/v1",
+  "status": "OBSERVED_SOURCE_ONLY",
+  "site_written": false,
+  "directory_listings": false,
+  "config_values_read": false,
+  "config_db_accessed": false,
+  "php_sql_http_mail_executed": false,
+  "credentials_sessions_or_records_read": false,
+  "raw_terminal_log_required": false,
+  "known_sources": [
+    {
+      "label": "routing",
+      "path": "public_html/.htaccess",
+      "bytes": 5293,
+      "sha256": "7905f296dfb067b2444611ea02acf1836b83fd51dc3710ac58776ecd83181dab",
+      "known_pin_matches": true,
+      "source_patterns": {
+        "reference_catch_all": true,
+        "native_send_check_rule": true,
+        "native_login_add_ad_rule": true,
+        "native_overview_api_rule": true,
+        "login_alias_literal_rule": false
+      },
+      "read_stable": true
+    },
+    {
+      "label": "reference_reader",
+      "path": "private/hosting/ExactReferenceReader.php",
+      "bytes": 9845,
+      "sha256": "1729014da675e9e023a4980f338a3501b2eb1cd2612307deba3672f65876ff91",
+      "known_pin_matches": true,
+      "source_patterns": {
+        "exact_reference_manifest": true,
+        "private_local_source": true,
+        "login_alias_literal": false
+      },
+      "read_stable": true
+    }
+  ],
+  "reference_entries": [
+    {
+      "label": "home_original",
+      "path": "private/local-source/ЛК ВикСейл — для Виктора (GPT)/44_Главная — варианты дизайна/Вариант_1_Витрина/index.html",
+      "bytes": 83486,
+      "sha256": "5c69c90802c5dfc6233c2c34e235ee17d03fa347441b5da5b6a5dc2f703b0bae",
+      "manifest_bytes": 83486,
+      "manifest_sha256": "5c69c90802c5dfc6233c2c34e235ee17d03fa347441b5da5b6a5dc2f703b0bae",
+      "manifest_matches": true,
+      "read_stable": true,
+      "source_patterns": {
+        "has_login_link": true,
+        "has_native_login_link": false,
+        "loads_demo_router": true,
+        "loads_native_enter": false,
+        "native_send_literal": false,
+        "demo_login_hook": false,
+        "demo_heading_literal": false
+      }
+    },
+    {
+      "label": "home_qa33",
+      "path": "private/local-source/ЛК ВикСейл — для Виктора (GPT)/44_Главная — варианты дизайна/Вариант_1_Витрина/index-qa33.html",
+      "bytes": 85045,
+      "sha256": "9fd61576f1a76ff5c8a3dcc5fe7c2c30e62f21659d755de7fd6dfa9f6644ad86",
+      "manifest_bytes": 85045,
+      "manifest_sha256": "9fd61576f1a76ff5c8a3dcc5fe7c2c30e62f21659d755de7fd6dfa9f6644ad86",
+      "manifest_matches": true,
+      "read_stable": true,
+      "source_patterns": {
+        "has_login_link": true,
+        "has_native_login_link": false,
+        "loads_demo_router": true,
+        "loads_native_enter": false,
+        "native_send_literal": false,
+        "demo_login_hook": false,
+        "demo_heading_literal": false
+      }
+    },
+    {
+      "label": "demo_router",
+      "path": "private/local-source/ЛК ВикСейл — для Виктора (GPT)/00_Демо-маршрутизатор (НЕ ставить на сайт)/demo-router.js",
+      "bytes": 68476,
+      "sha256": "fc2431ba0e4add32b5066b09d6bb2cabee24c8d6cdb81d8a17dbf535f33c8eb9",
+      "manifest_bytes": 68476,
+      "manifest_sha256": "fc2431ba0e4add32b5066b09d6bb2cabee24c8d6cdb81d8a17dbf535f33c8eb9",
+      "manifest_matches": true,
+      "read_stable": true,
+      "source_patterns": {
+        "hosted_copy_enabled": true,
+        "maps_login_to_demo": true,
+        "capture_click": true,
+        "navigation_api": true,
+        "demo_auth_storage": true
+      },
+      "snapshot_pin_matches": true
+    },
+    {
+      "label": "demo_login",
+      "path": "private/local-source/ЛК ВикСейл — для Виктора (GPT)/00_Демо-маршрутизатор (НЕ ставить на сайт)/Вход.html",
+      "bytes": 106421,
+      "sha256": "65a3a5135c8b919478bc3a9f3683c19b924a8f64045478554ebb4f0936a6fdbd",
+      "manifest_bytes": 106421,
+      "manifest_sha256": "65a3a5135c8b919478bc3a9f3683c19b924a8f64045478554ebb4f0936a6fdbd",
+      "manifest_matches": true,
+      "read_stable": true,
+      "source_patterns": {
+        "has_login_link": false,
+        "has_native_login_link": false,
+        "loads_demo_router": true,
+        "loads_native_enter": false,
+        "native_send_literal": false,
+        "demo_login_hook": false,
+        "demo_heading_literal": true
+      },
+      "bounded_export_guard_passed": false
+    }
+  ],
+  "public_html_exports": [],
+  "runtime_or_login_acceptance_claimed": false,
+  "atomic_global_snapshot": false,
+  "structural_manifest": {
+    "path": "config/exact-reference-files.json",
+    "bytes": 909885,
+    "sha256": "f09937de9fb88231fde9368ff5d944bc7cdf8e78c7c11127120e549684b2d7ce",
+    "file_count": 2755,
+    "board_entrypoint_label": "home_original",
+    "raw_manifest_exported": false
+  },
+  "outer_root_stable": true
+}

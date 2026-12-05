@@ -1,0 +1,24 @@
+{
+  "schema": "viksale.qa749.policy-document-validation/v1",
+  "status": "PASS_DOCUMENTARY_ARTIFACT_CHECKS",
+  "author": "/root/device",
+  "checked_at_utc": "2026-12-05T23:09:00.631646+00:00",
+  "checked_at_moscow": "2026-12-06T02:09:00.631646+03:00",
+  "JSON_parsed": 5,
+  "report_local_links_resolve": true,
+  "candidate_and_source_hash_fields_consistent": true,
+  "missing_input_rows": 4,
+  "all_missing_input_rows_BLOCKED": true,
+  "source_policy_gates": 6,
+  "delivery_purposes_separated": 3,
+  "remote_reads_count": 18,
+  "fresh_prior_report_and_coverage_local_comparisons_exact": 12,
+  "email_contact_literals_in_new_documents": 0,
+  "executable_source_files_written": 0,
+  "app_browser_DB_execution": false,
+  "independent_review_of_own_documents_claimed": false,
+  "notes": [
+    "Artifact parsing and hash consistency checks only; no application, authentication, browser, SQL, mail or network-transport tests.",
+    "Current QA749 policy documents remain source-only. Historical QA748 cross-review is not counted as new independent review."
+  ]
+}

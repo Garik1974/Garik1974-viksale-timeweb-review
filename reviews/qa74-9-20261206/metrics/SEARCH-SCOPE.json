@@ -1,0 +1,291 @@
+{
+  "schema": "viksale.qa749.metrics/v1",
+  "checked_at_utc": "2026-12-05T23:10:46Z",
+  "checked_at_moscow": "2026-12-06T02:10:46.000+03:00",
+  "environment": "READ_ONLY_APPROVED_SOURCE_AND_LOCAL_PINNED_ARTIFACTS",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "executed": false,
+  "candidate_changed": false,
+  "schema_changed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "BOUNDED_SEARCH_COMPLETED",
+  "metadata_trees": [
+    {
+      "path": "api",
+      "sha": "96d45b43f1981c5adbebcfc17dc6e680e25f53c9",
+      "entries": 167,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "lib",
+      "sha": "b2cb6490e6cff4d516732c910e4ae3a0ccb2798a",
+      "entries": 234,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "pay",
+      "sha": "21d73a7bbb5b3f5db1b5c1e967c3b98aae6c7fdb",
+      "entries": 2,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "private",
+      "sha": "cc85b7383248dd93d5902291efeb9fa0e42a24d2",
+      "entries": 68,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "public",
+      "sha": "33ac1c5b2510772a52bab30b9522b3818deaa46f",
+      "entries": 2,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "templates",
+      "sha": "83bff275b2c717e315139170e07cf57904f02757",
+      "entries": 131,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "00_Общие_миграции (шаг M1, сроки хранения)",
+      "sha": "9f0b5795dcede87dc51f8db5e39e1e7cfcb67322",
+      "entries": 5,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "00_Отправлено ранее (11–15.10)",
+      "sha": "425c424aed0edb52b4f31a58d06514f98c8aa7c5",
+      "entries": 24,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)",
+      "sha": "f73d0f0ed149fbdb32bcf061aafd36a5878324c0",
+      "entries": 213,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "01_Мои объявления",
+      "sha": "48ef0cd7c5302356a5aa839166dbbfbca023880f",
+      "entries": 31,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "04_Заказы и сделки",
+      "sha": "87675bf430c9ef29080ad64536602fde1438ff46",
+      "entries": 21,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "26_Касса ВикСейл (единая оплата)",
+      "sha": "c5ba091200b31662692146f73e2d9efbc4703388",
+      "entries": 50,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "29_Форма подачи объявления",
+      "sha": "fd1b6bebb13aa6ca62d3e3c1315ce84004bbbea6",
+      "entries": 31,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "31_Бухгалтер (деньги, ВикКойны, отчёты)",
+      "sha": "044012c7810a67d4ec4c187b246dd6de1a879aa9",
+      "entries": 39,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "41_Рекламный менеджер и робот ОРД",
+      "sha": "c0246f44a40e3e89fd4ee7601924d1b8159f30a5",
+      "entries": 81,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "53_Нативная реклама в лентах",
+      "sha": "4875fd6bdd64ad59a527d9c2dc5a05b495510719",
+      "entries": 95,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "56_Управление ботами и нейросети",
+      "sha": "78698a25d036b7e051510a5628202dc24da80f7c",
+      "entries": 71,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "57_Соцсети, Яндекс и счётчик",
+      "sha": "ec9b40ddb67d612d3d633690fe59aab0d26e79e4",
+      "entries": 81,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin",
+      "sha": "ef4179c2b4572ba11998139760ce0007b9946633",
+      "entries": 422,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "60_Платёжные системы и защита денег",
+      "sha": "43af97b47570df20c566d60de0f45969fc6634bb",
+      "entries": 68,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "cron",
+      "sha": "f9c62ca31f7d4c520387ac7e05e062d56d23f760",
+      "entries": 57,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "config",
+      "sha": "da5077dae9cf57cfae144bec69671e0fa606f6e6",
+      "entries": 1,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "docs",
+      "sha": "9ef73330518f28425235d9f89f75e2dd1410c439",
+      "entries": 5620,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "tests",
+      "sha": "be1339ec017a819111b70f650826faea5cd31fa3",
+      "entries": 67,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "tools",
+      "sha": "1c709e823613d7ef6ca41c414c02f9c8fb038776",
+      "entries": 5,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    },
+    {
+      "path": "assets",
+      "sha": "08b28a8aefab45f2fab31162c808218848f9d82a",
+      "entries": 440,
+      "truncated": false,
+      "body_read": "Only named sources in SOURCE-PINS.json; metadata listing does not mean every file inspected."
+    }
+  ],
+  "root_metadata": {
+    "entries": 135,
+    "truncated": false
+  },
+  "text_sources_examined": [
+    "lib/growth/Stat.php",
+    "AGENTS.md",
+    "00_КАРТА_МОДУЛЕЙ_САЙТА.txt",
+    "docs/project/README.md",
+    "docs/project/CURRENT_STATE.md",
+    "docs/project/CURRENT_ACTIONS.json",
+    "docs/project/WORK_LOG.md",
+    "lib/dash/VsDash.php",
+    "lib/dash/config59.php",
+    "bootstrap.php",
+    "api/v7/lk-enter.php",
+    "api/v7/lk-addad.php",
+    "api/v7/lk-addad-legacy-lib.php",
+    "lib/hooks/59_modules.hook.php",
+    "lib/VsHooks.php",
+    "lib/listings/VsListingPublish.php",
+    "lib/listings/VsListingForm.php",
+    "01_Мои объявления/1_Файлы_для_сайта/sql/my-ads_install.sql",
+    "04_Заказы и сделки/1_Файлы_для_сайта/sql/orders_install.sql",
+    "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/lk_common_install.sql",
+    "00_Общие_миграции (шаг M1, сроки хранения)/enum_product_type.sql",
+    "public/st.php",
+    "lib/growth/Core.php",
+    "assets/js/vs-stat.min.js",
+    "lib_layout.php",
+    "cron/growth-stat.php",
+    "cron/_boot.php",
+    "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/patch/EDITS_hooks.txt",
+    "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+    "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+    "26_Касса ВикСейл (единая оплата)/1_Файлы_для_сайта/api/v7/pay-lib.php",
+    "26_Касса ВикСейл (единая оплата)/1_Файлы_для_сайта/api/v7/pay-webhook.php",
+    "26_Касса ВикСейл (единая оплата)/1_Файлы_для_сайта/api/v7/pay.php",
+    "lib/bots/VsBots.php",
+    "lib/bots/VsBotReport.php",
+    "lib/admin/VsAdminNotify.php",
+    "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/admin_notify_install.sql",
+    "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/native53_install.sql",
+    "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/sql/ads41_install.sql",
+    "56_Управление ботами и нейросети/1_Файлы_для_сайта/sql/bots56_install.sql",
+    "tests/admin_dashboard/publication_hooks_contract.php",
+    "tests/admin_dashboard/today_contract.php",
+    "tests/admin_dashboard/counter57_cohort_contract.php",
+    "tests/admin_dashboard/counter57_spool_contract.php",
+    "docs/project/COUNTER57_COHORT.md",
+    "docs/project/admin-pages/pages/today.md",
+    "53_Нативная реклама в лентах/1_Файлы_для_сайта/lib/Ads/AdsNative.php",
+    "53_Нативная реклама в лентах/1_Файлы_для_сайта/api/v7/ads-native-view.php",
+    "53_Нативная реклама в лентах/1_Файлы_для_сайта/patch/EDITS_41.txt",
+    "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/lib/Ads/AdsCore.php",
+    "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/public/go-ad.php",
+    "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/api/v7/ads-public.php",
+    "docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/route/schema_mapping/AD_SCHEMA_MAPPING_REVIEW.json",
+    "docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/route/schema_mapping/FINAL_COMPATIBILITY_ASSESSMENT.json",
+    "docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/route/schema_mapping/SOURCE_MANIFEST.json",
+    "lib/paysys/VsPayRoutes.php",
+    "lib/providers/PaymentProvider.php"
+  ],
+  "native_archive": "ARCHIVE-SEARCH.json",
+  "prior_bounded_work": {
+    "report": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/metrics/REPORT.md",
+    "pinned_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+    "statement": "Prior QA748 bounded SQL/archive findings are retained as historical scope. New document-level vs_orders CREATE finding extends that search; it does not retroactively assert an executable migration was found."
+  },
+  "patterns": [
+    "CREATE TABLE ads (base only, not similarly named extensions)",
+    "CREATE TABLE vs_orders",
+    "ads INSERT/UPDATE and moderation/created_at",
+    "vsdAdSource definition AND native caller, duplicate/edit/commit conditions",
+    "vsdTouch native hooks and SQL",
+    "vsgStatToken / VS_CONSENT.analytics / vs-stat.min.js / cv=1 / _consented",
+    "ad_impressions / vs_ad_native_stat / vsAdNativeGo / vsAdsCount",
+    "fails_in_row / vsBotReport / vsAdminNotify",
+    "orderPaidExternal / paidByYooKassa / markPaid / vs_orders paid_at"
+  ],
+  "limits": [
+    "No assertion of whole-repository or whole-history absence.",
+    "Recursive tree metadata for docs is not full content search; only listed docs were fetched.",
+    "Original-v7 binary PDF/DOCX members were not searched.",
+    "Source config/db.php was not read, hashed, copied or exported.",
+    "Historical AP008 schema observations are source records, not a new Timeweb observation or complete executable DDL.",
+    "No branch-tip substitution: every remote source read used exact 00d76fdd0c078e675ad673cdfffe02339e819c48."
+  ]
+}

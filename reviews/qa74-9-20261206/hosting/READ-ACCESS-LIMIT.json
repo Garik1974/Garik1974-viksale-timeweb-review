@@ -1,0 +1,24 @@
+{
+  "schema": "viksale.qa749.read-access-limit/v1",
+  "observed_utc": "2026-12-05 23:00:49 UTC",
+  "status": "BLOCKED_NEW_LIVE_TIMEWEB_READ_IN_REQUESTED_CHAT_MODE",
+  "user_requested_mode": "ordinary Chat; preserve",
+  "purpose_built_Timeweb_tools_found": 0,
+  "available_browser_tool_names": [
+    "mcp__codex_apps__browser_js"
+  ],
+  "chat_read_tool_names_found": [],
+  "required_chat_read_tools": [
+    "list_tabs",
+    "get_tab_context"
+  ],
+  "skill": "Browser: control-browser",
+  "skill_instruction": "Chat mode permits only list_tabs/get_tab_context; js bootstrap is Work-only.",
+  "resolution": "Keep requested Chat mode; reconcile existing immutable redacted receipts through connected GitHub. Do not initialize Work browser or assert existing signed-in session.",
+  "browser_initialized": false,
+  "mode_switched": false,
+  "Timeweb_requests": 0,
+  "settings_changed": 0,
+  "provider_draft_sent": false,
+  "limit": "This is a current session capability limit, not a finding that Timeweb has no other read-only metadata source."
+}

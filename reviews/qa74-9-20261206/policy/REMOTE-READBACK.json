@@ -1,0 +1,210 @@
+{
+  "schema": "viksale.qa749.policy-remote-readback/v1",
+  "status": "PASS_REMOTE_BYTES_READ",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05 23:02:40 UTC",
+  "method": "Fresh exact immutable GitHub file reads through the connected GitHub connector. SHA-256 recomputed over returned UTF-8 bytes; no source execution, configuration access, or global repository search.",
+  "groups": {
+    "qa748_report": {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "files": [
+        {
+          "path": "policy/REPORT.md",
+          "repository_path": "reviews/qa74-8-20261206/policy/REPORT.md",
+          "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+          "bytes": 11539,
+          "sha256": "29c90a0ac44736fd2cf8983f6b40bed763b76d20cdca8e259d07bce4da5403b5",
+          "git_blob": "46d7c8fd7ec5c66b0111e530314e6ec8c79ed103",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "policy/SOURCE-PINS.json",
+          "repository_path": "reviews/qa74-8-20261206/policy/SOURCE-PINS.json",
+          "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+          "bytes": 5620,
+          "sha256": "7d3f5fd300b73a52cc7b04556f1a6b1a04edd6b03ca75e3384d08d230cb8a60f",
+          "git_blob": "269a48696236ecb9b447eb35acdc142514acd300",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "policy/MISSING-INPUTS.json",
+          "repository_path": "reviews/qa74-8-20261206/policy/MISSING-INPUTS.json",
+          "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+          "bytes": 6736,
+          "sha256": "728cb90ed877ae78adddcfb08bcdf51b972e2d00a228da3fc52d5dd07bba6ada",
+          "git_blob": "04dd7229bb477b8589c3db0f28e92cd3662b0f48",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "policy/RECEIPT-VERIFICATION.json",
+          "repository_path": "reviews/qa74-8-20261206/policy/RECEIPT-VERIFICATION.json",
+          "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+          "bytes": 5293,
+          "sha256": "11d7a2914cbf5a04e71b97da4cf0b7a888a52fb5a0c5fd1109dfdd91ecb44509",
+          "git_blob": "5e198a1a27443d063ed075e306bc938e3906da5c",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "policy/REMOTE-READBACK.json",
+          "repository_path": "reviews/qa74-8-20261206/policy/REMOTE-READBACK.json",
+          "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+          "bytes": 3143,
+          "sha256": "7be869e00154e9ce47ad307b52cc0c42fb2c085ca7d6ca0ceafd61df5c27a2e0",
+          "git_blob": "892ed8bf433ca448ea424ad4684eee8c52891748",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "independent/POLICY-CROSS-REVIEW.json",
+          "repository_path": "reviews/qa74-8-20261206/independent/POLICY-CROSS-REVIEW.json",
+          "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+          "bytes": 9510,
+          "sha256": "90a715ad91840b0a5446b6342be5f71cb0d8d53a1690bfbf72bc756924dd607e",
+          "git_blob": "a9c13171f8eedecb9e01b4c4dcd65c9f40b7f7f6",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "candidate/CANDIDATE-PINS.json",
+          "repository_path": "reviews/qa74-8-20261206/candidate/CANDIDATE-PINS.json",
+          "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+          "bytes": 27798,
+          "sha256": "1b10df0cf61031d0d350b2a62bf33915c9f73ee71656148f5553dc24bf2ac404",
+          "git_blob": "e5e6d51d853fc84212c444cdabc434f1b017a9a1",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "candidate/QA748-DELTA.json",
+          "repository_path": "reviews/qa74-8-20261206/candidate/QA748-DELTA.json",
+          "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+          "bytes": 1341,
+          "sha256": "7b2051973c57285d250fb4da8726af3b75d56a29d084a21b618edfba55ab1394",
+          "git_blob": "42d5817cdfbc3d58a580363fe318baf5228961bd",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "independent/RESULT-003-REVIEW.json",
+          "repository_path": "reviews/qa74-8-20261206/independent/RESULT-003-REVIEW.json",
+          "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+          "bytes": 8916,
+          "sha256": "2dff0a477a6f5418179d55c5c615b6b75715c122106e211e0cb3bc50c52dab3a",
+          "git_blob": "c9b550ab02aa34c1de9c4c7817f07c3fe060cc4f",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    "candidate_publication": {
+      "file": {
+        "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+        "path": "candidates/qa74-8-20261206/CANDIDATE-PINS.json",
+        "ref": "34fd008722d29e4439fcf76f853f04951302b502",
+        "bytes": 27798,
+        "sha256": "1b10df0cf61031d0d350b2a62bf33915c9f73ee71656148f5553dc24bf2ac404",
+        "git_blob": "e5e6d51d853fc84212c444cdabc434f1b017a9a1"
+      }
+    },
+    "prior_bounded_coverage": {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "ref": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+      "files": [
+        {
+          "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+          "path": "device/ORIGIN-SEARCH.json",
+          "repository_path": "reviews/qa74-7-20261205/device/ORIGIN-SEARCH.json",
+          "ref": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+          "bytes": 25534,
+          "sha256": "39a5068c616baea6709b6eeed0a83f7308331756c9dbdc3bd210afc99219ba6f",
+          "git_blob": "34592773cbf5fe06ec0a2353059fa8362bd50bfb"
+        },
+        {
+          "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+          "path": "device/FINDINGS.json",
+          "repository_path": "reviews/qa74-7-20261205/device/FINDINGS.json",
+          "ref": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+          "bytes": 7891,
+          "sha256": "d474c89762ceb5d3da7727ec8f65cc3220e596deab6f9fc98cc82b40622423d0",
+          "git_blob": "89651d09a950dbe501df21a321ee7478dec2038b"
+        },
+        {
+          "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+          "path": "device/MAIL-PREFLIGHT-CONTRACT.json",
+          "repository_path": "reviews/qa74-7-20261205/device/MAIL-PREFLIGHT-CONTRACT.json",
+          "ref": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+          "bytes": 3509,
+          "sha256": "bdff81adbbb25d5606ed97887f65d232609c3c06abac2ce8a47b22776b2e0776",
+          "git_blob": "23578a6c042d1ec6a8fdbc9325e240e7bbecf22d"
+        }
+      ]
+    },
+    "approved_origin": {
+      "repository": "Garik1974/COPY-VikSale",
+      "ref": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "files": [
+        {
+          "repository": "Garik1974/COPY-VikSale",
+          "path": "api/v7/admin-login.php",
+          "ref": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "bytes": 17161,
+          "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02",
+          "git_blob": "0e1fc48111bd62c63113937ad2d4b63ca917d224",
+          "encoding": "utf-8"
+        },
+        {
+          "repository": "Garik1974/COPY-VikSale",
+          "path": "lib/dash/VsAdminGuard.php",
+          "ref": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "bytes": 84770,
+          "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b",
+          "git_blob": "5c4df532d747dd685624797f8defac6017c5ab4f",
+          "encoding": "utf-8"
+        },
+        {
+          "repository": "Garik1974/COPY-VikSale",
+          "path": "lib/dash/VsDashAccess.php",
+          "ref": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "bytes": 42969,
+          "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18",
+          "git_blob": "dae7c329d50462cb9879c1d15864dcfafdbe252f",
+          "encoding": "utf-8"
+        },
+        {
+          "repository": "Garik1974/COPY-VikSale",
+          "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+          "ref": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "bytes": 15805,
+          "sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+          "git_blob": "cc34305f54416b603d3b0113f5174ae1a52263cd",
+          "encoding": "utf-8"
+        },
+        {
+          "repository": "Garik1974/COPY-VikSale",
+          "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/sec59_install.sql",
+          "ref": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "bytes": 10044,
+          "sha256": "176cde7c43ae2de54ca39c2831b0de113a55458f7d90ba3dda326e96887598d7",
+          "git_blob": "2f638a9e82f254d9595b28c26c49f95544d850ed",
+          "encoding": "utf-8"
+        }
+      ]
+    }
+  },
+  "fresh_file_reads": 18,
+  "prior_full63SQL_search_repeated": false,
+  "native_original_DDL_block": {
+    "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+    "line_start": 122,
+    "line_end": 131,
+    "extraction": "LF-join lines122–131 without an added trailing LF, matching the accepted standalone DDL member bytes",
+    "bytes": 585,
+    "sha256": "14d6c99ccc37062223ac9b9ccb4953cacd379e9984769df87f1590cd102e021c",
+    "scope_values": [
+      "admin",
+      "journal",
+      "accounting",
+      "login",
+      "confirm"
+    ],
+    "supports_device": false
+  },
+  "protected_runtime_configuration_read": false,
+  "contact_literals_republished": false
+}

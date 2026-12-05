@@ -1,0 +1,133 @@
+{
+  "schema": "viksale.qa749.metrics/v1",
+  "checked_at_utc": "2026-12-05T23:10:46Z",
+  "checked_at_moscow": "2026-12-06T02:10:46.000+03:00",
+  "environment": "READ_ONLY_APPROVED_SOURCE_AND_LOCAL_PINNED_ARTIFACTS",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "executed": false,
+  "candidate_changed": false,
+  "schema_changed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "REVIEW_ONLY_NOT_A_MIGRATION",
+  "encoding": "Exact statement substrings from pinned SQL; no trailing newline appended to statement when computing block hash.",
+  "selection": "Three P59 and eight P57 CREATE statements only. No package-wide import, seed INSERT, ALTER ads, staff/email/setup settings, grants or role data.",
+  "blocks": [
+    {
+      "table": "vs_dash_online",
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+      "start_line": 7,
+      "end_line": 12,
+      "bytes": 512,
+      "sha256": "4f71b52e10db06f9df63fd4cbdcb7450f49512a18e87e8bbb126406866c59800",
+      "statement": "CREATE TABLE IF NOT EXISTS vs_dash_online (\n  sh         BINARY(16)       NOT NULL,                 -- HMAC(session_id, соль дня) — по нему нельзя найти человека\n  is_user    TINYINT(1)       NOT NULL DEFAULT 0,       -- 1 — вошёл в кабинет\n  last_seen  INT UNSIGNED     NOT NULL,                 -- unix-время последней страницы\n  PRIMARY KEY (sh), KEY ix_seen (last_seen)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;"
+    },
+    {
+      "table": "vs_dash_seen_day",
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+      "start_line": 15,
+      "end_line": 19,
+      "bytes": 218,
+      "sha256": "c67affff3cb9f91a0fc23c2c7cf4e65fe7fc6b4ec4a2389fd89512f0838bacd7",
+      "statement": "CREATE TABLE IF NOT EXISTS vs_dash_seen_day (\n  day      DATE             NOT NULL,\n  user_id  BIGINT UNSIGNED  NOT NULL,\n  PRIMARY KEY (day, user_id)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;"
+    },
+    {
+      "table": "vs_dash_ad_src",
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+      "start_line": 22,
+      "end_line": 28,
+      "bytes": 360,
+      "sha256": "690ce7780813db4f850d34d3dc150921d4e03215a6be7627e587dc40c0caad36",
+      "statement": "CREATE TABLE IF NOT EXISTS vs_dash_ad_src (\n  ad_id      BIGINT UNSIGNED  NOT NULL,\n  user_id    BIGINT UNSIGNED  NOT NULL,\n  net_h      BINARY(8)        NOT NULL,\n  created_at DATETIME         NOT NULL,\n  PRIMARY KEY (ad_id), KEY ix_net (created_at, net_h), KEY ix_user (created_at, user_id)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;"
+    },
+    {
+      "table": "vsg_settings",
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 7,
+      "end_line": 12,
+      "bytes": 282,
+      "sha256": "853a24f6f5a3f32843af2641b2d5df1b6bbc70c75e2ca6211e53d7e9ae722569",
+      "statement": "CREATE TABLE IF NOT EXISTS vsg_settings (\n  k          VARCHAR(64)  NOT NULL PRIMARY KEY,\n  v          TEXT         NOT NULL,               -- JSON\n  updated_by INT UNSIGNED NULL,\n  updated_at DATETIME     NOT NULL\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;"
+    },
+    {
+      "table": "vsg_stat_day",
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 158,
+      "end_line": 166,
+      "bytes": 812,
+      "sha256": "7810634155c1c9371b19929fd4bcfccfd43ac14d349da3c06eca2d9c8187cd10",
+      "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_day (\n  day      DATE        NOT NULL,\n  section  VARCHAR(24) NOT NULL,                   -- _all | home | listing | catalog | games | lk | blog | business | help | pay | other\n  pv       INT UNSIGNED NOT NULL DEFAULT 0,\n  visitors INT UNSIGNED NOT NULL DEFAULT 0,        -- уникальные за сутки — только у разрешивших аналитику (cookie_analytics)\n  ret      INT UNSIGNED NOT NULL DEFAULT 0,        -- из них «уже были раньше» (метка месяца в браузере, без идентификатора)\n  sec      BIGINT UNSIGNED NOT NULL DEFAULT 0,     -- секунды видимости страницы\n  PRIMARY KEY (day, section)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;"
+    },
+    {
+      "table": "vsg_stat_vis",
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 168,
+      "end_line": 173,
+      "bytes": 375,
+      "sha256": "f2517cc2b40d58f7e571ce5af4a4060a9b850553b53e66a71a64e524cb9c6978",
+      "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_vis (            -- суточные множества для подсчёта уникальных; чистится через 2 суток\n  day     DATE        NOT NULL,\n  section VARCHAR(24) NOT NULL,\n  vh      BINARY(8)   NOT NULL,\n  PRIMARY KEY (day, section, vh)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;"
+    },
+    {
+      "table": "vsg_stat_pv",
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 175,
+      "end_line": 183,
+      "bytes": 594,
+      "sha256": "7d949919589e5612f2834fbf78fea7561b86bd8e30ac194075be06dd4c321f65",
+      "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_pv (             -- просмотры страниц за последние сутки: защита от подделки времени; чистится каждые сутки\n  pvid     BINARY(8)   NOT NULL PRIMARY KEY,\n  day      DATE        NOT NULL,\n  section  VARCHAR(24) NOT NULL,\n  game     VARCHAR(16) NULL,\n  t0       INT UNSIGNED NOT NULL,                  -- время прихода просмотра (unix)\n  sec_used INT UNSIGNED NOT NULL DEFAULT 0,\n  KEY ix_day (day)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;"
+    },
+    {
+      "table": "vsg_stat_game",
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 185,
+      "end_line": 192,
+      "bytes": 337,
+      "sha256": "4bc82d77f061ca1e0bc165b76e9ce4e2c4134ced09e576a3d9050550e78b5b57",
+      "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_game (\n  day      DATE        NOT NULL,\n  game     VARCHAR(16) NOT NULL,\n  sessions INT UNSIGNED NOT NULL DEFAULT 0,\n  players  INT UNSIGNED NOT NULL DEFAULT 0,\n  sec      BIGINT UNSIGNED NOT NULL DEFAULT 0,\n  PRIMARY KEY (day, game)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;"
+    },
+    {
+      "table": "vsg_stat_src",
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 194,
+      "end_line": 200,
+      "bytes": 339,
+      "sha256": "bfcf3aa6924eca875bddc9596335a6739b3a291a76ed00c056b8c139a55c1a3f",
+      "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_src (\n  day    DATE        NOT NULL,\n  kind   ENUM('direct','search','social','ref','ads','email','internal') NOT NULL,\n  host   VARCHAR(64) NOT NULL DEFAULT '',\n  visits INT UNSIGNED NOT NULL DEFAULT 0,\n  PRIMARY KEY (day, kind, host)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;"
+    },
+    {
+      "table": "vsg_stat_pages",
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 202,
+      "end_line": 208,
+      "bytes": 435,
+      "sha256": "bef914302d256a26198468c4fe09ab537ec198eceb019bc7c30223e25552d2e1",
+      "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_pages (\n  day  DATE         NOT NULL,\n  path VARCHAR(160) NOT NULL,                      -- номера в адресе заменены на «*» (/ad/*/) — без отдельных объявлений и людей\n  pv   INT UNSIGNED NOT NULL DEFAULT 0,\n  sec  BIGINT UNSIGNED NOT NULL DEFAULT 0,\n  PRIMARY KEY (day, path)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;"
+    },
+    {
+      "table": "vsg_stat_health",
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "start_line": 229,
+      "end_line": 239,
+      "bytes": 668,
+      "sha256": "3650d2258ca07f2b8ebb5fdf302cc063acb29c34ec21aaad625b17c17e97eed3",
+      "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_health (\n  day          DATE NOT NULL PRIMARY KEY,\n  received     INT UNSIGNED NOT NULL DEFAULT 0,\n  accepted     INT UNSIGNED NOT NULL DEFAULT 0,\n  drop_bot     INT UNSIGNED NOT NULL DEFAULT 0,\n  drop_flood   INT UNSIGNED NOT NULL DEFAULT 0,\n  drop_bad     INT UNSIGNED NOT NULL DEFAULT 0,\n  drop_time    INT UNSIGNED NOT NULL DEFAULT 0,     -- отброшенные/урезанные сигналы времени (подделка, «вечная вкладка»)\n  batches      INT UNSIGNED NOT NULL DEFAULT 0,\n  max_batch_ms INT UNSIGNED NOT NULL DEFAULT 0\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;"
+    }
+  ]
+}

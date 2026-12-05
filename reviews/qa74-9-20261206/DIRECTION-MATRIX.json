@@ -1,0 +1,95 @@
+{
+  "schema": "viksale.qa749.direction-matrix/v1",
+  "compiled_at_utc": "2026-12-05T23:19:51.421156+00:00",
+  "compiled_at_moscow": "2026-12-06T02:19:51.421156+03:00",
+  "candidate_input_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "status": "PASS_DOCUMENTARY_SCOPE",
+  "rows": [
+    {
+      "id": 1,
+      "title": "Оформление, тема, эталон, favicon",
+      "author": "panel",
+      "wave": 1,
+      "status": "PASS",
+      "scope": "Bounded source search and provenance; original canonical favicon and native style assets pinned; historic demo/specimen classified.",
+      "acceptance": "BLOCKED_EXACT_VISUAL_AUTH_GREEN_AND_ROOT_ICON_CONTRACTS",
+      "evidence": [
+        "appearance/SOURCE-PINS.json",
+        "appearance/FAVICON-CONTRACT.json",
+        "appearance/SEARCH-COVERAGE.json",
+        "appearance/VISUAL-COMPARISON-CONDITIONS.json",
+        "appearance/MISSING-INPUTS.json"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Источники показателей П59",
+      "author": "quote",
+      "wave": 1,
+      "status": "PASS",
+      "scope": "Schema/producer/consumer documentary reconciliation and three exact-source isolated specifications prepared only.",
+      "acceptance": "BLOCKED_COMPLETE_METRIC_BINDINGS",
+      "unavailable_preserved": 10,
+      "test_spec_executed": false,
+      "evidence": [
+        "metrics/CONTRACTS.json",
+        "metrics/SCHEMA-BLOCKS.json",
+        "metrics/ISOLATED-TEST-PLAN.json",
+        "metrics/SEARCH-SCOPE.json"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Существующие показания Timeweb",
+      "author": "root",
+      "wave": "coordinator",
+      "status": "PASS",
+      "scope": "32 historical receipt bytes re-read; 13 source-observed workflow states and five nonterminal status snapshots checked. Observation time separated from retrieval.",
+      "acceptance": "BLOCKED_TW01_TW06",
+      "target_gates_closed": 0,
+      "new_Timeweb_requests": 0,
+      "evidence": [
+        "hosting/TW-EVIDENCE-MATRIX.json",
+        "hosting/REMOTE-READBACK.json",
+        "hosting/GITHUB-CONSUMERS-READONLY.json",
+        "hosting/READ-ACCESS-LIMIT.json",
+        "hosting/PROVIDER-REQUEST-DRAFT.md"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Исходная политика нового устройства",
+      "author": "device; independent cross-review panel",
+      "wave": 1,
+      "status": "PASS",
+      "scope": "Original five-scope CREATE and guards/channel/owner precedence reconciled; four exact missing inputs retained.",
+      "acceptance": "BLOCKED_ORIGINAL_DEVICE_BRANCH",
+      "policy_changes": false,
+      "access_tests_performed": false,
+      "evidence": [
+        "policy/NATIVE-POLICY-CONTRACT.json",
+        "policy/MISSING-INPUTS.json",
+        "independent/POLICY-CROSS-REVIEW.json"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Независимая сверка и выпуск",
+      "author": "device; policy cross-review panel; integration root",
+      "wave": 2,
+      "status": "PASS",
+      "scope": "Sources, hashes, candidate identity, environment and evidence boundaries; compact report/checklist/exact journal append.",
+      "acceptance": "DOCUMENTARY_SCOPE_ONLY",
+      "evidence": [
+        "independent/FINAL-REVIEW.json",
+        "independent/POLICY-CROSS-REVIEW.json",
+        "ARTIFACT-MANIFEST.json",
+        "JOURNAL-APPEND.json"
+      ]
+    }
+  ],
+  "full_candidate_admission": "BLOCKED",
+  "Timeweb": "HOLD",
+  "owner_decision_required_after_target_proofs": true
+}

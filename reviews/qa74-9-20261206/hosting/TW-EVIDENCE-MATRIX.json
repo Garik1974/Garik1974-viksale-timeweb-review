@@ -1,0 +1,567 @@
+{
+  "schema": "viksale.qa749.timeweb-evidence-matrix/v1",
+  "status": "PASS_RECONCILIATION_TARGET_GATES_BLOCKED",
+  "compiled_at_utc": "2026-12-05T23:02:45.838167+00:00",
+  "compiled_at_moscow": "2026-12-06T02:02:45.838167+03:00",
+  "environment": "READ_ONLY_IMMUTABLE_TIMEWEB_RECEIPTS_AND_SCOPED_GITHUB_METADATA",
+  "baseline_receipt": {
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/hosting/REQUIRED-TIMEWEB-RECEIPTS.json",
+    "sha256": "71f524a08160d0ae4672a95afae0da1db26b4f86972b50921080b756c3ed633c"
+  },
+  "historical_receipts_fresh_byte_read": 32,
+  "fresh_Timeweb_observations": 0,
+  "target_changes": 0,
+  "mode_preserved": "Chat",
+  "live_read_limit": "READ-ACCESS-LIMIT.json",
+  "readback": "REMOTE-READBACK.json",
+  "targets": {
+    "BOARD_TEST": "viksale-review-cc131013.tw1.ru",
+    "SHOP_TEST_PROPOSED": "viksale-shop-review-cc131013.tw1.ru"
+  },
+  "privacy": "Metadata only. No raw configs/env/DSNs/keys, credential hashes, real addresses, OTP/body/cookies or production rows. Native source and nonsensitive hashes allowed; private carriers use opaque version/equality.",
+  "required_receipt_fields": [
+    "receipt_id",
+    "observed_at_utc",
+    "observed_at_moscow",
+    "exact_vhost_or_consumer",
+    "source_id",
+    "coverage",
+    "opaque_stable_aliases",
+    "explicit_UNKNOWN_or_NA_reason"
+  ],
+  "time_semantics": "observed_at describes original evidence; retrieved_again_at is only the QA749 GitHub read. UNKNOWN remains unknown; panel settings/CLI/provider/sandbox do not substitute for effective target web.",
+  "rows": [
+    {
+      "id": "TW-01",
+      "gate_id": "TARGET_EFFECTIVE_WEB_PHP",
+      "title": "Фактический web-PHP и связь каждого vhost с worker",
+      "targets": [
+        "BOARD_TEST",
+        "SHOP_TEST_PROPOSED"
+      ],
+      "required_fields": [
+        "exact_vhost",
+        "observed_at_utc",
+        "effective_full_php_version",
+        "effective_sapi",
+        "worker_pool_alias",
+        "runtime_identity_equality",
+        "root_policy_alias",
+        "site_isolation_scope",
+        "extension_booleans",
+        "feature_booleans",
+        "source_and_coverage"
+      ],
+      "profile_contract": {
+        "BOARD_TEST": {
+          "extensions": [
+            "PDO",
+            "pdo_mysql",
+            "mbstring",
+            "ctype",
+            "json",
+            "session",
+            "hash",
+            "openssl",
+            "filter",
+            "fileinfo",
+            "gd"
+          ],
+          "features": [
+            "gd_webp"
+          ]
+        },
+        "SHOP_TEST_PROPOSED": {
+          "extensions": [
+            "PDO",
+            "pdo_mysql",
+            "mbstring",
+            "ctype",
+            "json",
+            "session",
+            "hash",
+            "openssl",
+            "filter",
+            "fileinfo",
+            "iconv",
+            "sodium"
+          ],
+          "features": [
+            "sodium_crypto_secretbox"
+          ]
+        }
+      },
+      "safe_read_source": "Уже существующий штатный site-specific metadata view или датированная операторская квитанция. Не запускать новый endpoint; доступность чистого existing handler устанавливается по его исходнику до запроса.",
+      "acceptance": "Все обязательные поля относятся к тому же actual web worker каждого exact vhost. N/A для FPM допустимо только при доказанной альтернативной архитектуре. CLI/provider phpinfo не подставляются; конкретное расхождение профиля получает ограниченную проверку в песочнице.",
+      "reference_reuse": "Общая runtime/root/identity квитанция используется TW-02…TW-06 по одному ID без повторного сбора.",
+      "status": "BLOCKED",
+      "documentation_reconciliation": "PASS",
+      "observations": [
+        {
+          "receipt_path": "live/SITE-PHP-SETTINGS-READONLY.json",
+          "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/19d21143d6f97b720732bd04b94f79b848591639/reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+          "sha256": "dfeaed11dc2e923fe36bc576936b4ae7ae9aebc878ea8a33dc181a66d53f0402",
+          "bytes": 2367,
+          "observed_at_utc": "2026-12-05T19:37:38.748Z",
+          "observed_at_moscow": "2026-12-05T22:37:38.748000+03:00",
+          "retrieved_again_at_utc": "2026-12-05 22:59:32 UTC",
+          "context": "Timeweb site settings UI; configured values only",
+          "evidence_kind": "TARGET_RETAINED_OBSERVATION",
+          "facts": {
+            "target": "https://viksale-review-cc131013.tw1.ru/",
+            "configured_php": {
+              "selected_major_minor": "8.4",
+              "ioncube_variant_label_present": true
+            },
+            "site_isolation_toggle": [
+              true
+            ],
+            "effective_version_sapi_modules_worker_exposed": false
+          },
+          "new_Timeweb_measurement": false
+        },
+        {
+          "receipt_path": "live/SITE-PHP-SETTINGS-READONLY.json",
+          "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/19d21143d6f97b720732bd04b94f79b848591639/reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+          "sha256": "dfeaed11dc2e923fe36bc576936b4ae7ae9aebc878ea8a33dc181a66d53f0402",
+          "bytes": 2367,
+          "observed_at_utc": "2026-12-05T19:38:14.483Z",
+          "observed_at_moscow": "2026-12-05T22:38:14.483000+03:00",
+          "retrieved_again_at_utc": "2026-12-05 22:59:32 UTC",
+          "context": "Timeweb site settings UI; configured values only",
+          "evidence_kind": "TARGET_RETAINED_OBSERVATION",
+          "facts": {
+            "target": "https://viksale-shop-review-cc131013.tw1.ru/",
+            "configured_php": {
+              "selected_major_minor": "8.4",
+              "ioncube_variant_label_present": true
+            },
+            "site_isolation_toggle": [
+              true
+            ],
+            "effective_version_sapi_modules_worker_exposed": false
+          },
+          "new_Timeweb_measurement": false
+        }
+      ],
+      "missing_confirmation": [
+        "Для каждого exact vhost: фактическая полная версия web-PHP, SAPI и extension/feature booleans из того же web worker.",
+        "Связь vhost → worker/pool → runtime identity/root/isolation policy с датой и областью охвата; FPM N/A только при подтверждённой альтернативе."
+      ],
+      "new_target_evidence": false,
+      "closed_by_QA749": false
+    },
+    {
+      "id": "TW-02",
+      "gate_id": "BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+      "title": "Доска: фактический loader, SQL-роль и границы прав",
+      "targets": [
+        "BOARD_TEST"
+      ],
+      "depends_on": [
+        "TW-01"
+      ],
+      "required_fields": [
+        "web_entry_source_hash",
+        "loader_chain_hash",
+        "role_to_principal_schema_aliases",
+        "literal_test_schema_boundary",
+        "own_direct_grants",
+        "active_default_available_roles",
+        "transitive_definer_object_scope",
+        "grant_option_scope",
+        "source_and_coverage"
+      ],
+      "safe_read_source": "Существующие site-specific loader metadata и own-grants/roles/DEFINER квитанция оператора для заранее подтверждённого тестового principal. Только собственные metadata при подтверждённой области; не открывать неопознанную схему и не проверять рабочие БД.",
+      "acceptance": "Для каждой выбранной роли установлена actual цепь web→loader→principal→literal test schema; транзитивные операции остаются внутри согласованной тестовой границы. Неустранённый wildcard/неизвестный DEFINER scope сохраняет BLOCKED.",
+      "status": "BLOCKED",
+      "documentation_reconciliation": "PASS",
+      "observations": [
+        {
+          "receipt_path": "reviews/qa74-1-20261205/baseline/qa74/web-bindings/QA74-LIVE-BOARD-DB-METADATA.json",
+          "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/baseline/qa74/web-bindings/QA74-LIVE-BOARD-DB-METADATA.json",
+          "sha256": "3c3cbdcc2292e20343871839ec29bca3322074b9cacb501de7efde594923a138",
+          "bytes": 8080,
+          "observed_at_utc": "2026-12-05T16:16:25.892500+00:00",
+          "observed_at_moscow": "2026-12-05T19:16:25.892500+03:00",
+          "retrieved_again_at_utc": "2026-12-05 22:59:32 UTC",
+          "context": "Timeweb static config and separately collected own CLI metadata",
+          "evidence_kind": "TARGET_RETAINED_OBSERVATION",
+          "facts": {
+            "static_public_client_security_writer": "same tuple in observed source",
+            "direct_grants": "USAGE global; ALL PRIVILEGES on a schema pattern with one underscore wildcard; no grant option",
+            "partial_revokes": false,
+            "activate_all_roles_on_login": false,
+            "applicable_roles_count": 0,
+            "enabled_roles_count": 0,
+            "native_web_connection_identity_proven": false,
+            "full_transitive_privilege_isolation_proven": false,
+            "business_rows_queried": false
+          },
+          "new_Timeweb_measurement": false
+        },
+        {
+          "receipt_path": "reviews/qa74-4-20261205/live/DATABASE_PANEL-READONLY.json",
+          "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/DATABASE_PANEL-READONLY.json",
+          "sha256": "f9470ea61cfee83b0dd7b1e707edc7d385097f9d98b0e85cbbdadcb50a4ec2a1",
+          "bytes": 813,
+          "observed_at_utc": "2026-12-05T19:09:13.695Z",
+          "observed_at_moscow": "2026-12-05T22:09:13.695000+03:00",
+          "retrieved_again_at_utc": "2026-12-05 22:59:32 UTC",
+          "context": "Timeweb database list UI; row counts are not database binding proof",
+          "evidence_kind": "TARGET_RETAINED_OBSERVATION",
+          "facts": {
+            "visible_data_rows": 6,
+            "explicit_selected_domains_present": false,
+            "grants_exposed": false,
+            "database_connections_opened": 0
+          },
+          "new_Timeweb_measurement": false
+        }
+      ],
+      "missing_confirmation": [
+        "Фактическая web→loader→role→principal→literal test schema цепь для всех нужных ролей Доски.",
+        "Полные own direct grants, active/default/available roles, транзитивные DEFINER/object scopes и grant option; известный underscore wildcard не закрывает literal schema boundary."
+      ],
+      "new_target_evidence": false,
+      "closed_by_QA749": false
+    },
+    {
+      "id": "TW-03",
+      "gate_id": "SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+      "title": "Магазин: текущий source context и привязка предлагаемого П55/П59",
+      "targets": [
+        "SHOP_TEST_PROPOSED"
+      ],
+      "depends_on": [
+        "TW-01"
+      ],
+      "required_fields": [
+        "current_tree_alias_and_revision",
+        "confirmed_target_mapping",
+        "finite_root_landing_routes",
+        "candidate_after_manifest",
+        "effective_factory_loader_chain",
+        "test_schema_principal_aliases",
+        "own_grants_roles_definers",
+        "isolation_path_closure",
+        "source_and_coverage"
+      ],
+      "safe_read_source": "Существующие source/factory/loader metadata текущего отдельного Shop vhost и операторская привязка подтверждённой тестовой схемы. Кандидат и его hashes берутся из QA74-8, не из предположения о текущей установке.",
+      "acceptance": "Текущий и будущий source contexts явно разделены; конечный P55/P59 manifest и маршруты закреплены; все назначенные factories/principals и объекты укладываются в exact test boundary. Неизвестные includes/links вне site root не допускаются.",
+      "reference_reuse": "Метаданные runtime берутся TW-01, полный объектный before/after и copy coverage — TW-06.",
+      "status": "BLOCKED",
+      "documentation_reconciliation": "PASS",
+      "observations": [
+        {
+          "receipt_path": "reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json",
+          "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json",
+          "sha256": "1757c2a01305a3c8f56d9131af58e3acfd801385e7fc02516209db020b71f6c4",
+          "bytes": 2271,
+          "observed_at_utc": "2026-12-05T17:16:18.671954+00:00",
+          "observed_at_moscow": "2026-12-05T20:16:18.671954+03:00",
+          "retrieved_again_at_utc": "2026-12-05 22:59:32 UTC",
+          "context": "Static installed native Shop DB input; values withheld",
+          "evidence_kind": "TARGET_RETAINED_OBSERVATION",
+          "facts": {
+            "same_server_host_port_as_board": true,
+            "schema_principal_differ_from_board": true,
+            "actual_native_factory_executed": false,
+            "effective_web_binding_observed": false
+          },
+          "new_Timeweb_measurement": false
+        },
+        {
+          "receipt_path": "reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-FACTORY-003.json",
+          "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-FACTORY-003.json",
+          "sha256": "3280f7b80dd21afaf205a456be734449264296ed0179db61b069d9d3b868518b",
+          "bytes": 5933,
+          "observed_at_utc": "2026-12-05T17:10:41.886816+00:00",
+          "observed_at_moscow": "2026-12-05T20:10:41.886816+03:00",
+          "retrieved_again_at_utc": "2026-12-05 22:59:32 UTC",
+          "context": "Existing native Shop source shape receipt",
+          "evidence_kind": "TARGET_RETAINED_OBSERVATION",
+          "facts": {
+            "native_factory_source_shapes_observed": true,
+            "application_or_config_executed": false,
+            "database_accessed": false,
+            "effective_web_binding_observed": false
+          },
+          "new_Timeweb_measurement": false
+        },
+        {
+          "receipt_path": "reviews/qa74-4-20261205/live/SITES-READONLY.json",
+          "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/SITES-READONLY.json",
+          "sha256": "f58a5d4ad14572706d8f79c3bdb7a3c76147cf70f3039e6df70c3011f1a47c92",
+          "bytes": 1033,
+          "observed_at_utc": "2026-12-05T19:12:35.145Z",
+          "observed_at_moscow": "2026-12-05T22:12:35.145000+03:00",
+          "retrieved_again_at_utc": "2026-12-05 22:59:32 UTC",
+          "context": "Timeweb Sites UI; Board, separate installed native Shop and proposed P55/P59 remain different contexts",
+          "evidence_kind": "TARGET_RETAINED_OBSERVATION",
+          "facts": {
+            "exact_separate_native_shop_href_confirmed": true,
+            "candidate_P55_P59_installation_proven": false,
+            "site_requests_made": false
+          },
+          "new_Timeweb_measurement": false
+        }
+      ],
+      "missing_confirmation": [
+        "Подтверждённое назначение предлагаемого P55/P59 vhost и актуальный installed source context отдельно от неизменного QA748 кандидата.",
+        "Source-bound factory/loaders, test schema/principal/rights, конечные маршруты и root/include/link closure; target manifest сопоставлен со 140 native hashes кандидата."
+      ],
+      "new_target_evidence": false,
+      "closed_by_QA749": false,
+      "pinned_candidate": {
+        "commit": "34fd008722d29e4439fcf76f853f04951302b502",
+        "tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+        "native_files": 140,
+        "deployment_confirmed_on_target": false,
+        "QA749_deployment_performed": false
+      }
+    },
+    {
+      "id": "TW-04",
+      "gate_id": "BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT",
+      "title": "Полный scoped реестр фоновых и внешних потребителей",
+      "targets": [
+        "BOARD_TEST",
+        "SHOP_TEST_PROPOSED"
+      ],
+      "depends_on": [
+        "TW-01",
+        "TW-02",
+        "TW-03"
+      ],
+      "required_fields": [
+        "authoritative_scope_statement",
+        "consumer_safe_id",
+        "enabled_disabled_unknown",
+        "trigger_last_observed_run",
+        "source_hash_or_alias",
+        "php_sapi_root_identity_aliases",
+        "db_principal_schema_binding",
+        "mail_policy_binding",
+        "external_actors_coverage",
+        "queue_instance_ownership"
+      ],
+      "safe_read_source": "Уже существующие панели cron/service/process manager, операторский scope registry, DB event metadata и реестр внешних actors владельца. Queue только при заранее установленном instance/ownership; не запускать constructor/server/client или задания.",
+      "acceptance": "Каждая область имеет явный охват и полный перечень либо авторитетный ноль. Каждый сохраняемый active consumer связан с нужным root/runtime/test DB/mail; неизвестных включённых consumers и старых Shop references нет. Snapshot ps или пустой Crontab не равны полноте.",
+      "status": "BLOCKED",
+      "documentation_reconciliation": "PASS",
+      "observations": [
+        {
+          "receipt_path": "reviews/qa74-4-20261205/live/CRON_PANEL-READONLY.json",
+          "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/CRON_PANEL-READONLY.json",
+          "sha256": "bee114fff7d15580f855e2610155a669b733a7156b50a7335f91600ec2293ef4",
+          "bytes": 541,
+          "observed_at_utc": "2026-12-05T19:09:40.558Z",
+          "observed_at_moscow": "2026-12-05T22:09:40.558000+03:00",
+          "retrieved_again_at_utc": "2026-12-05 22:59:32 UTC",
+          "context": "Visible Timeweb Crontab table only",
+          "evidence_kind": "TARGET_RETAINED_OBSERVATION",
+          "facts": {
+            "visible_data_rows": 0,
+            "explicit_empty_state": false,
+            "target_domain_mentioned": false,
+            "complete_external_or_service_registry_proven": false
+          },
+          "new_Timeweb_measurement": false
+        },
+        {
+          "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/19d21143d6f97b720732bd04b94f79b848591639/reviews/qa74-5-20261205/background/CONSUMER-REGISTRY.json",
+          "sha256": "a90a236a2c330a24c0bf0e5a42af2f6c8bf50c22f09988b0ceb1863de4d07665",
+          "bytes": 188011,
+          "observed_at_utc": null,
+          "observed_at_moscow": null,
+          "time_reason": "Source inventory; no target observation timestamp applies.",
+          "retrieved_again_at_utc": "2026-12-05 22:59:32 UTC",
+          "context": "QA745 historical source inventory",
+          "evidence_kind": "SOURCE_ONLY",
+          "facts": {
+            "source_backed_consumers": 97,
+            "target_completeness": false
+          },
+          "new_Timeweb_measurement": false
+        },
+        {
+          "receipt_path": "GITHUB-CONSUMERS-READONLY.json",
+          "evidence_kind": "NEW_SCOPED_GITHUB_METADATA",
+          "observed_window_utc": [
+            "2026-12-05T22:59:32Z",
+            "2026-12-05T23:00:04Z"
+          ],
+          "observed_window_moscow": [
+            "2026-12-06T01:59:32+03:00",
+            "2026-12-06T02:00:04+03:00"
+          ],
+          "context": "One approved repository; source tree bff6ec29263d3b819b5e03ed52cf945566749e01",
+          "facts": {
+            "source_observed_workflows": 13,
+            "enabled_active": 13,
+            "five_nonterminal_status_snapshots_each_total": 0
+          },
+          "new_Timeweb_measurement": false
+        }
+      ],
+      "missing_confirmation": [
+        "Авторитетный полный или нулевой scope для account/system cron, service/process managers, DB events, ручных заданий, внешних actors и очередей.",
+        "Для каждого active consumer: trigger/last observed run, source version, runtime/root/identity/test DB/mail binding; известный owner/instance очереди без её запуска."
+      ],
+      "new_target_evidence": false,
+      "closed_by_QA749": false
+    },
+    {
+      "id": "TW-05",
+      "gate_id": "TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL",
+      "title": "Целевой почтовый путь клиента/сотрудника и запрет внешней доставки",
+      "targets": [
+        "BOARD_TEST",
+        "SHOP_TEST_PROPOSED"
+      ],
+      "depends_on": [
+        "TW-01",
+        "TW-04"
+      ],
+      "required_fields": [
+        "exact_entry_caller_purpose",
+        "effective_callback_source_hash",
+        "worker_policy_version",
+        "synthetic_allowlist_count_disjoint_manifest_equality",
+        "transport_receiver_binding",
+        "relay_forward_queue_retry_bounce_fallback_scope",
+        "external_deny_before_transport",
+        "alerts_chief_sms_policy",
+        "source_and_coverage"
+      ],
+      "safe_read_source": "Существующие site-specific binding/policy metadata и operator receiver/MTA/queue/relay configuration projection с явным охватом. Без отправки письма, просмотра ящика, OTP или очереди сообщений.",
+      "acceptance": "Обе требуемые цепи выбирают один предусмотренный закрытый receiver по своему назначению; адресаты вне точного синтетического allowlist отвергаются до транспорта; все достижимые альтернативные выходы закрыты. Default owner-device policy остаётся отдельной документальной веткой политики нового устройства.",
+      "reference_reuse": "Root/worker/изоляция — TW-01; фоновые producer/consumer scopes — TW-04; версии policy для before/rollback — TW-06.",
+      "status": "BLOCKED",
+      "documentation_reconciliation": "PASS",
+      "observations": [
+        {
+          "receipt_path": "reviews/qa74-4-20261205/live/MAIL_PANEL-READONLY.json",
+          "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/MAIL_PANEL-READONLY.json",
+          "sha256": "e60a1182cfa1003fe9d7fa794bdedbdc65e6ca2ccceafd667afb677fdf8258d0",
+          "bytes": 661,
+          "observed_at_utc": "2026-12-05T19:11:25.209Z",
+          "observed_at_moscow": "2026-12-05T22:11:25.209000+03:00",
+          "retrieved_again_at_utc": "2026-12-05 22:59:32 UTC",
+          "context": "Timeweb mail panel metadata only",
+          "evidence_kind": "TARGET_RETAINED_OBSERVATION",
+          "facts": {
+            "data_rows": 0,
+            "closed_receiver_label_present": false,
+            "customer_staff_policy_label_present": false,
+            "target_domain_present": false,
+            "mailboxes_messages_opened": false,
+            "native_web_mail_MTA_route_proven": false
+          },
+          "new_Timeweb_measurement": false
+        }
+      ],
+      "missing_confirmation": [
+        "Датированная effective customer/staff caller→purpose→adapter→policy→closed receiver привязка для выбранного target.",
+        "Точное synthetic allowlist equality и deny до транспорта; явное закрытие relay/forward/queue/retry/bounce/fallback, alert/chief/SMS paths. Owner-device остаётся отдельной неподтверждённой веткой."
+      ],
+      "new_target_evidence": false,
+      "closed_by_QA749": false
+    },
+    {
+      "id": "TW-06",
+      "gate_id": "TARGET_RELEASE_AND_ROLLBACK_READINESS",
+      "title": "Полный before, существующая закрытая копия и проверяемый обратный порядок",
+      "targets": [
+        "BOARD_TEST",
+        "SHOP_TEST_PROPOSED"
+      ],
+      "depends_on": [
+        "TW-01",
+        "TW-02",
+        "TW-03",
+        "TW-04",
+        "TW-05"
+      ],
+      "required_fields": [
+        "fresh_before_file_type_size_sha256_or_absent",
+        "owner_mode_acl_link_closure_aliases",
+        "private_carrier_opaque_versions",
+        "closed_copy_id_timestamp_consistency",
+        "coverage_of_every_changed_object",
+        "database_definitions_test_state_roles_definers",
+        "candidate_exact_after_hashes",
+        "complete_inverse_steps",
+        "coherent_worker_opcache_activation_rollback_method",
+        "source_and_coverage"
+      ],
+      "safe_read_source": "Существующий target file/property inventory без bootstrap, metadata выбранной закрытой копии и operator release/cache method receipt. Новую копию, установку и восстановление в текущем чтении не выполнять.",
+      "acceptance": "100% планируемых code/config/media/DB/rights/links/runtime/mail/consumer изменений покрыты согласованным before и доступной копией в одной точке согласованности; after hashes конечны; полный обратный порядок и отсутствие смешанной runtime revision проверяемы. Пробел любого обязательного объекта сохраняет HOLD.",
+      "status": "BLOCKED",
+      "documentation_reconciliation": "PASS",
+      "observations": [
+        {
+          "receipt_path": "reviews/qa74-4-20261205/live/BACKUP_PANEL-READONLY.json",
+          "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/BACKUP_PANEL-READONLY.json",
+          "sha256": "739ebb9af8ccf41852ced5abc6fb4e398d2831cffc83d6dd1138196e30eec706",
+          "bytes": 861,
+          "observed_at_utc": "2026-12-05T19:10:30.433Z",
+          "observed_at_moscow": "2026-12-05T22:10:30.433000+03:00",
+          "retrieved_again_at_utc": "2026-12-05 22:59:32 UTC",
+          "context": "Timeweb account backup list only",
+          "evidence_kind": "TARGET_RETAINED_OBSERVATION",
+          "facts": {
+            "heading": "26 copies",
+            "data_row_count": 6,
+            "target_before_archive_hash_proven": false,
+            "selected_target_copy_scope_or_consistency_proven": false,
+            "backup_contents_opened": false
+          },
+          "new_Timeweb_measurement": false
+        },
+        {
+          "receipt_path": "reviews/qa74-4-20261205/live/BACKUP_VISIBLE_DATES-READONLY.json",
+          "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/BACKUP_VISIBLE_DATES-READONLY.json",
+          "sha256": "048aef9131e5343f7f4d5571db210e4575e23ff6b94582967120c14f1209d804",
+          "bytes": 783,
+          "observed_at_utc": "2026-12-05T19:10:54.749Z",
+          "observed_at_moscow": "2026-12-05T22:10:54.749000+03:00",
+          "retrieved_again_at_utc": "2026-12-05 22:59:32 UTC",
+          "context": "Timeweb account backup list date observation only",
+          "evidence_kind": "TARGET_RETAINED_OBSERVATION",
+          "facts": {
+            "rows": 6,
+            "visible_dates_extracted": 0,
+            "target_root_mentioned": false,
+            "restore_or_download_executed": false
+          },
+          "new_Timeweb_measurement": false
+        }
+      ],
+      "missing_confirmation": [
+        "Свежая полная объектная before-опись code/config/media/DB/rights/links/runtime/mail/consumers с безопасными версиями private carriers.",
+        "ID, время, согласованность, доступность и 100% coverage уже существующей закрытой копии; конечный after manifest, полный обратный порядок и согласованная смена worker/OPcache без смешанной ревизии."
+      ],
+      "new_target_evidence": false,
+      "closed_by_QA749": false,
+      "release_decision": "HOLD until target proof and separate owner decision; QA749 contains no installation or restore authorization."
+    }
+  ],
+  "gates_closed": 0,
+  "gates_required": 6,
+  "decision": "HOLD_UNCHANGED",
+  "actions": {
+    "Timeweb_requests": 0,
+    "Timeweb_writes": 0,
+    "new_endpoints": 0,
+    "software_installs": 0,
+    "database_reads_or_writes": 0,
+    "mail_sent": 0,
+    "provider_draft_sent": false,
+    "payments": 0,
+    "domain_changes": 0,
+    "access_policy_changes": 0,
+    "backup_create_restore_download": 0
+  }
+}

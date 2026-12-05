@@ -1,0 +1,83 @@
+{
+  "schema": "viksale.qa749.metrics-delivery-freeze/v1",
+  "status": "FROZEN_AUTHOR_SOURCE_REVIEW_AND_PREPARATION",
+  "frozen_at_utc": "2026-12-05T23:19:08.234571+00:00",
+  "frozen_at_moscow": "2026-12-06T02:19:08.234571+03:00",
+  "owner": "/root/quote",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "source_files": 57,
+  "schema_blocks": 11,
+  "prepared_cases": 3,
+  "executed_cases": 0,
+  "candidate_changes": 0,
+  "SQL_or_native_PHP_execution": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "retained_unavailable_metric_keys": 10,
+  "metadata_validation": "PASS: JSON shapes, source-reference hashes, exact DDL statement hashes, fixture JSONL hashes, retained primary identity. Not a runtime test.",
+  "files": [
+    {
+      "path": "metrics/REPORT.md",
+      "bytes": 14214,
+      "sha256": "d7ced589cfdc80678432ea03f195fd28e7c0b1449c22301ed963a99ff382e859"
+    },
+    {
+      "path": "metrics/SOURCE-PINS.json",
+      "bytes": 41732,
+      "sha256": "45b596134fdda4190f7b72ec7aec83600f67a9ab85ad4cbb94f442587dd19ed9"
+    },
+    {
+      "path": "metrics/CONTRACTS.json",
+      "bytes": 28794,
+      "sha256": "18a48b595c8ff11e952f9ad0ac4c79141aa51f0ed25aad495cdfe8aec0fbe3e8"
+    },
+    {
+      "path": "metrics/ISOLATED-TEST-PLAN.json",
+      "bytes": 34215,
+      "sha256": "5a16580452ed16a8acd5389552dfd8e1231bf451478978393368e3bdc8fbc689"
+    },
+    {
+      "path": "metrics/SCHEMA-BLOCKS.json",
+      "bytes": 10843,
+      "sha256": "54c1c234aef432c395b2c24982c4f48d9c303c01ccf941e783ba2fbc2e3fd7d1"
+    },
+    {
+      "path": "metrics/CANDIDATE-BOUNDARY.json",
+      "bytes": 4899,
+      "sha256": "8744bc36a912b441f868e1d31c1a73a390a70d63b052294d8d0cdabdb22edcec"
+    },
+    {
+      "path": "metrics/SEARCH-SCOPE.json",
+      "bytes": 13561,
+      "sha256": "06756ea3bf24e41ef68a65cc999ba0f530b2cd404a26e09638cb51741aa08e97"
+    },
+    {
+      "path": "metrics/ARCHIVE-SEARCH.json",
+      "bytes": 24622,
+      "sha256": "43df2c4cccb8dc0e229792ebf4f3d068b7691723263c219cc4470ec0f193c75a"
+    }
+  ],
+  "publish_allowlist": [
+    "REPORT.md",
+    "SOURCE-PINS.json",
+    "CONTRACTS.json",
+    "ISOLATED-TEST-PLAN.json",
+    "SCHEMA-BLOCKS.json",
+    "CANDIDATE-BOUNDARY.json",
+    "SEARCH-SCOPE.json",
+    "ARCHIVE-SEARCH.json",
+    "DELIVERY-FREEZE.json"
+  ],
+  "intermediate_cache_files": [],
+  "independent_review": "Separate /root/device review; not asserted by author freeze.",
+  "limitations": [
+    "Source identity/trace PASS is not full metric availability.",
+    "Only reviewable JSON fixture/spec; no auto-executable SQL, script or workflow.",
+    "No complete source bodies exported; selected exact CREATE fragments retained as review data."
+  ]
+}

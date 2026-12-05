@@ -1,0 +1,191 @@
+{
+  "schema": "viksale.qa749.metrics.candidate-boundary/v1",
+  "status": "READ_ONLY_NO_INTEGRATION",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "full136_source_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+  "source_entries": [
+    {
+      "path": "lib/dash/VsDash.php",
+      "present": true,
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571"
+    },
+    {
+      "path": "lib/dash/config59.php",
+      "present": true,
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204"
+    },
+    {
+      "path": "bootstrap.php",
+      "present": true,
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3"
+    },
+    {
+      "path": "api/v7/lk-enter.php",
+      "present": true,
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260"
+    },
+    {
+      "path": "api/v7/lk-addad.php",
+      "present": false
+    },
+    {
+      "path": "lib/listings/VsListingPublish.php",
+      "present": false
+    },
+    {
+      "path": "lib/growth/Stat.php",
+      "present": false
+    },
+    {
+      "path": "lib/growth/Core.php",
+      "present": false
+    },
+    {
+      "path": "public/st.php",
+      "present": false
+    },
+    {
+      "path": "assets/js/vs-stat.min.js",
+      "present": false
+    },
+    {
+      "path": "lib_layout.php",
+      "present": true,
+      "bytes": 13787,
+      "sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579"
+    },
+    {
+      "path": "lib/bots/VsBots.php",
+      "present": false
+    },
+    {
+      "path": "lib/admin/VsAdminNotify.php",
+      "present": false
+    }
+  ],
+  "qa748_delta_scope": "js/vs-shop.min.js race guard; lib/VsPublicBrowse.php finite summary; no metrics module added",
+  "code_schema_software_execution": false,
+  "candidate_manifest": {
+    "path": "qa74-8/candidate/CANDIDATE-PINS.json",
+    "bytes": 27798,
+    "sha256": "1b10df0cf61031d0d350b2a62bf33915c9f73ee71656148f5553dc24bf2ac404",
+    "file_count": 140
+  },
+  "candidate_entries": [
+    {
+      "path": "lib/dash/VsDash.php",
+      "present": true,
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571"
+    },
+    {
+      "path": "lib/dash/config59.php",
+      "present": true,
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204"
+    },
+    {
+      "path": "bootstrap.php",
+      "present": true,
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3"
+    },
+    {
+      "path": "api/v7/lk-enter.php",
+      "present": true,
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260"
+    },
+    {
+      "path": "api/v7/lk-addad.php",
+      "present": false
+    },
+    {
+      "path": "lib/listings/VsListingPublish.php",
+      "present": false
+    },
+    {
+      "path": "lib/growth/Stat.php",
+      "present": false
+    },
+    {
+      "path": "lib/growth/Core.php",
+      "present": false
+    },
+    {
+      "path": "public/st.php",
+      "present": false
+    },
+    {
+      "path": "assets/js/vs-stat.min.js",
+      "present": false
+    },
+    {
+      "path": "lib_layout.php",
+      "present": true,
+      "bytes": 13787,
+      "sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579"
+    },
+    {
+      "path": "lib/bots/VsBots.php",
+      "present": false
+    },
+    {
+      "path": "lib/admin/VsAdminNotify.php",
+      "present": false
+    },
+    {
+      "path": "lib/listings/VsListingForm.php",
+      "present": false
+    },
+    {
+      "path": "lib/bots/VsBotReport.php",
+      "present": false
+    },
+    {
+      "path": "lib/Ads/AdsCore.php",
+      "present": false
+    },
+    {
+      "path": "lib/Ads/AdsNative.php",
+      "present": false
+    },
+    {
+      "path": "public/go-ad.php",
+      "present": false
+    },
+    {
+      "path": "cron/growth-stat.php",
+      "present": false
+    },
+    {
+      "path": "api/v7/ads-native-view.php",
+      "present": false
+    }
+  ],
+  "full136_bounded_hook_scan": [
+    {
+      "path": "api/v7/lk-register-lib.php",
+      "pattern": "VS_CONSENT",
+      "lines": [
+        410,
+        425
+      ]
+    },
+    {
+      "path": "lib/dash/VsDash.php",
+      "pattern": "vsdAdSource\\s*\\(",
+      "lines": [
+        248
+      ]
+    }
+  ],
+  "hook_scan_limit": "Whole .php/.js named members only. VS_CONSENT in lk-register-lib is not proof of analytics template hook; candidate lib_layout contains no vsgStatToken or vs-stat script.",
+  "candidate_source_modules_added": false
+}

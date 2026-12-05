@@ -1,0 +1,335 @@
+{
+  "schema": "viksale.qa749.appearance-source/v1",
+  "checked_at_utc": "2026-12-05T23:06:55.152Z",
+  "checked_at_moscow": "2026-12-06T02:06:55.152+03:00",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_input_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "scope": "READ_ONLY_TARGETED_SOURCE_SEARCH_NO_CANDIDATE_OR_RUNTIME_CHANGES",
+  "candidate_changes": [],
+  "browser_runs": 0,
+  "software_installations": 0,
+  "timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "PASS_PINNED_SOURCE_DISCOVERY_WITH_OPEN_ACCEPTANCE",
+  "authority": {
+    "baseline_source_index": {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "path": "reviews/qa74-8-20261206/SOURCE-AND-INPUT-INDEX.json",
+      "bytes": 8424,
+      "sha256": "82f5de5befd086c3e54806af4ca0bbec942e4c2d8f6d3ec5b792969d69a60b69",
+      "git_blob": "c1dc82304e5f2f80ad01f3b94a1e104ba8374882",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/SOURCE-AND-INPUT-INDEX.json"
+    },
+    "candidate_manifest": {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "34fd008722d29e4439fcf76f853f04951302b502",
+      "path": "candidates/qa74-8-20261206/CANDIDATE-PINS.json",
+      "bytes": 27798,
+      "sha256": "1b10df0cf61031d0d350b2a62bf33915c9f73ee71656148f5553dc24bf2ac404",
+      "git_blob": "e5e6d51d853fc84212c444cdabc434f1b017a9a1",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/34fd008722d29e4439fcf76f853f04951302b502/candidates/qa74-8-20261206/CANDIDATE-PINS.json",
+      "identical_to_baseline_report_copy": true
+    },
+    "allowed_repositories_used": [
+      "Garik1974/COPY-VikSale",
+      "Garik1974/Garik1974-viksale-timeweb-review"
+    ],
+    "other_repositories_fetched": []
+  },
+  "fresh_origin_file_reads": [
+    {
+      "path": "assets/css/vs-theme-fix.css",
+      "status": "READ_PINNED",
+      "bytes": 9231,
+      "sha256": "0392373db09ebc9275af039c750e0529ad40587bfac266f34bc639cb84cdcd83",
+      "git_blob": "c3a669841d0f7ffad6653fe15764e0af98a21770",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/assets/css/vs-theme-fix.css"
+    },
+    {
+      "path": "assets/theme-boot.min.js",
+      "status": "READ_PINNED",
+      "bytes": 1978,
+      "sha256": "3cb39b293a3ded453ba5db1586d24e19f048c7d749ee09d028343ae001ac7cf9",
+      "git_blob": "6c55f9e2fe83ccc340184af68ca341e1f530a32b",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/assets/theme-boot.min.js"
+    },
+    {
+      "path": "templates/lk-enter.php",
+      "status": "READ_PINNED",
+      "bytes": 17600,
+      "sha256": "0d0c598a6c727308d444811109bbefd2dd94769409695c957bd28af555047413",
+      "git_blob": "629a77793c6edd12fb8046e9b335931a061ca781",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/templates/lk-enter.php"
+    },
+    {
+      "path": "lib_layout.php",
+      "status": "READ_PINNED",
+      "bytes": 13669,
+      "sha256": "407927a4be9f92131b7353667056adca058ae1f0afae124f3cf39d35a8762bbe",
+      "git_blob": "9518fb877c092fb1fdd49c79825f40011a4fc2b9",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib_layout.php"
+    },
+    {
+      "path": "admin2/assets/vs-dash.min.css",
+      "status": "READ_PINNED",
+      "bytes": 37392,
+      "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+      "git_blob": "fed4759d21e459f087f2b0d3a10508363a91cd53",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/admin2/assets/vs-dash.min.css"
+    },
+    {
+      "path": "admin2/assets/vs-dash-shop.min.css",
+      "status": "READ_PINNED",
+      "bytes": 18361,
+      "sha256": "bd1d33b8238cfe75c4155d2921a90fb10e4ff2dc9b8f085bb25da9a5bff3aa44",
+      "git_blob": "0e793dfca5c86bdbbaec582f80216b14632e78e4",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/admin2/assets/vs-dash-shop.min.css"
+    },
+    {
+      "path": "css/vs-shop.min.css",
+      "status": "READ_PINNED",
+      "bytes": 31012,
+      "sha256": "0f25255962dfaa7fff9c74e5273b20dd6b301f3798ef4be0028cd474c1f4fae2",
+      "git_blob": "ee8fece68750a30b50c9239ebfd7bbed1cc1c59c",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/css/vs-shop.min.css"
+    },
+    {
+      "path": "55_Интернет-магазин ВикСейл/1_Протокол для GPT/00_ПРОТОКОЛ_для_GPT.txt",
+      "status": "READ_PINNED",
+      "bytes": 39266,
+      "sha256": "ab12488d40dc502183bfe711159756608351c7d976d067b3f8fac8306e78d82e",
+      "git_blob": "4155cc06e2d7ef724d230749b0494c8f444021cf",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/55_%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB/1_%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%20%D0%B4%D0%BB%D1%8F%20GPT/00_%D0%9F%D0%A0%D0%9E%D0%A2%D0%9E%D0%9A%D0%9E%D0%9B_%D0%B4%D0%BB%D1%8F_GPT.txt"
+    },
+    {
+      "path": "docs/project/checks/AP009_OFFLINE_VISUAL_REVIEW_20261202/VISUAL_OBSERVATION_REVIEW.json",
+      "status": "READ_PINNED",
+      "bytes": 4033,
+      "sha256": "f441a8e8d973450723bf2467c7acb8f07f8e95c79ba934743c0ea5d55414a6bb",
+      "git_blob": "55373908e312a8ef511085b624555ae84574a472",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/AP009_OFFLINE_VISUAL_REVIEW_20261202/VISUAL_OBSERVATION_REVIEW.json"
+    },
+    {
+      "path": "docs/project/checks/AP009_OFFLINE_VISUAL_REVIEW_20261202/SOURCE_INDEX.json",
+      "status": "READ_PINNED",
+      "bytes": 8940,
+      "sha256": "25773985dcdd277a42809454b8793c7cbe59ba30335f7cee6971286dd9522991",
+      "git_blob": "9bec2867fd605b5cd6d3cb139fc12f615a37b63f",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/AP009_OFFLINE_VISUAL_REVIEW_20261202/SOURCE_INDEX.json"
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/2_Демо/Демо_Новый_дашборд_ВикСейл_Admin.html",
+      "status": "READ_PINNED",
+      "bytes": 65249,
+      "sha256": "f69fa4572cd5e78413c11de5a7a8447e14ff945f5b53e14fa82d7d1330c19a98",
+      "git_blob": "c9208958329e058e5b1ef5f9cedd72bbaf8bd018",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/59_%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B4%D0%B0%D1%88%D0%B1%D0%BE%D1%80%D0%B4%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20Admin/2_%D0%94%D0%B5%D0%BC%D0%BE/%D0%94%D0%B5%D0%BC%D0%BE_%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B4%D0%B0%D1%88%D0%B1%D0%BE%D1%80%D0%B4_%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB_Admin.html"
+    },
+    {
+      "path": "55_Интернет-магазин ВикСейл/2_Демо/Демо_Админка_Магазин.html",
+      "status": "READ_PINNED",
+      "bytes": 242659,
+      "sha256": "895500cfe9de15106ea300a0298acd820a9fd4f3909f283741fcb224037b91dd",
+      "git_blob": "227c904ddb6951fd4f59cf74c8ed7d223901801a",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/55_%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB/2_%D0%94%D0%B5%D0%BC%D0%BE/%D0%94%D0%B5%D0%BC%D0%BE_%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%BA%D0%B0_%D0%9C%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD.html"
+    },
+    {
+      "path": "55_Интернет-магазин ВикСейл/2_Демо/Демо_Магазин.html",
+      "status": "READ_PINNED",
+      "bytes": 956722,
+      "sha256": "3ab4962967b373e06e88238f2a3b6483b1fe6508e2769b0a83392cb1fa438e8b",
+      "git_blob": "16a6b4477491a247f6c4c7a5883f1e7fcad43702",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/55_%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB/2_%D0%94%D0%B5%D0%BC%D0%BE/%D0%94%D0%B5%D0%BC%D0%BE_%D0%9C%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD.html"
+    },
+    {
+      "path": "docs/project/checks/ORIGINAL_VIDEO_AUDIT_20261203/video_213551/VIDEO_METADATA.json",
+      "status": "READ_PINNED",
+      "bytes": 3897,
+      "sha256": "10ca93abec0dc73473bc75254393a682ee355342824d1dc91bae9b67f8807386",
+      "git_blob": "e696b3cce968eff33aeac917013db9a2776dbb3b",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/ORIGINAL_VIDEO_AUDIT_20261203/video_213551/VIDEO_METADATA.json"
+    },
+    {
+      "path": "docs/project/checks/ORIGINAL_VIDEO_AUDIT_20261203/video_213551/SOURCE_MAPPING_AND_RETRIEVAL.md",
+      "status": "READ_PINNED",
+      "bytes": 6974,
+      "sha256": "5110568c4fddb3d6935bb776500376b758c2949d29b840166dbab1caa977c419",
+      "git_blob": "a908e7a7ce51d6fe1bd25f8971f56eae52a5621b",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/ORIGINAL_VIDEO_AUDIT_20261203/video_213551/SOURCE_MAPPING_AND_RETRIEVAL.md"
+    },
+    {
+      "path": "docs/project/checks/ORIGINAL_VIDEO_AUDIT_20261203/video_215058/PUBLICATION_MANIFEST.json",
+      "status": "READ_PINNED",
+      "bytes": 6733,
+      "sha256": "0b7f73c4057926c69ff698cc5e720ad0f35fd0a0cd216bbdfb2593245430ccd6",
+      "git_blob": "12e43121a29a35a554cde8c1a60bec2965a4647c",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/ORIGINAL_VIDEO_AUDIT_20261203/video_215058/PUBLICATION_MANIFEST.json"
+    },
+    {
+      "path": "templates/login-page.php",
+      "status": "READ_PINNED",
+      "bytes": 3970,
+      "sha256": "0fabb26d6c370bc408abdadf16a00d24fb0b5ad71657669dd629d79c913d0bfa",
+      "git_blob": "0e36a97457ce831c9cf4187e4573a1724f75b6ce",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/templates/login-page.php"
+    },
+    {
+      "path": "admin2/_layout.php",
+      "status": "READ_PINNED",
+      "bytes": 17244,
+      "sha256": "6e0f8f6912a80da3f9df254135949f56f3def313761eb445074d641324847b2b",
+      "git_blob": "c19d771036beb5b694873d58f5eb0a7384435f3a",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/admin2/_layout.php"
+    },
+    {
+      "path": "55_Интернет-магазин ВикСейл/3_Файлы для сайта/ПРАВКА_от_59_магазин_в_новом_дашборде.txt",
+      "status": "READ_PINNED",
+      "bytes": 12030,
+      "sha256": "22df1e4b567f8a09ad592a64a2213ed428d9e7fb03fcb457d11937bdbd9a1f54",
+      "git_blob": "8dbf3554b5c6356076e8c2f45845b7e6f615202a",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/55_%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB/3_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9F%D0%A0%D0%90%D0%92%D0%9A%D0%90_%D0%BE%D1%82_59_%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD_%D0%B2_%D0%BD%D0%BE%D0%B2%D0%BE%D0%BC_%D0%B4%D0%B0%D1%88%D0%B1%D0%BE%D1%80%D0%B4%D0%B5.txt"
+    },
+    {
+      "path": "docs/project/checks/ORIGINAL_VIDEO_AUDIT_20261203/video_215058/EVIDENCE_INDEX.json",
+      "status": "READ_PINNED",
+      "bytes": 23012,
+      "sha256": "adf6b022150450c8d7ca3308ff506d70fdd0fd0a8e294e62b776ea724f0d2522",
+      "git_blob": "e1b5857b3ddc04752353641a1b126c789a81dd64",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/ORIGINAL_VIDEO_AUDIT_20261203/video_215058/EVIDENCE_INDEX.json"
+    },
+    {
+      "path": "docs/project/checks/ORIGINAL_VIDEO_AUDIT_20261203/video_213551/README.md",
+      "status": "READ_PINNED",
+      "bytes": 1005,
+      "sha256": "71ce545650fb7011468139c30e07ca899a3c5aaa8eeb3e9eac37008bb9d1002a",
+      "git_blob": "0c6ba1f8c785b5b6b311f1bc06f7161328928685",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/ORIGINAL_VIDEO_AUDIT_20261203/video_213551/README.md"
+    },
+    {
+      "path": "00_Единый стиль (шрифты, цифры, цвета)/vs-unified-style.css",
+      "status": "READ_PINNED",
+      "bytes": 16475,
+      "sha256": "debd991945f34988024c236fe3bde72739fafad65c2fdc0d516b3f6974eb2b0b",
+      "git_blob": "ecd049a776e8ea3808e7625aa917024ecc1b1dc9",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%95%D0%B4%D0%B8%D0%BD%D1%8B%D0%B9%20%D1%81%D1%82%D0%B8%D0%BB%D1%8C%20(%D1%88%D1%80%D0%B8%D1%84%D1%82%D1%8B,%20%D1%86%D0%B8%D1%84%D1%80%D1%8B,%20%D1%86%D0%B2%D0%B5%D1%82%D0%B0)/vs-unified-style.css"
+    },
+    {
+      "path": "00_Единый стиль (шрифты, цифры, цвета)/vs-ui.min.css",
+      "status": "READ_PINNED",
+      "bytes": 16157,
+      "sha256": "54ce13d394f2f0fe616b83c6437a6d5e2ca8f84114dafbd1f2896616f39ecc8a",
+      "git_blob": "ad3725b83c9243bd45827e89948d5147c529a65e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%95%D0%B4%D0%B8%D0%BD%D1%8B%D0%B9%20%D1%81%D1%82%D0%B8%D0%BB%D1%8C%20(%D1%88%D1%80%D0%B8%D1%84%D1%82%D1%8B,%20%D1%86%D0%B8%D1%84%D1%80%D1%8B,%20%D1%86%D0%B2%D0%B5%D1%82%D0%B0)/vs-ui.min.css"
+    },
+    {
+      "path": "templates/auth-original-page.php",
+      "status": "HTTP404_NOT_FOUND",
+      "body_pin": null
+    },
+    {
+      "path": "assets/auth-original/original-shell.css",
+      "status": "HTTP404_NOT_FOUND",
+      "body_pin": null
+    },
+    {
+      "path": "assets/auth-original/theme-button.js",
+      "status": "HTTP404_NOT_FOUND",
+      "body_pin": null
+    },
+    {
+      "path": "favicon.ico",
+      "status": "HTTP404_NOT_FOUND",
+      "body_pin": null
+    },
+    {
+      "path": "47_Регистрация — промокод друга и «Бизнес»/00_ПРОТОКОЛ_ПРАВКА_19-10_Окно_Вход_или_регистрация.txt",
+      "status": "READ_PINNED",
+      "bytes": 22207,
+      "sha256": "0bca55995d80261b659e66fa21c3a546ddf50dbb86bfc4fefa8232455f5864cd",
+      "git_blob": "7af6673ecdfb17e85c127b0f82e3248b1d9bce81",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/47_%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%E2%80%94%20%D0%BF%D1%80%D0%BE%D0%BC%D0%BE%D0%BA%D0%BE%D0%B4%20%D0%B4%D1%80%D1%83%D0%B3%D0%B0%20%D0%B8%20%C2%AB%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%C2%BB/00_%D0%9F%D0%A0%D0%9E%D0%A2%D0%9E%D0%9A%D0%9E%D0%9B_%D0%9F%D0%A0%D0%90%D0%92%D0%9A%D0%90_19-10_%D0%9E%D0%BA%D0%BD%D0%BE_%D0%92%D1%85%D0%BE%D0%B4_%D0%B8%D0%BB%D0%B8_%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F.txt"
+    },
+    {
+      "path": "47_Регистрация — промокод друга и «Бизнес»/2_Демо/Демо_Вход_или_регистрация.html",
+      "status": "READ_PINNED",
+      "bytes": 106580,
+      "sha256": "00453af80039942ca6a24dbdfb126852658fc1ba778aeb647bc707cf07e2ab90",
+      "git_blob": "98a2159ac435e73a3bca7126029e1f9fc3ebcbc9",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/47_%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%E2%80%94%20%D0%BF%D1%80%D0%BE%D0%BC%D0%BE%D0%BA%D0%BE%D0%B4%20%D0%B4%D1%80%D1%83%D0%B3%D0%B0%20%D0%B8%20%C2%AB%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%C2%BB/2_%D0%94%D0%B5%D0%BC%D0%BE/%D0%94%D0%B5%D0%BC%D0%BE_%D0%92%D1%85%D0%BE%D0%B4_%D0%B8%D0%BB%D0%B8_%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F.html"
+    },
+    {
+      "path": "assets/img/favicon/favicon.ico",
+      "status": "READ_PINNED_BINARY",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+      "git_blob": "7de9cb3ff98de76a6ff374386a2e977e66898b6e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/assets/img/favicon/favicon.ico"
+    }
+  ],
+  "fresh_review_file_reads": [
+    {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "path": "reviews/qa74-5-20261205/shop/APPEARANCE-SOURCE-OBSERVATION.json",
+      "status": "READ_PINNED",
+      "bytes": 2909,
+      "sha256": "52aa7921dad49a6b787887200a0dc858d9acf114d0390b07f1b63f80c4c2ba96",
+      "git_blob": "6655eebb17ff5d5d079c04036cbb19426c28cd5e",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-5-20261205/shop/APPEARANCE-SOURCE-OBSERVATION.json"
+    },
+    {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "path": "reviews/qa72-main32-20261205/follow-up/native-visual.md",
+      "status": "READ_PINNED",
+      "bytes": 6913,
+      "sha256": "45a252adaee8dfcb49e0a01c017db6e5974ea500ab4ba85bcfe4b163e07ca9fd",
+      "git_blob": "ebaf49e6c8970b62e57e2957d6eb01c550ecdafb",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa72-main32-20261205/follow-up/native-visual.md"
+    },
+    {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "path": "reviews/qa74-8-20261206/candidate/CANDIDATE-PINS.json",
+      "status": "READ_PINNED",
+      "bytes": 27798,
+      "sha256": "1b10df0cf61031d0d350b2a62bf33915c9f73ee71656148f5553dc24bf2ac404",
+      "git_blob": "e5e6d51d853fc84212c444cdabc434f1b017a9a1",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/candidate/CANDIDATE-PINS.json"
+    },
+    {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "path": "reviews/qa74-5-20261205/shop/SOURCE-PINS.json",
+      "status": "READ_PINNED",
+      "bytes": 58349,
+      "sha256": "8617eb190d6fcc7282cd138ef423363a3b4ab334deae21860232078c220765f0",
+      "git_blob": "6d48b82971e5a471851f0790cfe79d63bf31e123",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-5-20261205/shop/SOURCE-PINS.json"
+    },
+    {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "path": "reviews/qa74-5-20261205/SOURCE-AND-INPUT-INDEX.json",
+      "status": "HTTP404_NOT_FOUND",
+      "note": "Nonexistent convenience path; authoritative QA748 index and named QA745 shop pins were read successfully."
+    }
+  ],
+  "local_native_body_pins": "NATIVE-STYLE-MATRIX.json",
+  "source_equivalence": "NATIVE-STYLE-MATRIX.json",
+  "raw_private_source_bodies_republished": false,
+  "binary_favicon_retained_or_integrated": false,
+  "additional_local_original_v7_search": {
+    "receipt": "ORIGINAL-V7-SEARCH.json",
+    "archive_bytes": 56752559,
+    "archive_sha256": "08ae3f57383fac4812ebdb167af3748ef1b5cbee12ea6e44363f577e6c7c3298",
+    "archive_git_blob": "23e4499b29fa6c253296884a2238029ebcde6645",
+    "fresh_local_rehash": true,
+    "new_download": false
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema": "viksale.qa749.appearance-source/v1",
+  "checked_at_utc": "2026-12-05T23:06:55.152Z",
+  "checked_at_moscow": "2026-12-06T02:06:55.152+03:00",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_input_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "scope": "READ_ONLY_TARGETED_SOURCE_SEARCH_NO_CANDIDATE_OR_RUNTIME_CHANGES",
+  "candidate_changes": [],
+  "browser_runs": 0,
+  "software_installations": 0,
+  "timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "PASS_ORIGINAL_CANONICAL_FAVICON_SOURCE_IDENTIFIED",
+  "canonical": {
+    "path": "assets/img/favicon/favicon.ico",
+    "status": "READ_PINNED_BINARY",
+    "bytes": 7522,
+    "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+    "git_blob": "7de9cb3ff98de76a6ff374386a2e977e66898b6e",
+    "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/assets/img/favicon/favicon.ico"
+  },
+  "mirror": {
+    "path": "44_Главная — варианты дизайна/Вариант_1_Витрина/assets/img/favicon/favicon.ico",
+    "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "git_blob": "7de9cb3ff98de76a6ff374386a2e977e66898b6e",
+    "bytes": 7522,
+    "comparison": "Same immutable Git blob in freshly read P44 tree; canonical body decoded and SHA-256/Git blob verified."
+  },
+  "ico": {
+    "reserved": 0,
+    "type": 1,
+    "image_count": 3,
+    "embedded_sizes": [
+      16,
+      32,
+      48
+    ],
+    "bit_depth": 32,
+    "embedded_payload": "PNG",
+    "entry_bounds_valid": true
+  },
+  "accepted_native_consumer": {
+    "path": "lib_layout.php",
+    "bytes": 13787,
+    "sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579",
+    "literal_link": "<link rel=\"icon\" href=\"<?= $basePrefix ?>assets/img/favicon/favicon.ico\" sizes=\"48x48\">",
+    "base_contract": "$basePrefix = rtrim(VS_BASE_PATH, '/') . '/'; canonical root deployment resolves /assets/img/favicon/favicon.ico.",
+    "original_origin_consumer_sha256": "407927a4be9f92131b7353667056adca058ae1f0afae124f3cf39d35a8762bbe",
+    "consumer_versions_not_replaced": true
+  },
+  "canonical_source_gap": "RESOLVED_SOURCE_ONLY",
+  "candidate_resource_delivery": "UNCHANGED_PREVIOUS_HTTP404_NOT_RETESTED",
+  "root_route": {
+    "path": "/favicon.ico",
+    "fresh_origin_read": "HTTP404",
+    "root_tree_entry_present": false,
+    "native_root_alias_found": false,
+    "status": "BLOCKED_EXACT_ROUTE_OR_ASSET_MAPPING_NOT_PINNED"
+  },
+  "validation": "Base64 decoded; byte length, SHA-256, Git blob and ICO header/entry bounds verified. Temporary bytes removed after validation; no binary delivered or candidate edit.",
+  "runtime_acceptance_claimed": false
+}

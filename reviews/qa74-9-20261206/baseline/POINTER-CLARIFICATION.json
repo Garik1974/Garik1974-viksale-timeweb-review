@@ -1,0 +1,58 @@
+{
+  "schema": "viksale.qa749.pointer-clarification/v1",
+  "status": "PASS_EXACT_INPUT_RESOLVED",
+  "reason": "The two historical reports name the mutable runtime/qa748-input.zip path, which was later replaced for003. Their recorded002 bytes and SHA-256 are correct; use the pinned002 path below.",
+  "corrections": [
+    {
+      "source": {
+        "path": "reviews/qa74-8-20261206/race/RUNTIME-RESULT.json",
+        "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+        "bytes": 24373,
+        "sha256": "c7e9b72d2b11e4572043158085a1d4ed8265ef045bfd1e206b0fd8bf219ab91b",
+        "git_blob": "d96f8dedd1404a847a2683d866b07effa466fe1d",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/race/RUNTIME-RESULT.json"
+      },
+      "json_pointer": "/run/input_bundle/path",
+      "historical_value": "runtime/qa748-input.zip",
+      "corrected_versioned_relative_path": "runtime/revisions/002/qa748-input.zip",
+      "immutable_execution_input_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/66e1f88a6f34d2e8505e60e77a1dbd8e99163c8f/uploads/qa748-regression-20261206-002/qa748-input.zip",
+      "versioned_review_archive": {
+        "path": "reviews/qa74-8-20261206/runtime/revisions/002/qa748-input.zip",
+        "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+        "bytes": 255084,
+        "sha256": "d189a54e0a8e49a18fdba63b5a3201bc113c9251a1c1ab7ec5f5ba9258dac2b1",
+        "git_blob": "8c9d4da89ce7f08335efb7d82c1cc1fa005fc1f7",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/runtime/revisions/002/qa748-input.zip"
+      },
+      "recorded_bytes_and_sha256_were_correct": true,
+      "historical_file_modified": false,
+      "runtime_result_changed": false
+    },
+    {
+      "source": {
+        "path": "reviews/qa74-8-20261206/summary/RUNTIME-RESULT.json",
+        "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+        "bytes": 15578,
+        "sha256": "e8fc7e2327774fda417fa74c4e855c5cdcec5218c56da56dcf7d8918e712ea78",
+        "git_blob": "d447103156894c62ec63b0e464b842f7947d8758",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/summary/RUNTIME-RESULT.json"
+      },
+      "json_pointer": "/run/input_bundle/path",
+      "historical_value": "runtime/qa748-input.zip",
+      "corrected_versioned_relative_path": "runtime/revisions/002/qa748-input.zip",
+      "immutable_execution_input_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/66e1f88a6f34d2e8505e60e77a1dbd8e99163c8f/uploads/qa748-regression-20261206-002/qa748-input.zip",
+      "versioned_review_archive": {
+        "path": "reviews/qa74-8-20261206/runtime/revisions/002/qa748-input.zip",
+        "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+        "bytes": 255084,
+        "sha256": "d189a54e0a8e49a18fdba63b5a3201bc113c9251a1c1ab7ec5f5ba9258dac2b1",
+        "git_blob": "8c9d4da89ce7f08335efb7d82c1cc1fa005fc1f7",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/runtime/revisions/002/qa748-input.zip"
+      },
+      "recorded_bytes_and_sha256_were_correct": true,
+      "historical_file_modified": false,
+      "runtime_result_changed": false
+    }
+  ],
+  "baseline_immutable": true
+}

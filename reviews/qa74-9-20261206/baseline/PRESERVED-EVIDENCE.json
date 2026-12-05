@@ -1,0 +1,84 @@
+{
+  "schema": "viksale.qa749.preserved-evidence/v1",
+  "status": "PASS_PRESERVED_BYTES_AND_SCOPES",
+  "review_baseline_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_input_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "native_file_count": 140,
+  "QA749_candidate_changes": 0,
+  "source_readback": "PRESERVED-SOURCE-READBACK.json",
+  "scenarios": [
+    {
+      "id": "QA747_ORDER_003",
+      "status": "PASS_RETAINED",
+      "native_candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+      "proof": {
+        "path": "reviews/qa74-7-20261205/evidence/003/QA747-EXECUTOR-RESULT.json",
+        "ref": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+        "bytes": 170296,
+        "sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+        "git_blob": "e3fb93ac6ff53bad94a1513fb82c1b3312ad375a",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/evidence/003/QA747-EXECUTOR-RESULT.json"
+      },
+      "proven": "16 selected steps; native customer/staff logins, quote, order with on_receipt and number/status match",
+      "order": {
+        "number": "VS-261205-19058",
+        "id": 1,
+        "status": "new",
+        "pay": "on_receipt"
+      },
+      "applies_as_new_candidate_order_proof": false,
+      "reexecuted_in_QA749": false
+    },
+    {
+      "id": "QA748_FAST_NAVIGATION_002",
+      "status": "PASS_RETAINED",
+      "proof": {
+        "path": "reviews/qa74-8-20261206/evidence/002/candidate-race/QA748-SCENARIO.json",
+        "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+        "bytes": 113433,
+        "sha256": "64d00c5eeb298c7a8524f2ffa534b9ae3ccb8c8b04abbfa3a89ef3ca0e99ba5c",
+        "git_blob": "e1afd5bc82236df6d6bd52ba869615948594f65e",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/evidence/002/candidate-race/QA748-SCENARIO.json"
+      },
+      "proven": "6 steps; native trusted fast add-to-cart and navigation without artificial delay, overlapping callback; cart/order DOM and quote preserved",
+      "native_candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+      "reexecuted_in_QA749": false
+    },
+    {
+      "id": "QA748_SUMMARY_002",
+      "status": "PASS_RETAINED",
+      "proof": {
+        "path": "reviews/qa74-8-20261206/evidence/002/summary/QA748-SCENARIO.json",
+        "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+        "bytes": 143375,
+        "sha256": "d9a3c6b6ca166572889ec649b9ed9b0f38936784ecba3eb8ce5af392d4405102",
+        "git_blob": "dea8806180b141e36ba2fa3864a24a2677064ea9",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/evidence/002/summary/QA748-SCENARIO.json"
+      },
+      "proven": "11 steps; native customer summary, guest/staff-only401, other UID ignored, POST405, fixture unchanged",
+      "limit": "Cache-Control:no-store proven; explicit private directive remains native header contract gap.",
+      "native_candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+      "reexecuted_in_QA749": false
+    },
+    {
+      "id": "QA748_P59_003",
+      "status": "PASS_RETAINED",
+      "proof": {
+        "path": "reviews/qa74-8-20261206/evidence/003/p59/QA748-SCENARIO.json",
+        "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+        "bytes": 129506,
+        "sha256": "34e106576e00fc90c235ddf80c78631d5c24d39c0e40b7909850b1815aed98f1",
+        "git_blob": "86939a9ba306042fdaad9dfc0692266c67f603d2",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/evidence/003/p59/QA748-SCENARIO.json"
+      },
+      "proven": "4 steps plus strict postconditions; ready desktop1280x900/mobile390x844 DPR1, loaded CSS/fonts/Orders, no menu/document overlap, no native/gateway/JS errors",
+      "limit": "Test device policy fixture sec_dev_code=0; not original default policy, accepted green visual reference or physical phone proof.",
+      "native_candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+      "reexecuted_in_QA749": false
+    }
+  ],
+  "retained_failed_runs": "QA748001 and002 P59 aggregate failure remain historical BLOCKED;003 scoped P59 fixes observation harness only, not application.",
+  "input_pointer_clarification": "POINTER-CLARIFICATION.json",
+  "HOLD": "UNCHANGED"
+}

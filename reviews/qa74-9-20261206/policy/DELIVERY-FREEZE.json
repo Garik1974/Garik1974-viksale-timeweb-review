@@ -1,0 +1,58 @@
+{
+  "schema": "viksale.qa749.policy-delivery-freeze/v1",
+  "status": "PASS_DOCUMENTARY_SCOPE",
+  "original_device_runtime_acceptance": "BLOCKED",
+  "author": "/root/device",
+  "frozen_at_utc": "2026-12-05T23:09:00.631646+00:00",
+  "frozen_at_moscow": "2026-12-06T02:09:00.631646+03:00",
+  "candidate_publication_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "report_basis_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "files": [
+    {
+      "path": "MISSING-INPUTS.json",
+      "bytes": 7424,
+      "sha256": "6623a78bd035a2a3e8cbf4e4e69217264c68d9fba2e23003a9fe2a8a80d0564e"
+    },
+    {
+      "path": "NATIVE-POLICY-CONTRACT.json",
+      "bytes": 17814,
+      "sha256": "9ac0984992c9b9a5a43c7163c16333f3b4f5a04ac1007344e50bac09b872b912"
+    },
+    {
+      "path": "RECEIPT-VERIFICATION.json",
+      "bytes": 7956,
+      "sha256": "f86447db9eb33346ccae484fb01b46b8a2df820320e2d55c59c776d007e6dc3b"
+    },
+    {
+      "path": "REMOTE-READBACK.json",
+      "bytes": 9394,
+      "sha256": "3429c1269ad468addd25da1a378b1e165a60608a6b3d677eee9436b7a1a85047"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 21999,
+      "sha256": "ef87d95a1c3964425b4a450756f7753edc3978b3d781edc9a828a5a85d6e0f19"
+    },
+    {
+      "path": "SOURCE-PINS.json",
+      "bytes": 10070,
+      "sha256": "4d4c9375266d3f478e7f295f1d03eaffdd01906d01875abb0eeba171eb1330ff"
+    },
+    {
+      "path": "VALIDATION.json",
+      "bytes": 1057,
+      "sha256": "fb310a14cc8876f39de450c9c8961e4a8b38b4da4bb21cd7cb54a3771364a5c9"
+    },
+    {
+      "path": "SHA256SUMS",
+      "bytes": 600,
+      "sha256": "12e8c5eac536cad74de1b5972cb9f2abbc8ea01045f73556a1fffcc5aaf73cf5"
+    }
+  ],
+  "manifest_self_excluded": true,
+  "independent_cross_review": "Assigned to /root/panel; not claimed by this author",
+  "policy_schema_roles_fixtures_receiver_candidate_changed": false,
+  "application_browser_database_execution": false,
+  "Timeweb": "HOLD_UNCHANGED"
+}

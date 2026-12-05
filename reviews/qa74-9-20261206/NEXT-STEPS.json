@@ -1,0 +1,56 @@
+{
+  "schema": "viksale.qa749.next-steps/v1",
+  "status": "PASS_OPEN_INPUTS_COMPILED",
+  "candidate_input_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "full_prior_suites_to_repeat": [],
+  "preserve_confirmed_runs": true,
+  "steps": [
+    {
+      "id": "APPEARANCE_INPUTS",
+      "status": "BLOCKED",
+      "required": "Exact approved green CSS/JS and desktop/mobile references with revision/hash, theme state, viewport/DPR/font/data conditions; exact original-shell.css/theme-button.js bodies or approved extraction contract.",
+      "source": "appearance/MISSING-INPUTS.json"
+    },
+    {
+      "id": "FAVICON_INTEGRATION_SCOPE",
+      "status": "PASS_SOURCE_READY_INTEGRATION_NOT_PERFORMED",
+      "required": "Use the proven native favicon source in a later bounded candidate change; settle /favicon.ico route contract separately. No QA749 candidate change.",
+      "source": "appearance/SOURCE-PINS.json"
+    },
+    {
+      "id": "METRIC_SOURCE_BINDINGS",
+      "status": "BLOCKED",
+      "required": "Close source/schema/producer/candidate bindings; keep10 unavailable. Prepared exact-source isolated checks are not execution receipts. COD vs_biz_orders must not fill paid vs_orders.",
+      "source": "metrics/CONTRACTS.json",
+      "prepared_reviewable_spec": "metrics/ISOLATED-TEST-PLAN.json",
+      "prepared_cases": [
+        "ACT-01",
+        "ADSRC-01",
+        "GROWTH-01"
+      ],
+      "execution_performed": false,
+      "blocked_checks": "metrics/ISOLATED-TEST-PLAN.json#/not_ready"
+    },
+    {
+      "id": "DEVICE_POLICY_INPUTS",
+      "status": "BLOCKED",
+      "required": "Native compatible scope=device migration, effective owner/policy/channel provenance, purpose-specific local receiver contract and native evidence for the original branch; QA749 remains documentary only.",
+      "source": "policy/MISSING-INPUTS.json"
+    },
+    {
+      "id": "TARGET_TIMEWEB_AND_OWNER_DECISION",
+      "status": "BLOCKED",
+      "required": "Existing dated receipts TW-01…TW-06 with complete acceptance fields, followed by explicit owner decision on exact target manifest. Provider request remains unsent draft.",
+      "source": "hosting/TW-EVIDENCE-MATRIX.json"
+    },
+    {
+      "id": "SUMMARY_PRIVATE_HEADER_CONTRACT",
+      "status": "BLOCKED_RETAINED_FROM_QA748",
+      "required": "Resolve documented handler private,no-store vs common writer no-store discrepancy in its own change scope; no-store and role refusal proofs remain preserved.",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/summary/RUNTIME-RESULT.json"
+    }
+  ],
+  "Timeweb": "HOLD",
+  "actions_executed_by_this_plan": false
+}

@@ -1,0 +1,606 @@
+{
+  "schema": "viksale.qa749.metrics/v1",
+  "checked_at_utc": "2026-12-05T23:10:46Z",
+  "checked_at_moscow": "2026-12-06T02:10:46.000+03:00",
+  "environment": "READ_ONLY_APPROVED_SOURCE_AND_LOCAL_PINNED_ARTIFACTS",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "executed": false,
+  "candidate_changed": false,
+  "schema_changed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "PASS_EXACT_SOURCE_IDENTITY",
+  "hash_method": "SHA-256 of exact fetched UTF-8 bytes; Git blob SHA-1 recomputed as sha1(blob <byte-length>\\0<body>) and matched to exact-ref connector response.",
+  "sources": [
+    {
+      "path": "lib/growth/Stat.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 36060,
+      "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+      "git_blob": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Stat.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "AGENTS.md",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 7587,
+      "sha256": "06903002b70e8eed70ccc80a5713107f6b2ea79bdd64a5c5f8ef48459b39def5",
+      "git_blob": "e9993ee67bfb6ce3d705262c7d1727182dcc1f9e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/AGENTS.md",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "00_КАРТА_МОДУЛЕЙ_САЙТА.txt",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 27102,
+      "sha256": "2f497d8e3148f4f2bfcee1890fa1c9c3b55370345cd029cb370d2e364e392300",
+      "git_blob": "f1b7fda7b2e4ec203678d29d329261224b883eaf",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%9A%D0%90%D0%A0%D0%A2%D0%90_%D0%9C%D0%9E%D0%94%D0%A3%D0%9B%D0%95%D0%99_%D0%A1%D0%90%D0%99%D0%A2%D0%90.txt",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "docs/project/README.md",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 207588,
+      "sha256": "30e51d48f1da3605c34d132e4aaa0d62e2f5ddbdfa5d1ded0f5a34dfd7a2217d",
+      "git_blob": "ea3dde254d155f1af5d7851b607828ffb7b6a16a",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/README.md",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "docs/project/CURRENT_STATE.md",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 256826,
+      "sha256": "e99ee3c5985887add505a685aa0b44ad7dbe28b288aa28c8d83492b05b885acb",
+      "git_blob": "e0171bedfc3f638feb6a34497fa0032a452030d6",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/CURRENT_STATE.md",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "docs/project/CURRENT_ACTIONS.json",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 1255982,
+      "sha256": "351f1bbae2b6651f4159bf7a9ad6ea1765f60f8f237b414ed10790e9ba475d6d",
+      "git_blob": "20e94c592f33c7ebbd01246019a19494280fafad",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/CURRENT_ACTIONS.json",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "docs/project/WORK_LOG.md",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 260774,
+      "sha256": "8ae06f0468cbfd7b9a618b977b89aacec477c3f0949339e174668779bb009e2b",
+      "git_blob": "04eaed6ebdcafcf7e280c172c0ca5c08a7467742",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/WORK_LOG.md",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib/dash/VsDash.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "git_blob": "b6998cabc6fc577008be5667b84661fbb4acc5e7",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsDash.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib/dash/config59.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+      "git_blob": "f077ae18a3d0b8a9f6de7d686db0bc3eae64afd0",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/config59.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "bootstrap.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "git_blob": "daaea61933308bf40f21d3256cb847e5a0804ded",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/bootstrap.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "api/v7/lk-enter.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260",
+      "git_blob": "0d50848591a4158a3b12daea3041a7e60d5845fa",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-enter.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "api/v7/lk-addad.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 6429,
+      "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223",
+      "git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-addad.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "api/v7/lk-addad-legacy-lib.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 52677,
+      "sha256": "1c00ac4a236f1e2ed357a86c0f767688b4cf064457d8f903d9c1782c245887f1",
+      "git_blob": "c4c8f919e38385508b51c11593b32c1ffe486d4d",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-addad-legacy-lib.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib/hooks/59_modules.hook.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 1242,
+      "sha256": "7e1208671c75ab94df4ddc30015e50931bf7981cc2ce4c7008c2e212182213e5",
+      "git_blob": "18ebe0fc7d2a51b4384931cbae526198b5dcdeda",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/hooks/59_modules.hook.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib/VsHooks.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 7651,
+      "sha256": "98aaa2419715899c7d468c1dc472cda1812de0a9b17bac49dd369b60316efeb0",
+      "git_blob": "ad4e960dfac1d7802795d8afbb1c0ecbee09a945",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/VsHooks.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib/listings/VsListingPublish.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 15508,
+      "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c",
+      "git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingPublish.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib/listings/VsListingForm.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 30637,
+      "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366",
+      "git_blob": "e97c071d51e304a3f53f30f4f3be066854256435",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingForm.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "01_Мои объявления/1_Файлы_для_сайта/sql/my-ads_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 3904,
+      "sha256": "73c1044bd04eb93f1ff99d17bd5caf10b49d17720f78863e8a0dba5b318a1e5d",
+      "git_blob": "3bcef6a07e6805ee881806c3406bbac22679c9e1",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/01_%D0%9C%D0%BE%D0%B8%20%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/my-ads_install.sql",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "04_Заказы и сделки/1_Файлы_для_сайта/sql/orders_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 4092,
+      "sha256": "ecf0d21f3b669b53af18b98c940e7c8fbeed57d3d5d3b14a4650151579dc6c11",
+      "git_blob": "fae9d4e81b939efdc8a96920ab3c13972824d57c",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/04_%D0%97%D0%B0%D0%BA%D0%B0%D0%B7%D1%8B%20%D0%B8%20%D1%81%D0%B4%D0%B5%D0%BB%D0%BA%D0%B8/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/orders_install.sql",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/lk_common_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 1307,
+      "sha256": "32df0e3ec741e5c8f28228c34db3a2d45acdb3133c6adfe9cf3bf84c0475056e",
+      "git_blob": "930366dedd45789ccd8abf7af5f7824d86a0aafb",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%AF%D0%B4%D1%80%D0%BE_%D0%9B%D0%9A%20(%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%BC)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/lk_common_install.sql",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "00_Общие_миграции (шаг M1, сроки хранения)/enum_product_type.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 7630,
+      "sha256": "f1404bea4262339cc272eae64195ce271155665988970d815c09068a65139608",
+      "git_blob": "507406cbdabb08ec8c01591322b1760ebc71f146",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/00_%D0%9E%D0%B1%D1%89%D0%B8%D0%B5_%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8%20(%D1%88%D0%B0%D0%B3%20M1%2C%20%D1%81%D1%80%D0%BE%D0%BA%D0%B8%20%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F)/enum_product_type.sql",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "public/st.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 8753,
+      "sha256": "e99629ea20f3f97eb49bdd376e93be1ea6525fe8da1611145713037057333b35",
+      "git_blob": "2062a9fbbf7368e61383b9be3ef9bdeae399f160",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/public/st.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib/growth/Core.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 21010,
+      "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+      "git_blob": "020174acd982780b377117161533df22ad056c50",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Core.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "assets/js/vs-stat.min.js",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 2986,
+      "sha256": "924736ce6b1553a901ee264b4b535c54de66a7671c2b65fe3702bde617a69b99",
+      "git_blob": "e3a7b17a85f9427e4fcec72646439cccaa875989",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/assets/js/vs-stat.min.js",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib_layout.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 13669,
+      "sha256": "407927a4be9f92131b7353667056adca058ae1f0afae124f3cf39d35a8762bbe",
+      "git_blob": "9518fb877c092fb1fdd49c79825f40011a4fc2b9",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib_layout.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "cron/growth-stat.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 2934,
+      "sha256": "ba612da2abf683586d232129e9cb1be75ade1caaa124fec5b418ac9ebf85b347",
+      "git_blob": "9f4a9a4ff3b6a169f21b0959d0baa2798042504c",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/cron/growth-stat.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "cron/_boot.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 1027,
+      "sha256": "3e5a40f106c2e2a0114e048c3299b6b7c73ef14f3e201530971c9a924eb1904f",
+      "git_blob": "455e517d7e00f832d7a9e55da00a622789543a3d",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/cron/_boot.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/patch/EDITS_hooks.txt",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 4517,
+      "sha256": "1febe382d1d1e91f8a7914234f7a4e0481d85d9124c53b2e82ed9fead8e92d1d",
+      "git_blob": "9de9d23412a9585c1e01937d674f8c1a3b9b0c40",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_%D0%A1%D0%BE%D1%86%D1%81%D0%B5%D1%82%D0%B8%2C%20%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20%D0%B8%20%D1%81%D1%87%D1%91%D1%82%D1%87%D0%B8%D0%BA/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/patch/EDITS_hooks.txt",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 13866,
+      "sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "git_blob": "4379d2a0134d326322402c8481633e9c293ddc5d",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_%D0%A1%D0%BE%D1%86%D1%81%D0%B5%D1%82%D0%B8%2C%20%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20%D0%B8%20%D1%81%D1%87%D1%91%D1%82%D1%87%D0%B8%D0%BA/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/growth57_install.sql",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 15805,
+      "sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+      "git_blob": "cc34305f54416b603d3b0113f5174ae1a52263cd",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/59_%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B4%D0%B0%D1%88%D0%B1%D0%BE%D1%80%D0%B4%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20Admin/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/dash59_install.sql",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "26_Касса ВикСейл (единая оплата)/1_Файлы_для_сайта/api/v7/pay-lib.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 75642,
+      "sha256": "d4cae38b7cd51453ae48525ed9cb99c05e7f066994932b0183cba670cf8f6b5b",
+      "git_blob": "fce11128e236cc8eb547855cf64f3fd06e29b32f",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/26_%D0%9A%D0%B0%D1%81%D1%81%D0%B0%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20(%D0%B5%D0%B4%D0%B8%D0%BD%D0%B0%D1%8F%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B0)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/api/v7/pay-lib.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "26_Касса ВикСейл (единая оплата)/1_Файлы_для_сайта/api/v7/pay-webhook.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 7911,
+      "sha256": "4b5fe37dc53918eb7ec8b518a32946cf8ca83ed3afe6ca7db919d6a0922a975c",
+      "git_blob": "9dfe05396eea028c2022ba3388081eeaf33bb47e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/26_%D0%9A%D0%B0%D1%81%D1%81%D0%B0%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20(%D0%B5%D0%B4%D0%B8%D0%BD%D0%B0%D1%8F%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B0)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/api/v7/pay-webhook.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "26_Касса ВикСейл (единая оплата)/1_Файлы_для_сайта/api/v7/pay.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 28856,
+      "sha256": "5dd47edb32aa984338702f3a36a3bcced55c2130c54c2520e61d764cddd6cc64",
+      "git_blob": "020ab1f37e9def361e53892f877702ea91a77d6e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/26_%D0%9A%D0%B0%D1%81%D1%81%D0%B0%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20(%D0%B5%D0%B4%D0%B8%D0%BD%D0%B0%D1%8F%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B0)/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/api/v7/pay.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib/bots/VsBots.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 46752,
+      "sha256": "ca1db81a0c986e24fcea16ef144380c72c4835409206f2aa45aa651750fe8bd7",
+      "git_blob": "f896f0f998d415f4e885ef34d3bb68bae0219f9f",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/bots/VsBots.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib/bots/VsBotReport.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 22379,
+      "sha256": "97cda39edbb0a98113ff6450d110b7e0a61fcf273a0df1ca43229bdd3d58268a",
+      "git_blob": "eef93fcff0426e49f7fdb5b4d20165a684962906",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/bots/VsBotReport.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib/admin/VsAdminNotify.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 14350,
+      "sha256": "27b74ad5e395eacd5b6bebc674b9b1982cdf8e0ca89d03b457a0cecb7db4ce9b",
+      "git_blob": "4f1a192c0f4b9e79712dadc28c89c8faecf360f8",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/admin/VsAdminNotify.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/admin_notify_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 3001,
+      "sha256": "b6efbec9b953b621e8d17f6870086aa6ae65d58e5f6d1b1a24f3938f82cb06eb",
+      "git_blob": "d77d4d073d32f63a119a9abfc8d0eb4315358888",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/53_%D0%9D%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0%20%D0%B2%20%D0%BB%D0%B5%D0%BD%D1%82%D0%B0%D1%85/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/admin_notify_install.sql",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/native53_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 29282,
+      "sha256": "bc2123b5f3739a14914c7f27cb5361375e6362fc1eb260f2d55db0aebdc6afc0",
+      "git_blob": "f2053ef398f7736302ce407b27bd5d0995f6620d",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/53_%D0%9D%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0%20%D0%B2%20%D0%BB%D0%B5%D0%BD%D1%82%D0%B0%D1%85/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/native53_install.sql",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/sql/ads41_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 40838,
+      "sha256": "edee3a5556736f0ab2408d779f12e605a447b377f563474450fb00874dc26df4",
+      "git_blob": "4f4385bc06f035c98ebabccfa549fb8ba10a0a74",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/41_%D0%A0%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%B8%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%20%D0%9E%D0%A0%D0%94/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/ads41_install.sql",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "56_Управление ботами и нейросети/1_Файлы_для_сайта/sql/bots56_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 15856,
+      "sha256": "3b94e9eefeda823aa0bd3830aa319a14ad5e3d9852ad132b534b63b072dc0b19",
+      "git_blob": "327fd5fc08f4dce48941bd2512807fc1b3c8e3ed",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/56_%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B1%D0%BE%D1%82%D0%B0%D0%BC%D0%B8%20%D0%B8%20%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%B5%D1%82%D0%B8/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/bots56_install.sql",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "tests/admin_dashboard/publication_hooks_contract.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 4868,
+      "sha256": "d1ad68953098c03b77ed481264cd7c9e511851df0121c50a283906766c693fae",
+      "git_blob": "5f2c524f7ab8d0478f432321c0bde2e5e858e8d3",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/tests/admin_dashboard/publication_hooks_contract.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "tests/admin_dashboard/today_contract.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 8133,
+      "sha256": "5bf2362de89c8bbc4241483b86848d3196cbb4cdf643bc7cc618ae83691e8edc",
+      "git_blob": "5d81e4217244d4d12a2d7207f014a1b61341570a",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/tests/admin_dashboard/today_contract.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "tests/admin_dashboard/counter57_cohort_contract.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 15809,
+      "sha256": "28c8a7056d833fd68244519306f269beebab28b0107c80148038ed799d08c345",
+      "git_blob": "60eaee833706f506b82afdb033664adfdc2aabf0",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/tests/admin_dashboard/counter57_cohort_contract.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "tests/admin_dashboard/counter57_spool_contract.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 11837,
+      "sha256": "a9a08a6aa1b94f12f8571b3d38d62e8a7b50026d822319047acdd8f2b736007f",
+      "git_blob": "6c1251c1f2a95a4032f3d0f988f9243dc0663cdd",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/tests/admin_dashboard/counter57_spool_contract.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "docs/project/COUNTER57_COHORT.md",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 12410,
+      "sha256": "28289710fdf42d38f64892464fe6880c109c9ef3fb41d0093fd5d46c53be279d",
+      "git_blob": "609218ef93eb101a8aa4c6fa7187027ca57f1a86",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/COUNTER57_COHORT.md",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "docs/project/admin-pages/pages/today.md",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 28989,
+      "sha256": "7b759f566c735785bb62fb0955d34406fae22568f6c5626ab654cdb1c60cdc69",
+      "git_blob": "d88645e4a06cbe7d0dfd69ba537ac2197c350db3",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/admin-pages/pages/today.md",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/lib/Ads/AdsNative.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 69279,
+      "sha256": "9e6ce0de4288c561f00a9a2ca4949316c7af9f23a3dc33296199f00fcf404a64",
+      "git_blob": "72186765c3752156e69781ab353f1c718f319693",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/53_%D0%9D%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0%20%D0%B2%20%D0%BB%D0%B5%D0%BD%D1%82%D0%B0%D1%85/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/lib/Ads/AdsNative.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/api/v7/ads-native-view.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 2106,
+      "sha256": "6c9b105fbb96d19429719ad15149c5269761c21edbac6212871cf30542be8f43",
+      "git_blob": "176584a195718bebc83d5dc89090aa02e2e7103a",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/53_%D0%9D%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0%20%D0%B2%20%D0%BB%D0%B5%D0%BD%D1%82%D0%B0%D1%85/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/api/v7/ads-native-view.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/patch/EDITS_41.txt",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 9321,
+      "sha256": "9fe4099fe5bc5699f734b428317f28a6f71252e3df80df94ddb1416c02190d20",
+      "git_blob": "de597f40575682b9e733ab30e652be3faaedc600",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/53_%D0%9D%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0%20%D0%B2%20%D0%BB%D0%B5%D0%BD%D1%82%D0%B0%D1%85/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/patch/EDITS_41.txt",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/lib/Ads/AdsCore.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 26863,
+      "sha256": "4ae4598cc011f6a3c33636f157a2675f8e20cda828047c42635b0821d17b3a90",
+      "git_blob": "54d6bcf5c6f2bcb483720836f430842541d6e156",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/41_%D0%A0%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%B8%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%20%D0%9E%D0%A0%D0%94/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/lib/Ads/AdsCore.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/public/go-ad.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 2042,
+      "sha256": "297b0957a0d89cdda0cbb433c3d14f48444e9ccb67f17f8d477b223b3833ca8b",
+      "git_blob": "4ec60702abb72cd77ac00ab198955c1178a57d60",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/41_%D0%A0%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%B8%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%20%D0%9E%D0%A0%D0%94/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/public/go-ad.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/api/v7/ads-public.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 2233,
+      "sha256": "b162e3fd6c1608b1b88a51674bee6e040cbdb9817d7ce30a6b09a8465a3c9853",
+      "git_blob": "d460cd66463e9ca96b1221aeebe7427b560fdaa5",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/41_%D0%A0%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%B8%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%20%D0%9E%D0%A0%D0%94/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/api/v7/ads-public.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/route/schema_mapping/AD_SCHEMA_MAPPING_REVIEW.json",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 7909,
+      "sha256": "e5a2d0e975b55848f7c04ea7831d9c29019d71754b49fc09a79cc75a3f2b1905",
+      "git_blob": "6aac430a0c7fed2123893eac5aabd1f65dc64255",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/route/schema_mapping/AD_SCHEMA_MAPPING_REVIEW.json",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/route/schema_mapping/FINAL_COMPATIBILITY_ASSESSMENT.json",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 6996,
+      "sha256": "f653ba1071062cd39849667637fe2970c8497bae25980e2ce4203d9b21a6606b",
+      "git_blob": "423becbd3736a99330ec5cb43e7d24305bd46bdc",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/route/schema_mapping/FINAL_COMPATIBILITY_ASSESSMENT.json",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/route/schema_mapping/SOURCE_MANIFEST.json",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 1720,
+      "sha256": "36b898d8ba51778465555ce139b3469d2a6a87eccb8fbd5b117dfdaa3ee41efd",
+      "git_blob": "1a08b937a12f0e163d0704febd8071c16ed9a4ae",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/route/schema_mapping/SOURCE_MANIFEST.json",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib/paysys/VsPayRoutes.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 25047,
+      "sha256": "c695b6770d894af3a223e8122796b8c61ea30b60ae99fe96a6d330024e420f89",
+      "git_blob": "2ef960688c2e2a5f37a0421962e6996acf8f9f3e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/paysys/VsPayRoutes.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    },
+    {
+      "path": "lib/providers/PaymentProvider.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 7264,
+      "sha256": "aaa7a34709a359c013d558ac5c0be18611307f0d4b8074407bd5b2f0940be582",
+      "git_blob": "bac568f045498e546afc23ae8339217c2e73bb17",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/providers/PaymentProvider.php",
+      "read_scope": "Exact full body fetched and hashed; semantic examination limited to named contracts/selected lines."
+    }
+  ],
+  "read_failures": [],
+  "local_pins": "CANDIDATE-BOUNDARY.json and ARCHIVE-SEARCH.json",
+  "native_DDL_review_blocks": "SCHEMA-BLOCKS.json contains only explicitly selected exact CREATE statements as JSON strings; no executable migration file or implicit installation.",
+  "complete_source_bodies_exported": false,
+  "retained_primary_receipt": {
+    "repository_path": "reviews/qa74-8-20261206/evidence/003/p59/QA748-SCENARIO.json",
+    "bytes": 129506,
+    "sha256": "34e106576e00fc90c235ddf80c78631d5c24d39c0e40b7909850b1815aed98f1",
+    "candidate_tree_exact": true,
+    "new_runtime": false,
+    "commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+    "origin_run_result_commit": "4ebf5cf5a66b35fcd1b5b60aab60883a215a827b",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/evidence/003/p59/QA748-SCENARIO.json"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schema": "viksale.qa749.original-device-missing-inputs/v1",
+  "status": "BLOCKED",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "rows": [
+    {
+      "id": "ND-01_NATIVE_DEVICE_SCOPE_MIGRATION",
+      "status": "BLOCKED",
+      "present": "Original CREATE at pinned P59 dash59_install.sql is freshly confirmed; exact585-byte block equals accepted old DDL. It contains admin/journal/accounting/login/confirm only.",
+      "missing": "Authorized original executable CREATE/ALTER migration or compatible native schema source supporting literal device.",
+      "acceptance_criterion": [
+        "Exact source repository/path/commit/SHA-256 and executable migration provenance, not a generated synthetic ALTER.",
+        "Compatibility with the pinned Guard/Access, preconditions and existing scope/key/field contracts; preserve PRIMARY KEY(admin_id,scope) and hash/expiry/tries/block/sent semantics.",
+        "No claim of all-schema/Timeweb compatibility from this one contract."
+      ],
+      "evidence": [
+        "SOURCE-PINS.json#/old_scope_DDL",
+        "REMOTE-READBACK.json#/native_original_DDL_block"
+      ],
+      "current_action": "Document only; no migration/DDL/fixture generated or executed."
+    },
+    {
+      "id": "ND-02_ORIGINAL_POLICY_AND_OWNER_CHANNEL_INPUTS",
+      "status": "BLOCKED",
+      "present": "Native default sec_dev_code=1 is gated by strict setup_mode and current role/device/native checks. Protected anchor takes precedence for effective owner address. sec_ch_owner controls owner OTP channel independently of sec_sms alerts.",
+      "missing": "Exact, source-supported effective policy/identity/pass/channel binding evidence for a future original-policy scope, with a private synthetic owner-recipient mapping.",
+      "acceptance_criterion": [
+        "Record effective setup/level/device switch, pass and conditional central/night/lock contracts without changing their rules.",
+        "Confirm protected-anchor-versus-DB source selection for owner ID/email and channel; supply only redacted source-selection/pin/equality receipts, not live addresses, credentials or protected config dumps.",
+        "Keep approved ordinary staff role; no owner/accountant substitution. A recipient owner does not become the authenticated staff principal.",
+        "Account separately for sec_ch_owner SMS/both/fallback and sec_sms alerts; current disabled alert SMS is not evidence that owner challenge delivery is closed."
+      ],
+      "evidence": [
+        "NATIVE-POLICY-CONTRACT.json#/policy_gates",
+        "NATIVE-POLICY-CONTRACT.json#/owner_channel_and_recipient"
+      ],
+      "current_action": "No policy, setting, role, pass, anchor, SQL or synthetic fixture changes."
+    },
+    {
+      "id": "ND-03_NATIVE_OWNER_CODE_LOCAL_BINDING",
+      "status": "BLOCKED",
+      "present": "Current exact sandbox binding accepts staff login_code only with vsdCodeSend and matching recipient/source pins. Owner device path and post-login alert have different native callers; shared kind=login_code is insufficient.",
+      "missing": "Separately reviewed purpose/caller-specific closed local delivery binding and effective web-CGI/receiver receipt for the original owner-device path.",
+      "acceptance_criterion": [
+        "Distinguish owner_device_code, ordinary staff login OTP and non-OTP login alert by exact native caller/source and declared synthetic purpose; review labels are not new native kinds.",
+        "Reject outside-recipient, cross-purpose and non-OTP alert use before transport; do not broaden the current allowlist automatically.",
+        "Show closed native vsMailSystem/vsMailSend/mail/SMS reachable outputs, private local receiver properties and effective web-CGI restrictions in an independently authorized future scope.",
+        "Treat post-success new-device notifications and login alerts separately from the owner OTP; actual owner contacts/OTP/password/cookies/session values stay private."
+      ],
+      "evidence": [
+        "NATIVE-POLICY-CONTRACT.json#/delivery_purpose_separation",
+        "SOURCE-PINS.json#/unchanged_test_delivery_binding"
+      ],
+      "current_action": "No binding/adapter/receiver change, no mail/SMS send, no new preflight execution."
+    },
+    {
+      "id": "ND-04_ORIGINAL_DEVICE_BROWSER_RECEIPT",
+      "status": "BLOCKED",
+      "present": "QA747003 order and QA748003 P59 passed only the explicit inherited sec_dev_code=0 own-OTP fixture. No new browser evidence is produced in QA749 policy work.",
+      "missing": "A separate receipt for the original native owner-device branch only after source, effective binding inputs and separate execution authorization exist.",
+      "acceptance_criterion": [
+        "Receipt must cover a clean approved staff context with no prepared authenticated session/device/trust/code records.",
+        "Native flow preserves password/role/pass checks, stores scope=device, sets pending.dev, verifies and consumes the native code, then establishes the same staff identity and native device record.",
+        "Owner OTP replaces ordinary own staff OTP in this branch; it is not an extra second staff challenge and does not grant owner privileges.",
+        "Source pins, same candidate/environment, closed delivery and cleanup must be explicit; historical success remains historical."
+      ],
+      "evidence": [
+        "RECEIPT-VERIFICATION.json#/historical_evidence_preserved",
+        "NATIVE-POLICY-CONTRACT.json#/current_sandbox_evidence_boundary"
+      ],
+      "current_action": "No application/browser/DB execution or access-bypass testing is authorized or performed in QA749 policy direction."
+    }
+  ],
+  "bounded_coverage": {
+    "prior_SQL_files": 63,
+    "prior_directories": [
+      "P59 sql",
+      "P47 sql",
+      "P49 sql",
+      "Core sql",
+      "common migrations",
+      "P13 profile SQL",
+      "P16 security SQL"
+    ],
+    "prior_documents": 2,
+    "prior_authorized_archives": 5,
+    "prior_receipt_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+    "prior_receipt_path": "reviews/qa74-7-20261205/device/ORIGIN-SEARCH.json",
+    "prior_receipt_sha256": "39a5068c616baea6709b6eeed0a83f7308331756c9dbdc3bd210afc99219ba6f",
+    "fresh_targeted_origin_rereads": [
+      "api/v7/admin-login.php",
+      "lib/dash/VsAdminGuard.php",
+      "lib/dash/VsDashAccess.php",
+      "P59 sql/dash59_install.sql",
+      "P59 sql/sec59_install.sql"
+    ],
+    "full63SQL_search_repeated": false,
+    "all_repository_or_all_history_absence_claimed": false,
+    "no_scope_device_migration_statement": "Not found in the prior confirmed named coverage; two current targeted SQL rereads preserve that bounded gap. Not a claim that no such file exists anywhere."
+  },
+  "related_schema_note": "Previously documented users.email_verified_at conditional commented recipe remains a separate schema provenance gap; it is not substituted for scope=device.",
+  "current_permissions": {
+    "documents_only": true,
+    "policy_or_schema_changes": false,
+    "roles_or_SQL_changes": false,
+    "fixture_or_receiver_changes": false,
+    "application_browser_database_runs": false,
+    "access_bypass_tests": false,
+    "installations": false,
+    "Timeweb_requests": false,
+    "mail_or_payments": false,
+    "deployment": false
+  },
+  "Timeweb": "HOLD_UNCHANGED"
+}

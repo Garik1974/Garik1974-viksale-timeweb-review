@@ -1,0 +1,65 @@
+{
+  "schema": "viksale.qa749.assignments/v1",
+  "maximum_simultaneous_subagents": 3,
+  "one_writer_per_file": true,
+  "wave1": [
+    {
+      "direction": 1,
+      "agent": "/root/panel",
+      "owns": [
+        "appearance/**"
+      ],
+      "status": "COMPLETE_SOURCE_PASS_VISUAL_ACCEPTANCE_BLOCKED"
+    },
+    {
+      "direction": 2,
+      "agent": "/root/quote",
+      "owns": [
+        "metrics/**"
+      ],
+      "status": "COMPLETE_SOURCE_AND_PREPARED_SPEC_PASS_RUNTIME_BLOCKED"
+    },
+    {
+      "direction": 4,
+      "agent": "/root/device",
+      "owns": [
+        "policy/**"
+      ],
+      "status": "COMPLETE_DOCUMENTARY_PASS_ORIGINAL_RUNTIME_BLOCKED"
+    }
+  ],
+  "coordinator": {
+    "agent": "/root",
+    "direction": 3,
+    "owns": [
+      "hosting/**",
+      "baseline/**",
+      "publication/**",
+      "root report/checklist/index/journal"
+    ],
+    "candidate_mutations": 0
+  },
+  "wave2": [
+    {
+      "agent": "/root/device",
+      "purpose": "independent appearance/metrics/hosting/root audit",
+      "owns": [
+        "independent/FINAL-REVIEW.json",
+        "independent/REPORT.md",
+        "independent/SOURCE-READBACK.json",
+        "independent/verify_qa749.py"
+      ],
+      "status": "COMPLETE_INDEPENDENT_PASS"
+    },
+    {
+      "agent": "/root/panel",
+      "purpose": "independent documentary policy cross-review",
+      "owns": [
+        "independent/POLICY-CROSS-REVIEW.json",
+        "independent/POLICY-CROSS-REVIEW.md"
+      ],
+      "status": "COMPLETE_POLICY_CROSS_REVIEW_PASS"
+    }
+  ],
+  "data_isolation": "No new runtime/write tests; no new DBs or fixtures. Prepared future metric checks each specify their own disposable database and are not executed."
+}

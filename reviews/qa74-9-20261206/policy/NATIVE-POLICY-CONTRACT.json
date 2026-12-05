@@ -1,0 +1,376 @@
+{
+  "schema": "viksale.qa749.original-device-policy-contract/v1",
+  "status": "PASS_SOURCE_CONTRACT_ONLY",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "runtime_executed": false,
+  "original_device_runtime_acceptance": "BLOCKED",
+  "defaults_vs_effective_settings": {
+    "source_defaults": {
+      "sec_level": "recommended",
+      "sec_dev_code": "1",
+      "sec_ch_owner": "mail",
+      "setup_mode": "1"
+    },
+    "effective_values_measured_in_QA749": false,
+    "distinction": "sec_dev_code default1 is not proof of an enabled effective original-device challenge. setup_mode default1 disables strict mode. Effective settings/anchor bindings were not read or changed.",
+    "level_relation": "vsagLevel sets dev_code from sec_dev_code separately from basic/recommended/max; device challenge is not restricted only to level max.",
+    "sources": [
+      {
+        "path": "lib/dash/VsAdminGuard.php",
+        "line_start": 26,
+        "line_end": 38,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L26"
+      },
+      {
+        "path": "lib/dash/VsAdminGuard.php",
+        "line_start": 166,
+        "line_end": 177,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L166"
+      },
+      {
+        "path": "lib/dash/VsDashAccess.php",
+        "line_start": 18,
+        "line_end": 41,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsDashAccess.php#L18"
+      }
+    ]
+  },
+  "policy_gates": [
+    {
+      "id": "PG01_IDENTITY",
+      "condition": "Active native staff identity and personal password; original password throttling. vsdlRole resolves role using both role row and protected anchor rules.",
+      "effect": "Only the existing staff principal proceeds; no role or identity substitutions.",
+      "sources": [
+        {
+          "path": "api/v7/admin-login.php",
+          "line_start": 18,
+          "line_end": 58,
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/admin-login.php#L18"
+        },
+        {
+          "path": "api/v7/admin-login.php",
+          "line_start": 80,
+          "line_end": 112,
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/admin-login.php#L80"
+        }
+      ]
+    },
+    {
+      "id": "PG02_STRICT_AND_ROLE",
+      "condition": "vsagStrict is setup_mode != '1'; owner/accountant are distinct native chief flows. Original non-chief new-device branch requires strict mode.",
+      "effect": "Current accepted moderator fixture is not replaced by a chief flow. Only document this boundary; no alternative access test.",
+      "sources": [
+        {
+          "path": "lib/dash/VsAdminGuard.php",
+          "line_start": 176,
+          "line_end": 187,
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L176"
+        },
+        {
+          "path": "lib/dash/VsAdminGuard.php",
+          "line_start": 204,
+          "line_end": 206,
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L204"
+        }
+      ]
+    },
+    {
+      "id": "PG03_PRESESSION_CHECKS",
+      "condition": "Before device challenge, ordinary staff is subject to sec_lock, configured night window, active pass when its native security level requires it, and central-password verification when sec_central_hash is nonempty.",
+      "effect": "Device OTP does not waive these checks or grant a pass.",
+      "sources": [
+        {
+          "path": "lib/dash/VsAdminGuard.php",
+          "line_start": 186,
+          "line_end": 202,
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L186"
+        },
+        {
+          "path": "api/v7/admin-login.php",
+          "line_start": 109,
+          "line_end": 112,
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/admin-login.php#L109"
+        }
+      ]
+    },
+    {
+      "id": "PG04_DEVICE_SWITCH_AND_STATE",
+      "condition": "dev_code enabled and no matching valid vsd_dev cookie plus vs_dash_devices row for this staff admin_id and device hash.",
+      "effect": "Existing staff device table and chief vs_sec_trust timed trust are distinct. No device/trust/session/code records are prepared in QA749.",
+      "sources": [
+        {
+          "path": "lib/dash/VsAdminGuard.php",
+          "line_start": 204,
+          "line_end": 216,
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L204"
+        },
+        {
+          "path": "lib/dash/VsAdminGuard.php",
+          "line_start": 252,
+          "line_end": 262,
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L252"
+        }
+      ]
+    },
+    {
+      "id": "PG05_NATIVE_CODE_STORAGE",
+      "condition": "Native generation after sec_devcode rate limit3/900; vsagCodeStore writes literal scope=device before sending.",
+      "effect": "Compatible executable source schema is required; five-value old ENUM does not contain device.",
+      "sources": [
+        {
+          "path": "lib/dash/VsAdminGuard.php",
+          "line_start": 204,
+          "line_end": 219,
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L204"
+        }
+      ]
+    },
+    {
+      "id": "PG06_VERIFY_AND_FINISH",
+      "condition": "pending.dev selects scope=device; current active identity is rechecked; native vsdCodeCheck consumes verified code; vsdlFinish resolves the same staff role and creates the native staff session/device record.",
+      "effect": "Owner approval code replaces ordinary staff own-login OTP in this branch; it does not create an owner session or add a second staff OTP challenge.",
+      "sources": [
+        {
+          "path": "api/v7/admin-login.php",
+          "line_start": 147,
+          "line_end": 161,
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/admin-login.php#L147"
+        },
+        {
+          "path": "lib/dash/VsDashAccess.php",
+          "line_start": 211,
+          "line_end": 233,
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsDashAccess.php#L211"
+        },
+        {
+          "path": "api/v7/admin-login.php",
+          "line_start": 60,
+          "line_end": 76,
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/admin-login.php#L60"
+        }
+      ]
+    }
+  ],
+  "schema_contract": {
+    "original_CREATE_found": true,
+    "original_CREATE_source": {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "line_start": 122,
+      "line_end": 131,
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/59_%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B4%D0%B0%D1%88%D0%B1%D0%BE%D1%80%D0%B4%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20Admin/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/dash59_install.sql#L122"
+    },
+    "original_CREATE_scope_values": [
+      "admin",
+      "journal",
+      "accounting",
+      "login",
+      "confirm"
+    ],
+    "original_CREATE_block_sha256": "14d6c99ccc37062223ac9b9ccb4953cacd379e9984769df87f1590cd102e021c",
+    "extracted_block_bytes": 585,
+    "trailing_LF_added": false,
+    "literal_device_supported": false,
+    "compatible_original_executable_migration": "NOT_FOUND_IN_PRIOR_CONFIRMED_BOUNDED_COVERAGE",
+    "full_schema_or_target_Timeweb_compatibility_claimed": false,
+    "native_code_hash": "vsdCodeHash HMAC includes staff admin_id, exact scope and code; no raw code persisted by this native table.",
+    "verification_controls": "vsdCodeCheck verifies six-digit form, reads row FOR UPDATE, checks stored blocked_until and expiry, increments failed tries, writes15-minute block at5 tries, deletes the row on success. These are source statements, not newly executed negative tests.",
+    "expiry_minutes": 10,
+    "pending_max_age_seconds": 900,
+    "sources": [
+      {
+        "path": "lib/dash/VsAdminGuard.php",
+        "line_start": 217,
+        "line_end": 219,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L217"
+      },
+      {
+        "path": "lib/dash/VsDashAccess.php",
+        "line_start": 190,
+        "line_end": 233,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsDashAccess.php#L190"
+      },
+      {
+        "path": "api/v7/admin-login.php",
+        "line_start": 147,
+        "line_end": 161,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/admin-login.php#L147"
+      }
+    ]
+  },
+  "owner_channel_and_recipient": {
+    "effective_recipient_lookup": "vsdSet('email_owner')",
+    "priority": [
+      "Valid owner_email from protected vsdAnchor overrides database setting.",
+      "Otherwise vs_dash_settings[email_owner] is used when present.",
+      "Otherwise the source default derives from VsOwnerCfg owner_email."
+    ],
+    "protected_anchor_locator_contract": "VS_PAYSYS_CONFIG, otherwise parent-of-document-root/config/paysys.php; actual environment value/path/content not inspected.",
+    "protected_anchor_contents_read": false,
+    "protected_anchor_contact_literals_exported": false,
+    "owner_code_recipients": "Primary effective owner address only; duty owner/accountant are not appended by this owner challenge.",
+    "channel": "sec_ch_owner; finite mail/sms/both, invalid value falls back to mail.",
+    "SMS_route": "For sms/both, owner_phone from anchor and vsSmsSend. Failed SMS changes channel to both to attempt email.",
+    "separate_switch": "sec_sms belongs to post-login alert SMS; setting sec_sms=off alone is not proof that vsagDeliver owner challenge cannot use SMS.",
+    "native_mail_fallbacks": "vsdMailSystem prefers vsMailSystem; otherwise vsMailSend, otherwise native PHP mail. These reachable transport paths need a separate closed binding/preflight receipt for any future owner-policy run.",
+    "sources": [
+      {
+        "path": "lib/dash/VsDashAccess.php",
+        "line_start": 18,
+        "line_end": 41,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsDashAccess.php#L18"
+      },
+      {
+        "path": "lib/dash/VsAdminGuard.php",
+        "line_start": 226,
+        "line_end": 238,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L226"
+      },
+      {
+        "path": "lib/dash/VsDashAccess.php",
+        "line_start": 236,
+        "line_end": 243,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsDashAccess.php#L236"
+      },
+      {
+        "path": "lib/dash/VsAdminGuard.php",
+        "line_start": 294,
+        "line_end": 299,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L294"
+      }
+    ]
+  },
+  "delivery_purpose_separation": [
+    {
+      "purpose_label": "owner_device_code",
+      "native_kind": "login_code",
+      "native_callers": [
+        "vsagDeviceCodeNeeded",
+        "vsagDeliver",
+        "vsdMailSystem",
+        "vsMailSystem"
+      ],
+      "recipient_source": "effective primary owner email_owner",
+      "database_scope": "device",
+      "when": "Before staff session; after password and native checks",
+      "is_OTP": true,
+      "current_QA748_binding_accepted": false,
+      "source": {
+        "path": "lib/dash/VsAdminGuard.php",
+        "line_start": 204,
+        "line_end": 238,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L204"
+      }
+    },
+    {
+      "purpose_label": "ordinary_staff_own_login_code",
+      "native_kind": "login_code",
+      "native_callers": [
+        "vsdCodeSend",
+        "vsdMailSystem",
+        "vsMailSystem"
+      ],
+      "recipient_source": "vsdCodeTo for the existing staff login role",
+      "database_scope": "login",
+      "when": "Ordinary own-login OTP path",
+      "is_OTP": true,
+      "current_QA748_binding_accepted": "Only the declared synthetic staff recipient and exact native caller/source pins",
+      "source": {
+        "path": "lib/dash/VsDashAccess.php",
+        "line_start": 194,
+        "line_end": 209,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsDashAccess.php#L194"
+      }
+    },
+    {
+      "purpose_label": "post_login_alert",
+      "native_kind": "login_code",
+      "native_callers": [
+        "vsagLoginAlert",
+        "vsdMailSystem",
+        "vsMailSystem"
+      ],
+      "recipient_source": "Native alert recipients: primary owner plus duty owner, and accountant according to role; actual values not read",
+      "database_scope": null,
+      "when": "After native session via vsagLogin",
+      "is_OTP": false,
+      "current_QA748_binding_accepted": false,
+      "source": {
+        "path": "lib/dash/VsAdminGuard.php",
+        "line_start": 265,
+        "line_end": 299,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsAdminGuard.php#L265"
+      }
+    }
+  ],
+  "purpose_labels_are_review_terms_not_new_native_kind_values": true,
+  "post_session_notification": {
+    "source": "vsdlFinish -> vsdDeviceSeen -> native new_device notification; distinct from device approval code.",
+    "recipient_or_transport_rebound_in_QA749": false,
+    "source_refs": [
+      {
+        "path": "api/v7/admin-login.php",
+        "line_start": 64,
+        "line_end": 76,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/admin-login.php#L64"
+      },
+      {
+        "path": "lib/dash/VsDashAccess.php",
+        "line_start": 176,
+        "line_end": 188,
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsDashAccess.php#L176"
+      }
+    ]
+  },
+  "current_sandbox_evidence_boundary": {
+    "accepted_fixture": "QA746002 inherited through QA747/QA748; moderator, active pass, setup_mode=0, sec_dev_code=0, native password plus own staff OTP.",
+    "owner_device_challenge_measured": false,
+    "native_observer_sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482",
+    "receiver_sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a",
+    "current_login_code_caller_gate": "Requires vsdMailSystem AND vsdCodeSend in native caller chain and exact Access source pin.",
+    "owner_and_alert_do_not_satisfy_staff_caller_gate": true,
+    "no_allowlist_expansion_or_reclassification_performed": true,
+    "historical_QA747_order_and_QA748_passes_promoted_to_default_policy": false
+  },
+  "actions": {
+    "policy_changes": 0,
+    "schema_or_SQL_changes": 0,
+    "role_changes": 0,
+    "fixture_changes": 0,
+    "receiver_changes": 0,
+    "application_browser_database_runs": 0,
+    "access_bypass_tests": 0,
+    "installations": 0,
+    "Timeweb_requests": 0,
+    "external_mail": 0,
+    "payments": 0
+  }
+}

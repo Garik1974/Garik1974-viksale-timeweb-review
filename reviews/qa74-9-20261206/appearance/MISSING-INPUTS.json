@@ -1,0 +1,62 @@
+{
+  "schema": "viksale.qa749.appearance-source/v1",
+  "checked_at_utc": "2026-12-05T23:06:55.152Z",
+  "checked_at_moscow": "2026-12-06T02:06:55.152+03:00",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_input_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "scope": "READ_ONLY_TARGETED_SOURCE_SEARCH_NO_CANDIDATE_OR_RUNTIME_CHANGES",
+  "candidate_changes": [],
+  "browser_runs": 0,
+  "software_installations": 0,
+  "timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "BLOCKED_APPROVED_VISUAL_AND_AUTH_SOURCE_ACCEPTANCE",
+  "resolved_source_inputs": [
+    {
+      "id": "FAVICON_CANONICAL_SOURCE",
+      "status": "PASS_SOURCE",
+      "receipt": "FAVICON-CONTRACT.json",
+      "remaining": "No integration/runtime delivery requested in QA749."
+    }
+  ],
+  "items": [
+    {
+      "id": "AUTH_ORIGINAL_SHELL_CSS",
+      "status": "BLOCKED",
+      "owner_input": "Exact accepted standalone CSS/hash, or canonical documented extraction/build recipe from the pinned P47 source blocks.",
+      "available_lead": "AUTH-SOURCE-CONTRACT.json; P47 demo style[0]/style[1] pinned."
+    },
+    {
+      "id": "AUTH_THEME_BUTTON_JS",
+      "status": "BLOCKED",
+      "owner_input": "Exact accepted standalone JS/hash or canonical isolated #thBtn source/build receipt; clarify whether body.light-theme and storage persistence form the intended contract.",
+      "available_lead": "Pinned P47 inline #thBtn handler; whole script also contains demo controls."
+    },
+    {
+      "id": "P59_APPROVED_GREEN_THEME",
+      "status": "BLOCKED",
+      "owner_input": "Approved original green CSS/override body, immutable revision and SHA-256, with native P59 selector/token mapping and dark/light scope.",
+      "known": "Read native root CSS, unified style, theme fix and demos preserve violet primary palette. Green status/product colors do not identify a green panel theme."
+    },
+    {
+      "id": "EXACT_ACCEPTED_DESKTOP_MOBILE_REFERENCE",
+      "status": "BLOCKED",
+      "owner_input": "Identify and bind the intended accepted P55/P59 reference from the existing pinned leads, or provide the missing exact reference files/design revision; include hashes, route/state/theme/viewport and acceptance conditions.",
+      "known": "Immutable demos and historical video/component QA receipts found; no read receipt binds them as exact accepted current-candidate desktop/mobile goldens.",
+      "available_leads": "Pinned P55/P59 demos, historical video/component QA receipts and original-v7 general mockups. Selected desktop/mobile PNGs visually reviewed: annotated component sheets dated 10.10.2026, not native P55/P59 screens. See ORIGINAL-V7-SEARCH.json."
+    },
+    {
+      "id": "ROOT_FAVICON_ROUTE",
+      "status": "BLOCKED",
+      "owner_input": "Accepted native root /favicon.ico asset or documented mapping to the discovered canonical file; an approved omission also needs explicit route intent.",
+      "known": "Canonical asset found; exact root path fresh404 and absent in the pinned root tree. No alias invented."
+    }
+  ],
+  "not_a_global_absence_claim": true,
+  "coverage": "SEARCH-COVERAGE.json",
+  "candidate_unchanged": true
+}

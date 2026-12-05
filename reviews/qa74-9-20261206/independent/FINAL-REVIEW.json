@@ -1,0 +1,298 @@
+{
+  "schema": "viksale.qa749.independent-final-review/v1",
+  "status": "PASS",
+  "scope": "INDEPENDENT_DOCUMENTARY_SOURCE_ARTIFACT_AND_FINAL_ROOT_REVIEW",
+  "reviewer": "/root/device",
+  "reviewed_at_utc": "2026-12-05T23:21:45.618341+00:00",
+  "reviewed_at_moscow": "2026-12-06T02:21:45.618341+03:00",
+  "root_compiled_at_moscow": "2026-12-06T02:19:51.421156+03:00",
+  "full_candidate_admission": "BLOCKED",
+  "Timeweb": "HOLD",
+  "own_policy_semantic_review_excluded": true,
+  "policy_independent_reviewer": "/root/panel",
+  "independent_source_readback": {
+    "path": "independent/SOURCE-READBACK.json",
+    "bytes": 126984,
+    "sha256": "d22278c50ddd64bc4b1bb2c389ddb67e658649d687ee747d0490dc897d4722fc"
+  },
+  "independent_file_reads_exact": 127,
+  "exact_origin_path_404_reads": 4,
+  "checks": [
+    {
+      "id": "CANDIDATE_IDENTITY",
+      "status": "PASS",
+      "facts": {
+        "basis_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+        "candidate_publication_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+        "native_files": 140,
+        "reconstruction": "Pinned inner136 +6 accepted overlays; original public_html/ namespace; no extraction/execution",
+        "tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+        "all_rows_match_published_manifest": true
+      }
+    },
+    {
+      "id": "HISTORICAL_EVIDENCE_AND_POINTERS",
+      "status": "PASS",
+      "facts": {
+        "fresh_primary_input_files_exact": 9,
+        "fresh_baseline_metadata_files_exact": 8,
+        "QA747003_order": "VS-261205-19058",
+        "order_candidate": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+        "historical_order_promoted_to_QA748": false,
+        "QA748_selected_retained_steps": [
+          6,
+          11,
+          4
+        ],
+        "QA748002_aggregate": "BLOCKED_PRESERVED",
+        "QA748003_P59": "PASS_PRESERVED",
+        "old_pointer_corrections": 2,
+        "historical_files_changed": false,
+        "full_suites_repeated": false
+      }
+    },
+    {
+      "id": "APPEARANCE_SOURCE_AND_LIMITS",
+      "status": "PASS",
+      "acceptance": "BLOCKED_VISUAL_AUTH_GREEN_ROOT_ICON",
+      "facts": {
+        "canonical_favicon_source_only": true,
+        "independent_ICO_validation": "3 PNG sizes16/32/48; entry bounds exact",
+        "auth_inline_block_hashes_exact": true,
+        "demo_and_native_auth_not_substituted": true,
+        "older_P55_JS_does_not_replace_accepted_fix": true,
+        "original_v7_archive_hash_and_git_blob_exact": true,
+        "author_viewed_original_PNGs": 2,
+        "other_PNGs_author_scope": "7 hash/IHDR only",
+        "independent_phase_visual_scope": "Source identity and evidence/classification boundaries; no new browser or standalone visual acceptance",
+        "accepted_green_or_golden_binding_proven": false
+      }
+    },
+    {
+      "id": "METRIC_SOURCE_AND_PREPARED_SPEC",
+      "status": "PASS",
+      "acceptance": "BLOCKED_FULL_METRIC_INTEGRATION",
+      "facts": {
+        "contract_source_reads_exact": 32,
+        "native_CREATE_blocks_exact": 11,
+        "synthetic_JSONL_spool_hashes_exact": 3,
+        "prepared_cases": [
+          "ACT-01",
+          "ADSRC-01",
+          "GROWTH-01"
+        ],
+        "executions": 0,
+        "actual_native_caller_outside_candidate_preserved": true,
+        "documentary_vs_orders_CREATE_not_executable_migration": true,
+        "paid_order_not_replaced_by_COD": true,
+        "native_consent_Origin_bot_guards_unchanged": true,
+        "root_Stat_cohort_version_contract_preserved": true,
+        "QA748003_data_status": {
+          "ok": 1,
+          "unavailable": 10
+        },
+        "unavailable_promoted_to_numeric_zero": false
+      }
+    },
+    {
+      "id": "TIMEWEB_READ_ONLY_RECONCILIATION",
+      "status": "PASS",
+      "acceptance": "BLOCKED_0_OF_6_TARGET_GATES",
+      "facts": {
+        "historical_receipts_fresh_independent_bytes": 32,
+        "target_original_timestamp_pairs_exact": 11,
+        "source_only_unknown_time_preserved": true,
+        "retrieval_is_new_target_measurement": false,
+        "independent_additional_GitHub_snapshot": {
+          "workflow_states": 13,
+          "active": 13,
+          "run_status_filters": 5,
+          "each_total_count": 0,
+          "atomic_or_external_completeness_claim": false
+        },
+        "new_Timeweb_requests": 0,
+        "current_installed_Shop_not_candidate": true,
+        "provider_draft_sent": false,
+        "Chat_mode_switched": false
+      }
+    },
+    {
+      "id": "POLICY_INDEPENDENCE_HANDOFF",
+      "status": "PASS_PEER_REVIEW_RECEIVED",
+      "facts": {
+        "reviewer": "/root/panel",
+        "reviewed_author": "/root/device",
+        "own_policy_semantic_self_review": false,
+        "peer_fresh_reads": 18,
+        "peer_status": "PASS_INDEPENDENT_DOCUMENTARY_AND_SOURCE_CONTRACT_REVIEW",
+        "original_device_runtime_acceptance": "BLOCKED_UNCHANGED",
+        "peer_bytes_and_freeze_pins_exact": true
+      }
+    },
+    {
+      "id": "ROOT_REPORT_MATRIX_CHECKLIST",
+      "status": "PASS",
+      "facts": {
+        "five_direction_statuses": "PASS_DOCUMENTARY_SCOPE",
+        "full_candidate_admission": "BLOCKED",
+        "Timeweb": "HOLD",
+        "source_and_candidate_revision_boundaries_preserved": true,
+        "prepared_specs_not_runtime_receipts": true,
+        "root_links_and_final_actor_freezes_consistent": true,
+        "real_contact_literals_in_new_documents": 0
+      }
+    },
+    {
+      "id": "CANONICAL_JOURNAL_APPEND",
+      "status": "PASS",
+      "facts": {
+        "before_bytes": 63721,
+        "before_sha256": "a7fe861401753ae8c93102c4319d1e6bd05ca3655526d4c44430b0d59ae0c434",
+        "entry_bytes": 2461,
+        "separator_bytes": 2,
+        "after_bytes": 66184,
+        "after_sha256": "4cb638cb4701601bc5d12c7c332a6caf0bfdbcaf92f7c19a8dfb0bd49b7537f7",
+        "old_prefix_exact": true
+      }
+    },
+    {
+      "id": "PUBLICATION_SCOPE",
+      "status": "PASS_READY_FOR_PRIVATE_DOCUMENTARY_PUBLICATION",
+      "facts": {
+        "repository_private_read": true,
+        "allowed_paths": [
+          "reviews/qa74-9-20261206/**",
+          "reviews/qa72-main32-20261205/BUILD-JOURNAL-QA72.md append only"
+        ],
+        "candidate_or_workflow_mutation": false,
+        "planned_paths_match_observed_push_triggers": false,
+        "publication_already_claimed": false,
+        "artifact_manifest_and_full_remote_readback": "Subsequent root publication step; not falsely claimed complete here"
+      }
+    }
+  ],
+  "resolved_findings": [
+    {
+      "id": "DOC01",
+      "observed": "Metric source role used nonexistent name vsfTransaction",
+      "resolution": "Author corrected to exact native vsfAtomic before final freeze",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "DOC02",
+      "observed": "Root draft NEXT-STEPS named absent metrics/MISSING-INPUTS.json",
+      "resolution": "Root points to existing CONTRACTS.json and plan not_ready section",
+      "status": "RESOLVED"
+    }
+  ],
+  "remaining_blockers_to_documentary_publication": [],
+  "operational_open_items": [
+    "Exact accepted green theme/auth asset bodies/visual reference and root favicon mapping",
+    "Full metric schema/producer/candidate bindings;10 unavailable retained",
+    "Original device policy4 missing inputs and runtime acceptance",
+    "TW01…TW06 target receipts;0closed",
+    "Retained QA748 explicit private/no-store writer contract gap"
+  ],
+  "reviewed_final_root_files": [
+    {
+      "path": "QA74-9-REPORT.md",
+      "bytes": 12385,
+      "sha256": "726bce2110b03870eb8c057c6a60fa8b9396bb737adee997560604f429c4a876"
+    },
+    {
+      "path": "DIRECTION-MATRIX.json",
+      "bytes": 3658,
+      "sha256": "5beb549a6b60f7cd9af21b9139f13c8428f453928fc85dc393f592bc9f0b68f0"
+    },
+    {
+      "path": "CHECKLIST-QA74-9.json",
+      "bytes": 4497,
+      "sha256": "40cc1cf097e1063a1bde2af51c5a65c9c3ef2c4b88d879f89be42bbe87e013e5"
+    },
+    {
+      "path": "SOURCE-AND-INPUT-INDEX.json",
+      "bytes": 3076,
+      "sha256": "835e81dfb836e5b4d353a39a7c62fbe6e6abdd2e93cac7c57c8b090316db5e7f"
+    },
+    {
+      "path": "NEXT-STEPS.json",
+      "bytes": 2820,
+      "sha256": "47b0012f057b7c0c13c75f7bdce65a52f2af689247d0fe6abdec924c41f657b4"
+    },
+    {
+      "path": "ENVIRONMENT.json",
+      "bytes": 1346,
+      "sha256": "0f376aca80209f34d616942303325dada63fce36fe9f1f6a6e9a9f57050b24a0"
+    },
+    {
+      "path": "ASSIGNMENTS.json",
+      "bytes": 1705,
+      "sha256": "00f7cf5c06da72724291363b52bb6acd98d235abbd136d6ae8f86e18bfde30df"
+    },
+    {
+      "path": "BUILD-JOURNAL-ENTRY.md",
+      "bytes": 2461,
+      "sha256": "cf0b4af7e9c625fc4cff8f859b226ca215923fee9782c77cbbc09e55f34cbc23"
+    },
+    {
+      "path": "JOURNAL-APPEND.json",
+      "bytes": 796,
+      "sha256": "51eee25c1c0827d586f3292a984f81666d3270651e9c5dcaf1da38d7679d57a4"
+    },
+    {
+      "path": "publication/BUILD-JOURNAL-QA72.md",
+      "bytes": 66184,
+      "sha256": "4cb638cb4701601bc5d12c7c332a6caf0bfdbcaf92f7c19a8dfb0bd49b7537f7"
+    }
+  ],
+  "reviewed_actor_freezes_and_peer_files": [
+    {
+      "path": "appearance/DELIVERY-FREEZE.json",
+      "bytes": 2324,
+      "sha256": "486ff04008b26ff7d690133d71d72c681114bf31b40ce88a2c1bcdeaa5739d67"
+    },
+    {
+      "path": "metrics/DELIVERY-FREEZE.json",
+      "bytes": 2985,
+      "sha256": "876900a665a376e6d2be3c0b8eaa0877a4b87992236c133340653d000a3bebc0"
+    },
+    {
+      "path": "independent/POLICY-CROSS-REVIEW.json",
+      "bytes": 29614,
+      "sha256": "d8a4f85a68f73e10175b68d15fafa5a47df507f1db5bf95c5eb51f0aa72a734d"
+    },
+    {
+      "path": "independent/POLICY-CROSS-REVIEW.md",
+      "bytes": 7572,
+      "sha256": "1c6aa0941a3765b73c6e82254385221ea8dedcd2c9a77d941ead6986880546ca"
+    }
+  ],
+  "reviewer_report": {
+    "path": "independent/REPORT.md",
+    "bytes": 14250,
+    "sha256": "67d7841c76e48f84ba4ef3b92e27df74bfee99a6371ac9ce79450cfdca27e62f"
+  },
+  "verification_script": {
+    "path": "independent/verify_qa749.py",
+    "bytes": 8387,
+    "sha256": "6bd6a6787f77a6a45105f19a99f5a534d58634a355ff36d164c800d46cd50821"
+  },
+  "actions": {
+    "candidate_mutations": 0,
+    "schema_or_SQL_changes": 0,
+    "fixture_or_receiver_changes": 0,
+    "policy_or_role_changes": 0,
+    "application_browser_database_executions": 0,
+    "access_bypass_tests": 0,
+    "software_installations": 0,
+    "Timeweb_requests": 0,
+    "external_mail_or_provider_messages": 0,
+    "payments": 0,
+    "production_or_domain_changes": 0,
+    "Actions_dispatches": 0,
+    "subagents_created": 0
+  },
+  "manifest_self_reference_excluded": true,
+  "publication_result_commit": null,
+  "postpublication_verification_owner": "/root"
+}

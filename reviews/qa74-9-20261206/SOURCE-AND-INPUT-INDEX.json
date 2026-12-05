@@ -1,0 +1,75 @@
+{
+  "schema": "viksale.qa749.source-input-index/v1",
+  "status": "PASS_PINNED_INPUTS_COMPILED",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "baseline_report_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/QA74-8-REPORT.md",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "baseline_git_tree": "bff6ec29263d3b819b5e03ed52cf945566749e01",
+  "candidate_input_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "candidate_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/tree/34fd008722d29e4439fcf76f853f04951302b502/candidates/qa74-8-20261206",
+  "approved_origin_repository": "Garik1974/COPY-VikSale",
+  "approved_origin_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "source_repository_scope": [
+    "Garik1974/COPY-VikSale",
+    "Garik1974/Garik1974-viksale-timeweb-review"
+  ],
+  "baseline_preservation": [
+    "baseline/REMOTE-READBACK.json",
+    "baseline/PRESERVED-SOURCE-READBACK.json",
+    "baseline/PRESERVED-EVIDENCE.json",
+    "baseline/CANDIDATE-PRESERVATION.json",
+    "baseline/POINTER-CLARIFICATION.json"
+  ],
+  "directions": {
+    "appearance": "appearance/REPORT.md",
+    "metrics": "metrics/REPORT.md",
+    "hosting": "hosting/TW-EVIDENCE-MATRIX.json",
+    "policy": "policy/NATIVE-POLICY-CONTRACT.json"
+  },
+  "new_live_Timeweb_evidence": false,
+  "new_application_or_browser_execution": false,
+  "candidate_changes": 0,
+  "unavailable_replaced": false,
+  "full_prior_suites_repeated": false,
+  "Timeweb": "HOLD",
+  "source_receipt_indexes": [
+    "appearance/SOURCE-PINS.json",
+    "appearance/SEARCH-COVERAGE.json",
+    "appearance/FAVICON-CONTRACT.json",
+    "appearance/ORIGINAL-V7-SEARCH.json",
+    "metrics/SOURCE-PINS.json",
+    "metrics/SEARCH-SCOPE.json",
+    "metrics/ARCHIVE-SEARCH.json",
+    "metrics/SCHEMA-BLOCKS.json",
+    "policy/SOURCE-PINS.json",
+    "policy/REMOTE-READBACK.json",
+    "hosting/REMOTE-READBACK.json",
+    "hosting/GITHUB-CONSUMERS-READONLY.json"
+  ],
+  "independent_review": "independent/FINAL-REVIEW.json",
+  "policy_cross_review": "independent/POLICY-CROSS-REVIEW.json",
+  "direction_freezes": {
+    "appearance": {
+      "path": "appearance/DELIVERY-FREEZE.json",
+      "bytes": 2324,
+      "sha256": "486ff04008b26ff7d690133d71d72c681114bf31b40ce88a2c1bcdeaa5739d67",
+      "files_excluding_freeze": 9
+    },
+    "metrics": {
+      "path": "metrics/DELIVERY-FREEZE.json",
+      "bytes": 2985,
+      "sha256": "876900a665a376e6d2be3c0b8eaa0877a4b87992236c133340653d000a3bebc0",
+      "files_excluding_freeze": 8
+    },
+    "policy": {
+      "path": "policy/DELIVERY-FREEZE.json",
+      "bytes": 2039,
+      "sha256": "fdb350c4a1e5ad9efe45683b0f4289e91c00a2b2f65e62fcb5cc210ae6d6ce50",
+      "files_excluding_freeze": 8
+    }
+  },
+  "matrix": "DIRECTION-MATRIX.json",
+  "checklist": "CHECKLIST-QA74-9.json",
+  "artifact_manifest": "ARTIFACT-MANIFEST.json"
+}

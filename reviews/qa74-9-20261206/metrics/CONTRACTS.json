@@ -1,0 +1,638 @@
+{
+  "schema": "viksale.qa749.metrics/v1",
+  "checked_at_utc": "2026-12-05T23:10:46Z",
+  "checked_at_moscow": "2026-12-06T02:10:46.000+03:00",
+  "environment": "READ_ONLY_APPROVED_SOURCE_AND_LOCAL_PINNED_ARTIFACTS",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "executed": false,
+  "candidate_changed": false,
+  "schema_changed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "PASS_BOUNDED_SOURCE_TRACE_FULL_METRICS_BLOCKED",
+  "runtime_status": "PRESERVE_QA748_003_UNAVAILABLE_10_OF_11",
+  "selected_isolated_tests": "ISOLATED-TEST-PLAN.json; PREPARED_ONLY",
+  "chains": [
+    {
+      "id": "ADS_PUBLICATION",
+      "metrics": [
+        "ads_today",
+        "ads_moder",
+        "ads_by_hour"
+      ],
+      "schema": {
+        "status": "BLOCKED_EXECUTABLE_BASE_DDL",
+        "table": "ads",
+        "required_by_consumer": [
+          "created_at DATETIME-compatible UTC",
+          "status with native moderation value"
+        ],
+        "new_evidence": {
+          "path": "docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/route/schema_mapping/FINAL_COMPATIBILITY_ASSESSMENT.json",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "f653ba1071062cd39849667637fe2970c8497bae25980e2ce4203d9b21a6606b",
+          "bytes": 6996,
+          "lines": null,
+          "role": "Historical targeted column metadata says ads32 columns, full_ddl_ready=false. It is not a migration or a fresh host receipt."
+        }
+      },
+      "producer": {
+        "status": "PASS_EXACT_SOURCE",
+        "sources": [
+          {
+            "path": "lib/listings/VsListingPublish.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c",
+            "bytes": 15508,
+            "lines": "111–180",
+            "role": "vspPublish: native INSERT ads at158 or owned edit UPDATE150"
+          },
+          {
+            "path": "lib/listings/VsListingForm.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366",
+            "bytes": 30637,
+            "lines": "19–24",
+            "role": "vsfAtomic commits before returning"
+          }
+        ],
+        "new_write_fields": [
+          "user_id",
+          "category_id",
+          "city_id",
+          "title",
+          "description",
+          "price",
+          "status",
+          "hidden",
+          "views",
+          "created_at",
+          "updated_at",
+          "published_at",
+          "expires_at",
+          "social_ok",
+          "social_ok_at",
+          "unpublished_at"
+        ],
+        "new_ad_state": {
+          "status": "moderation",
+          "hidden": 1,
+          "views": 0
+        }
+      },
+      "consumer": {
+        "path": "lib/dash/config59.php",
+        "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+        "bytes": 29398,
+        "lines": "51–53",
+        "role": "Moscow-day bounds converted to UTC; status moderation; 24 hourly buckets"
+      },
+      "candidate_binding": "Publisher/caller absent from 140-file Shop candidate. No base ads DDL installed in prior synthetic DB.",
+      "missing": [
+        "Exact authorized executable base ads CREATE/upgrade chain including constraints/indexes.",
+        "Module prerequisites and normal publication binding in a separately reviewed candidate."
+      ],
+      "test": "Full native publication NOT_PREPARED_FOR_EXECUTION; no minimal guessed ads table."
+    },
+    {
+      "id": "AD_SOURCE_HOOK",
+      "metrics": [
+        "suspicious",
+        "problems network component"
+      ],
+      "schema": {
+        "status": "PASS_NATIVE_EXECUTABLE_SOURCE",
+        "source": {
+          "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+          "bytes": 15805,
+          "lines": "22–28",
+          "role": "CREATE vs_dash_ad_src"
+        },
+        "tables": [
+          "vs_dash_ad_src"
+        ],
+        "primary_key": "ad_id",
+        "network_storage": "BINARY(8), no raw IP column"
+      },
+      "producer": {
+        "status": "PASS_REAL_CALLER_OUTSIDE_CANDIDATE",
+        "sources": [
+          {
+            "path": "api/v7/lk-addad.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223",
+            "bytes": 6429,
+            "lines": "18–29;80–97",
+            "role": "Finite native publish path, ordinary UID/method/Origin/CSRF gates, post-vspPublish new-ID hook"
+          },
+          {
+            "path": "lib/dash/VsDash.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+            "bytes": 65984,
+            "lines": "248–254",
+            "role": "vsdAdSource INSERT IGNORE"
+          }
+        ],
+        "conditions": [
+          "vspPublish returned after commit.",
+          "duplicate empty; edited empty; positive id.",
+          "feature dash.enabled true."
+        ],
+        "network_contract": "IPv4 first3 bytes (/24), IPv6 first8 bytes (/64), HMAC-SHA256 with vsdSalt then first8 binary bytes. vsdSalt uses UTC gmdate(Ymd); query day uses Europe/Moscow.",
+        "idempotence": "INSERT IGNORE with PK ad_id; duplicate replay/edit branch does not call native hook."
+      },
+      "consumer": {
+        "source": {
+          "path": "lib/dash/VsDash.php",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+          "bytes": 65984,
+          "lines": "256–267;216–225",
+          "role": "Both user and network GROUP BY queries must succeed; user names masked; network output first4hex plus ellipsis."
+        },
+        "thresholds": {
+          "suspicious_default": 5,
+          "problems_network": 6
+        },
+        "query_lower_bound": "created_at >= Moscow-day d0 (source has no upper d1 bound)"
+      },
+      "candidate_binding": "VsDash helper exists, actual lk-addad caller is absent. Earlier full136-only no-caller finding remains correct.",
+      "test": "PREPARED_ONLY ADSRC-01: helper→native network consumer, no publication/auth acceptance."
+    },
+    {
+      "id": "ACTIVITY",
+      "metrics": [
+        "online",
+        "users_in_today"
+      ],
+      "schema": {
+        "status": "PASS_NATIVE_EXECUTABLE_SOURCE",
+        "source": {
+          "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+          "bytes": 15805,
+          "lines": "7–19",
+          "role": "CREATE vs_dash_online and vs_dash_seen_day"
+        },
+        "tables": [
+          "vs_dash_online",
+          "vs_dash_seen_day"
+        ]
+      },
+      "producer": {
+        "sources": [
+          {
+            "path": "bootstrap.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+            "bytes": 11381,
+            "lines": "231–233",
+            "role": "dash.enabled gate calls vsdTouch(currentUserId)"
+          },
+          {
+            "path": "api/v7/lk-enter.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260",
+            "bytes": 18468,
+            "lines": "156–158",
+            "role": "Normal client entry calls vsdClientAdd then vsdTouch"
+          },
+          {
+            "path": "lib/dash/VsDash.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+            "bytes": 65984,
+            "lines": "230–246",
+            "role": "Native producer"
+          }
+        ],
+        "contract": [
+          "Requires active PHP session and nonempty UA passing native bot filter.",
+          "Session HMAC16 key, is_user based on uid>0, last_seen Unix seconds.",
+          "Throttle60s only for same Moscow day+uid identity; user/day change writes immediately.",
+          "Seen-day INSERT IGNORE(day,uid); session throttle marker set only after successful native writes."
+        ]
+      },
+      "consumer": {
+        "source": {
+          "path": "lib/dash/VsDash.php",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+          "bytes": 65984,
+          "lines": "327–329;348–351",
+          "role": "Online5min; last_login field unset, so unique seen-day fallback"
+        },
+        "login_column": {
+          "path": "lib/dash/config59.php",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+          "bytes": 29398,
+          "lines": "14",
+          "role": "VSDASH_USERS_LOGIN empty"
+        },
+        "online_sql": "SELECT is_user, COUNT(*) n FROM vs_dash_online WHERE last_seen > :t GROUP BY is_user",
+        "seen_sql": "SELECT COUNT(*) FROM vs_dash_seen_day WHERE day = :day"
+      },
+      "candidate_binding": "Exact producer/helper bytes are in candidate; native tables remain uninstalled/unavailable. Headless/browser UA exclusion is not bypassed.",
+      "test": "PREPARED_ONLY ACT-01 module contract and negative inputs; no new login or candidate run."
+    },
+    {
+      "id": "PAID_ORDERS",
+      "metrics": [
+        "orders_today"
+      ],
+      "schema": {
+        "status": "PASS_ORIGINAL_DOCUMENT_DDL_NOT_EXECUTABLE_MIGRATION",
+        "archive": "ARCHIVE-SEARCH.json",
+        "archive_sha256": "08ae3f57383fac4812ebdb167af3748ef1b5cbee12ea6e44363f577e6c7c3298",
+        "member": "ОТПРАВИТЬ_ВИКТОРУ_ВикСейл/ВикСейл_для_Виктора_v7/5_Внедрение_макеты_и_ТЗ/01_ТЗ_внедрение_v7_подробно.md",
+        "member_sha256": "7f2c8320f93ab5e8cb0b612f4433090d60df93be08d3b6fee0c654470260d76a",
+        "lines": "1153–1192",
+        "contract": {
+          "table": "vs_orders",
+          "id": "BIGINT UNSIGNED AUTO_INCREMENT",
+          "user_id": "BIGINT UNSIGNED",
+          "status": "ENUM includes draft,awaiting_payment,scheduled,paid,active,done,cancelled,refunded,partially_refunded,failed",
+          "paid_at": "DATETIME NULL",
+          "created_at": "DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP",
+          "idem_key": "VARCHAR(100) UNIQUE",
+          "yk_payment_id": "VARCHAR(64) UNIQUE"
+        },
+        "related_sources": [
+          {
+            "path": "04_Заказы и сделки/1_Файлы_для_сайта/sql/orders_install.sql",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "ecf0d21f3b669b53af18b98c940e7c8fbeed57d3d5d3b14a4650151579dc6c11",
+            "bytes": 4092,
+            "lines": "4",
+            "role": "Explicitly does not create/change v7 vs_orders"
+          },
+          {
+            "path": "00_Общие_миграции (шаг M1, сроки хранения)/enum_product_type.sql",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "f1404bea4262339cc272eae64195ce271155665988970d815c09068a65139608",
+            "bytes": 7630,
+            "lines": "1–20;76–88",
+            "role": "Only extends existing ENUM columns; not a base migration"
+          }
+        ]
+      },
+      "producer": {
+        "status": "BLOCKED_PAID_TRANSITION_BINDING",
+        "source": {
+          "path": "26_Касса ВикСейл (единая оплата)/1_Файлы_для_сайта/api/v7/pay-lib.php",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "d4cae38b7cd51453ae48525ed9cb99c05e7f066994932b0183cba670cf8f6b5b",
+          "bytes": 75642,
+          "lines": "639–667",
+          "role": "vspProcessResolved finds locked order, validates amount, invokes orderPaidExternal on awaiting_payment"
+        },
+        "required_adapter": "orderPaidExternal($o,$code): Orders::paidByYooKassa→markPaid+activate; exact installed implementation not established in inspected source set.",
+        "document_calls": "Same v7 document contains calls markPaid at2416 and Orders::paidByYooKassa at2961; no implementation definition matched bounded search.",
+        "supplemental_sources": [
+          {
+            "path": "lib/providers/PaymentProvider.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "aaa7a34709a359c013d558ac5c0be18611307f0d4b8074407bd5b2f0940be582",
+            "bytes": 7264,
+            "lines": "5–8;16;50",
+            "role": "Provider processes payment; v7 ledger remains separate"
+          },
+          {
+            "path": "lib/paysys/VsPayRoutes.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "c695b6770d894af3a223e8122796b8c61ea30b60ae99fe96a6d330024e420f89",
+            "bytes": 25047,
+            "lines": "182–213",
+            "role": "Routing/reconciliation reads v7 tables; does not establish paid writer"
+          }
+        ]
+      },
+      "consumer": {
+        "source": {
+          "path": "lib/dash/config59.php",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+          "bytes": 29398,
+          "lines": "66",
+          "role": "COUNT vs_orders where status='paid' and paid_at in[d0,d1)"
+        },
+        "not_substitutes": [
+          "vs_biz_orders COD/new/on_receipt",
+          "revenue query including active/done",
+          "direct synthetic paid UPDATE as proof of native payment"
+        ]
+      },
+      "test": "NOT_PREPARED_FOR_EXECUTION: exact executable migration + paid adapter binding required; no payments requested."
+    },
+    {
+      "id": "CLICKS",
+      "metrics": [
+        "clicks"
+      ],
+      "schema": {
+        "status": "PASS_NAMED_NATIVE_SQL_SOURCES",
+        "sources": [
+          {
+            "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/native53_install.sql",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "bc2123b5f3739a14914c7f27cb5361375e6362fc1eb260f2d55db0aebdc6afc0",
+            "bytes": 29282,
+            "lines": null,
+            "role": "Native53 tables"
+          },
+          {
+            "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/sql/ads41_install.sql",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "edee3a5556736f0ab2408d779f12e605a447b377f563474450fb00874dc26df4",
+            "bytes": 40838,
+            "lines": null,
+            "role": "Banner41 tables"
+          }
+        ],
+        "consumer_tables": [
+          "vs_ad_native_campaigns",
+          "vs_ad_native_stat",
+          "ads_creatives",
+          "vs_ad_campaigns",
+          "vs_ad_creatives",
+          "ad_impressions"
+        ]
+      },
+      "producer": {
+        "status": "PASS_SOURCE_WITH_UNAPPLIED_BINDING_BOUNDARY",
+        "sources": [
+          {
+            "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/public/go-ad.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "297b0957a0d89cdda0cbb433c3d14f48444e9ccb67f17f8d477b223b3833ca8b",
+            "bytes": 2042,
+            "lines": "16–22",
+            "role": "Banner native click handler calls vsAdsCount"
+          },
+          {
+            "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/lib/Ads/AdsCore.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "4ae4598cc011f6a3c33636f157a2675f8e20cda828047c42635b0821d17b3a90",
+            "bytes": 26863,
+            "lines": "289–299",
+            "role": "Writes ad_impressions + vs_ad_serve_log"
+          },
+          {
+            "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/lib/Ads/AdsNative.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "9e6ce0de4288c561f00a9a2ca4949316c7af9f23a3dc33296199f00fcf404a64",
+            "bytes": 69279,
+            "lines": "340–355;473–490",
+            "role": "vsAdNativeGo→vsNatBump→vsNatStatAdd"
+          },
+          {
+            "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/patch/EDITS_41.txt",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "9fe4099fe5bc5699f734b428317f28a6f71252e3df80df94ddb1416c02190d20",
+            "bytes": 9321,
+            "lines": "6–12",
+            "role": "Patch instruction routes *_native to vsAdNativeGo; provided P41 go-ad file itself lacks this branch"
+          }
+        ],
+        "other_requirements": [
+          "Native53 feature/key/campaign/domain/signature/budget/filter contracts remain intact.",
+          "P41 root executable modules absent from Shop; packaged code is a source, not integrated runtime."
+        ]
+      },
+      "consumer": {
+        "source": {
+          "path": "lib/dash/config59.php",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+          "bytes": 29398,
+          "lines": "58–64",
+          "role": "Native UTC bucket converted from Moscow day; banner day; excludes native creatives from banner count; window total before top20."
+        },
+        "availability": "Both native and banner SQL must succeed; native Today sums total and exposes top6."
+      },
+      "test": "NOT_PREPARED_FOR_EXECUTION until route/producer dependency closure is reviewed; no ad click, redirect or budget operation performed."
+    },
+    {
+      "id": "CONSENTED_TIME",
+      "metrics": [
+        "avg_time_sec"
+      ],
+      "schema": {
+        "status": "PASS_NATIVE_EXECUTABLE_SOURCE",
+        "source": {
+          "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+          "bytes": 13866,
+          "lines": "7–12;158–208;229–239",
+          "role": "Exact8 selected collector tables; no package-wide import"
+        },
+        "tables": [
+          "vsg_settings",
+          "vsg_stat_day",
+          "vsg_stat_vis",
+          "vsg_stat_pv",
+          "vsg_stat_game",
+          "vsg_stat_src",
+          "vsg_stat_pages",
+          "vsg_stat_health"
+        ]
+      },
+      "producer": {
+        "status": "PASS_COMPATIBLE_ROOT_SOURCE_CHAIN_INTEGRATION_BLOCKED",
+        "sources": [
+          {
+            "path": "assets/js/vs-stat.min.js",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "924736ce6b1553a901ee264b4b535c54de66a7671c2b65fe3702bde617a69b99",
+            "bytes": 2986,
+            "lines": "2–10",
+            "role": "Native client c flag, token, consent state; exits for navigator.webdriver"
+          },
+          {
+            "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/patch/EDITS_hooks.txt",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "1febe382d1d1e91f8a7914234f7a4e0481d85d9124c53b2e82ed9fead8e92d1d",
+            "bytes": 4517,
+            "lines": "17–27",
+            "role": "Template meta/script and native consent adapter instruction"
+          },
+          {
+            "path": "public/st.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "e99629ea20f3f97eb49bdd376e93be1ea6525fe8da1611145713037057333b35",
+            "bytes": 8753,
+            "lines": "53–117",
+            "role": "Origin/token/size/UA checks; receiver derives vh and cv1 from current request"
+          },
+          {
+            "path": "lib/growth/Stat.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+            "bytes": 36060,
+            "lines": "124–285",
+            "role": "Locked transactional aggregator; exact root version1 _consented; replay marker"
+          },
+          {
+            "path": "lib/growth/Core.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+            "bytes": 21010,
+            "lines": "31–47",
+            "role": "db/feature/tariff/settings adapters"
+          },
+          {
+            "path": "cron/growth-stat.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "ba612da2abf683586d232129e9cb1be75ade1caaa124fec5b418ac9ebf85b347",
+            "bytes": 2934,
+            "lines": null,
+            "role": "Native scheduling wrapper also loads modules outside selected function scope"
+          }
+        ],
+        "cohort": "Receipt Moscow day; cv=1 server-produced; valid vh only with analytics consent; one stat_time snapshot for numerator/denominator; legacy records keep _all and do not become consented.",
+        "receiver_boundary": "Fixed source origin adapter is not rebound by this task; no request to that host. WebDriver native client exclusion is preserved.",
+        "candidate_boundary": "Client, receiver, collector/Core absent; candidate lib_layout has no vsgStatToken or vs-stat script. Package hook is instruction, not evidence that template binding is applied."
+      },
+      "consumer": {
+        "source": {
+          "path": "lib/dash/VsDash.php",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+          "bytes": 65984,
+          "lines": "305–312",
+          "role": "vsdAverageTime"
+        },
+        "query": {
+          "path": "lib/dash/config59.php",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+          "bytes": 29398,
+          "lines": "76",
+          "role": "SELECT sec,visitors WHERE day=:day AND section='_consented'"
+        },
+        "flags": [
+          "growth.stat",
+          "growth.stat_collect",
+          "growth.stat_time"
+        ],
+        "formula": "round(sec/visitors), only sec>=0 and visitors>=1; otherwise value=null,ok=false",
+        "valid_zero": "Observed native cohort with visitors>=1 and sec=0 can yield0; absent cohort must not."
+      },
+      "test": "PREPARED_ONLY GROWTH-01: synthetic receiver-shaped spool→exact aggregate→exact consumer. Does not prove HTTP receiver, consent UI, native browser or cron integration."
+    },
+    {
+      "id": "PROBLEMS",
+      "metrics": [
+        "problems"
+      ],
+      "schema": {
+        "status": "PASS_NAMED_NATIVE_SQL_SOURCES",
+        "sources": [
+          {
+            "path": "56_Управление ботами и нейросети/1_Файлы_для_сайта/sql/bots56_install.sql",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "3b94e9eefeda823aa0bd3830aa319a14ad5e3d9852ad132b534b63b072dc0b19",
+            "bytes": 15856,
+            "lines": null,
+            "role": "vs_bots and run/error schema"
+          },
+          {
+            "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/admin_notify_install.sql",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "b6efbec9b953b621e8d17f6870086aa6ae65d58e5f6d1b1a24f3938f82cb06eb",
+            "bytes": 3001,
+            "lines": null,
+            "role": "vs_admin_notify + read/settings"
+          },
+          {
+            "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+            "bytes": 15805,
+            "lines": "22–28",
+            "role": "Network suspicious source"
+          }
+        ]
+      },
+      "producer": {
+        "status": "PASS_NATIVE_WRITERS_SOURCE_INTEGRATION_BLOCKED",
+        "sources": [
+          {
+            "path": "lib/bots/VsBotReport.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "97cda39edbb0a98113ff6450d110b7e0a61fcf273a0df1ca43229bdd3d58268a",
+            "bytes": 22379,
+            "lines": "179–226",
+            "role": "Self/web reports update fails_in_row and run/error records"
+          },
+          {
+            "path": "lib/bots/VsBots.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "ca1db81a0c986e24fcea16ef144380c72c4835409206f2aa45aa651750fe8bd7",
+            "bytes": 46752,
+            "lines": "439–470",
+            "role": "vsbFinish native completion updates fails_in_row"
+          },
+          {
+            "path": "lib/admin/VsAdminNotify.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "27b74ad5e395eacd5b6bebc674b9b1982cdf8e0ca89d03b457a0cecb7db4ce9b",
+            "bytes": 14350,
+            "lines": "62–79;127–133",
+            "role": "Notification insert and read markers"
+          },
+          {
+            "path": "lib/bots/VsBots.php",
+            "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+            "sha256": "ca1db81a0c986e24fcea16ef144380c72c4835409206f2aa45aa651750fe8bd7",
+            "bytes": 46752,
+            "lines": "401–404",
+            "role": "Native bot failure calls vsAdminNotify"
+          }
+        ],
+        "notification_caveat": "vsAdminNotify may send mail/Telegram; email defaults on. No invocation, install, settings change or external delivery in this task."
+      },
+      "consumer": {
+        "source": {
+          "path": "lib/dash/VsDash.php",
+          "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+          "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+          "bytes": 65984,
+          "lines": "216–225",
+          "role": "Enabled failing bots + unread bad/warn role-filtered notices + network threshold6"
+        },
+        "availability": "All three component queries required; empty list can coexist with unavailable status and is not evidence that there are no problems."
+      },
+      "candidate_binding": "Producer libraries absent; schema and report integrations not accepted.",
+      "test": "NOT_PREPARED_FOR_EXECUTION: complete writer dependency/notification isolation binding still needed."
+    }
+  ],
+  "registration_baseline": {
+    "metric": "reg_today",
+    "retained_value": 2,
+    "retained_status": "ok",
+    "receipt": "QA748 metrics/RUNTIME-003-RECEIPT.json",
+    "new_probe": false
+  },
+  "overall_open_conditions": [
+    "Executable base ads DDL and publication dependency closure.",
+    "Executable v7 paid-order schema and actual paid transition binding.",
+    "Reviewed inclusion/configuration of native schemas/producers in one new isolated candidate.",
+    "Consented analytics origin/template/private spool and true input pipeline receipt.",
+    "Native ad route patch and complete modules; bot/notification emission isolation."
+  ],
+  "source_found_does_not_change_runtime_availability": true
+}

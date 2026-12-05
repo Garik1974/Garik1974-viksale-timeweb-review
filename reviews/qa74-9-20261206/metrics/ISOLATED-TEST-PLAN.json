@@ -1,0 +1,941 @@
+{
+  "schema": "viksale.qa749.metrics/v1",
+  "checked_at_utc": "2026-12-05T23:10:46Z",
+  "checked_at_moscow": "2026-12-06T02:10:46.000+03:00",
+  "environment": "READ_ONLY_APPROVED_SOURCE_AND_LOCAL_PINNED_ARTIFACTS",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "executed": false,
+  "candidate_changed": false,
+  "schema_changed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "PREPARED_ONLY_NOT_EXECUTED",
+  "automatic_execution": false,
+  "run_dispatch_performed": false,
+  "application_acceptance": false,
+  "review_scope": "Reviewable data/specification only. No shell, SQL script or workflow is dispatched by this artifact.",
+  "execution_count": 0,
+  "expected_values_are_predictions": true,
+  "common_gate": {
+    "future_execution": "Only in separately approved disposable local sandbox using already present components. This document does not itself authorize schema installation or new app integration.",
+    "preconditions": [
+      "Verify every exact source SHA-256 and selected CREATE-statement SHA-256 from SOURCE-PINS/SCHEMA-BLOCKS.",
+      "Fresh unique DB and fresh PHP process per case/variant. Read-only preflight must show DATABASE() equals case name and zero user tables. No production DSN or copied data.",
+      "Existing PHP8+ with PDO MySQL/mbstring and MySQL8 InnoDB; if absent stop without apt/pip/npm/container image installation.",
+      "No app files, candidate manifest, auth/session policy, roles, routes or current environments are modified.",
+      "Only named exact CREATE blocks may be selected later; package-wide SQL is prohibited because it includes unrelated ALTER/seed/settings.",
+      "db() fixture adapter is a plain PDO to its one local DB, ERRMODE_EXCEPTION; feature()/tariff() are explicit module inputs described below, not changes to app policy.",
+      "All network egress disabled; no payment, mail, Telegram, webhook or scheduled cron execution. No new HTTP endpoint.",
+      "Only synthetic module identifiers/UA/session/spool inputs. No account is created, logged in or granted a role.",
+      "Export bounded counts/statuses/hash identities and cleanup receipt only; no session IDs, keys, raw HMAC/network values or source-config contents."
+    ],
+    "stop_before_execution": [
+      "Any source or DDL block hash differs.",
+      "Freshness/DB name/isolation gate is not exact.",
+      "A needed module/schema dependency is outside the named closed set.",
+      "Required software is missing or would require installation.",
+      "A plan step would need changing native auth/policy/Origin/CSRF/bot checks.",
+      "Any connection would leave the disposable loopback sandbox."
+    ],
+    "stop_during_execution": [
+      "Unexpected SQL table, column, side effect or exception in a positive case.",
+      "Unexpected mail/payment/network syscall.",
+      "Moscow day or UTC salt day changes during the short activity/ad-source case; mark INCONCLUSIVE, do not claim boundary proof.",
+      "No automatic broad rerun or guessed DDL repair."
+    ],
+    "cleanup": "Drop only the exact disposable case DB; remove its private PHP sessions/spool; verify source copies and immutable candidate hashes unchanged. Cleanup is part of future receipt, not performed here."
+  },
+  "cases": [
+    {
+      "id": "ACT-01",
+      "status": "PREPARED_ONLY",
+      "db_name_template": "qa749_metrics_activity_<nonce>",
+      "scope": "Native producer and native consumer SELECT contract; no ordinary-login or browser acceptance.",
+      "native_sources": [
+        {
+          "path": "lib/dash/VsDash.php",
+          "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+          "bytes": 65984
+        },
+        {
+          "path": "lib/dash/config59.php",
+          "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+          "bytes": 29398
+        },
+        {
+          "path": "bootstrap.php",
+          "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+          "bytes": 11381
+        },
+        {
+          "path": "api/v7/lk-enter.php",
+          "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260",
+          "bytes": 18468
+        }
+      ],
+      "ddl": [
+        {
+          "table": "vs_dash_online",
+          "source_path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+          "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+          "statement_sha256": "4f71b52e10db06f9df63fd4cbdcb7450f49512a18e87e8bbb126406866c59800",
+          "statement_bytes": 512,
+          "json_pointer": "/blocks/0"
+        },
+        {
+          "table": "vs_dash_seen_day",
+          "source_path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+          "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+          "statement_sha256": "c67affff3cb9f91a0fc23c2c7cf4e65fe7fc6b4ec4a2389fd89512f0838bacd7",
+          "statement_bytes": 218,
+          "json_pointer": "/blocks/1"
+        }
+      ],
+      "fixture": {
+        "site_key": "Fresh local VS_DASH_SALT >=32 random bytes; value never exported.",
+        "flags": {
+          "dash.enabled": true
+        },
+        "accounts_created": 0,
+        "roles_added": 0,
+        "php_sessions": "Two normal empty test PHP sessions in unique private save_path; no authentication fields injected.",
+        "ua_positive": "QA749SyntheticFixtureBrowser/1.0",
+        "user_ids": [
+          32002
+        ],
+        "ua_negative": "HeadlessChrome/158 QA749Synthetic",
+        "clock": "Real sandbox time recorded before/after; use native vsdDay(); no sleep or source clock patch."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "action": "SessionA active, positive UA: call native vsdTouch(0).",
+          "assert": {
+            "online_rows": 1,
+            "guest_rows": 1,
+            "user_rows": 0,
+            "seen_today": 0
+          }
+        },
+        {
+          "step": 2,
+          "action": "Immediately call native vsdTouch(32002) in same test session; this is a module input, not a login.",
+          "assert": {
+            "online_rows": 1,
+            "guest_rows": 0,
+            "user_rows": 1,
+            "seen_today": 1,
+            "identity_changed_without_wait": true
+          }
+        },
+        {
+          "step": 3,
+          "action": "Call vsdTouch(32002) again inside60s with same identity.",
+          "assert": {
+            "online_rows": 1,
+            "seen_today": 1,
+            "no_duplicate_seen": true
+          }
+        },
+        {
+          "step": 4,
+          "action": "SessionB active, positive UA: call native vsdTouch(0).",
+          "assert": {
+            "online_rows": 2,
+            "guest_rows": 1,
+            "user_rows": 1,
+            "seen_today": 1
+          }
+        },
+        {
+          "step": 5,
+          "action": "Read through native vsdRows/vsdOne with exact consumer SQL and native parameters.",
+          "queries": [
+            {
+              "sql": "SELECT is_user, COUNT(*) n FROM vs_dash_online WHERE last_seen > :t GROUP BY is_user",
+              "params": {
+                "t": "time()-300"
+              },
+              "assert": {
+                "ok": true,
+                "groups": {
+                  "0": 1,
+                  "1": 1
+                }
+              }
+            },
+            {
+              "sql": "SELECT COUNT(*) FROM vs_dash_seen_day WHERE day = :day",
+              "params": {
+                "day": "vsdDay()['day']"
+              },
+              "assert": {
+                "ok": true,
+                "value": 1
+              }
+            }
+          ]
+        }
+      ],
+      "negative_variants": [
+        {
+          "db_name_template": "qa749_metrics_activity_bot_<nonce>",
+          "fresh": true,
+          "action": "Native vsdTouch(32002), active empty session, negative UA.",
+          "assert": {
+            "online_rows": 0,
+            "seen_rows": 0
+          },
+          "meaning": "Guard respected; does not relabel headless acceptance as user activity."
+        },
+        {
+          "db_name_template": "qa749_metrics_activity_no_session_<nonce>",
+          "fresh": true,
+          "action": "Native vsdTouch(32002), no active PHP session.",
+          "assert": {
+            "online_rows": 0,
+            "seen_rows": 0
+          }
+        },
+        {
+          "db_name_template": "qa749_metrics_activity_absent_<nonce>",
+          "fresh": true,
+          "ddl": [],
+          "action": "Native consumer reads absent tables with error mode as above.",
+          "assert": {
+            "online_ok": false,
+            "seen_ok": false
+          },
+          "meaning": "Unavailable stays unavailable; no fabricated count0."
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "ADSRC-01",
+      "status": "PREPARED_ONLY",
+      "db_name_template": "qa749_metrics_adsource_<nonce>",
+      "scope": "Native vsdAdSource helper→native network branch of vsdSuspicious. Not a real ads publication, not evidence that the actual caller is installed.",
+      "native_sources": [
+        {
+          "path": "lib/dash/VsDash.php",
+          "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+          "bytes": 65984
+        },
+        {
+          "path": "lib/dash/config59.php",
+          "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+          "bytes": 29398
+        },
+        {
+          "path": "api/v7/lk-addad.php",
+          "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223",
+          "bytes": 6429
+        },
+        {
+          "path": "lib/listings/VsListingPublish.php",
+          "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c",
+          "bytes": 15508
+        },
+        {
+          "path": "lib/listings/VsListingForm.php",
+          "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366",
+          "bytes": 30637
+        }
+      ],
+      "ddl": [
+        {
+          "table": "vs_dash_ad_src",
+          "source_path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+          "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+          "statement_sha256": "690ce7780813db4f850d34d3dc150921d4e03215a6be7627e587dc40c0caad36",
+          "statement_bytes": 360,
+          "json_pointer": "/blocks/2"
+        }
+      ],
+      "fixture": {
+        "site_key": "Fresh VS_DASH_SALT; retain only exists/hash-match booleans in receipt.",
+        "source_session_or_login": "None required by helper; ordinary caller guards are statically traced and not bypassed in app.",
+        "events": [
+          {
+            "ad_id": 32101,
+            "user_id": 32001,
+            "remote_addr": "198.51.100.10"
+          },
+          {
+            "ad_id": 32102,
+            "user_id": 32002,
+            "remote_addr": "198.51.100.20"
+          },
+          {
+            "ad_id": 32103,
+            "user_id": 32001,
+            "remote_addr": "198.51.100.10"
+          },
+          {
+            "ad_id": 32104,
+            "user_id": 32002,
+            "remote_addr": "198.51.100.20"
+          },
+          {
+            "ad_id": 32105,
+            "user_id": 32001,
+            "remote_addr": "198.51.100.30"
+          }
+        ],
+        "address_scope": "Reserved documentation IPv4 literals are function inputs only; no connection.",
+        "threshold": 5
+      },
+      "steps": [
+        {
+          "step": 1,
+          "action": "Call native vsdAdSource for first4 inputs; native function writes UTC created_at.",
+          "assert": {
+            "rows": 4,
+            "distinct_user_ids": 2,
+            "distinct_network_hashes": 1,
+            "network_hash_bytes": 8
+          }
+        },
+        {
+          "step": 2,
+          "action": "Call native vsdSuspicious(5,$ok).",
+          "assert": {
+            "ok": true,
+            "rows": 0
+          },
+          "meaning": "3-or-less/2 user counts and one network4 are below threshold."
+        },
+        {
+          "step": 3,
+          "action": "Call native vsdAdSource for fifth input, then vsdSuspicious(5,$ok).",
+          "assert": {
+            "ok": true,
+            "uid_entries": 0,
+            "net_entries": 1,
+            "net_count": 5,
+            "accounts": 2,
+            "net_output_regex": "^[0-9a-f]{4}…$"
+          }
+        },
+        {
+          "step": 4,
+          "action": "Repeat first ad_id through native vsdAdSource; read again.",
+          "assert": {
+            "table_rows": 5,
+            "net_count": 5,
+            "duplicate_ignored": true
+          }
+        }
+      ],
+      "limits": [
+        "User-group query runs successfully but stays below threshold; users/name lookup is intentionally outside this closed-schema case.",
+        "Actual publication needs ads base DDL and full publisher dependencies; this helper test cannot close that gap.",
+        "Full problems consumer also needs bots/notification sources."
+      ],
+      "result": null
+    },
+    {
+      "id": "GROWTH-01",
+      "status": "PREPARED_ONLY",
+      "db_name_template": "qa749_metrics_growth_<variant>_<nonce>",
+      "scope": "Exact root aggregator receives explicit synthetic receiver-shaped spool at a documented module boundary, then exact native average consumer reads its rows. Native HTTP receiver/consent UI/cron are not executed or claimed.",
+      "native_sources": [
+        {
+          "path": "lib/growth/Stat.php",
+          "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+          "bytes": 36060
+        },
+        {
+          "path": "lib/growth/Core.php",
+          "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+          "bytes": 21010
+        },
+        {
+          "path": "lib/dash/VsDash.php",
+          "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+          "bytes": 65984
+        },
+        {
+          "path": "lib/dash/config59.php",
+          "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+          "bytes": 29398
+        }
+      ],
+      "producer_reference_not_executed": [
+        {
+          "path": "public/st.php",
+          "sha256": "e99629ea20f3f97eb49bdd376e93be1ea6525fe8da1611145713037057333b35",
+          "bytes": 8753
+        },
+        {
+          "path": "assets/js/vs-stat.min.js",
+          "sha256": "924736ce6b1553a901ee264b4b535c54de66a7671c2b65fe3702bde617a69b99",
+          "bytes": 2986
+        },
+        {
+          "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/patch/EDITS_hooks.txt",
+          "sha256": "1febe382d1d1e91f8a7914234f7a4e0481d85d9124c53b2e82ed9fead8e92d1d",
+          "bytes": 4517
+        },
+        {
+          "path": "cron/growth-stat.php",
+          "sha256": "ba612da2abf683586d232129e9cb1be75ade1caaa124fec5b418ac9ebf85b347",
+          "bytes": 2934
+        }
+      ],
+      "ddl": [
+        {
+          "table": "vsg_settings",
+          "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+          "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+          "statement_sha256": "853a24f6f5a3f32843af2641b2d5df1b6bbc70c75e2ca6211e53d7e9ae722569",
+          "statement_bytes": 282,
+          "json_pointer": "/blocks/3"
+        },
+        {
+          "table": "vsg_stat_day",
+          "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+          "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+          "statement_sha256": "7810634155c1c9371b19929fd4bcfccfd43ac14d349da3c06eca2d9c8187cd10",
+          "statement_bytes": 812,
+          "json_pointer": "/blocks/4"
+        },
+        {
+          "table": "vsg_stat_vis",
+          "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+          "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+          "statement_sha256": "f2517cc2b40d58f7e571ce5af4a4060a9b850553b53e66a71a64e524cb9c6978",
+          "statement_bytes": 375,
+          "json_pointer": "/blocks/5"
+        },
+        {
+          "table": "vsg_stat_pv",
+          "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+          "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+          "statement_sha256": "7d949919589e5612f2834fbf78fea7561b86bd8e30ac194075be06dd4c321f65",
+          "statement_bytes": 594,
+          "json_pointer": "/blocks/6"
+        },
+        {
+          "table": "vsg_stat_game",
+          "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+          "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+          "statement_sha256": "4bc82d77f061ca1e0bc165b76e9ce4e2c4134ced09e576a3d9050550e78b5b57",
+          "statement_bytes": 337,
+          "json_pointer": "/blocks/7"
+        },
+        {
+          "table": "vsg_stat_src",
+          "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+          "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+          "statement_sha256": "bfcf3aa6924eca875bddc9596335a6739b3a291a76ed00c056b8c139a55c1a3f",
+          "statement_bytes": 339,
+          "json_pointer": "/blocks/8"
+        },
+        {
+          "table": "vsg_stat_pages",
+          "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+          "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+          "statement_sha256": "bef914302d256a26198468c4fe09ab537ec198eceb019bc7c30223e25552d2e1",
+          "statement_bytes": 435,
+          "json_pointer": "/blocks/9"
+        },
+        {
+          "table": "vsg_stat_health",
+          "source_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+          "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+          "statement_sha256": "3650d2258ca07f2b8ebb5fdf302cc063acb29c34ec21aaad625b17c17e97eed3",
+          "statement_bytes": 668,
+          "json_pointer": "/blocks/10"
+        }
+      ],
+      "fixture": {
+        "private_spool": "Unique VS_STAT_DIR outside empty disposable DOCUMENT_ROOT; no existing source keys/files. One spool per fresh variant DB.",
+        "flags": {
+          "growth.stat": true,
+          "growth.stat_collect": true,
+          "growth.stat_time": true
+        },
+        "tariff_adapter": "Return supplied default only; no live settings or external integrations. vsg_settings starts empty.",
+        "native_defaults": {
+          "stat_max_ev_min": 60,
+          "stat_hb_sec": 120,
+          "stat_max_view_sec": 14400
+        },
+        "day": "2026-12-06",
+        "time_origin_utc": "2026-12-05T21:10:00Z",
+        "time_origin_unix": 1796505000,
+        "record_contract": "cv1 and visitor hashes here are explicitly synthetic module inputs, not evidence of visitor consent or a delivered native /st request. No direct INSERT into _consented aggregate is allowed.",
+        "events": [
+          {
+            "label": "A_pv",
+            "t": 1796505000,
+            "cv": 1,
+            "vh": "aaaaaaaaaaaaaaaa",
+            "ip": "dddddddddddddddd",
+            "ev": [
+              {
+                "k": "pv",
+                "id": "1111111111111111",
+                "p": "/market/"
+              }
+            ]
+          },
+          {
+            "label": "B_pv",
+            "t": 1796505010,
+            "cv": 1,
+            "vh": "bbbbbbbbbbbbbbbb",
+            "ip": "dddddddddddddddd",
+            "ev": [
+              {
+                "k": "pv",
+                "id": "2222222222222222",
+                "p": "/market/"
+              }
+            ]
+          },
+          {
+            "label": "anonymous_pv",
+            "t": 1796505020,
+            "cv": 1,
+            "vh": "",
+            "ip": "dddddddddddddddd",
+            "ev": [
+              {
+                "k": "pv",
+                "id": "3333333333333333",
+                "p": "/market/"
+              }
+            ]
+          },
+          {
+            "label": "legacy_pv",
+            "t": 1796505030,
+            "vh": "cccccccccccccccc",
+            "ip": "dddddddddddddddd",
+            "ev": [
+              {
+                "k": "pv",
+                "id": "4444444444444444",
+                "p": "/market/"
+              }
+            ]
+          },
+          {
+            "label": "A_second_pv_before_revoke",
+            "t": 1796505040,
+            "cv": 1,
+            "vh": "aaaaaaaaaaaaaaaa",
+            "ip": "dddddddddddddddd",
+            "ev": [
+              {
+                "k": "pv",
+                "id": "5555555555555555",
+                "p": "/market/"
+              }
+            ]
+          },
+          {
+            "label": "B_tm60",
+            "t": 1796505070,
+            "cv": 1,
+            "vh": "bbbbbbbbbbbbbbbb",
+            "ip": "dddddddddddddddd",
+            "ev": [
+              {
+                "k": "tm",
+                "id": "2222222222222222",
+                "d": 60,
+                "p": "/market/"
+              }
+            ]
+          },
+          {
+            "label": "revoked_tm30",
+            "t": 1796505070,
+            "cv": 1,
+            "vh": "",
+            "ip": "dddddddddddddddd",
+            "ev": [
+              {
+                "k": "tm",
+                "id": "5555555555555555",
+                "d": 30,
+                "p": "/market/"
+              }
+            ]
+          },
+          {
+            "label": "anonymous_tm60",
+            "t": 1796505080,
+            "cv": 1,
+            "vh": "",
+            "ip": "dddddddddddddddd",
+            "ev": [
+              {
+                "k": "tm",
+                "id": "3333333333333333",
+                "d": 60,
+                "p": "/market/"
+              }
+            ]
+          },
+          {
+            "label": "A_tm120",
+            "t": 1796505120,
+            "cv": 1,
+            "vh": "aaaaaaaaaaaaaaaa",
+            "ip": "dddddddddddddddd",
+            "ev": [
+              {
+                "k": "tm",
+                "id": "1111111111111111",
+                "d": 120,
+                "p": "/market/"
+              }
+            ]
+          },
+          {
+            "label": "legacy_tm120",
+            "t": 1796505150,
+            "vh": "cccccccccccccccc",
+            "ip": "dddddddddddddddd",
+            "ev": [
+              {
+                "k": "tm",
+                "id": "4444444444444444",
+                "d": 120,
+                "p": "/market/"
+              }
+            ]
+          }
+        ],
+        "spool_files": [
+          {
+            "name": "ev-202612052110.log",
+            "records": [
+              {
+                "t": 1796505000,
+                "cv": 1,
+                "vh": "aaaaaaaaaaaaaaaa",
+                "ip": "dddddddddddddddd",
+                "ev": [
+                  {
+                    "k": "pv",
+                    "id": "1111111111111111",
+                    "p": "/market/"
+                  }
+                ]
+              },
+              {
+                "t": 1796505010,
+                "cv": 1,
+                "vh": "bbbbbbbbbbbbbbbb",
+                "ip": "dddddddddddddddd",
+                "ev": [
+                  {
+                    "k": "pv",
+                    "id": "2222222222222222",
+                    "p": "/market/"
+                  }
+                ]
+              },
+              {
+                "t": 1796505020,
+                "cv": 1,
+                "vh": "",
+                "ip": "dddddddddddddddd",
+                "ev": [
+                  {
+                    "k": "pv",
+                    "id": "3333333333333333",
+                    "p": "/market/"
+                  }
+                ]
+              },
+              {
+                "t": 1796505030,
+                "vh": "cccccccccccccccc",
+                "ip": "dddddddddddddddd",
+                "ev": [
+                  {
+                    "k": "pv",
+                    "id": "4444444444444444",
+                    "p": "/market/"
+                  }
+                ]
+              },
+              {
+                "t": 1796505040,
+                "cv": 1,
+                "vh": "aaaaaaaaaaaaaaaa",
+                "ip": "dddddddddddddddd",
+                "ev": [
+                  {
+                    "k": "pv",
+                    "id": "5555555555555555",
+                    "p": "/market/"
+                  }
+                ]
+              }
+            ],
+            "bytes": 622,
+            "sha256": "0da1120b45644c8950b762677645daf417a7fe01741af5fee4a682c3fdbd83d8",
+            "serialization": "UTF-8; JSON.stringify compact insertion order of listed record keys; one LF after each record including last."
+          },
+          {
+            "name": "ev-202612052111.log",
+            "records": [
+              {
+                "t": 1796505070,
+                "cv": 1,
+                "vh": "bbbbbbbbbbbbbbbb",
+                "ip": "dddddddddddddddd",
+                "ev": [
+                  {
+                    "k": "tm",
+                    "id": "2222222222222222",
+                    "d": 60,
+                    "p": "/market/"
+                  }
+                ]
+              },
+              {
+                "t": 1796505070,
+                "cv": 1,
+                "vh": "",
+                "ip": "dddddddddddddddd",
+                "ev": [
+                  {
+                    "k": "tm",
+                    "id": "5555555555555555",
+                    "d": 30,
+                    "p": "/market/"
+                  }
+                ]
+              },
+              {
+                "t": 1796505080,
+                "cv": 1,
+                "vh": "",
+                "ip": "dddddddddddddddd",
+                "ev": [
+                  {
+                    "k": "tm",
+                    "id": "3333333333333333",
+                    "d": 60,
+                    "p": "/market/"
+                  }
+                ]
+              }
+            ],
+            "bytes": 376,
+            "sha256": "afceada637b68b4ebde09c6eaf14f2d3e872fdc88770b5ecf79b03b42bf19490",
+            "serialization": "UTF-8; JSON.stringify compact insertion order of listed record keys; one LF after each record including last."
+          },
+          {
+            "name": "ev-202612052112.log",
+            "records": [
+              {
+                "t": 1796505120,
+                "cv": 1,
+                "vh": "aaaaaaaaaaaaaaaa",
+                "ip": "dddddddddddddddd",
+                "ev": [
+                  {
+                    "k": "tm",
+                    "id": "1111111111111111",
+                    "d": 120,
+                    "p": "/market/"
+                  }
+                ]
+              },
+              {
+                "t": 1796505150,
+                "vh": "cccccccccccccccc",
+                "ip": "dddddddddddddddd",
+                "ev": [
+                  {
+                    "k": "tm",
+                    "id": "4444444444444444",
+                    "d": 120,
+                    "p": "/market/"
+                  }
+                ]
+              }
+            ],
+            "bytes": 267,
+            "sha256": "a65978468bcbb508e0bf18d7b1ba3a83d2d9e6d7b911c1b990dd22afed90722c",
+            "serialization": "UTF-8; JSON.stringify compact insertion order of listed record keys; one LF after each record including last."
+          }
+        ],
+        "file_gate": "All named minutes must differ from current minute; future execution is after the fixed input dates. No sleep for readiness. Emit exact JSONL bytes and verify listed hashes."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "action": "Fresh DB: create only8 pinned native tables in a later authorized run; write the3 exact synthetic spool files.",
+          "assert": {
+            "preexisting_tables": 0,
+            "spool_files": 3
+          }
+        },
+        {
+          "step": 2,
+          "action": "Include exact Core/Stat and call native vsgStatAggregate(30); do not run cron/growth-stat.php.",
+          "assert": {
+            "files": 3,
+            "pv": 5,
+            "tm": 5,
+            "replayed": 0
+          }
+        },
+        {
+          "step": 3,
+          "action": "SELECT only bounded aggregate fields and call native vsdAverageTime('2026-12-06').",
+          "assert": {
+            "cohort": {
+              "section": "_consented",
+              "pv": 3,
+              "visitors": 2,
+              "sec": 180
+            },
+            "all": {
+              "section": "_all",
+              "pv": 5,
+              "visitors": 3,
+              "sec": 390
+            },
+            "average": {
+              "ok": true,
+              "value": 90
+            }
+          },
+          "reason": "Legacy and anonymous seconds remain outside cohort; current-request revoked heartbeat does not borrow previous consent; repeated A pageview does not increase unique denominator."
+        },
+        {
+          "step": 4,
+          "action": "Re-create the exact same3 spool filenames/bytes, call native aggregator again.",
+          "assert": {
+            "replayed": 3,
+            "aggregate_unchanged": true,
+            "marker_rows": 3,
+            "retired_files": true
+          }
+        }
+      ],
+      "variants": [
+        {
+          "name": "legacy_only",
+          "fresh_db": true,
+          "select_event_labels": [
+            "legacy_pv",
+            "legacy_tm120"
+          ],
+          "assert": {
+            "cohort_row_exists": false,
+            "average_ok": false,
+            "average_value": null
+          },
+          "reason": "No cv means no consent cohort."
+        },
+        {
+          "name": "anonymous_only",
+          "fresh_db": true,
+          "select_event_labels": [
+            "anonymous_pv",
+            "anonymous_tm60"
+          ],
+          "assert": {
+            "cohort_row_exists": true,
+            "cohort_visitors": 0,
+            "cohort_sec": 0,
+            "average_ok": false,
+            "average_value": null
+          },
+          "reason": "Coverage row with no visitors does not justify numeric0."
+        },
+        {
+          "name": "time_flag_off",
+          "fresh_db": true,
+          "flags_override": {
+            "growth.stat_time": false
+          },
+          "select_event_labels": "all",
+          "assert": {
+            "cohort_row_exists": false,
+            "average_ok": false,
+            "average_value": null
+          },
+          "reason": "Same flag controls both producer cohort and consumer."
+        },
+        {
+          "name": "valid_zero",
+          "fresh_db": true,
+          "select_event_labels": [
+            "A_pv"
+          ],
+          "assert": {
+            "cohort_visitors": 1,
+            "cohort_sec": 0,
+            "average_ok": true,
+            "average_value": 0
+          },
+          "reason": "Actual source-produced sample with one visitor and no heartbeat seconds supports zero."
+        }
+      ],
+      "limits": [
+        "Do not serve public/st.php under a spoofed or weakened Origin; origin adapter binding remains unaccepted.",
+        "Do not override navigator.webdriver or the native bot filter to simulate a consenting browser.",
+        "Existing pinned counter57 PHP tests use SQLite/MySQL-SQL translation. They are source references only, not a new native MySQL runtime receipt.",
+        "No complete package SQL, social/Yandex module, cleanup cron, outbound provider or bot-report workflow is started."
+      ],
+      "result": null
+    }
+  ],
+  "not_ready": [
+    {
+      "id": "ADS_FULL_PUBLICATION",
+      "reason": "Executable base ads DDL and full native module binding not established."
+    },
+    {
+      "id": "V7_PAID_ORDER",
+      "reason": "DDL exists as document; executable migration and orderPaidExternal implementation/binding not established. Payment scope absent."
+    },
+    {
+      "id": "NATIVE_BROWSER_CONSENT",
+      "reason": "Template/consent49/origin/private spool binding absent; WebDriver explicitly excluded by source."
+    },
+    {
+      "id": "AD_CLICKS",
+      "reason": "Native53 routing exists as patch instruction; source candidate does not include applied P41/P53 route/modules."
+    },
+    {
+      "id": "BOT_AND_NOTIFICATION_EMISSION",
+      "reason": "Complete writer dependency/binding and safe delivery isolation not prepared; native notification default email on."
+    }
+  ],
+  "receipt_required_if_later_executed": {
+    "keys": [
+      "execution/source commit",
+      "source+DDL+fixture hashes",
+      "existing runtime versions",
+      "fresh DB exact name gate",
+      "case/variant",
+      "bounded native producer and consumer values/availability",
+      "no external side effects",
+      "exact stop if any",
+      "cleanup",
+      "candidate unchanged"
+    ],
+    "status_rule": "Only measured case assertions receive runtime PASS; prepared/source PASS never promotes full P59 completeness."
+  }
+}

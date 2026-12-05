@@ -1,0 +1,196 @@
+{
+  "schema": "viksale.qa749.policy-receipt-verification/v1",
+  "status": "PASS_DOCUMENTARY_SCOPE",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T23:03:38.642362+00:00",
+  "checked_at_moscow": "2026-12-06T02:03:38.642362+03:00",
+  "environment": "READ_ONLY_CONNECTED_GITHUB_IMMUTABLE_BYTES_AND_EXISTING_LOCAL_ARCHIVE_MEMBERS",
+  "fresh_remote_reads": 18,
+  "fresh_report_files": 9,
+  "fresh_prior_coverage_receipts": 3,
+  "fresh_candidate_manifest": 1,
+  "fresh_native_origin_PHP": 3,
+  "fresh_targeted_origin_SQL": 2,
+  "local_baseline_readbacks_exact": [
+    {
+      "group": "qa748_report",
+      "path": "policy/REPORT.md",
+      "repository_path": "reviews/qa74-8-20261206/policy/REPORT.md",
+      "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "bytes": 11539,
+      "sha256": "29c90a0ac44736fd2cf8983f6b40bed763b76d20cdca8e259d07bce4da5403b5",
+      "git_blob": "46d7c8fd7ec5c66b0111e530314e6ec8c79ed103",
+      "encoding": "utf-8",
+      "local_bytes_exact": true
+    },
+    {
+      "group": "qa748_report",
+      "path": "policy/SOURCE-PINS.json",
+      "repository_path": "reviews/qa74-8-20261206/policy/SOURCE-PINS.json",
+      "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "bytes": 5620,
+      "sha256": "7d3f5fd300b73a52cc7b04556f1a6b1a04edd6b03ca75e3384d08d230cb8a60f",
+      "git_blob": "269a48696236ecb9b447eb35acdc142514acd300",
+      "encoding": "utf-8",
+      "local_bytes_exact": true
+    },
+    {
+      "group": "qa748_report",
+      "path": "policy/MISSING-INPUTS.json",
+      "repository_path": "reviews/qa74-8-20261206/policy/MISSING-INPUTS.json",
+      "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "bytes": 6736,
+      "sha256": "728cb90ed877ae78adddcfb08bcdf51b972e2d00a228da3fc52d5dd07bba6ada",
+      "git_blob": "04dd7229bb477b8589c3db0f28e92cd3662b0f48",
+      "encoding": "utf-8",
+      "local_bytes_exact": true
+    },
+    {
+      "group": "qa748_report",
+      "path": "policy/RECEIPT-VERIFICATION.json",
+      "repository_path": "reviews/qa74-8-20261206/policy/RECEIPT-VERIFICATION.json",
+      "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "bytes": 5293,
+      "sha256": "11d7a2914cbf5a04e71b97da4cf0b7a888a52fb5a0c5fd1109dfdd91ecb44509",
+      "git_blob": "5e198a1a27443d063ed075e306bc938e3906da5c",
+      "encoding": "utf-8",
+      "local_bytes_exact": true
+    },
+    {
+      "group": "qa748_report",
+      "path": "policy/REMOTE-READBACK.json",
+      "repository_path": "reviews/qa74-8-20261206/policy/REMOTE-READBACK.json",
+      "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "bytes": 3143,
+      "sha256": "7be869e00154e9ce47ad307b52cc0c42fb2c085ca7d6ca0ceafd61df5c27a2e0",
+      "git_blob": "892ed8bf433ca448ea424ad4684eee8c52891748",
+      "encoding": "utf-8",
+      "local_bytes_exact": true
+    },
+    {
+      "group": "qa748_report",
+      "path": "independent/POLICY-CROSS-REVIEW.json",
+      "repository_path": "reviews/qa74-8-20261206/independent/POLICY-CROSS-REVIEW.json",
+      "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "bytes": 9510,
+      "sha256": "90a715ad91840b0a5446b6342be5f71cb0d8d53a1690bfbf72bc756924dd607e",
+      "git_blob": "a9c13171f8eedecb9e01b4c4dcd65c9f40b7f7f6",
+      "encoding": "utf-8",
+      "local_bytes_exact": true
+    },
+    {
+      "group": "qa748_report",
+      "path": "candidate/CANDIDATE-PINS.json",
+      "repository_path": "reviews/qa74-8-20261206/candidate/CANDIDATE-PINS.json",
+      "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "bytes": 27798,
+      "sha256": "1b10df0cf61031d0d350b2a62bf33915c9f73ee71656148f5553dc24bf2ac404",
+      "git_blob": "e5e6d51d853fc84212c444cdabc434f1b017a9a1",
+      "encoding": "utf-8",
+      "local_bytes_exact": true
+    },
+    {
+      "group": "qa748_report",
+      "path": "candidate/QA748-DELTA.json",
+      "repository_path": "reviews/qa74-8-20261206/candidate/QA748-DELTA.json",
+      "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "bytes": 1341,
+      "sha256": "7b2051973c57285d250fb4da8726af3b75d56a29d084a21b618edfba55ab1394",
+      "git_blob": "42d5817cdfbc3d58a580363fe318baf5228961bd",
+      "encoding": "utf-8",
+      "local_bytes_exact": true
+    },
+    {
+      "group": "qa748_report",
+      "path": "independent/RESULT-003-REVIEW.json",
+      "repository_path": "reviews/qa74-8-20261206/independent/RESULT-003-REVIEW.json",
+      "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+      "bytes": 8916,
+      "sha256": "2dff0a477a6f5418179d55c5c615b6b75715c122106e211e0cb3bc50c52dab3a",
+      "git_blob": "c9b550ab02aa34c1de9c4c7817f07c3fe060cc4f",
+      "encoding": "utf-8",
+      "local_bytes_exact": true
+    },
+    {
+      "group": "prior_bounded_coverage",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "path": "device/ORIGIN-SEARCH.json",
+      "repository_path": "reviews/qa74-7-20261205/device/ORIGIN-SEARCH.json",
+      "ref": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+      "bytes": 25534,
+      "sha256": "39a5068c616baea6709b6eeed0a83f7308331756c9dbdc3bd210afc99219ba6f",
+      "git_blob": "34592773cbf5fe06ec0a2353059fa8362bd50bfb",
+      "local_bytes_exact": true
+    },
+    {
+      "group": "prior_bounded_coverage",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "path": "device/FINDINGS.json",
+      "repository_path": "reviews/qa74-7-20261205/device/FINDINGS.json",
+      "ref": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+      "bytes": 7891,
+      "sha256": "d474c89762ceb5d3da7727ec8f65cc3220e596deab6f9fc98cc82b40622423d0",
+      "git_blob": "89651d09a950dbe501df21a321ee7478dec2038b",
+      "local_bytes_exact": true
+    },
+    {
+      "group": "prior_bounded_coverage",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "path": "device/MAIL-PREFLIGHT-CONTRACT.json",
+      "repository_path": "reviews/qa74-7-20261205/device/MAIL-PREFLIGHT-CONTRACT.json",
+      "ref": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+      "bytes": 3509,
+      "sha256": "bdff81adbbb25d5606ed97887f65d232609c3c06abac2ce8a47b22776b2e0776",
+      "git_blob": "23578a6c042d1ec6a8fdbc9325e240e7bbecf22d",
+      "local_bytes_exact": true
+    }
+  ],
+  "candidate_publication_manifest_exact": true,
+  "original_CREATE_subrange_matches_accepted_DDL_exact": true,
+  "scope_device_executable_migration": "BLOCKED_NOT_FOUND_WITHIN_CONFIRMED_BOUNDED_COVERAGE",
+  "native_source_pins_match_current_candidate": true,
+  "prior_policy_cross_review": {
+    "reviewer": "/root/panel",
+    "source": "QA748@b0d3d633c57da52902bab0ad54bb9b8e90131f08/independent/POLICY-CROSS-REVIEW.json",
+    "historical_only": true,
+    "new_QA749_independence_claimed": false
+  },
+  "full_SQL_or_archive_search_repeated": false,
+  "protected_configuration_contents_read": false,
+  "historical_evidence_preserved": [
+    {
+      "id": "QA747003",
+      "bytes": 170296,
+      "sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+      "order_number": "VS-261205-19058",
+      "policy": "EXPLICIT_NATIVE_PASSWORD_AND_OWN_LOGIN_OTP",
+      "original_device_policy_covered": false
+    },
+    {
+      "id": "QA748003_P59",
+      "bytes": 129506,
+      "sha256": "34e106576e00fc90c235ddf80c78631d5c24d39c0e40b7909850b1815aed98f1",
+      "policy": "EXPLICIT_NATIVE_PASSWORD_AND_OWN_LOGIN_OTP",
+      "original_device_policy_covered": false,
+      "default_device_policy_deployed": false,
+      "source_tree": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3"
+    }
+  ],
+  "actions": {
+    "candidate_edits": 0,
+    "policy_changes": 0,
+    "schema_or_SQL_changes": 0,
+    "role_or_permission_changes": 0,
+    "fixture_or_receiver_changes": 0,
+    "application_browser_database_runs": 0,
+    "access_bypass_tests": 0,
+    "installations": 0,
+    "Actions_dispatches": 0,
+    "Timeweb_requests": 0,
+    "external_mail": 0,
+    "real_payments": 0,
+    "production_or_domain_changes": 0,
+    "deployments": 0,
+    "subagents_created": 0
+  }
+}

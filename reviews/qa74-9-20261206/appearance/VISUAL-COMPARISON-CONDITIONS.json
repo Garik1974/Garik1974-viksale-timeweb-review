@@ -1,0 +1,114 @@
+{
+  "schema": "viksale.qa749.appearance-source/v1",
+  "checked_at_utc": "2026-12-05T23:06:55.152Z",
+  "checked_at_moscow": "2026-12-06T02:06:55.152+03:00",
+  "baseline_report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+  "candidate_input_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "scope": "READ_ONLY_TARGETED_SOURCE_SEARCH_NO_CANDIDATE_OR_RUNTIME_CHANGES",
+  "candidate_changes": [],
+  "browser_runs": 0,
+  "software_installations": 0,
+  "timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "PREPARED_CONDITIONS_NOT_EXECUTED",
+  "historical_settled_receipt": {
+    "report_commit": "b0d3d633c57da52902bab0ad54bb9b8e90131f08",
+    "path": "reviews/qa74-8-20261206/appearance/RUNTIME-003-RESULT.json",
+    "source_sha256": "0f8eb19e6c2292b14b8ce1d30214bd0e89f311ecfb011f453ecab349730a14c2",
+    "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "status": "PASS_SCOPED_HISTORICAL",
+    "same_candidate_reference": true,
+    "not_approved_visual_golden": true,
+    "remote_git_blob": "8984860093f1120d2ff1c14aceb65d684411848f",
+    "local_body_matches_fresh_remote_tree_blob": true
+  },
+  "native_conditions": {
+    "P55": {
+      "route": "/market/",
+      "source_protocol_viewports": [
+        375,
+        768,
+        1280
+      ],
+      "themes": [
+        "dark",
+        "light"
+      ],
+      "required_state": "Native authenticated clean session, storefront initialized, fixed synthetic catalogue/card and image; source protocol asks no document horizontal overflow.",
+      "native_css_pin": "0f25255962dfaa7fff9c74e5273b20dd6b301f3798ef4be0028cd474c1f4fae2"
+    },
+    "P59": {
+      "route": "/admin2/?s=shop_orders",
+      "historical_viewports": [
+        {
+          "width": 1280,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "themes_to_bind_to_owner_reference": [
+        "dark",
+        "light"
+      ],
+      "required_state": "Native approved-role session; exact 18 CSS ready; native Orders response and loaded list/empty state; fonts ready; finite transitions finished; 4 stable frames; same geometry/readiness before and after masked capture.",
+      "table_contract": "Native min-width 980px may scroll inside its wrapper; document overflow and sidebar occlusion are separate criteria."
+    }
+  },
+  "owner_reference_must_fix": [
+    "Exact approved reference file(s) or immutable design revision and SHA-256 per P55/P59 desktop/mobile screen",
+    "Route, selected tab, role, synthetic data/empty-versus-populated state and menu open/closed state",
+    "Theme including approved green source/token mapping; viewport dimensions, DPR, browser/font assets and zoom",
+    "Which dynamic texts, clocks and privacy masks are excluded from comparison and the accepted pixel/geometry tolerance",
+    "Approval identity/date linking those references to candidate/source revision"
+  ],
+  "current_new_images": 0,
+  "source_demos": "Pinned demos can be source comparators but are not automatically accepted goldens; P59 demo uses older CSS and mocks, P55 demo has inline sources and demo routes.",
+  "no_new_browser_or_stand_launched": true,
+  "additional_original_v7_reference_lead": {
+    "receipt": "ORIGINAL-V7-SEARCH.json",
+    "general_mockups": [
+      {
+        "screen": "desktop light",
+        "pixels": [
+          1280,
+          7200
+        ],
+        "sha256": "925e20d0661be60c5cd5b5f7a2e21bcca6f0dda009c16a98d8ad6c2ddc5ccd17"
+      },
+      {
+        "screen": "desktop dark",
+        "pixels": [
+          1280,
+          7200
+        ],
+        "sha256": "a3e2b1fb34edf20384f2a46fe68f46936c9ba27d94b3c16bd4082bd29229ce90"
+      },
+      {
+        "screen": "mobile",
+        "pixels": [
+          375,
+          8600
+        ],
+        "sha256": "36d698b57d7e5023d9cdd70d8d39c070480dd31305ddcfdc84ea9e61fd34378b"
+      }
+    ],
+    "binding": "Native P55/P59 current-candidate approval not found in scanned source; generic v7 UI block mockups and support panel are not silently promoted to goldens.",
+    "visually_reviewed_selected_screens": [
+      "desktop dark 1280x7200",
+      "mobile dark 375x8600"
+    ],
+    "visible_document_date_label": "10.10.2026 (document label, not a capture/acceptance receipt)",
+    "observed_screen_family": "Annotated general v7 components: bonuses, listing submission/cards, promotion and wallet; native P55 storefront/cart and P59 Orders panel not depicted.",
+    "observed_theme": "Dark purple/navy panels, orange-purple CTA and limited cyan/green accents; no depicted green P59 panel.",
+    "mobile_image_limit": "Supplied bitmap ends in section 9; remaining sections cannot be assessed from it.",
+    "comparison_eligibility": "Source specimen reference only. Need owner binding to exact native route/screen/state, CSS revision and accepted viewport before visual equivalence acceptance.",
+    "inspection_receipt": "ORIGINAL-V7-SEARCH.json#/visual_inspection"
+  }
+}

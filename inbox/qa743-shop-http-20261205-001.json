@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "QA74-3 shop native HTTP; separate disposable sandbox; no Timeweb",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "qa743-shop-http-20261205-001",
+      "name": "QA743 shop: native HTTP synthetic acceptance",
+      "code": "\"\"\"Pinned QA74-3 isolated HTTP task; caller secrets never enter the child.\"\"\"\nimport hashlib\nimport json\nimport os\nfrom pathlib import Path\nimport re\nimport subprocess\nimport sys\n\nTASK = 'qa743-shop-http-20261205-001'\n# Materialized by finalize_submission.py after the restore bundle is immutable.\nPINS = {'qa73-commerce-concurrency-input-002.zip': '7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6', 'qa743-shop-input.zip': '8ffefc803512a4cf83cdfbfcae4fa9789629aee83aa7852da6606ae265ac40b8', 'run_qa743_shop.py': 'da5f7c9acb5f1993e2e9b9d3d39cd710efec470039a3f028bb1c1a250790748d', 'wsl_bootstrap.py': 'a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415'}\n\n\ndef require(value, label):\n    if not value:\n        raise RuntimeError(label)\n\n\ndef main():\n    require(sys.platform=='win32' and Path(__file__).name=='_cloud_task.py','WINDOWS_INBOX_REQUIRED')\n    workspace=Path.cwd().resolve()\n    dest=Path(os.environ['CLOUD_TASK_ARTIFACTS']).resolve()\n    require(dest.name=='artifacts' and dest.parent.name==TASK,'INBOX_TASK_CONTEXT')\n    require(len(PINS)==4,'FINALIZED_INPUTS_REQUIRED')\n    for name,pin in PINS.items():\n        p=workspace/name\n        require(p.is_file() and not p.is_symlink() and 0<p.stat().st_size<2000000,'INPUT_BOUND')\n        require(hashlib.sha256(p.read_bytes()).hexdigest()==pin,'INPUT_PIN')\n    allowed={'PATH','SYSTEMROOT','WINDIR','TEMP','TMP','COMSPEC','PATHEXT','USERPROFILE','LOCALAPPDATA','APPDATA',\n        'PROGRAMDATA','PROGRAMFILES','PROGRAMFILES(X86)','PROCESSOR_ARCHITECTURE','PROCESSOR_ARCHITEW6432',\n        'CLOUD_TASK_WORKSPACE','CLOUD_TASK_ARTIFACTS','CLOUD_SANDBOX_HELPERS','GITHUB_WORKSPACE','GITHUB_SHA'}\n    env={k:v for k,v in os.environ.items() if k.upper() in allowed}\n    checkout=Path(os.environ['CLOUD_SANDBOX_HELPERS']).resolve().parent\n    p=subprocess.run(['git','-C',str(checkout),'rev-parse','HEAD'],stdin=subprocess.DEVNULL,\n        stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,env=env,timeout=15)\n    commit=p.stdout.decode('ascii').strip()\n    require(p.returncode==0 and re.fullmatch(r'[a-f0-9]{40}',commit) and\n        (not os.environ.get('GITHUB_SHA') or os.environ['GITHUB_SHA']==commit),'CHECKOUT_COMMIT_PIN')\n    env['QA743_VERIFIED_COMMIT']=commit\n    p=subprocess.run([sys.executable,'-I','-B',str(workspace/'run_qa743_shop.py')],\n        cwd=workspace,stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,\n        env=env,timeout=1725)\n    require(len(p.stdout)<=2048,'WORKER_SUMMARY_BOUND')\n    summary=json.loads(p.stdout)\n    require(set(summary)=={'status','phase','http_steps','wsl_cleanup_ok','reason'},'WORKER_SUMMARY_SHAPE')\n    print(json.dumps({'task_id':TASK,**summary},separators=(',',':')))\n    return p.returncode\n\n\nif __name__=='__main__':\n    try:\n        raise SystemExit(main())\n    except Exception as error:\n        label=str(error) if isinstance(error,RuntimeError) and re.fullmatch(r'[A-Z0-9_]{1,100}',str(error)) else 'INBOX_PRIVATE_ERROR_NO_RAW_OUTPUT'\n        print(json.dumps({'task_id':TASK,'status':'BLOCKED','reason':label},separators=(',',':')))\n        raise SystemExit(2)\n",
+      "files": {
+        "qa73-commerce-concurrency-input-002.zip": {
+          "repository_path": "uploads/qa743-shop-http-20261205-001/qa73-commerce-concurrency-input-002.zip"
+        },
+        "qa743-shop-input.zip": {
+          "repository_path": "uploads/qa743-shop-http-20261205-001/qa743-shop-input.zip"
+        },
+        "run_qa743_shop.py": {
+          "repository_path": "uploads/qa743-shop-http-20261205-001/run_qa743_shop.py"
+        },
+        "wsl_bootstrap.py": {
+          "repository_path": "uploads/qa743-shop-http-20261205-001/wsl_bootstrap.py"
+        }
+      },
+      "env": {},
+      "max_retries": 0,
+      "timeout_seconds": 1800
+    }
+  ]
+}

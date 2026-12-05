@@ -1,0 +1,147 @@
+{
+  "schema": "viksale.qa69.private-rename-probe/v1",
+  "status": "BLOCKED_PRIVATE_RENAME_CAPABILITY",
+  "fixture": false,
+  "stages": [
+    {
+      "stage": "NOREPLACE_EXISTING",
+      "flag": 1,
+      "return_code": -1,
+      "errno": 17,
+      "before": {
+        "a": {
+          "exists": true,
+          "marker_A": true,
+          "marker_B": false,
+          "original_A_identity_matches": true,
+          "original_B_identity_matches": false
+        },
+        "b": {
+          "exists": true,
+          "marker_A": false,
+          "marker_B": true,
+          "original_A_identity_matches": false,
+          "original_B_identity_matches": true
+        },
+        "c": {
+          "exists": false,
+          "marker_A": false,
+          "marker_B": false,
+          "original_A_identity_matches": false,
+          "original_B_identity_matches": false
+        }
+      },
+      "after": {
+        "a": {
+          "exists": true,
+          "marker_A": true,
+          "marker_B": false,
+          "original_A_identity_matches": true,
+          "original_B_identity_matches": false
+        },
+        "b": {
+          "exists": true,
+          "marker_A": false,
+          "marker_B": true,
+          "original_A_identity_matches": false,
+          "original_B_identity_matches": true
+        },
+        "c": {
+          "exists": false,
+          "marker_A": false,
+          "marker_B": false,
+          "original_A_identity_matches": false,
+          "original_B_identity_matches": false
+        }
+      },
+      "postcondition": true
+    },
+    {
+      "stage": "EXCHANGE",
+      "flag": 2,
+      "return_code": -1,
+      "errno": 22,
+      "before": {
+        "a": {
+          "exists": true,
+          "marker_A": true,
+          "marker_B": false,
+          "original_A_identity_matches": true,
+          "original_B_identity_matches": false
+        },
+        "b": {
+          "exists": true,
+          "marker_A": false,
+          "marker_B": true,
+          "original_A_identity_matches": false,
+          "original_B_identity_matches": true
+        },
+        "c": {
+          "exists": false,
+          "marker_A": false,
+          "marker_B": false,
+          "original_A_identity_matches": false,
+          "original_B_identity_matches": false
+        }
+      },
+      "after": {
+        "a": {
+          "exists": true,
+          "marker_A": true,
+          "marker_B": false,
+          "original_A_identity_matches": true,
+          "original_B_identity_matches": false
+        },
+        "b": {
+          "exists": true,
+          "marker_A": false,
+          "marker_B": true,
+          "original_A_identity_matches": false,
+          "original_B_identity_matches": true
+        },
+        "c": {
+          "exists": false,
+          "marker_A": false,
+          "marker_B": false,
+          "original_A_identity_matches": false,
+          "original_B_identity_matches": false
+        }
+      },
+      "postcondition": false
+    }
+  ],
+  "probe_directory_created": true,
+  "probe_directory_retained": true,
+  "probe_directory_creation_attempted": true,
+  "private_marker_bytes_written": 12,
+  "rename_calls": 2,
+  "site_target_writes": false,
+  "original_backup_modified": false,
+  "config_files_accessed": false,
+  "protected_config_db_accessed": false,
+  "directory_listings": false,
+  "application_php_sql_http_mail_executed": false,
+  "unknown_values_or_hashes_exported": false,
+  "automatic_retry_or_compensation": false,
+  "cleanup_attempted": false,
+  "atomic_global_snapshot": false,
+  "errors": [
+    {
+      "context": "PROBE",
+      "phase": "EXCHANGE_FINAL_ANCHOR_5",
+      "reason": "PRIVATE_RENAME_POSTCONDITION_FAILED",
+      "errno": null
+    }
+  ],
+  "old_marker_classification": "INITIAL_A_B",
+  "filesystem": {
+    "return_code": 0,
+    "errno": 0,
+    "type": "0x2fc12fc1",
+    "class": "OTHER"
+  },
+  "reason": "PRIVATE_RENAME_POSTCONDITION_FAILED",
+  "failed_phase": "EXCHANGE_FINAL_ANCHOR_5",
+  "errno": null,
+  "final_phase": "FINAL_CLOSE_6"
+}

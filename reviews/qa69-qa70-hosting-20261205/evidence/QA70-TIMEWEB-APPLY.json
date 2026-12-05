@@ -1,0 +1,44 @@
+{
+  "schema": "viksale.qa70.host-three-file-result/v1",
+  "operation": "qa70-native-login-enable-20261205-001",
+  "mode": "apply",
+  "status": "BLOCKED",
+  "fixture": false,
+  "algorithm": "NOREPLACE_CAPTURE_INSTALL",
+  "temporary_target_absence_possible": true,
+  "whole_pair_atomic": false,
+  "application_executed": false,
+  "sql_executed": false,
+  "http_executed": false,
+  "mail_executed": false,
+  "service_calls_executed": false,
+  "protected_config_db_accessed": false,
+  "host_config_values_exported": false,
+  "database_isolation": "PARTIAL_UNCHANGED",
+  "reason": "NOREPLACE_FAILED",
+  "errno": 22,
+  "failed_phase": "CAPABILITY_NOREPLACE_ABSENT",
+  "phase": "CAPABILITY_NOREPLACE_ABSENT",
+  "target_files_written": false,
+  "target_mutation_attempted": false,
+  "effect_unknown": false,
+  "callback_directory_created": false,
+  "callback_directory_retained_in_backup": false,
+  "backup_retained": true,
+  "unknown_race_compensated": false,
+  "journal_revision": 0,
+  "rename_calls": [
+    {
+      "stage": "CAPABILITY_NOREPLACE_EXISTING",
+      "flag": 1,
+      "return_code": -1,
+      "errno": 17
+    },
+    {
+      "stage": "CAPABILITY_NOREPLACE_ABSENT",
+      "flag": 1,
+      "return_code": -1,
+      "errno": 22
+    }
+  ]
+}

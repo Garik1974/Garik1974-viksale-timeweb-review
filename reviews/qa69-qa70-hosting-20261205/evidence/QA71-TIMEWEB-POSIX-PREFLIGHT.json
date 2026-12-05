@@ -1,0 +1,53 @@
+{
+  "schema": "viksale.qa71.private-posix-preflight/v1",
+  "status": "PASS_PRIVATE_POSIX_CAPABILITY",
+  "calls": [
+    {
+      "stage": "LINK_EXISTING",
+      "errno": 17,
+      "expected_result_observed": true
+    },
+    {
+      "stage": "LINK_ABSENT",
+      "errno": 0,
+      "expected_result_observed": true
+    },
+    {
+      "stage": "RENAME_INTO_FRESH_PRIVATE_DIRECTORY",
+      "errno": 0,
+      "expected_result_observed": true
+    },
+    {
+      "stage": "LINK_CAPTURE_BACK_TO_ABSENT",
+      "errno": 0,
+      "expected_result_observed": true
+    },
+    {
+      "stage": "RELEASE_PRIVATE_CAPTURE_LINK",
+      "errno": 0,
+      "expected_result_observed": true
+    },
+    {
+      "stage": "RELEASE_PRIVATE_STAGE_LINK",
+      "errno": 0,
+      "expected_result_observed": true
+    }
+  ],
+  "private_directory_created": true,
+  "synthetic_bytes_written": 12,
+  "site_targets_accessed": false,
+  "config_db_accessed": false,
+  "old_backups_or_probes_accessed": false,
+  "php_sql_http_mail_executed": false,
+  "public_target_unlink_attempted": false,
+  "private_reference_release_attempted": true,
+  "directory_cleanup_attempted": false,
+  "automatic_retries": false,
+  "private_values_or_hashes_exported": false,
+  "marker_bytes_and_identities_preserved": true,
+  "intermediate_links_observed": 2,
+  "final_marker_links_observed": 1,
+  "private_link_releases": 2,
+  "anchors_stable": true,
+  "private_directory_retained": true
+}

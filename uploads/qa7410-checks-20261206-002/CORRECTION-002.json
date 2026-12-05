@@ -1,0 +1,77 @@
+{
+  "schema": "viksale.qa7410.correction/v1",
+  "revision": "002",
+  "status": "PREPARED_AWAITING_INDEPENDENT_GATE",
+  "case_selection": "FAVICON_ONLY",
+  "reason": "001 favicon4PASS but strict wrapper BLOCKED by post-probe native /api/v7/shop/me response-write SSLEOFError; teardown began before native boot settled.",
+  "actual_001": {
+    "run_id": 47584248654,
+    "result_commit": "c98be3bc81e245471d2b907b3efc5f6215db4e60",
+    "execution_commit": "07145da6f87e692db53eb941e295d3ceb44b3478",
+    "favicon_steps": "4PASS",
+    "aggregate": "BLOCKED_PRESERVED",
+    "native_fatal_requests": 0,
+    "php_sqlstates": [],
+    "gateway_path": "/api/v7/shop/me",
+    "native_status_before_write": 200,
+    "operation": "response-write",
+    "exception_class": "SSLEOFError",
+    "request_started_utc": "2026-12-05T23:47:32.485521+00:00",
+    "probe_finished_utc": "2026-12-05T23:47:32.558291+00:00",
+    "write_failure_utc": "2026-12-05T23:47:32.586914+00:00"
+  },
+  "correction_scope": [
+    "read-only bounded25second native guest boot observation AFTER unchanged favicon probe and BEFORE browser close",
+    "native DOM home/feed plus completed ResourceTiming me/tree/home plus gateway GET200 final rows and zero PHP inflight",
+    "images complete/fonts loaded before teardown; no arbitrary initial delay",
+    "all strict error/mail/auth/source/cleanup assertions retained",
+    "finite manifest selection allows [] meaning favicon-only; metrics worker not invoked"
+  ],
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "candidate_delta_from_001": 0,
+  "native_gateway_and_webdriver_changed": false,
+  "favicon_probe_changed": false,
+  "original_native_or_access_policy_source_changed": false,
+  "extra_application_requests": 0,
+  "DOM_mutations": 0,
+  "metrics_repeated": false,
+  "syntax_validation": {
+    "python_AST_files": 9,
+    "status": "PASS",
+    "embedded_JS_compile_only": "PASS"
+  },
+  "new_bundle": {
+    "version": 1,
+    "task": "execution",
+    "entry_sha256": "5315a4c353e229e0e5d5bf60a5b5055c0a8d52fdf232689897c0cd50417c75b5",
+    "bundle_path": "uploads/qa7410-checks-20261206-002/qa7410-input.zip",
+    "bundle_sha256": "6e1a6348f9131efbbc3be46d5caeb3b31be3022c2c76f14dadbb2165f19aebf5"
+  },
+  "files": [
+    {
+      "path": "dispatch.py",
+      "bytes": 7966,
+      "sha256": "76d8058119ca57d1bcde6b58a391ce61064e5cc297ab70b3c69de3fd3ca212f5"
+    },
+    {
+      "path": "run_cases.py",
+      "bytes": 12725,
+      "sha256": "5315a4c353e229e0e5d5bf60a5b5055c0a8d52fdf232689897c0cd50417c75b5"
+    },
+    {
+      "path": "qa7410-no-install.yml",
+      "bytes": 1217,
+      "sha256": "3e7bd95cdd0a44f8fd66689ed94b2f19d65e4ca086ad03e2e1961c52ef590e98"
+    },
+    {
+      "path": "INPUT-MANIFEST.json",
+      "bytes": 8264,
+      "sha256": "b674bf279037f1f3e61a7c39a7b6bd8de32370a226fb32034647f4c9cc4472a5"
+    },
+    {
+      "path": "qa7410-input.zip",
+      "bytes": 265168,
+      "sha256": "6e1a6348f9131efbbc3be46d5caeb3b31be3022c2c76f14dadbb2165f19aebf5"
+    }
+  ]
+}

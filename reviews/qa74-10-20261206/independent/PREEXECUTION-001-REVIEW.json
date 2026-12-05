@@ -1,0 +1,320 @@
+{
+  "schema": "viksale.qa7410.independent-preexecution-review/v1",
+  "revision": "001",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "scope": "Independent static source/artifact/runtime-boundary review of exact frozen inputs before authorized root execution. Not a runtime acceptance result.",
+  "review_completed_at_utc": "2026-12-05T23:45:42.663086+00:00",
+  "review_completed_at_moscow": "2026-12-06T02:45:42.663086+03:00",
+  "record_written_at_utc": "2026-12-05T23:47:07.659108+00:00",
+  "record_written_at_moscow": "2026-12-06T02:47:07.659108+03:00",
+  "gate_communicated_to_root_before_dispatch": true,
+  "candidate_runtime_result": "PENDING_EXECUTION",
+  "remaining_preexecution_blockers": [],
+  "reviewed_frozen_inputs": [
+    {
+      "path": "runtime/dispatch.py",
+      "bytes": 7962,
+      "sha256": "06682d67005ee1ffa01530ea31ce927406a1af931224a129369146e4573de6a8"
+    },
+    {
+      "path": "runtime/run_cases.py",
+      "bytes": 12365,
+      "sha256": "eeca6155ff8507a0d4467cfdb8449f5e2c105caade691a2930f4ea4616b07cfa"
+    },
+    {
+      "path": "runtime/qa7410-no-install.yml",
+      "bytes": 1213,
+      "sha256": "35eb5bdcd94b9d04904607f6aefd1d857a04c9be6bde732cd3b8af29cfa90ab7"
+    },
+    {
+      "path": "runtime/INPUT-MANIFEST.json",
+      "bytes": 8677,
+      "sha256": "a37f69587aa5062004b9131703fc8ece503dc37ec9c2ae4d5a2f5eba5809e946"
+    },
+    {
+      "path": "runtime/qa7410-input.zip",
+      "bytes": 264053,
+      "sha256": "b122a5183f10a2efaf9480409b94958ca9db9ca46be77571ad1c9441654a920f"
+    }
+  ],
+  "root_freeze": {
+    "path": "runtime/RUNTIME-FREEZE.json",
+    "bytes": 1441,
+    "sha256": "55ae55481483eaa4eccb334f472a8e7cc7bb0a98ee426403afb1b0c00dd32882"
+  },
+  "request": {
+    "path": "runtime/REQUEST-001.json",
+    "bytes": 287,
+    "sha256": "2e8b8405b4ce05e29491d0164f2556bb288179ddcf21665ae28aea23f865924a"
+  },
+  "source_basis": {
+    "report_commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+    "candidate_baseline_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+    "origin_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "fresh_pinned_reads": 18,
+    "baseline_document_reads": 10,
+    "native_body_reads": 7,
+    "candidate_manifest_reads": 1,
+    "exact_native_DDL_substrings": 11,
+    "primary_spool_hashes": 3,
+    "derived_variant_spool_files": 11
+  },
+  "candidate": {
+    "native_files": 141,
+    "sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "baseline140_byte_preserved": true,
+    "only_new_native_file": "assets/img/favicon/favicon.ico",
+    "new_file_bytes": 7522,
+    "new_file_sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+    "root_favicon_alias_created": false,
+    "synthetic_WebP_outside_native_tree": true,
+    "native_auth_or_policy_change": false,
+    "metrics_producers_added_to_application_candidate": false
+  },
+  "checks": [
+    {
+      "id": "SOURCE_AND_PACKAGE",
+      "status": "PASS",
+      "facts": {
+        "payload_members": 43,
+        "archive_entries_with_manifest": 44,
+        "all_bytes_match_frozen_package": true,
+        "Python_AST_files": 9,
+        "author_freezes_exact": true,
+        "new_candidate_descriptor_tree_exact": true,
+        "legacy_gateway_WebDriver_bytes_unchanged": true
+      }
+    },
+    {
+      "id": "NAMESPACE_AND_NO_INSTALL_DESIGN",
+      "status": "PASS",
+      "facts": {
+        "new_finite_workflow": "qa7410-requests/**",
+        "old_dispatcher_touched": false,
+        "existing_capability_failure": "BLOCKED_NO_INSTALL_OR_FALLBACK",
+        "child_entry": "sudo -n env -i unshare --net (no --fork)",
+        "before_workload_checks": [
+          "new netns distinct from dispatcher",
+          "only lo and lo UP",
+          "all routes loopback/no default",
+          "no inherited GitHub/ACTIONS/TOKEN/SECRET env"
+        ],
+        "runtime_measurement": "Required in primary, not yet observed"
+      }
+    },
+    {
+      "id": "METRIC_MODULE_CONTRACTS",
+      "status": "PASS",
+      "facts": {
+        "cases": [
+          "ACT-01",
+          "ADSRC-01",
+          "GROWTH-01"
+        ],
+        "variants": 10,
+        "each_variant": "Separate mysqld datadir/server --skip-networking/private socket + fresh exact DB + fresh PHP-n process",
+        "empty_DB_gate": true,
+        "DDL": "Only selected11exact CREATE blocks; ACT absent none",
+        "helpers": "Native VsDash/config59 + exact root Stat/Core; scoped db/feature/tariff module inputs",
+        "auth_fixtures": false,
+        "unavailable_vs_valid_zero": "Preserved",
+        "source_identity_after_run": "Required",
+        "module_results_do_not_promote_full_P59_availability": true
+      }
+    },
+    {
+      "id": "GUEST_FAVICON",
+      "status": "PASS",
+      "facts": {
+        "browser_actions": "One guest /market/ navigation; native rel=icon; at most1explicit labelled diagnostic GET same canonical href",
+        "no_login_order_or_policy_fixture": true,
+        "accepted_guest_imports": 9,
+        "users_required": 0,
+        "security_families_absent_before_after": true,
+        "exact_commerce_exceptions": [
+          "vs_dash_shop_note",
+          "vs_dash_shop_case"
+        ],
+        "existing_synthetic_commerce_flags": "shop.enabled/dash.enabled/dash.shop_module/dash.iso preserved from accepted seed; no security policy flags",
+        "additional_test_safety_flags": "Online payments/integrations disabled only in disposable guest DB",
+        "automatic_and_diagnostic_requests_separate": true,
+        "real_MIME_status_bytes_hash": "Same captured requestId within each response receipt; gateway correlation pinned",
+        "automatic_body_capture_limit": "If automatic CDP body unavailable, distinct diagnostic response does not become automatic response SHA",
+        "root_route_unchanged": true
+      }
+    },
+    {
+      "id": "DELIVERY_AND_PRIVACY",
+      "status": "PASS",
+      "facts": {
+        "native_delivery_adapter_receiver": "Byte-unchanged existing local FIFO closure",
+        "expected_prebrowser_events": "Exactly2MAIL_DENIED RECIPIENT_OR_PURPOSE before_transport",
+        "browser_mail_events": "Must add0;accepted0",
+        "external_delivery": "Blocked by namespace and disabled PHP functions; measured receipts required",
+        "raw_source_config_messages_OTP_session_credentials_in_result": false,
+        "result_bounds": "PHP<=60000B/faviconprobe<60000B/favwrapper<500000B/coordinator primary<100000B"
+      }
+    },
+    {
+      "id": "CLEANUP_AND_FINITE_FAILURES",
+      "status": "PASS",
+      "facts": {
+        "private_deletion_only_after_ownership": true,
+        "per_case_timeout_continues_other_cases": true,
+        "dispatcher_seconds": 3300,
+        "workflow_seconds": 3600,
+        "owned_DB_drop_and_private_tree_checks": "Required for metric wrappers",
+        "owned_process_namespace_census": "Measured residuals force BLOCKED even after emergency kill",
+        "browser_driver_group_and_runtime_private_cleanup": "Required",
+        "termination": "No final browser/SQL observations on terminated guest path; tracked cleanup then final namespace sweep",
+        "cleanup_PASS_rule": "Only measured successful booleans; no assumed cleanup"
+      }
+    },
+    {
+      "id": "NO_OVERCLAIM",
+      "status": "PASS",
+      "facts": {
+        "historical_QA749_prepared_status": "Preserved, current user now authorizes bounded execution",
+        "historical_QA747_order": "Unchanged and not repeated",
+        "full_old_suites_repeated": false,
+        "ten_unavailable_application_metrics": "Not promoted by isolated module results",
+        "native_browser_consent_paidorders_fullads_clicks_notifications": "Remain outside selected execution",
+        "Timeweb": "HOLD"
+      }
+    }
+  ],
+  "accepted_guest_import_ledger": [
+    {
+      "path": "ddl/qa33/biz_install.sql",
+      "bytes": 21428,
+      "sha256": "3ecb76358e6727acbaa19d45b698c6d792c19cea362a3e744cdb9b59735a144a"
+    },
+    {
+      "path": "ddl/qa33/shop_install.sql",
+      "bytes": 18330,
+      "sha256": "f95cd731b4ae481f79ad229260f374aed3cc14fa93c425819486be534924f23d"
+    },
+    {
+      "path": "ddl/qa33/shop_brand_install.sql",
+      "bytes": 2196,
+      "sha256": "3d63ece79c5a973c6230913af7681beac038e42354c356216a251340fdeef8fb"
+    },
+    {
+      "path": "ddl/qa33/core-dependencies.sql",
+      "bytes": 3251,
+      "sha256": "6af895da8c0a21af77aaeb5f9b8b0160e90ee1515f0847a3de05a64679221e02"
+    },
+    {
+      "path": "ddl/qa33/note.sql",
+      "bytes": 532,
+      "sha256": "8aecac5130fad18c664f32143b976f6de058140f433db60b984def295cb87311"
+    },
+    {
+      "path": "ddl/qa33/case.sql",
+      "bytes": 943,
+      "sha256": "20b21aca08e99fcc9d00a0f72053af7a542b00c28a2ef7ab5a1c17bf3f2245f7"
+    },
+    {
+      "path": "ddl/qa33/complaints-structure.sql",
+      "bytes": 2958,
+      "sha256": "921d1f47d0e51e56086b88c544d17ebab45a4d1db3d4c9d01d6af28bf3022399"
+    },
+    {
+      "path": "ddl/qa33/local-synthetic-seed.sql",
+      "bytes": 1159,
+      "sha256": "65fa83e0b81c970e32dbd6b713b33120cdf56bc69d33ee9a5cf240d0a805c768"
+    },
+    {
+      "path": "ddl/qa63-users.sql",
+      "bytes": 1021,
+      "sha256": "e0b7db5a86c8bcf24877588f3fc27be495afbda21ff92b5bec541e9fdfe85035"
+    }
+  ],
+  "resolved_before_execution_findings": [
+    {
+      "id": "PRE-01",
+      "status": "RESOLVED_BEFORE_EXECUTION",
+      "found_by": "independent /root/device",
+      "issue": "Dispatcher1500s/workflow1800s was shorter than240+10*190=2140s workload deadlines before timeout grace/cleanup. Remaining independent cases could be cut off.",
+      "resolution": "Dispatcher3300s and workflow3600s; explicit2140+440+108+22+590=3300 budget. All finite cases retained.",
+      "draft_dispatch_sha256": "8b1288d4a038ddabed5800854930e7e8386aafb131169e87b784b0a76f292638",
+      "final_dispatch_sha256": "06682d67005ee1ffa01530ea31ce927406a1af931224a129369146e4573de6a8"
+    },
+    {
+      "id": "PRE-02",
+      "status": "RESOLVED_BEFORE_EXECUTION",
+      "found_by": "independent /root/device",
+      "issue": "Metric worker finally could remove args.private after initial ownership scope gate rejected that existing/unsuitable path.",
+      "resolution": "Canonical path under owned qa7410-owned parent checked before mkdir; private_created set only after successful creation; deletion conditional on ownership. Unestablished removal reports null.",
+      "draft_worker_sha256": "b972b467b3aef7166928157a9dda0f480afb8eea3c84614c766ddebb51721546",
+      "final_worker": {
+        "path": "runtime/package/metrics_worker.py",
+        "bytes": 9766,
+        "sha256": "01f51c545a3dac3bcbe5284953604469bdac4f714780678db24e1b9dbda8ae9c"
+      }
+    },
+    {
+      "id": "PRE-03",
+      "status": "RESOLVED_BEFORE_EXECUTION",
+      "found_by": "panel integration sanity, independently confirmed by /root/device",
+      "issue": "Guest postcondition expected empty mail_events although unchanged CGI preflight deliberately emits two MAIL_DENIED before transport.",
+      "resolution": "Exact two auth_code/login_code RECIPIENT_OR_PURPOSE denials retained as prebrowser boundary; after browser all mail events must still equal that boundary and accepted remains0. No suppression or allowance of browser mail.",
+      "draft_worker_sha256": "659dbf2ab2591b1d0d39d0c7b2a6a412a98a09f60471533e7dcf31a6ac970107",
+      "final_worker": {
+        "path": "runtime/package/favicon_worker.py",
+        "bytes": 11656,
+        "sha256": "a08c513009f20e5e2399ee99e68f874a3a8c6d8e8eafbc25c8ddfb1c4401fed4"
+      }
+    },
+    {
+      "id": "PRE-04",
+      "status": "RESOLVED_BEFORE_EXECUTION",
+      "found_by": "independent /root/device after broader table-family guard proposal",
+      "issue": "Broad vs_dash_ absence rule also rejected two native tables already present in accepted first9commerce imports.",
+      "resolution": "Only exact vs_dash_shop_note and vs_dash_shop_case exempted; admins and all other vs_dash_/vs_sec_/vs_admin_/vs_auth_ families must remain absent before and after browser. Native DDL untouched.",
+      "draft_worker_sha256": "1031915d",
+      "draft_hash_scope": "Prefix reported by root; original source expression independently inspected before replacement.",
+      "final_worker": {
+        "path": "runtime/package/favicon_worker.py",
+        "bytes": 11656,
+        "sha256": "a08c513009f20e5e2399ee99e68f874a3a8c6d8e8eafbc25c8ddfb1c4401fed4"
+      }
+    }
+  ],
+  "independent_evidence": [
+    {
+      "path": "independent/BASELINE-READBACK.json",
+      "bytes": 15267,
+      "sha256": "0913c2afea8422f27095866a41435f02fa674595abc19e2bd9dc00f92ddba371"
+    },
+    {
+      "path": "independent/CANDIDATE-BASELINE-CHECK.json",
+      "bytes": 2319,
+      "sha256": "a07bb23e5d82fdda3c3ee4d207e81140e91004e7812fa8a64c61e6dfd4cd55b3"
+    },
+    {
+      "path": "independent/PROBE-SOURCE-REVIEW.json",
+      "bytes": 10080,
+      "sha256": "d89338b72f6c386eeeebe5fcfc82ff70dbe559ffc1d5d1a84e4de08d1c21d62f"
+    },
+    {
+      "path": "independent/FROZEN-INPUT-VERIFICATION.json",
+      "bytes": 2749,
+      "sha256": "9f6b2afc90af211a1f24adcc0a4bb5fd937c48280e0aae8d06567dd40905e64a"
+    }
+  ],
+  "next_gate": "Root publishes these exact inert inputs, verifies full remote bytes, then dispatches one authorized request. Independent actual-result review follows primary receipts. No new permission question is required.",
+  "actions_by_reviewer": {
+    "application_execution": 0,
+    "PHP_execution": 0,
+    "SQL_execution": 0,
+    "browser_execution": 0,
+    "software_installation": 0,
+    "candidate_edits": 0,
+    "remote_dispatch": 0,
+    "Timeweb_actions": 0,
+    "external_delivery": 0,
+    "payments": 0
+  }
+}

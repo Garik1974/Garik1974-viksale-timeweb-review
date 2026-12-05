@@ -1,0 +1,117 @@
+{
+  "schema": "viksale.qa746.exact-inputs/v1",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "baseline_commit": "091b28cd09cf3536104310331c02996f45da9808",
+  "task_id": "qa746-shop-login-browser-20261205-002",
+  "input_files": {
+    "qa73-commerce-concurrency-input-002.zip": {
+      "repository_path": "uploads/qa743-shop-http-20261205-002/qa73-commerce-concurrency-input-002.zip",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6"
+    },
+    "qa65-inputs-v2.zip": {
+      "repository_path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0"
+    },
+    "wsl_bootstrap.py": {
+      "repository_path": "uploads/qa743-shop-http-20261205-002/wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415"
+    },
+    "windows_owned.py": {
+      "repository_path": "uploads/qa746-shop-login-browser-20261205-001/windows_owned.py",
+      "bytes": 5313,
+      "sha256": "37e1f9418a9242f2f7acac732524f657eeb52184c58391f747af79fbed9003ae"
+    },
+    "qa746-attachment.zip": {
+      "repository_path": "uploads/qa746-shop-login-browser-20261205-002/qa746-attachment.zip",
+      "bytes": 44035,
+      "sha256": "911217ef4311fef6847cee693b8b58f601b49fcb426b3659bb7b93e7e9899204"
+    },
+    "run_qa746.py": {
+      "repository_path": "uploads/qa746-shop-login-browser-20261205-002/run_qa746.py",
+      "bytes": 14176,
+      "sha256": "7e4010bb6118994b6901e7f5598ada21f4dcfc573e62b4cb4b90d2f7d893239a"
+    }
+  },
+  "attachment": {
+    "schema": "viksale.qa746.browser-input/v1",
+    "source_baseline_commit": "091b28cd09cf3536104310331c02996f45da9808",
+    "purpose": "native customer/staff browser login and linked synthetic COD order only",
+    "raw_native_application_source_included": false,
+    "fixture_policy": "NATIVE_PASSWORD_AND_OWN_STAFF_OTP_SEC_DEV_CODE_0",
+    "original_default_device_policy_not_accepted": true,
+    "files": [
+      {
+        "path": "browser/chrome_flow.py",
+        "bytes": 33387,
+        "sha256": "da25948f8b6866ee732c1cfb3a3be7240d107fdb749af5d00465e1bfef510c5b"
+      },
+      {
+        "path": "environment/FULL-SOURCE-PINS.json",
+        "bytes": 23768,
+        "sha256": "5558bdbf697ff398159cdd987e814ca85a250524434c69f3ce7aa5cd62166417"
+      },
+      {
+        "path": "environment/SQL-PROVENANCE.json",
+        "bytes": 1227,
+        "sha256": "c42cbaafd3c0c2c2b7dce11f2e75b52fc1d58581ecf1d7a029616208676c8190"
+      },
+      {
+        "path": "environment/baseline_shop_runtime.py",
+        "bytes": 11745,
+        "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97"
+      },
+      {
+        "path": "environment/customer-auth-ddl.sql",
+        "bytes": 4319,
+        "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2"
+      },
+      {
+        "path": "environment/linux_flow.py",
+        "bytes": 30943,
+        "sha256": "02358e3a4b9aa3718e9d5a96fb6bec787f56520caabb09072dfa28e77366f1e1"
+      },
+      {
+        "path": "environment/mail_preflight.php",
+        "bytes": 2493,
+        "sha256": "1be839cd66885cba6fd566fb25740f58544726ae10634afe43ee81871f345980"
+      },
+      {
+        "path": "environment/mail_receiver.py",
+        "bytes": 5544,
+        "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a"
+      },
+      {
+        "path": "environment/native-observer.php",
+        "bytes": 8860,
+        "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482"
+      },
+      {
+        "path": "environment/synthetic-fixture-supplement.sql",
+        "bytes": 1774,
+        "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b"
+      }
+    ]
+  },
+  "task_entry_sha256": "92a8b54514e2e71156b7633f14cae4e688bcaf0dcf45c1610e1da6054042977b",
+  "inbox_sha256": "d2ca8b5d80a95762f32a5d848a6d4f77ffbc7508692be663b6a0ed42de10bdab",
+  "new_uploads": [
+    {
+      "path": "uploads/qa746-shop-login-browser-20261205-002/qa746-attachment.zip",
+      "bytes": 44035,
+      "sha256": "911217ef4311fef6847cee693b8b58f601b49fcb426b3659bb7b93e7e9899204",
+      "git_blob_sha1": "9c3b6c908ba1aa0b81818e53a5574e8aaf05533a"
+    },
+    {
+      "path": "uploads/qa746-shop-login-browser-20261205-002/run_qa746.py",
+      "bytes": 14176,
+      "sha256": "7e4010bb6118994b6901e7f5598ada21f4dcfc573e62b4cb4b90d2f7d893239a",
+      "git_blob_sha1": "28cf7d022821c6e4f67092735a5836b2dcafa52d"
+    }
+  ],
+  "reused_archives_not_republished": true,
+  "environment": "AGREED_FRESH_WINDOWS_WSL1_SANDBOX",
+  "timeweb_admission": "HOLD_UNCHANGED"
+}

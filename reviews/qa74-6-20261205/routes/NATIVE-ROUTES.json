@@ -1,0 +1,264 @@
+{
+  "schema": "viksale.qa746.native-routes.v1",
+  "base_commit": "091b28cd09cf3536104310331c02996f45da9808",
+  "checked_at_utc": "2026-12-05T20:04:58.448838+00:00",
+  "checked_at_moscow": "2026-12-05T23:04:58.448838+03:00",
+  "environment": "local read-only authorized source review",
+  "runtime_executed": false,
+  "source_integrity": "136/136 SHA256 matches QA745 source manifest",
+  "native_routes": [
+    {
+      "id": "CUSTOMER_FORM",
+      "method": "GET",
+      "path": "/login?back=/market/",
+      "native_entry": "index.php:36-44 -> templates/auth-original-page.php",
+      "status": "PASS",
+      "meaning": "source mapping confirmed only",
+      "dom": [
+        "[data-vse] [data-f=id]",
+        "[data-f=privacy]",
+        "[data-f=go1]",
+        "[data-f=code]",
+        "[data-f=go2]"
+      ],
+      "assets": [
+        "assets/auth-original/vs-ui-original.js",
+        "js/vs-enter.min.js"
+      ],
+      "missing_assets": [
+        "assets/auth-original/original-shell.css",
+        "assets/auth-original/theme-button.js"
+      ]
+    },
+    {
+      "id": "CUSTOMER_SEND",
+      "method": "POST",
+      "path": "/api/v7/auth/enter/send",
+      "native_entry": "index.php -> api/v7/lk-enter.php -> VsPublicAuthAdapter/vseMailCodeSend -> vseMailSend -> vsMailSystem",
+      "status": "PASS",
+      "meaning": "native caller/source mapping confirmed only; delivery proof required separately",
+      "payload_field_names": [
+        "login",
+        "privacy"
+      ],
+      "mail_kind": "auth_code",
+      "gates": [
+        "feature.lk_reg.enter_window",
+        "native JSON input and CSRF",
+        "Origin exactly https://HTTP_HOST",
+        "private 32-byte pepper",
+        "known synthetic active user / contact proof"
+      ]
+    },
+    {
+      "id": "CUSTOMER_CHECK",
+      "method": "POST",
+      "path": "/api/v7/auth/enter/check",
+      "native_entry": "index.php -> lk-enter.php -> vseMailCodeCheck -> vsaoLoginProof -> vseAfterProof -> vsrLogin",
+      "status": "PASS",
+      "meaning": "source mapping confirmed only",
+      "payload_field_names": [
+        "login",
+        "code",
+        "back"
+      ],
+      "success": "native session regenerated and native uid established; must not seed or inject sessions",
+      "account_requirements": [
+        "users.status=active",
+        "users.deleted_at IS NULL",
+        "matching email with nonempty email_verified_at"
+      ]
+    },
+    {
+      "id": "STAFF_FORM",
+      "method": "GET",
+      "path": "/admin2/login.php?back=/admin2/?s=shop_orders",
+      "native_entry": "admin2/login.php -> bootstrap/VsDashAccess -> native dashboard JS",
+      "status": "PASS",
+      "meaning": "source mapping confirmed only",
+      "labels": [
+        "Логин или почта",
+        "Пароль",
+        "Код из письма, 6 цифр"
+      ],
+      "configuration_gates": [
+        "feature.dash.enabled=1",
+        "feature.dash.iso=1",
+        "setup_mode=0",
+        "ordinary synthetic moderator role",
+        "no trusted-device or chief bypass"
+      ]
+    },
+    {
+      "id": "STAFF_PASSWORD",
+      "method": "POST",
+      "path": "/admin2/api/login?action=password",
+      "native_entry": "native VSAG_CTX bridge -> index.php -> admin-login.php -> password verification -> vsagLoginChecks -> vsdCodeSend(login) -> vsdMailSystem -> vsMailSystem",
+      "status": "PASS",
+      "meaning": "source mapping confirmed only; delivery proof required separately",
+      "payload_field_names": [
+        "login",
+        "password"
+      ],
+      "mail_kind": "login_code",
+      "gates": [
+        "native admin session bridge",
+        "CSRF",
+        "staff email in vs_dash_staff",
+        "active staff and native password verification",
+        "active synthetic pass if sec_level=recommended",
+        "sec_sms=off; no configured external notice destinations"
+      ]
+    },
+    {
+      "id": "STAFF_CODE",
+      "method": "POST",
+      "path": "/admin2/api/login?action=code",
+      "native_entry": "admin-login.php -> native pending session -> vsdCodeCheck -> vsdlFinish",
+      "status": "PASS",
+      "meaning": "source mapping confirmed only",
+      "payload_field_names": [
+        "code"
+      ],
+      "success": "native staff session; no seeded-session acceptance"
+    },
+    {
+      "id": "P55_PRODUCT",
+      "method": "GET",
+      "path": "/market/p/<main-product-id>/?v=32055",
+      "native_entry": "VsPublicBrowse -> templates/market.php -> js/vs-shop.min.js -> GET /api/v7/shop/product?id=<id>",
+      "status": "PASS",
+      "meaning": "source mapping confirmed only",
+      "dom": [
+        "[data-act=toCart]"
+      ],
+      "notes": "Native product JS selects variant from query v if present, otherwise default/in-stock; main ID must come from actual synthetic fixture. Original QA33 no-variant seed product/main=32055."
+    },
+    {
+      "id": "P55_ADD_CART",
+      "method": "POST",
+      "path": "/api/v7/shop/cart-set",
+      "native_entry": "native product button -> ACT.toCart -> setQty -> VsPublicBrowse -> shop.php/vssA_cart_set",
+      "status": "PASS",
+      "meaning": "source mapping confirmed only",
+      "payload_field_names": [
+        "pid",
+        "qty"
+      ],
+      "next": "Use native data-nav cart link /market/cart/ from active SPA; do not force a direct full-page GET."
+    },
+    {
+      "id": "P55_QUOTE",
+      "method": "POST",
+      "path": "/api/v7/shop/quote",
+      "native_entry": "native js/vs-shop.min.js quote() -> no matching VsPublicBrowse route -> index API 404 fallback",
+      "status": "BLOCKED",
+      "meaning": "missing native routing binding; observe real browser failure without adding a route",
+      "handler_exists": "shop.php/vssA_quote",
+      "expected_effect": "quote error path does not call paintCo, so COD/checkout controls may be absent",
+      "minimal_next_step": "Separate reviewed routing candidate exposing native quote under its intended method/guards, pin and browser-test separately; do not alter QA746 baseline."
+    },
+    {
+      "id": "P55_CHECKOUT",
+      "method": "POST",
+      "path": "/api/v7/shop/checkout",
+      "native_entry": "VsPublicBrowse -> shop.php/vssA_checkout",
+      "status": "PASS",
+      "meaning": "route source exists; linked browser checkout still blocked until earlier quote succeeds",
+      "native_controls": [
+        "[data-chg=pay][value=on_receipt]",
+        "[data-chg=dlv][value=pickup]",
+        "[data-chg=agree]",
+        "[data-act=order]"
+      ]
+    },
+    {
+      "id": "P55_DONE_INFO",
+      "method": "GET",
+      "path": "/api/v7/shop/checkout-info?id=<checkout-id>",
+      "native_entry": "native JS done page -> no matching VsPublicBrowse route -> API 404 fallback",
+      "status": "BLOCKED",
+      "meaning": "missing native routing binding",
+      "handler_exists": "shop.php/vssA_checkout_info",
+      "minimal_next_step": "Include this intended native route in a separately reviewed routing candidate."
+    },
+    {
+      "id": "P55_DIRECT_CART_DONE",
+      "method": "GET",
+      "path": "/market/cart/ or /market/done/<checkout-id>/",
+      "native_entry": "not included in VsPublicBrowse page regex",
+      "status": "BLOCKED",
+      "meaning": "direct-load/deep-link mapping absent; SPA navigation has separate behavior and must be tried normally",
+      "minimal_next_step": "Separate reviewed deep-link page routing candidate; do not use direct GET to manufacture a blocker before the actual SPA step."
+    },
+    {
+      "id": "P59_ORDERS_PAGE",
+      "method": "GET",
+      "path": "/admin2/?s=shop_orders",
+      "native_entry": "admin2/index.php -> admin2/_layout.php -> vs-dash-shop.min.js",
+      "status": "PASS",
+      "meaning": "source mapping confirmed only",
+      "api": "/admin2/api/dash-shop?action=orders",
+      "dom": [
+        "span.vds-t1"
+      ]
+    },
+    {
+      "id": "P59_ORDER_CARD",
+      "method": "GET",
+      "path": "/admin2/api/dash-shop?action=order&id=<order-number>",
+      "native_entry": "native row open -> Ot -> Ct; index admin2 wildcard -> admin-dash-shop.php",
+      "status": "PASS",
+      "meaning": "source mapping confirmed only; same-order runtime comparison depends on native customer checkout",
+      "dom": [
+        "div.vds-rec__top > h2",
+        "div.vds-rec__meta"
+      ],
+      "heading": "Заказ <number>",
+      "new_status_label": "ждёт подтверждения",
+      "cod_label": "Оплата: при получении — продавцу",
+      "final_page_url": "/admin2/?s=shop_orders",
+      "url_note": "Opening a card in native code does not add order ID to the page URL."
+    }
+  ],
+  "public_shop_router": {
+    "source": "lib/VsPublicBrowse.php:5-23",
+    "post_actions": [
+      "checkout",
+      "cart-set"
+    ],
+    "read_actions": [
+      "me",
+      "tree",
+      "list",
+      "home",
+      "cards",
+      "compare",
+      "suggest",
+      "product",
+      "reviews",
+      "questions",
+      "seller",
+      "doc",
+      "cart-count",
+      "fav-ids",
+      "orders",
+      "cart"
+    ],
+    "fallback": "index.php:160-163 returns HTTP 404 JSON API route not found for unhandled /api/v7/*"
+  },
+  "mail_attachment_boundary": {
+    "native_function": "vsMailSystem(string recipient,string subject,string text,array options)",
+    "native_module_guard": "lib/VsMailSystem.php definitions only if function not already defined; _lk_common conditional require",
+    "allowed_test_change": "Harness-only preload adapter intercepts the unchanged native function boundary; it must fail closed for unsupported kind/recipient and prove local-only delivery for auth_code and login_code before native send",
+    "forbidden_substitutions": [
+      "seeded or injected login session",
+      "direct checkout handler API bypass",
+      "new synthetic UI",
+      "new quote/checkout-info native mappings inside baseline",
+      "application PHP edits"
+    ]
+  },
+  "mail_delivery_scope": "Source caller mapping is PASS. Local sink acceptance, egress denial, receipt counts and both browser logins must be evidenced by the environment/browser branch; not asserted by source review.",
+  "timeweb_readiness": "HOLD unchanged; no Timeweb use in QA746"
+}

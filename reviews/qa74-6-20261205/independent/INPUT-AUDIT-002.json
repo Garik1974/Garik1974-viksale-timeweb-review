@@ -1,0 +1,63 @@
+{
+  "schema": "viksale.qa746.independent-input-audit/v1",
+  "attempt": "002",
+  "status": "PASS",
+  "scope": "READ_ONLY_BYTE_AND_SOURCE_REVIEW_NO_APPLICATION_EXECUTION",
+  "reviewer": "qa746_independent",
+  "reviewed_at_utc": "2026-12-05T20:20:55.352518+00:00",
+  "reviewed_at_msk": "2026-12-05T23:20:55.352518+03:00",
+  "checks": [
+    {
+      "check": "Second attachment exact bytes",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Ten frozen members exactly match manifest",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Only explicit fixture and diagnostic harness changed",
+      "status": "PASS",
+      "facts": {
+        "changed_members": [
+          "environment/linux_flow.py",
+          "environment/synthetic-fixture-supplement.sql"
+        ]
+      }
+    },
+    {
+      "check": "Native136 pins, browser and mail boundary unchanged",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Explicit fixture policy preserves ordinary native OTP",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Diagnostics only export bounded safe labels",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Second task, runner and entry exactly pinned",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Fresh single worker without automatic retry, original archives reused",
+      "status": "PASS",
+      "facts": {}
+    }
+  ],
+  "counts": {
+    "PASS": 8,
+    "BLOCKED": 0
+  },
+  "runtime_acceptance_claimed": false,
+  "default_device_challenge_001": "BLOCKED_NOT_REPLACED",
+  "timeweb_admission": "HOLD_UNCHANGED"
+}

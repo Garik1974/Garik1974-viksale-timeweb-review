@@ -1,0 +1,176 @@
+{
+  "schema": "viksale.qa746.independent-runtime-and-report-audit/v1",
+  "run": 47564856531,
+  "attempt": "002",
+  "status": "PASS",
+  "scope": "EVIDENCE_AND_REPORT_CONSISTENCY_ONLY_APPLICATION_REMAINS_BLOCKED",
+  "reviewer": "qa746_independent",
+  "reviewed_at_utc": "2026-12-05T20:33:43.040030+00:00",
+  "reviewed_at_msk": "2026-12-05T23:33:43.040030+03:00",
+  "primary": "evidence/002/QA746-EXECUTOR-RESULT.json",
+  "checks": [
+    {
+      "check": "Primary artifact exact hash",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Pinned checkout and attachment",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Original 136 application bytes unchanged",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Measured versions and required modules",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Both purpose preflight precedes browser and sends",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Web CGI local-only controls measured",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Denied recipients rejected before transport",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Both actual native callers delivered to closed receiver",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Receiver remains FIFO-only RAM storage",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Explicit ordinary staff policy, no prepared session",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Staff real password and own code authenticate protected P59",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "P59 Shop screen and protected order-list API observed",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Customer authenticated server evidence does not promote browser timeout",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Quote and checkout not attempted in 002",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Zero created orders, items, checkout and reserve",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Ancillary P59 three fatal requests retained despite empty classifier",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Six native PASS steps have limited environment scope",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Browser 16 statuses and counts preserved",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "No native route rewrite or direct API bypass",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Browser proxy scope is bounded, no host-firewall claim",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Owned sandbox cleanup confirmed",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "No Timeweb, external send, payment, working data or old suite",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Primary evidence contains no code, password, session or address payload",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "All 32 report rows retain primary facts/status/attempts",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Every row has matching immutable source and JSON pointer",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "All row and run MSK timestamps match UTC plus03",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Both execution receipts and primary hashes match report",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Both exact input receipts match report index",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Report matrix retains run-specific login and default policy scope",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Missing P59 module next step rejects incompatible Board replacement",
+      "status": "PASS",
+      "facts": {}
+    }
+  ],
+  "counts": {
+    "PASS": 30,
+    "BLOCKED": 0
+  },
+  "must_fix": [],
+  "application": {
+    "customer_002_browser_readiness": "BLOCKED",
+    "staff_002_ordinary_policy_login": "PASS",
+    "default_device_001": "BLOCKED",
+    "linked_order": "BLOCKED",
+    "full_dashboard": "BLOCKED",
+    "Timeweb_admission": "HOLD_UNCHANGED"
+  }
+}

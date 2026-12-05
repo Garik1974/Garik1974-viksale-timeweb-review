@@ -1,0 +1,29 @@
+{
+  "schema": "viksale.qa746.independent-link-correction/v1",
+  "status": "PASS",
+  "reviewed_at_utc": "2026-12-05T20:36:55.986882+00:00",
+  "reviewed_at_msk": "2026-12-05T23:36:55.986882+03:00",
+  "scope": "TWO_RELATIVE_HREF_REPLACEMENTS_ONLY",
+  "file": "browser/RUNTIME-ANALYSIS.md",
+  "previous_sha256": "656291f3802dc9f8bbb0f6afea0b089c5ec246de9e3a987d4b6711e835d31be3",
+  "previous_bytes": 26545,
+  "current_sha256": "761f96d04a49ae48ac907b815340f8dcb095dcd49bd696bcb814e2c875b6ffdb",
+  "current_bytes": 26539,
+  "changes": [
+    {
+      "before": "../submission/INPUT-RECEIPT.json",
+      "after": "../runtime/INPUT-RECEIPT.json",
+      "occurrences": 1
+    },
+    {
+      "before": "../submission-002/INPUT-RECEIPT.json",
+      "after": "../runtime-002/INPUT-RECEIPT.json",
+      "occurrences": 1
+    }
+  ],
+  "exact_previous_bytes_hash_reconstructed_by_reversing_only_two_links": true,
+  "functional_fact_changes": false,
+  "application_or_browser_runs": 0,
+  "other_checks_repeated": false,
+  "must_fix": []
+}

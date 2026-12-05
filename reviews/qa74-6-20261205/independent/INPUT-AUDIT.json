@@ -1,0 +1,219 @@
+{
+  "schema": "viksale.qa746.independent-input-audit/v1",
+  "status": "PASS",
+  "reviewer": "qa746_independent",
+  "scope": "READ_ONLY_BYTE_AND_SOURCE_REVIEW_NO_APPLICATION_EXECUTION",
+  "reviewed_at_utc": "2026-12-05T20:16:54.096457+00:00",
+  "reviewed_at_msk": "2026-12-05T23:16:54.096457+03:00",
+  "checks": [
+    {
+      "check": "Frozen attachment byte pin",
+      "status": "PASS",
+      "evidence": [
+        "submission/INPUT-RECEIPT.json"
+      ],
+      "facts": {
+        "sha256": "ac318d78bf0cdafb3f2923a2c9c54512cbc2a19e27cd8680c45914a9c21163a8",
+        "bytes": 42973
+      }
+    },
+    {
+      "check": "All attachment members match local and frozen manifest",
+      "status": "PASS",
+      "evidence": [
+        "submission/qa746-attachment.zip",
+        "submission/INPUT-RECEIPT.json"
+      ],
+      "facts": {
+        "matched": 10,
+        "expected": 10,
+        "no_private_source": true
+      }
+    },
+    {
+      "check": "No original source bodies or source archives inside new attachment",
+      "status": "PASS",
+      "evidence": [
+        "submission/qa746-attachment.zip"
+      ],
+      "facts": {}
+    },
+    {
+      "check": "Pinned runtime run_qa746.py",
+      "status": "PASS",
+      "evidence": [
+        "runtime/run_qa746.py",
+        "submission/INPUT-RECEIPT.json"
+      ],
+      "facts": {
+        "sha256": "1f9dc6ae735cab028389cac7b133c0680ef78e8d1cd1d3b21091b9d37c404bdd"
+      }
+    },
+    {
+      "check": "Pinned runtime windows_owned.py",
+      "status": "PASS",
+      "evidence": [
+        "runtime/windows_owned.py",
+        "submission/INPUT-RECEIPT.json"
+      ],
+      "facts": {
+        "sha256": "37e1f9418a9242f2f7acac732524f657eeb52184c58391f747af79fbed9003ae"
+      }
+    },
+    {
+      "check": "Pinned runtime wsl_bootstrap.py",
+      "status": "PASS",
+      "evidence": [
+        "runtime/wsl_bootstrap.py",
+        "submission/INPUT-RECEIPT.json"
+      ],
+      "facts": {
+        "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415"
+      }
+    },
+    {
+      "check": "Exact inline task and final inbox",
+      "status": "PASS",
+      "evidence": [
+        "runtime/task_entry.py",
+        "submission/INPUT-RECEIPT.json"
+      ],
+      "facts": {
+        "workers": 1,
+        "automatic_retries": 0
+      }
+    },
+    {
+      "check": "QA65 source archives immutable",
+      "status": "PASS",
+      "evidence": [
+        "routes/INPUT-PINS.json"
+      ],
+      "facts": {
+        "outer_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+        "inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7"
+      }
+    },
+    {
+      "check": "All native source bytes match QA745, routes and environment",
+      "status": "PASS",
+      "evidence": [
+        "routes/INPUT-PINS.json",
+        "environment/FULL-SOURCE-PINS.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/091b28cd09cf3536104310331c02996f45da9808/reviews/qa74-5-20261205/shop/SOURCE-PINS.json"
+      ],
+      "facts": {
+        "matched": 136,
+        "expected": 136
+      }
+    },
+    {
+      "check": "Commerce archive pinned",
+      "status": "PASS",
+      "evidence": [
+        "submission/INPUT-RECEIPT.json"
+      ],
+      "facts": {}
+    },
+    {
+      "check": "Accepted 46 native commerce files match full136",
+      "status": "PASS",
+      "evidence": [
+        "routes/INPUT-PINS.json"
+      ],
+      "facts": {
+        "matched": 46
+      }
+    },
+    {
+      "check": "27 commerce DDL inputs pinned",
+      "status": "PASS",
+      "evidence": [
+        "submission/INPUT-RECEIPT.json"
+      ],
+      "facts": {
+        "sql_count": 27
+      }
+    },
+    {
+      "check": "Five auth CREATE blocks are original exact bytes",
+      "status": "PASS",
+      "evidence": [
+        "environment/customer-auth-ddl.sql",
+        "environment/SQL-PROVENANCE.json",
+        "environment/PREPARATION.md"
+      ],
+      "facts": {
+        "matched": 5
+      }
+    },
+    {
+      "check": "Synthetic users supplement explicitly bounded",
+      "status": "PASS",
+      "evidence": [
+        "environment/synthetic-fixture-supplement.sql",
+        "environment/SQL-PROVENANCE.json"
+      ],
+      "facts": {}
+    },
+    {
+      "check": "Browser frozen hash and syntax",
+      "status": "PASS",
+      "evidence": [
+        "browser/chrome_flow.py",
+        "browser/SOURCE-PINS.json"
+      ],
+      "facts": {
+        "sha256": "da25948f8b6866ee732c1cfb3a3be7240d107fdb749af5d00465e1bfef510c5b"
+      }
+    },
+    {
+      "check": "No session injection or direct API test submission",
+      "status": "PASS",
+      "evidence": [
+        "browser/chrome_flow.py"
+      ],
+      "facts": {}
+    },
+    {
+      "check": "Fresh distinct browser contexts",
+      "status": "PASS",
+      "evidence": [
+        "browser/chrome_flow.py"
+      ],
+      "facts": {}
+    },
+    {
+      "check": "Independent staff chain continues after customer/order",
+      "status": "PASS",
+      "evidence": [
+        "browser/chrome_flow.py"
+      ],
+      "facts": {}
+    },
+    {
+      "check": "Native quote and checkout-info route gap confirmed",
+      "status": "PASS",
+      "evidence": [
+        "routes/NATIVE-ROUTES.json",
+        "routes/REPORT.md"
+      ],
+      "facts": {}
+    },
+    {
+      "check": "Missing original auth resources recorded",
+      "status": "PASS",
+      "evidence": [
+        "routes/REPORT.md"
+      ],
+      "facts": {}
+    }
+  ],
+  "counts": {
+    "PASS": 20,
+    "BLOCKED": 0
+  },
+  "runtime_result_received": false,
+  "runtime_acceptance_claimed": false,
+  "timeweb_admission": "HOLD_UNCHANGED"
+}

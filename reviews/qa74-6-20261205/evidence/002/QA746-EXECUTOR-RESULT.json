@@ -1,0 +1,2371 @@
+{
+  "schema": "viksale.qa746.executor/v1",
+  "status": "BLOCKED",
+  "phase": "COMPLETE",
+  "task_id": "qa746-shop-login-browser-20261205-002",
+  "started_at_utc": "2026-12-05T20:21:19.582667+00:00",
+  "environment": "FRESH_WINDOWS_VM_OWNED_WSL1_REAL_CHROME",
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "inherited_credentials_forwarded": false,
+  "windows_features_or_defaults_changed": false,
+  "workflow_changed": false,
+  "source_application_modified": false,
+  "seeded_sessions": false,
+  "board_or_concurrency_suite_repeated": false,
+  "wsl_cleanup_ok": true,
+  "provider_questions_sent": false,
+  "timeweb_admission": "HOLD",
+  "apt_requested_packages": [
+    "ca-certificates",
+    "openssl",
+    "mysql-server-core-8.0",
+    "mysql-client-core-8.0",
+    "php8.3-cli",
+    "php8.3-cgi",
+    "php8.3-mysql",
+    "php8.3-mbstring",
+    "php8.3-gd"
+  ],
+  "workflow_commit": "0df039180cc9a4f4e97a2ee7c3efb43e813c5253",
+  "windows_version": "10.0.26100",
+  "windows_python_version": "3.12.10",
+  "attachment_sha256": "911217ef4311fef6847cee693b8b58f601b49fcb426b3659bb7b93e7e9899204",
+  "source_archive_pins": {
+    "qa73-commerce-concurrency-input-002.zip": {
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6"
+    },
+    "qa65-inputs-v2.zip": {
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0"
+    }
+  },
+  "rootfs_sha256": "2a790896740b14d637dbdc583cce1ba081ac53b9e9cdb46dc09a2f73abbd9934",
+  "rootfs_sha256_verified": true,
+  "browser": {
+    "schema": "viksale.qa746.browser-flow/v1",
+    "status": "BLOCKED",
+    "phase": "COMPLETE",
+    "started_at_utc": "2026-12-05T20:24:16.734434+00:00",
+    "environment": "OWNED_WINDOWS_CHROME_TO_FRESH_WSL_LOOPBACK",
+    "steps": [
+      {
+        "step": "CUSTOMER_NATIVE_LOGIN_FORM",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T20:24:25.380849+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T20:24:26.087929+00:00",
+        "facts": {
+          "http": 200,
+          "native_widget": true,
+          "native_js_control": true,
+          "route": "/login"
+        }
+      },
+      {
+        "step": "CUSTOMER_CLOSED_MAIL_PRECONDITION",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T20:24:26.087929+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T20:24:26.087929+00:00",
+        "facts": {
+          "native_call_confirmed": true,
+          "local_only": true,
+          "out_of_list_denied_before_transport": true
+        }
+      },
+      {
+        "step": "CUSTOMER_NATIVE_CODE_SEND",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T20:24:26.087929+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T20:24:26.507826+00:00",
+        "facts": {
+          "http": 200,
+          "native_code_form_visible": true,
+          "demo_code_absent": true
+        }
+      },
+      {
+        "step": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+        "status": "BLOCKED",
+        "started_at_utc": "2026-12-05T20:24:26.507826+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T20:24:51.517693+00:00",
+        "reason": "CUSTOMER_CODE_CHECK_UI_BLOCKED",
+        "minimum_next_step": "Resolve native check/redirect or required synthetic account schema; keep code handling native.",
+        "exception_class": "TimeoutError"
+      },
+      {
+        "step": "P55_NATIVE_STOREFRONT_AFTER_LOGIN",
+        "status": "BLOCKED",
+        "started_at_utc": "2026-12-05T20:24:51.517693+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T20:24:51.517693+00:00",
+        "reason": "CUSTOMER_AUTH_DEPENDENCY",
+        "minimum_next_step": "Complete the failed customer native login step first."
+      },
+      {
+        "step": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "status": "BLOCKED",
+        "attempted": false,
+        "reason": "UPSTREAM_DEPENDENCY_NOT_SATISFIED",
+        "minimum_next_step": "Resolve the first preceding failed step in this actor chain; preserve independent actor results and do not bypass native UI/auth.",
+        "finished_at_utc": "2026-12-05T20:24:55.107427+00:00"
+      },
+      {
+        "step": "P55_NATIVE_CART_AND_QUOTE",
+        "status": "BLOCKED",
+        "attempted": false,
+        "reason": "UPSTREAM_DEPENDENCY_NOT_SATISFIED",
+        "minimum_next_step": "Resolve the first preceding failed step in this actor chain; preserve independent actor results and do not bypass native UI/auth.",
+        "finished_at_utc": "2026-12-05T20:24:55.107427+00:00"
+      },
+      {
+        "step": "P55_NATIVE_COD_CHECKOUT",
+        "status": "BLOCKED",
+        "attempted": false,
+        "reason": "UPSTREAM_DEPENDENCY_NOT_SATISFIED",
+        "minimum_next_step": "Resolve the first preceding failed step in this actor chain; preserve independent actor results and do not bypass native UI/auth.",
+        "finished_at_utc": "2026-12-05T20:24:55.107427+00:00"
+      },
+      {
+        "step": "P55_NATIVE_CHECKOUT_CONFIRMATION",
+        "status": "BLOCKED",
+        "attempted": false,
+        "reason": "UPSTREAM_DEPENDENCY_NOT_SATISFIED",
+        "minimum_next_step": "Resolve the first preceding failed step in this actor chain; preserve independent actor results and do not bypass native UI/auth.",
+        "finished_at_utc": "2026-12-05T20:24:55.107427+00:00"
+      },
+      {
+        "step": "P55_NATIVE_ORDER_VISIBLE",
+        "status": "BLOCKED",
+        "attempted": false,
+        "reason": "UPSTREAM_DEPENDENCY_NOT_SATISFIED",
+        "minimum_next_step": "Resolve the first preceding failed step in this actor chain; preserve independent actor results and do not bypass native UI/auth.",
+        "finished_at_utc": "2026-12-05T20:24:55.107427+00:00"
+      },
+      {
+        "step": "STAFF_NATIVE_LOGIN_FORM",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T20:24:51.517693+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T20:24:52.243653+00:00",
+        "facts": {
+          "http": 200,
+          "native_form": true,
+          "native_api": "/admin2/api/login"
+        }
+      },
+      {
+        "step": "STAFF_CLOSED_MAIL_PRECONDITION",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T20:24:52.243653+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T20:24:52.243653+00:00",
+        "facts": {
+          "native_call_confirmed": true,
+          "local_only": true,
+          "out_of_list_denied_before_transport": true
+        }
+      },
+      {
+        "step": "STAFF_NATIVE_PASSWORD_AND_CODE_SEND",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T20:24:52.243653+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T20:24:52.595183+00:00",
+        "facts": {
+          "http": 200,
+          "ordinary_password_to_code": true,
+          "demo_code_absent": true,
+          "native_code_form": true
+        }
+      },
+      {
+        "step": "STAFF_NATIVE_CODE_CHECK_AND_SESSION",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T20:24:52.595183+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T20:24:54.472264+00:00",
+        "facts": {
+          "http": 200,
+          "native_redirect": "/admin2/",
+          "native_code_required": true,
+          "protected_document_http": 200,
+          "native_dashboard_root": true,
+          "seeded_session": false
+        }
+      },
+      {
+        "step": "P59_NATIVE_SHOP_SCREEN",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T20:24:54.472264+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T20:24:54.480261+00:00",
+        "facts": {
+          "route": "/admin2/?s=shop_orders",
+          "native_admin_root": true,
+          "orders_heading_visible": true
+        }
+      },
+      {
+        "step": "P55_P59_SAME_ORDER_NUMBER_AND_STATUS",
+        "status": "BLOCKED",
+        "started_at_utc": "2026-12-05T20:24:54.480261+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T20:24:54.480261+00:00",
+        "reason": "P55_NATIVE_UI_ORDER_NOT_CREATED",
+        "minimum_next_step": "Repair and separately pin the failed P55 native UI dependency, then repeat only the affected linked scenario; no synthetic precreated order substitutes for it."
+      }
+    ],
+    "http_observations": [
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/login",
+        "action": null,
+        "http": 200,
+        "resource_type": "document"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/auth-original/logo-text-light.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/auth-original/logo-text.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/auth-original/vs-ui-original.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-enter.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/auth-original/theme-button.js",
+        "action": null,
+        "http": 404,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/auth-original/original-shell.css",
+        "action": null,
+        "http": 404,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "POST",
+        "path": "/api/v7/auth/enter/send",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "POST",
+        "path": "/api/v7/auth/enter/check",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/market/",
+        "action": null,
+        "http": 200,
+        "resource_type": "document"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-call.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/theme-boot.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-shop.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-ui.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-acct.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-suggest.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/logo-text.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/logo-text-light.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/vk-logo.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-appgallery.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-appstore.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-galaxy.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-googleplay.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/telegram-logo.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/rutube-logo.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/vkvideo-logo.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-rustore.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/login.php",
+        "action": null,
+        "http": 200,
+        "resource_type": "document"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-sec.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88.png",
+        "action": null,
+        "http": 404,
+        "resource_type": "image"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+        "action": null,
+        "http": 404,
+        "resource_type": "image"
+      },
+      {
+        "actor": "staff",
+        "method": "POST",
+        "path": "/admin2/api/login",
+        "action": "password",
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "POST",
+        "path": "/admin2/api/login",
+        "action": "code",
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/",
+        "action": null,
+        "http": 200,
+        "resource_type": "document"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-rates-expiry.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-anim.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-kit.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-vip.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-docs.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-shop.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-shopmoney.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/css/vs-suggest.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/css/vs-pick.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/css/vs-catpick.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-dicts.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-business.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-suggest.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/css/vs-travel.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-receipts.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-acc.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-rates-expiry.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-alerts.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-proposal.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-shopmoney.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-owner.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-session.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-promo.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/js/vs-city-boot.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-docs.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-kit.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-users.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-lists.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-chat.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88.png",
+        "action": null,
+        "http": 404,
+        "resource_type": "image"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/api/dash",
+        "action": null,
+        "http": 500,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/api/dash",
+        "action": null,
+        "http": 500,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-phone.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-vip.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-sec.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-shop.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-mascot.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-support.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/api/dash",
+        "action": null,
+        "http": 500,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/js/vs-anim.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/js/vs-phone.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-anim.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/js/vs-pick.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-dicts.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/js/vs-catpick.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-catpick.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/js/vs-suggest.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/api/dash-shop",
+        "action": "orders",
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/api/sec",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+        "action": null,
+        "http": 404,
+        "resource_type": "image"
+      }
+    ],
+    "http_observations_truncated": false,
+    "observer_shape_rejections": 0,
+    "browser_script_error_counts": {
+      "customer": 0,
+      "staff": 0
+    },
+    "external_page_requests_blocked": {
+      "customer": 0,
+      "staff": 0
+    },
+    "otp_password_cookie_or_session_values_exported": false,
+    "seeded_sessions": false,
+    "direct_api_test_bypass": false,
+    "native_dispatch_modified": false,
+    "timeweb_requests": 0,
+    "real_payment_requests": 0,
+    "prior_concurrency_or_board_suite_repeated": false,
+    "playwright_version": "1.65.3",
+    "chrome_version": "158.0.8127.89",
+    "separate_fresh_browser_contexts": true,
+    "customer_native_login": "BLOCKED",
+    "staff_native_login": "PASS",
+    "order": null,
+    "closed_browser_transport": {
+      "kind": "CONNECT_PROXY_TO_FIXED_OWNED_IPV4_LOOPBACK",
+      "accepted_connects": 88,
+      "denied_connects": 16,
+      "forwarded_nonloopback": 0,
+      "synthetic_origin_only": true,
+      "private_tls_spki_pinned": true,
+      "service_workers_blocked": true,
+      "os_kernel_browser_egress_filter_claimed": false
+    },
+    "step_counts": {
+      "PASS": 8,
+      "BLOCKED": 8
+    },
+    "finished_at_utc": "2026-12-05T20:24:55.107427+00:00"
+  },
+  "native_otp_bridge_purposes": [
+    "customer",
+    "staff"
+  ],
+  "native": {
+    "schema": "viksale.qa746.environment/v1",
+    "status": "PASS",
+    "started_utc": "2026-12-05T20:23:51.285500+00:00",
+    "steps": [
+      {
+        "step": "PINNED_NATIVE_INPUTS",
+        "status": "PASS"
+      },
+      {
+        "step": "FRESH_SYNTHETIC_DATABASE_NO_SESSIONS",
+        "status": "PASS"
+      },
+      {
+        "step": "BOTH_MAIL_PURPOSES_LOCAL_ONLY_BEFORE_BROWSER",
+        "status": "PASS"
+      },
+      {
+        "step": "CUSTOMER_NATIVE_CODE_DELIVERED",
+        "status": "PASS",
+        "reason": null
+      },
+      {
+        "step": "STAFF_NATIVE_CODE_DELIVERED",
+        "status": "PASS",
+        "reason": null
+      },
+      {
+        "step": "OWNED_RUNTIME_CLEANUP",
+        "status": "PASS"
+      }
+    ],
+    "timeweb_requests": 0,
+    "live_site_login_requests": 0,
+    "real_payments": false,
+    "external_mail_sent": 0,
+    "production_data_used": false,
+    "otp_password_session_data_exported": false,
+    "timeweb_admission": "HOLD_UNCHANGED",
+    "phase": "COMPLETE",
+    "scope": "Environment/runtime/local native mail delivery; browser login/order acceptance is separate",
+    "sources": {
+      "qa745_commit": "091b28cd09cf3536104310331c02996f45da9808",
+      "commerce_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "full_source_outer_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "full_source_inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+      "full_source_files": 136,
+      "accepted_native_overlap": 46,
+      "native_runtime_sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80",
+      "application_bytes_modified": false,
+      "original_contact_bearing_source_republished": false,
+      "synthetic_sql_supplement_explicit": true,
+      "target_schema_compatibility": "BLOCKED"
+    },
+    "fixture": {
+      "fresh_database": true,
+      "source_ddl_count": 27,
+      "auth_create_tables": 5,
+      "explicit_synthetic_users_supplement": true,
+      "native_users_migration_claimed": false,
+      "synthetic_accounts": 2,
+      "customer_verified_contact": true,
+      "staff_role": "moderator",
+      "staff_active_pass": true,
+      "setup_mode": false,
+      "sms_enabled": false,
+      "staff_policy_measured_from_synthetic_database": true,
+      "staff_policy": "EXPLICIT_NATIVE_PASSWORD_AND_OWN_LOGIN_OTP",
+      "additional_owner_device_challenge": false,
+      "default_device_policy_001_result": "BLOCKED_NOT_REPLACED",
+      "native_security_code_changed": false,
+      "seeded_sessions": false,
+      "initial_session_files": 0,
+      "payment": "on_receipt_only",
+      "online_payment_flags_disabled": true,
+      "database_transport": "LITERAL_IPV4_LOOPBACK",
+      "credentials_exported": false,
+      "sql_ledger": [
+        {
+          "source": "ddl/qa33/biz_install.sql",
+          "sha256": "3ecb76358e6727acbaa19d45b698c6d792c19cea362a3e744cdb9b59735a144a"
+        },
+        {
+          "source": "ddl/qa33/shop_install.sql",
+          "sha256": "f95cd731b4ae481f79ad229260f374aed3cc14fa93c425819486be534924f23d"
+        },
+        {
+          "source": "ddl/qa33/shop_brand_install.sql",
+          "sha256": "3d63ece79c5a973c6230913af7681beac038e42354c356216a251340fdeef8fb"
+        },
+        {
+          "source": "ddl/qa33/core-dependencies.sql",
+          "sha256": "6af895da8c0a21af77aaeb5f9b8b0160e90ee1515f0847a3de05a64679221e02"
+        },
+        {
+          "source": "ddl/qa33/note.sql",
+          "sha256": "8aecac5130fad18c664f32143b976f6de058140f433db60b984def295cb87311"
+        },
+        {
+          "source": "ddl/qa33/case.sql",
+          "sha256": "20b21aca08e99fcc9d00a0f72053af7a542b00c28a2ef7ab5a1c17bf3f2245f7"
+        },
+        {
+          "source": "ddl/qa33/complaints-structure.sql",
+          "sha256": "921d1f47d0e51e56086b88c544d17ebab45a4d1db3d4c9d01d6af28bf3022399"
+        },
+        {
+          "source": "ddl/qa33/local-synthetic-seed.sql",
+          "sha256": "65fa83e0b81c970e32dbd6b713b33120cdf56bc69d33ee9a5cf240d0a805c768"
+        },
+        {
+          "source": "ddl/qa63-users.sql",
+          "sha256": "e0b7db5a86c8bcf24877588f3fc27be495afbda21ff92b5bec541e9fdfe85035"
+        },
+        {
+          "source": "ddl/qa58/admins.sql",
+          "sha256": "2b8a5e936b7368974a9625f875707ee0bd9d65ff3bfb4c53939e44c54fc8a577"
+        },
+        {
+          "source": "ddl/qa58/vs_admin_roles.sql",
+          "sha256": "9b0212e6726bc9c71c5db3adcf959b4bf292c35564b0eca1746d3a7e3801df90"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_devices.sql",
+          "sha256": "e8eff0cdb9171b4a8d7d9a6e605e8570bf27b4257eab8bfb95251717d088d5b6"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_log.sql",
+          "sha256": "6b7eb05b0a8c04303973dfca242212a8ec04e6bcf541bf5591667bf1b84b6d0a"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_login_codes.sql",
+          "sha256": "14d6c99ccc37062223ac9b9ccb4953cacd379e9984769df87f1590cd102e021c"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_login_fail.sql",
+          "sha256": "7d986bb6d96459390363398d63c1ca270862bbddbab3f37565cff4fc2851258d"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_owner_audit.sql",
+          "sha256": "430951bcf003fe84d6e1a6a91e34cad68ebf5248b4a8edad794b64a944fa6914"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_settings.sql",
+          "sha256": "206a9bf63b66e2d04d2ffde9d11e212afdd54e935b0fd5b10bb19b87ab190663"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_staff.sql",
+          "sha256": "7313683361ff1002ce91cbfdcc7f851a469bfdcdfa5e2eac2b032eccbec5b17d"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_ack.sql",
+          "sha256": "1666b74730284dc53a2f227b3e88151e617ea26e7aa1d356539e9fba69a6cd56"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_events.sql",
+          "sha256": "68acc7663f25e1c5e09f9ee9c4051f214d2a64cb41e887befc0cac2b4fd178d5"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_geo.sql",
+          "sha256": "3fb9dcfce3b981c025fe79a461170c09cc165ef0d24352532e24c6c73edd3180"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_links.sql",
+          "sha256": "01582d14826934a93acc223824c358223b4dc610981ee92f078fa0860dc2028d"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_owner_reset.sql",
+          "sha256": "1eaf7730471fd9daab9784ca74f384634a3932f9e4c02f3e85e54583eca46afe"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_passes.sql",
+          "sha256": "46613a140211dc1e849d2646f0fecc25dcedd36d341c16a76999386ec0d615db"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_pwver.sql",
+          "sha256": "44326f848b4692d3bdc69de368552778bb31dbe3a386b28dae0a1f76bf7a65f7"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_sessions.sql",
+          "sha256": "693a0aa89a01e81b4887051c45042f33170ade85ff8ae8512a0211ae56c078aa"
+        },
+        {
+          "source": "ddl/qa72-synthetic.sql",
+          "sha256": "fff309c1dd7099686201c07232222369ef26db3b0053f30edb0cb11c63ff91a2"
+        },
+        {
+          "test_attachment": "customer-auth-ddl.sql",
+          "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2"
+        },
+        {
+          "test_attachment": "synthetic-fixture-supplement.sql",
+          "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b"
+        }
+      ]
+    },
+    "environment": {
+      "kind": "OWNED_FRESH_WSL1",
+      "php_cli": {
+        "version": "8.3.6",
+        "sapi": "cli",
+        "extensions": {
+          "PDO": true,
+          "pdo_mysql": true,
+          "mbstring": true,
+          "ctype": true,
+          "json": true,
+          "session": true,
+          "hash": true,
+          "openssl": true,
+          "filter": true,
+          "fileinfo": true,
+          "iconv": true,
+          "sodium": true
+        },
+        "sodium_secretbox": true,
+        "host_ini_loaded": false
+      },
+      "mysql": "8.0.46-0ubuntu0.24.04.5",
+      "source_files": 136,
+      "php_lint_files": 45,
+      "mail_transport": "LOCAL_FIFO_RECEIVER"
+    },
+    "mail_preflight": {
+      "schema": "viksale.qa746.mail-preflight/v1",
+      "php": "8.3.6",
+      "sapi": "cgi-fcgi",
+      "modules": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "disabled_functions": {
+        "mail": true,
+        "mb_send_mail": true,
+        "fsockopen": true,
+        "pfsockopen": true,
+        "stream_socket_client": true,
+        "stream_socket_server": true,
+        "stream_socket_accept": true,
+        "socket_create": true,
+        "socket_create_listen": true,
+        "socket_connect": true,
+        "socket_send": true,
+        "socket_sendto": true,
+        "socket_sendmsg": true,
+        "curl_exec": true,
+        "curl_multi_exec": true,
+        "exec": true,
+        "passthru": true,
+        "shell_exec": true,
+        "system": true,
+        "popen": true,
+        "proc_open": true,
+        "pcntl_exec": true
+      },
+      "allow_url_fopen_disabled": true,
+      "allow_url_include_disabled": true,
+      "sendmail_path_disabled": true,
+      "adapter_selected": true,
+      "local_fifo_pair_type_owner_mode": true,
+      "purposes": {
+        "customer": {
+          "allowed_synthetic_policy": true,
+          "outside_allowlist_denied": true,
+          "cross_purpose_denied": true,
+          "outside_send_denied_before_transport": true,
+          "external_domain_denied": true
+        },
+        "staff": {
+          "allowed_synthetic_policy": true,
+          "outside_allowlist_denied": true,
+          "cross_purpose_denied": true,
+          "outside_send_denied_before_transport": true,
+          "external_domain_denied": true
+        }
+      },
+      "outbound_transport_calls": 0,
+      "receiver": {
+        "transport": "LOCAL_FIFO_RECEIVER",
+        "address_family": "NONE",
+        "tcp_listener": false,
+        "relay": false,
+        "forwarding": false,
+        "queue_or_spool": false,
+        "persistent_message_storage": false,
+        "directory_owner_matches_runtime": true,
+        "directory_mode_private": true,
+        "private_fifo_pairs_verified": true,
+        "channels_created": 1,
+        "accepted_by_purpose": {
+          "auth_code": 0,
+          "login_code": 0
+        },
+        "rejected": 0,
+        "protocol_errors": 0,
+        "native_calls": [],
+        "otp_storage": "RAM_ONLY",
+        "raw_mail_or_otp_exported": false
+      },
+      "native_call_source_pin_confirmed": true,
+      "scope": "PHP web-CGI transport capabilities plus closed FIFO receiver; no host-wide kernel firewall claim",
+      "observed_at_utc": "2026-12-05T20:24:16.424766+00:00",
+      "status": "PASS"
+    },
+    "safe_php_diagnostics": {
+      "sqlstates": [],
+      "vendor_numbers": [],
+      "labels": [],
+      "raw_log_exported": false,
+      "messages_paths_query_values_exported": false
+    },
+    "database_postconditions": {
+      "orders": [],
+      "counts": {
+        "orders": 0,
+        "items": 0,
+        "checkouts": 0,
+        "reserved_units": 0
+      },
+      "concurrency_test_repeated": false,
+      "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+    },
+    "native_http": {
+      "requests": 20,
+      "all_source_pins_match": true,
+      "unknown_includes": 0,
+      "fatal_requests": 3,
+      "profiles": [
+        [
+          "8.3.6",
+          "cgi-fcgi"
+        ]
+      ],
+      "included_source_paths_union": [
+        "admin2/_layout.php",
+        "admin2/index.php",
+        "admin2/login.php",
+        "api/v7/_biz_lib.php",
+        "api/v7/_lk_common.php",
+        "api/v7/_shop_lib.php",
+        "api/v7/admin-dash-shop.php",
+        "api/v7/admin-login.php",
+        "api/v7/admin-sec.php",
+        "api/v7/lk-enter-lib.php",
+        "api/v7/lk-enter.php",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/lk-register-lib.php",
+        "bootstrap.php",
+        "index.php",
+        "lib/VsCategoryPage.php",
+        "lib/VsOwnerCfg.php",
+        "lib/VsPublicBrowse.php",
+        "lib/VsPublicShell.php",
+        "lib/auth/VsAuthOriginalPolicy.php",
+        "lib/auth/VsPublicAuthAdapter.php",
+        "lib/bonus/VsBonusRead.php",
+        "lib/dash/VsAdminGuard.php",
+        "lib/dash/VsAdminSessionBridge.php",
+        "lib/dash/VsDash.php",
+        "lib/dash/VsDashAccess.php",
+        "lib/dash/VsDashShop.php",
+        "lib/dash/config59.php",
+        "lib/prices-tariff.php",
+        "lib_layout.php",
+        "templates/auth-original-page.php",
+        "templates/market.php"
+      ],
+      "traces": [
+        {
+          "event": "HTTP_FINISH",
+          "path": "/__qa746_preflight.php",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 0
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/login",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 8
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/assets/auth-original/original-shell.css",
+          "status": 404,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 8
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/assets/auth-original/theme-button.js",
+          "status": 404,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 8
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/auth/enter/send",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/auth/enter/check",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/market/",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/login.php",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 12
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/assets/viksale-logo-text-293x88.png",
+          "status": 404,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+          "status": 404,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/login",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/login",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 13
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/dash",
+          "status": 500,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": 1,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 11
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/dash",
+          "status": 500,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": 1,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 11
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/assets/viksale-logo-text-293x88.png",
+          "status": 404,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/dash",
+          "status": 500,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": 1,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 11
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/dash-shop",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 18
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/sec",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+          "status": 404,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 15
+        }
+      ],
+      "traces_truncated": false,
+      "environment_PASS_scope": "input/runtime/local delivery only; browser scenarios have independent step statuses"
+    },
+    "mail_events": [
+      {
+        "event": "MAIL_DENIED",
+        "purpose": "auth_code",
+        "reason": "RECIPIENT_OR_PURPOSE",
+        "before_transport": true
+      },
+      {
+        "event": "MAIL_DENIED",
+        "purpose": "login_code",
+        "reason": "RECIPIENT_OR_PURPOSE",
+        "before_transport": true
+      },
+      {
+        "event": "MAIL_RESULT",
+        "purpose": "auth_code",
+        "accepted": true,
+        "transport": "LOCAL_FIFO_RECEIVER",
+        "native_callers": [
+          "vsMailSystem",
+          "vseMailSend",
+          "vsaoNativeMailCodeSend",
+          "vsaoWithMailLocks",
+          "vseMailCodeSend",
+          "require"
+        ],
+        "source_caller_pin_match": true
+      },
+      {
+        "event": "MAIL_RESULT",
+        "purpose": "login_code",
+        "accepted": true,
+        "transport": "LOCAL_FIFO_RECEIVER",
+        "native_callers": [
+          "vsMailSystem",
+          "vsdMailSystem",
+          "vsdCodeSend",
+          "require"
+        ],
+        "source_caller_pin_match": true
+      }
+    ],
+    "mail_receiver": {
+      "transport": "LOCAL_FIFO_RECEIVER",
+      "address_family": "NONE",
+      "tcp_listener": false,
+      "relay": false,
+      "forwarding": false,
+      "queue_or_spool": false,
+      "persistent_message_storage": false,
+      "directory_owner_matches_runtime": true,
+      "directory_mode_private": true,
+      "private_fifo_pairs_verified": true,
+      "channels_created": 20,
+      "accepted_by_purpose": {
+        "auth_code": 1,
+        "login_code": 1
+      },
+      "rejected": 0,
+      "protocol_errors": 0,
+      "native_calls": [
+        {
+          "purpose": "auth_code",
+          "native_callers": [
+            "vsMailSystem",
+            "vseMailSend",
+            "vsaoNativeMailCodeSend",
+            "vsaoWithMailLocks",
+            "vseMailCodeSend",
+            "require"
+          ],
+          "accepted": true
+        },
+        {
+          "purpose": "login_code",
+          "native_callers": [
+            "vsMailSystem",
+            "vsdMailSystem",
+            "vsdCodeSend",
+            "require"
+          ],
+          "accepted": true
+        }
+      ],
+      "otp_storage": "RAM_ONLY",
+      "raw_mail_or_otp_exported": false
+    },
+    "gateway": {
+      "requests": 88,
+      "rows": [
+        {
+          "method": "GET",
+          "path": "/login",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/auth-original/logo-text-light.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/auth-original/logo-text.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/auth-original/vs-ui-original.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-enter.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/auth-original/theme-button.js",
+          "status": 404,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/auth-original/original-shell.css",
+          "status": 404,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "POST",
+          "path": "/api/v7/auth/enter/send",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "POST",
+          "path": "/api/v7/auth/enter/check",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/market/",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-call.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/theme-boot.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-shop.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-ui.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-acct.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-suggest.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/logo-text.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/logo-text-light.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/vk-logo.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-appgallery.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-appstore.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-galaxy.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-googleplay.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/telegram-logo.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/rutube-logo.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/vkvideo-logo.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-rustore.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/login.php",
+          "status": 200,
+          "dispatch": "NATIVE_PHP_FILE",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-sec.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/viksale-logo-text-293x88.png",
+          "status": 404,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+          "status": 404,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "POST",
+          "path": "/admin2/api/login",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "POST",
+          "path": "/admin2/api/login",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/",
+          "status": 200,
+          "dispatch": "NATIVE_PHP_FILE",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-rates-expiry.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-anim.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-kit.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-vip.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-docs.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-shop.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-shopmoney.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-suggest.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-pick.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-catpick.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-dicts.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-business.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-suggest.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-travel.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-acc.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-receipts.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-rates-expiry.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-alerts.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-proposal.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-shopmoney.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-owner.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-session.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-promo.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-city-boot.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-docs.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-kit.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-users.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-lists.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-chat.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/api/dash",
+          "status": 500,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/viksale-logo-text-293x88.png",
+          "status": 404,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/api/dash",
+          "status": 500,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-phone.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-vip.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-sec.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-shop.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-mascot.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-support.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/api/dash",
+          "status": 500,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-anim.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-phone.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-anim.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-pick.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-dicts.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-catpick.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-catpick.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-suggest.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/api/dash-shop",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/api/sec",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+          "status": 404,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null
+        }
+      ],
+      "errors": [
+        "CGI_NONZERO",
+        "CGI_NONZERO",
+        "CGI_NONZERO"
+      ],
+      "native_index_unchanged": true,
+      "missing_api_routes_added": false,
+      "direct_handler_fallbacks_added": false
+    },
+    "source_after_run": {
+      "files": 136,
+      "all_exact": true
+    },
+    "cleanup": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true,
+      "staging_removed": true,
+      "completed": true
+    },
+    "finished_utc": "2026-12-05T20:24:56.865330+00:00"
+  },
+  "browser_exit_code": 2,
+  "native_exit_code": 0,
+  "chrome_job_cleanup_ok": true,
+  "finished_at_utc": "2026-12-05T20:25:10.505727+00:00"
+}

@@ -1,0 +1,124 @@
+{
+  "schema": "viksale.qa746.browser-source-pins/v1",
+  "reviewed_at_utc": "2026-12-05T20:04:50.094695+00:00",
+  "status": "PASS",
+  "scope": "LOCAL_SOURCE_AND_HARNESS_PREPARATION_ONLY",
+  "baseline_commit": "091b28cd09cf3536104310331c02996f45da9808",
+  "primary_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/091b28cd09cf3536104310331c02996f45da9808/reviews/qa74-5-20261205/shop/SOURCE-PINS.json",
+  "source_archive": {
+    "bytes": 1294689,
+    "sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7"
+  },
+  "native_members": [
+    {
+      "member": "templates/auth-original-page.php",
+      "bytes": 1817,
+      "sha256": "2dfb5262b915bea42133b7b9818efec89b67270eae902f8b2d39c0bf701dca75",
+      "matches_QA745_source_pin": true,
+      "raw_source_published": false
+    },
+    {
+      "member": "js/vs-enter.min.js",
+      "bytes": 36542,
+      "sha256": "aceee0e1b31c352337a3c6c1b01458f64669d6bb32972f338f41cb8c8fb78a16",
+      "matches_QA745_source_pin": true,
+      "raw_source_published": false
+    },
+    {
+      "member": "assets/auth-original/vs-ui-original.js",
+      "bytes": 25359,
+      "sha256": "268294fb1e02ec02a58466f6ea315b64e028e4242cc367f5f10b6d390b3201d3",
+      "matches_QA745_source_pin": true,
+      "raw_source_published": false
+    },
+    {
+      "member": "admin2/login.php",
+      "bytes": 2295,
+      "sha256": "e5ed58f411e7808f6b47432e7297ce2859b6480967f80b1a4508a1d7efeb435f",
+      "matches_QA745_source_pin": true,
+      "raw_source_published": false
+    },
+    {
+      "member": "admin2/assets/vs-dash.min.js",
+      "bytes": 196083,
+      "sha256": "c9382ff4980ac7e5cd8d06a637bb8fe7a4c3411a8372da4cc7d6b79016961d23",
+      "matches_QA745_source_pin": true,
+      "raw_source_published": false
+    },
+    {
+      "member": "admin2/index.php",
+      "bytes": 9579,
+      "sha256": "8e1259ecb899fa268e46ed30f546e54c3f47299b0e1310f983b0b7b5ca6d23e0",
+      "matches_QA745_source_pin": true,
+      "raw_source_published": false
+    },
+    {
+      "member": "admin2/assets/vs-dash-shop.min.js",
+      "bytes": 181199,
+      "sha256": "91c177b2b006911bb44f84f033089c169125897bad9d1abfb472d7884dcb4b4e",
+      "matches_QA745_source_pin": true,
+      "raw_source_published": false
+    },
+    {
+      "member": "js/vs-shop.min.js",
+      "bytes": 138590,
+      "sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+      "matches_QA745_source_pin": true,
+      "raw_source_published": false
+    },
+    {
+      "member": "templates/market.php",
+      "bytes": 7844,
+      "sha256": "5c793fcece6b81ff1df9b117742f699044e619acc11e5b6d0f1951e91e83e30a",
+      "matches_QA745_source_pin": true,
+      "raw_source_published": false
+    },
+    {
+      "member": "api/v7/admin-login.php",
+      "bytes": 17161,
+      "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02",
+      "matches_QA745_source_pin": true,
+      "raw_source_published": false
+    },
+    {
+      "member": "api/v7/lk-enter-lib.php",
+      "bytes": 13416,
+      "sha256": "bb17b6dcd7ab38a98bdfd4e24096a56701c96c5a8c86246a36d5813a46a7c7cd",
+      "matches_QA745_source_pin": true,
+      "raw_source_published": false
+    }
+  ],
+  "harness": [
+    {
+      "path": "chrome_flow.py",
+      "bytes": 33387,
+      "sha256": "da25948f8b6866ee732c1cfb3a3be7240d107fdb749af5d00465e1bfef510c5b"
+    },
+    {
+      "path": "CONTRACT.md",
+      "bytes": 8097,
+      "sha256": "45589707995622e89c83be2fd11c33133a8962039860e54d1548b11ad8eda1da"
+    }
+  ],
+  "prior_transport_design": [
+    {
+      "local_source": "branches/native-account/input/chrome_flow.py",
+      "bytes": 17508,
+      "sha256": "933ac1e02dc78bb6302dc4e0ebcbedaef1192ce36b2e7f862aa71aff24eabd4a",
+      "reuse": "design basis; QA746 child separately pinned; old application flow not rerun"
+    },
+    {
+      "local_source": "branches/native-account/input/windows_flow.py",
+      "bytes": 9526,
+      "sha256": "f7fb7b9b7b8cf422bf92743f4270874d3e82d1b6918115de70cf621ed6cc9e9e",
+      "reuse": "design basis; QA746 child separately pinned; old application flow not rerun"
+    },
+    {
+      "local_source": "branches/native-account/input/windows_owned.py",
+      "bytes": 5313,
+      "sha256": "37e1f9418a9242f2f7acac732524f657eeb52184c58391f747af79fbed9003ae",
+      "reuse": "design basis; QA746 child separately pinned; old application flow not rerun"
+    }
+  ],
+  "actual_browser_execution": false
+}

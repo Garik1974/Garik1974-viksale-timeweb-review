@@ -1,0 +1,311 @@
+{
+  "schema": "viksale.qa746.independent-review/v1",
+  "status": "PASS",
+  "status_scope": "EVIDENCE_AND_CONCLUSION_CONSISTENCY_FOR_REPORT_PUBLICATION_ONLY",
+  "application_verdict": "BLOCKED",
+  "Timeweb_admission": "HOLD_UNCHANGED",
+  "reviewer": "qa746_independent",
+  "reviewed_at_utc": "2026-12-05T20:35:59.011412+00:00",
+  "reviewed_at_msk": "2026-12-05T23:35:59.011412+03:00",
+  "independent_application_runs": 0,
+  "independent_Timeweb_requests": 0,
+  "independent_publications": 0,
+  "must_fix": [],
+  "checks": [
+    {
+      "id": "FROZEN_INPUTS",
+      "status": "PASS",
+      "finding": "136 original source pins; 46 accepted commerce overlaps; 27 SQL inputs and five original CREATE blocks match. Exact frozen browser and adapter pins are retained.",
+      "evidence_relative_to_independent": [
+        "INPUT-AUDIT.json",
+        "INPUT-AUDIT-002.json"
+      ]
+    },
+    {
+      "id": "MAIL_BOUNDARY",
+      "status": "PASS",
+      "finding": "Both purpose preflights precede native sends. Actual receiver counts are001=1/0 and002=1/1; native callers and source pins match. FIFO only, no SMTP/relay/spool.",
+      "evidence_relative_to_independent": [
+        "RUNTIME-AUDIT-001.json",
+        "RUNTIME-AUDIT-002-AND-REPORT.json"
+      ]
+    },
+    {
+      "id": "NATIVE_LOGIN_SCOPE",
+      "status": "PASS",
+      "finding": "Customer001 PASS; customer002 browser criterion BLOCKED despite authenticated server traces. Staff001 default-device BLOCKED; staff002 native own-code policy PASS. No session injection.",
+      "evidence_relative_to_independent": [
+        "POLICY-REVIEW.md",
+        "RUNTIME-AUDIT-001.json",
+        "RUNTIME-AUDIT-002-AND-REPORT.json"
+      ]
+    },
+    {
+      "id": "LINKED_ORDER_SCOPE",
+      "status": "PASS",
+      "finding": "Observed native quote404 in001; quote not reached in002. Both databases have zero orders/items/checkouts/reserve. No end-to-end PASS is claimed.",
+      "evidence_relative_to_independent": [
+        "RUNTIME-AUDIT-001.json",
+        "RUNTIME-AUDIT-002-AND-REPORT.json"
+      ]
+    },
+    {
+      "id": "P59_DEPENDENCIES",
+      "status": "PASS",
+      "finding": "Three ancillary dash500/fatal_type1 observations retained. Required module absent from full136; available Board file is independently confirmed incompatible.",
+      "evidence_relative_to_independent": [
+        "../environment-002/RUNTIME-FINDINGS.md",
+        "../NEXT-STEPS.json"
+      ]
+    },
+    {
+      "id": "MATRIX_RECEIPTS_AND_TIMES",
+      "status": "PASS",
+      "finding": "All32 rows match primary facts, attempts, statuses, immutable source URLs and JSON pointers; MSK conversions and both receipt/input hashes agree.",
+      "evidence_relative_to_independent": [
+        "RUNTIME-AUDIT-002-AND-REPORT.json"
+      ]
+    },
+    {
+      "id": "PRIVACY_AND_CLEANUP",
+      "status": "PASS",
+      "finding": "Both primary artifacts contain no OTP/password/session/address payload. Owned Chrome/WSL and private tree cleanup confirmed. No host-wide firewall or Timeweb rollback claim.",
+      "evidence_relative_to_independent": [
+        "RUNTIME-AUDIT-001.json",
+        "RUNTIME-AUDIT-002-AND-REPORT.json"
+      ]
+    },
+    {
+      "id": "TARGET_BOUNDARIES",
+      "status": "PASS",
+      "finding": "No new Timeweb observation, installation, external mail/payment or provider transmission. Previous Board/concurrency suites were not repeated. HOLD remains.",
+      "evidence_relative_to_independent": [
+        "../QA74-6-REPORT.md",
+        "../BUILD-JOURNAL-ENTRY.md"
+      ]
+    },
+    {
+      "id": "PUBLICATION_RECEIPT_LINKS",
+      "status": "PASS",
+      "finding": "Exactly two relative links in browser/RUNTIME-ANALYSIS.md changed from submission paths to the publication runtime paths; reversing only those replacements reproduces the previously reviewed SHA-256. No functional facts or inputs changed.",
+      "evidence_relative_to_independent": [
+        "LINK-CORRECTION-AUDIT.json"
+      ]
+    }
+  ],
+  "saved_consistency_audits": [
+    {
+      "path": "INPUT-AUDIT.json",
+      "status": "PASS",
+      "counts": {
+        "PASS": 20,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "path": "INPUT-AUDIT-002.json",
+      "status": "PASS",
+      "counts": {
+        "PASS": 8,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "path": "RUNTIME-AUDIT-001.json",
+      "status": "PASS",
+      "counts": {
+        "PASS": 22,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "path": "RUNTIME-AUDIT-002-AND-REPORT.json",
+      "status": "PASS",
+      "counts": {
+        "PASS": 30,
+        "BLOCKED": 0
+      }
+    }
+  ],
+  "audit_count_interpretation": "80 input/evidence/report consistency checks; these are not 80 browser acceptance tests or a rerun",
+  "facts": {
+    "native_application_source_commit": "091b28cd09cf3536104310331c02996f45da9808",
+    "native_files_unchanged": 136,
+    "browser_sha256": "da25948f8b6866ee732c1cfb3a3be7240d107fdb749af5d00465e1bfef510c5b",
+    "run001": {
+      "id": 47564008320,
+      "browser": {
+        "PASS": 8,
+        "BLOCKED": 8
+      },
+      "customer_login": "PASS",
+      "staff_default_device_login": "BLOCKED"
+    },
+    "run002": {
+      "id": 47564856531,
+      "browser": {
+        "PASS": 8,
+        "BLOCKED": 8
+      },
+      "customer_browser_readiness": "BLOCKED",
+      "staff_password_own_OTP_policy": "PASS",
+      "additional_owner_device_challenge": false
+    },
+    "linked_order_number_and_status": "BLOCKED",
+    "full_visual_media_and_P59_dashboard_acceptance": "BLOCKED",
+    "native_users_email_verified_at_migration": "NOT_RETRIEVED_SYNTHETIC_SUPPLEMENT_ONLY",
+    "P59_dependency_source_crosscheck": {
+      "full136_has_no_api_v7_admin_dash_php": true,
+      "native_index_maps_missing_module": true,
+      "native_index_sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a",
+      "Board_module_bytes": 1524,
+      "Board_module_sha256": "edbdca8278d6bf7f40ec6c6dad5bf2cc5ac3e144f8af5b648d0e8341c5db0417",
+      "Board_calls_vsdGate_with_one_argument": true,
+      "P59_requires_second_scope_argument": true,
+      "commerce_users_role_and_is_active_exist": true,
+      "Board_handler_uses_users_and_ads": true,
+      "commerce_ddl_does_not_create_ads": true,
+      "compatible_drop_in": false
+    }
+  },
+  "limitations": [
+    "001 device/ENUM/owner-recipient explanation is source inference, not an observed SQLSTATE.",
+    "002 native authenticated customer check200/market200 does not replace the missing browser shop/me criterion.",
+    "Staff002 PASS applies only to explicit supported native sec_dev_code=0 synthetic policy, not the default owner-device path.",
+    "002 general dash500/fatal1 remains a defect; an empty safe classifier does not prove absence of PHP errors.",
+    "A complete order was created in neither run; independent successes cannot be combined into an end-to-end pass.",
+    "Mail isolation proves PHP CGI and the local FIFO/proxy design used here, not whole-host kernel firewall enforcement or target Timeweb mail.",
+    "Original raw source/contact bodies are not included in this reviewer directory or new input attachments."
+  ],
+  "reviewed_files": [
+    {
+      "path": "QA74-6-REPORT.md",
+      "bytes": 20828,
+      "sha256": "96c4e73910832439a1a7a50d08450800d7b0fe1dc7e7128884132fcb1a55257d"
+    },
+    {
+      "path": "STEP-MATRIX.json",
+      "bytes": 36507,
+      "sha256": "2fa15427856a69c07d1e92a4aa551de5b23db5da8a4061533b6d422cf4889000"
+    },
+    {
+      "path": "NEXT-STEPS.json",
+      "bytes": 7040,
+      "sha256": "80084bb975435c31688153fcf5438dd0e84fdd8d52e5f4b4b4d41b84abaf8ffb"
+    },
+    {
+      "path": "SOURCE-AND-INPUT-INDEX.json",
+      "bytes": 12811,
+      "sha256": "f47fea6aa7ec097cc153e63eae824bb1f6414895f64530a240d07a44461b7de3"
+    },
+    {
+      "path": "BUILD-JOURNAL-ENTRY.md",
+      "bytes": 2517,
+      "sha256": "8ed614460d2fbd65a36a9ac1a01f36a4408ec8d52e21a733cecb53958cbc2727"
+    },
+    {
+      "path": "browser/RUNTIME-ANALYSIS.md",
+      "bytes": 26539,
+      "sha256": "761f96d04a49ae48ac907b815340f8dcb095dcd49bd696bcb814e2c875b6ffdb"
+    },
+    {
+      "path": "environment-002/RUNTIME-FINDINGS.md",
+      "bytes": 9854,
+      "sha256": "49e50203e2e346e059d251bb01b4577e874fd0520699580181babdfd7ef72930"
+    },
+    {
+      "path": "routes/INPUT-PINS.json",
+      "bytes": 59227,
+      "sha256": "61d277bfb72a57bedc83d3ebb14fda878cb8d7f405dbfefdc9268740aac14442"
+    },
+    {
+      "path": "routes/NATIVE-ROUTES.json",
+      "bytes": 10180,
+      "sha256": "e39c3be5f389d41cd1c29a5175ae522bd75f7167dc041d0791a04a56609799b6"
+    },
+    {
+      "path": "environment/FULL-SOURCE-PINS.json",
+      "bytes": 23768,
+      "sha256": "5558bdbf697ff398159cdd987e814ca85a250524434c69f3ce7aa5cd62166417"
+    },
+    {
+      "path": "environment/SQL-PROVENANCE.json",
+      "bytes": 1227,
+      "sha256": "c42cbaafd3c0c2c2b7dce11f2e75b52fc1d58581ecf1d7a029616208676c8190"
+    },
+    {
+      "path": "environment/ATTACHMENT-FILES.json",
+      "bytes": 1661,
+      "sha256": "0510ed6c7152525b43bd7d2a93ba22481a73af3f812766ee1709ae510d6e4565"
+    },
+    {
+      "path": "environment-002/ATTACHMENT-FILES.json",
+      "bytes": 1661,
+      "sha256": "4356c04ae16cb59327848086de48b58f9434e1ae7154b53b6e0bccc66774be8f"
+    },
+    {
+      "path": "browser/chrome_flow.py",
+      "bytes": 33387,
+      "sha256": "da25948f8b6866ee732c1cfb3a3be7240d107fdb749af5d00465e1bfef510c5b"
+    },
+    {
+      "path": "evidence/001/QA746-EXECUTOR-RESULT.json",
+      "bytes": 76923,
+      "sha256": "a9343f9fc5538cd16f7c6471c58403982aebe52ad4699881226528b665876fb1"
+    },
+    {
+      "path": "evidence/001/ACTIONS-RECEIPT.json",
+      "bytes": 1081,
+      "sha256": "17715096baf63e0b2ed3fe272f4d7af4dd4362a44bbe6401805a7b0b7414fed5"
+    },
+    {
+      "path": "evidence/002/QA746-EXECUTOR-RESULT.json",
+      "bytes": 69708,
+      "sha256": "2ee2051c759be65faf434a06a9a10a98878fc4c74cc2192769b189496748db07"
+    },
+    {
+      "path": "evidence/002/ACTIONS-RECEIPT.json",
+      "bytes": 1165,
+      "sha256": "15a438c814ea45b49f7cf714756781107d40c9917f9837c2c6310435c3d03708"
+    },
+    {
+      "path": "independent/POLICY-REVIEW.md",
+      "bytes": 4231,
+      "sha256": "e95d3caa87134311273481b16447a511422e87fb7a8beda0f223e9a6dc516df9"
+    },
+    {
+      "path": "independent/INPUT-AUDIT.json",
+      "bytes": 5648,
+      "sha256": "85935656a0acaa88f9e8fc998059c4a24c5cf03a00ceaaad7f7a5ca6dc04ae1f"
+    },
+    {
+      "path": "independent/INPUT-AUDIT-002.json",
+      "bytes": 1643,
+      "sha256": "63f93c5f605058f42df94cbd696b80b8f567888d077d600bfb73b9ab405933e7"
+    },
+    {
+      "path": "independent/RUNTIME-AUDIT-001.json",
+      "bytes": 3657,
+      "sha256": "a4e388f8dffb5c1bd87a3b6795e4d4a696b89c79a1a8c3b2079bc77e873d7832"
+    },
+    {
+      "path": "independent/RUNTIME-AUDIT-002-AND-REPORT.json",
+      "bytes": 4476,
+      "sha256": "0ba9ccc8028a5d51fb06e9bd4f67edf6f1fe6301f3d17ce23e0e29d52e207729"
+    },
+    {
+      "path": "independent/LINK-CORRECTION-AUDIT.json",
+      "bytes": 1020,
+      "sha256": "c8e42da12eab0f4a0044b2d96f6a4ea20855577e6606a34640f6d49fb2fa785a"
+    }
+  ],
+  "review_markdown_sha256": "cb5cfad54a78adb9dac168e7b82e0fb7ae25911e3c20aaee73a26ca0a4be9c24",
+  "link_only_amendment": {
+    "reviewed_at_utc": "2026-12-05T20:36:55.986882+00:00",
+    "reviewed_at_msk": "2026-12-05T23:36:55.986882+03:00",
+    "status": "PASS",
+    "evidence": "independent/LINK-CORRECTION-AUDIT.json",
+    "application_verdict_unchanged": true,
+    "two_href_changes_only": true
+  }
+}

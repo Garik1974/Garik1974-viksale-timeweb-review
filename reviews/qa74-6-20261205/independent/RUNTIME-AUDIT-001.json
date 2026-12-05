@@ -1,0 +1,150 @@
+{
+  "schema": "viksale.qa746.independent-runtime-audit/v1",
+  "run": 47564008320,
+  "attempt": "001",
+  "status": "PASS",
+  "scope": "EVIDENCE_CONSISTENCY_AUDIT_APPLICATION_RESULT_REMAINS_PARTIAL_BLOCKED",
+  "reviewer": "qa746_independent",
+  "reviewed_at_utc": "2026-12-05T20:19:01.543401+00:00",
+  "reviewed_at_msk": "2026-12-05T23:19:01.543401+03:00",
+  "primary": "evidence/001/QA746-EXECUTOR-RESULT.json",
+  "checks": [
+    {
+      "check": "Primary artifact exact hash",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Run uses pinned checkout and attachment",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Source before/after unchanged",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Measured PHP web and CLI match",
+      "status": "PASS",
+      "facts": {
+        "php": "8.3.6",
+        "web_sapi": "cgi-fcgi",
+        "mysql": "8.0.46-0ubuntu0.24.04.5",
+        "chrome": "158.0.8127.89",
+        "playwright": "1.65.3"
+      }
+    },
+    {
+      "check": "Preflight precedes both send actions",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Both purpose local-only controls measured",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Denied recipients did not reach receiver",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Receiver remains closed and RAM-only",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Two real fresh browser contexts without session seed",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Customer native browser login supported by HTTP and session",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Customer actual local native delivery",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Native add-to-cart succeeded",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Quote blocker is observed not inferred-only",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "No fabricated linked order or reserve",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Staff independent form attempted after customer blocker",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Staff 500 is not credited as OTP login",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "All 16 step statuses and totals consistent",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Native dispatch unchanged and no API bypass",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "Browser transport scope bounded, no firewall overclaim",
+      "status": "PASS",
+      "facts": {
+        "denied_connects": 17
+      }
+    },
+    {
+      "check": "Cleanup is confirmed",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "External/old-suite/target boundaries preserved",
+      "status": "PASS",
+      "facts": {}
+    },
+    {
+      "check": "No OTP/password/session/address payload in artifact",
+      "status": "PASS",
+      "facts": {}
+    }
+  ],
+  "counts": {
+    "PASS": 22,
+    "BLOCKED": 0
+  },
+  "application": {
+    "customer_login": "PASS",
+    "staff_login": "BLOCKED",
+    "linked_order": "BLOCKED",
+    "browser_steps": {
+      "PASS": 8,
+      "BLOCKED": 8
+    }
+  },
+  "interpretation_limits": [
+    "No exact runtime SQLSTATE for staff 500; source inference must be labelled",
+    "No complete visual/media acceptance: five distinct resources return404; one customer script error",
+    "No target Timeweb acceptance"
+  ],
+  "must_fix": []
+}

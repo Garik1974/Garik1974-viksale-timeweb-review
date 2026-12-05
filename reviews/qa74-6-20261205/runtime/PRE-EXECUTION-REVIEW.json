@@ -1,0 +1,48 @@
+{
+  "schema": "viksale.qa746.pre-execution-review/v1",
+  "status": "PASS",
+  "scope": "STATIC_PREPARATION_ONLY_NO_RUNTIME_ACCEPTANCE",
+  "observed_at_utc": "2026-12-05T20:11:05.694551+00:00",
+  "observed_at_msk": "2026-12-05T23:11:05.694551+03:00",
+  "source_baseline_commit": "091b28cd09cf3536104310331c02996f45da9808",
+  "checks": [
+    "Three independent child branches assigned; unchanged model",
+    "Full 136 source pins checked against QA74-5",
+    "No Timeweb/live-site request; prior Board/concurrency suites not repeated",
+    "Native UI control source inspected including automatic customer code submit and immediate staff redirect",
+    "Missing quote/checkout-info dispatch not added by harness",
+    "No session seed or direct order API bypass permitted",
+    "Runtime child credential allowlist and private IPC reviewed",
+    "Only scoped safe JSON receipts may persist"
+  ],
+  "pre_dispatch_finding": {
+    "type": "PHP_CGI_FD_WRAPPER_INCOMPATIBLE",
+    "observed_by": "root source review before any application run",
+    "source": "https://github.com/php/php-src/blob/php-8.3.6/ext/standard/php_fopen_wrapper.c",
+    "git_blob_sha1": "8926485025a3bbf49ba6e6a60ba3369b47717ef1",
+    "condition": "php://fd is rejected when SAPI name is not cli",
+    "resolution": "replace test-only transport with private FIFO channels; keep all generic network/mail/process transports disabled",
+    "runtime_failure_claimed": false
+  },
+  "remaining_before_execution": [],
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "final_attachment_sha256": "ac318d78bf0cdafb3f2923a2c9c54512cbc2a19e27cd8680c45914a9c21163a8",
+  "final_transport_review": {
+    "status": "PASS",
+    "scope": "SOURCE_REVIEW_ONLY_ACTUAL_PREFLIGHT_REQUIRED",
+    "transport": "LOCAL_FIFO_RECEIVER",
+    "private_pair_per_cgi": true,
+    "receiver_has_network_api": false,
+    "generic_php_network_mail_and_process_functions_disabled": true,
+    "recipient_and_purpose_rejected_before_channel_write": true,
+    "fifo_type_owner_permissions_validated_by_php_and_python": true,
+    "body_and_otp_in_pipe_buffers_or_ram_only": true,
+    "source_application_modified": false
+  },
+  "remaining_runtime_acceptance": [
+    "Actual CGI purpose-specific preflight before native mail/browser",
+    "Actual browser evidence"
+  ],
+  "finalized_at_utc": "2026-12-05T20:14:15.667137+00:00",
+  "finalized_at_msk": "2026-12-05T23:14:15.667137+03:00"
+}

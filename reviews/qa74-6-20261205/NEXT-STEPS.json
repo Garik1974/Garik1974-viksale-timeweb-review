@@ -1,0 +1,73 @@
+{
+  "schema": "viksale.qa746.next-steps/v1",
+  "scope": "SANDBOX_ONLY_NO_TIMEWEB_ACTIONS_AUTHORIZED_BY_THIS_REPORT",
+  "items": [
+    {
+      "id": "P55_NATIVE_QUOTE_AND_CONFIRMATION_ROUTING",
+      "status": "BLOCKED",
+      "observed_stop": "Run001 native product button/cart-set succeed; ordinary SPA cart click requests POST /api/v7/shop/quote and receives HTTP404 INDEX_ROUTE_NOT_FOUND. Run002 did not reach quote because storefront readiness was BLOCKED.",
+      "evidence": "evidence/001/QA746-EXECUTOR-RESULT.json#/browser/steps/6",
+      "source": "routes/NATIVE-ROUTES.json",
+      "minimum_next_action": "Prepare a separately pinned application routing candidate from the authorized source. Bind native POST quote and GET checkout-info to their existing handlers through the native front controller, preserving method, CSRF, Origin and auth guards. Review direct cart/done page coverage from the same source. Do not patch these routes only in the test gateway.",
+      "acceptance": "In a fresh synthetic sandbox, native UI creates one COD order with one item, quantity/reserve one, no online payment; P55 and P59 show the same number and new status. Capture actual HTTP, DOM and bounded DB projections.",
+      "application_patch_created_or_applied_in_QA746": false
+    },
+    {
+      "id": "DEFAULT_NEW_DEVICE_OWNER_CODE_PROFILE",
+      "status": "BLOCKED",
+      "observed_stop": "Run001 password POST /admin2/api/login returned HTTP 500 before any staff message reached the receiver.",
+      "evidence": "evidence/001/QA746-EXECUTOR-RESULT.json#/native/mail_receiver",
+      "source": "environment-002/POLICY-AND-001-STOP.md",
+      "causal_classification": "SOURCE_INFERENCE_NOT_MEASURED_SQLSTATE: native default sec_dev_code=1 reaches scope=device; pinned vs_dash_login_codes ENUM excludes device. The native owner recipient is also not configured in this synthetic fixture.",
+      "minimum_next_action": "Retrieve and pin the authorized original migration supporting the native device scope, then prepare a separately isolated synthetic owner-code route to the closed receiver and test the original device challenge. Preserve the actual default-policy result; a successful sec_dev_code=0 own-staff-OTP run does not close it.",
+      "acceptance": "The original new-device owner challenge is completed through native browser controls and its real local code, with no prepared device/session and with external delivery denied before transport."
+    },
+    {
+      "id": "RUN002_NATIVE_STOREFRONT_READINESS",
+      "status": "BLOCKED",
+      "observed_stop": "Native check HTTP200 and /market/ HTTP200 with customer_authenticated=true, but no browser request /api/v7/shop/me was observed within25seconds; js/vs-shop.min.js returned200. Raw browser step remainsBLOCKED; run001 customerPASS is retained separately. No completed /js/vs-lk-core.min.js response was recorded in002, versus two in001; source defer order is correct.",
+      "evidence": "evidence/002/QA746-EXECUTOR-RESULT.json#/browser/steps/3",
+      "minimum_next_action": "Perform a bounded targeted native readiness observation: completion/requestfailed categories for /js/vs-lk-core.min.js, document readyState, native root and VSL/VSS booleans. Distinguish application bootstrap and transport observations without exporting DOM/user values or supplying a prepared session. Identify the missing fact before changing the pinned application.",
+      "acceptance": "The ordinary storefront initializes deterministically after native code login and performs its own me read; preserve the observed001/002 distinction until supported."
+    },
+    {
+      "id": "P59_GENERAL_DASHBOARD_HANDLER_INPUT",
+      "status": "BLOCKED",
+      "observed_stop": "Run002 records three GET/admin2/api/dash HTTP500 with fatal_type1; protected/admin2/ and native dash-shop return200.",
+      "evidence": "evidence/002/QA746-EXECUTOR-RESULT.json#/native/native_http/traces",
+      "source_fact": "Pinned index.php maps /admin2/api/dash to api/v7/admin-dash.php and requires it, while full136 contains no such file.",
+      "causal_classification": "Missing required source file is confirmed; raw runtime exception text was deliberately not exported.",
+      "minimum_next_action": "Retrieve and pin a compatible authorized native P59 api/v7/admin-dash.php plus dependencies; first compare its VsDashAccess and schema contracts, then address only affected dashboard reads in a fresh sandbox. The existing Board variant is not a compatible replacement.",
+      "acceptance": "Those native requests return intended safe responses without E_ERROR, with source hashes and unchanged authorization guards.",
+      "available_but_incompatible_source": {
+        "archive": "QA73 native account input, SHA b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+        "member": "app/public_html/api/v7/admin-dash.php",
+        "bytes": 1524,
+        "sha256": "edbdca8278d6bf7f40ec6c6dad5bf2cc5ac3e144f8af5b648d0e8341c5db0417",
+        "reason": "Board variant calls vsdGate with one argument while pinned P59 requires two; team model uses users instead of separate admins and depends on ads absent from commerce schema. users.role/is_active do exist; their absence is not claimed. No drop-in substitution."
+      }
+    },
+    {
+      "id": "ORIGINAL_USERS_VERIFICATION_MIGRATION",
+      "status": "BLOCKED",
+      "source": "environment/SQL-PROVENANCE.json",
+      "minimum_next_action": "Retrieve the exact authorized original users.email_verified_at migration and pin its bytes; compare it to the native auth adapter and the clean restore sequence.",
+      "acceptance": "The native schema supplies the field used by the pinned adapter. The current DATETIME NULL addition remains explicitly synthetic and is not promoted to an original migration or Timeweb compatibility proof."
+    },
+    {
+      "id": "COMPLETE_VISUAL_AND_SYNTHETIC_MEDIA_INPUTS",
+      "status": "BLOCKED",
+      "source": "browser/RUNTIME-ANALYSIS.md",
+      "minimum_next_action": "Retrieve original auth original-shell.css, theme-button.js and the two referenced P59 logo files from an authorized pinned source. Supply a separately hashed synthetic Shop photo fixture; inspect the bounded customer script error before asserting complete visual acceptance.",
+      "acceptance": "The source-defined assets and synthetic product image return the expected content and hashes in the sandbox; the present functional login result alone is not full visual/media acceptance."
+    },
+    {
+      "id": "TIMEWEB_ADMISSION",
+      "status": "BLOCKED",
+      "decision": "HOLD_UNCHANGED",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/091b28cd09cf3536104310331c02996f45da9808/reviews/qa74-5-20261205/READINESS-MATRIX.json",
+      "minimum_next_action": "Continue only under the separate target-environment evidence task and its six existing gates. QA746 supplies no new Timeweb observation or installation authority.",
+      "provider_questions": "DRAFT_NOT_SENT"
+    }
+  ]
+}

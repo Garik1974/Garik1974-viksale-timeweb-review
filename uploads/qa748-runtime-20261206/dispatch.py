@@ -48,6 +48,24 @@ def capability():
     result['python_version']=sys.version.split()[0]
     return result
 
+def regression(req,commit,caps):
+    entry=ROOT/'uploads/qa748-runtime-20261206/run_cases.py'
+    need(re.fullmatch(r'[a-f0-9]{64}',req.get('entry_sha256','')) is not None,'REGRESSION_ENTRY_PIN_REQUIRED')
+    need(entry.is_file() and not entry.is_symlink() and hashlib.sha256(entry.read_bytes()).hexdigest()==req['entry_sha256'],'REGRESSION_ENTRY_PIN')
+    path=req.get('bundle_path','')
+    need(re.fullmatch(r'uploads/qa748-regression-20261206-[0-9]{3}/qa748-input.zip',path) is not None,'REGRESSION_BUNDLE_PATH')
+    need(re.fullmatch(r'[a-f0-9]{64}',req.get('bundle_sha256','')) is not None,'REGRESSION_BUNDLE_PIN_REQUIRED')
+    bundle=ROOT/path;need(bundle.is_file() and not bundle.is_symlink() and hashlib.sha256(bundle.read_bytes()).hexdigest()==req['bundle_sha256'],'REGRESSION_BUNDLE_PIN')
+    cmd=['sudo','-n','/usr/bin/env','-i','PATH='+SAFE_ENV['PATH'],'LANG=C.UTF-8','LC_ALL=C.UTF-8','PYTHONDONTWRITEBYTECODE=1',
+        '/usr/bin/python3','-I','-B',str(entry),'--repo',str(ROOT),'--bundle',str(bundle),'--sha256',req['bundle_sha256'],
+        '--out',str(OUT),'--commit',commit,'--chrome',caps['components']['chrome']['path'],'--chromedriver',caps['components']['chromedriver']['path']]
+    result=subprocess.run(cmd,cwd=ROOT,env=SAFE_ENV,stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,timeout=1400)
+    need(len(result.stdout)<=4096 and result.returncode in (0,2),'REGRESSION_COORDINATOR_RESULT')
+    primary=OUT/'QA748-REGRESSION.json';need(primary.is_file(),'REGRESSION_PRIMARY_MISSING')
+    raw=primary.read_bytes();need(len(raw)<100000,'REGRESSION_PRIMARY_BOUND')
+    value=json.loads(raw);need(value['checkout_commit']==commit,'REGRESSION_PRIMARY_COMMIT')
+    return {'status':value['status'],'primary_sha256':hashlib.sha256(raw).hexdigest(),'primary_bytes':len(raw),'case_count':len(value['cases']),'return_code':result.returncode}
+
 def main():
     report={'schema':'viksale.qa748.no-install-preflight/v1','status':'BLOCKED','started_utc':now(),'installations':0,'timeweb_requests':0,'external_mail_sent':0,'real_payments':0,'production_data_used':False,'original_inbox_dispatcher_used':False,'timeweb_admission':'HOLD_UNCHANGED'}
     try:
@@ -63,7 +81,9 @@ def main():
         report['capabilities']=capability()
         need(report['capabilities']['status']=='PASS','EXISTING_COMPONENT_MISSING')
         if req['task']=='regression':
-            need(False,'REGRESSION_INPUT_NOT_YET_PREPARED')
+            OUT.mkdir(exist_ok=True)
+            report['regression']=regression(req,commit,report['capabilities'])
+            need(report['regression']['status']=='PASS','REGRESSION_SCENARIOS_BLOCKED')
         report['status']='PASS'
     except Exception as e:
         report['reason']=str(e) if isinstance(e,RuntimeError) and re.fullmatch(r'[A-Z0-9_]{1,100}',str(e)) else 'BOUNDED_PREFLIGHT_FAILURE'

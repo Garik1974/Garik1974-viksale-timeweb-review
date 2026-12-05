@@ -1,0 +1,201 @@
+{
+  "schema": "viksale.qa748.regression-preexecution-independent-review/v1",
+  "status": "PASS",
+  "decision": "PASS_FOR_EXACT_FOUR_CASE_ISOLATED_NO_INSTALL_REGRESSION_AFTER_REMOTE_INPUT_READBACK",
+  "reviewer": "/root/device",
+  "candidate_authors": [
+    "/root/quote"
+  ],
+  "runtime_author": "/root",
+  "appearance_probe_author": "/root/panel",
+  "reviewer_is_not_author_of_candidate_runtime_or_browser_probes": true,
+  "checked_at_utc": "2026-12-05T22:17:48.775223+00:00",
+  "checked_at_moscow": "2026-12-06T01:17:48.775223+03:00",
+  "baseline_report_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "freeze_files": [
+    {
+      "path": "runtime/qa748-no-install.yml",
+      "bytes": 1207,
+      "sha256": "1e4afc850673931186f5ebb8bfda098b2458c37b73bde5148e0df3e4bd67e43f"
+    },
+    {
+      "path": "runtime/dispatch.py",
+      "bytes": 7376,
+      "sha256": "e92f36ecb3e4e928ff814a8934d4a25e9615eae4c1245179ae41baaf29c0116f"
+    },
+    {
+      "path": "runtime/run_cases.py",
+      "bytes": 6886,
+      "sha256": "bab125f4e2026c29f3bae3df455ebfef4a53eb15af0b7d5ebcd96a60d7c92cab"
+    },
+    {
+      "path": "runtime/REGRESSION-SCOPE.json",
+      "bytes": 2093,
+      "sha256": "f90d78c90ca76f35046b67fa502fe650853aaf5e188172012b8dfaca0317788a"
+    },
+    {
+      "path": "runtime/qa748-input.zip",
+      "bytes": 254684,
+      "sha256": "7d7d89bc56f42448f4f99307f44a641e5d3a67cf3876f1489a4f3d1f49037f4b"
+    },
+    {
+      "path": "runtime/INPUT-MANIFEST.json",
+      "bytes": 5107,
+      "sha256": "ba704999b4d1d124757218c8633cfdd54d3ea595290ab997e77ef70b5d263891"
+    }
+  ],
+  "candidate": {
+    "baseline_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "new_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "native_files": 140,
+    "modified_files": [
+      "js/vs-shop.min.js",
+      "lib/VsPublicBrowse.php"
+    ],
+    "other_138_files_exact": true
+  },
+  "mechanical_review": {
+    "path": "independent/REGRESSION-MECHANICAL-REVIEW.json",
+    "bytes": 5759,
+    "sha256": "85f71bf8795931448f682f86cdb62e34a646be2140f95fd43c5f10a2f182839e"
+  },
+  "helper_pins": [
+    {
+      "path": "runtime/package/case_worker.py",
+      "bytes": 21455,
+      "sha256": "184e7a80c25f03576bd559c427280b83c83aa0962c5190d56f64a41aa25a3dcf"
+    },
+    {
+      "path": "runtime/package/webdriver.py",
+      "bytes": 17361,
+      "sha256": "7f5e1bdc937e484a85c1d59dbd9cbc14e4277ef8b5980742e7d87784027bc3bd"
+    },
+    {
+      "path": "runtime/package/race_probe.py",
+      "bytes": 13810,
+      "sha256": "48fe641e2f3362586d7d33343dee21dc5e5933bc94953a3566807c736fd1cb11"
+    },
+    {
+      "path": "runtime/package/appearance_probe.py",
+      "bytes": 26485,
+      "sha256": "336eb6bb80a18be93712e83c48d766ca6e22feba4c731846d06dc8b3ae120a0c"
+    }
+  ],
+  "checks": [
+    {
+      "id": "G01_ARCHIVE_AND_CANDIDATE",
+      "status": "PASS",
+      "finding": "Every frozen file and ZIP payload byte matches the manifest. ZIP has 30 entries: 29 payload files plus MANIFEST.json. Both 140-file app trees reconstructed from immutable QA65 136 and declared overlays; exactly JS late repaint guard and finite GET summary binding differ from QA747. Other 138 files and synthetic WebP are exact."
+    },
+    {
+      "id": "G02_NATIVE_SOURCE_SEMANTICS",
+      "status": "PASS",
+      "finding": "toCart retains native cart-set/refreshCart/cart-count/toast but repaints only while its original button remains inside main. Existing vssA_summary uses currentUserId via vslUid, refuses missing customer identity, returns native counts. No handler, commerce calculation, auth, role or policy implementation edited."
+    },
+    {
+      "id": "G03_NO_INSTALL_ENTRY",
+      "status": "PASS",
+      "finding": "Separate qa748-requests workflow and standard-library entry/coordinator/client. Existing image PHP/CGI/MySQL/Chrome/ChromeDriver only; no apt/pip/npm/browser/dependency installation. Old Windows inbox workflow with installations is not called. Exact code and previous measured capability receipt are separate from actual app runtime acceptance."
+    },
+    {
+      "id": "G04_FOUR_SEPARATE_DATABASES",
+      "status": "PASS",
+      "finding": "Four sequential case workers reconstruct fresh private sources and fresh MySQL datadir/DB per case. Baseline race receives old candidate; other three receive identical new candidate. Each runtime creates only its own random schema/user, checks fixture policies, and removes its owned processes/private tree. No system database/service or Timeweb access."
+    },
+    {
+      "id": "G05_AUTH_MAIL_AND_POLICY",
+      "status": "PASS",
+      "finding": "Bootstrap AST, both accepted auth SQL attachments, PHP observer, purpose-bound FIFO receiver and effective web-CGI preflight match QA747003 bytes. No seeded sessions/devices. Ordinary customer OTP and moderator password plus own OTP through native forms. Original owner/device policy remains BLOCKED and is neither weakened nor deployed."
+    },
+    {
+      "id": "G06_IMMEDIATE_RACE_INPUT",
+      "status": "PASS",
+      "finding": "Same probe for before/after: one genuine W3C pointer command with six zero-pause ticks; no wait, fetch or injected .click between inputs. Requires two trusted clicks, exactly one post-click cart-set and one count beginning after its response, cart click before count completion, and source-bound native callback toast. Stale render flag is sticky and starts only after actual native cart shell. Seven pure models reject ambiguous/absent overlap, untrusted input, missing callback and incomplete cart."
+    },
+    {
+      "id": "G07_SHORT_BUSINESS_REGRESSION",
+      "status": "PASS",
+      "finding": "Both race cases read actual native quote and actual cart SQL for customer32002/product32055 qty1 total1599. Baseline PASS is explicitly expected defect reproduction, never app correctness. No order button click; every case requires orders/items/checkouts/reserved_units all zero. QA747003 order evidence hash remains exact and is not promoted to new candidate order PASS."
+    },
+    {
+      "id": "G08_SUMMARY_ACCESS_CHECKS",
+      "status": "PASS",
+      "finding": "Only separate summary DB receives exact 73-byte business follow INSERT(32002,32001), after fresh rows/IDs checks. Native account link must generate the primary GET and visible shops=1. Fresh guest and staff-only customer identity are refused, other UID query remains own shops=1 against other SQL0, POST refused405 with Allow GET; no-store required. Missing private directive is separately reported BLOCKED_NATIVE_HEADER_CONTRACT_GAP and not mislabeled as PASS."
+    },
+    {
+      "id": "G09_APPEARANCE_AND_METRICS",
+      "status": "PASS",
+      "finding": "Exact independently reviewed helper checks all18 CSS/CSSOM/resource completion, native orders response, no loaders/errors, fonts, completed finite animations and four stable frames; screenshot pre/post geometry includes overflow/table scroll. Actual responsive 1280x900/390x844 verified, no physical-phone claim. Existing Today read retains ok/unavailable semantics; no metric schema/data fabricated. Approved green theme/reference remain BLOCKED."
+    },
+    {
+      "id": "G10_CLOSED_TEST_TRANSPORT",
+      "status": "PASS",
+      "finding": "Browser private profile uses fixed CONNECT proxy for the synthetic test host to owned IPv4 loopback, with owned SPKI exception. PHP disables external delivery/socket/process functions and URL opens; secrets are generated locally and not inherited from GitHub child environment. Native receiver only accepts the prior purpose/caller/recipient contracts. No host-wide kernel firewall or Chrome sandbox claim is made."
+    },
+    {
+      "id": "G11_EVIDENCE_AND_PRIVACY",
+      "status": "PASS",
+      "finding": "Public evidence uses finite path/error/numeric/boolean projections and private-field/email rejection; no raw bodies, cookies, passwords, OTPs, HTML or addresses. Masked screenshot generation is RAM-only before writing; geometry/mask overflow fails closed. Scenario JSON capped1.5MB, coordinator100KB, private logs1MB. Old 65536 control frame is not used by the new direct-file case runner."
+    },
+    {
+      "id": "G12_CLEANUP_AND_TIMEOUTS",
+      "status": "PASS",
+      "finding": "Termination skips long final browser observations and SQL audit. Browser DELETE timeout3, owned group TERM/KILL and bounded absence probe; constructor cleanup failure is retained, no lost instance becomes clean. Pure model of retained group returns false. Case execution180+cleanup60+forced10 gives1000s total before dispatch1400/workflow1500. Cleanup acceptance still requires measured runtime receipts."
+    }
+  ],
+  "findings_fixed_before_dispatch": [
+    {
+      "id": "RACE_AMBIGUOUS_COMPLETION_TIMING",
+      "finding": "Initial probe could associate an arbitrary completed cart-count with the click and finish before the native callback.",
+      "resolution": "Unique source-ordered cart-set/count, callback toast marker, cart-shell-gated sticky stale observation.",
+      "final_probe_sha256": "48fe641e2f3362586d7d33343dee21dc5e5933bc94953a3566807c736fd1cb11"
+    },
+    {
+      "id": "BROWSER_CLEANUP_TIMEOUT_AND_CHILD_GROUP",
+      "finding": "Original50s DELETE/long observations exceeded35s worker grace, and driver-parent exit alone did not prove Chrome children stopped.",
+      "resolution": "Bounded3s DELETE, termination skip,60s grace, unconditional final kill of deliberately owned group, absence probe, constructor cleanup receipt."
+    },
+    {
+      "id": "OUTER_TIMEOUT_BEFORE_ALL_CASE_FINALIZERS",
+      "finding": "Original4*(300+60+10)=1480s exceeded outer1400s.",
+      "resolution": "180s case ceiling gives1000s plus400s dispatch overhead allowance; publisher has separate workflow margin."
+    },
+    {
+      "id": "APPEARANCE_STABLE_OVERFLOW_AND_NATIVE_RESPONSE",
+      "resolution": "Completed orders request gates readiness; overflow/table scroll included in stable and pre/post screenshot comparison.",
+      "evidence": "APPEARANCE-COMPONENT-REVIEW.json"
+    },
+    {
+      "id": "BROWSER_DIAGNOSTIC_SCOPE_AND_PRIVACY",
+      "resolution": "Errors bounded to fixed enums and query-free safe paths, document observer scope explicit, separate session JS-log projection, same performance clock for click/resource comparison.",
+      "evidence": "WEBDRIVER-PRELIMINARY-FINDINGS.json"
+    }
+  ],
+  "required_after_publication_before_request": [
+    "Root reads back the exact workflow/dispatch/coordinator/archive blobs and verifies bytes/SHA against this freeze.",
+    "Only the new qa748 regression request is used; baseline archive pins and new candidate remain unchanged."
+  ],
+  "required_actual_runtime_evidence": [
+    "Each effective web-CGI/mail preflight PASS and native source pins exact before/after.",
+    "Four independent fresh DB fingerprints and no order/reservation writes.",
+    "Before/after actual trusted overlap receipts; absence of overlap is BLOCKED.",
+    "Native summary-role and settled P59 results reported by their actual steps.",
+    "Measured browser groups/native private trees removed; any missing cleanup receipt is BLOCKED."
+  ],
+  "not_proven_by_this_gate": [
+    "Actual browser outcome or visual acceptance.",
+    "New candidate complete order chain (deliberately not repeated).",
+    "Original device-policy compatibility/deployment.",
+    "Approved green theme/exact visual reference or populated missing P59 sources.",
+    "Timeweb deployment/admission."
+  ],
+  "full_admission": "BLOCKED",
+  "Timeweb": "HOLD_UNCHANGED",
+  "reviewer_actions": {
+    "application_or_browser_runs": 0,
+    "database_or_mail_operations": 0,
+    "installations": 0,
+    "network_or_workflow_actions": 0,
+    "edits_to_authored_runtime_candidate_or_probes": 0
+  }
+}

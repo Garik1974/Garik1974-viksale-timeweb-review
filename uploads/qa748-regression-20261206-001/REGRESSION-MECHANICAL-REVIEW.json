@@ -1,0 +1,179 @@
+{
+  "schema": "viksale.qa748.regression-preexecution-mechanical-review/v1",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T22:16:19.889536+00:00",
+  "checked_at_moscow": "2026-12-06T01:16:19.889803+03:00",
+  "freeze_files": [
+    {
+      "path": "runtime/qa748-no-install.yml",
+      "bytes": 1207,
+      "sha256": "1e4afc850673931186f5ebb8bfda098b2458c37b73bde5148e0df3e4bd67e43f"
+    },
+    {
+      "path": "runtime/dispatch.py",
+      "bytes": 7376,
+      "sha256": "e92f36ecb3e4e928ff814a8934d4a25e9615eae4c1245179ae41baaf29c0116f"
+    },
+    {
+      "path": "runtime/run_cases.py",
+      "bytes": 6886,
+      "sha256": "bab125f4e2026c29f3bae3df455ebfef4a53eb15af0b7d5ebcd96a60d7c92cab"
+    },
+    {
+      "path": "runtime/REGRESSION-SCOPE.json",
+      "bytes": 2093,
+      "sha256": "f90d78c90ca76f35046b67fa502fe650853aaf5e188172012b8dfaca0317788a"
+    },
+    {
+      "path": "runtime/qa748-input.zip",
+      "bytes": 254684,
+      "sha256": "7d7d89bc56f42448f4f99307f44a641e5d3a67cf3876f1489a4f3d1f49037f4b"
+    },
+    {
+      "path": "runtime/INPUT-MANIFEST.json",
+      "bytes": 5107,
+      "sha256": "ba704999b4d1d124757218c8633cfdd54d3ea595290ab997e77ef70b5d263891"
+    }
+  ],
+  "archive_members": 30,
+  "payload_members": 29,
+  "archive_manifest_exact": true,
+  "every_local_packaged_byte_exact": true,
+  "candidate": {
+    "baseline_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "new_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "native_files": 140,
+    "modified_files": [
+      "js/vs-shop.min.js",
+      "lib/VsPublicBrowse.php"
+    ],
+    "other_138_files_exact": true
+  },
+  "unchanged_security_transport": [
+    {
+      "path": "runtime/package/environment/baseline_shop_runtime.py",
+      "bytes": 11745,
+      "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97"
+    },
+    {
+      "path": "runtime/package/environment/native-observer.php",
+      "bytes": 8860,
+      "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482"
+    },
+    {
+      "path": "runtime/package/environment/mail_receiver.py",
+      "bytes": 5544,
+      "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a"
+    },
+    {
+      "path": "runtime/package/environment/mail_preflight.php",
+      "bytes": 2493,
+      "sha256": "1be839cd66885cba6fd566fb25740f58544726ae10634afe43ee81871f345980"
+    },
+    {
+      "path": "runtime/package/environment/customer-auth-ddl.sql",
+      "bytes": 4319,
+      "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2"
+    },
+    {
+      "path": "runtime/package/environment/synthetic-fixture-supplement.sql",
+      "bytes": 1774,
+      "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b"
+    }
+  ],
+  "bootstrap_AST_unchanged": true,
+  "new_business_fixture_only": "summary-fixture.sql",
+  "python_AST_files": [
+    "runtime/dispatch.py",
+    "runtime/run_cases.py",
+    "runtime/package/race_probe.py",
+    "runtime/package/appearance_probe.py",
+    "runtime/package/case_worker.py",
+    "runtime/package/webdriver.py",
+    "runtime/package/environment/mail_receiver.py",
+    "runtime/package/environment/linux_flow.py",
+    "runtime/package/environment/baseline_shop_runtime.py"
+  ],
+  "observer_contract_models": [
+    {
+      "case": "candidate_complete_overlap",
+      "actual_status": "PASS_NATIVE_FAST_PAIR_DOM",
+      "reason": null,
+      "single_six_tick_zero_pause_input": true
+    },
+    {
+      "case": "baseline_stale_even_if_final_cart_recovers",
+      "actual_status": "BLOCKED",
+      "reason": "NATIVE_STALE_REPAINT_OR_SCRIPT_ERROR",
+      "single_six_tick_zero_pause_input": true
+    },
+    {
+      "case": "no_actual_overlap",
+      "actual_status": "BLOCKED",
+      "reason": "REQUIRED_NATIVE_RACE_WINDOW_NOT_OBSERVED",
+      "single_six_tick_zero_pause_input": true
+    },
+    {
+      "case": "ambiguous_second_count",
+      "actual_status": "BLOCKED",
+      "reason": "REQUIRED_NATIVE_RACE_WINDOW_NOT_OBSERVED",
+      "single_six_tick_zero_pause_input": true
+    },
+    {
+      "case": "callback_not_observed",
+      "actual_status": "BLOCKED",
+      "reason": "REQUIRED_NATIVE_RACE_WINDOW_NOT_OBSERVED",
+      "single_six_tick_zero_pause_input": true
+    },
+    {
+      "case": "early_cart_has_no_item",
+      "actual_status": "BLOCKED",
+      "reason": "NATIVE_CART_OR_QUOTE_NOT_SETTLED_TO_EXPECTED_SYNTHETIC_ITEM",
+      "single_six_tick_zero_pause_input": true
+    },
+    {
+      "case": "untrusted_click",
+      "actual_status": "BLOCKED",
+      "reason": "NATIVE_TRUSTED_CLICK_PAIR_NOT_OBSERVED",
+      "single_six_tick_zero_pause_input": true
+    }
+  ],
+  "cleanup_contract_models": [
+    {
+      "case": "group_absent",
+      "cleanup_confirmed": true,
+      "details": {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      }
+    },
+    {
+      "case": "group_remains",
+      "cleanup_confirmed": false,
+      "details": {
+        "driver_stopped": true,
+        "owned_process_group_absent": false,
+        "completed": false
+      }
+    }
+  ],
+  "timeout_budget": {
+    "cases": 4,
+    "execution_each_seconds": 180,
+    "cleanup_each_seconds": 60,
+    "forced_wait_each_seconds": 10,
+    "case_ceiling_total_seconds": 1000,
+    "dispatch_seconds": 1400,
+    "workflow_seconds": 1500
+  },
+  "historical_order_003_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+  "reviewer_actions": {
+    "application_or_browser_runs": 0,
+    "database_or_mail_operations": 0,
+    "installations": 0,
+    "network_or_workflow_actions": 0,
+    "edits_to_authored_runtime_candidate_or_probes": 0
+  }
+}

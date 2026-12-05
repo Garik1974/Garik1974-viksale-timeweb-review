@@ -1,0 +1,784 @@
+{
+  "schema": "viksale.qa748.candidate/v1",
+  "baseline_results_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "baseline_application_commit": "091b28cd09cf3536104310331c02996f45da9808",
+  "baseline_inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+  "source_lineage_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "file_count": 140,
+  "changes": [
+    {
+      "path": "lib/VsPublicBrowse.php",
+      "operation": "replace",
+      "before_sha256": "cd2ee989336725dc9f544668ff57da34c0c76760af2a9905d70beb8d0ae7b37c",
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4",
+      "bytes": 8187,
+      "source": "QA748 authored narrow edit over immutable QA747; see QA748-DELTA.json"
+    },
+    {
+      "path": "api/v7/admin-dash.php",
+      "operation": "add",
+      "before_sha256": null,
+      "bytes": 29974,
+      "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0",
+      "kind": "exact native dependency recovery",
+      "source_evidence": "panel/SOURCE-PINS.json"
+    },
+    {
+      "path": "lib/dash/VsDashLegacy.php",
+      "operation": "add",
+      "before_sha256": null,
+      "bytes": 5808,
+      "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61",
+      "kind": "exact native dependency recovery",
+      "source_evidence": "panel/SOURCE-PINS.json"
+    },
+    {
+      "path": "admin2/assets/viksale-logo-text-293x88-light.png",
+      "operation": "add",
+      "before_sha256": null,
+      "bytes": 21173,
+      "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+      "kind": "exact native appearance dependency recovery",
+      "source_evidence": "appearance/SOURCE-PINS.json"
+    },
+    {
+      "path": "admin2/assets/viksale-logo-text-293x88.png",
+      "operation": "add",
+      "before_sha256": null,
+      "bytes": 28332,
+      "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+      "kind": "exact native appearance dependency recovery",
+      "source_evidence": "appearance/SOURCE-PINS.json"
+    },
+    {
+      "path": "js/vs-shop.min.js",
+      "operation": "replace",
+      "before_sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+      "bytes": 138610,
+      "source": "QA748 authored narrow edit over immutable QA747; see QA748-DELTA.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "public_html/admin/shop.php",
+      "bytes": 1815,
+      "sha256": "575eb8b13ca0eaa3481c55688291ec864e5fc35959525224e01b6329c97b1c10"
+    },
+    {
+      "path": "public_html/admin2/_layout.php",
+      "bytes": 17293,
+      "sha256": "db2f089bbcd7d50dbf446c8104f5de2ab4c7e8596f203c046559b9449d25d697"
+    },
+    {
+      "path": "public_html/admin2/assets/viksale-logo-text-293x88-light.png",
+      "bytes": 21173,
+      "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7"
+    },
+    {
+      "path": "public_html/admin2/assets/viksale-logo-text-293x88.png",
+      "bytes": 28332,
+      "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-acc.css",
+      "bytes": 13459,
+      "sha256": "0128ad79acdba41dc6d49607e288ae5ffbe358779787b71317e7ccbf792dc8ad"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-acc.js",
+      "bytes": 189866,
+      "sha256": "0ee0a4c1782491628359f50e21bc1cb8701dafbed03776dd989761f8031c6a64"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-alerts.min.js",
+      "bytes": 31336,
+      "sha256": "b1f1d07d2e1487a15773289677d2c6b6b68beef813c9b36ee92a2a07c48e778a"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-anim.min.css",
+      "bytes": 5968,
+      "sha256": "601136ade17c8a51491da24ca577baa1ff2f83012ae4da19f315834ffb4e5851"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-anim.min.js",
+      "bytes": 143149,
+      "sha256": "769441e4fd34b8af0852852d3f02fdb86fd846b29e1c82f8df8cab76277cd608"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-business.min.css",
+      "bytes": 11493,
+      "sha256": "acd786ccd9d11b305f6969603cced55b116e5de776418003b25fef1caea54d67"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-catpick.min.js",
+      "bytes": 14253,
+      "sha256": "cd1855af75447fe66067111d8e633716c13b4788c8e2456669be7261bf975374"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-chat.min.js",
+      "bytes": 2939,
+      "sha256": "7c88ce916580035c42703045a990b9b40f8855f8edf25f5a9b1e7509c52ecbc5"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-citysuggest.min.css",
+      "bytes": 1690,
+      "sha256": "ed1be1ded8e5a58b2e899861e9e7708b65df176fa4e23d634e3becc066cf435f"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-dicts.min.css",
+      "bytes": 5246,
+      "sha256": "1d069a182488576ab1270b9245b3fa2be99de0d0cd6549a72b5e78f4a57b22c7"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-dicts.min.js",
+      "bytes": 78551,
+      "sha256": "09733a5c1ef0dacfafed9a97e5b7861a2ca6d7a38caee1614f5b97c03c5c34ae"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-docs.min.css",
+      "bytes": 11073,
+      "sha256": "41e3a6401da2ee22dfc2973a3efd47e97b17ae2fba1f8c28e8646e20ee341c9d"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-docs.min.js",
+      "bytes": 111300,
+      "sha256": "6e86438b79e478f52ac596b895a3bfefb7e54e5bd62f5ccdf76fb5d1b045be96"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-kit.min.css",
+      "bytes": 8052,
+      "sha256": "cf62efff58e881cd2875518870832eebf3cc915ca486ce44bde371329ac20130"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-kit.min.js",
+      "bytes": 33297,
+      "sha256": "2f92bd239c939dbf845e54daf9079ce0fe6df3bb5b29ef2d23cecc22cc75ccbe"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-lists.min.js",
+      "bytes": 38588,
+      "sha256": "c1350d4066076bf2fcb0f242dd35c81d0b8897f8cdeb378ba0b824aea28e7a5e"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-mascot.min.js",
+      "bytes": 41496,
+      "sha256": "8f4fac76f7be0bee454c83dfcb1f2bf58b8f67174344e4176ecdf3a1225ca4d7"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-owner.min.js",
+      "bytes": 102429,
+      "sha256": "23890e3a4956dabd4b72ab4cd364aeff2926dfc3b24970130c9522ebd6ac57d7"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-phone.min.js",
+      "bytes": 112838,
+      "sha256": "6110bf52342641cbd66ee8c3ab6b79b4c3350830038d6b67d34cc851c51e8e31"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-promo.min.js",
+      "bytes": 156649,
+      "sha256": "3d99764f71e9b96a987555894121bec72e49d9e3805de8895a8a1720269e1472"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-proposal.js",
+      "bytes": 5717,
+      "sha256": "eae4b20998aaa96b430a6a66c3fa8ef63db3c27c33a1923c3e01ae624e521ff8"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-rates-expiry.css",
+      "bytes": 59351,
+      "sha256": "8316c86bbbd22b1d57a463f5c24f45508941caed8fd89aa5566b66975813c8de"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-rates-expiry.js",
+      "bytes": 128004,
+      "sha256": "938d5cd3f8b5a22419e1e83fc1a6fbed53e5368ba844d75832e3984598f2cf8f"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-receipts.css",
+      "bytes": 3116,
+      "sha256": "d799b09a4a8d8a21c9d371dfa656b9374951da3edd323a8dd19618cf575dec5f"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-receipts.js",
+      "bytes": 80613,
+      "sha256": "bda0ff4e4f85a8541cd7d616328be9f6e8f762c31bc66f9488f3de9eb8841f53"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-sec.min.js",
+      "bytes": 39241,
+      "sha256": "bf489091e966dc2d8b1307493a57944d5a37330cd3c9ab47681159ec43d40551"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-session.js",
+      "bytes": 1668,
+      "sha256": "556a38675900f6692abca984efacf7398557b59e25c6c915edf2d9eba4934770"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-shop.min.css",
+      "bytes": 18361,
+      "sha256": "bd1d33b8238cfe75c4155d2921a90fb10e4ff2dc9b8f085bb25da9a5bff3aa44"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-shop.min.js",
+      "bytes": 181199,
+      "sha256": "91c177b2b006911bb44f84f033089c169125897bad9d1abfb472d7884dcb4b4e"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-shopmoney.css",
+      "bytes": 1490,
+      "sha256": "05474086c57aa311e48d83383ef81472d04efa0ba51ece41101853919eb0b839"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-shopmoney.js",
+      "bytes": 57980,
+      "sha256": "b821565e1cfb07a6a669c1d775b1a14fb64cf3b05ed1d70eef967bbb5bfe3828"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-suggest.min.css",
+      "bytes": 2333,
+      "sha256": "c443d365fabc8101e0522dbb7dbaf2892cbaf6218a2f3bb39f90cd6d3447337c"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-support.min.js",
+      "bytes": 35682,
+      "sha256": "52d093a9c9afc1d4493ec924dc90c7975a06338ad7e7d2b56764bb96372219fe"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-users.min.js",
+      "bytes": 52339,
+      "sha256": "8b2c59cbabc4951b6ddd4fb361e37b773c48795d3d194bad8f2c593f34e6d03a"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-vip.min.css",
+      "bytes": 12815,
+      "sha256": "29ef9643e466b6d0b7daafea79bb67be9fa07355515f4a59339a97a2d47159fa"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-vip.min.js",
+      "bytes": 76390,
+      "sha256": "3355c64d56e2a0e0441d16e3a0a1badf78510ae27ddffbd1acc22a126932b263"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash.min.css",
+      "bytes": 37392,
+      "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash.min.js",
+      "bytes": 196083,
+      "sha256": "c9382ff4980ac7e5cd8d06a637bb8fe7a4c3411a8372da4cc7d6b79016961d23"
+    },
+    {
+      "path": "public_html/admin2/code.php",
+      "bytes": 2084,
+      "sha256": "6e77a3cf46900c304044150a320710314d9eb30c1cc47a3817251387a66ac5a7"
+    },
+    {
+      "path": "public_html/admin2/index.php",
+      "bytes": 9579,
+      "sha256": "8e1259ecb899fa268e46ed30f546e54c3f47299b0e1310f983b0b7b5ca6d23e0"
+    },
+    {
+      "path": "public_html/admin2/login.php",
+      "bytes": 2295,
+      "sha256": "e5ed58f411e7808f6b47432e7297ce2859b6480967f80b1a4508a1d7efeb435f"
+    },
+    {
+      "path": "public_html/api/v7/_biz_lib.php",
+      "bytes": 80104,
+      "sha256": "21026d3c1d2141d54759a05e1d1ba3f425c82fc69c2e79325e6215174d068db6"
+    },
+    {
+      "path": "public_html/api/v7/_lk_common.php",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e"
+    },
+    {
+      "path": "public_html/api/v7/_shop_lib.php",
+      "bytes": 57717,
+      "sha256": "f0c4d3192430e6eb7c372dc8eb26e9dafc606669685d03dba715cc3b4b257076"
+    },
+    {
+      "path": "public_html/api/v7/admin-biz.php",
+      "bytes": 19420,
+      "sha256": "6beac7bf0a99c05df08d7d355623fd5fac460098f40ae0527b4a0a9cc0817fd3"
+    },
+    {
+      "path": "public_html/api/v7/admin-dash-shop.php",
+      "bytes": 8418,
+      "sha256": "341291d490acdd2ba44ed02ee90aa63e846169be97b975f2f847538bb10d52af"
+    },
+    {
+      "path": "public_html/api/v7/admin-dash.php",
+      "bytes": 29974,
+      "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0"
+    },
+    {
+      "path": "public_html/api/v7/admin-login.php",
+      "bytes": 17161,
+      "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02"
+    },
+    {
+      "path": "public_html/api/v7/admin-sec.php",
+      "bytes": 6541,
+      "sha256": "9f779ec6eaafc57e3f9d043cc267f69cf085712f418839259c5803d98d215051"
+    },
+    {
+      "path": "public_html/api/v7/admin-shop.php",
+      "bytes": 29305,
+      "sha256": "4c12824386430053bcfb789815b2190113f6e582c829a0a2fe41fe4b1bcfcfa0"
+    },
+    {
+      "path": "public_html/api/v7/lk-enter-lib.php",
+      "bytes": 13416,
+      "sha256": "bb17b6dcd7ab38a98bdfd4e24096a56701c96c5a8c86246a36d5813a46a7c7cd"
+    },
+    {
+      "path": "public_html/api/v7/lk-enter.php",
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260"
+    },
+    {
+      "path": "public_html/api/v7/lk-pro-sitelink.php",
+      "bytes": 76148,
+      "sha256": "ad3b6fceb02fef6c56dd0d40756cd8d915b01d2581f1d2616307c56d10952248"
+    },
+    {
+      "path": "public_html/api/v7/lk-register-lib.php",
+      "bytes": 50686,
+      "sha256": "0e0ebface7e35e1ee314b4a458d7638e06162f359f07b246865120d3dd6a4228"
+    },
+    {
+      "path": "public_html/api/v7/shop.php",
+      "bytes": 72158,
+      "sha256": "70b3c9e9c57b7c518bbc6ecb3e9ccdf834b7111d11d414b28b830325bd888887"
+    },
+    {
+      "path": "public_html/assets/auth-original/logo-text-light.webp",
+      "bytes": 15130,
+      "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f"
+    },
+    {
+      "path": "public_html/assets/auth-original/logo-text.webp",
+      "bytes": 8816,
+      "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa"
+    },
+    {
+      "path": "public_html/assets/auth-original/mascot/garik_wave-m.webp",
+      "bytes": 5912,
+      "sha256": "86314f19bf767fdc01f42bcf1fc06372db6e6a42f1cd1e0895f7f7bdca04742e"
+    },
+    {
+      "path": "public_html/assets/auth-original/mascot/nika_base-m.webp",
+      "bytes": 5608,
+      "sha256": "81dc9e2e1d2b6563bb0fd789cee2aa9a81eda09df492bdb4f34ec975416bbc24"
+    },
+    {
+      "path": "public_html/assets/auth-original/vs-ui-original.js",
+      "bytes": 25359,
+      "sha256": "268294fb1e02ec02a58466f6ea315b64e028e4242cc367f5f10b6d390b3201d3"
+    },
+    {
+      "path": "public_html/assets/css/vs-site38.min.css",
+      "bytes": 30373,
+      "sha256": "562e2b1e1b0c4ca13cbd83dc2678e58735b0a78a63a5870554f96c549a969845"
+    },
+    {
+      "path": "public_html/assets/css/vs-theme-fix.css",
+      "bytes": 9231,
+      "sha256": "0392373db09ebc9275af039c750e0529ad40587bfac266f34bc639cb84cdcd83"
+    },
+    {
+      "path": "public_html/assets/home-a.min.css",
+      "bytes": 42425,
+      "sha256": "417bba926aee24932e3c408e661240fde90674f1e1bf24b623092684c19eef2e"
+    },
+    {
+      "path": "public_html/assets/img/logo-text-light.webp",
+      "bytes": 15130,
+      "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f"
+    },
+    {
+      "path": "public_html/assets/img/logo-text.webp",
+      "bytes": 8816,
+      "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa"
+    },
+    {
+      "path": "public_html/assets/img/rutube-logo.svg",
+      "bytes": 762,
+      "sha256": "d271433e7ef7d4e4675dd6a1f33008254996549861b04d5f7dae4c6ed627174b"
+    },
+    {
+      "path": "public_html/assets/img/stores/store-appgallery.svg",
+      "bytes": 1467,
+      "sha256": "997c9ced55297e71ee1429465685624f9a72302310509bd62d1ba8ab72a02790"
+    },
+    {
+      "path": "public_html/assets/img/stores/store-appstore.svg",
+      "bytes": 3241,
+      "sha256": "830a29325498c8d7a4140f6abc0bc1d91e3693f92321b60a1d267b36271470ea"
+    },
+    {
+      "path": "public_html/assets/img/stores/store-galaxy.webp",
+      "bytes": 2690,
+      "sha256": "dbf3a77d33c8e1def64b46e23e68480d4960a037381c590581b0e4a951ae7a6b"
+    },
+    {
+      "path": "public_html/assets/img/stores/store-googleplay.svg",
+      "bytes": 534,
+      "sha256": "4277a35ec9954283d5537cf069cb142a6933704938b9b33fea2658d85dc08dd4"
+    },
+    {
+      "path": "public_html/assets/img/stores/store-rustore.svg",
+      "bytes": 1239,
+      "sha256": "dfe6b70dfb7ee68b44ac625b92a08311c8ac69c434809e66fd06e23a8ffed610"
+    },
+    {
+      "path": "public_html/assets/img/telegram-logo.svg",
+      "bytes": 1546,
+      "sha256": "8c7ce44ab84c5b5f01b8f116837a5487ca79a1291c03f5e2c52b783d6996375c"
+    },
+    {
+      "path": "public_html/assets/img/vk-logo.svg",
+      "bytes": 759,
+      "sha256": "1811053dc0f3b262fe387618d3497f596aa7caff78f4bf8ea792c16c36a67ac2"
+    },
+    {
+      "path": "public_html/assets/img/vkvideo-logo.svg",
+      "bytes": 762,
+      "sha256": "b4ef19ed1781aaab83534fab1924c8ab3cb245445e3e123dba26fab67fc35bc8"
+    },
+    {
+      "path": "public_html/assets/js/vs-site38.min.js",
+      "bytes": 13654,
+      "sha256": "acd0ff3cc9e0de774c0d40e889db736d6b64fb5b275fe0b5e1044c347e888f04"
+    },
+    {
+      "path": "public_html/assets/theme-boot.min.js",
+      "bytes": 1978,
+      "sha256": "3cb39b293a3ded453ba5db1586d24e19f048c7d749ee09d028343ae001ac7cf9"
+    },
+    {
+      "path": "public_html/assets/vs-acct.min.css",
+      "bytes": 2315,
+      "sha256": "2b0df55c0bf4a2251c6dae74ae99074c09f7037c4f587200c1a15f48691ba56e"
+    },
+    {
+      "path": "public_html/assets/vs-acct.min.js",
+      "bytes": 2768,
+      "sha256": "f73f3c929125de561f1d41c83d6d6bf52d7d0ee90727c293080317eda4a0f083"
+    },
+    {
+      "path": "public_html/assets/vs-fav.min.css",
+      "bytes": 4338,
+      "sha256": "ef0d0f79629c1f451ee8430be95d0ca868b190a318820d136771fc41bfa43d16"
+    },
+    {
+      "path": "public_html/assets/vs-infeed.min.css",
+      "bytes": 1237,
+      "sha256": "e6ffce6a6f36901e9f21f14e6a70207392ce2b32000bc23a41bc5679b75897fd"
+    },
+    {
+      "path": "public_html/assets/vs-lk-core.min.css",
+      "bytes": 50304,
+      "sha256": "6677cbc0dbe1b574c06a5cdc7180446d1989a1bfb35d4f26a579832599ba8707"
+    },
+    {
+      "path": "public_html/assets/vs-ui.min.css",
+      "bytes": 16157,
+      "sha256": "54ce13d394f2f0fe616b83c6437a6d5e2ca8f84114dafbd1f2896616f39ecc8a"
+    },
+    {
+      "path": "public_html/assets/vs-ui.min.js",
+      "bytes": 28174,
+      "sha256": "ccba333234542ae3f46b674a817488724e29b0ad3cc4abece796018824e05864"
+    },
+    {
+      "path": "public_html/assets/vs-unified-style.min.css",
+      "bytes": 12576,
+      "sha256": "86ed472f92090a81cbf18a595dceec6c6e92b88a7b50280fda5967c167eb9f88"
+    },
+    {
+      "path": "public_html/bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3"
+    },
+    {
+      "path": "public_html/css/vs-call.min.css",
+      "bytes": 2175,
+      "sha256": "2d73dc75b435fd23ad309ba5f18118dbd667e19bd4dfdcf9cd9b23f31b64470c"
+    },
+    {
+      "path": "public_html/css/vs-catpick.min.css",
+      "bytes": 7887,
+      "sha256": "3d9f423699aaec5dfc5eb131f3a45a3132df9b0422e6543bbc826d8ea659779a"
+    },
+    {
+      "path": "public_html/css/vs-enter.min.css",
+      "bytes": 11115,
+      "sha256": "f112d3a2de0d94c0643683eeca6c518e0289be743f27e18ab7d6f6bb534be682"
+    },
+    {
+      "path": "public_html/css/vs-gallery.min.css",
+      "bytes": 2798,
+      "sha256": "eee9d2f4c66a414e206fc78d3e998163660398b65d7a07bab8b6b6a1448d24e2"
+    },
+    {
+      "path": "public_html/css/vs-lk-core.min.css",
+      "bytes": 49262,
+      "sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5"
+    },
+    {
+      "path": "public_html/css/vs-pick.min.css",
+      "bytes": 2647,
+      "sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae"
+    },
+    {
+      "path": "public_html/css/vs-shop.min.css",
+      "bytes": 31012,
+      "sha256": "0f25255962dfaa7fff9c74e5273b20dd6b301f3798ef4be0028cd474c1f4fae2"
+    },
+    {
+      "path": "public_html/css/vs-suggest.min.css",
+      "bytes": 11188,
+      "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df"
+    },
+    {
+      "path": "public_html/css/vs-travel.min.css",
+      "bytes": 28787,
+      "sha256": "266ba802c437dedb6cac0c202833bd10fb68756fb28240e4da6fd136ba79a5f4"
+    },
+    {
+      "path": "public_html/index.php",
+      "bytes": 59654,
+      "sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a"
+    },
+    {
+      "path": "public_html/js/vs-anim.min.js",
+      "bytes": 28795,
+      "sha256": "6f01cadf9d49c0b94a9f1f96e03edec07bea7e4787989723dc300a45edc7fd51"
+    },
+    {
+      "path": "public_html/js/vs-call.min.js",
+      "bytes": 9385,
+      "sha256": "9cce3d0abe003bb7bebf4e04728e86e7c323ce51cfdf6d7703e936de8cc578f5"
+    },
+    {
+      "path": "public_html/js/vs-catpick.min.js",
+      "bytes": 31113,
+      "sha256": "2b04db0322e9b58813f1e9198241e435c0b04dd051a1ad1f0e679b93090cd7c4"
+    },
+    {
+      "path": "public_html/js/vs-city-boot.min.js",
+      "bytes": 2440,
+      "sha256": "b57e641ea4ed4ba08409f568ef51af348ab7a62a79434d68da65bd5513b69ee0"
+    },
+    {
+      "path": "public_html/js/vs-enter.min.js",
+      "bytes": 36542,
+      "sha256": "aceee0e1b31c352337a3c6c1b01458f64669d6bb32972f338f41cb8c8fb78a16"
+    },
+    {
+      "path": "public_html/js/vs-gallery.min.js",
+      "bytes": 7759,
+      "sha256": "99e9c8c02e61f7dd5b67297038d0e37f9db14ed4acfd11f204696977fe747c02"
+    },
+    {
+      "path": "public_html/js/vs-lk-core.min.js",
+      "bytes": 71026,
+      "sha256": "d9429c3df11796991ba9006185144557c99ae9ef132a90fd59a2be06fca77848"
+    },
+    {
+      "path": "public_html/js/vs-phone.min.js",
+      "bytes": 4522,
+      "sha256": "4b54ab7957c31461cb02b62b7f80f661cf5dd92f549e1192b234876a6434bd24"
+    },
+    {
+      "path": "public_html/js/vs-pick.min.js",
+      "bytes": 14462,
+      "sha256": "3d4e199552c343cd4892824e82582b3f53c9bb2ae5041f972a5e7e70dfdaadad"
+    },
+    {
+      "path": "public_html/js/vs-shop.min.js",
+      "bytes": 138610,
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c"
+    },
+    {
+      "path": "public_html/js/vs-suggest.min.js",
+      "bytes": 63798,
+      "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4"
+    },
+    {
+      "path": "public_html/lib/VsCategoryPage.php",
+      "bytes": 20985,
+      "sha256": "d09341406044a3730312c95fe09fc8e975a1cb690eba63f1aad9339ac86282e2"
+    },
+    {
+      "path": "public_html/lib/VsMailSystem.php",
+      "bytes": 9683,
+      "sha256": "6948d2822334ebddfb300a24d88a96c6040ec3268d41dadd5d21a1c6e90097f7"
+    },
+    {
+      "path": "public_html/lib/VsOwnerCfg.php",
+      "bytes": 9539,
+      "sha256": "671618465b3b9d1dd46d79a75516beaaa9aff1bc6a036762aec5986866b2ee07"
+    },
+    {
+      "path": "public_html/lib/VsPublicBrowse.php",
+      "bytes": 8187,
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4"
+    },
+    {
+      "path": "public_html/lib/VsPublicShell.php",
+      "bytes": 2802,
+      "sha256": "be39631fe8679f7a65e9952803920969e8115874d2adc4d067730a52cb79e45f"
+    },
+    {
+      "path": "public_html/lib/auth/VsAuthOriginalPolicy.php",
+      "bytes": 7299,
+      "sha256": "b614891e3e7eb300f7d2901ae822ece51a5af7c3aa42b0a286f6f6d778af0aba"
+    },
+    {
+      "path": "public_html/lib/auth/VsPublicAuthAdapter.php",
+      "bytes": 12578,
+      "sha256": "000b2fa2bd321fba59f775a97f13cf8b0bbd79b380980d4ac7991e52da2794dd"
+    },
+    {
+      "path": "public_html/lib/bonus/VsBonusRead.php",
+      "bytes": 8350,
+      "sha256": "2d1c394b39639190abd13291ea0ea8fd1631f47e046a2c15466c5ce6276b89c3"
+    },
+    {
+      "path": "public_html/lib/dash/VsAdminGuard.php",
+      "bytes": 84770,
+      "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b"
+    },
+    {
+      "path": "public_html/lib/dash/VsAdminSessionBridge.php",
+      "bytes": 6623,
+      "sha256": "6e6c61db526f6c15930616bd26572fcdeb9a4c00fa1289a47de22b18e5bb48cc"
+    },
+    {
+      "path": "public_html/lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571"
+    },
+    {
+      "path": "public_html/lib/dash/VsDashAccess.php",
+      "bytes": 42969,
+      "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18"
+    },
+    {
+      "path": "public_html/lib/dash/VsDashLegacy.php",
+      "bytes": 5808,
+      "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61"
+    },
+    {
+      "path": "public_html/lib/dash/VsDashShop.php",
+      "bytes": 115023,
+      "sha256": "7439c36a624bb59097c94be56ea35ea3eb575a2e096701046b3ddbb25dc300f6"
+    },
+    {
+      "path": "public_html/lib/dash/config59.php",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204"
+    },
+    {
+      "path": "public_html/lib/dash/menu59.json",
+      "bytes": 77996,
+      "sha256": "9eb93cc917a513f6e408f9129137d07b7ed638c38d9f913be1d539c19ea5ca6d"
+    },
+    {
+      "path": "public_html/lib/prices-tariff.php",
+      "bytes": 8412,
+      "sha256": "600e23ac94d5510335ae97c93c19204c2d4cacc3b1fbc5c6a5e9a4384ea17c9d"
+    },
+    {
+      "path": "public_html/lib/shop/VsVerifiedContacts.php",
+      "bytes": 643,
+      "sha256": "1d287fef03abb476148bea4b0fcbc521c5a017a5af10cbf5f2164f1bf0c59495"
+    },
+    {
+      "path": "public_html/lib_layout.php",
+      "bytes": 13787,
+      "sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579"
+    },
+    {
+      "path": "public_html/pay/support-gifts.php",
+      "bytes": 43644,
+      "sha256": "3251675d8afe3071c749ad3401d2dbb31bbde34d14630c89312bed93458dfa75"
+    },
+    {
+      "path": "public_html/templates/_footer.html",
+      "bytes": 6562,
+      "sha256": "817d0d184662fc3ee96a45d218a3be670541b3c0a18f42611f17509a89d86caf"
+    },
+    {
+      "path": "public_html/templates/_header.html",
+      "bytes": 1771,
+      "sha256": "729afe96e54dd383c0caf8eaf9799ab2233a30dd50d8f0df53d1297c8dc93da0"
+    },
+    {
+      "path": "public_html/templates/_svg.html",
+      "bytes": 1747,
+      "sha256": "84e48b4ce00d2fd0e9e49ce8cd7e5cc7764b29b8df99f0e3db580700cbf9b348"
+    },
+    {
+      "path": "public_html/templates/account-gifts.php",
+      "bytes": 4500,
+      "sha256": "d57297cea50a271d5448363228f7460b0ae729350332bd6100a34209e973a319"
+    },
+    {
+      "path": "public_html/templates/account-purchases.php",
+      "bytes": 1227,
+      "sha256": "3f565d3cfc59f74987d9a4c23c92587250ee930110befc5c6ec131f8a056426d"
+    },
+    {
+      "path": "public_html/templates/auth-original-page.php",
+      "bytes": 1817,
+      "sha256": "2dfb5262b915bea42133b7b9818efec89b67270eae902f8b2d39c0bf701dca75"
+    },
+    {
+      "path": "public_html/templates/lk-nav.php",
+      "bytes": 5425,
+      "sha256": "265947393065ffbf739f741370c2de02ab9e5047e39023cd97dd4e79224fdd56"
+    },
+    {
+      "path": "public_html/templates/login-page.php",
+      "bytes": 3970,
+      "sha256": "0fabb26d6c370bc408abdadf16a00d24fb0b5ad71657669dd629d79c913d0bfa"
+    },
+    {
+      "path": "public_html/templates/market.php",
+      "bytes": 7844,
+      "sha256": "5c793fcece6b81ff1df9b117742f699044e619acc11e5b6d0f1951e91e83e30a"
+    },
+    {
+      "path": "public_html/templates/shop.php",
+      "bytes": 20786,
+      "sha256": "f3d16b63bb8b305591b327ea23c5b8f219794c9d8d1042f795566f9c2747a6b8"
+    }
+  ],
+  "synthetic_media_fixtures": [
+    {
+      "path": "uploads/biz/p/qa32-sample.webp",
+      "bytes": 448,
+      "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+      "kind": "explicit synthetic test media; not native product visual"
+    }
+  ],
+  "gateway_application_route_fallbacks": false,
+  "Timeweb": "HOLD_UNCHANGED",
+  "default_device_original_migration": "BLOCKED",
+  "qa747_baseline_report_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "qa747_baseline_candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "qa748_delta_files": 2,
+  "native_php_auth_and_commerce_handlers_modified": false,
+  "frontend_navigation_modified": true,
+  "dispatcher_summary_binding_added": true,
+  "policy_modified": false,
+  "approved_visual_theme_restored": false
+}

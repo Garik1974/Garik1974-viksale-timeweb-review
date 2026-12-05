@@ -1,0 +1,31 @@
+{
+  "schema": "viksale.qa72.commerce.shop/v1",
+  "status": "FAIL",
+  "phase": "CART_SET",
+  "secrets_emitted": false,
+  "timeweb_requests": 0,
+  "external_mail_transport": false,
+  "real_payment_requested": false,
+  "browser_double_click_exercised": false,
+  "fixture_sessions": [
+    "synthetic buyer after verification",
+    "synthetic staff after pass and acknowledgment"
+  ],
+  "native_endpoints_executed": true,
+  "environment": {
+    "php": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+    "tls_verification": true,
+    "php_linted_files": 46,
+    "matches_timeweb_php_version": false,
+    "timeweb_php_observed": "8.4.28",
+    "connections": "LOOPBACK_ONLY",
+    "mysql_datadir": "FRESH_EMPTY",
+    "mysql_native_aio": false,
+    "profile": "WSL1_SYNTHETIC"
+  },
+  "cart_http": 404,
+  "reason": "P55_CART_SET_NOT_OK",
+  "cleanup_ok": true
+}

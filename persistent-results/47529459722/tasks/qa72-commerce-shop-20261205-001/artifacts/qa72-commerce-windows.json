@@ -1,0 +1,39 @@
+{
+  "schema": "viksale.qa72.commerce.windows-shop/v1",
+  "status": "FAIL",
+  "phase": "FINISHED",
+  "timeweb_requests": false,
+  "github_credentials_used": false,
+  "workflow_changed": false,
+  "windows_features_changed": false,
+  "reboot_requested": false,
+  "wsl_version_requested": 1,
+  "wsl_cleanup_ok": true,
+  "input_archive_sha256": "0c7d26b19cb53f094016c24b0d0e71c8ec74c3520bf7fd29052c8d04b8144cfb",
+  "provision": {
+    "application_executed": false,
+    "daemon_autostart_suppressed": true,
+    "kind": "QA63_LINUX_PROVISION",
+    "packages": {
+      "ca-certificates": "20261130ubuntu0.24.04.1",
+      "lighttpd": "1.4.74-1ubuntu3",
+      "lighttpd-mod-openssl": "1.4.74-1ubuntu3",
+      "mysql-client-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "mysql-server-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "openssl": "3.0.13-0ubuntu3.18",
+      "php8.3-cgi": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-cli": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mbstring": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mysql": "8.3.6-0ubuntu0.24.04.14"
+    },
+    "packages_from": "OFFICIAL_UBUNTU_2404",
+    "phase": "OFFICIAL_RUNTIME_INSTALLED",
+    "php_profile": "8.3_CGI",
+    "site_http": false,
+    "status": "PASS",
+    "timeweb_php_version_matched": false,
+    "tool_exit": 0
+  },
+  "harness_status": "FAIL",
+  "business_cases_completed": false
+}

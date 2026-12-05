@@ -1,0 +1,339 @@
+{
+  "schema": "viksale.qa72.native-candidate-workflow/v1",
+  "status": "FAIL",
+  "phase": "COMPLETE",
+  "task_id": "qa72-candidate-native-20261205-001",
+  "workflow_commit": "a4b66dac167053458eb9c01b666f3fea7e6a7935",
+  "archive_sha256": "1b011d8c8c9963ac46ea183986e21d7ca41842f77905dc276958714393d13e9b",
+  "timeweb_requests": 0,
+  "external_messages": 0,
+  "production_config_used": false,
+  "fixture_secret_output": false,
+  "windows_features_changed": false,
+  "input_file_count": 405,
+  "provision": {
+    "application_executed": false,
+    "daemon_autostart_suppressed": true,
+    "kind": "QA63_LINUX_PROVISION",
+    "packages": {
+      "apache2-bin": "2.4.58-1ubuntu8.20",
+      "ca-certificates": "20261130ubuntu0.24.04.1",
+      "lighttpd": "1.4.74-1ubuntu3",
+      "lighttpd-mod-openssl": "1.4.74-1ubuntu3",
+      "mysql-client-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "mysql-server-core-8.0": "8.0.46-0ubuntu0.24.04.5",
+      "openssl": "3.0.13-0ubuntu3.18",
+      "php8.3-cgi": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-cli": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mbstring": "8.3.6-0ubuntu0.24.04.14",
+      "php8.3-mysql": "8.3.6-0ubuntu0.24.04.14"
+    },
+    "packages_from": "OFFICIAL_UBUNTU_2404",
+    "phase": "OFFICIAL_RUNTIME_INSTALLED",
+    "php_profile": "8.3_CGI",
+    "site_http": false,
+    "status": "PASS",
+    "timeweb_php_version_matched": false,
+    "tool_exit": 0
+  },
+  "chrome": {
+    "schema": "viksale.qa72.chrome-native-candidate/v1",
+    "status": "FAIL",
+    "phase": "NATIVE_FORM",
+    "fixture_only": true,
+    "actual_home_dom": true,
+    "stateful_actions_local_only": true,
+    "browser_tls_to_owned_apache": true,
+    "network_transport": "CONNECT_TO_FIXED_OWNED_IPV4_LOOPBACK_ONLY",
+    "secrets_logged": false,
+    "sentinel_pages": false,
+    "timeweb_requests": 0,
+    "chrome_version": "158.0.8127.89",
+    "actual_home_sha256": "9fd61576f1a76ff5c8a3dcc5fe7c2c30e62f21659d755de7fd6dfa9f6644ad86",
+    "owned_loopback_tunnels": 83,
+    "denied_other_tunnels": 3,
+    "tunnel_cleanup_ok": true,
+    "reason": "NATIVE_FORM_OR_CSRF_MISSING"
+  },
+  "native": {
+    "schema": "viksale.qa72.candidate-native-app/v1",
+    "status": "BLOCKED",
+    "phase": "BROWSER_WAIT",
+    "fixture_db_only": true,
+    "fixture_mail_receiver_only": true,
+    "timeweb_requests": 0,
+    "native_php": true,
+    "simulated_auth_or_session": false,
+    "sentinel_pages": false,
+    "reference_reader_fixture_delta": "exact private-root binding only",
+    "apache_tls": true,
+    "historical_qa72_suites_repeated": false,
+    "versions": {
+      "php": "8.3.6",
+      "mysql": "8.0.46-0ubuntu0.24.04.5",
+      "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+      "tls_verification": true,
+      "php_linted_files": 255,
+      "matches_timeweb_php_version": false,
+      "timeweb_php_observed": "8.4.28",
+      "connections": "LOOPBACK_ONLY",
+      "mysql_datadir": "FRESH_EMPTY",
+      "mysql_native_aio": false,
+      "profile": "WSL1_SYNTHETIC",
+      "mail_transport": "PHP_MAIL_TO_OWNED_PROCESS_TO_LOOPBACK_SMTP",
+      "mail_capture": "RAM_ONLY",
+      "mta_success_exit": 0,
+      "mta_permanent_failure_exit": 69,
+      "external_delivery": false
+    },
+    "bootstrap": {
+      "status": "COMPLETE",
+      "profile": "synthetic-ready",
+      "source": "fresh-reviewed-ddl",
+      "modeled_schema_and_rights": true,
+      "live_timeweb_acceptance": "PENDING",
+      "initial_owners": 3,
+      "initial_ads": 5,
+      "initial_bound_refs": 2,
+      "initial_service_tables_empty": true,
+      "native_security_hook_enabled": true,
+      "datadir_private": true,
+      "credentials_emitted": false,
+      "ddl_sha256": {
+        "schema.local.sql": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+        "client-security-history.local.sql": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d"
+      },
+      "expected_counts": {
+        "A": [
+          2,
+          1
+        ],
+        "B": [
+          3,
+          2
+        ],
+        "C": [
+          0,
+          0
+        ]
+      }
+    },
+    "transport_settings": {
+      "status": "PASS",
+      "php_mail_builtin": true,
+      "owned_sendmail_path": true,
+      "extra_mta_parameters_absent": true,
+      "additional_sender_unconfigured": true,
+      "x_php_header_disabled": true,
+      "mail_called_by_probe": false
+    },
+    "candidate_pins": {
+      "htaccess_sha256": "8f4e3b5688abd8dfc1e8dfabbb952a5c489d36f4011b8cc2a26fd2bc14ad6547",
+      "source_pins_sha256": "dc3408f57a576d7d405ff6d37f1e9bc362a49cbeb3f4e19ca92c607d71192b5d"
+    },
+    "old_candidate_logout_post_status": 405,
+    "asset_cases": [
+      {
+        "url": "/account/assets/submit/draft-v3-transport.classic.js?v=eacc9a746b6f",
+        "sha256": "878ceae54793cb4df5559a686992b6874e152bf7a08f2a958f4d42154f177a55",
+        "expected_bytes": 20850,
+        "methods": {
+          "GET": {
+            "status": 200,
+            "mime": "text/javascript; charset=UTF-8",
+            "content_length": "20850",
+            "body_bytes": 20850,
+            "matches": true
+          },
+          "HEAD": {
+            "status": 200,
+            "mime": "text/javascript; charset=UTF-8",
+            "content_length": "20850",
+            "body_bytes": 0,
+            "matches": true
+          }
+        }
+      },
+      {
+        "url": "/account/assets/vs-lk-core.min.css",
+        "sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5",
+        "expected_bytes": 49262,
+        "methods": {
+          "GET": {
+            "status": 200,
+            "mime": "text/css; charset=UTF-8",
+            "content_length": "49262",
+            "body_bytes": 49262,
+            "matches": true
+          },
+          "HEAD": {
+            "status": 200,
+            "mime": "text/css; charset=UTF-8",
+            "content_length": "49262",
+            "body_bytes": 0,
+            "matches": true
+          }
+        }
+      },
+      {
+        "url": "/account/assets/vs-lk-core.min.js?v=1.0",
+        "sha256": "87f1b370673be9806eec12a30ae687eb9761536c97de2df237f1ac0f2abd5b43",
+        "expected_bytes": 21256,
+        "methods": {
+          "GET": {
+            "status": 200,
+            "mime": "text/javascript; charset=UTF-8",
+            "content_length": "21256",
+            "body_bytes": 21256,
+            "matches": true
+          },
+          "HEAD": {
+            "status": 200,
+            "mime": "text/javascript; charset=UTF-8",
+            "content_length": "21256",
+            "body_bytes": 0,
+            "matches": true
+          }
+        }
+      },
+      {
+        "url": "/account/assets/vs-lk-overview.min.css?v=1.0",
+        "sha256": "f7b1f76e46ddc97637e5c375cf007ad6b9fea77fc52848c6edb97aa5bd1be0db",
+        "expected_bytes": 1412,
+        "methods": {
+          "GET": {
+            "status": 200,
+            "mime": "text/css; charset=UTF-8",
+            "content_length": "1412",
+            "body_bytes": 1412,
+            "matches": true
+          },
+          "HEAD": {
+            "status": 200,
+            "mime": "text/css; charset=UTF-8",
+            "content_length": "1412",
+            "body_bytes": 0,
+            "matches": true
+          }
+        }
+      },
+      {
+        "url": "/account/assets/vs-lk-overview.min.js?v=ea28c718de90",
+        "sha256": "ea28c718de9079b30b39728a1f4fc3600cda04d5bf0b1325576c10c16522f8ab",
+        "expected_bytes": 16022,
+        "methods": {
+          "GET": {
+            "status": 200,
+            "mime": "text/javascript; charset=UTF-8",
+            "content_length": "16022",
+            "body_bytes": 16022,
+            "matches": true
+          },
+          "HEAD": {
+            "status": 200,
+            "mime": "text/javascript; charset=UTF-8",
+            "content_length": "16022",
+            "body_bytes": 0,
+            "matches": true
+          }
+        }
+      },
+      {
+        "url": "/assets/account-cabinet.css",
+        "sha256": "db502c7aa055068aa8727ade7348424d7f62a6ab6d232c27a04756ca5659dd45",
+        "expected_bytes": 2076,
+        "methods": {
+          "GET": {
+            "status": 200,
+            "mime": "text/css; charset=UTF-8",
+            "content_length": "2076",
+            "body_bytes": 2076,
+            "matches": true
+          },
+          "HEAD": {
+            "status": 200,
+            "mime": "text/css; charset=UTF-8",
+            "content_length": "2076",
+            "body_bytes": 0,
+            "matches": true
+          }
+        }
+      },
+      {
+        "url": "/assets/account-cabinet.js",
+        "sha256": "a40952e96c83124247fc075c449f2ee55c8cd8fa5e082d81c7f3e42985346967",
+        "expected_bytes": 436,
+        "methods": {
+          "GET": {
+            "status": 200,
+            "mime": "text/javascript; charset=UTF-8",
+            "content_length": "436",
+            "body_bytes": 436,
+            "matches": true
+          },
+          "HEAD": {
+            "status": 200,
+            "mime": "text/javascript; charset=UTF-8",
+            "content_length": "436",
+            "body_bytes": 0,
+            "matches": true
+          }
+        }
+      },
+      {
+        "url": "/assets/client-overview-theme.css?v=ed226c00fe67",
+        "sha256": "ed226c00fe6788e8c2bc12c52f7b0913ef3a0a05190d86eaeade1b78b6fb80c6",
+        "expected_bytes": 1673,
+        "methods": {
+          "GET": {
+            "status": 200,
+            "mime": "text/css; charset=UTF-8",
+            "content_length": "1673",
+            "body_bytes": 1673,
+            "matches": true
+          },
+          "HEAD": {
+            "status": 200,
+            "mime": "text/css; charset=UTF-8",
+            "content_length": "1673",
+            "body_bytes": 0,
+            "matches": true
+          }
+        }
+      },
+      {
+        "url": "/assets/client-overview-theme.js?v=812c2eb2193c",
+        "sha256": "812c2eb2193c3617bdcda8073986878f25bdc6b6290fdaa8c5dce11dd0f8b5f4",
+        "expected_bytes": 2064,
+        "methods": {
+          "GET": {
+            "status": 200,
+            "mime": "text/javascript; charset=UTF-8",
+            "content_length": "2064",
+            "body_bytes": 2064,
+            "matches": true
+          },
+          "HEAD": {
+            "status": 200,
+            "mime": "text/javascript; charset=UTF-8",
+            "content_length": "2064",
+            "body_bytes": 0,
+            "matches": true
+          }
+        }
+      }
+    ],
+    "reason": "FIXTURE_CONTROL_SEQUENCE",
+    "cleanup": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true,
+      "gateway_stopped": true
+    }
+  },
+  "browser_exit_code": 2,
+  "native_exit_code": 2,
+  "chrome_job_cleanup_ok": true,
+  "wsl_cleanup_ok": true
+}

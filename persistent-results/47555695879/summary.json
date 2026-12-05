@@ -1,0 +1,46 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T18:47:01.542857+00:00",
+  "finished_at_utc": "2026-12-05T18:49:40.126662+00:00",
+  "total_duration_seconds": 158.581,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "qa743-board-http-20261205-001",
+      "name": "QA743 board: native HTTP synthetic acceptance",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 158.564,
+      "started_at_utc": "2026-12-05T18:47:01.558574+00:00",
+      "finished_at_utc": "2026-12-05T18:49:40.126662+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa743-board-http-20261205-001\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/qa743-board-http-20261205-001/workspace",
+      "stdout": "tasks/qa743-board-http-20261205-001/stdout.log",
+      "stderr": "tasks/qa743-board-http-20261205-001/stderr.log",
+      "artifacts": [
+        "tasks/qa743-board-http-20261205-001/artifacts/QA743-BOARD-EXECUTOR.json",
+        "tasks/qa743-board-http-20261205-001/artifacts/QA743-BOARD-RESULT.json",
+        "tasks/qa743-board-http-20261205-001/artifacts/MEDIA/approved-public.webp",
+        "tasks/qa743-board-http-20261205-001/artifacts/MEDIA/owner-preview.webp",
+        "tasks/qa743-board-http-20261205-001/artifacts/MEDIA/uploaded-source.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

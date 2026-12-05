@@ -1,0 +1,99 @@
+{
+  "schema": "viksale.qa72.actions-completion/v1",
+  "run_id": 47523950779,
+  "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47523950779",
+  "head_sha": "38f17efc9b42d99cee3729a167dc61290d226d02",
+  "run_attempt": 1,
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-05T13:14:48Z",
+  "updated_at": "2026-12-05T13:17:30Z",
+  "all_required_job_steps_success": false,
+  "jobs": [
+    {
+      "id": 145686157122,
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Check out the exact submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Python",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Install Playwright and verify Chrome",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Validate dispatch runtime",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Execute manifests submitted through inbox",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 6
+        },
+        {
+          "name": "Add task report to GitHub Actions summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Publish durable results to a per-run branch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8
+        },
+        {
+          "name": "Upload task reports, logs and generated files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9
+        },
+        {
+          "name": "Post Set up Python",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17
+        },
+        {
+          "name": "Post Check out the exact submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19
+        }
+      ]
+    }
+  ],
+  "artifact": {
+    "id": 15934545999,
+    "name": "cloud-sandbox-task-results-47523950779",
+    "size_in_bytes": 162951,
+    "digest": "sha256:ad55bb58a02235e2cdb3f31cf8da2f41ea19c1a4ee8e6f50a252a783f8601696"
+  }
+}

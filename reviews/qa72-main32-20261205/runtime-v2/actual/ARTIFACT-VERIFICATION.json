@@ -1,0 +1,47 @@
+{
+  "schema": "viksale.qa72.artifact-verification/v1",
+  "status": "VERIFIED_COMPLETED_FAILURE",
+  "run_id": 47523950779,
+  "head_sha": "38f17efc9b42d99cee3729a167dc61290d226d02",
+  "run_attempt": 1,
+  "workflow_conclusion": "failure",
+  "outer_artifact_bytes": 162951,
+  "outer_artifact_sha256": "ad55bb58a02235e2cdb3f31cf8da2f41ea19c1a4ee8e6f50a252a783f8601696",
+  "artifact_files_verified": 13,
+  "git_persisted_files": 13,
+  "actual_result_is_native_login_or_visual_acceptance": false,
+  "failure_summaries": [
+    {
+      "path": "tasks/qa72-apache-browser-route-20261205-002/result.json",
+      "status": "failed",
+      "phase": null,
+      "reason": null,
+      "error_type": null,
+      "exit_code": 2
+    },
+    {
+      "path": "tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-WINDOWS-ROUTE-BRIDGE.json",
+      "status": "FAIL_ROUTING_ONLY",
+      "phase": "FINISHED",
+      "reason": null,
+      "error_type": null,
+      "exit_code": null
+    },
+    {
+      "path": "tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-ROUTE-RESULT.json",
+      "status": "FAIL_ROUTING_ONLY",
+      "phase": null,
+      "reason": null,
+      "error_type": null,
+      "exit_code": null
+    },
+    {
+      "path": "tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-BROWSER-ROUTE.json",
+      "status": "FAIL_INTERCEPTION_COVERAGE",
+      "phase": "FINISHED",
+      "reason": "LOGICAL_ORIGIN_REQUEST_NOT_INTERCEPTED",
+      "error_type": null,
+      "exit_code": null
+    }
+  ]
+}

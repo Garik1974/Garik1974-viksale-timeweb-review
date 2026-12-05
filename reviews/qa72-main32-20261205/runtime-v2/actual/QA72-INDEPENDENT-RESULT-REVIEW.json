@@ -1,0 +1,195 @@
+{
+  "schema": "viksale.qa72.independent-actual-result-review/v1",
+  "status": "CONFIRMED_COMPLETED_FAILURE",
+  "run_id": 47523950779,
+  "run_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47523950779",
+  "task_id": "qa72-apache-browser-route-20261205-002",
+  "head_sha": "38f17efc9b42d99cee3729a167dc61290d226d02",
+  "workflow_conclusion": "failure",
+  "task_exit_code": 2,
+  "task_timed_out": false,
+  "task_duration_seconds": 125.427,
+  "overall_result": "FAIL_ROUTING_ONLY",
+  "browser_result": "FAIL_INTERCEPTION_COVERAGE",
+  "verification_scope": "Independent read and byte/hash/data comparison of saved completed-run evidence and frozen reviewed sources. No rerun, host call, live HTTP, PHP, SQL, mail, or Git mutation.",
+  "evidence_files": [
+    {
+      "path": "qa72-v2/ACTIONS-COMPLETION.json",
+      "bytes": 2744,
+      "sha256": "1e950ddfb4eff5d256d242b71bdb0d594c1afb35a2c19b8b439e2704f7791a2f"
+    },
+    {
+      "path": "qa72-v2/PERSISTENCE_MANIFEST.json",
+      "bytes": 3236,
+      "sha256": "1edb0a9da696a6705161a5fb93249e6bf06679cae38810533a34ba49518236cf"
+    },
+    {
+      "path": "qa72-v2/ARTIFACT-VERIFICATION.json",
+      "bytes": 1503,
+      "sha256": "4d86694d3718e774b406bc2846faa6f8a3beca997bfa37234dbf948c89eef3ab"
+    },
+    {
+      "path": "qa72-v2/actions-artifact.zip",
+      "bytes": 162951,
+      "sha256": "ad55bb58a02235e2cdb3f31cf8da2f41ea19c1a4ee8e6f50a252a783f8601696"
+    },
+    {
+      "path": "qa72-v2/actions/tasks/qa72-apache-browser-route-20261205-002/result.json",
+      "bytes": 1405,
+      "sha256": "f94c11ac54a40c737925e7b7094f77ac74ed78e992d80f528c7a5aace2499496"
+    },
+    {
+      "path": "qa72-v2/actions/tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-ROUTE-RESULT.json",
+      "bytes": 79307,
+      "sha256": "8a58743b9fc20a98252cf3e61252ad5daa18891555fd0a0dc5edbbf67c3afa32"
+    },
+    {
+      "path": "qa72-v2/actions/tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-BROWSER-ROUTE.json",
+      "bytes": 5224,
+      "sha256": "69ed3049a45de05fa350c1c26b85f9b2eb4d4c7c49e99053c3482754ab997549"
+    },
+    {
+      "path": "qa72-v2/actions/tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-APACHE-SERVICE.json",
+      "bytes": 860,
+      "sha256": "a420262ee3a7ccd9e8ff2332df004be35bfc6e02fbfdcc69743dc1f99c9a21b7"
+    },
+    {
+      "path": "qa72-v2/actions/tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-WINDOWS-ROUTE-BRIDGE.json",
+      "bytes": 656,
+      "sha256": "9086faeffce9c611fe59e9d9b7b2d9b24d8385a4e0ddd5991c05ce41050003d1"
+    },
+    {
+      "path": "qa72-v2/actions/tasks/qa72-apache-browser-route-20261205-002/artifacts/QA72-INPUT-MANIFEST.json",
+      "bytes": 6046,
+      "sha256": "dd84a40b5525c1be3c6f8e87bbe3c71121cb466df23d7ebf4af1ab2c97bb9245"
+    }
+  ],
+  "integrity": {
+    "outer_zip_bytes": 162951,
+    "outer_zip_sha256": "ad55bb58a02235e2cdb3f31cf8da2f41ea19c1a4ee8e6f50a252a783f8601696",
+    "outer_digest_matches_saved_actions_metadata": true,
+    "outer_file_count": 13,
+    "all_13_members_equal_persisted_files_and_pins": true,
+    "source_commit_agrees_completion_persistence_bridge_and_stdout": true,
+    "input_zip_bytes": 152085,
+    "input_zip_sha256": "52b07da91e0560912975eba424e98f81443f6a8cccf2579e4350a86342dd0330",
+    "input_zip_equals_submitted_local_bytes": true,
+    "inner_entries": 33,
+    "all_32_payload_bytes_equal_frozen_reviewed_sources": true,
+    "source_manifest_bytes": 6046,
+    "source_manifest_sha256": "dd84a40b5525c1be3c6f8e87bbe3c71121cb466df23d7ebf4af1ab2c97bb9245",
+    "input_manifest_artifact_exact": true,
+    "executed_entrypoint_bytes": 4833,
+    "executed_entrypoint_sha256": "db73834e4a68ec8cc446dda35ad86f5a8ff42aa76c805ea7f053de5a54eafa4b",
+    "entrypoint_equals_frozen_after_only_98_crlf_to_lf_conversions": true,
+    "entrypoint_other_deltas": false
+  },
+  "http_facts": {
+    "observations": 170,
+    "passed": 170,
+    "phase_counts": {
+      "before": 56,
+      "after": 58,
+      "rollback": 56
+    },
+    "groups": {
+      "aliases": {
+        "observations": 42,
+        "pass": true
+      },
+      "page_assets": {
+        "observations": 102,
+        "pass": true
+      },
+      "unchanged": {
+        "observations": 26,
+        "pass": true
+      }
+    },
+    "status_counts": {
+      "200": 156,
+      "303": 12,
+      "403": 2
+    },
+    "all_tls_private_ca_verified": true,
+    "all_56_before_observations_equal_rollback_except_phase_label": true,
+    "canonical_redirects_after_only": 12,
+    "wrong_host_and_missing_https_denied": 2,
+    "head_observations": 72,
+    "all_head_bodies_absent": true,
+    "asset_proof_rows_total": 60,
+    "asset_proof_rows_after": 32,
+    "all_16_after_get_rows_report_digest_match_and_exact_byte_count_mime": true,
+    "all_16_after_head_rows_report_expected_length_and_no_body": true,
+    "native_asset_manifest_sha256": "0f9046cc754dbaf0999ceff73ba1640162ac6e7efe24bdeecf7e13dfa74c0cdd"
+  },
+  "browser_facts": {
+    "overall_pass": false,
+    "local_case_predicates_pass": 2,
+    "fresh_contexts": 2,
+    "case_names": [
+      "synthetic_root_to_hosted_login",
+      "direct_synthetic_hosted_login"
+    ],
+    "navigation_api_and_exact_demo_router_boot_active_both": true,
+    "canonical_login_sentinel_reached_both": true,
+    "synthetic_account_link_reached_account_sentinel_both": true,
+    "redirect_hops_intercepted": [
+      3,
+      2
+    ],
+    "page_requests_fulfilled_via_loopback": [
+      16,
+      15
+    ],
+    "blocked_requests_inside_cdp": [
+      0,
+      0
+    ],
+    "all_fetch_tasks_drained": [
+      true,
+      true
+    ],
+    "omitted_ancillary_ui_dependency_404_counts": [
+      8,
+      8
+    ],
+    "final_queries_absent_both": true,
+    "deny_proxy_connections_total": 22,
+    "logical_origin_reached_deny_proxy_flag": true,
+    "failure_reason": "LOGICAL_ORIGIN_REQUEST_NOT_INTERCEPTED",
+    "why_overall_failure_retained": "The frozen global criterion fails when the logical-origin marker is observed by the deny-only proxy, even if both navigation subcases complete. No criterion was removed or reinterpreted as PASS.",
+    "proxy_flag_precision": "Version002 marks any first proxy input chunk containing the logical hostname; it does not persist method, authority, timing, or per-connection cause. Twenty-two is the total connection count, not a proven count of requests to that hostname.",
+    "cause_determined": false,
+    "preconnect_is_established_fact": false,
+    "proxy_has_upstream_or_forwards_traffic": false,
+    "no_os_wide_network_capture_claim": true
+  },
+  "cleanup_facts": {
+    "apache_and_fixture_cleanup": true,
+    "both_browser_contexts_cleanup": true,
+    "browser_report_cleanup": true,
+    "owned_browser_process_tree_empty": true,
+    "wsl_unregister_cleanup": true,
+    "windows_private_directory_cleanup": true,
+    "entrypoint_private_tools_cleanup": true
+  },
+  "scope_limits": {
+    "real_apache_with_exact_htaccess_executed": true,
+    "actual_chrome_with_unchanged_two_demo_scripts_executed": true,
+    "terminal_native_views_were_synthetic_sentinels": true,
+    "native_form_login_csrf_session_or_after_login_account_acceptance": false,
+    "native_static_js_execution_tested": false,
+    "actual_home_dom_or_full_screenshots_tested": false,
+    "shared_css_source_equality_establishes_whole_page_parity": false,
+    "native_config_verifier_unblocked": false,
+    "timeweb_deployment_or_auth_acceptance": false,
+    "timeweb_requests_reported": 0,
+    "php_sql_mail_calls_reported": 0,
+    "mail_delivery_claimed": false,
+    "secrets_raw_logs_ca_keys_profiles_dom_or_cookies_added_to_artifacts": false,
+    "github_actions_quota_measured": false
+  },
+  "remaining_blocker": "Diagnose and resolve the browser global interception-coverage failure while retaining the deny-only transport and failure criterion; no overall routing acceptance yet.",
+  "semantic_or_integrity_conflicts": []
+}

@@ -1,0 +1,465 @@
+{
+  "schema": "viksale.qa68.native-mail-http-results/v1",
+  "status": "PASS",
+  "phase": "FINISHED",
+  "scope": "native-php-mail-in-owned-disposable-runtime",
+  "current_host_exact_config": "UNKNOWN_NOT_READ",
+  "host_configuration_changed": false,
+  "full_production_acceptance": false,
+  "actual_server_delivery": "NOT_TESTED",
+  "timeweb_requests": 0,
+  "external_messages": 0,
+  "server_route_profile": "direct-native-front-controller",
+  "hosting_webserver_route_replayed": false,
+  "modeled_schema_and_rights": true,
+  "site_service_started": true,
+  "business_cases_completed": true,
+  "secrets_emitted": false,
+  "manual_session_seed": false,
+  "native_guards_unchanged": true,
+  "private_configuration_exported": false,
+  "generated_config_hashed": false,
+  "raw_mail_or_headers_exported": false,
+  "mail_builtin_replaced_or_stubbed": false,
+  "mail_boolean_observation": "native-result-and-capture-correlation-with-pinned-callback",
+  "rollback_scope": "exact-original-generated-fixture-callback-config-only",
+  "fixtures": {
+    "native_mail": {
+      "scope": "fresh-owned-synthetic-fixture",
+      "http": {
+        "status": "PASS",
+        "phase": "FINISHED",
+        "login": {
+          "A": {
+            "form": 200,
+            "send": 200,
+            "check": 200,
+            "native_csrf": true,
+            "server_cookies_only": true,
+            "local_smtp_delivery": true,
+            "manual_session_seed": false
+          },
+          "B": {
+            "form": 200,
+            "send": 200,
+            "check": 200,
+            "native_csrf": true,
+            "server_cookies_only": true,
+            "local_smtp_delivery": true,
+            "manual_session_seed": false
+          },
+          "C": {
+            "form": 200,
+            "send": 200,
+            "check": 200,
+            "native_csrf": true,
+            "server_cookies_only": true,
+            "local_smtp_delivery": true,
+            "manual_session_seed": false
+          }
+        },
+        "native_security_hook_records": true,
+        "owners": {
+          "A": {
+            "http": 200,
+            "ads_total": 2,
+            "ads_fix": 1,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": false
+          },
+          "B": {
+            "http": 200,
+            "ads_total": 3,
+            "ads_fix": 2,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": false
+          },
+          "C": {
+            "http": 200,
+            "ads_total": 0,
+            "ads_fix": 0,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": false
+          }
+        },
+        "foreign_owner_parameters": {
+          "A": {
+            "http": 200,
+            "ads_total": 2,
+            "ads_fix": 1,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": true
+          },
+          "B": {
+            "http": 200,
+            "ads_total": 3,
+            "ads_fix": 2,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": true
+          },
+          "C": {
+            "http": 200,
+            "ads_total": 0,
+            "ads_fix": 0,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": true
+          }
+        },
+        "guest": {
+          "get": {
+            "http": 401,
+            "owner_data_absent": true,
+            "empty_body": false
+          },
+          "head": {
+            "http": 401,
+            "owner_data_absent": true,
+            "empty_body": true
+          },
+          "foreign_id": {
+            "http": 401,
+            "owner_data_absent": true,
+            "empty_body": false
+          }
+        },
+        "capture": {
+          "native_mta_attempts": 3,
+          "native_mta_accepted": 3,
+          "controlled_queue_refusals": 0,
+          "invalid_messages": 0,
+          "legacy_callback_accepted": 0,
+          "mime_header_matches": 3,
+          "mime_subject_matches": 3,
+          "mime_body_matches": 3,
+          "accepted_codes": 3,
+          "rejected_messages": 0,
+          "capture": "RAM_ONLY",
+          "external_delivery": false
+        },
+        "mail_boolean_evidence": {
+          "observed_native_send_statuses": [
+            200,
+            200,
+            200
+          ],
+          "pinned_callback_success_requires_php_mail_true": true,
+          "php_mail_return_true_required_for_native_send_success": true,
+          "mail_return_true_inferred_from_pinned_native_path": true,
+          "local_process_and_queue_acceptance_confirmed": true,
+          "external_delivery_claimed": false
+        }
+      },
+      "environment": {
+        "php": "8.3.6",
+        "mysql": "8.0.46-0ubuntu0.24.04.5",
+        "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+        "tls_verification": true,
+        "php_linted_files": 23,
+        "matches_timeweb_php_version": false,
+        "timeweb_php_observed": "8.4.28",
+        "connections": "LOOPBACK_ONLY",
+        "mysql_datadir": "FRESH_EMPTY",
+        "mysql_native_aio": false,
+        "profile": "WSL1_SYNTHETIC",
+        "mail_transport": "PHP_MAIL_TO_OWNED_PROCESS_TO_LOOPBACK_SMTP",
+        "mail_capture": "RAM_ONLY",
+        "mta_success_exit": 0,
+        "mta_permanent_failure_exit": 69,
+        "external_delivery": false,
+        "timeweb_version_is_historical_reference": true
+      },
+      "bootstrap": {
+        "status": "COMPLETE",
+        "profile": "synthetic-ready",
+        "source": "fresh-reviewed-ddl",
+        "modeled_schema_and_rights": true,
+        "live_timeweb_acceptance": "PENDING",
+        "initial_owners": 3,
+        "initial_ads": 5,
+        "initial_bound_refs": 2,
+        "initial_service_tables_empty": true,
+        "native_security_hook_enabled": true,
+        "datadir_private": true,
+        "credentials_emitted": false,
+        "ddl_sha256": {
+          "schema.local.sql": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+          "client-security-history.local.sql": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d"
+        },
+        "expected_counts": {
+          "A": [
+            2,
+            1
+          ],
+          "B": [
+            3,
+            2
+          ],
+          "C": [
+            0,
+            0
+          ]
+        }
+      },
+      "transport_settings": {
+        "status": "PASS",
+        "php_mail_builtin": true,
+        "owned_sendmail_path": true,
+        "extra_mta_parameters_absent": true,
+        "additional_sender_unconfigured": true,
+        "x_php_header_disabled": true,
+        "mail_called_by_probe": false
+      },
+      "original_generated_config_bytes_restored": true,
+      "existing_generated_keys_unchanged": true,
+      "cleanup": {
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      }
+    },
+    "queue_failure_and_callback_rollback": {
+      "scope": "fresh-owned-synthetic-fixture",
+      "http": {
+        "status": "PASS",
+        "phase": "FINISHED",
+        "failure": {
+          "http": 503,
+          "error_code": "SEND_FAILED",
+          "authenticated_success": false,
+          "owner_data_absent": true,
+          "sent_success_absent": true
+        },
+        "failure_capture": {
+          "native_mta_attempts": 1,
+          "native_mta_accepted": 0,
+          "controlled_queue_refusals": 1,
+          "invalid_messages": 0,
+          "legacy_callback_accepted": 0,
+          "mime_header_matches": 1,
+          "mime_subject_matches": 1,
+          "mime_body_matches": 1,
+          "accepted_codes": 0,
+          "rejected_messages": 1,
+          "capture": "RAM_ONLY",
+          "external_delivery": false
+        },
+        "failure_native_state": {
+          "failed_challenges": 1,
+          "sent_challenges": 0,
+          "security_sessions": 0,
+          "successful_security_log_rows": 0
+        },
+        "failed_send_session": {
+          "http": 401,
+          "error_code": "AUTH",
+          "authenticated_success": false,
+          "owner_data_absent": true,
+          "sent_success_absent": true
+        },
+        "mail_boolean_evidence": {
+          "observed_native_send_status": 503,
+          "observed_native_error_code": "SEND_FAILED",
+          "pinned_callback_success_requires_php_mail_true": true,
+          "callback_return_false_inferred_from_pinned_native_path_and_valid_mime_refusal": true,
+          "process_exit_alone_treated_as_mail_boolean": false,
+          "rejected_message_was_not_accepted_into_otp_inbox": true,
+          "external_delivery_claimed": false
+        },
+        "rollback": {
+          "generated_config_original_bytes_restored": true,
+          "host_config_restored": false,
+          "login_B": {
+            "form": 200,
+            "send": 200,
+            "check": 200,
+            "native_csrf": true,
+            "server_cookies_only": true,
+            "local_smtp_delivery": true,
+            "manual_session_seed": false
+          },
+          "overview_B": {
+            "http": 200,
+            "ads_total": 3,
+            "ads_fix": 2,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": false
+          },
+          "capture": {
+            "native_mta_attempts": 1,
+            "native_mta_accepted": 0,
+            "controlled_queue_refusals": 1,
+            "invalid_messages": 0,
+            "legacy_callback_accepted": 1,
+            "mime_header_matches": 1,
+            "mime_subject_matches": 1,
+            "mime_body_matches": 1,
+            "accepted_codes": 1,
+            "rejected_messages": 1,
+            "capture": "RAM_ONLY",
+            "external_delivery": false
+          }
+        },
+        "reapplied": {
+          "login_C": {
+            "form": 200,
+            "send": 200,
+            "check": 200,
+            "native_csrf": true,
+            "server_cookies_only": true,
+            "local_smtp_delivery": true,
+            "manual_session_seed": false
+          },
+          "overview_C": {
+            "http": 200,
+            "ads_total": 0,
+            "ads_fix": 0,
+            "own_bound_refs_match": true,
+            "owner_session_match": true,
+            "foreign_id_parameters": false
+          },
+          "capture": {
+            "native_mta_attempts": 2,
+            "native_mta_accepted": 1,
+            "controlled_queue_refusals": 1,
+            "invalid_messages": 0,
+            "legacy_callback_accepted": 1,
+            "mime_header_matches": 2,
+            "mime_subject_matches": 2,
+            "mime_body_matches": 2,
+            "accepted_codes": 2,
+            "rejected_messages": 1,
+            "capture": "RAM_ONLY",
+            "external_delivery": false
+          }
+        },
+        "manual_session_seed": false,
+        "native_cooldown_changed": false
+      },
+      "environment": {
+        "php": "8.3.6",
+        "mysql": "8.0.46-0ubuntu0.24.04.5",
+        "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+        "tls_verification": true,
+        "php_linted_files": 23,
+        "matches_timeweb_php_version": false,
+        "timeweb_php_observed": "8.4.28",
+        "connections": "LOOPBACK_ONLY",
+        "mysql_datadir": "FRESH_EMPTY",
+        "mysql_native_aio": false,
+        "profile": "WSL1_SYNTHETIC",
+        "mail_transport": "PHP_MAIL_TO_OWNED_PROCESS_TO_LOOPBACK_SMTP",
+        "mail_capture": "RAM_ONLY",
+        "mta_success_exit": 0,
+        "mta_permanent_failure_exit": 69,
+        "external_delivery": false,
+        "timeweb_version_is_historical_reference": true
+      },
+      "bootstrap": {
+        "status": "COMPLETE",
+        "profile": "synthetic-ready",
+        "source": "fresh-reviewed-ddl",
+        "modeled_schema_and_rights": true,
+        "live_timeweb_acceptance": "PENDING",
+        "initial_owners": 3,
+        "initial_ads": 5,
+        "initial_bound_refs": 2,
+        "initial_service_tables_empty": true,
+        "native_security_hook_enabled": true,
+        "datadir_private": true,
+        "credentials_emitted": false,
+        "ddl_sha256": {
+          "schema.local.sql": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+          "client-security-history.local.sql": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d"
+        },
+        "expected_counts": {
+          "A": [
+            2,
+            1
+          ],
+          "B": [
+            3,
+            2
+          ],
+          "C": [
+            0,
+            0
+          ]
+        }
+      },
+      "transport_settings": {
+        "status": "PASS",
+        "php_mail_builtin": true,
+        "owned_sendmail_path": true,
+        "extra_mta_parameters_absent": true,
+        "additional_sender_unconfigured": true,
+        "x_php_header_disabled": true,
+        "mail_called_by_probe": false
+      },
+      "original_generated_config_bytes_restored": true,
+      "existing_generated_keys_unchanged": true,
+      "cleanup": {
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      }
+    }
+  },
+  "source_manifest_sha256": "ce89053ee565c8d64191677bb514cda8ccd3e62909d3882a1673fb73a39fc537",
+  "candidate_source": {
+    "manifest_sha256": "b7cd350ee3de18fb1befe48640c5441e25752d1f5586cc91007527ca88dcf7ad",
+    "adapter_path": "private/customer-mail/CustomerLoginMail.php",
+    "adapter_sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe",
+    "files": [
+      {
+        "path": "private/customer-mail/CustomerLoginMail.php",
+        "bytes": 2247,
+        "sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe"
+      },
+      {
+        "path": "README.md",
+        "bytes": 6835,
+        "sha256": "18d5e4dcb2b2b2a993f72cfcfbd6ba8dff4e5491bc13defc9fa3aba078cca6cc"
+      },
+      {
+        "path": "integration/INTEGRATION.md",
+        "bytes": 2497,
+        "sha256": "5dc6f0e7974aa5aad4c1210d620d4c1b13f6cdb6f5b2e6aab08fc0235bdfc852"
+      },
+      {
+        "path": "rollback/ROLLBACK.md",
+        "bytes": 2005,
+        "sha256": "77c553302fe5af57bcff7774c0980b69cde5c9a41f85b7e0f797fe93026d54c0"
+      },
+      {
+        "path": "rollback-plan.json",
+        "bytes": 930,
+        "sha256": "4b4bd48db42333aa9c454b6800474eb7fcbdf9978981b60f2fdcacf7e32b5129"
+      },
+      {
+        "path": "source.patch",
+        "bytes": 2391,
+        "sha256": "d7ffa519fdebae77efa518201b0be48d6e54c999109ba9059f77e8d98931afdf"
+      },
+      {
+        "path": "rollback/customer-mail.reverse.patch",
+        "bytes": 2391,
+        "sha256": "0aed8c90d333418b46d8086065c94dd69348c55c6cf3bf725a1cf8a9774622fe"
+      }
+    ]
+  },
+  "fixture_runtime_sha256": "e960fdac252cf0820e31c34bc39690ce2b51960c82bb44c20803cc4045550df5",
+  "active_fixture": "queue_failure_and_callback_rollback",
+  "cleanup": {
+    "processes_stopped": true,
+    "private_tree_removed": true,
+    "otp_ram_cleared": true
+  },
+  "disposable_fixture_count": 2
+}

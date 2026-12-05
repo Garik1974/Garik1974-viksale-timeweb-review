@@ -1,0 +1,197 @@
+{
+  "schema": "viksale.qa745.codes.source-observations/v1",
+  "observed_at_utc": "2026-12-05T19:44:17.504942+00:00",
+  "environment": "LOCAL_PINNED_SOURCE_REVIEW_ONLY",
+  "application_executed": false,
+  "current_timeweb_source": {
+    "source_id": "LIVE_MAIL_SOURCE",
+    "original_observed_at_utc": "2026-12-05T15:59:39.939097+00:00",
+    "callback_sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe",
+    "supports_customer_login": true,
+    "supports_staff_login": false,
+    "uses_php_mail": true,
+    "own_test_recipient_allowlist": false,
+    "own_external_delivery_deny": false,
+    "effective_web_selection": "UNKNOWN"
+  },
+  "board_frozen_callback": {
+    "source_id": "MAIL_CALLBACK",
+    "sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4",
+    "native_signature": [
+      "kind",
+      "recipient",
+      "subject",
+      "body"
+    ],
+    "requires_config_function": "vsFullBoardConfig",
+    "exact_board_origin_bound": true,
+    "requires_explicit_test_only_enabled_policy": true,
+    "allowlist_per_purpose_count_min": 1,
+    "allowlist_per_purpose_count_max": 4,
+    "exactly_two_nonoverlapping_lists": true,
+    "synthetic_invalid_tld_only": true,
+    "validation_precedes_socket": true,
+    "literal_ipv4_loopback_only": true,
+    "ephemeral_receiver_authentication": true,
+    "no_php_mail_sendmail_or_queue_fallback": true,
+    "target_policy_values_exported": false,
+    "callable_closure_readiness_alone_proves_closed_delivery": false
+  },
+  "p55_customer": {
+    "entry": "POST /api/v7/auth/enter/send",
+    "chain": [
+      "public_html/index.php",
+      "api/v7/lk-enter.php",
+      "api/v7/_lk_common.php loads lib/VsMailSystem.php",
+      "lib/auth/VsPublicAuthAdapter.php defines vseMailSend BEFORE lk-enter-lib fallback definition",
+      "vseMailCodeSend -> vsaoWithMailLocks -> vsaoNativeMailCodeSend",
+      "vseMailSend -> vsMailSystem with kind=auth_code",
+      "vsMsSmtpCfg -> PHPMailer OR built-in SMTP; unsuccessful/unavailable SMTP -> PHP mail()"
+    ],
+    "key_detail": "Adapter is loaded before legacy fallback; vslpMail/sendMail branch is not the selected function definition in this exact normal include sequence. Runtime selection on target remains unobserved.",
+    "non_email_branch": "Native login also supports conditional SMS; disabling or isolating it is a separate target gate.",
+    "closed_test_allowlist_proven": false,
+    "source_ids": [
+      "P55_ARCHIVE"
+    ],
+    "runtime_acceptance": "NOT_IN_QA743_SHOP_SCOPE"
+  },
+  "p59_staff": {
+    "entry_candidates": [
+      "POST /admin2/api/login?action=password|resend|code when dash.iso/bridge context selects it",
+      "POST /api/v7/admin/login?action=password|resend|code only where native isolation guard permits it"
+    ],
+    "chain": [
+      "public_html/index.php",
+      "api/v7/admin-login.php + _lk_common.php + VsDashAccess/VsAdminGuard",
+      "ordinary staff password -> vsdCodeSend(login)",
+      "vsdMailSystem -> vsMailSystem with kind=login_code",
+      "VsMailSystem configured SMTP then PHP mail() fallback"
+    ],
+    "additional_branches": [
+      "vsdMailSystem fallback if VsMailSystem unavailable: vsMailSend, then PHP mail()",
+      "owner/accountant -> vsagCodeSendChief, configured mail/SMS channels and email fallback",
+      "login completion may trigger vsagLoginAlert and additional mail/SMS notifications"
+    ],
+    "scope_caution": "Board moderator acceptance does not cover P59 chief, trusted-device, setup-mode or login-alert branches. Do not equate every shared vsdMailSystem call with an OTP message.",
+    "closed_test_allowlist_proven": false,
+    "source_ids": [
+      "P55_ARCHIVE"
+    ],
+    "runtime_acceptance": "NOT_IN_QA743_SHOP_SCOPE"
+  },
+  "direct_reuse_incompatibility": {
+    "status": "BLOCKED",
+    "facts": [
+      "Board callback expects purpose first and four strings; P55 vsMailSystem accepts recipient/subject/text/options.",
+      "Board callback requires vsFullBoardConfig; P55 mail module uses integration/config stack.",
+      "Board callback is explicitly bound to Board test origin; proposed Shop origin differs.",
+      "P55 native kinds auth_code/login_code differ from customer_login/staff_login; shared staff mail API also handles alerts.",
+      "QA743 Shop used seeded sessions, no SMTP listener, no native login acceptance."
+    ],
+    "minimum_correction": "Prepare a separately pinned test-only P55 mail/auth binding before the normal mail module is selected; keep all unknown-purpose, SMTP-failure and alert/SMS paths fail-closed. Review the exact adapter/policy source and then run only the new uncovered customer+staff code routes in the agreed disposable sandbox. QA741 9/9 remains credit for the exact unchanged Board callback only."
+  },
+  "new_root_panel_receipt": {
+    "source_id": "PANEL_SITE_SETTINGS",
+    "site_specific_php8_4_ioncube_selected": true,
+    "site_isolation_toggle_both_true": true,
+    "mail_receiver_or_external_delivery_evidence": false
+  },
+  "limits": [
+    "No new Timeweb observation by this agent.",
+    "No PHP, DB, SMTP, HTTP or application tests were executed.",
+    "No secret config, messages, OTPs, address lists or private contact literals are copied.",
+    "No kernel-level egress restriction is claimed for accepted sandboxes.",
+    "Current separate native Shop is a third source tree; its effective mail consumers are not proven by P55 source inspection."
+  ],
+  "read_members": [
+    {
+      "path": "public_html/index.php",
+      "archive_member": "inputs/site/public_html/index.php",
+      "bytes": 59654,
+      "sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/bootstrap.php",
+      "archive_member": "inputs/site/public_html/bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/api/v7/_lk_common.php",
+      "archive_member": "inputs/site/public_html/api/v7/_lk_common.php",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/api/v7/lk-enter.php",
+      "archive_member": "inputs/site/public_html/api/v7/lk-enter.php",
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/api/v7/lk-enter-lib.php",
+      "archive_member": "inputs/site/public_html/api/v7/lk-enter-lib.php",
+      "bytes": 13416,
+      "sha256": "bb17b6dcd7ab38a98bdfd4e24096a56701c96c5a8c86246a36d5813a46a7c7cd",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/api/v7/admin-login.php",
+      "archive_member": "inputs/site/public_html/api/v7/admin-login.php",
+      "bytes": 17161,
+      "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/lib/auth/VsPublicAuthAdapter.php",
+      "archive_member": "inputs/site/public_html/lib/auth/VsPublicAuthAdapter.php",
+      "bytes": 12578,
+      "sha256": "000b2fa2bd321fba59f775a97f13cf8b0bbd79b380980d4ac7991e52da2794dd",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/lib/auth/VsAuthOriginalPolicy.php",
+      "archive_member": "inputs/site/public_html/lib/auth/VsAuthOriginalPolicy.php",
+      "bytes": 7299,
+      "sha256": "b614891e3e7eb300f7d2901ae822ece51a5af7c3aa42b0a286f6f6d778af0aba",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/lib/VsMailSystem.php",
+      "archive_member": "inputs/site/public_html/lib/VsMailSystem.php",
+      "bytes": 9683,
+      "sha256": "6948d2822334ebddfb300a24d88a96c6040ec3268d41dadd5d21a1c6e90097f7",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/lib/dash/VsDashAccess.php",
+      "archive_member": "inputs/site/public_html/lib/dash/VsDashAccess.php",
+      "bytes": 42969,
+      "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/lib/dash/VsAdminGuard.php",
+      "archive_member": "inputs/site/public_html/lib/dash/VsAdminGuard.php",
+      "bytes": 84770,
+      "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    }
+  ]
+}

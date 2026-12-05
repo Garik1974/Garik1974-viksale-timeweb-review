@@ -1,0 +1,89 @@
+{
+  "schema": "viksale.qa745.checklist/v1",
+  "as_of_utc": "2026-12-05T19:48:59.656116+00:00",
+  "decision": "HOLD",
+  "mandatory": [
+    {
+      "id": "TARGET_EFFECTIVE_WEB_PHP",
+      "status": "BLOCKED",
+      "evidence": [
+        "live/SITE-PHP-SETTINGS-READONLY.json",
+        "live/ISOLATION-INTERPRETATION.json",
+        "php/FACTS.json",
+        "php/PROVIDER-QUESTIONS-DRAFT.md"
+      ],
+      "stop_step": "Открыт site-specific диалог версии/кодировки; он не выдаёт effective runtime и worker/pool. Обработчик capabilities с ensure/migrate/chmod/GC не вызывался.",
+      "next": "Получить существующую датированную квитанцию Timeweb по каждому vhost: full PHP version, SAPI, extension/feature booleans, vhost→worker/pool и область identity. Вопросы готовы, не отправлены."
+    },
+    {
+      "id": "BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+      "status": "BLOCKED",
+      "evidence": [
+        "board/FACTS.json",
+        "board/CORRECTION-PROPOSAL.md",
+        "board/HASHES.json"
+      ],
+      "stop_step": "После static/CLI metadata нет vhost-bound доказательства effective loader, ролей и полного прямого/ролевого/DEFINER scope.",
+      "next": "По существующему штатному источнику получить vhost→pool→loader→role→точная тестовая schema/principal (aliases/equality), own grants, роли и definer scope. Далее закрепить узкий loader/role/object diff; не проверять рабочие БД."
+    },
+    {
+      "id": "SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+      "status": "BLOCKED",
+      "evidence": [
+        "shop/WORKING-DECISION.json",
+        "shop/IMPLEMENTATION-RECOMMENDATION.json",
+        "shop/SOURCE-PINS.json",
+        "shop/APPEARANCE-SOURCE-OBSERVATION.json",
+        "shop/FACTS.json"
+      ],
+      "stop_step": "Остановлено на выборе архитектуры и source pins: final target bundle и effective factory/schema/principal/grants отсутствуют.",
+      "next": "Зафиксировать предложенную реализацию и root landing; получить существующие effective DB metadata отдельного vhost; подготовить минимальные routing/mail/безопасный UI-asset изменения с after hashes и проверкой изменённого кандидата в согласованной песочнице."
+    },
+    {
+      "id": "BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT",
+      "status": "BLOCKED",
+      "evidence": [
+        "background/REPORT.md",
+        "background/CONSUMER-REGISTRY.json",
+        "background/GITHUB-CONSUMERS-READONLY.json",
+        "background/PROVIDER-QUESTIONS-DRAFT.md"
+      ],
+      "stop_step": "Нет авторитетного полного охвата account/system/DB-event/queue/manual/external consumers и их PHP/root/test DB/mail окружения.",
+      "next": "Получить provider/operator read-only inventory по каждому scope с enabled/disabled/unknown, trigger, root/runtime aliases, DB/mail binding. Явное отсутствие допускается только при указанной полноте источника; ничего не запускать."
+    },
+    {
+      "id": "TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL",
+      "status": "BLOCKED",
+      "evidence": [
+        "codes/REPORT.md",
+        "codes/MAIL-ROUTE-MATRIX.json",
+        "codes/PROVIDER-QUESTIONS-DRAFT.md",
+        "codes/SOURCE-PINS.json"
+      ],
+      "stop_step": "Для Timeweb нет customer/staff-specific effective callback→transport→receiver квитанции и запрета внешней доставки; для предложенного P55 ещё отсутствует согласованный closed-mail adapter.",
+      "next": "Получить существующие обезличенные метаданные доставки/relay/forward/queue/fallback без отправки писем. Для выбранного P55 закрепить отдельный закрытый adapter и отказ до транспорта вне allowlist; проверять только изменённый кандидат в песочнице."
+    },
+    {
+      "id": "TARGET_RELEASE_AND_ROLLBACK_READINESS",
+      "status": "BLOCKED",
+      "evidence": [
+        "deploy/REPORT.md",
+        "deploy/INSTALLATION-MANIFEST-DRAFT.json",
+        "deploy/BACKUP-COVERAGE.json",
+        "deploy/ROLLBACK-PLAN-DRAFT.md",
+        "deploy/REQUIRED-INPUTS.json"
+      ],
+      "stop_step": "Нет свежего target before inventory, полного подтверждения покрытия закрытой копией и окончательного after bundle по всем изменениям.",
+      "next": "Получить индекс уже существующей закрытой копии и сверку покрытия target files/config/media/DB definitions+synthetic state/grants/definers/runtime/consumers; закрепить final after manifest и проверяемую обратную последовательность. Недостающую копию/изменения создавать только по отдельному решению."
+    }
+  ],
+  "credited": {
+    "mail_QA741": "9/9 in original CLI sandbox",
+    "restore_QA742": "6/6 in original clean synthetic sandbox",
+    "board_QA743": "8/8 in original HTTP sandbox",
+    "shop_QA743": "8/8 native API/order/admin in separate original HTTP sandbox; seeded sessions",
+    "legacy_rollback": "6/6 four-file fixture only"
+  },
+  "new_stateful_runs": 0,
+  "next_owner_decision": "Review missing-evidence receipts and proposed source/target choice; no installation approval requested while six gates remain BLOCKED."
+}

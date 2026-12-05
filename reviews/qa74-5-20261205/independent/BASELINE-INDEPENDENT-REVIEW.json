@@ -1,0 +1,1763 @@
+{
+  "schema": "viksale.qa745.independent-source-review/v1",
+  "reviewed_at_utc": "2026-12-05T19:47:40.270485+00:00",
+  "reviewer": "/root/qa745_independent",
+  "scope": "Independent static/metadata review; no application execution, no target/DB/mail/Actions/browser operations",
+  "result": "PASS",
+  "admission_decision": "HOLD",
+  "baseline_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+  "checks_total": 253,
+  "passed": 253,
+  "must_fix": [],
+  "checks": [
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/GATE",
+      "status": "PASS",
+      "bytes": 10305,
+      "sha256": "f24bf952232de26d57551b06b1c57df0e1601b03bd37850aad34fb16112c2e4e"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/MATRIX",
+      "status": "PASS",
+      "bytes": 30209,
+      "sha256": "3500142a0ef8f6b050eab0723a902d8d81d27b3053486565d447a19020821f31"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/PRIOR_BYTE_VERIFICATION",
+      "status": "PASS",
+      "bytes": 114893,
+      "sha256": "d87bba277a94197582f6b779642f4e7dd1e4a21ed188acc41e66daca3048e098"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/PANEL",
+      "status": "PASS",
+      "bytes": 1033,
+      "sha256": "f58a5d4ad14572706d8f79c3bdb7a3c76147cf70f3039e6df70c3011f1a47c92"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/PROVIDER_WEB",
+      "status": "PASS",
+      "bytes": 452,
+      "sha256": "e5985286885c755e3f67db07b2bac0c39c84bea0501c24d2c4cf4d19667ba4c9"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/CLI",
+      "status": "PASS",
+      "bytes": 8080,
+      "sha256": "3c3cbdcc2292e20343871839ec29bca3322074b9cacb501de7efde594923a138"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/ROUTE_AUDIT",
+      "status": "PASS",
+      "bytes": 8062,
+      "sha256": "7f16b0e4bf682a7f9253e9cfc3cf78f9b43e46982fcfa56a0d247778f9ba0361"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/BOARD_RESULT",
+      "status": "PASS",
+      "bytes": 22110,
+      "sha256": "3cda294a26995a85a56af058cd468460840f90000fa344253a65c75ae6a75f18"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/BOARD_SOURCE_MAP",
+      "status": "PASS",
+      "bytes": 11677,
+      "sha256": "21913e381e8c98420bed9d7b3a33d0262176f0ef1fdc784dea5b2c4ca8c9aaab"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/BOARD_ROUTER",
+      "status": "PASS",
+      "bytes": 1968,
+      "sha256": "5331d66d6540c0648f4f5315ea2a1400d8e2ba3e34c839d407224a4f9416cf87"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/BOARD_HTTP_ASSERT",
+      "status": "PASS",
+      "bytes": 21415,
+      "sha256": "876c3ba555586764f2b6bbf95e1c1f77c79c06440d30c9771fef338dd3a2f9e8"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/BOARD_RUNTIME_SOURCE",
+      "status": "PASS",
+      "bytes": 11923,
+      "sha256": "1fd4cccb739c5c94766ea086dfbc7c8d9149b7b69b7a52bdc9c2acd54df3f82d"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/SHOP_RESULT",
+      "status": "PASS",
+      "bytes": 42206,
+      "sha256": "dbac27d015137d08d74a31cdce326b4af2235ab2fefcd493036452f45985e002"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/SHOP_SOURCE_MAP",
+      "status": "PASS",
+      "bytes": 17972,
+      "sha256": "3b60a396429414f2d28d74f31fbbb329850448b391c1126881d9006d19539535"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/SHOP_OBSERVER",
+      "status": "PASS",
+      "bytes": 4134,
+      "sha256": "59ef498a87d81ade0ceccf4c41edafd91b4c4b2f9e31856e95bc9b8f1140a8d9"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/SHOP_RUNTIME_SOURCE",
+      "status": "PASS",
+      "bytes": 11745,
+      "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/SHOP_ROUTING_SOURCE",
+      "status": "PASS",
+      "bytes": 476,
+      "sha256": "fa59353e728be0ccacbf72f1c0e7657916c232d2ff26f145ed36b55c37df4716"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "php/SHOP_BUNDLE",
+      "status": "PASS",
+      "bytes": 1329,
+      "sha256": "984232b3c140530a5daf38542aac049eddddf877952d43b5b536dea4a315705c"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "php/FACTS.json",
+      "status": "PASS",
+      "bytes": 35447,
+      "sha256": "8d40e66fce76ecf7b3dfb4d2dde9ba329411a4a70cb9e4234d084e42d9fa3610"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "php/PROVIDER-QUESTIONS-DRAFT.md",
+      "status": "PASS",
+      "bytes": 8171,
+      "sha256": "9bc65c62780759f357320761b07233ff21ecbd2bb5f0ab78728b72a6b2b34e2b"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "php/READ-ONLY-CHECK-PLAN.json",
+      "status": "PASS",
+      "bytes": 2699,
+      "sha256": "219fc8aef657a17199a4ca19bcc255ee6d898e0503af24c9ca8ee32fe790fb7b"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "php/REPORT.md",
+      "status": "PASS",
+      "bytes": 16718,
+      "sha256": "e9ac0aa4edc993904ec061a3c5b7430cdae4f28ee77a68829719612bee744ca9"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "php/SOURCE-PINS.json",
+      "status": "PASS",
+      "bytes": 19393,
+      "sha256": "53252ccd39a7fadc796f74be151450f1c733789e84191d16508b34a7711b91d8"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/BASE_HOLD",
+      "status": "PASS",
+      "bytes": 10305,
+      "sha256": "f24bf952232de26d57551b06b1c57df0e1601b03bd37850aad34fb16112c2e4e"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/LIVE_MAIL_SOURCE",
+      "status": "PASS",
+      "bytes": 3187,
+      "sha256": "96b614d4f5caf3c63c9fecc9975feb53d6450429fe7c7a68e9b8aa3f138e127c"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/BOARD_CALLERS",
+      "status": "PASS",
+      "bytes": 6066,
+      "sha256": "377602c6b8dc97393255d6ee9625d5b9805638378daf8adb181b7aeeb7a3e92c"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/MAIL_CLI_RESULT",
+      "status": "PASS",
+      "bytes": 13827,
+      "sha256": "fdcde1eed03ec44777323d6008ce7e03c1b7ab518c6da984b87e504b1067d575"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/MAIL_CALLBACK",
+      "status": "PASS",
+      "bytes": 6058,
+      "sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/MAIL_DEFAULT_EXAMPLE",
+      "status": "PASS",
+      "bytes": 685,
+      "sha256": "108fb802cf1d7cc2af8a58bb3e5330d36653f53e788754781c6826d4084bf6a2"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/MAIL_SINK_SOURCE",
+      "status": "PASS",
+      "bytes": 6571,
+      "sha256": "54aa766959bbf7ccfa6dcf4e28340c25d898a39b620bd51f256d7e6b377c980e"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/BOARD_HTTP_RESULT",
+      "status": "PASS",
+      "bytes": 22110,
+      "sha256": "3cda294a26995a85a56af058cd468460840f90000fa344253a65c75ae6a75f18"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/BOARD_HTTP_ATTACHMENT",
+      "status": "PASS",
+      "bytes": 1197,
+      "sha256": "529ac33a43193c801e8a34aa8ce42f041d6a425e24c5ec85470de5fd808a3404"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/BOARD_HTTP_MANIFEST",
+      "status": "PASS",
+      "bytes": 1829,
+      "sha256": "15d29f47ac0fa52f7e72ba5c63ce12c973af37158b32ceb8671717834b69d39b"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/SHOP_HTTP_RESULT",
+      "status": "PASS",
+      "bytes": 42206,
+      "sha256": "dbac27d015137d08d74a31cdce326b4af2235ab2fefcd493036452f45985e002"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/P55_ARCHIVE",
+      "status": "PASS",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/MAIL_PANEL",
+      "status": "PASS",
+      "bytes": 661,
+      "sha256": "e60a1182cfa1003fe9d7fa794bdedbdc65e6ca2ccceafd667afb677fdf8258d0"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/SHOP_WORKING_DECISION",
+      "status": "PASS",
+      "bytes": 4512,
+      "sha256": "4433594e92628d66c2112d0b55e2ddf8d52b7fde46c2e68603567a26d8e20e7b"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/SHOP_IMPLEMENTATION",
+      "status": "PASS",
+      "bytes": 12652,
+      "sha256": "ce1d0ac70eab5bc7a64d48e2737232c85ea321d2d532fb12b74d74c77686c29f"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "codes/PANEL_SITE_SETTINGS",
+      "status": "PASS",
+      "bytes": 2367,
+      "sha256": "dfeaed11dc2e923fe36bc576936b4ae7ae9aebc878ea8a33dc181a66d53f0402"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "codes/MAIL-ROUTE-MATRIX.json",
+      "status": "PASS",
+      "bytes": 9166,
+      "sha256": "22f1e9bc22db0a6ffd091e8a9f6c107c5384ca9bccd3653b4d3c9bce3465964f"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "codes/PROVIDER-QUESTIONS-DRAFT.md",
+      "status": "PASS",
+      "bytes": 10169,
+      "sha256": "86f08124c7777e93fa3cfb7de958c50ed2c3c391567008c1eeefab9c92b45117"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "codes/REPORT.md",
+      "status": "PASS",
+      "bytes": 11383,
+      "sha256": "f18797c262a4f454a94433fc935b7f1e40e1108102e344cd7cbf04a3f8376c11"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "codes/SOURCE-OBSERVATIONS.json",
+      "status": "PASS",
+      "bytes": 9092,
+      "sha256": "cb8b38e5176119271bd98d57ca994db16750a052498d6815b402c48d693d994c"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "codes/SOURCE-PINS.json",
+      "status": "PASS",
+      "bytes": 13206,
+      "sha256": "480ada34330c1252b89e7ec862c4c1fc27cf094580d5f6bcc1fea4cdf549d55c"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/QA741_BACKGROUND",
+      "status": "PASS",
+      "bytes": 20980,
+      "sha256": "51517e2f2f5de807a02b45da5c1136590cc251b7ebbd234486cca3fdbe1c2793"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/BOARD_STATIC_GATES",
+      "status": "PASS",
+      "bytes": 2152,
+      "sha256": "e686c58a5af07bcefdbbb56224053462edd230d19dda6cbfd045f5ace024f171"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/CURRENT_EUID_SNAPSHOT",
+      "status": "PASS",
+      "bytes": 1643,
+      "sha256": "0eabb8cc2bf9d544dd30237828398a138f7d5986b700dbb13bd171da9f34307f"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/QA744_CRON_PANEL",
+      "status": "PASS",
+      "bytes": 541,
+      "sha256": "bee114fff7d15580f855e2610155a669b733a7156b50a7335f91600ec2293ef4"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/QA74_CRON_COVERAGE",
+      "status": "PASS",
+      "bytes": 21186,
+      "sha256": "47052ec0e72232a42f8ff0540fc3fb9e2f4ffb38b84a4c8720a28617ee8136a8"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/WORKFLOW_TRIGGERS",
+      "status": "PASS",
+      "bytes": 7309,
+      "sha256": "e7505a494a9fed981d52bf540051d075965ae80fdf478aebf17cc22f44751b8e"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/NATIVE_SHOP_SOURCE_REFERENCE",
+      "status": "PASS",
+      "bytes": 3648,
+      "sha256": "ac79c656709ab44bc780801bd99d8c73b59367ecffc0eb72d6851f8a9082f795"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/NATIVE_SHOP_ORIGINAL_BYTE_INTEGRITY",
+      "status": "PASS",
+      "bytes": 2612,
+      "sha256": "653a8c9abf578d486c29970117f423ec96bc7451572549a63d2753021a650e17"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/NATIVE_SHOP_MANIFEST_EXACT_ORIGINAL_LOCAL",
+      "status": "PASS",
+      "bytes": 297053,
+      "sha256": "d4d731535ee3ee37c078aa00e9d09034da93009949b35296c5723821b281e812"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/QA745_SHOP_CHOICE",
+      "status": "PASS",
+      "bytes": 4512,
+      "sha256": "4433594e92628d66c2112d0b55e2ddf8d52b7fde46c2e68603567a26d8e20e7b"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/QA745_SITE_ISOLATION_SETTING",
+      "status": "PASS",
+      "bytes": 2367,
+      "sha256": "dfeaed11dc2e923fe36bc576936b4ae7ae9aebc878ea8a33dc181a66d53f0402"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/QA745_GITHUB_LIVE_METADATA",
+      "status": "PASS",
+      "bytes": 6018,
+      "sha256": "786f4ea59f318de15af1963a6a75d9193b5034ad559ce8b57b4141d43d36072b"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/P55_FULL_SOURCE_ARCHIVE",
+      "status": "PASS",
+      "bytes": 1294689,
+      "sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/BOARD_SOURCE_listing_expiry",
+      "status": "PASS",
+      "bytes": 1349,
+      "sha256": "94f87550294e64df583aaa004e2931aa05408ff002f78e71811359073b0936be"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/BOARD_SOURCE_review_correction_expiry",
+      "status": "PASS",
+      "bytes": 1122,
+      "sha256": "9fc96d7a15d9bbf7e24939f44aa80a0f7ac9e8a98f5dcffd6f5b5df4d2004004"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/BOARD_SOURCE_favorite_maintenance",
+      "status": "PASS",
+      "bytes": 1099,
+      "sha256": "85a47444e8f766805ec85be36240ad386e99cbbc91f3aa525b0efae71cf4db3d"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/QUEUE_SOURCE_dispatch_worker.py",
+      "status": "PASS",
+      "bytes": 18677,
+      "sha256": "fc6b22b25a9fb5230a704dfaa549ea620dd6ffbeb63f1369b5feb4e3780f814d"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/QUEUE_SOURCE_queue_server.py",
+      "status": "PASS",
+      "bytes": 19443,
+      "sha256": "252f7522b8633b837c77af1bf9b34cce93526ce7cc57facc1400fa2e08d03b82"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/QUEUE_SOURCE_worker.py",
+      "status": "PASS",
+      "bytes": 27285,
+      "sha256": "08eb7d2c3117ec8a169f61ea704f946b7f05f62a24d478c6577e8a0332f4c126"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/QUEUE_SOURCE_queue_client.py",
+      "status": "PASS",
+      "bytes": 16822,
+      "sha256": "c60358430447a16df3d6629b1f3e1a900bec8342747aa0b235b42f3790ae0332"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "background/QUEUE_SOURCE_queue_store.py",
+      "status": "PASS",
+      "bytes": 2800,
+      "sha256": "11d1e0c02de04a835686c90d87c1cbe2f99c5d84718e90c8050dfc7a931cdb35"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "background/CONSUMER-REGISTRY.json",
+      "status": "PASS",
+      "bytes": 188011,
+      "sha256": "a90a236a2c330a24c0bf0e5a42af2f6c8bf50c22f09988b0ceb1863de4d07665"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "background/GITHUB-CONSUMERS-READONLY.json",
+      "status": "PASS",
+      "bytes": 6018,
+      "sha256": "786f4ea59f318de15af1963a6a75d9193b5034ad559ce8b57b4141d43d36072b"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "background/PROVIDER-QUESTIONS-DRAFT.md",
+      "status": "PASS",
+      "bytes": 7780,
+      "sha256": "dd963812293e4133a73fa492d35562d1bad352e355a538f06823cc6fd592568d"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "background/REPORT.md",
+      "status": "PASS",
+      "bytes": 9952,
+      "sha256": "d966b78fd244913028a2d9bdb27e651ab0f3db5ac6a15c92a4621057dbdbcfa2"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "background/SOURCE-OBSERVATIONS.json",
+      "status": "PASS",
+      "bytes": 4027,
+      "sha256": "a951b673a321378f3840632b8a26a76b9c6caf26de865e12e60a1c81958fe0df"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "background/SOURCE-PINS.json",
+      "status": "PASS",
+      "bytes": 12359,
+      "sha256": "b9f68105f88297638735c62c1b562cbc6d26099e4294350ed26201e17983b38b"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "board/CORRECTION-PROPOSAL.md",
+      "status": "PASS",
+      "bytes": 14344,
+      "sha256": "cd3e4c9e647e39af1fe5898626e0c518774becf39de67c25035143838e968d8f"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "board/FACTS.json",
+      "status": "PASS",
+      "bytes": 22243,
+      "sha256": "de16c7f46bbfdae637c773affd14b07ca65a584c8716f727a990d3b189bf21f1"
+    },
+    {
+      "kind": "ARTIFACT_CHECKSUM",
+      "label": "board/REPORT.md",
+      "status": "PASS",
+      "bytes": 16315,
+      "sha256": "0dd30a9c4c3370dba207a67437d545391d041af6fc8c58ba1aab1fac57c84282"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "board/board_cli",
+      "status": "PASS",
+      "bytes": 8080,
+      "sha256": "3c3cbdcc2292e20343871839ec29bca3322074b9cacb501de7efde594923a138"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "board/loader_shape",
+      "status": "PASS",
+      "bytes": 10012,
+      "sha256": "6f5a9e1a536eb47441f58708565b0d6ffceb5198d2029dba7a2b41a1914eaf69"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "board/optional",
+      "status": "PASS",
+      "bytes": 1385,
+      "sha256": "f9cf2219e317a61b6d090bc8943b270eea52849824160e503af74365cadaedd5"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "board/maintenance",
+      "status": "PASS",
+      "bytes": 2152,
+      "sha256": "e686c58a5af07bcefdbbb56224053462edd230d19dda6cbfd045f5ace024f171"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "board/db_panel",
+      "status": "PASS",
+      "bytes": 813,
+      "sha256": "f9470ea61cfee83b0dd7b1e707edc7d385097f9d98b0e85cbbdadcb50a4ec2a1"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "board/board_result",
+      "status": "PASS",
+      "bytes": 22110,
+      "sha256": "3cda294a26995a85a56af058cd468460840f90000fa344253a65c75ae6a75f18"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "board/board_source_map",
+      "status": "PASS",
+      "bytes": 11677,
+      "sha256": "21913e381e8c98420bed9d7b3a33d0262176f0ef1fdc784dea5b2c4ca8c9aaab"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "board/board_archive",
+      "status": "PASS",
+      "bytes": 1325553,
+      "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "board/rollback",
+      "status": "PASS",
+      "bytes": 9659,
+      "sha256": "5b6d29944c949a30536f199705dd58e8463453fd39f6fd2458d759daac998bc0"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "board/matrix",
+      "status": "PASS",
+      "bytes": 30209,
+      "sha256": "3500142a0ef8f6b050eab0723a902d8d81d27b3053486565d447a19020821f31"
+    },
+    {
+      "kind": "SOURCE_PIN",
+      "label": "board/hold",
+      "status": "PASS",
+      "bytes": 10305,
+      "sha256": "f24bf952232de26d57551b06b1c57df0e1601b03bd37850aad34fb16112c2e4e"
+    },
+    {
+      "kind": "SCOPE_COUNT",
+      "label": "P55 full component",
+      "status": "PASS"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin/shop.php",
+      "status": "PASS",
+      "bytes": 1815,
+      "sha256": "575eb8b13ca0eaa3481c55688291ec864e5fc35959525224e01b6329c97b1c10"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/_layout.php",
+      "status": "PASS",
+      "bytes": 17293,
+      "sha256": "db2f089bbcd7d50dbf446c8104f5de2ab4c7e8596f203c046559b9449d25d697"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-acc.css",
+      "status": "PASS",
+      "bytes": 13459,
+      "sha256": "0128ad79acdba41dc6d49607e288ae5ffbe358779787b71317e7ccbf792dc8ad"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-acc.js",
+      "status": "PASS",
+      "bytes": 189866,
+      "sha256": "0ee0a4c1782491628359f50e21bc1cb8701dafbed03776dd989761f8031c6a64"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-alerts.min.js",
+      "status": "PASS",
+      "bytes": 31336,
+      "sha256": "b1f1d07d2e1487a15773289677d2c6b6b68beef813c9b36ee92a2a07c48e778a"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-anim.min.css",
+      "status": "PASS",
+      "bytes": 5968,
+      "sha256": "601136ade17c8a51491da24ca577baa1ff2f83012ae4da19f315834ffb4e5851"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-anim.min.js",
+      "status": "PASS",
+      "bytes": 143149,
+      "sha256": "769441e4fd34b8af0852852d3f02fdb86fd846b29e1c82f8df8cab76277cd608"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-business.min.css",
+      "status": "PASS",
+      "bytes": 11493,
+      "sha256": "acd786ccd9d11b305f6969603cced55b116e5de776418003b25fef1caea54d67"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-catpick.min.js",
+      "status": "PASS",
+      "bytes": 14253,
+      "sha256": "cd1855af75447fe66067111d8e633716c13b4788c8e2456669be7261bf975374"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-chat.min.js",
+      "status": "PASS",
+      "bytes": 2939,
+      "sha256": "7c88ce916580035c42703045a990b9b40f8855f8edf25f5a9b1e7509c52ecbc5"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-citysuggest.min.css",
+      "status": "PASS",
+      "bytes": 1690,
+      "sha256": "ed1be1ded8e5a58b2e899861e9e7708b65df176fa4e23d634e3becc066cf435f"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-dicts.min.css",
+      "status": "PASS",
+      "bytes": 5246,
+      "sha256": "1d069a182488576ab1270b9245b3fa2be99de0d0cd6549a72b5e78f4a57b22c7"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-dicts.min.js",
+      "status": "PASS",
+      "bytes": 78551,
+      "sha256": "09733a5c1ef0dacfafed9a97e5b7861a2ca6d7a38caee1614f5b97c03c5c34ae"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-docs.min.css",
+      "status": "PASS",
+      "bytes": 11073,
+      "sha256": "41e3a6401da2ee22dfc2973a3efd47e97b17ae2fba1f8c28e8646e20ee341c9d"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-docs.min.js",
+      "status": "PASS",
+      "bytes": 111300,
+      "sha256": "6e86438b79e478f52ac596b895a3bfefb7e54e5bd62f5ccdf76fb5d1b045be96"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-kit.min.css",
+      "status": "PASS",
+      "bytes": 8052,
+      "sha256": "cf62efff58e881cd2875518870832eebf3cc915ca486ce44bde371329ac20130"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-kit.min.js",
+      "status": "PASS",
+      "bytes": 33297,
+      "sha256": "2f92bd239c939dbf845e54daf9079ce0fe6df3bb5b29ef2d23cecc22cc75ccbe"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-lists.min.js",
+      "status": "PASS",
+      "bytes": 38588,
+      "sha256": "c1350d4066076bf2fcb0f242dd35c81d0b8897f8cdeb378ba0b824aea28e7a5e"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-mascot.min.js",
+      "status": "PASS",
+      "bytes": 41496,
+      "sha256": "8f4fac76f7be0bee454c83dfcb1f2bf58b8f67174344e4176ecdf3a1225ca4d7"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-owner.min.js",
+      "status": "PASS",
+      "bytes": 102429,
+      "sha256": "23890e3a4956dabd4b72ab4cd364aeff2926dfc3b24970130c9522ebd6ac57d7"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-phone.min.js",
+      "status": "PASS",
+      "bytes": 112838,
+      "sha256": "6110bf52342641cbd66ee8c3ab6b79b4c3350830038d6b67d34cc851c51e8e31"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-promo.min.js",
+      "status": "PASS",
+      "bytes": 156649,
+      "sha256": "3d99764f71e9b96a987555894121bec72e49d9e3805de8895a8a1720269e1472"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-proposal.js",
+      "status": "PASS",
+      "bytes": 5717,
+      "sha256": "eae4b20998aaa96b430a6a66c3fa8ef63db3c27c33a1923c3e01ae624e521ff8"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-rates-expiry.css",
+      "status": "PASS",
+      "bytes": 59351,
+      "sha256": "8316c86bbbd22b1d57a463f5c24f45508941caed8fd89aa5566b66975813c8de"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-rates-expiry.js",
+      "status": "PASS",
+      "bytes": 128004,
+      "sha256": "938d5cd3f8b5a22419e1e83fc1a6fbed53e5368ba844d75832e3984598f2cf8f"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-receipts.css",
+      "status": "PASS",
+      "bytes": 3116,
+      "sha256": "d799b09a4a8d8a21c9d371dfa656b9374951da3edd323a8dd19618cf575dec5f"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-receipts.js",
+      "status": "PASS",
+      "bytes": 80613,
+      "sha256": "bda0ff4e4f85a8541cd7d616328be9f6e8f762c31bc66f9488f3de9eb8841f53"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-sec.min.js",
+      "status": "PASS",
+      "bytes": 39241,
+      "sha256": "bf489091e966dc2d8b1307493a57944d5a37330cd3c9ab47681159ec43d40551"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-session.js",
+      "status": "PASS",
+      "bytes": 1668,
+      "sha256": "556a38675900f6692abca984efacf7398557b59e25c6c915edf2d9eba4934770"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-shop.min.css",
+      "status": "PASS",
+      "bytes": 18361,
+      "sha256": "bd1d33b8238cfe75c4155d2921a90fb10e4ff2dc9b8f085bb25da9a5bff3aa44"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-shop.min.js",
+      "status": "PASS",
+      "bytes": 181199,
+      "sha256": "91c177b2b006911bb44f84f033089c169125897bad9d1abfb472d7884dcb4b4e"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-shopmoney.css",
+      "status": "PASS",
+      "bytes": 1490,
+      "sha256": "05474086c57aa311e48d83383ef81472d04efa0ba51ece41101853919eb0b839"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-shopmoney.js",
+      "status": "PASS",
+      "bytes": 57980,
+      "sha256": "b821565e1cfb07a6a669c1d775b1a14fb64cf3b05ed1d70eef967bbb5bfe3828"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-suggest.min.css",
+      "status": "PASS",
+      "bytes": 2333,
+      "sha256": "c443d365fabc8101e0522dbb7dbaf2892cbaf6218a2f3bb39f90cd6d3447337c"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-support.min.js",
+      "status": "PASS",
+      "bytes": 35682,
+      "sha256": "52d093a9c9afc1d4493ec924dc90c7975a06338ad7e7d2b56764bb96372219fe"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-users.min.js",
+      "status": "PASS",
+      "bytes": 52339,
+      "sha256": "8b2c59cbabc4951b6ddd4fb361e37b773c48795d3d194bad8f2c593f34e6d03a"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-vip.min.css",
+      "status": "PASS",
+      "bytes": 12815,
+      "sha256": "29ef9643e466b6d0b7daafea79bb67be9fa07355515f4a59339a97a2d47159fa"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash-vip.min.js",
+      "status": "PASS",
+      "bytes": 76390,
+      "sha256": "3355c64d56e2a0e0441d16e3a0a1badf78510ae27ddffbd1acc22a126932b263"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash.min.css",
+      "status": "PASS",
+      "bytes": 37392,
+      "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/assets/vs-dash.min.js",
+      "status": "PASS",
+      "bytes": 196083,
+      "sha256": "c9382ff4980ac7e5cd8d06a637bb8fe7a4c3411a8372da4cc7d6b79016961d23"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/code.php",
+      "status": "PASS",
+      "bytes": 2084,
+      "sha256": "6e77a3cf46900c304044150a320710314d9eb30c1cc47a3817251387a66ac5a7"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/index.php",
+      "status": "PASS",
+      "bytes": 9579,
+      "sha256": "8e1259ecb899fa268e46ed30f546e54c3f47299b0e1310f983b0b7b5ca6d23e0"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/admin2/login.php",
+      "status": "PASS",
+      "bytes": 2295,
+      "sha256": "e5ed58f411e7808f6b47432e7297ce2859b6480967f80b1a4508a1d7efeb435f"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/_biz_lib.php",
+      "status": "PASS",
+      "bytes": 80104,
+      "sha256": "21026d3c1d2141d54759a05e1d1ba3f425c82fc69c2e79325e6215174d068db6"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/_lk_common.php",
+      "status": "PASS",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/_shop_lib.php",
+      "status": "PASS",
+      "bytes": 57717,
+      "sha256": "f0c4d3192430e6eb7c372dc8eb26e9dafc606669685d03dba715cc3b4b257076"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/admin-biz.php",
+      "status": "PASS",
+      "bytes": 19420,
+      "sha256": "6beac7bf0a99c05df08d7d355623fd5fac460098f40ae0527b4a0a9cc0817fd3"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/admin-dash-shop.php",
+      "status": "PASS",
+      "bytes": 8418,
+      "sha256": "341291d490acdd2ba44ed02ee90aa63e846169be97b975f2f847538bb10d52af"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/admin-login.php",
+      "status": "PASS",
+      "bytes": 17161,
+      "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/admin-sec.php",
+      "status": "PASS",
+      "bytes": 6541,
+      "sha256": "9f779ec6eaafc57e3f9d043cc267f69cf085712f418839259c5803d98d215051"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/admin-shop.php",
+      "status": "PASS",
+      "bytes": 29305,
+      "sha256": "4c12824386430053bcfb789815b2190113f6e582c829a0a2fe41fe4b1bcfcfa0"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/lk-enter-lib.php",
+      "status": "PASS",
+      "bytes": 13416,
+      "sha256": "bb17b6dcd7ab38a98bdfd4e24096a56701c96c5a8c86246a36d5813a46a7c7cd"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/lk-enter.php",
+      "status": "PASS",
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/lk-pro-sitelink.php",
+      "status": "PASS",
+      "bytes": 76148,
+      "sha256": "ad3b6fceb02fef6c56dd0d40756cd8d915b01d2581f1d2616307c56d10952248"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/lk-register-lib.php",
+      "status": "PASS",
+      "bytes": 50686,
+      "sha256": "0e0ebface7e35e1ee314b4a458d7638e06162f359f07b246865120d3dd6a4228"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/api/v7/shop.php",
+      "status": "PASS",
+      "bytes": 72158,
+      "sha256": "70b3c9e9c57b7c518bbc6ecb3e9ccdf834b7111d11d414b28b830325bd888887"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/auth-original/logo-text-light.webp",
+      "status": "PASS",
+      "bytes": 15130,
+      "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/auth-original/logo-text.webp",
+      "status": "PASS",
+      "bytes": 8816,
+      "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/auth-original/mascot/garik_wave-m.webp",
+      "status": "PASS",
+      "bytes": 5912,
+      "sha256": "86314f19bf767fdc01f42bcf1fc06372db6e6a42f1cd1e0895f7f7bdca04742e"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/auth-original/mascot/nika_base-m.webp",
+      "status": "PASS",
+      "bytes": 5608,
+      "sha256": "81dc9e2e1d2b6563bb0fd789cee2aa9a81eda09df492bdb4f34ec975416bbc24"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/auth-original/vs-ui-original.js",
+      "status": "PASS",
+      "bytes": 25359,
+      "sha256": "268294fb1e02ec02a58466f6ea315b64e028e4242cc367f5f10b6d390b3201d3"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/css/vs-site38.min.css",
+      "status": "PASS",
+      "bytes": 30373,
+      "sha256": "562e2b1e1b0c4ca13cbd83dc2678e58735b0a78a63a5870554f96c549a969845"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/css/vs-theme-fix.css",
+      "status": "PASS",
+      "bytes": 9231,
+      "sha256": "0392373db09ebc9275af039c750e0529ad40587bfac266f34bc639cb84cdcd83"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/home-a.min.css",
+      "status": "PASS",
+      "bytes": 42425,
+      "sha256": "417bba926aee24932e3c408e661240fde90674f1e1bf24b623092684c19eef2e"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/img/logo-text-light.webp",
+      "status": "PASS",
+      "bytes": 15130,
+      "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/img/logo-text.webp",
+      "status": "PASS",
+      "bytes": 8816,
+      "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/img/rutube-logo.svg",
+      "status": "PASS",
+      "bytes": 762,
+      "sha256": "d271433e7ef7d4e4675dd6a1f33008254996549861b04d5f7dae4c6ed627174b"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/img/stores/store-appgallery.svg",
+      "status": "PASS",
+      "bytes": 1467,
+      "sha256": "997c9ced55297e71ee1429465685624f9a72302310509bd62d1ba8ab72a02790"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/img/stores/store-appstore.svg",
+      "status": "PASS",
+      "bytes": 3241,
+      "sha256": "830a29325498c8d7a4140f6abc0bc1d91e3693f92321b60a1d267b36271470ea"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/img/stores/store-galaxy.webp",
+      "status": "PASS",
+      "bytes": 2690,
+      "sha256": "dbf3a77d33c8e1def64b46e23e68480d4960a037381c590581b0e4a951ae7a6b"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/img/stores/store-googleplay.svg",
+      "status": "PASS",
+      "bytes": 534,
+      "sha256": "4277a35ec9954283d5537cf069cb142a6933704938b9b33fea2658d85dc08dd4"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/img/stores/store-rustore.svg",
+      "status": "PASS",
+      "bytes": 1239,
+      "sha256": "dfe6b70dfb7ee68b44ac625b92a08311c8ac69c434809e66fd06e23a8ffed610"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/img/telegram-logo.svg",
+      "status": "PASS",
+      "bytes": 1546,
+      "sha256": "8c7ce44ab84c5b5f01b8f116837a5487ca79a1291c03f5e2c52b783d6996375c"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/img/vk-logo.svg",
+      "status": "PASS",
+      "bytes": 759,
+      "sha256": "1811053dc0f3b262fe387618d3497f596aa7caff78f4bf8ea792c16c36a67ac2"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/img/vkvideo-logo.svg",
+      "status": "PASS",
+      "bytes": 762,
+      "sha256": "b4ef19ed1781aaab83534fab1924c8ab3cb245445e3e123dba26fab67fc35bc8"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/js/vs-site38.min.js",
+      "status": "PASS",
+      "bytes": 13654,
+      "sha256": "acd0ff3cc9e0de774c0d40e889db736d6b64fb5b275fe0b5e1044c347e888f04"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/theme-boot.min.js",
+      "status": "PASS",
+      "bytes": 1978,
+      "sha256": "3cb39b293a3ded453ba5db1586d24e19f048c7d749ee09d028343ae001ac7cf9"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/vs-acct.min.css",
+      "status": "PASS",
+      "bytes": 2315,
+      "sha256": "2b0df55c0bf4a2251c6dae74ae99074c09f7037c4f587200c1a15f48691ba56e"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/vs-acct.min.js",
+      "status": "PASS",
+      "bytes": 2768,
+      "sha256": "f73f3c929125de561f1d41c83d6d6bf52d7d0ee90727c293080317eda4a0f083"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/vs-fav.min.css",
+      "status": "PASS",
+      "bytes": 4338,
+      "sha256": "ef0d0f79629c1f451ee8430be95d0ca868b190a318820d136771fc41bfa43d16"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/vs-infeed.min.css",
+      "status": "PASS",
+      "bytes": 1237,
+      "sha256": "e6ffce6a6f36901e9f21f14e6a70207392ce2b32000bc23a41bc5679b75897fd"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/vs-lk-core.min.css",
+      "status": "PASS",
+      "bytes": 50304,
+      "sha256": "6677cbc0dbe1b574c06a5cdc7180446d1989a1bfb35d4f26a579832599ba8707"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/vs-ui.min.css",
+      "status": "PASS",
+      "bytes": 16157,
+      "sha256": "54ce13d394f2f0fe616b83c6437a6d5e2ca8f84114dafbd1f2896616f39ecc8a"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/vs-ui.min.js",
+      "status": "PASS",
+      "bytes": 28174,
+      "sha256": "ccba333234542ae3f46b674a817488724e29b0ad3cc4abece796018824e05864"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/assets/vs-unified-style.min.css",
+      "status": "PASS",
+      "bytes": 12576,
+      "sha256": "86ed472f92090a81cbf18a595dceec6c6e92b88a7b50280fda5967c167eb9f88"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/bootstrap.php",
+      "status": "PASS",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/css/vs-call.min.css",
+      "status": "PASS",
+      "bytes": 2175,
+      "sha256": "2d73dc75b435fd23ad309ba5f18118dbd667e19bd4dfdcf9cd9b23f31b64470c"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/css/vs-catpick.min.css",
+      "status": "PASS",
+      "bytes": 7887,
+      "sha256": "3d9f423699aaec5dfc5eb131f3a45a3132df9b0422e6543bbc826d8ea659779a"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/css/vs-enter.min.css",
+      "status": "PASS",
+      "bytes": 11115,
+      "sha256": "f112d3a2de0d94c0643683eeca6c518e0289be743f27e18ab7d6f6bb534be682"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/css/vs-gallery.min.css",
+      "status": "PASS",
+      "bytes": 2798,
+      "sha256": "eee9d2f4c66a414e206fc78d3e998163660398b65d7a07bab8b6b6a1448d24e2"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/css/vs-lk-core.min.css",
+      "status": "PASS",
+      "bytes": 49262,
+      "sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/css/vs-pick.min.css",
+      "status": "PASS",
+      "bytes": 2647,
+      "sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/css/vs-shop.min.css",
+      "status": "PASS",
+      "bytes": 31012,
+      "sha256": "0f25255962dfaa7fff9c74e5273b20dd6b301f3798ef4be0028cd474c1f4fae2"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/css/vs-suggest.min.css",
+      "status": "PASS",
+      "bytes": 11188,
+      "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/css/vs-travel.min.css",
+      "status": "PASS",
+      "bytes": 28787,
+      "sha256": "266ba802c437dedb6cac0c202833bd10fb68756fb28240e4da6fd136ba79a5f4"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/index.php",
+      "status": "PASS",
+      "bytes": 59654,
+      "sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/js/vs-anim.min.js",
+      "status": "PASS",
+      "bytes": 28795,
+      "sha256": "6f01cadf9d49c0b94a9f1f96e03edec07bea7e4787989723dc300a45edc7fd51"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/js/vs-call.min.js",
+      "status": "PASS",
+      "bytes": 9385,
+      "sha256": "9cce3d0abe003bb7bebf4e04728e86e7c323ce51cfdf6d7703e936de8cc578f5"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/js/vs-catpick.min.js",
+      "status": "PASS",
+      "bytes": 31113,
+      "sha256": "2b04db0322e9b58813f1e9198241e435c0b04dd051a1ad1f0e679b93090cd7c4"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/js/vs-city-boot.min.js",
+      "status": "PASS",
+      "bytes": 2440,
+      "sha256": "b57e641ea4ed4ba08409f568ef51af348ab7a62a79434d68da65bd5513b69ee0"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/js/vs-enter.min.js",
+      "status": "PASS",
+      "bytes": 36542,
+      "sha256": "aceee0e1b31c352337a3c6c1b01458f64669d6bb32972f338f41cb8c8fb78a16"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/js/vs-gallery.min.js",
+      "status": "PASS",
+      "bytes": 7759,
+      "sha256": "99e9c8c02e61f7dd5b67297038d0e37f9db14ed4acfd11f204696977fe747c02"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/js/vs-lk-core.min.js",
+      "status": "PASS",
+      "bytes": 71026,
+      "sha256": "d9429c3df11796991ba9006185144557c99ae9ef132a90fd59a2be06fca77848"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/js/vs-phone.min.js",
+      "status": "PASS",
+      "bytes": 4522,
+      "sha256": "4b54ab7957c31461cb02b62b7f80f661cf5dd92f549e1192b234876a6434bd24"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/js/vs-pick.min.js",
+      "status": "PASS",
+      "bytes": 14462,
+      "sha256": "3d4e199552c343cd4892824e82582b3f53c9bb2ae5041f972a5e7e70dfdaadad"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/js/vs-shop.min.js",
+      "status": "PASS",
+      "bytes": 138590,
+      "sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/js/vs-suggest.min.js",
+      "status": "PASS",
+      "bytes": 63798,
+      "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/VsCategoryPage.php",
+      "status": "PASS",
+      "bytes": 20985,
+      "sha256": "d09341406044a3730312c95fe09fc8e975a1cb690eba63f1aad9339ac86282e2"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/VsMailSystem.php",
+      "status": "PASS",
+      "bytes": 9683,
+      "sha256": "6948d2822334ebddfb300a24d88a96c6040ec3268d41dadd5d21a1c6e90097f7"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/VsOwnerCfg.php",
+      "status": "PASS",
+      "bytes": 9539,
+      "sha256": "671618465b3b9d1dd46d79a75516beaaa9aff1bc6a036762aec5986866b2ee07"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/VsPublicBrowse.php",
+      "status": "PASS",
+      "bytes": 7927,
+      "sha256": "cd2ee989336725dc9f544668ff57da34c0c76760af2a9905d70beb8d0ae7b37c"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/VsPublicShell.php",
+      "status": "PASS",
+      "bytes": 2802,
+      "sha256": "be39631fe8679f7a65e9952803920969e8115874d2adc4d067730a52cb79e45f"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/auth/VsAuthOriginalPolicy.php",
+      "status": "PASS",
+      "bytes": 7299,
+      "sha256": "b614891e3e7eb300f7d2901ae822ece51a5af7c3aa42b0a286f6f6d778af0aba"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/auth/VsPublicAuthAdapter.php",
+      "status": "PASS",
+      "bytes": 12578,
+      "sha256": "000b2fa2bd321fba59f775a97f13cf8b0bbd79b380980d4ac7991e52da2794dd"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/bonus/VsBonusRead.php",
+      "status": "PASS",
+      "bytes": 8350,
+      "sha256": "2d1c394b39639190abd13291ea0ea8fd1631f47e046a2c15466c5ce6276b89c3"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/dash/VsAdminGuard.php",
+      "status": "PASS",
+      "bytes": 84770,
+      "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/dash/VsAdminSessionBridge.php",
+      "status": "PASS",
+      "bytes": 6623,
+      "sha256": "6e6c61db526f6c15930616bd26572fcdeb9a4c00fa1289a47de22b18e5bb48cc"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/dash/VsDash.php",
+      "status": "PASS",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/dash/VsDashAccess.php",
+      "status": "PASS",
+      "bytes": 42969,
+      "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/dash/VsDashShop.php",
+      "status": "PASS",
+      "bytes": 115023,
+      "sha256": "7439c36a624bb59097c94be56ea35ea3eb575a2e096701046b3ddbb25dc300f6"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/dash/config59.php",
+      "status": "PASS",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/dash/menu59.json",
+      "status": "PASS",
+      "bytes": 77996,
+      "sha256": "9eb93cc917a513f6e408f9129137d07b7ed638c38d9f913be1d539c19ea5ca6d"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/prices-tariff.php",
+      "status": "PASS",
+      "bytes": 8412,
+      "sha256": "600e23ac94d5510335ae97c93c19204c2d4cacc3b1fbc5c6a5e9a4384ea17c9d"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib/shop/VsVerifiedContacts.php",
+      "status": "PASS",
+      "bytes": 643,
+      "sha256": "1d287fef03abb476148bea4b0fcbc521c5a017a5af10cbf5f2164f1bf0c59495"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/lib_layout.php",
+      "status": "PASS",
+      "bytes": 13787,
+      "sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/pay/support-gifts.php",
+      "status": "PASS",
+      "bytes": 43644,
+      "sha256": "3251675d8afe3071c749ad3401d2dbb31bbde34d14630c89312bed93458dfa75"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/templates/_footer.html",
+      "status": "PASS",
+      "bytes": 6562,
+      "sha256": "817d0d184662fc3ee96a45d218a3be670541b3c0a18f42611f17509a89d86caf"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/templates/_header.html",
+      "status": "PASS",
+      "bytes": 1771,
+      "sha256": "729afe96e54dd383c0caf8eaf9799ab2233a30dd50d8f0df53d1297c8dc93da0"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/templates/_svg.html",
+      "status": "PASS",
+      "bytes": 1747,
+      "sha256": "84e48b4ce00d2fd0e9e49ce8cd7e5cc7764b29b8df99f0e3db580700cbf9b348"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/templates/account-gifts.php",
+      "status": "PASS",
+      "bytes": 4500,
+      "sha256": "d57297cea50a271d5448363228f7460b0ae729350332bd6100a34209e973a319"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/templates/account-purchases.php",
+      "status": "PASS",
+      "bytes": 1227,
+      "sha256": "3f565d3cfc59f74987d9a4c23c92587250ee930110befc5c6ec131f8a056426d"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/templates/auth-original-page.php",
+      "status": "PASS",
+      "bytes": 1817,
+      "sha256": "2dfb5262b915bea42133b7b9818efec89b67270eae902f8b2d39c0bf701dca75"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/templates/lk-nav.php",
+      "status": "PASS",
+      "bytes": 5425,
+      "sha256": "265947393065ffbf739f741370c2de02ab9e5047e39023cd97dd4e79224fdd56"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/templates/login-page.php",
+      "status": "PASS",
+      "bytes": 3970,
+      "sha256": "0fabb26d6c370bc408abdadf16a00d24fb0b5ad71657669dd629d79c913d0bfa"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/templates/market.php",
+      "status": "PASS",
+      "bytes": 7844,
+      "sha256": "5c793fcece6b81ff1df9b117742f699044e619acc11e5b6d0f1951e91e83e30a"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "P55/templates/shop.php",
+      "status": "PASS",
+      "bytes": 20786,
+      "sha256": "f3d16b63bb8b305591b327ea23c5b8f219794c9d8d1042f795566f9c2747a6b8"
+    },
+    {
+      "kind": "SCOPE_COUNT",
+      "label": "accepted webroot overlap",
+      "status": "PASS"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "MAIL/public_html/index.php",
+      "status": "PASS",
+      "bytes": 59654,
+      "sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "MAIL/public_html/bootstrap.php",
+      "status": "PASS",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "MAIL/public_html/api/v7/_lk_common.php",
+      "status": "PASS",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "MAIL/public_html/api/v7/lk-enter.php",
+      "status": "PASS",
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "MAIL/public_html/api/v7/lk-enter-lib.php",
+      "status": "PASS",
+      "bytes": 13416,
+      "sha256": "bb17b6dcd7ab38a98bdfd4e24096a56701c96c5a8c86246a36d5813a46a7c7cd"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "MAIL/public_html/api/v7/admin-login.php",
+      "status": "PASS",
+      "bytes": 17161,
+      "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "MAIL/public_html/lib/auth/VsPublicAuthAdapter.php",
+      "status": "PASS",
+      "bytes": 12578,
+      "sha256": "000b2fa2bd321fba59f775a97f13cf8b0bbd79b380980d4ac7991e52da2794dd"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "MAIL/public_html/lib/auth/VsAuthOriginalPolicy.php",
+      "status": "PASS",
+      "bytes": 7299,
+      "sha256": "b614891e3e7eb300f7d2901ae822ece51a5af7c3aa42b0a286f6f6d778af0aba"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "MAIL/public_html/lib/VsMailSystem.php",
+      "status": "PASS",
+      "bytes": 9683,
+      "sha256": "6948d2822334ebddfb300a24d88a96c6040ec3268d41dadd5d21a1c6e90097f7"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "MAIL/public_html/lib/dash/VsDashAccess.php",
+      "status": "PASS",
+      "bytes": 42969,
+      "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "MAIL/public_html/lib/dash/VsAdminGuard.php",
+      "status": "PASS",
+      "bytes": 84770,
+      "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b"
+    },
+    {
+      "kind": "SOURCE_RELATION",
+      "label": "P55 adapter included before legacy helper",
+      "status": "PASS"
+    },
+    {
+      "kind": "SOURCE_RELATION",
+      "label": "P55 auth_code transport",
+      "status": "PASS"
+    },
+    {
+      "kind": "SOURCE_RELATION",
+      "label": "P59 login_code transport",
+      "status": "PASS"
+    },
+    {
+      "kind": "SOURCE_RELATION",
+      "label": "VsMailSystem has SMTP and PHP mail fallbacks",
+      "status": "PASS"
+    },
+    {
+      "kind": "SCOPE",
+      "label": "Board schema wildcard not global-anyDB",
+      "status": "PASS"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "BOARD/private/hosting/FullBoardEnvironment.php",
+      "status": "PASS",
+      "bytes": 14761,
+      "sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "BOARD/private/board-database.php",
+      "status": "PASS",
+      "bytes": 585,
+      "sha256": "0f37d0c26d8eb747951f82bf3bbceb0166a0914c651b14ad8d3a11a108b008fc"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "BOARD/private/client-local-adapter.php",
+      "status": "PASS",
+      "bytes": 3975,
+      "sha256": "6e73708755d6f6b15a7e6f7ac50802367a75e2cac3812e7e48a1e7b01210e483"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "BOARD/private/customer-security/ClientSecurityLocal.php",
+      "status": "PASS",
+      "bytes": 4567,
+      "sha256": "fb914fff3c5e27f81aac607c59079a77d3e44f59a87246652783c7841c11f86b"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "BOARD/private/local-adapter.php",
+      "status": "PASS",
+      "bytes": 399,
+      "sha256": "cc9a2fecbabcfc8c60cdc8a5352cd76f969c90020612a55b40cc6a9a33df06c2"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "BOARD/private/placement-quota/PlacementRuntime.php",
+      "status": "PASS",
+      "bytes": 2005,
+      "sha256": "43a7db3a9e8b3245ac1b3307cffb2b15e5d297a2d53b0260ad5cb6191c602011"
+    },
+    {
+      "kind": "ZIP_MEMBER",
+      "label": "BOARD/private/hosting/BoardHostingDatabase.php",
+      "status": "PASS",
+      "bytes": 4343,
+      "sha256": "fdffe04a608f4592f76d6d89c2eaa9feb617d373b3891b1c969ae0efc64e71aa"
+    },
+    {
+      "kind": "SOURCE_RELATION",
+      "label": "Board factory sets session",
+      "status": "PASS"
+    },
+    {
+      "kind": "SOURCE_RELATION",
+      "label": "Board factory source does not SHOW GRANTS",
+      "status": "PASS"
+    },
+    {
+      "kind": "SCOPE",
+      "label": "Live receipts have configuration-only scope",
+      "status": "PASS"
+    },
+    {
+      "kind": "SCOPE_COUNT",
+      "label": "Github workflow snapshot 12 active",
+      "status": "PASS"
+    },
+    {
+      "kind": "SCOPE_COUNT",
+      "label": "Github 5 scoped zero snapshots",
+      "status": "PASS"
+    },
+    {
+      "kind": "SCOPE_COUNT",
+      "label": "Background registry 97 scoped rows",
+      "status": "PASS"
+    },
+    {
+      "kind": "PRIVACY_BOUNDED_SCAN",
+      "label": "New artifacts contain no email/key literals in bounded scan",
+      "status": "PASS",
+      "findings": []
+    }
+  ],
+  "limitations": [
+    "Deployment branch and final integrated artifact review pending separate final receipt.",
+    "This validates consistency and primary source correspondence, not target runtime existence or enforcement.",
+    "Historical 413-file review and application scenarios are credited in their prior scope, not repeated."
+  ]
+}

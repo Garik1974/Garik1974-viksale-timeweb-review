@@ -1,0 +1,726 @@
+{
+  "schema": "viksale.qa745.readiness/v1",
+  "compiled_at_utc": "2026-12-05T19:48:59.656116+00:00",
+  "compiled_at_moscow": "2026-12-05T22:48:59.656116+03:00",
+  "baseline_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+  "target": "https://viksale-review-cc131013.tw1.ru/",
+  "proposed_shop_target": "https://viksale-shop-review-cc131013.tw1.ru/",
+  "decision": "HOLD",
+  "installation_admission": "BLOCKED",
+  "mandatory_gate_ids": [
+    "TARGET_EFFECTIVE_WEB_PHP",
+    "BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+    "SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+    "BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT",
+    "TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL",
+    "TARGET_RELEASE_AND_ROLLBACK_READINESS"
+  ],
+  "mandatory_blockers": 6,
+  "mandatory_gates_closed_by_QA745": [],
+  "directions": [
+    {
+      "direction": "PHP",
+      "agent": "/root/qa745_php",
+      "gate_id": "TARGET_EFFECTIVE_WEB_PHP",
+      "status": "BLOCKED",
+      "mandatory_target_gate": true,
+      "environment": "Timeweb: настройки двух целевых сайтов; принятые профили PHP проверены только в прежних одноразовых стендах.",
+      "reviewed_at_utc": "2026-12-05T19:48:59.656116+00:00",
+      "reviewed_at_moscow": "2026-12-05T22:48:59.656116+03:00",
+      "primary_observation_times": "Preserved in linked primary/branch evidence; review timestamp is not a new target runtime measurement.",
+      "new_findings": [
+        "Новое штатное чтение настроек каждого сайта: PHP 8.4 с ionCube; опция изоляции включена.",
+        "Board CGI contract: common10+GD; P55/P59 CGI contract: common10+iconv+sodium, secretbox=true.",
+        "Ни выбранная версия, ни изоляция в панели не устанавливают full version/SAPI/modules/worker."
+      ],
+      "stop_step": "Открыт site-specific диалог версии/кодировки; он не выдаёт effective runtime и worker/pool. Обработчик capabilities с ensure/migrate/chmod/GC не вызывался.",
+      "minimum_safe_next_action": "Получить существующую датированную квитанцию Timeweb по каждому vhost: full PHP version, SAPI, extension/feature booleans, vhost→worker/pool и область identity. Вопросы готовы, не отправлены.",
+      "evidence": [
+        "live/SITE-PHP-SETTINGS-READONLY.json",
+        "live/ISOLATION-INTERPRETATION.json",
+        "php/FACTS.json",
+        "php/PROVIDER-QUESTIONS-DRAFT.md"
+      ],
+      "evidence_pins": [
+        {
+          "path": "output/VikSale-QA74-5/live/SITE-PHP-SETTINGS-READONLY.json",
+          "bytes": 2367,
+          "sha256": "dfeaed11dc2e923fe36bc576936b4ae7ae9aebc878ea8a33dc181a66d53f0402"
+        },
+        {
+          "path": "output/VikSale-QA74-5/live/ISOLATION-INTERPRETATION.json",
+          "bytes": 1418,
+          "sha256": "0338ec8eef317d3703a428b06f191dd7e04118fc0010cfca17c94bc98b750b65"
+        },
+        {
+          "path": "output/VikSale-QA74-5/php/FACTS.json",
+          "bytes": 35447,
+          "sha256": "8d40e66fce76ecf7b3dfb4d2dde9ba329411a4a70cb9e4234d084e42d9fa3610"
+        },
+        {
+          "path": "output/VikSale-QA74-5/php/PROVIDER-QUESTIONS-DRAFT.md",
+          "bytes": 8171,
+          "sha256": "9bc65c62780759f357320761b07233ff21ecbd2bb5f0ab78728b72a6b2b34e2b"
+        }
+      ]
+    },
+    {
+      "direction": "Доска",
+      "agent": "/root/qa745_board",
+      "gate_id": "BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+      "status": "BLOCKED",
+      "mandatory_target_gate": true,
+      "environment": "Закреплённые статические исходники и прежнее единственное CLI-подключение; effective Timeweb web-binding не измерен.",
+      "reviewed_at_utc": "2026-12-05T19:48:59.656116+00:00",
+      "reviewed_at_moscow": "2026-12-05T22:48:59.656116+03:00",
+      "primary_observation_times": "Preserved in linked primary/branch evidence; review timestamp is not a new target runtime measurement.",
+      "new_findings": [
+        "Wildcard разобран: один неэкранированный underscore при partial_revokes=false соответствует ровно одному символу; это не подтверждает наличие или доступность иной БД.",
+        "Loader пересобирает accounts: public/client/security_writer используют один tuple; runtime-only добавление staff/placement недостаточно.",
+        "Штатная factory не доказывает grant scope и выполняет SET SESSION; её не запускали для чтения."
+      ],
+      "stop_step": "После static/CLI metadata нет vhost-bound доказательства effective loader, ролей и полного прямого/ролевого/DEFINER scope.",
+      "minimum_safe_next_action": "По существующему штатному источнику получить vhost→pool→loader→role→точная тестовая schema/principal (aliases/equality), own grants, роли и definer scope. Далее закрепить узкий loader/role/object diff; не проверять рабочие БД.",
+      "evidence": [
+        "board/FACTS.json",
+        "board/CORRECTION-PROPOSAL.md",
+        "board/HASHES.json"
+      ],
+      "evidence_pins": [
+        {
+          "path": "output/VikSale-QA74-5/board/FACTS.json",
+          "bytes": 22243,
+          "sha256": "de16c7f46bbfdae637c773affd14b07ca65a584c8716f727a990d3b189bf21f1"
+        },
+        {
+          "path": "output/VikSale-QA74-5/board/CORRECTION-PROPOSAL.md",
+          "bytes": 14344,
+          "sha256": "cd3e4c9e647e39af1fe5898626e0c518774becf39de67c25035143838e968d8f"
+        },
+        {
+          "path": "output/VikSale-QA74-5/board/HASHES.json",
+          "bytes": 4340,
+          "sha256": "fb302362e168c6c401e7508b825fd8717dd348da1205230c927af8309b177ebe"
+        }
+      ]
+    },
+    {
+      "direction": "Магазин",
+      "agent": "/root/qa745_shop",
+      "gate_id": "SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+      "status": "BLOCKED",
+      "mandatory_target_gate": true,
+      "environment": "Локальная сверка опубликованных компонентов, прежний QA743 API/SQL стенд, прежние Timeweb native Shop metadata.",
+      "reviewed_at_utc": "2026-12-05T19:48:59.656116+00:00",
+      "reviewed_at_moscow": "2026-12-05T22:48:59.656116+03:00",
+      "primary_observation_times": "Preserved in linked primary/branch evidence; review timestamp is not a new target runtime measurement.",
+      "new_findings": [
+        "Разделены Board static /shop/, установленный отдельный native Shop и принятый компонент P55/P59.",
+        "Рекомендован P55/P59 как единый source tree с P59, проект размещения — отдельный Shop test vhost; изменение ещё не согласовано и не применено.",
+        "136/136 source pins и 46/46 accepted webroot overlap совпали; внешний вид обоснован исходными CSS/templates, без нового pixel/browser утверждения.",
+        "Полный UI routing, root landing, auth/mail attachment и final deploy bundle ещё не закреплены; текущая native Shop DB не становится БД P55 по одному совпадению vhost."
+      ],
+      "stop_step": "Остановлено на выборе архитектуры и source pins: final target bundle и effective factory/schema/principal/grants отсутствуют.",
+      "minimum_safe_next_action": "Зафиксировать предложенную реализацию и root landing; получить существующие effective DB metadata отдельного vhost; подготовить минимальные routing/mail/безопасный UI-asset изменения с after hashes и проверкой изменённого кандидата в согласованной песочнице.",
+      "evidence": [
+        "shop/WORKING-DECISION.json",
+        "shop/IMPLEMENTATION-RECOMMENDATION.json",
+        "shop/SOURCE-PINS.json",
+        "shop/APPEARANCE-SOURCE-OBSERVATION.json",
+        "shop/FACTS.json"
+      ],
+      "evidence_pins": [
+        {
+          "path": "output/VikSale-QA74-5/shop/WORKING-DECISION.json",
+          "bytes": 4512,
+          "sha256": "4433594e92628d66c2112d0b55e2ddf8d52b7fde46c2e68603567a26d8e20e7b"
+        },
+        {
+          "path": "output/VikSale-QA74-5/shop/IMPLEMENTATION-RECOMMENDATION.json",
+          "bytes": 12652,
+          "sha256": "ce1d0ac70eab5bc7a64d48e2737232c85ea321d2d532fb12b74d74c77686c29f"
+        },
+        {
+          "path": "output/VikSale-QA74-5/shop/SOURCE-PINS.json",
+          "bytes": 58349,
+          "sha256": "8617eb190d6fcc7282cd138ef423363a3b4ab334deae21860232078c220765f0"
+        },
+        {
+          "path": "output/VikSale-QA74-5/shop/APPEARANCE-SOURCE-OBSERVATION.json",
+          "bytes": 2909,
+          "sha256": "52aa7921dad49a6b787887200a0dc858d9acf114d0390b07f1b63f80c4c2ba96"
+        },
+        {
+          "path": "output/VikSale-QA74-5/shop/FACTS.json",
+          "bytes": 12810,
+          "sha256": "8d6a992ae512569a6f78b9d40f5c6358b03054fda7d04dce9713f9d914590655"
+        }
+      ]
+    },
+    {
+      "direction": "Фоновые процессы",
+      "agent": "/root/qa745_background",
+      "gate_id": "BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT",
+      "status": "BLOCKED",
+      "mandatory_target_gate": true,
+      "environment": "Закреплённые source manifests и прежние Timeweb snapshots; новое GitHub workflow metadata чтение.",
+      "reviewed_at_utc": "2026-12-05T19:48:59.656116+00:00",
+      "reviewed_at_moscow": "2026-12-05T22:48:59.656116+03:00",
+      "primary_observation_times": "Preserved in linked primary/branch evidence; review timestamp is not a new target runtime measurement.",
+      "new_findings": [
+        "Составлен реестр известных CLI/request-lifecycle/cron/bot/queue/manual/external consumers с явным unknown там, где deployment или schedule не доказаны.",
+        "Новый GitHub metadata snapshot: 12 workflow definitions active; running/queued-related выборки 0 в момент чтения. Это не реестр Timeweb.",
+        "Native Shop manifest содержит cron/bot кандидаты; package existence не объявлено current execution."
+      ],
+      "stop_step": "Нет авторитетного полного охвата account/system/DB-event/queue/manual/external consumers и их PHP/root/test DB/mail окружения.",
+      "minimum_safe_next_action": "Получить provider/operator read-only inventory по каждому scope с enabled/disabled/unknown, trigger, root/runtime aliases, DB/mail binding. Явное отсутствие допускается только при указанной полноте источника; ничего не запускать.",
+      "evidence": [
+        "background/REPORT.md",
+        "background/CONSUMER-REGISTRY.json",
+        "background/GITHUB-CONSUMERS-READONLY.json",
+        "background/PROVIDER-QUESTIONS-DRAFT.md"
+      ],
+      "evidence_pins": [
+        {
+          "path": "output/VikSale-QA74-5/background/REPORT.md",
+          "bytes": 9952,
+          "sha256": "d966b78fd244913028a2d9bdb27e651ab0f3db5ac6a15c92a4621057dbdbcfa2"
+        },
+        {
+          "path": "output/VikSale-QA74-5/background/CONSUMER-REGISTRY.json",
+          "bytes": 188011,
+          "sha256": "a90a236a2c330a24c0bf0e5a42af2f6c8bf50c22f09988b0ceb1863de4d07665"
+        },
+        {
+          "path": "output/VikSale-QA74-5/background/GITHUB-CONSUMERS-READONLY.json",
+          "bytes": 6018,
+          "sha256": "786f4ea59f318de15af1963a6a75d9193b5034ad559ce8b57b4141d43d36072b"
+        },
+        {
+          "path": "output/VikSale-QA74-5/background/PROVIDER-QUESTIONS-DRAFT.md",
+          "bytes": 7780,
+          "sha256": "dd963812293e4133a73fa492d35562d1bad352e355a538f06823cc6fd592568d"
+        }
+      ]
+    },
+    {
+      "direction": "Коды входа",
+      "agent": "/root/qa745_codes",
+      "gate_id": "TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL",
+      "status": "BLOCKED",
+      "mandatory_target_gate": true,
+      "environment": "Прежние closed-sink sandbox proofs; новое source-only сопоставление customer/staff Board и P55/P59.",
+      "reviewed_at_utc": "2026-12-05T19:48:59.656116+00:00",
+      "reviewed_at_moscow": "2026-12-05T22:48:59.656116+03:00",
+      "primary_observation_times": "Preserved in linked primary/branch evidence; review timestamp is not a new target runtime measurement.",
+      "new_findings": [
+        "Board mail9/9 и реальная customer/staff HTTP цепочка зачтены в закрытой прежней песочнице.",
+        "P55/P59 имеет отдельные auth_code/login_code вызовы VsMailSystem; SMTP failure может уйти в PHP mail(), собственного закрытого test allowlist в этом пути не доказано.",
+        "Закреплённый Board callback не является прямой подстановкой для P55; Shop API8/8 использовал seeded sessions и не подтверждает OTP/login."
+      ],
+      "stop_step": "Для Timeweb нет customer/staff-specific effective callback→transport→receiver квитанции и запрета внешней доставки; для предложенного P55 ещё отсутствует согласованный closed-mail adapter.",
+      "minimum_safe_next_action": "Получить существующие обезличенные метаданные доставки/relay/forward/queue/fallback без отправки писем. Для выбранного P55 закрепить отдельный закрытый adapter и отказ до транспорта вне allowlist; проверять только изменённый кандидат в песочнице.",
+      "evidence": [
+        "codes/REPORT.md",
+        "codes/MAIL-ROUTE-MATRIX.json",
+        "codes/PROVIDER-QUESTIONS-DRAFT.md",
+        "codes/SOURCE-PINS.json"
+      ],
+      "evidence_pins": [
+        {
+          "path": "output/VikSale-QA74-5/codes/REPORT.md",
+          "bytes": 11383,
+          "sha256": "f18797c262a4f454a94433fc935b7f1e40e1108102e344cd7cbf04a3f8376c11"
+        },
+        {
+          "path": "output/VikSale-QA74-5/codes/MAIL-ROUTE-MATRIX.json",
+          "bytes": 9166,
+          "sha256": "22f1e9bc22db0a6ffd091e8a9f6c107c5384ca9bccd3653b4d3c9bce3465964f"
+        },
+        {
+          "path": "output/VikSale-QA74-5/codes/PROVIDER-QUESTIONS-DRAFT.md",
+          "bytes": 10169,
+          "sha256": "86f08124c7777e93fa3cfb7de958c50ed2c3c391567008c1eeefab9c92b45117"
+        },
+        {
+          "path": "output/VikSale-QA74-5/codes/SOURCE-PINS.json",
+          "bytes": 13206,
+          "sha256": "480ada34330c1252b89e7ec862c4c1fc27cf094580d5f6bcc1fea4cdf549d55c"
+        }
+      ]
+    },
+    {
+      "direction": "Применение и откат",
+      "agent": "/root/qa745_deploy",
+      "gate_id": "TARGET_RELEASE_AND_ROLLBACK_READINESS",
+      "status": "BLOCKED",
+      "mandatory_target_gate": true,
+      "environment": "Проект будущего изменения; закрытые source/fixture архивы и прежние account backup metadata.",
+      "reviewed_at_utc": "2026-12-05T19:48:59.656116+00:00",
+      "reviewed_at_moscow": "2026-12-05T22:48:59.656116+03:00",
+      "primary_observation_times": "Preserved in linked primary/branch evidence; review timestamp is not a new target runtime measurement.",
+      "new_findings": [
+        "Подготовлен объектный проект manifest с exact known source pins и отдельными unknown before/final-after.",
+        "Старые 4-file rollback6/6 и synthetic restore6/6 не покрывают новую замену native Shop, loader/grants, почту и background references.",
+        "Включена проверка closure путей/зависимостей/symlink при включённой site isolation; она не проверялась исполнением на Timeweb."
+      ],
+      "stop_step": "Нет свежего target before inventory, полного подтверждения покрытия закрытой копией и окончательного after bundle по всем изменениям.",
+      "minimum_safe_next_action": "Получить индекс уже существующей закрытой копии и сверку покрытия target files/config/media/DB definitions+synthetic state/grants/definers/runtime/consumers; закрепить final after manifest и проверяемую обратную последовательность. Недостающую копию/изменения создавать только по отдельному решению.",
+      "evidence": [
+        "deploy/REPORT.md",
+        "deploy/INSTALLATION-MANIFEST-DRAFT.json",
+        "deploy/BACKUP-COVERAGE.json",
+        "deploy/ROLLBACK-PLAN-DRAFT.md",
+        "deploy/REQUIRED-INPUTS.json"
+      ],
+      "evidence_pins": [
+        {
+          "path": "output/VikSale-QA74-5/deploy/REPORT.md",
+          "bytes": 8073,
+          "sha256": "7c93f88d6c572a6294e5b44f1f23a3c8c923c65dc74c4169b71b119e25b85245"
+        },
+        {
+          "path": "output/VikSale-QA74-5/deploy/INSTALLATION-MANIFEST-DRAFT.json",
+          "bytes": 259462,
+          "sha256": "ac4e16bbec6989a9a4e56418a31f37eee4923c7d9a6a2410411af17c15357f9e"
+        },
+        {
+          "path": "output/VikSale-QA74-5/deploy/BACKUP-COVERAGE.json",
+          "bytes": 11533,
+          "sha256": "39115cf3031d5eacf58c7b9ac8cb813536fd523da1b0181ec8d2a825eb29f21c"
+        },
+        {
+          "path": "output/VikSale-QA74-5/deploy/ROLLBACK-PLAN-DRAFT.md",
+          "bytes": 15136,
+          "sha256": "e074c48b5d01e614ac49de21920cd90a860e0cbe8e6305fa5ef9126c54693f22"
+        },
+        {
+          "path": "output/VikSale-QA74-5/deploy/REQUIRED-INPUTS.json",
+          "bytes": 8061,
+          "sha256": "f799a93581e36b6fbe86719418293870c7364fa8392fd562b1fc089e22cfe87f"
+        }
+      ]
+    }
+  ],
+  "retained_confirmed_conditions": [
+    {
+      "id": "PUBLISHED_SOURCE_BYTES",
+      "status": "PASS",
+      "environment": "Immutable private Git commits + local independent byte verification",
+      "observation_date_utc": "2026-12-05T19:07:11.540230+00:00",
+      "actual_observation": {
+        "qa741": 80,
+        "qa742": 237,
+        "qa743": 96,
+        "total_exact_files": 413,
+        "mismatches": 0
+      },
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/PUBLICATION-COPY-MANIFEST.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/DELIVERY-MANIFEST.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/DELIVERY-MANIFEST.json"
+      ],
+      "rationale": "All published files independently matched remote Git blob SHA1 and byte lengths; SHA256 recomputed. This proves frozen inputs, not target deployment selection.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "TARGET_DOMAIN_PANEL_BINDING",
+      "status": "PASS",
+      "environment": "Authenticated Timeweb panel; inherited QA74 observation",
+      "observation_date_utc": "2026-12-05T15:55:51.436Z",
+      "actual_observation": "Exact target domain and known test folder were found in the same expanded site row; panel later shows only PHP setting 8.4.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/baseline/qa74/web-bindings/QA74-LIVE-PANEL-BINDING.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/baseline/qa74/web-bindings/QA74-LIVE-PANEL-PHP.json",
+        "live/SITES-READONLY.json"
+      ],
+      "rationale": "Panel binding is accepted in its observed scope; does not execute target PHP or establish effective identity.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "fresh_QA744_readonly_evidence": [
+        {
+          "path": "live/SITES-READONLY.json",
+          "observed_at_utc": "2026-12-05T19:12:35.145Z",
+          "context": "AUTHENTICATED_PANEL_SITES_DOM"
+        }
+      ],
+      "fresh_observation": "Board exact domain association and separate native-Shop actual href confirmed; both panel PHP fields 8.4. No target application request.",
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "PROVIDER_WEB_PHP",
+      "status": "PASS",
+      "environment": "Existing provider-server PHP page, not target vhost",
+      "observation_date_utc": "2026-12-05T16:49:39.628Z",
+      "actual_observation": {
+        "php_version": "8.4.28",
+        "server_api": null,
+        "target_site_runtime_proven": false
+      },
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-PROVIDER-WEB-PHP.json"
+      ],
+      "rationale": "Real web PHP 8.4.28 is proved for provider server. It must not be relabeled target vhost PHP.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "BOARD_STATIC_AND_CLI_METADATA",
+      "status": "PASS",
+      "environment": "Target-root static data extraction + one prior CLI metadata connection",
+      "observation_date_utc": "2026-12-05T16:16:25.892500+00:00",
+      "actual_observation": "Public/client/security_writer use the same static tuple; CLI identity matches it. Staff/placement have no assignment after reset. Direct grants: global USAGE and ALL PRIVILEGES on a schema pattern containing a one-character wildcard; partial_revokes=false; active/applicable roles empty.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/baseline/qa74/web-bindings/QA74-LIVE-BOARD-DB-METADATA.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-BOARD-OPTIONAL-BINDING.json"
+      ],
+      "rationale": "No business rows read; proves direct CLI grant semantics. Wildcard can cover names beyond the selected literal, not that any production schema was accessed.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "SEPARATE_NATIVE_SHOP_STATIC_BINDING",
+      "status": "PASS",
+      "environment": "Timeweb panel and static source/input of separate native Shop",
+      "observation_date_utc": "2026-12-05T17:01:00.920Z to 17:16:18.671954Z",
+      "actual_observation": "Separate viksale-shop-review test origin/root confirmed. Native index.php/Db.php source pins match. Static declared Shop host/port equal Board; schema and principal differ.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-NATIVE-SHOP-PANEL-BINDING.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-FACTORY-003.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json",
+        "live/SITES-READONLY.json"
+      ],
+      "rationale": "This distinct native Shop is not the Board static /shop/ page and not automatically the P55/P59 component accepted in QA743.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "fresh_QA744_readonly_evidence": [
+        {
+          "path": "live/SITES-READONLY.json",
+          "observed_at_utc": "2026-12-05T19:12:35.145Z",
+          "context": "AUTHENTICATED_PANEL_SITES_DOM"
+        }
+      ],
+      "fresh_observation": "Actual href of the separate native Shop is present in its expanded row; no native application was requested.",
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "BACKGROUND_PARTIAL_OBSERVATIONS",
+      "status": "PASS",
+      "environment": "Visible account Crontab + current-EUID process snapshot + three static gates",
+      "observation_date_utc": "2026-12-05T16:00:32.721Z/17:03:08.407986Z/17:08:56.801311Z",
+      "actual_observation": "Panel showed zero visible jobs with loading complete; CLI crontab returned a panel-editing notice, not job enumeration. Process snapshot showed one shell outside observer processes. Three named Board maintenance gates were false with no matching accounts registered.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/baseline/qa74/background/QA74-BACKGROUND-FINAL.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/background/QA741-LIVE-PROCESS-METADATA.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/background/QA741-LIVE-BOARD-MAINTENANCE-GATES.json",
+        "live/CRON_PANEL-READONLY.json"
+      ],
+      "rationale": "These partial facts are accepted; no completeness or absence of all consumers follows.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "fresh_QA744_readonly_evidence": [
+        {
+          "path": "live/CRON_PANEL-READONLY.json",
+          "observed_at_utc": "2026-12-05T19:09:40.558Z",
+          "context": "VISIBLE_PANEL_CRONTAB_ONLY"
+        }
+      ],
+      "fresh_observation": "Current visible Crontab table has zero data rows; explicit empty-state was not recognized. This is only a visible-list observation.",
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "CLOSED_MAIL_CANDIDATE",
+      "status": "PASS",
+      "environment": "Independent disposable VM/WSL; PHP 8.3.6 CLI and local SMTP",
+      "observation_date_utc": "2026-12-05T17:01:55.120122+00:00",
+      "actual_observation": {
+        "checks": "9/9 PASS",
+        "deliveries": 2,
+        "negative_cases": 7,
+        "transport_invocations_for_negative_cases": 0,
+        "callback_sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4"
+      },
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/mail/evidence/run-47545143550/QA741-MAIL-RESULT.json"
+      ],
+      "rationale": "Accepted unchanged callback/gateway profile. It is not a new HTTP or Timeweb delivery test.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "NATIVE_CUSTOMER_AND_STAFF_HTTP_MAIL",
+      "status": "PASS",
+      "environment": "QA743 isolated Board web runtime PHP8.3.6 CGI; loopback sink",
+      "observation_date_utc": "2026-12-05T18:49:00.613522Z to 2026-12-05T18:49:31.898849Z",
+      "actual_observation": "Both native customer send/check and staff password/code flows consumed native-generated OTPs received by the closed sink and consumed from RAM; no seeded authenticated sessions; exactly two SMTP receipts, no relay/spool/fallback.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/board/001/QA743-BOARD-RESULT.json"
+      ],
+      "rationale": "Proves new finite HTTP attachment in a disposable sandbox; no target mail configuration or actual external-delivery restriction is established.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "CLEAN_SYNTHETIC_RESTORE",
+      "status": "PASS",
+      "environment": "Fresh independent WSL1; PHP8.3.6 CGI/MySQL8.0.46",
+      "observation_date_utc": "2026-12-05T17:49:26.438636Z to 2026-12-05T17:50:11.331553Z",
+      "actual_observation": "6/6: four archived inputs; separate roots; fresh Board15DDL + synthetic SQL/media snapshot and Shop27DDL; restored same-ID public card/photo via two GET200 with exact image hash.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/evidence/run-47549801147/QA742-RESTORE-RESULT.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/evidence/run-47549801147/QA742-EXECUTOR-RESULT.json"
+      ],
+      "rationale": "Restoration of prepared scenario state; not a new login/upload/moderation/checkout, full site backup or target rollback.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "BOARD_END_TO_END",
+      "status": "PASS",
+      "environment": "QA743 own disposable VM/WSL1; PHP8.3.6 CGI/MySQL8.0.46",
+      "observation_date_utc": "2026-12-05T18:49:00.613522Z to 2026-12-05T18:49:31.898849Z",
+      "actual_observation": {
+        "stages": "8/8",
+        "http_requests": 20,
+        "listing_draft_photo_id": 1,
+        "before": "pending; card/photo404/404; counts1/1/1/0/0",
+        "after": "active; card/photo200/200; counts1/1/1/1/1",
+        "public_image_sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+        "cleanup": "app and WSL PASS"
+      },
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/board/001/QA743-BOARD-RESULT.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/board/001/QA743-BOARD-EXECUTOR.json"
+      ],
+      "rationale": "Known synthetic customer/moderator native HTTP chain; not actual target web context, original Apache attachment or a browser/JS suite.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "SHOP_P55_P59_END_TO_END",
+      "status": "PASS",
+      "environment": "Separate QA743 Shop disposable VM/WSL1; PHP8.3.6 CGI/MySQL8.0.46",
+      "observation_date_utc": "2026-12-05T18:51:21.005193+00:00 to 2026-12-05T18:51:52.518580+00:00",
+      "actual_observation": {
+        "stages": "8/8",
+        "http_requests": 8,
+        "cgi_overlap_ns": 120210500,
+        "response_statuses": [
+          200,
+          409
+        ],
+        "orders": 1,
+        "items": 1,
+        "stock_rows_reserved": 1,
+        "reserved_units": 2,
+        "order_number": "VS-261205-69904",
+        "status": "new",
+        "p55_p59_match": true,
+        "payment": "on_receipt; provider not executed"
+      },
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/shop/002/QA743-SHOP-RESULT.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/shop/002/QA743-SHOP-EXECUTOR.json"
+      ],
+      "rationale": "Native external API routes with seeded synthetic sessions; not Shop login/OTP, browser UI, payment-provider acceptance or installed native Shop target evidence.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "LEGACY_FOUR_FILE_ROLLBACK",
+      "status": "PASS",
+      "environment": "Linux owned filesystem fixtures; separate PHP8.4.28 CLI integrity fixture",
+      "observation_date_utc": "2026-12-05 per published QA72 report; original per-case time absent",
+      "actual_observation": "Recorded6/6 file-transaction cases: full apply/rollback, interrupted prefixes1/2/3, unknown-pin/order refusal. All eight before/after member hashes independently rechecked; installer explicitly fixture-only.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/inputs/VikSale-QA72-Native-Route-UI-Test-Candidate.zip",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/QA742-CANDIDATE-PINS.json"
+      ],
+      "rationale": "Accepted only for four listed QA72 files. Does not include new mail policy, QA743 route attachments, target filesystem/OPcache windows or database changes.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "STATEFUL_TARGET_EXECUTION_DURING_QA744",
+      "status": "N/A",
+      "environment": "Current read-only admission review",
+      "observation_date_utc": "2026-12-05",
+      "actual_observation": "Read-only panel inspection only. No target application/diagnostic handler, SQL connection, file/DB writes, mail delivery, install, backup/restore execution or domain switch; no sandbox rerun.",
+      "evidence": [
+        "READ-ONLY-ACTIONS.json"
+      ],
+      "rationale": "N/A applies only to performing these actions now, not to the required readiness evidence; all missing mandatory facts remain BLOCKED.",
+      "mandatory_target_gate": false,
+      "source_type": "retained immutable published evidence",
+      "reexecuted_in_QA744": false,
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    },
+    {
+      "id": "ACCOUNT_BACKUP_METADATA",
+      "status": "PASS",
+      "environment": "Authenticated Timeweb account backup panel, metadata only",
+      "observation_date_utc": "2026-12-05T19:10:30.433Z",
+      "actual_observation": "Heading 26 копий observed; target before-state, component coverage, hashes and restoration not established; dates not recognized by projection.",
+      "evidence": [
+        "live/BACKUP_PANEL-READONLY.json",
+        "live/BACKUP_VISIBLE_DATES-READONLY.json"
+      ],
+      "rationale": "Accept availability of a panel inventory only; this does not close target rollback.",
+      "mandatory_target_gate": false,
+      "reexecuted_in_QA744": false,
+      "retained_from_commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "retained_without_rerun_in_QA745": true,
+      "baseline_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json"
+    }
+  ],
+  "new_scoped_evidence": [
+    {
+      "id": "SITE_SPECIFIC_CONFIG_AND_ISOLATION",
+      "status": "PASS",
+      "environment": "TIMEWEB_AUTHENTICATED_SITE_SETTINGS",
+      "observation_times_utc": [
+        "2026-12-05T19:37:38.748Z",
+        "2026-12-05T19:38:14.483Z"
+      ],
+      "actual_observation": "Both exact test sites select PHP8.4 + ionCube and isolation=true; only configuration, not effective runtime.",
+      "evidence": [
+        "live/SITE-PHP-SETTINGS-READONLY.json"
+      ],
+      "next": "Existing provider vhost-bound runtime receipt."
+    },
+    {
+      "id": "ISOLATION_DOCUMENTED_SCOPE",
+      "status": "PASS",
+      "environment": "PRIMARY_PROVIDER_DOCUMENTATION_REVIEW",
+      "observed_at_utc": "2026-12-05T19:39:59Z",
+      "actual_observation": "Documented file/symlink boundary informs path closure; DB/mail/CLI scope not established.",
+      "evidence": [
+        "live/ISOLATION-INTERPRETATION.json"
+      ],
+      "next": "Provider confirmation of effective scope; no cross-site probe."
+    },
+    {
+      "id": "BOARD_WILDCARD_AND_LOADER_SCOPE",
+      "status": "PASS",
+      "environment": "PINNED_SOURCE_AND_PRIMARY_MYSQL_DOCUMENTATION",
+      "observed_at_utc": "2026-12-05T19:38:06Z",
+      "actual_observation": "Exact wildcard interpretation and loader-reset correction scope documented; no new DB access.",
+      "evidence": [
+        "board/FACTS.json",
+        "board/CORRECTION-PROPOSAL.md"
+      ],
+      "next": "Effective web binding and bounded own-rights receipt."
+    },
+    {
+      "id": "P55_SOURCE_RECONCILIATION",
+      "status": "PASS",
+      "environment": "LOCAL_PINNED_SOURCE_BYTES",
+      "observed_at_utc": "2026-12-05T19:37:17.494099+00:00",
+      "actual_observation": {
+        "full_component_count": 136,
+        "accepted_webroot_count": 46,
+        "target_bundle_complete": false
+      },
+      "evidence": [
+        "shop/SOURCE-PINS.json"
+      ],
+      "next": "Finalize target routing/auth/mail/UI attachment and full deploy hash."
+    },
+    {
+      "id": "P55_APPEARANCE_SOURCE_REVIEW",
+      "status": "PASS",
+      "environment": "PINNED_CSS_TEMPLATE_REVIEW_ONLY",
+      "observed_at_utc": "2026-12-05T19:37:17.494099+00:00",
+      "actual_observation": "Adaptive catalog/cards/theme are source-backed; browser/pixel parity not measured.",
+      "evidence": [
+        "shop/APPEARANCE-SOURCE-OBSERVATION.json"
+      ],
+      "next": "Only new UI scope of frozen candidate in agreed sandbox, if adopted."
+    },
+    {
+      "id": "GITHUB_CONSUMER_METADATA",
+      "status": "PASS",
+      "environment": "GITHUB_REST_READ_ONLY_METADATA",
+      "observed_at_utc": "2026-12-05T19:39:35.374Z",
+      "actual_observation": "12 definitions active; scoped queued/in-progress-related snapshots zero; Timeweb scheduler scope remains unknown.",
+      "evidence": [
+        "background/GITHUB-CONSUMERS-READONLY.json"
+      ],
+      "next": "Complete provider/account/external registry with explicit scope."
+    },
+    {
+      "id": "CUSTOMER_STAFF_MAIL_STACK_SEPARATION",
+      "status": "PASS",
+      "environment": "PINNED_SOURCE_REVIEW_ONLY",
+      "reviewed_at_utc": "2026-12-05T19:48:59.656116+00:00",
+      "actual_observation": "Board candidate and P55 customer/staff signatures/transport paths differ; PHP-mail fallback exposed in chosen Shop source.",
+      "evidence": [
+        "codes/MAIL-ROUTE-MATRIX.json"
+      ],
+      "next": "Closed Shop adapter candidate and existing target route/egress metadata."
+    },
+    {
+      "id": "TARGET_STATEFUL_EXECUTION_DURING_QA745",
+      "status": "N/A",
+      "environment": "CURRENT_READ_ONLY_REVIEW",
+      "reviewed_at_utc": "2026-12-05T19:48:59.656116+00:00",
+      "actual_observation": "No Timeweb installation/files/DB writes/mail/payments/domain switches or side-effect app handlers; no sandbox rerun.",
+      "evidence": [
+        "READ-ONLY-ACTIONS.json"
+      ],
+      "next": "Separate owner decision only after missing readiness proofs; N/A does not waive any mandatory gate."
+    }
+  ],
+  "sandbox_runs_repeated": false,
+  "target_mutations_performed": false,
+  "independent_review_required_before_publication": true,
+  "independent_review_evidence": "independent/FINAL-INDEPENDENT-REVIEW.json"
+}

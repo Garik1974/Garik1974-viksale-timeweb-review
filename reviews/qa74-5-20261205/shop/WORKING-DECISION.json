@@ -1,0 +1,53 @@
+{
+  "schema": "viksale.qa745.shop.working-decision/v1",
+  "status": "BLOCKED",
+  "decision_type": "DESIGN_RECOMMENDATION_NOT_INSTALL_AUTHORIZATION",
+  "checked_at_utc": "2026-12-05T19:32:57.788407+00:00",
+  "recommendation": "P55/P59 frozen component as functional test-installation foundation; full native UI attachment requires separate finite-route candidate",
+  "target": {
+    "origin": "https://viksale-shop-review-cc131013.tw1.ru/",
+    "root_alias": "SEPARATE_NATIVE_SHOP_TEST_ROOT",
+    "document_root_relative": "public_html",
+    "binding_state": "PANEL_CONFIRMS_EXISTING_SEPARATE_NATIVE_SHOP_VHOST; P55/P59_PLACEMENT_IS_PROPOSED_ONLY",
+    "entry": "public_html/index.php",
+    "php_factory": "frozen P55 bootstrap.php db() plus its own documented env precedence",
+    "database": "dedicated isolated schema compatible with P55/P59 synthetic DDL; effective target identity and grants unproven",
+    "owner_mapping_decision_required": true
+  },
+  "three_contexts": {
+    "board_shop": "Current Board /shop/ and /market/ map to static reference HTML; not P55 transactional runtime.",
+    "existing_native_shop": "Separate Shop vhost currently has distinct native package/factory/schema, not accepted P55/P59 bytes.",
+    "p55_p59": "Accepted 8/8 native API/order/admin proof in disposable QA743 sandbox; no full frontend/login/target-Timeweb acceptance."
+  },
+  "minimum_mapping_freeze": [
+    "Target vhost plus root alias and actual target entry/source hashes",
+    "Full P55/P59 application tree + exact frontend source members; no QA73 dispatch adapter",
+    "Finite external URI/method map to native index preserving URI/query; dedicated host root landing policy must be explicit",
+    "Single isolated P55/P59 schema and effective web principal/grants; do not inherit Board or legacy native Shop rights",
+    "Public/staff session and code-delivery binding for this P55/P59 auth stack; prior Board mail handler is not automatically equivalent",
+    "Closed mail sink and enforced external delivery denial; disabled payment integration",
+    "Before-state/full rollback manifest covering current native Shop tree and mutable state before any installation"
+  ],
+  "source_pins": {
+    "commerce_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+    "accepted_attachment_002_sha256": "2bfd9108b1f56b49b5257bf784ec88c7bb2bb831a40b85184a186a5475399f68",
+    "full_source_outer_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+    "full_source_inner_member": "extras/p55-source-136.zip",
+    "full_source_inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7"
+  },
+  "for_php_direction": "Use measured QA743 PHP 8.3.6 CGI profile for P55/P59. Panel 8.4 / CLI 8.4.28 do not prove this target web context.",
+  "for_mail_direction": "P55 bootstrap/VsMailSystem plus native customer lk-enter and staff admin-login stack differs from Board code-login handler; existing seeded-session Shop proof is not OTP acceptance. Trace P55/P59 mail route and external denial explicitly.",
+  "for_apply_rollback_direction": "P55/P59 is proposed replacement/staged tree on existing separate Shop vhost, not a few-file patch to the currently different native Shop. No root switch, files, DB or settings changed. Before hashes and current native Shop rollback coverage required.",
+  "unresolved_ui_scope": [
+    "Native finite router excludes quote, checkout-info, cart-guest referenced by js/vs-shop.min.js",
+    "Source template/JS anticipate /market/cart/ and /market/done/<checkout_id>/, but finite page router excludes them",
+    "Required js/vs-suggest.min.js is available only as authorized original member with private contact literals; preserve pointer/hash without republishing content",
+    "Appearance reviewed from exact source templates/assets; no new browser or pixel-equivalence acceptance"
+  ],
+  "accepted_evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/shop/002/QA743-SHOP-RESULT.json",
+  "next_step": "Freeze the proposed mapping as a reviewable design; obtain target metadata and prepare scoped UI routing/bundle candidate before any installation decision. HOLD remains.",
+  "final_recommendation": "IMPLEMENTATION-RECOMMENDATION.json",
+  "source_pins_file": "SOURCE-PINS.json",
+  "appearance_evidence": "APPEARANCE-SOURCE-OBSERVATION.json",
+  "source_review_completed_at_utc": "2026-12-05T19:37:17.494099+00:00"
+}

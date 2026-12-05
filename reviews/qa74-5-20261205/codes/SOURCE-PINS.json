@@ -1,0 +1,257 @@
+{
+  "schema": "viksale.qa745.codes.source-pins/v1",
+  "checked_at_utc": "2026-12-05T19:44:17.504942+00:00",
+  "sources": [
+    {
+      "id": "BASE_HOLD",
+      "local_path": "output/VikSale-QA74-4/HOLD-REQUIRED-EVIDENCE.json",
+      "bytes": 10305,
+      "sha256": "f24bf952232de26d57551b06b1c57df0e1601b03bd37850aad34fb16112c2e4e",
+      "role": "PRIMARY_METADATA",
+      "commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "repository_path": "reviews/qa74-4-20261205/HOLD-REQUIRED-EVIDENCE.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/HOLD-REQUIRED-EVIDENCE.json"
+    },
+    {
+      "id": "LIVE_MAIL_SOURCE",
+      "local_path": "output/VikSale-QA74-1/baseline/qa74/mail/QA74-LIVE-MAIL-CAPTURE.json",
+      "bytes": 3187,
+      "sha256": "96b614d4f5caf3c63c9fecc9975feb53d6450429fe7c7a68e9b8aa3f138e127c",
+      "role": "PRIMARY_METADATA",
+      "commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "repository_path": "reviews/qa74-1-20261205/baseline/qa74/mail/QA74-LIVE-MAIL-CAPTURE.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/baseline/qa74/mail/QA74-LIVE-MAIL-CAPTURE.json"
+    },
+    {
+      "id": "BOARD_CALLERS",
+      "local_path": "output/VikSale-QA74-1/mail/evidence/QA741-NATIVE-CALLER-MAPPING.json",
+      "bytes": 6066,
+      "sha256": "377602c6b8dc97393255d6ee9625d5b9805638378daf8adb181b7aeeb7a3e92c",
+      "role": "PRIMARY_METADATA",
+      "commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "repository_path": "reviews/qa74-1-20261205/mail/evidence/QA741-NATIVE-CALLER-MAPPING.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/mail/evidence/QA741-NATIVE-CALLER-MAPPING.json"
+    },
+    {
+      "id": "MAIL_CLI_RESULT",
+      "local_path": "output/VikSale-QA74-1/mail/evidence/run-47545143550/QA741-MAIL-RESULT.json",
+      "bytes": 13827,
+      "sha256": "fdcde1eed03ec44777323d6008ce7e03c1b7ab518c6da984b87e504b1067d575",
+      "role": "PRIMARY_METADATA",
+      "commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "repository_path": "reviews/qa74-1-20261205/mail/evidence/run-47545143550/QA741-MAIL-RESULT.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/mail/evidence/run-47545143550/QA741-MAIL-RESULT.json"
+    },
+    {
+      "id": "MAIL_CALLBACK",
+      "local_path": "output/VikSale-QA74-1/mail/input/candidate/private/test-mail/ClosedTestLoginMail.php",
+      "bytes": 6058,
+      "sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4",
+      "role": "PINNED_SOURCE",
+      "commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "repository_path": "reviews/qa74-1-20261205/mail/input/candidate/private/test-mail/ClosedTestLoginMail.php",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/mail/input/candidate/private/test-mail/ClosedTestLoginMail.php"
+    },
+    {
+      "id": "MAIL_DEFAULT_EXAMPLE",
+      "local_path": "output/VikSale-QA74-1/mail/input/candidate/config/closed-test-mail.example.php",
+      "bytes": 685,
+      "sha256": "108fb802cf1d7cc2af8a58bb3e5330d36653f53e788754781c6826d4084bf6a2",
+      "role": "PINNED_SOURCE",
+      "commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "repository_path": "reviews/qa74-1-20261205/mail/input/candidate/config/closed-test-mail.example.php",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/mail/input/candidate/config/closed-test-mail.example.php"
+    },
+    {
+      "id": "MAIL_SINK_SOURCE",
+      "local_path": "output/VikSale-QA74-1/mail/input/harness/sink.py",
+      "bytes": 6571,
+      "sha256": "54aa766959bbf7ccfa6dcf4e28340c25d898a39b620bd51f256d7e6b377c980e",
+      "role": "PINNED_SOURCE",
+      "commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "repository_path": "reviews/qa74-1-20261205/mail/input/harness/sink.py",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/mail/input/harness/sink.py"
+    },
+    {
+      "id": "BOARD_HTTP_RESULT",
+      "local_path": "output/VikSale-QA74-3/evidence/board/001/QA743-BOARD-RESULT.json",
+      "bytes": 22110,
+      "sha256": "3cda294a26995a85a56af058cd468460840f90000fa344253a65c75ae6a75f18",
+      "role": "PRIMARY_METADATA",
+      "commit": "e303f6cca0140c5903c2f95ac9d259ceca3c368d",
+      "repository_path": "reviews/qa74-3-20261205/evidence/board/001/QA743-BOARD-RESULT.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/board/001/QA743-BOARD-RESULT.json"
+    },
+    {
+      "id": "BOARD_HTTP_ATTACHMENT",
+      "local_path": "qa74-3/board/input/attachment/full-board.php",
+      "bytes": 1197,
+      "sha256": "529ac33a43193c801e8a34aa8ce42f041d6a425e24c5ec85470de5fd808a3404",
+      "role": "PINNED_SYNTHETIC_ATTACHMENT",
+      "commit": "e303f6cca0140c5903c2f95ac9d259ceca3c368d",
+      "repository_path": "reviews/qa74-3-20261205/candidate/board/input/attachment/full-board.php",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/candidate/board/input/attachment/full-board.php"
+    },
+    {
+      "id": "BOARD_HTTP_MANIFEST",
+      "local_path": "qa74-3/board/input/INPUT-MANIFEST.json",
+      "bytes": 1829,
+      "sha256": "15d29f47ac0fa52f7e72ba5c63ce12c973af37158b32ceb8671717834b69d39b",
+      "role": "PRIMARY_METADATA",
+      "commit": "e303f6cca0140c5903c2f95ac9d259ceca3c368d",
+      "repository_path": "reviews/qa74-3-20261205/candidate/board/input/INPUT-MANIFEST.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/candidate/board/input/INPUT-MANIFEST.json"
+    },
+    {
+      "id": "SHOP_HTTP_RESULT",
+      "local_path": "output/VikSale-QA74-3/evidence/shop/002/QA743-SHOP-RESULT.json",
+      "bytes": 42206,
+      "sha256": "dbac27d015137d08d74a31cdce326b4af2235ab2fefcd493036452f45985e002",
+      "role": "PRIMARY_METADATA",
+      "commit": "e303f6cca0140c5903c2f95ac9d259ceca3c368d",
+      "repository_path": "reviews/qa74-3-20261205/evidence/shop/002/QA743-SHOP-RESULT.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/shop/002/QA743-SHOP-RESULT.json"
+    },
+    {
+      "id": "P55_ARCHIVE",
+      "local_path": "output/VikSale-QA74-2/candidate/inputs/qa73-commerce-concurrency-input-002.zip",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "role": "PINNED_SOURCE_ARCHIVE",
+      "commit": "93449b4e27d460b40b1834c1d9051a5a61401bf5",
+      "repository_path": "reviews/qa74-2-20261205/candidate/inputs/qa73-commerce-concurrency-input-002.zip",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/inputs/qa73-commerce-concurrency-input-002.zip"
+    },
+    {
+      "id": "MAIL_PANEL",
+      "local_path": "output/VikSale-QA74-4/live/MAIL_PANEL-READONLY.json",
+      "bytes": 661,
+      "sha256": "e60a1182cfa1003fe9d7fa794bdedbdc65e6ca2ccceafd667afb677fdf8258d0",
+      "role": "PRIMARY_METADATA",
+      "commit": "6605b71b1f503947cce58b74ce118f7e4495f1ab",
+      "repository_path": "reviews/qa74-4-20261205/live/MAIL_PANEL-READONLY.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/MAIL_PANEL-READONLY.json"
+    },
+    {
+      "id": "SHOP_WORKING_DECISION",
+      "local_path": "qa74-5/shop/WORKING-DECISION.json",
+      "bytes": 4512,
+      "sha256": "4433594e92628d66c2112d0b55e2ddf8d52b7fde46c2e68603567a26d8e20e7b",
+      "role": "NEW_DESIGN_RECOMMENDATION",
+      "commit": "PENDING_QA745_PUBLICATION",
+      "repository_path": "reviews/qa74-5-20261205/shop/WORKING-DECISION.json",
+      "url": null
+    },
+    {
+      "id": "SHOP_IMPLEMENTATION",
+      "local_path": "qa74-5/shop/IMPLEMENTATION-RECOMMENDATION.json",
+      "bytes": 12652,
+      "sha256": "ce1d0ac70eab5bc7a64d48e2737232c85ea321d2d532fb12b74d74c77686c29f",
+      "role": "NEW_DESIGN_RECOMMENDATION",
+      "commit": "PENDING_QA745_PUBLICATION",
+      "repository_path": "reviews/qa74-5-20261205/shop/IMPLEMENTATION-RECOMMENDATION.json",
+      "url": null
+    },
+    {
+      "id": "PANEL_SITE_SETTINGS",
+      "local_path": "qa74-5/live/SITE-PHP-SETTINGS-READONLY.json",
+      "bytes": 2367,
+      "sha256": "dfeaed11dc2e923fe36bc576936b4ae7ae9aebc878ea8a33dc181a66d53f0402",
+      "role": "NEW_ROOT_LIVE_PANEL_RECEIPT",
+      "commit": "PENDING_QA745_PUBLICATION",
+      "repository_path": "reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+      "url": null
+    }
+  ],
+  "archive_members": [
+    {
+      "path": "public_html/index.php",
+      "archive_member": "inputs/site/public_html/index.php",
+      "bytes": 59654,
+      "sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/bootstrap.php",
+      "archive_member": "inputs/site/public_html/bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/api/v7/_lk_common.php",
+      "archive_member": "inputs/site/public_html/api/v7/_lk_common.php",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/api/v7/lk-enter.php",
+      "archive_member": "inputs/site/public_html/api/v7/lk-enter.php",
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/api/v7/lk-enter-lib.php",
+      "archive_member": "inputs/site/public_html/api/v7/lk-enter-lib.php",
+      "bytes": 13416,
+      "sha256": "bb17b6dcd7ab38a98bdfd4e24096a56701c96c5a8c86246a36d5813a46a7c7cd",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/api/v7/admin-login.php",
+      "archive_member": "inputs/site/public_html/api/v7/admin-login.php",
+      "bytes": 17161,
+      "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/lib/auth/VsPublicAuthAdapter.php",
+      "archive_member": "inputs/site/public_html/lib/auth/VsPublicAuthAdapter.php",
+      "bytes": 12578,
+      "sha256": "000b2fa2bd321fba59f775a97f13cf8b0bbd79b380980d4ac7991e52da2794dd",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/lib/auth/VsAuthOriginalPolicy.php",
+      "archive_member": "inputs/site/public_html/lib/auth/VsAuthOriginalPolicy.php",
+      "bytes": 7299,
+      "sha256": "b614891e3e7eb300f7d2901ae822ece51a5af7c3aa42b0a286f6f6d778af0aba",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/lib/VsMailSystem.php",
+      "archive_member": "inputs/site/public_html/lib/VsMailSystem.php",
+      "bytes": 9683,
+      "sha256": "6948d2822334ebddfb300a24d88a96c6040ec3268d41dadd5d21a1c6e90097f7",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/lib/dash/VsDashAccess.php",
+      "archive_member": "inputs/site/public_html/lib/dash/VsDashAccess.php",
+      "bytes": 42969,
+      "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    },
+    {
+      "path": "public_html/lib/dash/VsAdminGuard.php",
+      "archive_member": "inputs/site/public_html/lib/dash/VsAdminGuard.php",
+      "bytes": 84770,
+      "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b",
+      "archive_source_id": "P55_ARCHIVE",
+      "source_only_no_php_execution": true
+    }
+  ],
+  "scope": "Local byte checks and read-only source analysis; no application execution. Existing published byte closure was accepted in QA744."
+}

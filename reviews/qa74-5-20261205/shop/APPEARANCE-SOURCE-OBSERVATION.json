@@ -1,0 +1,76 @@
+{
+  "schema": "viksale.qa745.shop.appearance-source-observation/v1",
+  "status": "PASS",
+  "scope": "SOURCE_INSPECTION_ONLY_NOT_BROWSER_ACCEPTANCE",
+  "observed_at_utc": "2026-12-05T19:37:17.494099+00:00",
+  "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+  "inner_member": "extras/p55-source-136.zip",
+  "inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+  "p55": {
+    "entry_template": "templates/market.php",
+    "root_widget_id": "vss",
+    "required_market_assets": 12,
+    "required_assets_present_in_private_full_source": 12,
+    "safe_portable_assets": 11,
+    "optional_guarded_missing_asset": "/assets/js/vs-hints-ru.min.js",
+    "shop_css": "css/vs-shop.min.css",
+    "sticky_header": true,
+    "catalog_panel_columns": "300px minmax(0,1fr)",
+    "card_columns": {
+      "default": 2,
+      "min_width_640px": 3,
+      "min_width_1000px": 4,
+      "home_min_width_1200px": 5
+    },
+    "product_columns": {
+      "default": 1,
+      "min_width_768px": 2,
+      "min_width_1100px": "minmax(0,1.15fr) minmax(0,1fr) 340px"
+    },
+    "shared_unified_style": "assets/vs-unified-style.min.css",
+    "cta_gradient_hex": [
+      "#6C5CBC",
+      "#5D4DB2"
+    ],
+    "theme_boot_file": "assets/theme-boot.min.js",
+    "theme_tokens_observed": [
+      "dark",
+      "light",
+      "data-theme",
+      "localStorage"
+    ],
+    "admin_shop_css": "admin2/assets/vs-dash-shop.min.css",
+    "admin_theme_shared_variables": [
+      "--acc",
+      "--s0",
+      "--s1",
+      "--s2",
+      "--tx",
+      "--line"
+    ],
+    "appearance_claim": "Preserving this coherent native template/CSS/JS set is supported by source. Pixel equality with the current Board static page or separate native Shop is not established."
+  },
+  "comparison_limits": {
+    "board_static_shop": "Prior target source metadata confirms static HTML entry shape, not its visual pixels. No storefront screenshot in the bounded local image inventory.",
+    "separate_native_shop": "Exact manifest pins identify dedicated home/header/layout/catalog/cart/checkout templates and assets. Bodies/rendered views not inspected here.",
+    "p55": "Templates and CSS/JS tokens inspected, no rendering or browser execution."
+  },
+  "images_bounded_search": {
+    "roots": [
+      "output",
+      "qa74-2",
+      "qa74",
+      "branches",
+      "sources"
+    ],
+    "extensions": [
+      "png",
+      "jpg",
+      "jpeg",
+      "webp"
+    ],
+    "storefront_screenshot_found": false,
+    "claim_scope": "Only local listed roots; no claim that authorized remote archives contain no screenshots"
+  },
+  "next_step": "After a safe UI bundle and finite route scope are pinned, perform only the added browser UI checks on an authorized disposable synthetic sandbox; retain existing API PASS."
+}

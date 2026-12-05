@@ -1,0 +1,83 @@
+{
+  "schema": "viksale.qa745.board-hashes/v1",
+  "compiled_at_utc": "2026-12-05T19:38:06Z",
+  "algorithm": "SHA-256",
+  "self_excluded": true,
+  "files": [
+    {
+      "path": "CORRECTION-PROPOSAL.md",
+      "bytes": 14344,
+      "sha256": "cd3e4c9e647e39af1fe5898626e0c518774becf39de67c25035143838e968d8f"
+    },
+    {
+      "path": "FACTS.json",
+      "bytes": 22243,
+      "sha256": "de16c7f46bbfdae637c773affd14b07ca65a584c8716f727a990d3b189bf21f1"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 16315,
+      "sha256": "0dd30a9c4c3370dba207a67437d545391d041af6fc8c58ba1aab1fac57c84282"
+    }
+  ],
+  "source_pins": {
+    "board_cli": {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/baseline/qa74/web-bindings/QA74-LIVE-BOARD-DB-METADATA.json",
+      "sha256": "3c3cbdcc2292e20343871839ec29bca3322074b9cacb501de7efde594923a138",
+      "bytes": 8080
+    },
+    "loader_shape": {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/4cb96d75e0dc90d7562f4c029a70a1990abd3584/reviews/qa74-timeweb-readiness-20261205/web-bindings/QA74-LIVE-CONFIG-SHAPES.json",
+      "sha256": "6f5a9e1a536eb47441f58708565b0d6ffceb5198d2029dba7a2b41a1914eaf69",
+      "bytes": 10012
+    },
+    "optional": {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-BOARD-OPTIONAL-BINDING.json",
+      "sha256": "f9cf2219e317a61b6d090bc8943b270eea52849824160e503af74365cadaedd5",
+      "bytes": 1385
+    },
+    "maintenance": {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/background/QA741-LIVE-BOARD-MAINTENANCE-GATES.json",
+      "sha256": "e686c58a5af07bcefdbbb56224053462edd230d19dda6cbfd045f5ace024f171",
+      "bytes": 2152
+    },
+    "db_panel": {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/DATABASE_PANEL-READONLY.json",
+      "sha256": "f9470ea61cfee83b0dd7b1e707edc7d385097f9d98b0e85cbbdadcb50a4ec2a1",
+      "bytes": 813
+    },
+    "board_result": {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/board/001/QA743-BOARD-RESULT.json",
+      "sha256": "3cda294a26995a85a56af058cd468460840f90000fa344253a65c75ae6a75f18",
+      "bytes": 22110
+    },
+    "board_source_map": {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/candidate/board/input/SOURCE-MAP.json",
+      "sha256": "21913e381e8c98420bed9d7b3a33d0262176f0ef1fdc784dea5b2c4ca8c9aaab",
+      "bytes": 11677
+    },
+    "board_archive": {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/701ddf5fbc4bb546f9a33c113e84cf684f0ad64b/uploads/qa742-clean-restore-20261205-001/qa73-board-input-003.zip",
+      "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "bytes": 1325553
+    },
+    "rollback": {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/EXACT-INPUTS-AND-ROLLBACK-SCOPE.json",
+      "sha256": "5b6d29944c949a30536f199705dd58e8463453fd39f6fd2458d759daac998bc0",
+      "bytes": 9659
+    },
+    "matrix": {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json",
+      "sha256": "3500142a0ef8f6b050eab0723a902d8d81d27b3053486565d447a19020821f31",
+      "bytes": 30209
+    },
+    "hold": {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/HOLD-REQUIRED-EVIDENCE.json",
+      "sha256": "f24bf952232de26d57551b06b1c57df0e1601b03bd37850aad34fb16112c2e4e",
+      "bytes": 10305
+    }
+  },
+  "local_pins_verified_against_published_source_map": true,
+  "native_source_reexecuted": false,
+  "target_runtime_or_secret_carrier_hashes_exported": false
+}

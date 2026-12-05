@@ -1,0 +1,89 @@
+{
+  "schema": "viksale.qa745.background.source-observations/v1",
+  "reviewed_at_utc": "2026-12-05T19:44:55.578087+00:00",
+  "status": "PASS_SOURCE_REVIEW_ONLY",
+  "native_shop_manifest": {
+    "status_as_written": "BUILT_NOT_DEPLOYED",
+    "member_count": 923,
+    "php_cron_entrypoints": [
+      {
+        "path": "public_html/shop/cron/bots.php",
+        "bytes": 3496,
+        "sha256": "a33b1b10b1b8cedeab952c47775f081d22348e911c6a3fbc214f4c2fa6a1260d"
+      },
+      {
+        "path": "public_html/shop/cron/stats_daily.php",
+        "bytes": 1828,
+        "sha256": "7897ffbcee864c6c1beeb4f8867d793b6f7ad4426a003f1246ccd0f47e042077"
+      }
+    ],
+    "bot_module_count": 66,
+    "actual_installed_or_enabled_state_proven": false,
+    "source_original_bytes_hash_verified": true
+  },
+  "p55": {
+    "source_archive_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+    "source_member_count": 136,
+    "observations": [
+      {
+        "id": "P55_GIFTS_CRON",
+        "path": "pay/support-gifts.php",
+        "observation": "CLI cron branch requires bootstrap; root uses DOCUMENT_ROOT when set, otherwise dirname; optional VsBotReport/Start gate; notification path and mutable cleanup exist. Source comment describes 10 minutes, not an installed schedule.",
+        "sha256": "3251675d8afe3071c749ad3401d2dbb31bbde34d14630c89312bed93458dfa75"
+      },
+      {
+        "id": "P55_ORDER_AFTERCOMMIT",
+        "path": "api/v7/_shop_lib.php",
+        "observation": "Checkout registers notifications/audit after commit through DB::afterCommit; fallback register_shutdown_function. This consumer can execute in the web request lifecycle independently of Cron.",
+        "sha256": "f0c4d3192430e6eb7c372dc8eb26e9dafc606669685d03dba715cc3b4b257076"
+      },
+      {
+        "id": "P55_BIZ_IMPORT_REFERENCE",
+        "path": "api/v7/_biz_lib.php",
+        "observation": "Comment references cron/biz-import-worker.php, absent from the 136-file component. VSB_DOCROOT prefers VS_DOCROOT over DOCUMENT_ROOT; private root separately configurable.",
+        "sha256": "21026d3c1d2141d54759a05e1d1ba3f425c82fc69c2e79325e6215174d068db6"
+      },
+      {
+        "id": "P59_REVIEW_WATCH_REFERENCE",
+        "path": "lib/dash/VsDashShop.php",
+        "observation": "Comment references cron/dash59-shop-watch.php for delayed review hiding; file absent from the 136-file component.",
+        "sha256": "7439c36a624bb59097c94be56ea35ea3eb575a2e096701046b3ddbb25dc300f6"
+      },
+      {
+        "id": "P55_LINK_RECHECK",
+        "path": "api/v7/lk-pro-sitelink.php",
+        "observation": "vslsRecheckDue reads due links, calls safe-browsing logic, updates state and notifies/moderates; daily cadence is a source comment, not schedule evidence.",
+        "sha256": "ad3b6fceb02fef6c56dd0d40756cd8d915b01d2581f1d2616307c56d10952248"
+      },
+      {
+        "id": "P55_LINK_FROZEN",
+        "path": "api/v7/lk-pro-sitelink.php",
+        "observation": "vslsFrozenDue sends reminders and calls automatic refund logic for overdue frozen links. Hourly cadence is a source comment. No payment or notification call performed.",
+        "sha256": "ad3b6fceb02fef6c56dd0d40756cd8d915b01d2581f1d2616307c56d10952248"
+      },
+      {
+        "id": "P55_MANUAL_AUTH_ALERTS",
+        "path": "lib/dash/VsAdminGuard.php",
+        "observation": "Native staff authentication includes login-alert/notification branches; code-delivery branch owns detailed mail mapping. It is not a standalone daemon or Cron schedule.",
+        "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b"
+      }
+    ],
+    "missing_references": [
+      "cron/biz-import-worker.php",
+      "cron/dash59-shop-watch.php"
+    ]
+  },
+  "github": {
+    "workflows_current_active": 12,
+    "source_blobs_unchanged": true,
+    "run_filters": {
+      "queued": 0,
+      "in_progress": 0,
+      "waiting": 0,
+      "pending": 0,
+      "requested": 0
+    },
+    "snapshot_not_global_absence": true
+  },
+  "runtime_test_executed": false
+}

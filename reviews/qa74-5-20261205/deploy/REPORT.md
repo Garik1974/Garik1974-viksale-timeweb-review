@@ -1,0 +1,29 @@
+# QA74-5 · применение, откат и покрытие закрытой копией
+
+**Результат: BLOCKED. HOLD сохраняется.** Проверка завершена 2026-12-05T22:47:35.524302+03:00 / 2026-12-05T19:47:35.524302+00:00. Среда работы этой ветки — локальное чтение закреплённых первичных артефактов и метаданных; приложение, SQL, Timeweb, Actions, почта и платежи не исполнялись. Внешних записей: 0.
+
+## Конкретный результат
+
+Подготовлен [проект манифеста](INSTALLATION-MANIFEST-DRAFT.json): **25 групп изменений**, в том числе четыре старых native-account файла, 17 дополнительных известных native Board зависимостей и **136 точных исходных файлов P55/P59**. У каждого указаны target alias/path или object, known source-after hash либо missing final input, неизвестный fresh before, охват закрытой копии, обратное действие, критерий и ближайший шаг. Перечень является проектом и не объявлен полным разрешённым deploy set: конечные route/loader/mail/privacy/SQL inputs и dependency closure ещё не закреплены.
+
+**Новое уточнение:** предлагаемая установка P55/P59 на отдельный Shop vhost требует полного before/rollback существующего другого native Shop, его private state и ссылок consumers. Это не расширение доказанного четырёхфайлового rollback. Для новой панели `Изолировать сайт=true` добавлена обязательная замкнутость путей и symlinks внутри site root; фактическое исполнение isolation не приписывается панельной настройке.
+
+## Матрица
+
+| Условие | Статус и фактическая среда | Факт, источник, время | Ближайший конкретный шаг |
+|---|---|---|---|
+| Exact source inputs | **PASS, локальная byte/source сверка** | Known immutable sources и их hashes внесены в манифест; ссылки и SHA в [SOURCE-PINS.json](SOURCE-PINS.json), 2026-12-05T19:47:35.524302+00:00. | Закрепить недостающие конечные after inputs и явный target mapping. |
+| Старый rollback | **PASS, исторические filesystem fixtures** | QA72 **6/6**, только четыре before/after файла; [QA744 exact evidence](https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/EXACT-INPUTS-AND-ROLLBACK-SCOPE.json). Дата исходных кейсов 05.12.2026; per-case timestamps в LOCAL-CHECKS отсутствуют. | Не переносить этот PASS на loader, mail, DB, media и Shop replacement. |
+| Восстановление | **PASS, QA742 disposable sandbox** | **6/6**, 05.12.2026 17:49:26–17:50:11 UTC; [primary restore](https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/evidence/run-47549801147/QA742-RESTORE-RESULT.json). Prepared synthetic SQL/media, не backup целевого сайта. | Зачесть в прежнем объёме; новых запусков нет. |
+| HTTP цепочки | **PASS, QA743 separate disposable sandboxes** | Board8/8 (18:49:00–18:49:31 UTC) и Shop8/8 (18:51:21–18:51:52 UTC), 05.12.2026; отдельные PHP8.3.6 CGI / MySQL8.0.46 стенды, принятые exact hashes; [Board](https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/board/001/QA743-BOARD-RESULT.json), [Shop](https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/shop/002/QA743-SHOP-RESULT.json). Shop seeded sessions не доказывают login/mail/UI. | Повторять только изменённый scope нового кандидата или разрешённую проверку нужной площадки. |
+| Полная закрытая target копия | **BLOCKED, Timeweb target before** | Панель QA744 показала «26 копий» 19:10:30.433 UTC, без нужного target состав/hash/consistency proof; [receipt](https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/BACKUP_PANEL-READONLY.json). [Coverage](BACKUP-COVERAGE.json). | Получить существующий конкретный closed-backup receipt и 100% покрытие; если копии нет, отдельно согласовать её создание. |
+| Конечное применение и возврат | **BLOCKED, proposed target** | Final hashes finite UI route, Board loader/policy, Shop-specific mail adapter, safe frontend, SQL/principals и target before неизвестны. [Required inputs](REQUIRED-INPUTS.json). | Выполнить разрешённое чтение metadata и локально подготовить точные недостающие after inputs. |
+| Основной домен/реальная доставка/оплата/новые доступы | **N/A, текущий scope** | Исключены из QA74-5, ничего не выполнено. | Сохранить исключение; draft не является разрешением. |
+
+## Почему резервная копия пока неполна как доказательство
+
+Существуют закрытые исходные архивы, исторические fixture-before bytes и воспроизводимый synthetic restore. Они доказывают доступность своих собственных компонентов, но не актуальный before state двух Timeweb vhost. Не подтверждены весь текущий native Shop, private carrier/key versions, target DB definitions/definers/roles/grants, consistent media references, ownership/ACL/symlink metadata, complete consumer registry, receiver/egress policy и effective runtime/cache state. [BACKUP-COVERAGE.json](BACKUP-COVERAGE.json) разделяет эти области; наличие26 account copies не превращено в наличие26 проверенных target backups.
+
+Проект [порядка применения/отката](ROLLBACK-PLAN-DRAFT.md) задаёт STOP на неизвестных pins, полную coherence app/route/config/policy/worker, парный возврат DB+media, scoped обратные grant действия и запрет автоматического возвращения внешней почты. Любые destructive inverse действия ограничены recorded before state и владельческим решением. Секреты/значения конфигураций/контакты/OTP не включены; `vs-suggest.min.js` указан только pointer/hash, его содержимое не копировалось.
+
+**HOLD не снят:** новый результат делает следующие действия конкретными и показывает дополнительные обязательные поверхности отката. Он не создаёт отсутствующие факты целевого runtime, прав, полной копии или безопасной доставки.

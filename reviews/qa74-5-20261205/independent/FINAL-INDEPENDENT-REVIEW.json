@@ -1,0 +1,649 @@
+{
+  "schema": "viksale.qa745.final-independent-review/v1",
+  "reviewer": "/root/qa745_independent",
+  "reviewed_at_utc": "2026-12-05T19:50:29.923544+00:00",
+  "result": "PASS",
+  "publication_review": "PASS",
+  "admission_decision": "HOLD",
+  "mandatory_target_blockers": 6,
+  "must_fix": [],
+  "checks": [
+    {
+      "id": "CORE_FILE_COUNT",
+      "status": "PASS",
+      "count": 51
+    },
+    {
+      "id": "JSON_PARSE",
+      "status": "PASS"
+    },
+    {
+      "id": "BRANCH_COPY_EXACT",
+      "status": "PASS",
+      "files": 40,
+      "mismatches": []
+    },
+    {
+      "id": "SIX_MANDATORY_GATES_HOLD",
+      "status": "PASS"
+    },
+    {
+      "id": "GATE_IDENTITY_RETAINED",
+      "status": "PASS"
+    },
+    {
+      "id": "NO_NEW_APPLICATION_EXECUTION_CLAIM",
+      "status": "PASS"
+    },
+    {
+      "id": "DIRECTION_FIELDS_TARGET_EFFECTIVE_WEB_PHP",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_EFFECTIVE_WEB_PHP_SITE-PHP-SETTINGS-READONLY.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_EFFECTIVE_WEB_PHP_ISOLATION-INTERPRETATION.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_EFFECTIVE_WEB_PHP_FACTS.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_EFFECTIVE_WEB_PHP_PROVIDER-QUESTIONS-DRAFT.md",
+      "status": "PASS"
+    },
+    {
+      "id": "DIRECTION_FIELDS_BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS_FACTS.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS_CORRECTION-PROPOSAL.md",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS_HASHES.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DIRECTION_FIELDS_SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS_WORKING-DECISION.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS_IMPLEMENTATION-RECOMMENDATION.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS_SOURCE-PINS.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS_APPEARANCE-SOURCE-OBSERVATION.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS_FACTS.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DIRECTION_FIELDS_BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT_CONSUMER-REGISTRY.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT_GITHUB-CONSUMERS-READONLY.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT_PROVIDER-QUESTIONS-DRAFT.md",
+      "status": "PASS"
+    },
+    {
+      "id": "DIRECTION_FIELDS_TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL_MAIL-ROUTE-MATRIX.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL_PROVIDER-QUESTIONS-DRAFT.md",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL_SOURCE-PINS.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DIRECTION_FIELDS_TARGET_RELEASE_AND_ROLLBACK_READINESS",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_RELEASE_AND_ROLLBACK_READINESS_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_RELEASE_AND_ROLLBACK_READINESS_INSTALLATION-MANIFEST-DRAFT.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_RELEASE_AND_ROLLBACK_READINESS_BACKUP-COVERAGE.json",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_RELEASE_AND_ROLLBACK_READINESS_ROLLBACK-PLAN-DRAFT.md",
+      "status": "PASS"
+    },
+    {
+      "id": "PIN_TARGET_RELEASE_AND_ROLLBACK_READINESS_REQUIRED-INPUTS.json",
+      "status": "PASS"
+    },
+    {
+      "id": "HISTORICAL_FACTS_SCOPE_UNCHANGED",
+      "status": "PASS"
+    },
+    {
+      "id": "NEW_SCOPE_COUNTS",
+      "status": "PASS"
+    },
+    {
+      "id": "HOLD_CHECKLIST_AGREE",
+      "status": "PASS"
+    },
+    {
+      "id": "NO_EXECUTION_APPROVAL_IMPLIED",
+      "status": "PASS"
+    },
+    {
+      "id": "TARGET_READ_ONLY_ACTIONS",
+      "status": "PASS"
+    },
+    {
+      "id": "DELEGATION_LIMIT_AND_SIX_BRANCHES",
+      "status": "PASS"
+    },
+    {
+      "id": "JOURNAL_APPEND_EXACT",
+      "status": "PASS",
+      "old_bytes": 53100,
+      "new_bytes": 55286
+    },
+    {
+      "id": "CANONICAL_JOURNAL_SOURCE_GIT_BLOB",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_DRAFT_HOLD",
+      "status": "PASS"
+    },
+    {
+      "id": "BACKUP_UNKNOWN_EXPLICIT",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_25_GROUPS",
+      "status": "PASS"
+    },
+    {
+      "id": "EACH_CHANGE_HAS_ROLLBACK_AND_MISSING_INPUT",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_DELIVERY_HASH_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_DELIVERY_HASH_INSTALLATION-MANIFEST-DRAFT.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_DELIVERY_HASH_ROLLBACK-PLAN-DRAFT.md",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_DELIVERY_HASH_BACKUP-COVERAGE.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_DELIVERY_HASH_REQUIRED-INPUTS.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_DELIVERY_HASH_SOURCE-PINS.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_EXACT-INPUTS-AND-ROLLBACK-SCOPE.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_HOLD-REQUIRED-EVIDENCE.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_BACKUP_PANEL-READONLY.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_RESTORE-RUNBOOK.md",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_QA742-RESTORE-RESULT.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_SNAPSHOT.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_QA742-P55-FULL-SOURCE-INPUT.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_SOURCE-MAP.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_COMPONENT-TO-WEBROOT.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_QA743-BOARD-RESULT.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_QA743-SHOP-RESULT.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_INPUT-MANIFEST.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_QA741-NATIVE-SHOP-SOURCE-REFERENCE.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_QA741-LIVE-NATIVE-SHOP-SOURCE.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_WORKING-DECISION.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_IMPLEMENTATION-RECOMMENDATION.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_CORRECTION-PROPOSAL.md",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_SITE-PHP-SETTINGS-READONLY.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_qa73-board-input-003.zip",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SOURCE_PIN_qa73-commerce-concurrency-input-002.zip",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_P55_SOURCE_136_MATCH",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_BOARD_NATIVE_17_MATCH",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SQL_HASHES_BOARD-SCHEMA-AND-DEFINERS",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SQL_HASHES_SHOP-SCHEMA-AND-DEFINERS",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPLOY_SQL_COUNTS",
+      "status": "PASS"
+    },
+    {
+      "id": "CONTACT_ASSET_NOT_SELECTED_AS_DEPLOYABLE",
+      "status": "PASS"
+    },
+    {
+      "id": "ROLLBACK_DOES_NOT_AUTOREENABLE_EXTERNAL_MAIL",
+      "status": "PASS"
+    },
+    {
+      "id": "RELATIVE_MARKDOWN_LINKS_RESOLVE",
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "id": "NEW_CORE_EMAIL_PRIVATE_KEY_SCAN",
+      "status": "PASS",
+      "flagged_files": []
+    },
+    {
+      "id": "PRIOR_SOURCE_REVIEW_PASS",
+      "status": "PASS"
+    }
+  ],
+  "check_count": 85,
+  "passed": 85,
+  "reviewed_core_file_count": 51,
+  "reviewed_core_files": [
+    {
+      "path": "BASELINE-PINS.json",
+      "bytes": 1135,
+      "sha256": "3ba6b0d5d6d1737af086df8bb07760883270bac0797f6fd962ca93cf7193e6e3"
+    },
+    {
+      "path": "BUILD-JOURNAL-ENTRY.md",
+      "bytes": 2186,
+      "sha256": "a690a42ac893b28a365298f0fb5efe6c5df8a5902767aea14f4a72ddd0bccc5e"
+    },
+    {
+      "path": "BUILD-JOURNAL-QA72.md",
+      "bytes": 55286,
+      "sha256": "405354d2bfc4edd67d7e35bc0899830cb4e2c24ce9accdaab71bdc94be9f961b"
+    },
+    {
+      "path": "CHECKLIST-QA74-5.json",
+      "bytes": 6055,
+      "sha256": "9a2eb8a84ada5ce582a4a6a78c3789315157804d669fd80fa2a0ff30c4fc1514"
+    },
+    {
+      "path": "DELEGATION.json",
+      "bytes": 1057,
+      "sha256": "7f66dc54357ce86665e6368a979f7078d40d415fb8db8f6518a71673aadd5fd8"
+    },
+    {
+      "path": "HOLD-REQUIRED-EVIDENCE.json",
+      "bytes": 11846,
+      "sha256": "951d3476e5a41156ebce36c6fd68ee755bedc06e703b4ae73f43f3d18231944c"
+    },
+    {
+      "path": "JOURNAL-PREFIX-VERIFICATION.json",
+      "bytes": 628,
+      "sha256": "e094b5a1b2e0cd852a51e320bc1774d277de901daffed9720c4ef35f231b3e8d"
+    },
+    {
+      "path": "QA74-5-READINESS-REPORT.md",
+      "bytes": 19377,
+      "sha256": "58e50e9eb0f0dbd69252fa00cafa5340aedf41aa08e80fec770d8a3974411931"
+    },
+    {
+      "path": "READ-ONLY-ACTIONS.json",
+      "bytes": 1643,
+      "sha256": "dafc8de87b401a29b46dfa75f2acb32665c70411d9b7fedc9f75554ca0a130ea"
+    },
+    {
+      "path": "READINESS-MATRIX.json",
+      "bytes": 44473,
+      "sha256": "f09edeeb3c28500145489b066fd80556c7a06c46a318caa10b0dc9210068401e"
+    },
+    {
+      "path": "STATUS.json",
+      "bytes": 530,
+      "sha256": "757095ccbfceb998c9022a660981cf353feaddf4ace4e1abb31272fcf4fd3a47"
+    },
+    {
+      "path": "background/CONSUMER-REGISTRY.json",
+      "bytes": 188011,
+      "sha256": "a90a236a2c330a24c0bf0e5a42af2f6c8bf50c22f09988b0ceb1863de4d07665"
+    },
+    {
+      "path": "background/GITHUB-CONSUMERS-READONLY.json",
+      "bytes": 6018,
+      "sha256": "786f4ea59f318de15af1963a6a75d9193b5034ad559ce8b57b4141d43d36072b"
+    },
+    {
+      "path": "background/PROVIDER-QUESTIONS-DRAFT.md",
+      "bytes": 7780,
+      "sha256": "dd963812293e4133a73fa492d35562d1bad352e355a538f06823cc6fd592568d"
+    },
+    {
+      "path": "background/REPORT.md",
+      "bytes": 9952,
+      "sha256": "d966b78fd244913028a2d9bdb27e651ab0f3db5ac6a15c92a4621057dbdbcfa2"
+    },
+    {
+      "path": "background/SHA256SUMS.txt",
+      "bytes": 530,
+      "sha256": "510dd7c8c2a75505375bd18fea1aa1f3c75f432a12bda31b9b8e00670f15cb47"
+    },
+    {
+      "path": "background/SOURCE-OBSERVATIONS.json",
+      "bytes": 4027,
+      "sha256": "a951b673a321378f3840632b8a26a76b9c6caf26de865e12e60a1c81958fe0df"
+    },
+    {
+      "path": "background/SOURCE-PINS.json",
+      "bytes": 12359,
+      "sha256": "b9f68105f88297638735c62c1b562cbc6d26099e4294350ed26201e17983b38b"
+    },
+    {
+      "path": "board/CORRECTION-PROPOSAL.md",
+      "bytes": 14344,
+      "sha256": "cd3e4c9e647e39af1fe5898626e0c518774becf39de67c25035143838e968d8f"
+    },
+    {
+      "path": "board/FACTS.json",
+      "bytes": 22243,
+      "sha256": "de16c7f46bbfdae637c773affd14b07ca65a584c8716f727a990d3b189bf21f1"
+    },
+    {
+      "path": "board/HASHES.json",
+      "bytes": 4340,
+      "sha256": "fb302362e168c6c401e7508b825fd8717dd348da1205230c927af8309b177ebe"
+    },
+    {
+      "path": "board/REPORT.md",
+      "bytes": 16315,
+      "sha256": "0dd30a9c4c3370dba207a67437d545391d041af6fc8c58ba1aab1fac57c84282"
+    },
+    {
+      "path": "codes/MAIL-ROUTE-MATRIX.json",
+      "bytes": 9166,
+      "sha256": "22f1e9bc22db0a6ffd091e8a9f6c107c5384ca9bccd3653b4d3c9bce3465964f"
+    },
+    {
+      "path": "codes/PROVIDER-QUESTIONS-DRAFT.md",
+      "bytes": 10169,
+      "sha256": "86f08124c7777e93fa3cfb7de958c50ed2c3c391567008c1eeefab9c92b45117"
+    },
+    {
+      "path": "codes/REPORT.md",
+      "bytes": 11383,
+      "sha256": "f18797c262a4f454a94433fc935b7f1e40e1108102e344cd7cbf04a3f8376c11"
+    },
+    {
+      "path": "codes/SHA256SUMS.txt",
+      "bytes": 433,
+      "sha256": "26e38ce24a6f7b634b11e0552113b058ac6074c359d1b3ced197e8ce2f67acdb"
+    },
+    {
+      "path": "codes/SOURCE-OBSERVATIONS.json",
+      "bytes": 9092,
+      "sha256": "cb8b38e5176119271bd98d57ca994db16750a052498d6815b402c48d693d994c"
+    },
+    {
+      "path": "codes/SOURCE-PINS.json",
+      "bytes": 13206,
+      "sha256": "480ada34330c1252b89e7ec862c4c1fc27cf094580d5f6bcc1fea4cdf549d55c"
+    },
+    {
+      "path": "deploy/BACKUP-COVERAGE.json",
+      "bytes": 11533,
+      "sha256": "39115cf3031d5eacf58c7b9ac8cb813536fd523da1b0181ec8d2a825eb29f21c"
+    },
+    {
+      "path": "deploy/INSTALLATION-MANIFEST-DRAFT.json",
+      "bytes": 259462,
+      "sha256": "ac4e16bbec6989a9a4e56418a31f37eee4923c7d9a6a2410411af17c15357f9e"
+    },
+    {
+      "path": "deploy/REPORT.md",
+      "bytes": 8073,
+      "sha256": "7c93f88d6c572a6294e5b44f1f23a3c8c923c65dc74c4169b71b119e25b85245"
+    },
+    {
+      "path": "deploy/REQUIRED-INPUTS.json",
+      "bytes": 8061,
+      "sha256": "f799a93581e36b6fbe86719418293870c7364fa8392fd562b1fc089e22cfe87f"
+    },
+    {
+      "path": "deploy/ROLLBACK-PLAN-DRAFT.md",
+      "bytes": 15136,
+      "sha256": "e074c48b5d01e614ac49de21920cd90a860e0cbe8e6305fa5ef9126c54693f22"
+    },
+    {
+      "path": "deploy/SHA256SUMS.txt",
+      "bytes": 521,
+      "sha256": "03a21e85cbd14d8af438a57876f80ebf13a053bcb9019ab0379bbe63d3b84a83"
+    },
+    {
+      "path": "deploy/SOURCE-PINS.json",
+      "bytes": 4861,
+      "sha256": "295dc1570368258ffa66d3f44d39690301fd14c68b2e3ae4e5c97e702041e68c"
+    },
+    {
+      "path": "live/ISOLATION-INTERPRETATION.json",
+      "bytes": 1418,
+      "sha256": "0338ec8eef317d3703a428b06f191dd7e04118fc0010cfca17c94bc98b750b65"
+    },
+    {
+      "path": "live/SITE-PHP-SETTINGS-READONLY.json",
+      "bytes": 2367,
+      "sha256": "dfeaed11dc2e923fe36bc576936b4ae7ae9aebc878ea8a33dc181a66d53f0402"
+    },
+    {
+      "path": "php/FACTS.json",
+      "bytes": 35447,
+      "sha256": "8d40e66fce76ecf7b3dfb4d2dde9ba329411a4a70cb9e4234d084e42d9fa3610"
+    },
+    {
+      "path": "php/LIVE-PANEL-ADDENDUM.md",
+      "bytes": 2362,
+      "sha256": "23d5a5b4bd6cf35407c38671d9db4c35ae032c899f29a2930b546331a115b330"
+    },
+    {
+      "path": "php/PROVIDER-QUESTIONS-DRAFT.md",
+      "bytes": 8171,
+      "sha256": "9bc65c62780759f357320761b07233ff21ecbd2bb5f0ab78728b72a6b2b34e2b"
+    },
+    {
+      "path": "php/READ-ONLY-CHECK-PLAN.json",
+      "bytes": 2699,
+      "sha256": "219fc8aef657a17199a4ca19bcc255ee6d898e0503af24c9ca8ee32fe790fb7b"
+    },
+    {
+      "path": "php/REPORT.md",
+      "bytes": 16718,
+      "sha256": "e9ac0aa4edc993904ec061a3c5b7430cdae4f28ee77a68829719612bee744ca9"
+    },
+    {
+      "path": "php/SHA256SUMS.txt",
+      "bytes": 422,
+      "sha256": "d4d966c78c7e4590aa80beaf07ff1ef295bb1a850337eda5c3c04a6b2d0554da"
+    },
+    {
+      "path": "php/SOURCE-PINS.json",
+      "bytes": 19393,
+      "sha256": "53252ccd39a7fadc796f74be151450f1c733789e84191d16508b34a7711b91d8"
+    },
+    {
+      "path": "shop/APPEARANCE-SOURCE-OBSERVATION.json",
+      "bytes": 2909,
+      "sha256": "52aa7921dad49a6b787887200a0dc858d9acf114d0390b07f1b63f80c4c2ba96"
+    },
+    {
+      "path": "shop/FACTS.json",
+      "bytes": 12810,
+      "sha256": "8d6a992ae512569a6f78b9d40f5c6358b03054fda7d04dce9713f9d914590655"
+    },
+    {
+      "path": "shop/IMPLEMENTATION-RECOMMENDATION.json",
+      "bytes": 12652,
+      "sha256": "ce1d0ac70eab5bc7a64d48e2737232c85ea321d2d532fb12b74d74c77686c29f"
+    },
+    {
+      "path": "shop/REPORT.md",
+      "bytes": 17217,
+      "sha256": "27a8849277ce92c5a38128381dc8e96e352bd2b8bda41d9eea695519149f03cd"
+    },
+    {
+      "path": "shop/SOURCE-PINS.json",
+      "bytes": 58349,
+      "sha256": "8617eb190d6fcc7282cd138ef423363a3b4ab334deae21860232078c220765f0"
+    },
+    {
+      "path": "shop/WORKING-DECISION.json",
+      "bytes": 4512,
+      "sha256": "4433594e92628d66c2112d0b55e2ddf8d52b7fde46c2e68603567a26d8e20e7b"
+    },
+    {
+      "path": "shop/WORKING-DECISION.md",
+      "bytes": 2275,
+      "sha256": "a17740b5e923b9fc7b7270f51e0c042568e9a5d1fcccf99cf02daa1610fdc135"
+    }
+  ],
+  "baseline_source_review": {
+    "path": "BASELINE-INDEPENDENT-REVIEW.json",
+    "sha256": "f47424270283c24a42444f4adfe5ec5496e35287c9298e1171bb790ab647a2ab",
+    "checks": 253
+  },
+  "judgement": {
+    "panel_settings_not_effective_runtime": true,
+    "wildcard_not_proof_of_other_db_access": true,
+    "shop_recommendation_is_proposed_mapping_not_current_install": true,
+    "source_appearance_not_browser_acceptance": true,
+    "mail_scopes_board_vs_p55_separate": true,
+    "workflow_snapshot_not_complete_target_inventory": true,
+    "backup_and_final_deploy_hash_gaps_explicit": true,
+    "no_mandatory_gate_closed": true
+  },
+  "limitations": [
+    "Review is static/metadata consistency plus exact-byte pins, not execution or new target enforcement proof.",
+    "Provider UI facts are checked against root recorded observations; browser not repeated.",
+    "Historical QA741/742/743 and QA744 full 413-file review are credited in their original scopes.",
+    "Root must still verify private repository, publication path scope, lease, commit readback and canonical journal after writing.",
+    "Full journal is pinned for canonical append only; do not duplicate it under the new stage folder."
+  ],
+  "actions": {
+    "application_or_sql_execution": 0,
+    "sandbox_runs": 0,
+    "timeweb_or_browser_calls": 0,
+    "mail_sends": 0,
+    "workflow_dispatches": 0,
+    "external_writes": 0
+  }
+}

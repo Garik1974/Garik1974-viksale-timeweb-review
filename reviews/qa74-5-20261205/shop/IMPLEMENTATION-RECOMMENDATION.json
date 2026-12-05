@@ -1,0 +1,154 @@
+{
+  "schema": "viksale.qa745.shop.implementation-recommendation/v1",
+  "status": "BLOCKED",
+  "decision_type": "DESIGN_RECOMMENDATION_NOT_INSTALL_AUTHORIZATION",
+  "checked_at_utc": "2026-12-05T19:37:17.494099+00:00",
+  "recommendation": "P55/P59 frozen component as functional test-installation foundation; full native UI attachment requires separate finite-route candidate",
+  "target": {
+    "origin": "https://viksale-shop-review-cc131013.tw1.ru/",
+    "root_alias": "SEPARATE_NATIVE_SHOP_TEST_ROOT",
+    "document_root_relative": "public_html",
+    "binding_state": "PANEL_CONFIRMS_EXISTING_SEPARATE_NATIVE_SHOP_VHOST; P55/P59_PLACEMENT_IS_PROPOSED_ONLY",
+    "entry": "public_html/index.php",
+    "php_factory": "frozen P55 bootstrap.php db() plus its own documented env precedence",
+    "database": "dedicated isolated schema compatible with P55/P59 synthetic DDL; effective target identity and grants unproven",
+    "owner_mapping_decision_required": true
+  },
+  "three_contexts": {
+    "board_shop": "Current Board /shop/ and /market/ map to static reference HTML; not P55 transactional runtime.",
+    "existing_native_shop": "Separate Shop vhost currently has distinct native package/factory/schema, not accepted P55/P59 bytes.",
+    "p55_p59": "Accepted 8/8 native API/order/admin proof in disposable QA743 sandbox; no full frontend/login/target-Timeweb acceptance."
+  },
+  "minimum_mapping_freeze": [
+    "Target vhost plus root alias and actual target entry/source hashes",
+    "Full P55/P59 application tree + exact frontend source members; no QA73 dispatch adapter",
+    "Finite external URI/method map to native index preserving URI/query; dedicated host root landing policy must be explicit",
+    "Single isolated P55/P59 schema and effective web principal/grants; do not inherit Board or legacy native Shop rights",
+    "Public/staff session and code-delivery binding for this P55/P59 auth stack; prior Board mail handler is not automatically equivalent",
+    "Closed mail sink and enforced external delivery denial; disabled payment integration",
+    "Before-state/full rollback manifest covering current native Shop tree and mutable state before any installation"
+  ],
+  "source_pins": {
+    "commerce_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+    "accepted_attachment_002_sha256": "2bfd9108b1f56b49b5257bf784ec88c7bb2bb831a40b85184a186a5475399f68",
+    "full_source_outer_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+    "full_source_inner_member": "extras/p55-source-136.zip",
+    "full_source_inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7"
+  },
+  "for_php_direction": "Use measured QA743 PHP 8.3.6 CGI profile for P55/P59. Panel 8.4 / CLI 8.4.28 do not prove this target web context.",
+  "for_mail_direction": "P55 bootstrap/VsMailSystem plus native customer lk-enter and staff admin-login stack differs from Board code-login handler; existing seeded-session Shop proof is not OTP acceptance. Trace P55/P59 mail route and external denial explicitly.",
+  "for_apply_rollback_direction": "P55/P59 is proposed replacement/staged tree on existing separate Shop vhost, not a few-file patch to the currently different native Shop. No root switch, files, DB or settings changed. Before hashes and current native Shop rollback coverage required.",
+  "unresolved_ui_scope": [
+    "Native finite router excludes quote, checkout-info, cart-guest referenced by js/vs-shop.min.js",
+    "Source template/JS anticipate /market/cart/ and /market/done/<checkout_id>/, but finite page router excludes them",
+    "Required js/vs-suggest.min.js is available only as authorized original member with private contact literals; preserve pointer/hash without republishing content",
+    "Appearance comparison being completed from existing evidence/templates/assets, not new browser acceptance"
+  ],
+  "accepted_evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/shop/002/QA743-SHOP-RESULT.json",
+  "next_step": "Freeze the proposed mapping as a reviewable design; obtain target metadata and prepare scoped UI routing/bundle candidate before any installation decision. HOLD remains.",
+  "checked_at_moscow": "2026-12-05T22:37:17.494120+03:00",
+  "visual_recommendation": {
+    "selection": "Preserve original coherent P55 market template, shared shell, shop assets and P59 admin assets as an application component",
+    "reason": "Responsive marketplace layout and shared brand/theme variables are present in exact source; native transaction/admin linkage is accepted. Static reference HTML cannot supply those semantics, and existing native Shop is a different package without equivalent accepted identity/rights.",
+    "evidence": "APPEARANCE-SOURCE-OBSERVATION.json",
+    "scope": "Source-based design recommendation; no comparative pixel/UX PASS."
+  },
+  "intended_external_paths": {
+    "storefront": "/market/",
+    "seller": "/shop/<slug-or-slug-id>/",
+    "account_orders": "/account/purchases/",
+    "native_api": [
+      {
+        "method": "POST",
+        "path": "/api/v7/shop/cart-set"
+      },
+      {
+        "method": "POST",
+        "path": "/api/v7/shop/checkout"
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/orders"
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/admin/dash-shop"
+      }
+    ],
+    "admin_order": "/api/v7/admin/dash-shop?action=order&id=ORDER_NUMBER",
+    "root_landing": "Pending explicit finite redirect/design decision; do not equate root /shop/ to P55 /market/",
+    "unaccepted_ui_routes": [
+      "/api/v7/shop/quote",
+      "/api/v7/shop/checkout-info",
+      "/api/v7/shop/cart-guest",
+      "/market/cart/",
+      "/market/done/<checkout_id>/"
+    ]
+  },
+  "database_design": {
+    "logical_schema": "P55_P59_SYNTHETIC_TEST_SCHEMA",
+    "effective_binding": "UNPROVEN",
+    "target_schema_name_or_credentials_in_output": false,
+    "application_grants": "TBD from actual source query/table/routine requirements, limited to verified synthetic schema; no automatic ALL/schema wildcard inheritance",
+    "migration_grants": "Separate controlled installation role if required; not granted now",
+    "existing_native_shop_schema_reuse": "NOT_PROVEN_COMPATIBLE; existing schema/principal must not be assumed usable",
+    "p59_read_is_side_effect_free": false,
+    "p59_read_warning": "Native order read invokes audit logging; do not probe it on read-only Timeweb."
+  },
+  "safe_frontend_delivery": {
+    "original_member": "js/vs-suggest.min.js",
+    "original_sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+    "current_status": "AUTHORIZED_POINTER_ONLY_NOT_PUBLIC_DEPLOYMENT_ASSET",
+    "next_action": "For a public test UI, explicitly choose a contact-safe synthetic replacement or equivalent authorized restricted handling; any replacement must get its own hash and affected UI acceptance. No contact literal copied here.",
+    "synthetic_replacement_hash": null
+  },
+  "before_after": {
+    "source_after": "Pinned component originals, not final target bundle after UI/routing/privacy deltas",
+    "target_before_hashes": null,
+    "target_after_bundle_hash": null,
+    "before_backup_complete": false,
+    "rollback_required": "Current native Shop app/relative paths, runtime/session/upload/audit state, DB schema/grants/settings and vhost/route bindings; actual coverage to be established by direction6",
+    "source_pin_file": "SOURCE-PINS.json"
+  },
+  "remaining_stop_steps": [
+    {
+      "gate": "TARGET_IMPLEMENTATION_AND_EFFECTIVE_DB_RIGHTS",
+      "stop_step": "Stopped after source pins/static literal comparison. config/shop.php differs from known reference; alias constructor and effective web input/override chain unresolved. No PDO was opened.",
+      "next_step": "First owner-review the proposed P55/P59 target mapping. Obtain existing site-specific sanitized source/factory/DB-principal metadata and provider-certified isolated schema mapping; then only own metadata/grants under already confirmed test identity. No connection to an unidentified schema."
+    },
+    {
+      "gate": "FULL_STOREFRONT_UI",
+      "stop_step": "Stopped at source-only route/asset reconciliation; no UI router modified and no browser/runtime launched.",
+      "next_step": "Prepare an explicit finite UI routing candidate and safe frontend source decision, with separate delta hashes; test only newly affected UI scope in an authorized synthetic sandbox. Do not blanket expose all handlers."
+    },
+    {
+      "gate": "P55_P59_CODES_AND_SESSION_BINDING",
+      "stop_step": "No native P55/P59 OTP/staff login delivery was executed in the accepted Shop scenario.",
+      "next_step": "Mail direction must freeze the P55/P59 customer and staff route to closed receiver and external denial; identify an adapter candidate only if source compatibility is actually proved."
+    },
+    {
+      "gate": "TARGET_TEST_INSTALLATION_ADMISSION",
+      "stop_step": "Target evidence incomplete",
+      "next_step": "Keep HOLD until mandatory target conditions and the concrete deployment/rollback manifest are evidenced."
+    }
+  ],
+  "evidence_refs": {
+    "baseline_matrix": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json",
+    "baseline_hold": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/HOLD-REQUIRED-EVIDENCE.json",
+    "static_shop": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/baseline/qa74/web-bindings/QA74-LIVE-TARGET-SHOP-ROUTE-V2.json",
+    "panel": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/SITES-READONLY.json",
+    "native_factory": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-FACTORY-003.json",
+    "native_static_db": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json",
+    "native_source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-NATIVE-SHOP-SOURCE-REFERENCE.json",
+    "native_source_stop": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-SOURCE.json",
+    "source_map": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/commerce-map/QA742-COMMERCE-ROUTE-MAP.json",
+    "source_report": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/commerce-map/QA742-COMMERCE-ROUTE-REPORT.md",
+    "full_manifest": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/QA742-P55-FULL-SOURCE-INPUT.json",
+    "frontend_manifest": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/QA742-P55-FRONTEND-INPUT.json",
+    "full_outer": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+    "accepted_mapping": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/candidate/shop/input-002/COMPONENT-TO-WEBROOT.json",
+    "shop_result": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/shop/002/QA743-SHOP-RESULT.json",
+    "frontend_private_receipt": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/candidate/shop/AUTHORIZED-FRONTEND-SOURCE.json",
+    "restoration": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/QA74-2-REPORT.md"
+  }
+}

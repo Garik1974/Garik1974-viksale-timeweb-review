@@ -1,0 +1,35 @@
+{
+  "schema": "viksale.qa745.delegation/v1",
+  "max_concurrent_agents_including_root": 4,
+  "actual_concurrent_subagents_max": 3,
+  "requested_directions": 6,
+  "actual_direction_agents_launched": 6,
+  "waves": [
+    {
+      "wave": 1,
+      "agents": [
+        "/root/qa745_php",
+        "/root/qa745_board",
+        "/root/qa745_shop"
+      ]
+    },
+    {
+      "wave": 2,
+      "agents": [
+        "/root/qa745_background",
+        "/root/qa745_codes",
+        "/root/qa745_deploy"
+      ]
+    }
+  ],
+  "independent_review": "Separate seventh assignment after a direction slot frees; see independent/FINAL-INDEPENDENT-REVIEW.json",
+  "extra_parallel_browser_agents": 0,
+  "reason": "No concurrency slots beyond the three direction workers; target browser was operated read-only by root. Accepted scenario suites were not rerun.",
+  "early_shop_working_decision_delivered_to": [
+    "/root/qa745_php",
+    "/root/qa745_codes",
+    "/root/qa745_deploy"
+  ],
+  "working_decision_evidence": "shop/WORKING-DECISION.json",
+  "model_selection_changed": false
+}

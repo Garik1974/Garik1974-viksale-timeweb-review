@@ -1,0 +1,65 @@
+{
+  "stage": "QA74-5",
+  "source": "existing signed-in Timeweb panel; Browser read-only UI",
+  "observations": [
+    {
+      "observed_at_utc": "2026-12-05T19:37:38.748Z",
+      "surface": "Timeweb signed-in Sites > test Board > settings > version dialog",
+      "target": "https://viksale-review-cc131013.tw1.ru/",
+      "environment": "TARGET_PANEL_CONFIGURATION_ONLY",
+      "configured_php": {
+        "selected_major_minor": "8.4",
+        "ioncube_variant_label_present": true
+      },
+      "site_isolation_toggle": [
+        true
+      ],
+      "runtime_version_sapi_modules_pool_exposed": false,
+      "change_controls_used": false,
+      "save_clicked": false,
+      "configuration_observation_status": "PASS",
+      "effective_runtime_status": "BLOCKED"
+    },
+    {
+      "observed_at_utc": "2026-12-05T19:38:14.483Z",
+      "surface": "Timeweb signed-in Sites > separate test Shop > settings",
+      "target": "https://viksale-shop-review-cc131013.tw1.ru/",
+      "environment": "TARGET_PANEL_CONFIGURATION_ONLY",
+      "configured_php": {
+        "selected_major_minor": "8.4",
+        "ioncube_variant_label_present": true
+      },
+      "site_isolation_toggle": [
+        true
+      ],
+      "runtime_version_sapi_modules_pool_exposed": false,
+      "change_controls_used": false,
+      "save_clicked": false,
+      "configuration_observation_status": "PASS",
+      "effective_runtime_status": "BLOCKED"
+    }
+  ],
+  "interpretation": {
+    "pass": "site-specific configured PHP 8.4 with ionCube and isolation toggle enabled for both test sites",
+    "unproven": [
+      "actual PHP patch version",
+      "SAPI",
+      "loaded modules/features",
+      "vhost-to-worker/pool identity",
+      "filesystem isolation boundaries",
+      "DB privilege isolation",
+      "mail egress isolation"
+    ],
+    "unknown_is_not_absent": true
+  },
+  "actions": {
+    "settings_changed": false,
+    "save_clicked": false,
+    "files_written": false,
+    "db_queries": false,
+    "application_http_requests": false,
+    "mail_sent": false
+  },
+  "stop_step": "Site-specific PHP version dialog exposes only selected version/encoding; no effective runtime or worker metadata. No handler or diagnostic file invoked/created.",
+  "next": "Obtain existing provider-side vhost-to-runtime receipt per exact target domain; use questions in php/PROVIDER-QUESTIONS-DRAFT.md."
+}

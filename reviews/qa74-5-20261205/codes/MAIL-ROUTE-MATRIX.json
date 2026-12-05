@@ -1,0 +1,183 @@
+{
+  "schema": "viksale.qa745.codes.mail-route-matrix/v1",
+  "reviewed_at_utc": "2026-12-05T19:44:17.504942+00:00",
+  "status": "BLOCKED",
+  "decision": "HOLD",
+  "mandatory_gate": "TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL",
+  "facts": [
+    {
+      "id": "MAIL_ACCEPTED_CLI_9_OF_9",
+      "status": "PASS",
+      "environment": "QA741_DISPOSABLE_VM_PHP8_3_6_CLI",
+      "observed_at_utc": "2026-12-05T17:01:55.120122+00:00",
+      "observation": "Exact callback: 2 allowed customer/staff deliveries, 7 denials before transport; receiver accepted 2, protocol_errors=0, no relay/queue/spool.",
+      "sources": [
+        "MAIL_CLI_RESULT",
+        "MAIL_CALLBACK"
+      ],
+      "stop_step": null,
+      "next_step": "Credit unchanged result; do not rerun.",
+      "pass_criteria": "Existing receipt and exact callback hash preserved."
+    },
+    {
+      "id": "BOARD_CUSTOMER_NATIVE_HTTP_CODE",
+      "status": "PASS",
+      "environment": "QA743_BOARD_DISPOSABLE_PHP8_3_6_CGI_MYSQL8_0_46",
+      "observed_at_utc": "2026-12-05T18:49:31.898849Z",
+      "observation": "Native HTTP code send/check/account succeeded; actual closed SMTP data consumed in RAM; no seeded authenticated session.",
+      "sources": [
+        "BOARD_HTTP_RESULT",
+        "BOARD_HTTP_ATTACHMENT"
+      ],
+      "stop_step": null,
+      "next_step": "Credit original Board scope.",
+      "pass_criteria": "Native route, callback and synthetic test policy hashes unchanged."
+    },
+    {
+      "id": "BOARD_STAFF_NATIVE_HTTP_CODE",
+      "status": "PASS",
+      "environment": "QA743_BOARD_DISPOSABLE_PHP8_3_6_CGI_MYSQL8_0_46",
+      "observed_at_utc": "2026-12-05T18:49:31.898849Z",
+      "observation": "Moderator password then actual mail OTP succeeded; no authenticated session before code; normal moderation chain completed.",
+      "sources": [
+        "BOARD_HTTP_RESULT",
+        "BOARD_HTTP_ATTACHMENT"
+      ],
+      "stop_step": null,
+      "next_step": "Credit moderator scope; do not infer chief/Shop target branches.",
+      "pass_criteria": "Exact accepted source/route scope retained."
+    },
+    {
+      "id": "BOARD_CALLBACK_POLICY_SOURCE",
+      "status": "PASS",
+      "environment": "PINNED_BOARD_TEST_MAIL_SOURCE",
+      "observed_at_utc": "2026-12-05T19:44:17.504942+00:00",
+      "observation": "Purpose-specific nonoverlapping 1..4 synthetic recipient lists, full policy/content checks before literal-loopback SMTP, no fallback; exact Board-origin/config contract.",
+      "sources": [
+        "MAIL_CALLBACK",
+        "MAIL_DEFAULT_EXAMPLE",
+        "MAIL_SINK_SOURCE"
+      ],
+      "stop_step": null,
+      "next_step": "Preserve source pin; freeze target loader/policy separately.",
+      "pass_criteria": "Callback hash 36b609d0… matched and policy contract explicit."
+    },
+    {
+      "id": "TIMEWEB_CUSTOMER_EFFECTIVE_ROUTE",
+      "status": "BLOCKED",
+      "environment": "TARGET_BOARD_WEB",
+      "observed_at_utc": "2026-12-05T15:59:39.939097+00:00",
+      "observation": "Only source was read: existing customer-only callback calls PHP mail() without own test allowlist; current web selection and downstream route unproven.",
+      "sources": [
+        "LIVE_MAIL_SOURCE",
+        "MAIL_PANEL"
+      ],
+      "stop_step": "Before invoking any handler or delivery.",
+      "next_step": "Obtain existing site-specific web→loader→callback→policy→receiver metadata; Q-CUSTOMER in provider draft.",
+      "pass_criteria": "Dated metadata binds exact vhost and effective callback/policy to closed route with external denial."
+    },
+    {
+      "id": "TIMEWEB_STAFF_EFFECTIVE_ROUTE",
+      "status": "BLOCKED",
+      "environment": "TARGET_BOARD_WEB",
+      "observed_at_utc": "2026-12-05T15:59:39.939097+00:00",
+      "observation": "Native gateway supports staff_login, but observed source callback rejects it; effective staff callback selection unknown.",
+      "sources": [
+        "LIVE_MAIL_SOURCE",
+        "BOARD_CALLERS"
+      ],
+      "stop_step": "Before password/code endpoint or new callback selection.",
+      "next_step": "Obtain separate staff metadata including ordinary staff and conditional chief branch; Q-STAFF.",
+      "pass_criteria": "Effective staff route supports required native purpose and reaches closed receiver under exact policy."
+    },
+    {
+      "id": "TIMEWEB_CLOSED_RECEIVER_AND_EXTERNAL_DENIAL",
+      "status": "BLOCKED",
+      "environment": "TARGET_WEB_MTA_RECEIVER",
+      "observed_at_utc": "2026-12-05T19:11:25.209Z",
+      "observation": "Mail panel projection does not establish receiver, relay, forwarding, queue or fallback policy. Missing UI labels do not establish absence.",
+      "sources": [
+        "MAIL_PANEL",
+        "BASE_HOLD"
+      ],
+      "stop_step": "Before SMTP/receiver inspection without authoritative locator.",
+      "next_step": "Q-RECEIVER: dated provider-scoped route graph and egress/relay/fallback metadata from existing read-only view.",
+      "pass_criteria": "Every reachable sender/relay/forward/queue path is within declared closed test scope or disabled; no open/unknown edge."
+    },
+    {
+      "id": "P55_CUSTOMER_MAIL_SOURCE_TRACE",
+      "status": "PASS",
+      "environment": "PINNED_P55_SOURCE_NOT_TARGET_RUNTIME",
+      "observed_at_utc": "2026-12-05T19:44:17.504942+00:00",
+      "observation": "Include order selects VsPublicAuthAdapter::vseMailSend → vsMailSystem(kind=auth_code); module can use configured SMTP then PHP mail() fallback.",
+      "sources": [
+        "P55_ARCHIVE",
+        "SHOP_HTTP_RESULT"
+      ],
+      "stop_step": null,
+      "next_step": "Use source observation as input to new test-only binding; no delivery acceptance claimed.",
+      "pass_criteria": "Exact eleven member hashes and include-order observation reproducible by reading."
+    },
+    {
+      "id": "P59_STAFF_MAIL_SOURCE_TRACE",
+      "status": "PASS",
+      "environment": "PINNED_P59_SOURCE_NOT_TARGET_RUNTIME",
+      "observed_at_utc": "2026-12-05T19:44:17.504942+00:00",
+      "observation": "Ordinary staff code routes through vsdMailSystem(kind=login_code); main and module-missing fallbacks plus chief/SMS/login-alert branches exist.",
+      "sources": [
+        "P55_ARCHIVE",
+        "SHOP_HTTP_RESULT"
+      ],
+      "stop_step": null,
+      "next_step": "Freeze chosen staff URI/isolation mode and all sender branches in deployment manifest.",
+      "pass_criteria": "Source branch inventory bound to candidate hashes; no runtime claim."
+    },
+    {
+      "id": "SELECTED_SHOP_TEST_MAIL_BINDING",
+      "status": "BLOCKED",
+      "environment": "PROPOSED_P55_P59_ON_SEPARATE_TEST_VHOST",
+      "observed_at_utc": "2026-12-05T19:44:17.504942+00:00",
+      "observation": "Board callback cannot be installed by simple function alias: signature, origin, configuration and purpose contract differ; P55 currently has SMTP/mail fallback.",
+      "sources": [
+        "MAIL_CALLBACK",
+        "P55_ARCHIVE",
+        "SHOP_WORKING_DECISION"
+      ],
+      "stop_step": "Before building/applying any Shop mail adapter.",
+      "next_step": "Prepare exact opt-in P55 test binding/policy and caller-purpose mapping, fail-closed for alerts/SMS/fallback; include before/after hashes for separate owner review.",
+      "pass_criteria": "Exact source/wiring/target policy identified; allowed synthetics delivered to closed receiver and outside list rejected before transport in new isolated scope."
+    },
+    {
+      "id": "SELECTED_SHOP_NATIVE_HTTP_CODE_ACCEPTANCE",
+      "status": "BLOCKED",
+      "environment": "QA743_SHOP_SCOPE_LIMIT_AND_PROPOSED_TARGET",
+      "observed_at_utc": "2026-12-05T18:51:52.518580Z",
+      "observation": "Accepted Shop8/8 uses TEST_SEED_NOT_LOGIN; no SMTP listener was started. It proves order/admin concurrency, not customer or staff OTP.",
+      "sources": [
+        "SHOP_HTTP_RESULT"
+      ],
+      "stop_step": "At missing code-route acceptance for selected mail/auth attachment.",
+      "next_step": "After exact binding is frozen, run only uncovered native customer/staff code routes in agreed synthetic disposable sandbox; no Timeweb execution.",
+      "pass_criteria": "Both HTTP native chains plus outside-list pretransport denial accepted for exact new candidate; no reused session seed."
+    },
+    {
+      "id": "PANEL_SITE_ISOLATION_NOT_MAIL_PROOF",
+      "status": "PASS",
+      "environment": "TARGET_PANEL_CONFIGURATION_ONLY",
+      "observed_at_utc": "2026-12-05T19:38:14.483Z",
+      "observation": "Root read site-specific settings: Board and separate Shop show PHP8.4(+ionCube) and site isolation enabled. This does not observe MTA/receiver/egress.",
+      "sources": [
+        "PANEL_SITE_SETTINGS"
+      ],
+      "stop_step": null,
+      "next_step": "Q-ISOLATION asks provider to bind root/pool and permitted library/receiver paths without executing handlers.",
+      "pass_criteria": "Keep panel assertion scoped; do not convert it to delivery PASS."
+    }
+  ],
+  "accepted_results_reexecuted": false,
+  "new_live_requests_by_this_agent": 0,
+  "raw_addresses_otp_configs_exported": false,
+  "drafts_sent": false,
+  "source_refs": "SOURCE-PINS.json",
+  "source_observations": "SOURCE-OBSERVATIONS.json"
+}

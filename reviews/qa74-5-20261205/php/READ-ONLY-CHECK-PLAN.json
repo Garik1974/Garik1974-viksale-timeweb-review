@@ -1,0 +1,62 @@
+{
+  "schema": "viksale.qa745.php-readonly-plan/v1",
+  "status": "DRAFT_NOT_EXECUTED",
+  "prepared_at_utc": "2026-12-05T19:36:33.472507+00:00",
+  "owner_of_live_browser": "ROOT_COORDINATOR",
+  "steps": [
+    {
+      "step": 1,
+      "action": "Зачесть существующие Sites8.4, provider8.4.28 и CLI8.4.28 в их контекстах",
+      "status": "PASS",
+      "repeat_required": false
+    },
+    {
+      "step": 2,
+      "action": "По уже открытой штатной панели определить наличие site-specific metadata view для выбранных Board и proposed P55/P59 vhost. Только название доступного источника, версия/SAPI/module bool, timestamp и обезличенная связь worker/pool.",
+      "condition": "Existing read-only view with applicable current access; no service/bootstrap invocation",
+      "status": "BLOCKED_NO_CURRENT_SOURCE_CONFIRMED"
+    },
+    {
+      "step": 3,
+      "action": "Если страница с runtime metadata ссылается на существующий диагностический endpoint, до запроса проверить точный код/версию на отсутствие ensure/migrate/chmod/GC, сессии, DDL/DML, почты и queue consumption; связать измерение именно с целевым entrypoint.",
+      "condition": "Read source only, not execute endpoint to discover behavior",
+      "status": "CONDITIONAL"
+    },
+    {
+      "step": 4,
+      "action": "Если источник недоступен, остановиться до запроса; использовать PROVIDER-QUESTIONS-DRAFT.md как точное описание отсутствующих метаданных.",
+      "condition": "Draft not sent; no permission or site change requested",
+      "status": "READY_DRAFT"
+    }
+  ],
+  "forbidden_in_this_stage": [
+    "new endpoint or phpinfo file",
+    "handler with known mutating bootstrap",
+    "service/process restart",
+    "DB connect or query",
+    "PHP setting or pool change",
+    "mail send",
+    "installation",
+    "domain switch"
+  ],
+  "successful_evidence_contract": {
+    "per_target": [
+      "as_of_utc",
+      "host_exact",
+      "effective_php_full_version",
+      "effective_sapi",
+      "required_extension_booleans",
+      "required_feature_booleans",
+      "worker_or_pool_scope_alias",
+      "identity_equality_labels",
+      "source_provenance"
+    ],
+    "privacy": [
+      "no full phpinfo",
+      "no env/config dump",
+      "no raw root paths",
+      "no worker usernames or secrets",
+      "no production table contents"
+    ]
+  }
+}

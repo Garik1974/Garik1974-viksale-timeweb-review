@@ -1,0 +1,195 @@
+{
+  "schema": "viksale.qa745.shop.facts/v1",
+  "compiled_at_utc": "2026-12-05T19:37:17.494099+00:00",
+  "compiled_at_moscow": "2026-12-05T22:37:17.494120+03:00",
+  "status": "BLOCKED",
+  "decision": "HOLD",
+  "source_commits": [
+    "b6a0dd66855619a27188d5a808480c294fdaa397",
+    "93449b4e27d460b40b1834c1d9051a5a61401bf5",
+    "e303f6cca0140c5903c2f95ac9d259ceca3c368d",
+    "6605b71b1f503947cce58b74ce118f7e4495f1ab"
+  ],
+  "facts": [
+    {
+      "id": "THREE_CONTEXTS_SEPARATED",
+      "status": "PASS",
+      "environment": "Retained Timeweb source/panel metadata plus immutable P55 sources",
+      "observed_at_utc": "2026-12-05T19:12:35.145Z",
+      "observation": "Board /shop/ is static-reference HTML; separate native Shop has own root/package; accepted P55/P59 is a third component. The separate Shop actual panel href is confirmed.",
+      "sources": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/baseline/qa74/web-bindings/QA74-LIVE-TARGET-SHOP-ROUTE-V2.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/SITES-READONLY.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/candidate/shop/input-002/COMPONENT-TO-WEBROOT.json"
+      ],
+      "next_step": "Freeze one explicit proposed target mapping; do not merge acceptance across the three contexts."
+    },
+    {
+      "id": "IMMUTABLE_P55_INPUTS",
+      "status": "PASS",
+      "environment": "Local read-only authorized immutable source archives",
+      "observed_at_utc": "2026-12-05T19:37:17.494099+00:00",
+      "observation": "Recomputed archive hashes; 136/136 source members match QA742 manifest and all 46 accepted QA743 native webroot members match the full component. No source body or withheld contact literal copied.",
+      "sources": [
+        "SOURCE-PINS.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/QA742-P55-FULL-SOURCE-INPUT.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/candidate/shop/input-002/COMPONENT-TO-WEBROOT.json"
+      ],
+      "next_step": "Use exact archive/member pins in deployment design; target before hashes and UI delta still required."
+    },
+    {
+      "id": "APPEARANCE_SOURCE_COMPARISON",
+      "status": "PASS",
+      "environment": "Local source-only templates/CSS/JS + retained native manifest",
+      "observed_at_utc": "2026-12-05T19:37:17.494099+00:00",
+      "observation": {
+        "entry_template": "templates/market.php",
+        "root_widget_id": "vss",
+        "required_market_assets": 12,
+        "required_assets_present_in_private_full_source": 12,
+        "safe_portable_assets": 11,
+        "optional_guarded_missing_asset": "/assets/js/vs-hints-ru.min.js",
+        "shop_css": "css/vs-shop.min.css",
+        "sticky_header": true,
+        "catalog_panel_columns": "300px minmax(0,1fr)",
+        "card_columns": {
+          "default": 2,
+          "min_width_640px": 3,
+          "min_width_1000px": 4,
+          "home_min_width_1200px": 5
+        },
+        "product_columns": {
+          "default": 1,
+          "min_width_768px": 2,
+          "min_width_1100px": "minmax(0,1.15fr) minmax(0,1fr) 340px"
+        },
+        "shared_unified_style": "assets/vs-unified-style.min.css",
+        "cta_gradient_hex": [
+          "#6C5CBC",
+          "#5D4DB2"
+        ],
+        "theme_boot_file": "assets/theme-boot.min.js",
+        "theme_tokens_observed": [
+          "dark",
+          "light",
+          "data-theme",
+          "localStorage"
+        ],
+        "admin_shop_css": "admin2/assets/vs-dash-shop.min.css",
+        "admin_theme_shared_variables": [
+          "--acc",
+          "--s0",
+          "--s1",
+          "--s2",
+          "--tx",
+          "--line"
+        ],
+        "appearance_claim": "Preserving this coherent native template/CSS/JS set is supported by source. Pixel equality with the current Board static page or separate native Shop is not established."
+      },
+      "sources": [
+        "APPEARANCE-SOURCE-OBSERVATION.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/QA742-P55-FULL-SOURCE-INPUT.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/QA742-P55-FRONTEND-INPUT.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-NATIVE-SHOP-SOURCE-REFERENCE.json"
+      ],
+      "next_step": "Preserve coherent P55 templates/assets and arrange only missing UI acceptance after route/source candidate freeze. This is not a browser visual PASS."
+    },
+    {
+      "id": "NATIVE_SHOP_HTTP_AND_ADMIN",
+      "status": "PASS",
+      "environment": "QA743 disposable isolated synthetic WSL1; PHP8.3.6 CGI/MySQL8.0.46",
+      "observed_at_utc": "2026-12-05T18:51:52.518580+00:00",
+      "observation": {
+        "stages_passed": 8,
+        "actual_http_requests": 8,
+        "native_api_routes_only": true,
+        "independent_sessions": 2,
+        "simultaneous_php_processes": 2,
+        "cgi_overlap_ns": 120210500,
+        "orders": 1,
+        "order_items": 1,
+        "stock_reserve_rows": 1,
+        "reserved_units": 2,
+        "p55_p59_number_status_match": true,
+        "status": "new",
+        "login_or_otp_not_exercised": true,
+        "full_browser_ui_not_exercised": true
+      },
+      "sources": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/shop/002/QA743-SHOP-RESULT.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/candidate/shop/input-002/COMPONENT-TO-WEBROOT.json"
+      ],
+      "next_step": "Retain PASS for unchanged source/profile; target-specific parity still requires gated evidence, not repetition of old matrix."
+    },
+    {
+      "id": "TARGET_IMPLEMENTATION_AND_EFFECTIVE_DB_RIGHTS",
+      "status": "BLOCKED",
+      "environment": "Timeweb separate Shop test vhost; effective P55 web binding not installed/proven",
+      "observed_at_utc": "2026-12-05T17:16:18.671954+00:00",
+      "observation": "Existing native Shop static input has same server host/port as Board but different schema/principal; own grants, effective native constructor/settings and proposed P55/P59 web identity are not proved. Board wildcard grants do not establish Shop rights.",
+      "sources": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-FACTORY-003.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-SOURCE.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/HOLD-REQUIRED-EVIDENCE.json"
+      ],
+      "next_step": "First owner-review the proposed P55/P59 target mapping. Obtain existing site-specific sanitized source/factory/DB-principal metadata and provider-certified isolated schema mapping; then only own metadata/grants under already confirmed test identity. No connection to an unidentified schema.",
+      "stop_step": "Stopped after source pins/static literal comparison. config/shop.php differs from known reference; alias constructor and effective web input/override chain unresolved. No PDO was opened."
+    },
+    {
+      "id": "FULL_STOREFRONT_UI",
+      "status": "BLOCKED",
+      "environment": "Pinned P55 source design; target/sandbox full UI not accepted",
+      "observed_at_utc": "2026-12-05T19:37:17.494099+00:00",
+      "observation": "Native finite router excludes quote/checkout-info/cart-guest and /market/cart/, /market/done/<checkout_id>/ used by frontend. Full private source has12 required assets; portable archive has11. Withheld source asset contains contact literals and is pointer-only.",
+      "sources": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/commerce-map/QA742-COMMERCE-ROUTE-REPORT.md",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/candidate/shop/AUTHORIZED-FRONTEND-SOURCE.json",
+        "APPEARANCE-SOURCE-OBSERVATION.json"
+      ],
+      "next_step": "Prepare an explicit finite UI routing candidate and safe frontend source decision, with separate delta hashes; test only newly affected UI scope in an authorized synthetic sandbox. Do not blanket expose all handlers.",
+      "stop_step": "Stopped at source-only route/asset reconciliation; no UI router modified and no browser/runtime launched."
+    },
+    {
+      "id": "P55_P59_CODES_AND_SESSION_BINDING",
+      "status": "BLOCKED",
+      "environment": "Proposed P55/P59 test installation; QA743 sessions were seeded",
+      "observed_at_utc": "2026-12-05T18:51:52.518580+00:00",
+      "observation": "P55/P59 uses native lk-enter/admin-login stack and VsMailSystem/bootstrap. Board mail9/9 and Board HTTP login acceptance cannot be relabeled as P55/P59 login-code acceptance.",
+      "sources": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/candidate/shop/input-002/COMPONENT-TO-WEBROOT.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/shop/002/QA743-SHOP-RESULT.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/QA742-P55-FULL-SOURCE-INPUT.json"
+      ],
+      "next_step": "Mail direction must freeze the P55/P59 customer and staff route to closed receiver and external denial; identify an adapter candidate only if source compatibility is actually proved.",
+      "stop_step": "No native P55/P59 OTP/staff login delivery was executed in the accepted Shop scenario."
+    },
+    {
+      "id": "TARGET_TEST_INSTALLATION_ADMISSION",
+      "status": "BLOCKED",
+      "environment": "Selected test Timeweb target design",
+      "observed_at_utc": "2026-12-05T19:37:17.494099+00:00",
+      "observation": "Recommendation supplies a design choice, not present installation/rights. Target PHP/pool, effective DB, background, closed mail and full before/rollback gates remain owned by parallel branches.",
+      "sources": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/READINESS-MATRIX.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/HOLD-REQUIRED-EVIDENCE.json",
+        "IMPLEMENTATION-RECOMMENDATION.json"
+      ],
+      "next_step": "Keep HOLD until mandatory target conditions and the concrete deployment/rollback manifest are evidenced."
+    },
+    {
+      "id": "REAL_PAYMENTS_AND_EXTERNAL_MAIL_EXECUTION",
+      "status": "N/A",
+      "environment": "QA74-5 read-only audit; retained synthetic QA743 payment mode",
+      "observed_at_utc": "2026-12-05T19:37:17.494099+00:00",
+      "observation": "Real payment/mail execution is outside scope; QA743 used on_receipt with provider disabled. This N/A does not waive closed delivery/readiness controls.",
+      "sources": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/evidence/shop/002/QA743-SHOP-RESULT.json"
+      ],
+      "next_step": "Keep both actions disabled; require separate authorization for any future change."
+    }
+  ],
+  "timeweb_requests_by_this_agent": 0,
+  "tests_or_sandbox_reruns": 0,
+  "raw_credentials_config_values_contacts_or_working_rows_published": false
+}

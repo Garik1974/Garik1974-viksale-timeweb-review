@@ -1,0 +1,23 @@
+{
+  "schema": "viksale.qa745.isolation-interpretation/v1",
+  "reviewed_at_utc": "2026-12-05T19:39:59Z",
+  "status": "PASS",
+  "scope": "PUBLIC_PROVIDER_DOCUMENTATION_INTERPRETATION_OF_OBSERVED_PANEL_SETTING",
+  "live_evidence": "SITE-PHP-SETTINGS-READONLY.json",
+  "source_url": "https://timeweb.com/ru/docs/virtualnyj-hosting/rabota-s-sajtom/izolyaciya-sajtov/",
+  "source_type": "Timeweb primary documentation retrieved through web search tool",
+  "documented_behavior": [
+    "The option is described as LSM-based isolation of a site's own directory.",
+    "The provider describes restrictions on file access outside the site directory and on symlinks to external account directories."
+  ],
+  "deployment_implication": "The proposed Board and P55/P59 sets need explicit file/dependency/symlink closure inside their respective approved site roots, or a separately documented provider-supported arrangement.",
+  "inferences_not_measurements": true,
+  "actual_runtime_enforcement_tested": false,
+  "does_not_prove": [
+    "effective worker/pool or UID",
+    "database grants or schema isolation",
+    "SMTP or PHP mail external-delivery denial",
+    "scope of CLI, cron or manually launched consumers"
+  ],
+  "next_step": "Ask for existing provider metadata linking each vhost to the effective isolation scope and whether that scope also applies to CLI/cron; do not change the option or probe another site's files."
+}

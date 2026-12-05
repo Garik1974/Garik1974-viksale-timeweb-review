@@ -1,0 +1,106 @@
+{
+  "schema": "viksale.qa72.harness-independent-source-review/v1",
+  "status": "PASS_SOURCE_ONLY",
+  "task_id": "qa72-apache-browser-route-20261205-002",
+  "source_manifest": {
+    "path": "qa72-route-harness-v2/SOURCE-MANIFEST.json",
+    "bytes": 6046,
+    "sha256": "dd84a40b5525c1be3c6f8e87bbe3c71121cb466df23d7ebf4af1ab2c97bb9245"
+  },
+  "prior_full_source_review": {
+    "path": "qa72/review/QA72-HARNESS-SOURCE-REVIEW.json",
+    "bytes": 12498,
+    "sha256": "8ec8a91f4f64387b9713448fe2839733931088d794e43d238e7647fb4c20707b"
+  },
+  "old_source_manifest": {
+    "path": "qa72-route-harness/SOURCE-MANIFEST.json",
+    "bytes": 6046,
+    "sha256": "12ee451f55977a1a1f68d3578c39d72834a5db293bc4be4285465b48e91ecdbe"
+  },
+  "reviewed_source_files": [
+    {
+      "path": "qa72-route-harness-v2/README.md",
+      "bytes": 12334,
+      "sha256": "fddcdd32ed4215d90ecce38820b36c681c1f9bda26ba0204232c8ad968ad89d1"
+    },
+    {
+      "path": "qa72-route-harness-v2/browser_route.py",
+      "bytes": 15547,
+      "sha256": "203e87402fb48c5a6cf198066f00af0124506007d2405e4c250cc3ad33a937f4"
+    },
+    {
+      "path": "qa72-route-harness-v2/contracts.py",
+      "bytes": 3633,
+      "sha256": "f99d827b84c726280644c5bec10b87a991866e8db68b2d8bf8b81c0bec054662"
+    },
+    {
+      "path": "qa72-route-harness-v2/inbox_entrypoint.py",
+      "bytes": 4735,
+      "sha256": "21cd58502f9a7389bfdfbb083b71ba707b6af7f64cab84590a6d7131568230b4"
+    },
+    {
+      "path": "qa72-route-harness-v2/linux_apache.py",
+      "bytes": 15328,
+      "sha256": "42cdec14e0f5b98b18c8e2c1da1d9f1f214613849f13553049ed2c3dd7c41fc8"
+    },
+    {
+      "path": "qa72-route-harness-v2/loopback_http.py",
+      "bytes": 3925,
+      "sha256": "9636a064fe76fd843eea71d835b559e91bd455f296afcf22494d3a193e4832c1"
+    },
+    {
+      "path": "qa72-route-harness-v2/windows_route.py",
+      "bytes": 24083,
+      "sha256": "b6339b01a51fac0b489e12f95d0325db1e06dc6927b3455f58300acb1636ffa6"
+    },
+    {
+      "path": "qa72-route-harness-v2/wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415"
+    }
+  ],
+  "verified_payload_file_count": 32,
+  "verified_payload_total_bytes": 392378,
+  "changes": {
+    "code_files": [
+      "contracts.py",
+      "inbox_entrypoint.py",
+      "windows_route.py"
+    ],
+    "documentation_file": "README.md",
+    "task_namespace": "001 to 002 only",
+    "bridge_budget_seconds": {
+      "before": 1720,
+      "after": 1400
+    },
+    "entrypoint_timeout_seconds": {
+      "before": 1900,
+      "after": 1600
+    },
+    "root_planned_inbox_timeout_seconds": 1800,
+    "three_code_files_reverse_to_exact_old_bytes": true,
+    "unchanged_other_payload_files": 28
+  },
+  "checks": {
+    "all_32_size_sha256_pins_match": true,
+    "actual_path_set_exact_plus_manifest": true,
+    "seven_python_sources_ast_parse": true,
+    "old_001_manifest_and_all_payload_files_unchanged": true,
+    "http_reserve_60_and_browser_reserve_180_unchanged": true,
+    "full_cleanup_cdp_tls_and_scope_guards_unchanged": true,
+    "all_input_htaccess_demo_js_native_assets_unchanged": true,
+    "all_four_scenario_groups_unchanged": true,
+    "expected_http_observations": 170,
+    "expected_browser_contexts": 2,
+    "no_source_modules_imported_or_runtime_executed_by_reviewer": true
+  },
+  "first_attempt_interpretation": "Run47523550753 rejected the QA72 task manifest before task execution. Workflow setup and Chrome availability verification steps did run; no QA72 Apache/Chrome routing result was produced.",
+  "limits": {
+    "source_review_is_not_actions_pass": true,
+    "native_auth_or_config_readiness_confirmed": false,
+    "whole_page_screenshot_or_dom_equivalence_confirmed": false,
+    "timeweb_php_sql_or_mail_calls_by_reviewer": 0,
+    "protected_config_read_stat_hash_or_execution": false
+  },
+  "concrete_remaining_blockers": []
+}

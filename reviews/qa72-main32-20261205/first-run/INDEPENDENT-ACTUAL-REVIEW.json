@@ -1,0 +1,52 @@
+{
+  "schema": "viksale.qa72.dispatch-rejection-independent-review/v1",
+  "status": "CONFIRMED_REJECTED_BEFORE_TASK_EXECUTION",
+  "run_id": 47523550753,
+  "head_sha": "25decdf6ad64a1f8d86b9e8a9cb0d3009c984d26",
+  "evidence_files": [
+    {
+      "path": "qa72/first-run/actions-artifact.zip",
+      "bytes": 351,
+      "sha256": "55773ee8dc65c1de15dcbba369dfb824971433314f152ed932b915d70c519c4e"
+    },
+    {
+      "path": "qa72/first-run/dispatch-error.json",
+      "bytes": 266,
+      "sha256": "a9421251cffa4deed9994053327e92635c1222dc2688e511cb9a64a557b9b5d9"
+    },
+    {
+      "path": "qa72/first-run/ACTIONS-COMPLETION.json",
+      "bytes": 2547,
+      "sha256": "4c9a3735ee659864f0b006f6ed0bbd7d4d2df6fe31d53cd81e8f971e00b5cdb3"
+    },
+    {
+      "path": "qa72/first-run/PERSISTENCE_MANIFEST.json",
+      "bytes": 830,
+      "sha256": "8c0e9077b9cf477e5707b787c2b4fc370b9f530b24e581b8efded04f064c4fcf"
+    },
+    {
+      "path": "qa72/first-run/ARTIFACT-VERIFICATION.json",
+      "bytes": 644,
+      "sha256": "d6c6ab1d3c486889a2f0a962c2998f735f6847c6930c435a563d3ca7d902da4d"
+    }
+  ],
+  "checks": {
+    "outer_artifact_size_sha256_match": true,
+    "one_zip_member_dispatch_error_only": true,
+    "zip_member_equals_persisted_bytes_exact": true,
+    "run_and_head_match_expected_submission": true,
+    "error_type": "ValueError",
+    "error_range_seconds": [
+      5,
+      1800
+    ],
+    "submitted_timeout_seconds": 2100,
+    "task_did_not_execute": true,
+    "no_routing_results_or_runtime_pass": true,
+    "workflow_setup_steps_did_execute": true,
+    "chrome_availability_verification_setup_step_succeeded": true
+  },
+  "scope": "This confirms a dispatcher input rejection, not an Apache/Chrome test failure. It does not claim that workflow setup or the installed-Chrome verification step was skipped.",
+  "external_calls_or_new_tests_by_reviewer": false,
+  "concrete_evidence_conflicts": []
+}

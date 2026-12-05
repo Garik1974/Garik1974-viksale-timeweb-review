@@ -1,0 +1,29 @@
+{
+  "schema": "viksale.qa72.input-preparation/v1",
+  "status": "PASS_SOURCE_PACKAGE_ONLY",
+  "task_id": "qa72-apache-browser-route-20261205-002",
+  "archive": "qa72-route-inputs.zip",
+  "bytes": 152085,
+  "sha256": "52b07da91e0560912975eba424e98f81443f6a8cccf2579e4350a86342dd0330",
+  "git_blob_sha1": "53d54197e145149a35c7e12666e430d1aa8aeef3",
+  "files": 33,
+  "source_manifest_sha256": "dd84a40b5525c1be3c6f8e87bbe3c71121cb466df23d7ebf4af1ab2c97bb9245",
+  "review_sha256": "86c0a121c3182710b4819d4b0589129bf3ac7b8dd3f8f78ed4a80e85bcc000b4",
+  "python_ast_files": 7,
+  "zip_crc_and_member_bytes_verified": true,
+  "runtime_executed": false,
+  "timeweb_accessed": false,
+  "mail_sent": false,
+  "database_started": false,
+  "bounded_pattern_scan": {
+    "patterns": [
+      "private-key",
+      "github-token",
+      "aws-key",
+      "signed-private-download",
+      "private-config-carrier"
+    ],
+    "findings": []
+  },
+  "secret_scan_universal_guarantee": false
+}

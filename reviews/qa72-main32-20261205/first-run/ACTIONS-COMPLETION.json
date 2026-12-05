@@ -1,0 +1,93 @@
+{
+  "schema": "viksale.qa72.actions-completion/v1",
+  "run_id": 47523550753,
+  "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47523550753",
+  "head_sha": "25decdf6ad64a1f8d86b9e8a9cb0d3009c984d26",
+  "run_attempt": 1,
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-05T13:10:26Z",
+  "updated_at": "2026-12-05T13:11:05Z",
+  "jobs": [
+    {
+      "id": 145684931025,
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Check out the exact submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Set up Python",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Install Playwright and verify Chrome",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Validate dispatch runtime",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Execute manifests submitted through inbox",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 6
+        },
+        {
+          "name": "Add task report to GitHub Actions summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Publish durable results to a per-run branch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8
+        },
+        {
+          "name": "Upload task reports, logs and generated files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9
+        },
+        {
+          "name": "Post Set up Python",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17
+        },
+        {
+          "name": "Post Check out the exact submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19
+        }
+      ]
+    }
+  ],
+  "result_scope": "DISPATCH_REJECTED_BEFORE_TASK_EXECUTION"
+}

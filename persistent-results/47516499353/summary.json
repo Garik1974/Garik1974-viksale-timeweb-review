@@ -1,0 +1,46 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T11:50:43.993092+00:00",
+  "finished_at_utc": "2026-12-05T11:53:09.187496+00:00",
+  "total_duration_seconds": 145.195,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "qa70-three-file-transaction-20261205-001",
+      "name": "Seven private synthetic capture/install and guarded recovery cases",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 145.182,
+      "started_at_utc": "2026-12-05T11:50:44.003193+00:00",
+      "finished_at_utc": "2026-12-05T11:53:09.185467+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa70-three-file-transaction-20261205-001\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/qa70-three-file-transaction-20261205-001/workspace",
+      "stdout": "tasks/qa70-three-file-transaction-20261205-001/stdout.log",
+      "stderr": "tasks/qa70-three-file-transaction-20261205-001/stderr.log",
+      "artifacts": [
+        "tasks/qa70-three-file-transaction-20261205-001/artifacts/QA70-FILESYSTEM-TRANSACTIONS.json",
+        "tasks/qa70-three-file-transaction-20261205-001/artifacts/QA70-LINUX-KERNEL-GUEST.json",
+        "tasks/qa70-three-file-transaction-20261205-001/artifacts/QA70-PACKAGE-RECEIPT.json",
+        "tasks/qa70-three-file-transaction-20261205-001/artifacts/QA70-WINDOWS-TRANSACTION-BRIDGE.json",
+        "tasks/qa70-three-file-transaction-20261205-001/artifacts/VikSale-QA70-Three-file-installation.zip"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

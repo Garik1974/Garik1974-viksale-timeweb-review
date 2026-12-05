@@ -58,8 +58,8 @@
   "remaining": {
     "host_login_acceptance": "PENDING",
     "existing_writer_rights": "NOT_CONFIRMED",
-    "production_mail_transport": "NOT_CONFIGURED_OR_CONFIRMED_BY_THIS_STAGE",
-    "existing_sender_address": "REQUESTED_FROM_OWNER",
+    "production_mail_transport": "PHP_MAIL_EXIM_CANDIDATE_NOT_CONNECTED_OR_DELIVERY_TESTED",
+    "existing_sender_address": "OWNER_CONFIRMED_NO_MAILBOX",
     "database_isolation": "PARTIAL_FROM_QA64",
     "p55_p59_host_order_acceptance": "PENDING",
     "host_patch": "NOT_YET_CONCRETE_PENDING_PRIVATE_INPUTS"
@@ -72,5 +72,11 @@
     "no_live_business_records_migrations_or_grants": true,
     "no_main_domain_or_external_payments": true
   },
-  "next_step": "Identify suitable existing writer connection/rights and selected real mail transport; use owner sender choice; prepare exact host delta and rollback before any new host-write approval."
+  "next_step": "Prepare a direct native PHP mail/Exim adapter without SMTP credentials, identify suitability of existing writer connection/rights, and prepare exact host delta and rollback before any new host-write or one-test-email approval.",
+  "host_mail_account_groups": {
+    "raw_output": "customers",
+    "classification": "NO_DOCUMENTED_ACCOUNT_GROUP_BLOCK_OBSERVED",
+    "mail_sent": false,
+    "delivery_confirmed": false
+  }
 }

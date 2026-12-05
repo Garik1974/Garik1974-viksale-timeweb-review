@@ -1,0 +1,20 @@
+{
+  "schema": "viksale.qa67.host-mail-account-groups/v1",
+  "observed_at_utc": "2026-12-05T09:18:01.386Z",
+  "command": "id -Gn",
+  "raw_group_output": "customers",
+  "newcustomers_group_present": false,
+  "spammers_group_present": false,
+  "classification": "NO_DOCUMENTED_ACCOUNT_GROUP_BLOCK_OBSERVED",
+  "php_mail_invoked": false,
+  "smtp_attempted": false,
+  "message_sent": false,
+  "delivery_confirmed": false,
+  "site_changed": false,
+  "user_reported_existing_sender_mailbox": false,
+  "documentation": [
+    "https://timeweb.com/ru/docs/pochta/osnovnye-voprosy-po-rabote-s-pochtoj/rabota-s-php-mail/",
+    "https://timeweb.com/ru/docs/virtualnyj-hosting/drugie-voprosy-i-instrukcii/rabota-s-agentom-peresylki-soobshchenij-exim/"
+  ],
+  "limits": "Account-group indicator only; web PHP settings, successful queue acceptance, receipt and production sender authentication remain untested."
+}

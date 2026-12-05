@@ -1,0 +1,567 @@
+{
+  "schema": "viksale.qa748.scenario/v1",
+  "case": "candidate-race",
+  "status": "BLOCKED",
+  "started_utc": "2026-12-05T22:20:55.477218+00:00",
+  "checkout_commit": "abbae8a394e5214379e843270056e7b28ebdfcb7",
+  "steps": [
+    {
+      "step": "CUSTOMER_NATIVE_FORM",
+      "status": "BLOCKED",
+      "started_utc": "2026-12-05T22:21:01.576688+00:00",
+      "attempted": true,
+      "reason": "WEBDRIVER_COMMAND_FAILED",
+      "finished_utc": "2026-12-05T22:21:01.906934+00:00"
+    }
+  ],
+  "environment": "EXISTING_UBUNTU_2404_COMPONENTS_OWNED_FRESH_MYSQL_NATIVE_CGI_CHROME",
+  "installations": 0,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "access_policy_changed": false,
+  "default_device_policy_deployed": false,
+  "full_order_chain_repeated": false,
+  "historical_order_003_preserved": true,
+  "sources": {
+    "qa745_commit": "091b28cd09cf3536104310331c02996f45da9808",
+    "commerce_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+    "full_source_outer_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+    "full_source_inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+    "full_source_files": 136,
+    "accepted_native_overlap": 46,
+    "native_runtime_sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80",
+    "application_bytes_modified": true,
+    "original_contact_bearing_source_republished": false,
+    "synthetic_sql_supplement_explicit": true,
+    "target_schema_compatibility": "BLOCKED",
+    "native_baseline_verified_files": 136,
+    "candidate_files": 140,
+    "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "candidate_changes": [
+      {
+        "path": "lib/VsPublicBrowse.php",
+        "operation": "replace",
+        "before_sha256": "cd2ee989336725dc9f544668ff57da34c0c76760af2a9905d70beb8d0ae7b37c",
+        "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4",
+        "bytes": 8187,
+        "source": "QA748 authored narrow edit over immutable QA747; see QA748-DELTA.json"
+      },
+      {
+        "path": "api/v7/admin-dash.php",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 29974,
+        "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0",
+        "kind": "exact native dependency recovery",
+        "source_evidence": "panel/SOURCE-PINS.json"
+      },
+      {
+        "path": "lib/dash/VsDashLegacy.php",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 5808,
+        "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61",
+        "kind": "exact native dependency recovery",
+        "source_evidence": "panel/SOURCE-PINS.json"
+      },
+      {
+        "path": "admin2/assets/viksale-logo-text-293x88-light.png",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 21173,
+        "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+        "kind": "exact native appearance dependency recovery",
+        "source_evidence": "appearance/SOURCE-PINS.json"
+      },
+      {
+        "path": "admin2/assets/viksale-logo-text-293x88.png",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 28332,
+        "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+        "kind": "exact native appearance dependency recovery",
+        "source_evidence": "appearance/SOURCE-PINS.json"
+      },
+      {
+        "path": "js/vs-shop.min.js",
+        "operation": "replace",
+        "before_sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+        "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+        "bytes": 138610,
+        "source": "QA748 authored narrow edit over immutable QA747; see QA748-DELTA.json"
+      }
+    ],
+    "source_lineage_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "native_auth_code_modified": false,
+    "synthetic_media_fixtures": [
+      {
+        "path": "uploads/biz/p/qa32-sample.webp",
+        "bytes": 448,
+        "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+        "kind": "explicit synthetic test media; not native product visual"
+      }
+    ]
+  },
+  "phase": "SYNTHETIC_PRINCIPAL_AND_PRIVATE_CONFIG",
+  "fixture": {
+    "fresh_database": true,
+    "source_ddl_count": 27,
+    "auth_create_tables": 5,
+    "explicit_synthetic_users_supplement": true,
+    "native_users_migration_claimed": false,
+    "synthetic_accounts": 2,
+    "customer_verified_contact": true,
+    "staff_role": "moderator",
+    "staff_active_pass": true,
+    "setup_mode": false,
+    "sms_enabled": false,
+    "staff_policy_measured_from_synthetic_database": true,
+    "staff_policy": "EXPLICIT_NATIVE_PASSWORD_AND_OWN_LOGIN_OTP",
+    "additional_owner_device_challenge": false,
+    "default_device_policy_001_result": "BLOCKED_NOT_REPLACED",
+    "native_security_code_changed": false,
+    "seeded_sessions": false,
+    "initial_session_files": 0,
+    "payment": "on_receipt_only",
+    "online_payment_flags_disabled": true,
+    "database_transport": "LITERAL_IPV4_LOOPBACK",
+    "credentials_exported": false,
+    "sql_ledger": [
+      {
+        "source": "ddl/qa33/biz_install.sql",
+        "sha256": "3ecb76358e6727acbaa19d45b698c6d792c19cea362a3e744cdb9b59735a144a"
+      },
+      {
+        "source": "ddl/qa33/shop_install.sql",
+        "sha256": "f95cd731b4ae481f79ad229260f374aed3cc14fa93c425819486be534924f23d"
+      },
+      {
+        "source": "ddl/qa33/shop_brand_install.sql",
+        "sha256": "3d63ece79c5a973c6230913af7681beac038e42354c356216a251340fdeef8fb"
+      },
+      {
+        "source": "ddl/qa33/core-dependencies.sql",
+        "sha256": "6af895da8c0a21af77aaeb5f9b8b0160e90ee1515f0847a3de05a64679221e02"
+      },
+      {
+        "source": "ddl/qa33/note.sql",
+        "sha256": "8aecac5130fad18c664f32143b976f6de058140f433db60b984def295cb87311"
+      },
+      {
+        "source": "ddl/qa33/case.sql",
+        "sha256": "20b21aca08e99fcc9d00a0f72053af7a542b00c28a2ef7ab5a1c17bf3f2245f7"
+      },
+      {
+        "source": "ddl/qa33/complaints-structure.sql",
+        "sha256": "921d1f47d0e51e56086b88c544d17ebab45a4d1db3d4c9d01d6af28bf3022399"
+      },
+      {
+        "source": "ddl/qa33/local-synthetic-seed.sql",
+        "sha256": "65fa83e0b81c970e32dbd6b713b33120cdf56bc69d33ee9a5cf240d0a805c768"
+      },
+      {
+        "source": "ddl/qa63-users.sql",
+        "sha256": "e0b7db5a86c8bcf24877588f3fc27be495afbda21ff92b5bec541e9fdfe85035"
+      },
+      {
+        "source": "ddl/qa58/admins.sql",
+        "sha256": "2b8a5e936b7368974a9625f875707ee0bd9d65ff3bfb4c53939e44c54fc8a577"
+      },
+      {
+        "source": "ddl/qa58/vs_admin_roles.sql",
+        "sha256": "9b0212e6726bc9c71c5db3adcf959b4bf292c35564b0eca1746d3a7e3801df90"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_devices.sql",
+        "sha256": "e8eff0cdb9171b4a8d7d9a6e605e8570bf27b4257eab8bfb95251717d088d5b6"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_log.sql",
+        "sha256": "6b7eb05b0a8c04303973dfca242212a8ec04e6bcf541bf5591667bf1b84b6d0a"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_login_codes.sql",
+        "sha256": "14d6c99ccc37062223ac9b9ccb4953cacd379e9984769df87f1590cd102e021c"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_login_fail.sql",
+        "sha256": "7d986bb6d96459390363398d63c1ca270862bbddbab3f37565cff4fc2851258d"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_owner_audit.sql",
+        "sha256": "430951bcf003fe84d6e1a6a91e34cad68ebf5248b4a8edad794b64a944fa6914"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_settings.sql",
+        "sha256": "206a9bf63b66e2d04d2ffde9d11e212afdd54e935b0fd5b10bb19b87ab190663"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_staff.sql",
+        "sha256": "7313683361ff1002ce91cbfdcc7f851a469bfdcdfa5e2eac2b032eccbec5b17d"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_ack.sql",
+        "sha256": "1666b74730284dc53a2f227b3e88151e617ea26e7aa1d356539e9fba69a6cd56"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_events.sql",
+        "sha256": "68acc7663f25e1c5e09f9ee9c4051f214d2a64cb41e887befc0cac2b4fd178d5"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_geo.sql",
+        "sha256": "3fb9dcfce3b981c025fe79a461170c09cc165ef0d24352532e24c6c73edd3180"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_links.sql",
+        "sha256": "01582d14826934a93acc223824c358223b4dc610981ee92f078fa0860dc2028d"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_owner_reset.sql",
+        "sha256": "1eaf7730471fd9daab9784ca74f384634a3932f9e4c02f3e85e54583eca46afe"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_passes.sql",
+        "sha256": "46613a140211dc1e849d2646f0fecc25dcedd36d341c16a76999386ec0d615db"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_pwver.sql",
+        "sha256": "44326f848b4692d3bdc69de368552778bb31dbe3a386b28dae0a1f76bf7a65f7"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_sessions.sql",
+        "sha256": "693a0aa89a01e81b4887051c45042f33170ade85ff8ae8512a0211ae56c078aa"
+      },
+      {
+        "source": "ddl/qa72-synthetic.sql",
+        "sha256": "fff309c1dd7099686201c07232222369ef26db3b0053f30edb0cb11c63ff91a2"
+      },
+      {
+        "test_attachment": "customer-auth-ddl.sql",
+        "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2"
+      },
+      {
+        "test_attachment": "synthetic-fixture-supplement.sql",
+        "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b"
+      }
+    ]
+  },
+  "environment_versions": {
+    "php_cli": {
+      "version": "8.3.6",
+      "sapi": "cli",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "host_ini_loaded": false
+    },
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "php_lint_files": 47
+  },
+  "database_isolation": {
+    "fresh_private_datadir": true,
+    "scenario": "candidate-race",
+    "database_fingerprint": "586ef7c380a93414b1b6d218c8e3ffb4a535380ac01b74e662d76be7c5665976",
+    "shared_with_other_scenario": false
+  },
+  "mail_preflight": {
+    "schema": "viksale.qa746.mail-preflight/v1",
+    "php": "8.3.6",
+    "sapi": "cgi-fcgi",
+    "modules": {
+      "PDO": true,
+      "pdo_mysql": true,
+      "mbstring": true,
+      "ctype": true,
+      "json": true,
+      "session": true,
+      "hash": true,
+      "openssl": true,
+      "filter": true,
+      "fileinfo": true,
+      "iconv": true,
+      "sodium": true
+    },
+    "sodium_secretbox": true,
+    "disabled_functions": {
+      "mail": true,
+      "mb_send_mail": true,
+      "fsockopen": true,
+      "pfsockopen": true,
+      "stream_socket_client": true,
+      "stream_socket_server": true,
+      "stream_socket_accept": true,
+      "socket_create": true,
+      "socket_create_listen": true,
+      "socket_connect": true,
+      "socket_send": true,
+      "socket_sendto": true,
+      "socket_sendmsg": true,
+      "curl_exec": true,
+      "curl_multi_exec": true,
+      "exec": true,
+      "passthru": true,
+      "shell_exec": true,
+      "system": true,
+      "popen": true,
+      "proc_open": true,
+      "pcntl_exec": true
+    },
+    "allow_url_fopen_disabled": true,
+    "allow_url_include_disabled": true,
+    "sendmail_path_disabled": true,
+    "adapter_selected": true,
+    "local_fifo_pair_type_owner_mode": true,
+    "purposes": {
+      "customer": {
+        "allowed_synthetic_policy": true,
+        "outside_allowlist_denied": true,
+        "cross_purpose_denied": true,
+        "outside_send_denied_before_transport": true,
+        "external_domain_denied": true
+      },
+      "staff": {
+        "allowed_synthetic_policy": true,
+        "outside_allowlist_denied": true,
+        "cross_purpose_denied": true,
+        "outside_send_denied_before_transport": true,
+        "external_domain_denied": true
+      }
+    },
+    "outbound_transport_calls": 0,
+    "receiver": {
+      "transport": "LOCAL_FIFO_RECEIVER",
+      "address_family": "NONE",
+      "tcp_listener": false,
+      "relay": false,
+      "forwarding": false,
+      "queue_or_spool": false,
+      "persistent_message_storage": false,
+      "directory_owner_matches_runtime": true,
+      "directory_mode_private": true,
+      "private_fifo_pairs_verified": true,
+      "channels_created": 1,
+      "accepted_by_purpose": {
+        "auth_code": 0,
+        "login_code": 0
+      },
+      "rejected": 0,
+      "protocol_errors": 0,
+      "native_calls": [],
+      "otp_storage": "RAM_ONLY",
+      "raw_mail_or_otp_exported": false
+    },
+    "native_call_source_pin_confirmed": true,
+    "scope": "PHP web-CGI transport capabilities plus closed FIFO receiver; no host-wide kernel firewall claim",
+    "observed_at_utc": "2026-12-05T22:21:00.834766+00:00",
+    "status": "PASS"
+  },
+  "reason": "WEBDRIVER_COMMAND_FAILED",
+  "runtime_phase": "RUNTIME_READY_FOR_FIXTURE",
+  "browser_receipts": [
+    {
+      "actor": "customer",
+      "http": [
+        {
+          "actor": "customer",
+          "path": "/login",
+          "method": "GET",
+          "action": null,
+          "request_t": 84.014695,
+          "failed": true,
+          "canceled": false,
+          "finished_t": 84.150737
+        },
+        {
+          "actor": "customer",
+          "path": "/login",
+          "method": "GET",
+          "action": null,
+          "request_t": 84.206735,
+          "failed": true,
+          "canceled": false,
+          "finished_t": 84.244237
+        },
+        {
+          "actor": "customer",
+          "path": "/login",
+          "method": "GET",
+          "action": null,
+          "request_t": 84.276679,
+          "failed": true,
+          "canceled": false,
+          "finished_t": 84.306704
+        }
+      ],
+      "http_truncated": false,
+      "observations": {
+        "clock": "DOCUMENT_PERFORMANCE_TIME",
+        "errors": [],
+        "resources": [],
+        "rows": []
+      },
+      "observation_scope": "CURRENT_DOCUMENT_ONLY",
+      "browser_javascript_errors": [],
+      "browser_javascript_error_count": 0,
+      "browser_javascript_errors_truncated": false,
+      "versions": {
+        "browser": "158.0.8127.88",
+        "driver": "158.0.8127.88",
+        "automation": "W3C WebDriver HTTP through Python standard library",
+        "responsive_emulation": true,
+        "physical_phone": false,
+        "chrome_sandbox": "disabled inside disposable owned GitHub VM; no host sandbox claim"
+      },
+      "transport": {
+        "mode": "FIXED_CONNECT_PROXY_TO_OWNED_IPV4_LOOPBACK",
+        "allowed_target": "qa746-shop.example.test:443",
+        "accepted_connections": 0,
+        "denied_other_connections": 0,
+        "forwarded_nonloopback": 0,
+        "tls_exception": "ONLY_OWNED_CERTIFICATE_SPKI",
+        "host_wide_kernel_firewall_claimed": false
+      }
+    }
+  ],
+  "safe_php_diagnostics": {
+    "sqlstates": [],
+    "vendor_numbers": [],
+    "labels": [],
+    "raw_log_exported": false,
+    "messages_paths_query_values_exported": false
+  },
+  "database_postconditions": {
+    "orders": [],
+    "counts": {
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0
+    },
+    "concurrency_test_repeated": false,
+    "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+  },
+  "native_http": {
+    "requests": 1,
+    "all_source_pins_match": true,
+    "unknown_includes": 0,
+    "fatal_requests": 0,
+    "profiles": [
+      [
+        "8.3.6",
+        "cgi-fcgi"
+      ]
+    ],
+    "included_source_paths_union": [],
+    "traces": [
+      {
+        "event": "HTTP_FINISH",
+        "path": "/__qa746_preflight.php",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 0
+      }
+    ],
+    "traces_truncated": false,
+    "environment_PASS_scope": "input/runtime/local delivery only; browser scenarios have independent step statuses"
+  },
+  "mail_events": [
+    {
+      "event": "MAIL_DENIED",
+      "purpose": "auth_code",
+      "reason": "RECIPIENT_OR_PURPOSE",
+      "before_transport": true
+    },
+    {
+      "event": "MAIL_DENIED",
+      "purpose": "login_code",
+      "reason": "RECIPIENT_OR_PURPOSE",
+      "before_transport": true
+    }
+  ],
+  "mail_receiver": {
+    "transport": "LOCAL_FIFO_RECEIVER",
+    "address_family": "NONE",
+    "tcp_listener": false,
+    "relay": false,
+    "forwarding": false,
+    "queue_or_spool": false,
+    "persistent_message_storage": false,
+    "directory_owner_matches_runtime": true,
+    "directory_mode_private": true,
+    "private_fifo_pairs_verified": true,
+    "channels_created": 1,
+    "accepted_by_purpose": {
+      "auth_code": 0,
+      "login_code": 0
+    },
+    "rejected": 0,
+    "protocol_errors": 0,
+    "native_calls": [],
+    "otp_storage": "RAM_ONLY",
+    "raw_mail_or_otp_exported": false
+  },
+  "gateway": {
+    "application_route_delta_pinned": true,
+    "requests": 0,
+    "request_capture_limit": 800,
+    "request_capture_truncated": false,
+    "rows": [],
+    "rows_truncated": false,
+    "changed_static_assets": [],
+    "errors": [],
+    "error_diagnostics": [],
+    "listener_queue_size": 128,
+    "tls_handshake_in_worker": true,
+    "tls_handshake_timeout_seconds": 8,
+    "native_index_unchanged": true,
+    "missing_api_routes_added": false,
+    "direct_handler_fallbacks_added": false
+  },
+  "source_after_run": {
+    "files": 141,
+    "all_exact": true,
+    "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+  },
+  "cleanup": {
+    "native": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true
+    },
+    "browsers_closed": true,
+    "browser_details": [
+      {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      }
+    ],
+    "staging_removed": true,
+    "completed": true
+  },
+  "terminated": false,
+  "finished_utc": "2026-12-05T22:21:03.240799+00:00"
+}

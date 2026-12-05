@@ -1,0 +1,153 @@
+{
+  "schema": "viksale.qa748.regression/v1",
+  "status": "BLOCKED",
+  "started_utc": "2026-12-05T22:20:38.847150+00:00",
+  "checkout_commit": "abbae8a394e5214379e843270056e7b28ebdfcb7",
+  "installations": 0,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "fresh_database_per_case": true,
+  "order_qa747_003_preserved": true,
+  "full_order_chain_repeated": false,
+  "cases": [
+    {
+      "case": "baseline-race",
+      "return_code": 2,
+      "timed_out": false,
+      "status": "BLOCKED",
+      "primary_path": "baseline-race/QA748-SCENARIO.json",
+      "primary_bytes": 17664,
+      "primary_sha256": "cbbddba2c7e8ddd8f4b894e58e7c5a90aedf9cef6cab4709632af662a3019f78",
+      "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+      "steps": 1,
+      "step_statuses": {
+        "CUSTOMER_NATIVE_FORM": "BLOCKED"
+      },
+      "cleanup": {
+        "native": {
+          "attempted": true,
+          "processes_stopped": true,
+          "private_tree_removed": true,
+          "otp_ram_cleared": true
+        },
+        "browsers_closed": true,
+        "browser_details": [
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          }
+        ],
+        "staging_removed": true,
+        "completed": true
+      }
+    },
+    {
+      "case": "candidate-race",
+      "return_code": 2,
+      "timed_out": false,
+      "status": "BLOCKED",
+      "primary_path": "candidate-race/QA748-SCENARIO.json",
+      "primary_bytes": 18540,
+      "primary_sha256": "1f3b636490886dc67c0964a6c4b23216a39d994fbd3f2f993eccd5204747b872",
+      "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+      "steps": 1,
+      "step_statuses": {
+        "CUSTOMER_NATIVE_FORM": "BLOCKED"
+      },
+      "cleanup": {
+        "native": {
+          "attempted": true,
+          "processes_stopped": true,
+          "private_tree_removed": true,
+          "otp_ram_cleared": true
+        },
+        "browsers_closed": true,
+        "browser_details": [
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          }
+        ],
+        "staging_removed": true,
+        "completed": true
+      }
+    },
+    {
+      "case": "summary",
+      "return_code": 2,
+      "timed_out": false,
+      "status": "BLOCKED",
+      "primary_path": "summary/QA748-SCENARIO.json",
+      "primary_bytes": 18581,
+      "primary_sha256": "de33cc4d81418b688d4a619491e3eab423881153399cebfa61f2990c9f5301a9",
+      "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+      "steps": 1,
+      "step_statuses": {
+        "SUMMARY_ASYMMETRIC_SYNTHETIC_BUSINESS_FIXTURE": "PASS"
+      },
+      "cleanup": {
+        "native": {
+          "attempted": true,
+          "processes_stopped": true,
+          "private_tree_removed": true,
+          "otp_ram_cleared": true
+        },
+        "browsers_closed": true,
+        "browser_details": [
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          }
+        ],
+        "staging_removed": true,
+        "completed": true
+      }
+    },
+    {
+      "case": "p59",
+      "return_code": 2,
+      "timed_out": false,
+      "status": "BLOCKED",
+      "primary_path": "p59/QA748-SCENARIO.json",
+      "primary_bytes": 18541,
+      "primary_sha256": "6293f38b213bbb3c05ddc9b15fcc4eabdce53e043ca72097f11967c0a998ad12",
+      "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+      "steps": 1,
+      "step_statuses": {
+        "STAFF_NATIVE_FORM": "BLOCKED"
+      },
+      "cleanup": {
+        "native": {
+          "attempted": true,
+          "processes_stopped": true,
+          "private_tree_removed": true,
+          "otp_ram_cleared": true
+        },
+        "browsers_closed": true,
+        "browser_details": [
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          }
+        ],
+        "staging_removed": true,
+        "completed": true
+      }
+    }
+  ],
+  "input_bundle": {
+    "bytes": 254684,
+    "sha256": "7d7d89bc56f42448f4f99307f44a641e5d3a67cf3876f1489a4f3d1f49037f4b"
+  },
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "baseline_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "owned_package_removed": true,
+  "finished_utc": "2026-12-05T22:21:21.109464+00:00"
+}

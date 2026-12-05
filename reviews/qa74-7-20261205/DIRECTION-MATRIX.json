@@ -1,0 +1,101 @@
+{
+  "schema": "viksale.qa747.direction-matrix/v2",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "rows": [
+    {
+      "id": 1,
+      "title": "Расчёт П55",
+      "author": "quote",
+      "status": "PASS",
+      "scope": "Родной quote подключён в dispatcher; числовой контракт измерен. Прежняя остановка 404 устранена.",
+      "evidence": [
+        "quote/REPORT.md",
+        "quote/QUOTE-CONTRACT.json",
+        "evidence/003/QA747-EXECUTOR-RESULT.json"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Родная панель П59",
+      "author": "panel",
+      "status": "PASS",
+      "scope": "Родные admin-dash/Legacy восстановлены. Orders и Today проверены с указанными первичками; полнота метрик отдельно открыта.",
+      "evidence": [
+        "panel/SOURCE-PINS.json",
+        "panel/COMPATIBILITY.json",
+        "evidence/001/QA747-EXECUTOR-RESULT.json",
+        "evidence/003/QA747-EXECUTOR-RESULT.json"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "П55 после входа",
+      "author": "quote",
+      "status": "PASS",
+      "scope": "Штатная сессия, собственный me и инициализация VSL/VSS/root в чистом Chrome на закреплённой ревизии.",
+      "evidence": [
+        "readiness/RESULT-001.json",
+        "evidence/003/QA747-EXECUTOR-RESULT.json"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Оформление П55/П59",
+      "author": "panel",
+      "status": "BLOCKED",
+      "scope": "Исходные логотипы восстановлены; desktop/mobile и CSS измерены по прогонам. Два auth-ресурса, принятая зелёная тема и эталон отсутствуют.",
+      "evidence": [
+        "appearance/REPORT.md",
+        "appearance/MISSING-INPUTS.json",
+        "appearance/RUNTIME-RESOURCES.json"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Исходная политика нового устройства П59",
+      "author": "device",
+      "status": "BLOCKED",
+      "scope": "Native contract и отдельный draft подготовлены. Исполняемая исходная migration scope=device в проверенном комплекте не найдена; draft не включён в runtime.",
+      "evidence": [
+        "device/REPORT.md",
+        "device/FINDINGS.json",
+        "device/MAIL-PREFLIGHT-CONTRACT.json"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Сквозной заказ",
+      "author": "quote",
+      "status": "PASS",
+      "scope": "Два native входа в раздельных сессиях, COD, П55/П59/SQL один номер/status/qty — только внутри одного указанного запуска. Быстрая навигация остаётся отдельным открытым дефектом.",
+      "evidence": [
+        "e2e/REPORT.md",
+        "STEP-MATRIX.json",
+        "evidence/003/QA747-EXECUTOR-RESULT.json"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Условия хостинга",
+      "author": "device",
+      "status": "PASS",
+      "scope": "Подготовлен один список шести прежних квитанций с критериями. Целевых условий закрыто 0/6, Timeweb HOLD.",
+      "evidence": [
+        "hosting/REQUIRED-TIMEWEB-RECEIPTS.json",
+        "independent/DEVICE-HOSTING-CROSS-REVIEW.json"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Независимая сверка",
+      "author": "device; cross-review panel",
+      "status": "PASS",
+      "scope": "Сверка происхождения, хешей, среды, первичек, матриц и ограничений; PASS review не означает полный допуск кандидата.",
+      "evidence": [
+        "independent/FINAL-REVIEW.json",
+        "independent/DEVICE-HOSTING-CROSS-REVIEW.json"
+      ]
+    }
+  ],
+  "Timeweb": "HOLD_UNCHANGED"
+}

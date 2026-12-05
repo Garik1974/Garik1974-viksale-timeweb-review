@@ -1,0 +1,124 @@
+{
+  "schema": "viksale.qa747.device-hosting-cross-review/v1",
+  "status": "PASS",
+  "status_scope": "Independent review of direction5/7 source conclusions and receipt list, not execution of device policy or closure of Timeweb gates.",
+  "reviewer": "/root/panel",
+  "authors_reviewed": [
+    "/root/device"
+  ],
+  "author_of_reviewed_device_or_hosting_files": false,
+  "own_panel_appearance_excluded": true,
+  "completed_at_utc": "2026-12-05T21:17:49.047537+00:00",
+  "completed_at_moscow": "2026-12-06T00:17:49.047537+03:00",
+  "baseline_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "source_baseline_commit": "091b28cd09cf3536104310331c02996f45da9808",
+  "reviewed_files": [
+    {
+      "path": "device/REPORT.md",
+      "bytes": 12835,
+      "sha256": "332fb994585f7e7279587af556cd1dedfeb77b0e846e5632cdd14e2632edc6d2"
+    },
+    {
+      "path": "device/FINDINGS.json",
+      "bytes": 7891,
+      "sha256": "d474c89762ceb5d3da7727ec8f65cc3220e596deab6f9fc98cc82b40622423d0"
+    },
+    {
+      "path": "device/ORIGIN-SEARCH.json",
+      "bytes": 25534,
+      "sha256": "39a5068c616baea6709b6eeed0a83f7308331756c9dbdc3bd210afc99219ba6f"
+    },
+    {
+      "path": "device/MAIL-PREFLIGHT-CONTRACT.json",
+      "bytes": 3509,
+      "sha256": "bdff81adbbb25d5606ed97887f65d232609c3c06abac2ce8a47b22776b2e0776"
+    },
+    {
+      "path": "device/device-policy-fixture.sql",
+      "bytes": 1177,
+      "sha256": "206e62a4e72220078c75ac4bda262164c84dd836036b612b52509e5b6de524a5"
+    },
+    {
+      "path": "hosting/REQUIRED-TIMEWEB-RECEIPTS.json",
+      "bytes": 29940,
+      "sha256": "71f524a08160d0ae4672a95afae0da1db26b4f86972b50921080b756c3ed633c"
+    },
+    {
+      "path": "hosting/REPORT.md",
+      "bytes": 10866,
+      "sha256": "a97993b515228f108e9bf2f9e8cc56eaa84c3b5351eb27096426609a5c886372"
+    }
+  ],
+  "checks": [
+    {
+      "id": "DEVICE_SOURCE_POLICY",
+      "status": "PASS",
+      "finding": "Native admin-login/Guard/Access source confirms default sec_dev_code=1, unchanged password/role/pass checks, device-code persistence before delivery, primary owner mail channel, pending dev=1, scope=device verification and replacement of own staff login OTP by the owner challenge.",
+      "basis": "Pinned full136 native PHP; QA746 environment-002/POLICY-AND-001-STOP.md and NEXT-STEPS.json"
+    },
+    {
+      "id": "MIGRATION_SCOPE_AND_ORIGIN",
+      "status": "PASS",
+      "finding": "The reports limit absence to named authorized archives and63 SQL files at exact COPY origin00d76fdd. Fresh independent reads of dash59_install,sec59_install,registration_18-10_sms_email_install,profile_install,security_install match the listed Git blobs. dash59_install has the old5-value ENUM; the P47 email_verified_at ALTER is commented and conditional. No absolute historical inexistence or completed migration is claimed.",
+      "basis": "DEVICE-HOSTING-ORIGIN-READBACK.json",
+      "limitation": "The entire63-file search was not independently repeated; coverage metadata and critical source claims were checked."
+    },
+    {
+      "id": "DRAFT_FIXTURE_AND_MAIL_ROUTE",
+      "status": "PASS",
+      "finding": "The SQL file is explicitly a synthetic contract proposal, adding only the native device literal and settings. The preflight is PREPARED_NOT_EXECUTED and distinguishes owner_device_code from staff_login_code by exact recipient and native caller stack even though both use native kind=login_code. vsagLoginAlert cannot be counted as OTP. No owner role, session, code or trusted-device bypass is seeded.",
+      "basis": "device-policy-fixture.sql; MAIL-PREFLIGHT-CONTRACT.json; unchanged native-observer.php"
+    },
+    {
+      "id": "NO_PROMOTION_OF_OWN_OTP_PASS",
+      "status": "PASS",
+      "finding": "Device draft is absent from input attachment001. Primary runtime001 measures moderator+active pass, setup_mode=false, EXPLICIT_NATIVE_PASSWORD_AND_OWN_LOGIN_OTP and additional_owner_device_challenge=false. Default device result remains BLOCKED; prior500 explanation remains source inference, not a measured SQLSTATE.",
+      "basis": "evidence/001/QA747-EXECUTOR-RESULT.json#/native/fixture; submission/INPUT-RECEIPT.json; QA746 pinned policy report"
+    },
+    {
+      "id": "EXACT_SIX_TIMEWEB_GATES",
+      "status": "PASS",
+      "finding": "TW-01 throughTW-06 gate IDs and order exactly match QA745 mandatory_gate_ids. The22 cited baseline files and matrix match their pinned local byte counts/SHA-256; there are6 BLOCKED receipts and0 newly closed gates.",
+      "baseline_gate_count": 6,
+      "baseline_closed_count": 0,
+      "receipt_gate_count": 6,
+      "receipt_closed_count": 0
+    },
+    {
+      "id": "HOSTING_BOUNDARIES_PRESERVED",
+      "status": "PASS",
+      "finding": "Configured PHP8.4+ionCube/isolation are kept separate from effective worker version/SAPI/modules and actual DB/mail boundaries. Separate installed Shop and proposed P55/P59 contexts are not merged. Historical consumer/backup/restore observations do not close full target registry, release or rollback gates. Each receipt has source, missing fact and acceptance criterion.",
+      "basis": "QA745 live settings/isolation, background snapshot, READINESS-MATRIX; hosting/REQUIRED-TIMEWEB-RECEIPTS.json"
+    },
+    {
+      "id": "NO_NEW_TARGET_ACTION",
+      "status": "PASS",
+      "finding": "The output is a prepared receipt list, not an outgoing provider message or an executed target probe. No Timeweb access, database connection, mail/payment or target mutation was performed for this cross-review; the reviewed direction records all such action counts as0.",
+      "actions_in_reviewed_hosting_file": {
+        "new_live_timeweb_reads": 0,
+        "target_application_calls": 0,
+        "database_connections": 0,
+        "target_changes": 0,
+        "provider_messages_sent": 0,
+        "external_mail": 0,
+        "payments": 0
+      }
+    }
+  ],
+  "blocking_findings": [],
+  "reported_limitations": [
+    "The63-file origin absence search remains bounded to its named scope; this reviewer freshly challenged5 critical SQL sources.",
+    "The synthetic fixture and owner-device preflight remain drafts. No default-policy browser PASS is created by this review.",
+    "No fresh Timeweb fact is created. All6 original gates remain BLOCKED and Timeweb remains HOLD."
+  ],
+  "Timeweb": "HOLD_UNCHANGED",
+  "reviewer_actions": {
+    "local_source_and_evidence_reads": true,
+    "exact_github_sql_file_reads": 5,
+    "application_or_database_execution": 0,
+    "timeweb_requests": 0,
+    "external_mail": 0,
+    "payments": 0,
+    "device_or_hosting_files_modified": 0
+  }
+}

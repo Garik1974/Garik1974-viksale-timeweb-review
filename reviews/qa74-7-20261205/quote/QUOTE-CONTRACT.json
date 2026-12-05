@@ -1,0 +1,131 @@
+{
+  "schema": "viksale.qa747.quote-contract/v1",
+  "derivation": "Exact authorized native handlers and UI; no new calculator implementation",
+  "chain": [
+    "templates/market.php data-api",
+    "js/vs-shop.min.js vCart -> quote -> post",
+    "index.php vsBrowseRoute/vsBrowseDispatch",
+    "api/v7/shop.php $MAP[quote] -> vssA_quote",
+    "api/v7/_shop_lib.php vssQuote -> vssQuotePublic",
+    "_lk_common.php vslOk"
+  ],
+  "request": {
+    "method": "POST",
+    "path": "/api/v7/shop/quote",
+    "headers": {
+      "Content-Type": "application/json",
+      "X-CSRF-Token": "native current-session CSRF value; never persist"
+    },
+    "body": {
+      "sel": "map keyed by numeric company ID; delivery/pay/promo codes only, sanitized by vssSelClean",
+      "city": "string sanitized by vslText max60",
+      "items": "guest only: max100 entries; pid>0, qty clamped1..999, on boolean; authenticated caller ignores supplied items and uses own DB cart"
+    },
+    "max_json_bytes": 65536
+  },
+  "response": {
+    "status": 200,
+    "shape": {
+      "groups": "array of {cid,seller,items,delivery_opts,pay_opts,delivery,pay,promo,total}",
+      "totals": [
+        "n",
+        "items_full",
+        "disc",
+        "promo",
+        "delivery",
+        "total"
+      ],
+      "stage": "native vssStage, COD fixture2",
+      "changed": "native correction message",
+      "quote_id": "16 hex characters computed from server totals and group choices"
+    },
+    "items": [
+      "pid",
+      "group_id",
+      "title",
+      "variant",
+      "img",
+      "price",
+      "old",
+      "qty",
+      "stock",
+      "on",
+      "price_changed",
+      "price_was"
+    ],
+    "money": "server integer kopecks internally; public rubles via vsbRub",
+    "privacy": "vssQuotePublic removes per-group underscore fields and top-level _total_kop"
+  },
+  "calculation": {
+    "product_visibility": "vssProducts current active/visible products and eligible sellers",
+    "price": "vssPrices server values, never request unit prices",
+    "availability": "vssAvail; quantity clamped to stock, unavailable lines not selected",
+    "grouping": "seller/company ID",
+    "delivery": "vssDeliveryOptions with accepted code or first non-soon choice",
+    "payment": "vssPayOptions with accepted code or first non-soon choice",
+    "promo": "vssPromoCheck server-side, exact seller and eligibility",
+    "group_total": "max(0, selected item sum - accepted promo) + selected delivery fee",
+    "checkout_recalculation": "vssCheckout re-runs same vssQuote under stock locks, compares _total_kop to expect_total and enforces idempotency"
+  },
+  "read_confirmation": {
+    "method": "GET",
+    "path": "/api/v7/shop/checkout-info?id=<created-checkout-id>",
+    "auth": "vslUid + WHERE buyer_user_id=current uid",
+    "response": "orders array with id, number, seller, items_n, total, pay_t, delivery_t"
+  },
+  "guards": {
+    "method": "dispatcher and native $POST_ONLY",
+    "csrf": "native vslInput -> csrfCheck",
+    "guest_rate": "vslRateIp(shop_quote,120,60)",
+    "owner": "authenticated quote uses vssCartItems(uid); confirmation SQL scopes buyer_user_id",
+    "origin": "No explicit comparison in quote native path; native login adapter origin check is separate and unchanged"
+  },
+  "required_dependencies": [
+    "unchanged full136",
+    "27 pinned commerce SQL in baseline order",
+    "synthetic customer auth tables/fixtures separately pinned",
+    "active synthetic product/seller/stock/settings",
+    "native session and CSRF from ordinary browser login",
+    "local-only mail closure for actual order notification path if configured"
+  ],
+  "minimal_new_browser_acceptance": [
+    "native login yields storefront me.auth=true",
+    "native toCart+SPA cart produces POST quote HTTP200",
+    "public contract has exact selected synthetic SKU1 and COD option",
+    "native checkout HTTP200 creates one order and one reservation",
+    "native checkout-info confirms the created number",
+    "P55 orders and P59 orders show same synthetic number and status"
+  ],
+  "not_proven": [
+    "guest quote and full calculator edge cases",
+    "full panel and complete customer account",
+    "production schema",
+    "negative runtime auth/CSRF vectors outside the selected scenario"
+  ],
+  "known_source_limit": "Native quote has no additional explicit Origin guard; native auth/method/CSRF behavior preserved",
+  "runtime_003": {
+    "status": "PASS_SCOPED_PUBLIC_QUOTE_NATIVE_CART_COD_AND_CONFIRMATION",
+    "primary_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+    "quote_contract": {
+      "groups": 1,
+      "selected_synthetic_pid": 32055,
+      "selected_quantity": 1,
+      "totals": {
+        "n": 1,
+        "items_full": 1599,
+        "disc": 0,
+        "promo": 0,
+        "delivery": 0,
+        "total": 1599
+      },
+      "quote_id_shape_valid": true,
+      "private_service_fields_absent": true,
+      "cod_available": true,
+      "stage": 2
+    },
+    "order_number": "VS-261205-19058",
+    "order_id": 1,
+    "order_status": "new",
+    "payment": "on_receipt"
+  }
+}

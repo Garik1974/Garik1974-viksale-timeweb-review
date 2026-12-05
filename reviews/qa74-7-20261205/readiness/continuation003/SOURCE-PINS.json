@@ -1,0 +1,45 @@
+{
+  "schema": "viksale.qa747.order-continuation-input/v1",
+  "status": "EXECUTED003_PASS16_OF16_SCOPED",
+  "source_candidate_unchanged_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "browser": {
+    "path": "chrome_flow.py",
+    "bytes": 59028,
+    "sha256": "5c7ee36f79a0a28fe8f03511aacc30ade9a4edb6e76ef717bad7d1b878b308f2"
+  },
+  "parent_browser_001_sha256": "c8951a83b914c4606e2c49868f464d4c91a1a2203eb565ae8b8809b55c7c1e0c",
+  "diagnostic_browser_002_sha256": "7e208cb19c0d2630fc3c4452881066694bde93e3bd6e7eb3c8aedccd43a67345",
+  "trigger_primary_002_sha256": "6a307cc24ab19fb9368eace22a6424980919b7852f64931857825aa91ebd422e",
+  "native_shop_js_sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+  "native_application_files_changed": false,
+  "expected_steps": 16,
+  "previous_001_and_002_preserved": true,
+  "previous_today_summary_repeated": false,
+  "native_fast_navigation_race_repaired": false,
+  "syntax_validation": "py_compile PASS",
+  "transport_changes_owned_by": "root; separate final pins required if modified before launch",
+  "privacy": {
+    "raw_pageerror_messages_exported": false,
+    "raw_html_exported": false,
+    "contacts_otp_cookie_session_exported": false,
+    "dom_or_theme_modified": false
+  },
+  "independent_gate_corrections": [
+    "Keep actual native canonical redirect URL after goto; validate own origin and product id, compare post-feedback to canonical URL",
+    "P59 CSP-safe read-only page.evaluate polling with monotonic8s deadline and100ms intervals; explicit bounded evaluation-error taxonomy, no CSP edit"
+  ],
+  "execution": {
+    "browser_sha256": "9c1a60c95a2dd2135a556bf9d9554c7745f8555bbe71316533d66afd8359ce97",
+    "browser_bytes": 59057,
+    "author_to_execution_test_only_delta": "Tunnel.request_queue_size = 128",
+    "input_commit": "8616adbafd9755bf0dbcf413636b2577f2330235",
+    "execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+    "result_commit": "9c1135d5dbb6211358ec243a162a8fc953e042ef",
+    "attachment_sha256": "3a73dec592dbf19d7112071230dad4113298e901796e6e67958424804c69116a",
+    "primary_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+    "step_counts": {
+      "PASS": 16,
+      "BLOCKED": 0
+    }
+  }
+}

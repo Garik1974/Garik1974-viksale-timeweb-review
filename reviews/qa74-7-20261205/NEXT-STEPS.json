@@ -1,0 +1,46 @@
+{
+  "schema": "viksale.qa747.next-steps/v2",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "preserve_confirmed_runs": true,
+  "full_prior_suites_to_repeat": [],
+  "rows": [
+    {
+      "id": "P55_FAST_NAVIGATION_RACE",
+      "status": "BLOCKED",
+      "required": "Корректное штатное поведение при быстрой навигации после toCart; исходный JS не изменён.",
+      "source": "readiness/continuation003/REPORT.md",
+      "minimum_repeat": "Адресная гонка cart-set → поздний paintProd против перехода в корзину, с разрешённым source fix и новым pin; без повторения остальных наборов."
+    },
+    {
+      "id": "P55_ACCOUNT_SUMMARY_ROUTE",
+      "status": "BLOCKED",
+      "required": "Штатный GET /api/v7/shop/summary вернул404 в003; зафиксировать и подключить совместимый native контракт отдельным изменением с новым pin. Измеренный кандидат003 после проверки не менялся.",
+      "source": "quote/SUMMARY-ROUTE-GAP.json"
+    },
+    {
+      "id": "P55_P59_ACCEPTED_APPEARANCE",
+      "status": "BLOCKED",
+      "required": "original-shell.css, theme-button.js, согласованный исходник зелёной темы и закреплённый desktop/mobile эталон.",
+      "source": "appearance/MISSING-INPUTS.json"
+    },
+    {
+      "id": "P59_ORIGINAL_DEVICE_POLICY",
+      "status": "BLOCKED",
+      "required": "Родная executable migration scope=device и отдельная закрытая owner-code fixture/preflight, совместимые с exact guard.",
+      "source": "device/FINDINGS.json"
+    },
+    {
+      "id": "P59_FULL_SUMMARY_SOURCES",
+      "status": "BLOCKED",
+      "required": "Родные источники/схемы для unavailable метрик; null не заменять фиктивными нулями.",
+      "source": "panel/REPORT.md"
+    },
+    {
+      "id": "TIMEWEB_SIX_RECEIPTS",
+      "status": "BLOCKED",
+      "required": "Шесть прежних target receipts с критериями TW-01…TW-06. Только согласованное чтение.",
+      "source": "hosting/REQUIRED-TIMEWEB-RECEIPTS.json"
+    }
+  ],
+  "Timeweb": "HOLD_UNCHANGED"
+}

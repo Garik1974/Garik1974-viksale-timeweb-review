@@ -1,0 +1,38 @@
+{
+  "schema": "viksale.qa747.preexecution003-findings/v1",
+  "reviewer": "/root/device",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "initial_inert_commit": "f1d313388921b3db9c075404c1963728a6b85844",
+  "initial_attachment": {
+    "bytes": 128201,
+    "sha256": "880fcb988b0e13a976dc5e03f1f351dfca8f84d095c527a04998645c1eff61a2",
+    "browser_sha256": "ab896870ef26d0a0318d6480bed3af84ac0d970a3de68b45ac7b3148a991e2b9"
+  },
+  "findings": [
+    {
+      "id": "PREEXEC_003_CANONICAL_PRODUCT_URL",
+      "status": "PASS_FIXED_BEFORE_INBOX",
+      "scope": "new browser harness only",
+      "problem": "The new product completion barrier compared final page.url to the pre-redirect READY productPath. Primary001/diagnostic002 prove the native301 canonical redirect from /market/p/32055/ to /market/p/qa32-32055/; therefore the exact pre-redirect equality would reject normal successful native navigation.",
+      "required_fix": "Capture and validate the native final URL after goto, fixed origin and source-defined product route/id; ensure that exact validated final URL remains unchanged during add completion.",
+      "initial_revision_executed": false,
+      "no_inbox_statement_source": "Root confirmed inert inputs only and no inbox after reviewer BLOCKED verdict.",
+      "prior001_or002_affected": false,
+      "fixed_browser_sha256": "9c1a60c95a2dd2135a556bf9d9554c7745f8555bbe71316533d66afd8359ce97"
+    },
+    {
+      "id": "PREEXEC_003_P59_CSP_READINESS_OBSERVER",
+      "status": "PASS_FIXED_BEFORE_INBOX",
+      "scope": "new browser stylesheet readiness wait only",
+      "problem": "P59 native document enforces script-src self plus nonce without unsafe-eval. A prior confirmed QA73 string wait_for_function reproduced CSP EvalError. The new observer catches and ignores any such exception, permitting an immediate screenshot before the intended style readiness wait.",
+      "required_fix": "Use bounded polling through the already working read-only page.evaluate or another observer that does not compile a string in page context; retain native CSP and fixed stylesheet allowlist.",
+      "new003_runtime_failure_claimed": false,
+      "CSP_bypass_requested": false,
+      "fixed_browser_sha256": "9c1a60c95a2dd2135a556bf9d9554c7745f8555bbe71316533d66afd8359ce97"
+    }
+  ],
+  "application_source_modified_by_reviewer": false,
+  "Timeweb": "HOLD_UNCHANGED",
+  "final_attachment_sha256": "3a73dec592dbf19d7112071230dad4113298e901796e6e67958424804c69116a",
+  "final_inbox_sha256": "bb7530461e25bf521e05f7c259b6126f730218092651b64ac140b4d87be9ca97"
+}

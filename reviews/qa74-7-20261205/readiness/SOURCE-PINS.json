@@ -1,0 +1,72 @@
+{
+  "schema": "viksale.qa747.readiness-input-pins/v1",
+  "baseline_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "original_browser": {
+    "path": "reviews/qa74-6-20261205/browser/chrome_flow.py",
+    "bytes": 33387,
+    "sha256": "da25948f8b6866ee732c1cfb3a3be7240d107fdb749af5d00465e1bfef510c5b"
+  },
+  "original_gateway_harness": {
+    "path": "reviews/qa74-6-20261205/environment-002/linux_flow.py",
+    "bytes": 30943,
+    "sha256": "02358e3a4b9aa3718e9d5a96fb6bec787f56520caabb09072dfa28e77366f1e1",
+    "specific_architecture": "ThreadingHTTPServer listener socket wrapped using SSLContext.wrap_socket(server_side=True) before serve_forever"
+  },
+  "current_test_inputs": [
+    {
+      "path": "chrome_flow.py",
+      "bytes": 46964,
+      "sha256": "c8951a83b914c4606e2c49868f464d4c91a1a2203eb565ae8b8809b55c7c1e0c"
+    },
+    {
+      "path": "reproduce_tls_accept.py",
+      "bytes": 5329,
+      "sha256": "760a20f33aa7e444e6f63c2dadcb8f98f0b3b4834a26faf328725c27f3c07238"
+    },
+    {
+      "path": "TLS-ACCEPT-REPRO.json",
+      "bytes": 1307,
+      "sha256": "c225d15110fbd1853f85e8fee628652aca23670276bbff8d68495b41be230c47"
+    },
+    {
+      "path": "BASELINE-COMPARISON.json",
+      "bytes": 4595,
+      "sha256": "68f2e59d2dec2797e70a596fc61739d02b5562d3a054a1303bd53521317741b9"
+    },
+    {
+      "path": "COD-FORM-PREFLIGHT.json",
+      "bytes": 1234,
+      "sha256": "f4b2b74ed507cc27443828e2fe81219219b41586b8e21b0fcb33e9d39025c3f8"
+    }
+  ],
+  "candidate_application_modified_only_by_root_pins": true,
+  "native_frontend_not_modified": true,
+  "runtime_status": "PASS_RUN001_SCOPED_NATIVE_LOGIN_TO_INITIALIZED_STOREFRONT",
+  "complete_candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "source_supported_selector_correction": {
+    "source": "admin2/assets/vs-dash-shop.min.js Ct()",
+    "fact": "Creates two .vds-rec__top elements; first is .vds-noprint back button, second is title/status",
+    "old_selector": ".vds-rec__top",
+    "new_selector": ".vds-rec__top:not(.vds-noprint)",
+    "application_modified": false
+  },
+  "runtime_result": "RESULT-001.json",
+  "order_status": "BLOCKED_AFTER_QUOTE_HTTP200_BEFORE_NATIVE_ORDER_CONTROL",
+  "runtime_003": {
+    "status": "PASS_SESSION_STOREFRONT_HOME_CONTENT_AND_SCOPED_ORDER",
+    "primary_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+    "candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+    "execution_browser_sha256": "9c1a60c95a2dd2135a556bf9d9554c7745f8555bbe71316533d66afd8359ce97",
+    "native_source_after_run": {
+      "files": 141,
+      "all_exact": true,
+      "compared_to": "QA747_NATIVE_CANDIDATE_PLUS_EXPLICIT_SYNTHETIC_MEDIA"
+    },
+    "script_error_counts": {
+      "customer": 0,
+      "staff": 0
+    },
+    "native_fast_navigation_race_repaired": false
+  }
+}

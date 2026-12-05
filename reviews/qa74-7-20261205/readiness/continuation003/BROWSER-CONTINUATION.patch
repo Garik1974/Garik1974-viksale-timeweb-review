@@ -1,0 +1,309 @@
+--- readiness/diagnostic/chrome_flow.py
++++ readiness/continuation003/chrome_flow.py
+@@ -28,7 +28,8 @@
+ STAFF_LOGIN = '/admin2/login.php?back=/admin2/?s=shop_orders'
+ STAFF_HOME = '/admin2/?s=shop_orders'
+ ORDER_PATTERN = r'VS-\d{6}-\d{5}'
+-DIAGNOSTIC_ONLY = True
++CONTINUATION_ONLY = True
++P59_STYLESHEET_PATHS = ['/admin2/assets/vs-dash.min.css', '/admin2/assets/vs-dash-acc.css', '/admin2/assets/vs-dash-receipts.css', '/admin2/assets/vs-dash-rates-expiry.css', '/admin2/assets/vs-dash-anim.min.css', '/admin2/assets/vs-dash-kit.min.css', '/admin2/assets/vs-dash-vip.min.css', '/admin2/assets/vs-dash-docs.min.css', '/admin2/assets/vs-dash-shop.min.css', '/admin2/assets/vs-dash-shopmoney.css', '/css/vs-suggest.min.css', '/css/vs-pick.min.css', '/css/vs-catpick.min.css', '/admin2/assets/vs-dash-dicts.min.css', '/admin2/assets/vs-dash-business.min.css', '/admin2/assets/vs-dash-suggest.min.css', '/admin2/assets/vs-dash-citysuggest.min.css', '/css/vs-travel.min.css']
+ 
+ 
+ class Stop(RuntimeError):
+@@ -202,11 +203,13 @@
+         if missing:
+             item['category'] = 'MISSING_SYMBOL' if 'not defined' in message else 'NOT_A_FUNCTION'
+             item['native_symbol'] = missing.group(1) if missing.group(1) in functions else 'UNLISTED_NATIVE_SYMBOL'
++        elif 'Cannot set properties of null' in message:
++            item['category'] = 'NULL_PROPERTY_SET'
+         elif 'Cannot read properties of null' in message:
+             item['category'] = 'NULL_PROPERTY_READ'
+         elif 'Cannot read properties of undefined' in message:
+             item['category'] = 'UNDEFINED_PROPERTY_READ'
+-        prop = re.search(r"\(reading '([A-Za-z_][A-Za-z0-9_]{0,30})'\)", message)
++        prop = re.search(r"\((?:reading|setting) '([A-Za-z_][A-Za-z0-9_]{0,30})'\)", message)
+         if prop:
+             item['property'] = prop.group(1) if prop.group(1) in {'innerHTML','textContent','groups','q','co','items','sel','map','some','every','style','setAttribute','receiver','length','price','qty','code','name','stock','on','number','date'} else 'UNLISTED_PROPERTY'
+         for path, line, column in re.findall(re.escape(ORIGIN) + r'(/(?:js|admin2/assets|assets/auth-original)/[A-Za-z0-9_.-]+)(?:\?[^\s():]*)?:(\d{1,6}):(\d{1,7})', stack)[:6]:
+@@ -282,15 +285,7 @@
+ 
+ 
+ def protected_stylesheet_response(response, report):
+-    paths = ['/admin2/assets/vs-dash.min.css', '/admin2/assets/vs-dash-acc.css',
+-             '/admin2/assets/vs-dash-receipts.css', '/admin2/assets/vs-dash-rates-expiry.css',
+-             '/admin2/assets/vs-dash-anim.min.css', '/admin2/assets/vs-dash-kit.min.css',
+-             '/admin2/assets/vs-dash-vip.min.css', '/admin2/assets/vs-dash-docs.min.css',
+-             '/admin2/assets/vs-dash-shop.min.css', '/admin2/assets/vs-dash-shopmoney.css',
+-             '/css/vs-suggest.min.css', '/css/vs-pick.min.css', '/css/vs-catpick.min.css',
+-             '/admin2/assets/vs-dash-dicts.min.css', '/admin2/assets/vs-dash-business.min.css',
+-             '/admin2/assets/vs-dash-suggest.min.css', '/admin2/assets/vs-dash-citysuggest.min.css',
+-             '/css/vs-travel.min.css']
++    paths = P59_STYLESHEET_PATHS
+     result = {'at_utc': now(), 'raw_html_exported': False}
+     try:
+         raw = response.body()
+@@ -307,16 +302,77 @@
+     report['protected_document_stylesheets'] = result
+ 
+ 
++def native_home_ready(page):
++    # Native vHome/response paint (source lines 78-79), without a time-based delay.
++    page.locator('#vssMain #vssHelloH').wait_for(state='visible', timeout=20000)
++    page.wait_for_function("""() => {
++      const m=document.getElementById('vssMain'), feed=m&&m.querySelector('[data-feed]');
++      return !!m && !!feed && !!feed.querySelector('.vss-grid--home') &&
++        !feed.querySelector('.vss-card--sk,.vsl-skel') && !!m.querySelector('#vssHelloH');
++    }""", timeout=20000)
++    return page.evaluate("""() => ({
++      native_home_heading:!!document.querySelector('#vssMain #vssHelloH'),
++      native_home_feed_rendered:!!document.querySelector('#vssMain [data-feed] .vss-grid--home'),
++      rendered_home_cards:document.querySelectorAll('#vssMain [data-feed] [data-pc]').length,
++      rendered_home_categories:document.querySelectorAll('#vssMain [data-cats] a').length,
++      skeleton_cards:document.querySelectorAll('#vssMain [data-feed] .vss-card--sk').length
++    })""")
++
++
++def native_staff_style_state(page, wait=True):
++    # Native P59 CSP disallows unsafe-eval. Use the already supported read-only
++    # page.evaluate path and an explicit deadline, not Playwright's string poller.
++    projection = """paths => {
++      const root=document.querySelector('[data-vd-root]:not([data-login])');
++      const s=root?getComputedStyle(root):null;
++      const core=!!root&&root.classList.contains('vd')&&!!s.getPropertyValue('--acc').trim()&&!!s.getPropertyValue('--bg').trim();
++      const count=paths.filter(path=>Array.from(document.querySelectorAll('link[rel="stylesheet"]')).some(e=>{
++        try {const u=new URL(e.href);return u.origin===location.origin&&u.pathname===path&&!e.disabled&&!!e.sheet&&e.sheet.cssRules.length>0;}catch(_){return false;}
++      })).length;
++      return {core_style_available:core,expected_stylesheet_count:paths.length,ready_stylesheet_count:count,
++        stylesheet_readiness_passed:core&&count===paths.length,approved_green_theme_verified:false,
++        design_reference_match_claimed:false};
++    }"""
++    deadline = time.monotonic() + (8 if wait else 0)
++    attempts = 0
++    facts = {'core_style_available': None, 'expected_stylesheet_count': len(P59_STYLESHEET_PATHS),
++             'ready_stylesheet_count': None, 'stylesheet_readiness_passed': False,
++             'approved_green_theme_verified': False, 'design_reference_match_claimed': False}
++    while True:
++        attempts += 1
++        try:
++            facts = page.evaluate(projection, P59_STYLESHEET_PATHS)
++        except Exception as error:
++            message = getattr(error, 'message', '')
++            facts['readiness_error'] = ('CSP_EVALUATION_BLOCKED' if 'Content Security Policy' in message
++                or 'unsafe-eval' in message else 'READONLY_EVALUATION_ERROR')
++            facts['readiness_exception_class'] = type(error).__name__
++            break
++        if facts['stylesheet_readiness_passed'] or not wait or time.monotonic() >= deadline:
++            break
++        page.wait_for_timeout(min(100, max(0, (deadline - time.monotonic()) * 1000)))
++    facts['bounded_wait_satisfied'] = facts['stylesheet_readiness_passed'] if wait else None
++    facts['readiness_deadline_hit'] = bool(wait and not facts['stylesheet_readiness_passed'] and time.monotonic() >= deadline)
++    facts['readiness_poll_count'] = attempts
++    return facts
++
++
+ def visual_snapshot(page, report, actor, root_selector):
+     # No login screenshot or DOM/theme edit. Only native root at two viewports.
+     original_viewport = page.viewport_size
+-    result = {'actor': actor, 'status': 'PASS', 'captures': [], 'dom_or_theme_modified': False}
++    result = {'actor': actor, 'status': 'PASS', 'capture_status': 'PASS',
++              'rendering_status': 'PASS', 'captures': [], 'dom_or_theme_modified': False,
++              'approved_green_theme_verified': False, 'design_reference_match_claimed': False}
+     root = page.locator(root_selector)
+     try:
+         for label, width, height in [('desktop', 1280, 900), ('mobile', 390, 844)]:
+             page.set_viewport_size({'width': width, 'height': height})
+             page.evaluate('() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))')
+             root.wait_for(state='visible', timeout=5000)
++            readiness = native_home_ready(page) if actor == 'P55' else native_staff_style_state(page)
++            if actor == 'P59' and not readiness['stylesheet_readiness_passed']:
++                result['status'] = result['rendering_status'] = 'BLOCKED'
++                result['reason'] = 'NATIVE_PANEL_STYLES_NOT_READY'
+             metrics = root.evaluate('''e => {
+               const s=getComputedStyle(e), r=e.getBoundingClientRect();
+               const b=e.querySelector('.vsl-btn--main,.vd-btn--main,.vds-btn--main,button');
+@@ -352,10 +408,11 @@
+             page.screenshot(path=str(target), full_page=False, clip=clip, mask=masks, timeout=10000)
+             raw = target.read_bytes()
+             result['captures'].append({'file': filename, 'bytes': len(raw), 'sha256': hashlib.sha256(raw).hexdigest(),
+-                                       'at_utc': now(), 'viewport': label, 'metrics': metrics,
++                                       'at_utc': now(), 'viewport': label, 'metrics': metrics, 'native_readiness': readiness,
+                                        'contact_inputs_footer_and_address_text_masked': True})
+     except Exception as error:
+         result['status'] = 'BLOCKED'
++        result['capture_status'] = 'BLOCKED'
+         result['reason'] = str(error) if isinstance(error, Stop) else 'NATIVE_VISUAL_CAPTURE_BLOCKED'
+         result['exception_class'] = type(error).__name__
+     finally:
+@@ -509,8 +566,9 @@
+     try:
+         page.locator('#vss[data-api="/api/v7/shop/"]').wait_for(state='visible', timeout=20000)
+         readiness_snapshot(page, report, 'native_storefront_root_visible')
+-        passed(row, route='/market/', native_shop_root=True)
+-        # 002 focuses on the measured cart stop; the accepted 001 captures stay separate.
++        home = native_home_ready(page)
++        passed(row, route='/market/', native_shop_root=True, native_home=home)
++        visual_snapshot(page, report, 'P55', '#vss[data-api="/api/v7/shop/"]')
+     except Exception as error:
+         blocked(row, 'P55_NATIVE_STOREFRONT_NOT_RENDERED', 'Resolve pinned native storefront route or required UI dependency; no synthetic storefront substitution.', error)
+         return None
+@@ -522,6 +580,14 @@
+         # It does not submit a hidden API request or fabricate a cart/session.
+         response = page.goto(ORIGIN + frame['productPath'], wait_until='load', timeout=30000)
+         need(response is not None and response.status == 200, 'P55_PRODUCT_DOCUMENT_HTTP')
++        canonical_product_url = page.url
++        canonical_product = urlsplit(canonical_product_url)
++        product_route = re.fullmatch(r'/market/p/(?:[a-z0-9-]*-)?([0-9]{1,12})/', canonical_product.path)
++        need(canonical_product.scheme == 'https' and canonical_product.hostname == HOST
++             and canonical_product.port in (None, 443) and canonical_product.username is None
++             and canonical_product.password is None and product_route is not None
++             and int(product_route.group(1)) == product and not canonical_product.fragment
++             and parse_qs(canonical_product.query) in ({}, {'v': ['32055']}), 'P55_CANONICAL_PRODUCT_ROUTE')
+         # Native detail page uses toCart; add/data-id belongs to catalog cards.
+         add = page.locator('#vss [data-act="toCart"]')
+         add.wait_for(state='visible', timeout=20000)
+@@ -529,7 +595,21 @@
+             add.click()
+         value = response_json(added.value)
+         need(added.value.status == 200 and value.get('qty') == 1, 'P55_NATIVE_CART_SET_CONTRACT')
+-        passed(row, http=200, synthetic_product_id=product, added_quantity=1, ordinary_native_button=True)
++        # Native setQty resolves after refreshCart; ACT.toCart then paintProd.
++        # A cart-set response alone is not the native product UI completion.
++        product_cart = page.locator('#vss .vss-buy__acts[data-pc="32055"] a[data-nav][href="/market/cart/"]')
++        product_cart.wait_for(state='visible', timeout=20000)
++        page.wait_for_function('''() => {
++          const box=document.querySelector('#vss .vss-buy__acts[data-pc="32055"]');
++          const step=box&&box.querySelector('[data-step="32055"] span');
++          const link=box&&box.querySelector('a[data-nav][href="/market/cart/"]');
++          return !!box&&!!step&&step.textContent.trim()==='1 шт'&&!!link&&!box.querySelector('[data-act="toCart"]');
++        }''', timeout=20000)
++        need(page.url == canonical_product_url, 'P55_PRODUCT_ROUTE_BEFORE_CART')
++        passed(row, http=200, synthetic_product_id=product, added_quantity=1,
++               ordinary_native_button=True, native_product_feedback_ready=True,
++               native_product_cart_link_visible=True, native_quantity_one_visible=True,
++               native_toCart_replaced=True, canonical_product_route=canonical_product.path)
+     except Exception as error:
+         blocked(row, str(error) if isinstance(error, Stop) else 'P55_NATIVE_ADD_UI_BLOCKED',
+                 'Restore the exact product/native JS dependency or route shown in the trace; do not create the cart via a direct test API call.', error)
+@@ -558,13 +638,10 @@
+         native_dom_diagnostic(page, report, 'customer', 'cart_quote_native_controls_visible')
+         passed(row, native_spa_cart_link_clicked=True, native_browser_route='/market/cart/',
+                quote_http=200, native_checkout_controls=True, public_quote_contract=quote_facts)
+-        if DIAGNOSTIC_ONLY:
+-            report['diagnostic_cart_stop'] = 'NATIVE_CONTROLS_VISIBLE_NO_CHECKOUT_ATTEMPT'
+-            return None
+     except Exception as error:
+         native_dom_diagnostic(page, report, 'customer', 'cart_quote_native_controls_stop')
+         blocked(row, str(error) if isinstance(error, Stop) else 'P55_NATIVE_CART_UI_BLOCKED',
+-                'Resolve the exact source-supported candidate quote route or native contract failure; do not bypass the dispatcher.', error)
++                'Inspect the first measured native cart DOM/callback stop after UI readiness; preserve quote evidence and unchanged native source.', error)
+         return None
+     row = begin(report, 'P55_NATIVE_COD_CHECKOUT')
+     try:
+@@ -584,6 +661,7 @@
+         page.locator('input[data-chg="agree"]').check()
+         with page.expect_response(endpoint('/api/v7/shop/checkout', 'POST'), timeout=25000) as checkout:
+             page.locator('[data-act="order"]').click()
++            report['cod_checkout_executed'] = True
+         value = response_json(checkout.value)
+         need(checkout.value.status == 200 and isinstance(value.get('orders'), list)
+              and len(value['orders']) == 1 and value.get('pay', {}).get('need') is False, 'P55_COD_CHECKOUT_CONTRACT')
+@@ -709,8 +787,7 @@
+         page.get_by_role('heading', name='Заказы', exact=True).wait_for(state='visible', timeout=20000)
+         passed(row, route='/admin2/?s=shop_orders', native_admin_root=True, orders_heading_visible=True)
+         native_dom_diagnostic(page, report, 'staff', 'native_orders_stylesheet_state')
+-        if DIAGNOSTIC_ONLY:
+-            return
++        visual_snapshot(page, report, 'P59', '[data-vd-root]:not([data-login])')
+     except Exception as error:
+         blocked(row, str(error) if isinstance(error, Stop) else 'P59_NATIVE_SCREEN_NOT_RENDERED',
+                 'Resolve the exact P59 native screen/asset/read dependency; preserve the real staff login result separately.', error)
+@@ -720,6 +797,7 @@
+         blocked(row, 'P55_NATIVE_UI_ORDER_NOT_CREATED', 'Repair and separately pin the failed P55 native UI dependency, then repeat only the affected linked scenario; no synthetic precreated order substitutes for it.')
+         return
+     try:
++        report['same_order_acceptance_attempted'] = True
+         table_row = page.locator('tr').filter(has_text=order['number'])
+         need(table_row.count() == 1, 'P59_EXACT_ORDER_ROW')
+         with page.expect_response(endpoint('/admin2/api/dash-shop', 'GET', 'order'), timeout=20000) as opened:
+@@ -732,6 +810,7 @@
+         need('ждёт подтверждения' in page.locator('.vds-rec__top:not(.vds-noprint)').inner_text().lower(), 'P59_ORDER_STATUS_DOM')
+         need('при получении' in page.locator('.vds-rec__meta').inner_text().lower(), 'P59_COD_DOM')
+         need(order.get('p55_visible') is True, 'P55_VISIBLE_PROOF_REQUIRED')
++        report['same_order_acceptance_executed'] = True
+         passed(row, number=order['number'], p55_status='new', p59_status='new', payment='on_receipt',
+                native_row_opened=True, matching_native_dom=True,
+                safe_dom_assertion_sha256=hashlib.sha256((order['number'] + '|new|P59_NATIVE_CARD').encode()).hexdigest())
+@@ -740,45 +819,9 @@
+                 'Resolve exact native P59 route/card dependency and repeat only the affected UI read; do not substitute a direct-handler request.', error)
+ 
+ 
+-def staff_summary(page, report, authenticated):
+-    row = begin(report, 'P59_NATIVE_GENERAL_SUMMARY')
+-    if not authenticated:
+-        blocked(row, 'STAFF_AUTH_DEPENDENCY', 'Complete the failed native staff login before protected summary navigation.')
+-        return
+-    try:
+-        links = page.locator('a.vd-item[data-key="today"]')
+-        link = next((links.nth(i) for i in range(links.count()) if links.nth(i).is_visible()), None)
+-        need(link is not None, 'P59_NATIVE_TODAY_MENU_LINK')
+-        with page.expect_response(endpoint('/admin2/api/dash', 'GET', 'today'), timeout=25000) as response:
+-            link.click()
+-        value = response_json(response.value)
+-        need(response.value.status == 200 and isinstance(value.get('data_status'), dict), 'P59_NATIVE_TODAY_CONTRACT')
+-        page.locator('[data-vd-root] .vd-today').wait_for(state='visible', timeout=15000)
+-        need(page.locator('a.vd-item[data-key="today"][aria-current="page"]').count() == 1,
+-             'P59_NATIVE_TODAY_ACTIVE_MENU')
+-        keys = ('reg_today', 'ads_today', 'ads_moder', 'orders_today', 'online', 'ads_by_hour',
+-                'clicks', 'avg_time_sec', 'users_in_today', 'suspicious', 'problems')
+-        data_status = {key: value['data_status'].get(key) for key in keys}
+-        need(all(status in ('ok', 'unavailable') for status in data_status.values()), 'P59_NATIVE_TODAY_AVAILABILITY')
+-        metrics = {}
+-        for key in ('reg_today', 'ads_today', 'ads_moder', 'orders_today', 'users_in_today'):
+-            datum = value.get(key)
+-            need((type(datum) is int and datum >= 0) if data_status[key] == 'ok' else datum is None,
+-                 'P59_NATIVE_TODAY_NULL_NOT_ZERO')
+-            metrics[key] = datum
+-        passed(row, http=200, native_menu_clicked=True, native_summary_root=True,
+-               data_status=data_status, numeric_or_null_metrics=metrics,
+-               missing_sources_not_reported_as_zero=True,
+-               all_summary_sources_available=all(status == 'ok' for status in data_status.values()),
+-               orders_today_is_paid_vs_orders_not_commerce_cod=True)
+-    except Exception as error:
+-        blocked(row, str(error) if isinstance(error, Stop) else 'P59_NATIVE_SUMMARY_UI_BLOCKED',
+-                'Resolve the exact native dashboard handler/menu/read dependency; preserve unavailable/null source metrics and never substitute direct API calls.', error)
+-
+-
+ def run(frame, report):
+     from playwright.sync_api import sync_playwright
+-    need(DIAGNOSTIC_ONLY is True, 'DIAGNOSTIC_SCOPE_MUST_BE_FIXED')
++    need(CONTINUATION_ONLY is True, 'CONTINUATION_SCOPE_MUST_BE_FIXED')
+     need(sys.platform == 'win32' and frame.get('event') == 'READY' and frame.get('host') == HOST
+          and type(frame.get('port')) is int and 1024 <= frame['port'] <= 65535
+          and re.fullmatch(r'[A-Za-z0-9+/]{43}=', frame.get('spki', ''))
+@@ -853,8 +896,10 @@
+ 
+ def main():
+     report = {'schema': 'viksale.qa747.browser-flow/v1', 'status': 'BLOCKED', 'phase': 'READY',
+-              'run_scope': 'BOUNDED_CART_AND_NATIVE_STAFF_ORDERS_STYLES_DIAGNOSTIC_ONLY',
+-              'cod_checkout_executed': False, 'same_order_acceptance_executed': False,
++              'run_scope': 'SAME_CANDIDATE_COD_ORDER_CONTINUATION_WITH_NATIVE_UI_READINESS',
++              'previous_001_and_002_preserved': True, 'previous_qa_suites_repeated': False,
++              'native_fast_navigation_race_repaired': False, 'previous_today_summary_repeated': False,
++              'cod_checkout_executed': False, 'same_order_acceptance_attempted': False, 'same_order_acceptance_executed': False,
+               'started_at_utc': now(), 'environment': 'OWNED_WINDOWS_CHROME_TO_FRESH_WSL_LOOPBACK',
+               'steps': [], 'http_observations': [], 'http_observations_truncated': False,
+               'observer_shape_rejections': 0, 'browser_script_error_counts': {'customer': 0, 'staff': 0},
+@@ -881,10 +926,11 @@
+             'CUSTOMER_NATIVE_LOGIN_FORM', 'CUSTOMER_CLOSED_MAIL_PRECONDITION',
+             'CUSTOMER_NATIVE_CODE_SEND', 'CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION',
+             'P55_NATIVE_STOREFRONT_AFTER_LOGIN', 'P55_NATIVE_PRODUCT_ADD_TO_CART',
+-            'P55_NATIVE_CART_AND_QUOTE',
++            'P55_NATIVE_CART_AND_QUOTE', 'P55_NATIVE_COD_CHECKOUT',
++            'P55_NATIVE_CHECKOUT_CONFIRMATION', 'P55_NATIVE_ORDER_VISIBLE',
+             'STAFF_NATIVE_LOGIN_FORM', 'STAFF_CLOSED_MAIL_PRECONDITION',
+             'STAFF_NATIVE_PASSWORD_AND_CODE_SEND', 'STAFF_NATIVE_CODE_CHECK_AND_SESSION',
+-            'P59_NATIVE_SHOP_SCREEN']
++            'P59_NATIVE_SHOP_SCREEN', 'P55_P59_SAME_ORDER_NUMBER_AND_STATUS']
+         present = {row['step'] for row in report['steps']}
+         for name in expected:
+             if name not in present:

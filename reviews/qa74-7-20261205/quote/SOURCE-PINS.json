@@ -1,0 +1,224 @@
+{
+  "schema": "viksale.qa747.quote-source-candidate/v1",
+  "checked_at_utc": "2026-12-05T20:46:17.146724+00:00",
+  "checked_at_moscow": "2026-12-05T23:46:17.146724+03:00",
+  "baseline_commit": "091b28cd09cf3536104310331c02996f45da9808",
+  "qa746_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "native_archive": {
+    "sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+    "bytes": 1294689,
+    "origin_archive": {
+      "id": "QA65_FULL_SOURCE_OUTER",
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+      "verified_at_utc": "2026-12-05T19:37:17.494099+00:00",
+      "local_bytes_verified": true
+    },
+    "nested_member": "extras/p55-source-136.zip",
+    "native_file_count": 136,
+    "matching_previous_native_hashes": 136
+  },
+  "full_archive_pin_match_count": 136,
+  "full_archive_pin_mismatch_count": 0,
+  "source_files": [
+    {
+      "member": "lib/VsPublicBrowse.php",
+      "target_relative_path": "public_html/lib/VsPublicBrowse.php",
+      "bytes": 7927,
+      "sha256": "cd2ee989336725dc9f544668ff57da34c0c76760af2a9905d70beb8d0ae7b37c",
+      "qa745_hash_matches": true,
+      "publication": "metadata_only",
+      "source_kind": "accepted QA745 full136 native source"
+    },
+    {
+      "member": "index.php",
+      "target_relative_path": "public_html/index.php",
+      "bytes": 59654,
+      "sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a",
+      "qa745_hash_matches": true,
+      "publication": "metadata_only",
+      "source_kind": "accepted QA745 full136 native source"
+    },
+    {
+      "member": "bootstrap.php",
+      "target_relative_path": "public_html/bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "qa745_hash_matches": true,
+      "publication": "metadata_only",
+      "source_kind": "accepted QA745 full136 native source"
+    },
+    {
+      "member": "templates/market.php",
+      "target_relative_path": "public_html/templates/market.php",
+      "bytes": 7844,
+      "sha256": "5c793fcece6b81ff1df9b117742f699044e619acc11e5b6d0f1951e91e83e30a",
+      "qa745_hash_matches": true,
+      "publication": "metadata_only",
+      "source_kind": "accepted QA745 full136 native source"
+    },
+    {
+      "member": "js/vs-shop.min.js",
+      "target_relative_path": "public_html/js/vs-shop.min.js",
+      "bytes": 138590,
+      "sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+      "qa745_hash_matches": true,
+      "publication": "metadata_only",
+      "source_kind": "accepted QA745 full136 native source"
+    },
+    {
+      "member": "api/v7/shop.php",
+      "target_relative_path": "public_html/api/v7/shop.php",
+      "bytes": 72158,
+      "sha256": "70b3c9e9c57b7c518bbc6ecb3e9ccdf834b7111d11d414b28b830325bd888887",
+      "qa745_hash_matches": true,
+      "publication": "metadata_only",
+      "source_kind": "accepted QA745 full136 native source"
+    },
+    {
+      "member": "api/v7/_shop_lib.php",
+      "target_relative_path": "public_html/api/v7/_shop_lib.php",
+      "bytes": 57717,
+      "sha256": "f0c4d3192430e6eb7c372dc8eb26e9dafc606669685d03dba715cc3b4b257076",
+      "qa745_hash_matches": true,
+      "publication": "metadata_only",
+      "source_kind": "accepted QA745 full136 native source"
+    },
+    {
+      "member": "api/v7/_biz_lib.php",
+      "target_relative_path": "public_html/api/v7/_biz_lib.php",
+      "bytes": 80104,
+      "sha256": "21026d3c1d2141d54759a05e1d1ba3f425c82fc69c2e79325e6215174d068db6",
+      "qa745_hash_matches": true,
+      "publication": "metadata_only",
+      "source_kind": "accepted QA745 full136 native source"
+    },
+    {
+      "member": "api/v7/_lk_common.php",
+      "target_relative_path": "public_html/api/v7/_lk_common.php",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e",
+      "qa745_hash_matches": true,
+      "publication": "metadata_only",
+      "source_kind": "accepted QA745 full136 native source"
+    },
+    {
+      "member": "api/v7/lk-pro-sitelink.php",
+      "target_relative_path": "public_html/api/v7/lk-pro-sitelink.php",
+      "bytes": 76148,
+      "sha256": "ad3b6fceb02fef6c56dd0d40756cd8d915b01d2581f1d2616307c56d10952248",
+      "qa745_hash_matches": true,
+      "publication": "metadata_only",
+      "source_kind": "accepted QA745 full136 native source"
+    },
+    {
+      "member": "lib/shop/VsVerifiedContacts.php",
+      "target_relative_path": "public_html/lib/shop/VsVerifiedContacts.php",
+      "bytes": 643,
+      "sha256": "1d287fef03abb476148bea4b0fcbc521c5a017a5af10cbf5f2164f1bf0c59495",
+      "qa745_hash_matches": true,
+      "publication": "metadata_only",
+      "source_kind": "accepted QA745 full136 native source"
+    }
+  ],
+  "candidate": {
+    "target": "public_html/lib/VsPublicBrowse.php",
+    "relative_candidate_path": "quote/candidate/lib/VsPublicBrowse.php",
+    "before_bytes": 7927,
+    "before_sha256": "cd2ee989336725dc9f544668ff57da34c0c76760af2a9905d70beb8d0ae7b37c",
+    "after_bytes": 8177,
+    "after_sha256": "e31998e08d799a77be2d2a50d7c44435542455c0ab85c36b9cbba571e5ec9bdc",
+    "patch_sha256": "55db9df06ded5fdb89bcc079e8f640e9f890234cd2f3d9f38a60462b2090255c",
+    "changed_files": 1,
+    "kind": "source-supported application route integration, not an unchanged original upstream file",
+    "business_logic_modified": false,
+    "native_guards_modified": false,
+    "gateway_routes_added": false,
+    "native_sources_other_than_dispatcher_unchanged": true
+  },
+  "status": {
+    "source_trace": "PASS",
+    "compatible_native_calculator_found": "PASS",
+    "candidate_preparation": "PASS",
+    "php_syntax_execution": "PASS_SANDBOX47_PHP_FILES",
+    "browser_quote_acceptance": "PASS_NATIVE_QUOTE_AND_CART_UI_RUN003",
+    "Timeweb": "HOLD_UNCHANGED",
+    "runtime_quote_route_001": "PASS_HTTP200",
+    "numeric_public_quote_contract_002": "PASS",
+    "runtime_canonical_order_chain_003": "PASS_SCOPED_COD_SINGLE_ORDER"
+  },
+  "guard_precision": {
+    "method": "Existing native POST_ONLY and vslInput POST retained; dispatcher adds POST-only quote. checkout-info is GET only.",
+    "csrf": "Unchanged vslInput -> csrfCheck(session token); no guard replaced.",
+    "auth": "Native quote deliberately permits anonymous synthetic carts; authenticated quote reads own DB cart. checkout-info calls vslUid and WHERE buyer_user_id.",
+    "origin": "No explicit HTTP_ORIGIN comparison occurs in native shop/common/dispatcher/bootstrap. Only native login adapter has explicit Origin guard. No new Origin guarantee is claimed; original code remains unchanged."
+  },
+  "source_scopes_not_closed": [
+    "remaining native SPA actions outside this minimal COD path retain baseline routing coverage",
+    "original production schema/hosting compatibility",
+    "full dashboard",
+    "customer bootstrap repeatability"
+  ],
+  "runtime_001": {
+    "primary": "../evidence/001/QA747-EXECUTOR-RESULT.json",
+    "sha256": "799066f3711ffa7f2cc671a5beff4eedf328d9162606d663d89d3a20327cff74",
+    "quote_http": 200,
+    "safe_numeric_projection_saved": false,
+    "ui_status": "BLOCKED",
+    "numeric_contract_source_inference_only": "Helper returned before TimeoutError waiting order control;001 values not reconstructed"
+  },
+  "runtime_002": {
+    "primary_sha256": "6a307cc24ab19fb9368eace22a6424980919b7852f64931857825aa91ebd422e",
+    "execution_commit": "eac5f5b64fbbc2a81fbf3b7a16ec37a416ffe1cb",
+    "candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "quote_http": 200,
+    "public_quote_contract": {
+      "groups": 1,
+      "selected_synthetic_pid": 32055,
+      "selected_quantity": 1,
+      "totals": {
+        "n": 1,
+        "items_full": 1599,
+        "disc": 0,
+        "promo": 0,
+        "delivery": 0,
+        "total": 1599
+      },
+      "quote_id_shape_valid": true,
+      "private_service_fields_absent": true,
+      "cod_available": true,
+      "stage": 2
+    },
+    "native_cart_controls": "BLOCKED_BOX_INNERHTML_210_226",
+    "native_js_unchanged": true
+  },
+  "runtime_003": {
+    "primary_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+    "candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+    "quote_contract": {
+      "groups": 1,
+      "selected_synthetic_pid": 32055,
+      "selected_quantity": 1,
+      "totals": {
+        "n": 1,
+        "items_full": 1599,
+        "disc": 0,
+        "promo": 0,
+        "delivery": 0,
+        "total": 1599
+      },
+      "quote_id_shape_valid": true,
+      "private_service_fields_absent": true,
+      "cod_available": true,
+      "stage": 2
+    },
+    "native_cart_controls": "PASS",
+    "cod_checkout": "PASS",
+    "checkout_info": "PASS",
+    "pure_route_probe_cases": 14,
+    "pure_route_probe_status": "PASS",
+    "php_lint_files": 47
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "schema": "viksale.qa747.independent-primary-result-review/v1",
+  "status": "PASS_REVIEW_WITH_ACCEPTANCE_BLOCKED",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T21:10:34.796906+00:00",
+  "checked_at_moscow": "2026-12-06T00:10:34.796906+03:00",
+  "run_id": 47568510203,
+  "workflow_conclusion": "failure",
+  "execution_commit": "5265eec4a10b72ed0e9e6730f61223b432cbb109",
+  "result_commit": "3b54b0b0334ab4178b9f84f0e5d7bf37e93b43e7",
+  "result": {
+    "path": "persistent-results/47568510203/tasks/qa747-shop-browser-candidate-20261205-001/artifacts/QA747-EXECUTOR-RESULT.json",
+    "bytes": 134471,
+    "sha256": "799066f3711ffa7f2cc671a5beff4eedf328d9162606d663d89d3a20327cff74",
+    "git_blob": "72d800e46a6ee0e25c15c4b50fb656f31c6b4858"
+  },
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "attachment_sha256": "cb131e09c206d018cfedbfe58cba5241827ca3f8bb6d1efec7864a5d6cde603b",
+  "primary_period_moscow": {
+    "started": "2026-12-05T23:59:36.651151+03:00",
+    "finished": "2026-12-06T00:04:28.025866+03:00"
+  },
+  "environment": {
+    "kind": "FRESH_WINDOWS_VM_OWNED_WSL1_REAL_CHROME",
+    "chrome": "158.0.8127.89",
+    "playwright": "1.65.3",
+    "windows": "10.0.26100",
+    "windows_python": "3.12.10",
+    "php": "8.3.6",
+    "web_sapi": "cgi-fcgi",
+    "mysql": "8.0.46-0ubuntu0.24.04.5"
+  },
+  "rows": [
+    {
+      "id": "SAME_CANDIDATE_AND_INPUTS",
+      "status": "PASS",
+      "finding": "Published result, workflow head, exact execution input blobs, inbox and observed candidate/source pins agree with reviewed freeze."
+    },
+    {
+      "id": "CUSTOMER_NATIVE_LOGIN",
+      "status": "PASS",
+      "finding": "Native form/send/code/redirect/me authenticated; new context and no prepared session."
+    },
+    {
+      "id": "P55_AFTER_LOGIN",
+      "status": "PASS",
+      "finding": "Session, market root/main, VSL/VSS, script completions and native product/cart-set proven. Desktop screenshot was before home content rendered; complete desktop visual readiness not claimed."
+    },
+    {
+      "id": "QUOTE_NATIVE_ROUTE_HTTP",
+      "status": "PASS",
+      "finding": "Native browser POST /api/v7/shop/quote200 and authenticated native observer200. Original404 route stop is removed on this candidate."
+    },
+    {
+      "id": "QUOTE_UI_AND_NUMERIC_RECEIPT",
+      "status": "BLOCKED",
+      "finding": "P55_NATIVE_CART_AND_QUOTE ended TimeoutError; public_quote_contract was not persisted. Source order suggests contract assertions preceded order-button wait, but no separate numeric receipt is claimed."
+    },
+    {
+      "id": "STAFF_NATIVE_LOGIN_EXPLICIT_POLICY",
+      "status": "PASS",
+      "finding": "Ordinary password + own native OTP, guarded P59document, moderator and explicit QA746002 policy; default owner device branch not covered."
+    },
+    {
+      "id": "P59_ORDERS_AND_SUMMARY_READ",
+      "status": "PASS",
+      "finding": "Native orders heading/dash-shop orders200 and native today summary200. No order created;10 unavailable summary sources remain open."
+    },
+    {
+      "id": "P55_P59_COD_SAME_ORDER",
+      "status": "BLOCKED",
+      "finding": "Checkout not attempted; orders/items/checkouts/reserve all0, no order number exists to compare."
+    },
+    {
+      "id": "VISUAL_ACCEPTANCE",
+      "status": "BLOCKED",
+      "finding": "Four captures independently viewed. P59desktop/mobile visibly unstyled; green theme not accepted. P55desktop content not ready at capture; mobile content partly rendered."
+    },
+    {
+      "id": "NATIVE_DEFAULT_NEW_DEVICE_POLICY",
+      "status": "BLOCKED",
+      "finding": "No native migration for device scope recovered/integrated; primary run uses explicit prior staff policy only."
+    },
+    {
+      "id": "MAIL_SOURCE_AND_CLEANUP",
+      "status": "PASS",
+      "finding": "Customer/staff one native local FIFO OTP each; no external forwarding;141 runtime pins exact; owned browser/WSL/process/private tree cleanup confirmed."
+    },
+    {
+      "id": "TIMEWEB_ADMISSION",
+      "status": "BLOCKED",
+      "finding": "HOLD unchanged; no Timeweb requests or provider messages; six QA74-5 receipts remain open."
+    }
+  ],
+  "step_counts": {
+    "PASS": 12,
+    "BLOCKED": 5
+  },
+  "step_matrix": [
+    {
+      "step": "CUSTOMER_NATIVE_LOGIN_FORM",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:03:48.095744+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:03:49.190244+00:00",
+      "facts": {
+        "http": 200,
+        "native_widget": true,
+        "native_js_control": true,
+        "route": "/login"
+      }
+    },
+    {
+      "step": "CUSTOMER_CLOSED_MAIL_PRECONDITION",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:03:49.190244+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:03:49.190244+00:00",
+      "facts": {
+        "native_call_confirmed": true,
+        "local_only": true,
+        "out_of_list_denied_before_transport": true
+      }
+    },
+    {
+      "step": "CUSTOMER_NATIVE_CODE_SEND",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:03:49.190244+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:03:50.214790+00:00",
+      "facts": {
+        "http": 200,
+        "native_code_form_visible": true,
+        "demo_code_absent": true
+      }
+    },
+    {
+      "step": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:03:50.214790+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:03:52.393197+00:00",
+      "facts": {
+        "http": 200,
+        "native_code_autosubmit": true,
+        "native_redirect": "/market/",
+        "storefront_me_http": 200,
+        "native_authenticated_session": true,
+        "seeded_session": false
+      }
+    },
+    {
+      "step": "P55_NATIVE_STOREFRONT_AFTER_LOGIN",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:03:52.393197+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:03:52.432664+00:00",
+      "facts": {
+        "route": "/market/",
+        "native_shop_root": true
+      }
+    },
+    {
+      "step": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:03:52.790574+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:03:54.388662+00:00",
+      "facts": {
+        "http": 200,
+        "synthetic_product_id": 32055,
+        "added_quantity": 1,
+        "ordinary_native_button": true
+      }
+    },
+    {
+      "step": "P55_NATIVE_CART_AND_QUOTE",
+      "status": "BLOCKED",
+      "started_at_utc": "2026-12-05T21:03:54.388662+00:00",
+      "attempted": true,
+      "observed_quote_http": 200,
+      "observed_quote_route": "/api/v7/shop/quote",
+      "finished_at_utc": "2026-12-05T21:04:06.881489+00:00",
+      "reason": "P55_NATIVE_CART_UI_BLOCKED",
+      "minimum_next_step": "Resolve the exact source-supported candidate quote route or native contract failure; do not bypass the dispatcher.",
+      "exception_class": "TimeoutError"
+    },
+    {
+      "step": "P55_NATIVE_COD_CHECKOUT",
+      "status": "BLOCKED",
+      "attempted": false,
+      "reason": "UPSTREAM_DEPENDENCY_NOT_SATISFIED",
+      "minimum_next_step": "Resolve the first preceding failed step in this actor chain; preserve independent actor results and do not bypass native UI/auth.",
+      "finished_at_utc": "2026-12-05T21:04:10.665025+00:00"
+    },
+    {
+      "step": "P55_NATIVE_CHECKOUT_CONFIRMATION",
+      "status": "BLOCKED",
+      "attempted": false,
+      "reason": "UPSTREAM_DEPENDENCY_NOT_SATISFIED",
+      "minimum_next_step": "Resolve the first preceding failed step in this actor chain; preserve independent actor results and do not bypass native UI/auth.",
+      "finished_at_utc": "2026-12-05T21:04:10.665025+00:00"
+    },
+    {
+      "step": "P55_NATIVE_ORDER_VISIBLE",
+      "status": "BLOCKED",
+      "attempted": false,
+      "reason": "UPSTREAM_DEPENDENCY_NOT_SATISFIED",
+      "minimum_next_step": "Resolve the first preceding failed step in this actor chain; preserve independent actor results and do not bypass native UI/auth.",
+      "finished_at_utc": "2026-12-05T21:04:10.665025+00:00"
+    },
+    {
+      "step": "STAFF_NATIVE_LOGIN_FORM",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:04:06.881489+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:04:07.200963+00:00",
+      "facts": {
+        "http": 200,
+        "native_form": true,
+        "native_api": "/admin2/api/login"
+      }
+    },
+    {
+      "step": "STAFF_CLOSED_MAIL_PRECONDITION",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:04:07.200963+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:04:07.200963+00:00",
+      "facts": {
+        "native_call_confirmed": true,
+        "local_only": true,
+        "out_of_list_denied_before_transport": true
+      }
+    },
+    {
+      "step": "STAFF_NATIVE_PASSWORD_AND_CODE_SEND",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:04:07.200963+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:04:07.786523+00:00",
+      "facts": {
+        "http": 200,
+        "ordinary_password_to_code": true,
+        "demo_code_absent": true,
+        "native_code_form": true
+      }
+    },
+    {
+      "step": "STAFF_NATIVE_CODE_CHECK_AND_SESSION",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:04:07.786523+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:04:09.322298+00:00",
+      "facts": {
+        "http": 200,
+        "native_redirect": "/admin2/",
+        "native_code_required": true,
+        "protected_document_http": 200,
+        "native_dashboard_root": true,
+        "seeded_session": false
+      }
+    },
+    {
+      "step": "P59_NATIVE_SHOP_SCREEN",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:04:09.322298+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:04:09.327887+00:00",
+      "facts": {
+        "route": "/admin2/?s=shop_orders",
+        "native_admin_root": true,
+        "orders_heading_visible": true
+      }
+    },
+    {
+      "step": "P55_P59_SAME_ORDER_NUMBER_AND_STATUS",
+      "status": "BLOCKED",
+      "started_at_utc": "2026-12-05T21:04:09.692034+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:04:09.692034+00:00",
+      "reason": "P55_NATIVE_UI_ORDER_NOT_CREATED",
+      "minimum_next_step": "Repair and separately pin the failed P55 native UI dependency, then repeat only the affected linked scenario; no synthetic precreated order substitutes for it."
+    },
+    {
+      "step": "P59_NATIVE_GENERAL_SUMMARY",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:04:09.693023+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:04:10.080673+00:00",
+      "facts": {
+        "http": 200,
+        "native_menu_clicked": true,
+        "native_summary_root": true,
+        "data_status": {
+          "reg_today": "ok",
+          "ads_today": "unavailable",
+          "ads_moder": "unavailable",
+          "orders_today": "unavailable",
+          "online": "unavailable",
+          "ads_by_hour": "unavailable",
+          "clicks": "unavailable",
+          "avg_time_sec": "unavailable",
+          "users_in_today": "unavailable",
+          "suspicious": "unavailable",
+          "problems": "unavailable"
+        },
+        "numeric_or_null_metrics": {
+          "reg_today": 2,
+          "ads_today": null,
+          "ads_moder": null,
+          "orders_today": null,
+          "users_in_today": null
+        },
+        "missing_sources_not_reported_as_zero": true,
+        "all_summary_sources_available": false,
+        "orders_today_is_paid_vs_orders_not_commerce_cod": true
+      }
+    }
+  ],
+  "database_postconditions": {
+    "orders": [],
+    "counts": {
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0
+    },
+    "concurrency_test_repeated": false,
+    "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+  },
+  "observation_limits": {
+    "gateway_rows_retained": 100,
+    "gateway_requests": 158,
+    "gateway_rows_truncated": true,
+    "native_traces_retained": 35,
+    "native_traces_truncated": false,
+    "browser_http_rows_retained": 158,
+    "browser_http_truncated": false,
+    "readiness_lifecycle_truncated": false,
+    "native_payload_bytes": 49052,
+    "browser_payload_bytes": 36654,
+    "evidence_retention": {
+      "frame_limit_bytes": 65536,
+      "payload_limit_bytes": 60000,
+      "duplicate_changed_asset_rows_removed": 3,
+      "gateway_rows_removed": 0,
+      "native_trace_rows_removed": 0,
+      "critical_aggregates_preserved": true
+    },
+    "browser_output_bound": {
+      "max_serialized_report_bytes": 60000,
+      "removed_successful_static_http_rows": 0,
+      "removed_other_http_rows": 0,
+      "removed_lifecycle_rows": 0,
+      "serialized_report_bytes": 36622
+    },
+    "pageerror_details_not_recorded": true,
+    "quote_numeric_facts_not_persisted": true,
+    "screenshots_are_clipped_root_at_capture_time": true
+  },
+  "screenshots": [
+    {
+      "file": "P55-desktop.png",
+      "bytes": 27300,
+      "sha256": "bc309bbb1270bdf57c6ee078db9ede44bda28786be5927119792f9ca5b70b670",
+      "git_blob": "82110f2f66a5774e4044ce2068f280410059c6b0",
+      "independently_viewed": true
+    },
+    {
+      "file": "P55-mobile.png",
+      "bytes": 60688,
+      "sha256": "e2f123a7ecdafd1c62801a6b0870f40333c186bc8987e9c670efb31576372673",
+      "git_blob": "a10db9666c7562d0e1d9836344f9565fbc3dc225",
+      "independently_viewed": true
+    },
+    {
+      "file": "P59-desktop.png",
+      "bytes": 29969,
+      "sha256": "1a55b3c1a4397e5aed8275b76367d252e33597e3ead47a42f6c5ca4a6bcf0388",
+      "git_blob": "9dfff5711b49660489186f03cfbcde514dd532b4",
+      "independently_viewed": true
+    },
+    {
+      "file": "P59-mobile.png",
+      "bytes": 21859,
+      "sha256": "9dec0ddd2cdd51ba556322c03e2f2f6f38a511c9a50a487a3b33bc456fe41ee0",
+      "git_blob": "3277d71a75705182ca6b5943809b4adc559f1fdf",
+      "independently_viewed": true
+    }
+  ],
+  "first_proven_stop": {
+    "step": "P55_NATIVE_CART_AND_QUOTE",
+    "status": "BLOCKED",
+    "started_at_utc": "2026-12-05T21:03:54.388662+00:00",
+    "attempted": true,
+    "observed_quote_http": 200,
+    "observed_quote_route": "/api/v7/shop/quote",
+    "finished_at_utc": "2026-12-05T21:04:06.881489+00:00",
+    "reason": "P55_NATIVE_CART_UI_BLOCKED",
+    "minimum_next_step": "Resolve the exact source-supported candidate quote route or native contract failure; do not bypass the dispatcher.",
+    "exception_class": "TimeoutError"
+  },
+  "next_minimal_evidence": [
+    "Keep same candidate; instrument only safe bounded classification/source location of the first customer script error and record quote contract before button readiness wait.",
+    "For P59appearance inspect native stylesheet application/CSP and the pinned template/style scope on the same protected document; screenshot capture success is not a theme acceptance.",
+    "Use native logins again only as required to reproduce the affected authenticated screens in a fresh isolated session; do not re-run prior full suites."
+  ],
+  "reviewed_without_new_application_execution": true,
+  "matrix_and_final_report": "PENDING_ROOT_FINAL_ARTIFACTS",
+  "original_device_policy": "BLOCKED",
+  "Timeweb": "HOLD_UNCHANGED"
+}

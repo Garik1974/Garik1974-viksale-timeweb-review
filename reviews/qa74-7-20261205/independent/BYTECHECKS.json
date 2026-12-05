@@ -1,0 +1,316 @@
+{
+  "schema": "viksale.qa747.independent-preexecution-bytechecks/v1",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T20:58:06.040361+00:00",
+  "checked_at_moscow": "2026-12-05T23:58:06.040361+03:00",
+  "environment": "READ_ONLY_LOCAL_SOURCE_AND_AUTHORIZED_GITHUB_CONNECTOR",
+  "application_executed": false,
+  "browser_executed": false,
+  "Timeweb_requests": 0,
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "baseline_native_files": 136,
+  "candidate_native_files": 140,
+  "candidate_changes": 5,
+  "explicit_synthetic_media_files": 1,
+  "auth_and_native_index_unchanged_files": 6,
+  "auth_pins": {
+    "api/v7/admin-login.php": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02",
+    "index.php": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a",
+    "lib/auth/VsAuthOriginalPolicy.php": "b614891e3e7eb300f7d2901ae822ece51a5af7c3aa42b0a286f6f6d778af0aba",
+    "lib/auth/VsPublicAuthAdapter.php": "000b2fa2bd321fba59f775a97f13cf8b0bbd79b380980d4ac7991e52da2794dd",
+    "lib/dash/VsAdminGuard.php": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b",
+    "lib/dash/VsDashAccess.php": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18"
+  },
+  "inputs": [
+    {
+      "path": "uploads/qa743-shop-http-20261205-002/qa73-commerce-concurrency-input-002.zip",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "git_blob_sha1": "2f26695f1bcd5b1843369055b03ee66ad90622a3",
+      "exact": true
+    },
+    {
+      "path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "git_blob_sha1": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+      "exact": true
+    },
+    {
+      "path": "uploads/qa743-shop-http-20261205-002/wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415",
+      "git_blob_sha1": "0c6fe627cedf5566170a2eb3a34257bcd118e1cc",
+      "exact": true
+    },
+    {
+      "path": "uploads/qa746-shop-login-browser-20261205-001/windows_owned.py",
+      "bytes": 5313,
+      "sha256": "37e1f9418a9242f2f7acac732524f657eeb52184c58391f747af79fbed9003ae",
+      "git_blob_sha1": "4cd55c41c3c529bd7cf2cde5e3a3fa379a982fbf",
+      "exact": true
+    },
+    {
+      "path": "uploads/qa747-shop-browser-candidate-20261205-001/qa747-attachment.zip",
+      "bytes": 124711,
+      "sha256": "cb131e09c206d018cfedbfe58cba5241827ca3f8bb6d1efec7864a5d6cde603b",
+      "git_blob_sha1": "12e84aa799a01e44660c7182e28527432d9ce791",
+      "exact": true
+    },
+    {
+      "path": "uploads/qa747-shop-browser-candidate-20261205-001/run_qa747.py",
+      "bytes": 15059,
+      "sha256": "62c5eeb96a011db9afd73f6bbe4583cc2c72152687ae6eef6c0e58cdf10b6f2b",
+      "git_blob_sha1": "341a2b436d201f9ee07c26a64d1af4642fcb8e57",
+      "exact": true
+    }
+  ],
+  "inbox_sha256": "9cc81df4b52549194f88a3a2aa1ee6d61f74aca8c2467bb7acd8881f7f344678",
+  "attachment_entries": 19,
+  "attachment_members": [
+    {
+      "path": "browser/chrome_flow.py",
+      "bytes": 46964,
+      "sha256": "c8951a83b914c4606e2c49868f464d4c91a1a2203eb565ae8b8809b55c7c1e0c"
+    },
+    {
+      "path": "candidate/CANDIDATE-PINS.json",
+      "bytes": 27079,
+      "sha256": "1d275d4fab0caa61742ad2eb7c135c1fc0eafedb06862769106a33328d2e21a5"
+    },
+    {
+      "path": "candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+      "bytes": 21173,
+      "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7"
+    },
+    {
+      "path": "candidate/admin2/assets/viksale-logo-text-293x88.png",
+      "bytes": 28332,
+      "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e"
+    },
+    {
+      "path": "candidate/api/v7/admin-dash.php",
+      "bytes": 29974,
+      "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0"
+    },
+    {
+      "path": "candidate/lib/VsPublicBrowse.php",
+      "bytes": 8177,
+      "sha256": "e31998e08d799a77be2d2a50d7c44435542455c0ab85c36b9cbba571e5ec9bdc"
+    },
+    {
+      "path": "candidate/lib/dash/VsDashLegacy.php",
+      "bytes": 5808,
+      "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61"
+    },
+    {
+      "path": "environment/FULL-SOURCE-PINS.json",
+      "bytes": 23768,
+      "sha256": "5558bdbf697ff398159cdd987e814ca85a250524434c69f3ce7aa5cd62166417"
+    },
+    {
+      "path": "environment/SQL-PROVENANCE.json",
+      "bytes": 1227,
+      "sha256": "c42cbaafd3c0c2c2b7dce11f2e75b52fc1d58581ecf1d7a029616208676c8190"
+    },
+    {
+      "path": "environment/baseline_shop_runtime.py",
+      "bytes": 11745,
+      "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97"
+    },
+    {
+      "path": "environment/customer-auth-ddl.sql",
+      "bytes": 4319,
+      "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2"
+    },
+    {
+      "path": "environment/linux_flow.py",
+      "bytes": 35840,
+      "sha256": "e4b65de77357839e82b38014cca47b70179e439d001ae9186089d1d60b563774"
+    },
+    {
+      "path": "environment/mail_preflight.php",
+      "bytes": 2493,
+      "sha256": "1be839cd66885cba6fd566fb25740f58544726ae10634afe43ee81871f345980"
+    },
+    {
+      "path": "environment/mail_receiver.py",
+      "bytes": 5544,
+      "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a"
+    },
+    {
+      "path": "environment/native-observer.php",
+      "bytes": 8860,
+      "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482"
+    },
+    {
+      "path": "environment/route_probe.php",
+      "bytes": 2417,
+      "sha256": "b41f63eaabbc2dec4f6560fd599bf0577400779fee5493294f015740b90e3a54"
+    },
+    {
+      "path": "environment/synthetic-fixture-supplement.sql",
+      "bytes": 1774,
+      "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b"
+    },
+    {
+      "path": "fixture/uploads/biz/p/qa32-sample.webp",
+      "bytes": 448,
+      "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3"
+    }
+  ],
+  "unchanged_QA746002": [
+    {
+      "path": "environment/FULL-SOURCE-PINS.json",
+      "sha256": "5558bdbf697ff398159cdd987e814ca85a250524434c69f3ce7aa5cd62166417",
+      "equal_QA746002": true
+    },
+    {
+      "path": "environment/SQL-PROVENANCE.json",
+      "sha256": "c42cbaafd3c0c2c2b7dce11f2e75b52fc1d58581ecf1d7a029616208676c8190",
+      "equal_QA746002": true
+    },
+    {
+      "path": "environment/baseline_shop_runtime.py",
+      "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97",
+      "equal_QA746002": true
+    },
+    {
+      "path": "environment/customer-auth-ddl.sql",
+      "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2",
+      "equal_QA746002": true
+    },
+    {
+      "path": "environment/mail_preflight.php",
+      "sha256": "1be839cd66885cba6fd566fb25740f58544726ae10634afe43ee81871f345980",
+      "equal_QA746002": true
+    },
+    {
+      "path": "environment/mail_receiver.py",
+      "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a",
+      "equal_QA746002": true
+    },
+    {
+      "path": "environment/native-observer.php",
+      "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482",
+      "equal_QA746002": true
+    },
+    {
+      "path": "environment/synthetic-fixture-supplement.sql",
+      "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b",
+      "equal_QA746002": true
+    },
+    {
+      "path": "runtime/windows_owned.py",
+      "sha256": "37e1f9418a9242f2f7acac732524f657eeb52184c58391f747af79fbed9003ae",
+      "equal_QA746002": true
+    },
+    {
+      "path": "runtime/wsl_bootstrap.py",
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415",
+      "equal_QA746002": true
+    }
+  ],
+  "python_ast": [
+    {
+      "path": "prepare_runtime.py",
+      "bytes": 12145,
+      "sha256": "1771a68b200cb4f27213faccc640cedf9fe4978d546df1ba2bb2ad756087dcb4",
+      "ast": "PASS"
+    },
+    {
+      "path": "finalize_runtime.py",
+      "bytes": 7640,
+      "sha256": "3ae4f8b992dfad18a8bc2c6309714e87047bf24375a621fe205078b50717c4d3",
+      "ast": "PASS"
+    },
+    {
+      "path": "browser/chrome_flow.py",
+      "bytes": 46964,
+      "sha256": "c8951a83b914c4606e2c49868f464d4c91a1a2203eb565ae8b8809b55c7c1e0c",
+      "ast": "PASS"
+    },
+    {
+      "path": "runtime/run_qa747.py",
+      "bytes": 15059,
+      "sha256": "62c5eeb96a011db9afd73f6bbe4583cc2c72152687ae6eef6c0e58cdf10b6f2b",
+      "ast": "PASS"
+    },
+    {
+      "path": "runtime/task_entry.py",
+      "bytes": 3229,
+      "sha256": "e75d5e914d9ca76dbb83500838f4d5933e64bd37fbec5466df1e5afa93252d45",
+      "ast": "PASS"
+    },
+    {
+      "path": "runtime/windows_owned.py",
+      "bytes": 5313,
+      "sha256": "37e1f9418a9242f2f7acac732524f657eeb52184c58391f747af79fbed9003ae",
+      "ast": "PASS"
+    },
+    {
+      "path": "runtime/wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415",
+      "ast": "PASS"
+    },
+    {
+      "path": "environment/baseline_shop_runtime.py",
+      "bytes": 11745,
+      "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97",
+      "ast": "PASS"
+    },
+    {
+      "path": "environment/linux_flow.py",
+      "bytes": 35840,
+      "sha256": "e4b65de77357839e82b38014cca47b70179e439d001ae9186089d1d60b563774",
+      "ast": "PASS"
+    },
+    {
+      "path": "environment/mail_receiver.py",
+      "bytes": 5544,
+      "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a",
+      "ast": "PASS"
+    }
+  ],
+  "lineage": {
+    "assembly_sha256": "a00364426708771ae339fdc7fac535e6327981eaad6ea138ce27e299568dae03",
+    "qa33_sha256": "d50084e1d29b1a1a85c1edb7f58bd418b5ac111801e25f0375470a23fdada221",
+    "contracts_sha256": "7c9cf3759838409cddace6c2ae2caca3164b3a91e7b684115d58fa73075e05f2",
+    "origin": "00d76fdd0c078e675ad673cdfffe02339e819c48"
+  },
+  "pure_browser_report_limiter": {
+    "input_frame_bytes": 104061,
+    "output_frame_bytes_including_newline": 59254,
+    "pipe_limit": 65536,
+    "status": "PASS",
+    "truncation": {
+      "max_serialized_report_bytes": 60000,
+      "removed_successful_static_http_rows": 134,
+      "removed_other_http_rows": 0,
+      "removed_lifecycle_rows": 0,
+      "serialized_report_bytes": 59184
+    }
+  },
+  "pure_native_report_limiter": {
+    "original_issue": "PREEXEC_001_NATIVE_FINAL_FRAME_OVERFLOW",
+    "input_frame_bytes": 128910,
+    "output_frame_bytes_including_newline": 60024,
+    "pipe_limit": 65536,
+    "status": "PASS_FIXED_BY_ROOT",
+    "critical_sections_and_native_aggregates_unchanged": true,
+    "unbounded_critical_section_fails_closed": true,
+    "retention": {
+      "frame_limit_bytes": 65536,
+      "payload_limit_bytes": 60000,
+      "duplicate_changed_asset_rows_removed": 249,
+      "gateway_rows_removed": 7,
+      "native_trace_rows_removed": 0,
+      "critical_aggregates_preserved": true
+    }
+  },
+  "runtime_acceptance": "NOT_RUN_BY_REVIEWER",
+  "default_new_device_policy": "BLOCKED_UNCHANGED",
+  "hosting": "HOLD_UNCHANGED"
+}

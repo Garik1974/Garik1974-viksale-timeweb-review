@@ -1,0 +1,576 @@
+{
+  "schema": "viksale.qa747.runtime-resources/v2",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "runs": [
+    {
+      "run": "001",
+      "changed_static_assets": [
+        {
+          "method": "GET",
+          "path": "/uploads/biz/p/qa32-sample.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 448,
+            "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/viksale-logo-text-293x88.png",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 28332,
+            "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+            "content_type": "image/png"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 21173,
+            "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+            "content_type": "image/png"
+          }
+        }
+      ],
+      "visual_checks": [
+        {
+          "actor": "P55",
+          "status": "PASS",
+          "captures": [
+            {
+              "file": "P55-desktop.png",
+              "bytes": 27300,
+              "sha256": "bc309bbb1270bdf57c6ee078db9ede44bda28786be5927119792f9ca5b70b670",
+              "at_utc": "2026-12-05T21:03:52.575009+00:00",
+              "viewport": "desktop",
+              "metrics": {
+                "root_visible": true,
+                "root_width": 1280,
+                "viewport_width": 1280,
+                "viewport_height": 900,
+                "document_overflow_px": 0,
+                "root_background": "rgba(0, 0, 0, 0)",
+                "root_color": "rgb(233, 233, 245)",
+                "primary_button_background": "rgba(0, 0, 0, 0)",
+                "primary_button_background_image": "none",
+                "primary_button_color": "rgb(184, 185, 210)",
+                "native_theme_vars": {
+                  "--acc": "#A99FFF",
+                  "--bg": "#14142A",
+                  "--s0": "#1C1C33",
+                  "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+                  "--ok": "#86D9B4"
+                },
+                "side_background": null,
+                "active_menu_background": null,
+                "active_menu_color": null,
+                "html_theme": "dark",
+                "html_vd_dim": null
+              },
+              "contact_inputs_footer_and_address_text_masked": true
+            },
+            {
+              "file": "P55-mobile.png",
+              "bytes": 60688,
+              "sha256": "e2f123a7ecdafd1c62801a6b0870f40333c186bc8987e9c670efb31576372673",
+              "at_utc": "2026-12-05T21:03:52.764830+00:00",
+              "viewport": "mobile",
+              "metrics": {
+                "root_visible": true,
+                "root_width": 390,
+                "viewport_width": 390,
+                "viewport_height": 844,
+                "document_overflow_px": 0,
+                "root_background": "rgba(0, 0, 0, 0)",
+                "root_color": "rgb(233, 233, 245)",
+                "primary_button_background": "rgba(0, 0, 0, 0)",
+                "primary_button_background_image": "none",
+                "primary_button_color": "rgb(184, 185, 210)",
+                "native_theme_vars": {
+                  "--acc": "#A99FFF",
+                  "--bg": "#14142A",
+                  "--s0": "#1C1C33",
+                  "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+                  "--ok": "#86D9B4"
+                },
+                "side_background": null,
+                "active_menu_background": null,
+                "active_menu_color": null,
+                "html_theme": "dark",
+                "html_vd_dim": null
+              },
+              "contact_inputs_footer_and_address_text_masked": true
+            }
+          ],
+          "dom_or_theme_modified": false
+        },
+        {
+          "actor": "P59",
+          "status": "PASS",
+          "captures": [
+            {
+              "file": "P59-desktop.png",
+              "bytes": 29969,
+              "sha256": "1a55b3c1a4397e5aed8275b76367d252e33597e3ead47a42f6c5ca4a6bcf0388",
+              "at_utc": "2026-12-05T21:04:09.492046+00:00",
+              "viewport": "desktop",
+              "metrics": {
+                "root_visible": true,
+                "root_width": 1264,
+                "viewport_width": 1280,
+                "viewport_height": 900,
+                "document_overflow_px": 0,
+                "root_background": "rgba(0, 0, 0, 0)",
+                "root_color": "rgb(0, 0, 0)",
+                "primary_button_background": "rgb(240, 240, 240)",
+                "primary_button_background_image": "none",
+                "primary_button_color": "rgb(0, 0, 0)",
+                "native_theme_vars": {
+                  "--acc": "",
+                  "--bg": "",
+                  "--s0": "",
+                  "--cta": "",
+                  "--ok": ""
+                },
+                "side_background": "rgba(0, 0, 0, 0)",
+                "active_menu_background": "rgba(0, 0, 0, 0)",
+                "active_menu_color": "rgb(0, 0, 238)",
+                "html_theme": "dark",
+                "html_vd_dim": null
+              },
+              "contact_inputs_footer_and_address_text_masked": true
+            },
+            {
+              "file": "P59-mobile.png",
+              "bytes": 21859,
+              "sha256": "9dec0ddd2cdd51ba556322c03e2f2f6f38a511c9a50a487a3b33bc456fe41ee0",
+              "at_utc": "2026-12-05T21:04:09.648991+00:00",
+              "viewport": "mobile",
+              "metrics": {
+                "root_visible": true,
+                "root_width": 374,
+                "viewport_width": 390,
+                "viewport_height": 844,
+                "document_overflow_px": 0,
+                "root_background": "rgba(0, 0, 0, 0)",
+                "root_color": "rgb(0, 0, 0)",
+                "primary_button_background": "rgb(240, 240, 240)",
+                "primary_button_background_image": "none",
+                "primary_button_color": "rgb(0, 0, 0)",
+                "native_theme_vars": {
+                  "--acc": "",
+                  "--bg": "",
+                  "--s0": "",
+                  "--cta": "",
+                  "--ok": ""
+                },
+                "side_background": "rgba(0, 0, 0, 0)",
+                "active_menu_background": "rgba(0, 0, 0, 0)",
+                "active_menu_color": "rgb(0, 0, 238)",
+                "html_theme": "dark",
+                "html_vd_dim": null
+              },
+              "contact_inputs_footer_and_address_text_masked": true
+            }
+          ],
+          "dom_or_theme_modified": false
+        }
+      ],
+      "screenshots": [
+        {
+          "path": "P55-desktop.png",
+          "bytes": 27300,
+          "sha256": "bc309bbb1270bdf57c6ee078db9ede44bda28786be5927119792f9ca5b70b670",
+          "source": "native UI in this same synthetic candidate run",
+          "contact_masking": "browser harness locator masks"
+        },
+        {
+          "path": "P55-mobile.png",
+          "bytes": 60688,
+          "sha256": "e2f123a7ecdafd1c62801a6b0870f40333c186bc8987e9c670efb31576372673",
+          "source": "native UI in this same synthetic candidate run",
+          "contact_masking": "browser harness locator masks"
+        },
+        {
+          "path": "P59-desktop.png",
+          "bytes": 29969,
+          "sha256": "1a55b3c1a4397e5aed8275b76367d252e33597e3ead47a42f6c5ca4a6bcf0388",
+          "source": "native UI in this same synthetic candidate run",
+          "contact_masking": "browser harness locator masks"
+        },
+        {
+          "path": "P59-mobile.png",
+          "bytes": 21859,
+          "sha256": "9dec0ddd2cdd51ba556322c03e2f2f6f38a511c9a50a487a3b33bc456fe41ee0",
+          "source": "native UI in this same synthetic candidate run",
+          "contact_masking": "browser harness locator masks"
+        }
+      ],
+      "source": "evidence/001/QA747-EXECUTOR-RESULT.json"
+    },
+    {
+      "run": "002",
+      "changed_static_assets": [
+        {
+          "method": "GET",
+          "path": "/uploads/biz/p/qa32-sample.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 448,
+            "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 37392,
+            "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/viksale-logo-text-293x88.png",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 28332,
+            "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+            "content_type": "image/png"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 21173,
+            "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+            "content_type": "image/png"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-shop.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 18361,
+            "sha256": "bd1d33b8238cfe75c4155d2921a90fb10e4ff2dc9b8f085bb25da9a5bff3aa44",
+            "content_type": "text/css"
+          }
+        }
+      ],
+      "visual_checks": [],
+      "screenshots": [],
+      "source": "evidence/002/QA747-EXECUTOR-RESULT.json"
+    },
+    {
+      "run": "003",
+      "changed_static_assets": [
+        {
+          "method": "GET",
+          "path": "/uploads/biz/p/qa32-sample.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 448,
+            "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 37392,
+            "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/viksale-logo-text-293x88.png",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 28332,
+            "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+            "content_type": "image/png"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 21173,
+            "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+            "content_type": "image/png"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-shop.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 18361,
+            "sha256": "bd1d33b8238cfe75c4155d2921a90fb10e4ff2dc9b8f085bb25da9a5bff3aa44",
+            "content_type": "text/css"
+          }
+        }
+      ],
+      "visual_checks": [
+        {
+          "actor": "P55",
+          "status": "PASS",
+          "capture_status": "PASS",
+          "rendering_status": "PASS",
+          "captures": [
+            {
+              "file": "P55-desktop.png",
+              "bytes": 110601,
+              "sha256": "ab1b2bf3656437f998ff5d6f7f3d91501ff484ae2e1e0d27f03012a46f845413",
+              "at_utc": "2026-12-05T21:34:16.661365+00:00",
+              "viewport": "desktop",
+              "metrics": {
+                "root_visible": true,
+                "root_width": 1280,
+                "viewport_width": 1280,
+                "viewport_height": 900,
+                "document_overflow_px": 0,
+                "root_background": "rgba(0, 0, 0, 0)",
+                "root_color": "rgb(233, 233, 245)",
+                "primary_button_background": "rgba(0, 0, 0, 0)",
+                "primary_button_background_image": "none",
+                "primary_button_color": "rgb(184, 185, 210)",
+                "native_theme_vars": {
+                  "--acc": "#A99FFF",
+                  "--bg": "#14142A",
+                  "--s0": "#1C1C33",
+                  "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+                  "--ok": "#86D9B4"
+                },
+                "side_background": null,
+                "active_menu_background": null,
+                "active_menu_color": null,
+                "html_theme": "dark",
+                "html_vd_dim": null
+              },
+              "native_readiness": {
+                "native_home_heading": true,
+                "native_home_feed_rendered": true,
+                "rendered_home_cards": 1,
+                "rendered_home_categories": 0,
+                "skeleton_cards": 0
+              },
+              "contact_inputs_footer_and_address_text_masked": true
+            },
+            {
+              "file": "P55-mobile.png",
+              "bytes": 60973,
+              "sha256": "529d4e0ad814be10271f3f3e5a51e7aaa046b3cbf2268a62a93bf5480155ee7d",
+              "at_utc": "2026-12-05T21:34:16.812676+00:00",
+              "viewport": "mobile",
+              "metrics": {
+                "root_visible": true,
+                "root_width": 390,
+                "viewport_width": 390,
+                "viewport_height": 844,
+                "document_overflow_px": 0,
+                "root_background": "rgba(0, 0, 0, 0)",
+                "root_color": "rgb(233, 233, 245)",
+                "primary_button_background": "rgba(0, 0, 0, 0)",
+                "primary_button_background_image": "none",
+                "primary_button_color": "rgb(184, 185, 210)",
+                "native_theme_vars": {
+                  "--acc": "#A99FFF",
+                  "--bg": "#14142A",
+                  "--s0": "#1C1C33",
+                  "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+                  "--ok": "#86D9B4"
+                },
+                "side_background": null,
+                "active_menu_background": null,
+                "active_menu_color": null,
+                "html_theme": "dark",
+                "html_vd_dim": null
+              },
+              "native_readiness": {
+                "native_home_heading": true,
+                "native_home_feed_rendered": true,
+                "rendered_home_cards": 1,
+                "rendered_home_categories": 0,
+                "skeleton_cards": 0
+              },
+              "contact_inputs_footer_and_address_text_masked": true
+            }
+          ],
+          "dom_or_theme_modified": false,
+          "approved_green_theme_verified": false,
+          "design_reference_match_claimed": false
+        },
+        {
+          "actor": "P59",
+          "status": "PASS",
+          "capture_status": "PASS",
+          "rendering_status": "PASS",
+          "captures": [
+            {
+              "file": "P59-desktop.png",
+              "bytes": 60583,
+              "sha256": "a44b14eca7f2efd278a026355e5ffc80493c6fd80d9fb983056f23de6df1335a",
+              "at_utc": "2026-12-05T21:34:23.604761+00:00",
+              "viewport": "desktop",
+              "metrics": {
+                "root_visible": true,
+                "root_width": 1280,
+                "viewport_width": 1280,
+                "viewport_height": 900,
+                "document_overflow_px": 0,
+                "root_background": "rgb(23, 23, 43)",
+                "root_color": "rgb(227, 227, 240)",
+                "primary_button_background": "rgba(0, 0, 0, 0)",
+                "primary_button_background_image": "none",
+                "primary_button_color": "rgb(152, 152, 182)",
+                "native_theme_vars": {
+                  "--acc": "#A99FFF",
+                  "--bg": "#17172B",
+                  "--s0": "#1C1C33",
+                  "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+                  "--ok": "#5CC99A"
+                },
+                "side_background": "rgb(28, 28, 51)",
+                "active_menu_background": "rgb(54, 51, 95)",
+                "active_menu_color": "rgb(227, 227, 240)",
+                "html_theme": "dark",
+                "html_vd_dim": null
+              },
+              "native_readiness": {
+                "core_style_available": true,
+                "expected_stylesheet_count": 18,
+                "ready_stylesheet_count": 18,
+                "stylesheet_readiness_passed": true,
+                "approved_green_theme_verified": false,
+                "design_reference_match_claimed": false,
+                "bounded_wait_satisfied": true,
+                "readiness_deadline_hit": false,
+                "readiness_poll_count": 1
+              },
+              "contact_inputs_footer_and_address_text_masked": true
+            },
+            {
+              "file": "P59-mobile.png",
+              "bytes": 30749,
+              "sha256": "b3ad277e718f7a7d24cbc60a4023520e2d6542c5d891fd872d1673fa585fac68",
+              "at_utc": "2026-12-05T21:34:23.754777+00:00",
+              "viewport": "mobile",
+              "metrics": {
+                "root_visible": true,
+                "root_width": 390,
+                "viewport_width": 390,
+                "viewport_height": 844,
+                "document_overflow_px": 0,
+                "root_background": "rgb(23, 23, 43)",
+                "root_color": "rgb(227, 227, 240)",
+                "primary_button_background": "rgba(0, 0, 0, 0)",
+                "primary_button_background_image": "none",
+                "primary_button_color": "rgb(152, 152, 182)",
+                "native_theme_vars": {
+                  "--acc": "#A99FFF",
+                  "--bg": "#17172B",
+                  "--s0": "#1C1C33",
+                  "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+                  "--ok": "#5CC99A"
+                },
+                "side_background": "rgb(28, 28, 51)",
+                "active_menu_background": "rgb(54, 51, 95)",
+                "active_menu_color": "rgb(227, 227, 240)",
+                "html_theme": "dark",
+                "html_vd_dim": null
+              },
+              "native_readiness": {
+                "core_style_available": true,
+                "expected_stylesheet_count": 18,
+                "ready_stylesheet_count": 18,
+                "stylesheet_readiness_passed": true,
+                "approved_green_theme_verified": false,
+                "design_reference_match_claimed": false,
+                "bounded_wait_satisfied": true,
+                "readiness_deadline_hit": false,
+                "readiness_poll_count": 1
+              },
+              "contact_inputs_footer_and_address_text_masked": true
+            }
+          ],
+          "dom_or_theme_modified": false,
+          "approved_green_theme_verified": false,
+          "design_reference_match_claimed": false
+        }
+      ],
+      "screenshots": [
+        {
+          "path": "P55-desktop.png",
+          "bytes": 110601,
+          "sha256": "ab1b2bf3656437f998ff5d6f7f3d91501ff484ae2e1e0d27f03012a46f845413",
+          "source": "native UI in this same synthetic candidate run",
+          "contact_masking": "browser harness locator masks"
+        },
+        {
+          "path": "P55-mobile.png",
+          "bytes": 60973,
+          "sha256": "529d4e0ad814be10271f3f3e5a51e7aaa046b3cbf2268a62a93bf5480155ee7d",
+          "source": "native UI in this same synthetic candidate run",
+          "contact_masking": "browser harness locator masks"
+        },
+        {
+          "path": "P59-desktop.png",
+          "bytes": 60583,
+          "sha256": "a44b14eca7f2efd278a026355e5ffc80493c6fd80d9fb983056f23de6df1335a",
+          "source": "native UI in this same synthetic candidate run",
+          "contact_masking": "browser harness locator masks"
+        },
+        {
+          "path": "P59-mobile.png",
+          "bytes": 30749,
+          "sha256": "b3ad277e718f7a7d24cbc60a4023520e2d6542c5d891fd872d1673fa585fac68",
+          "source": "native UI in this same synthetic candidate run",
+          "contact_masking": "browser harness locator masks"
+        }
+      ],
+      "source": "evidence/003/QA747-EXECUTOR-RESULT.json"
+    }
+  ],
+  "capture_pass_is_not_appearance_acceptance": true,
+  "full_visual_acceptance": "BLOCKED"
+}

@@ -1,0 +1,155 @@
+{
+  "schema": "viksale.qa747.supporting-independent-source-review/v1",
+  "reviewer": "/root/panel",
+  "status": "PASS",
+  "status_scope": "Supporting source review of the exact 124281-byte harness snapshot only; no runtime acceptance or blanket approval of later revisions.",
+  "completed_at_utc": "2026-12-05T20:58:35Z",
+  "completed_at_msk": "2026-12-05T23:58:35+03:00",
+  "independence": {
+    "reviewed_authors": [
+      "/root: environment/linux_flow.py and runtime/run_qa747.py",
+      "/root/quote: readiness/chrome_flow.py and routing candidate"
+    ],
+    "excluded_own_work": [
+      "panel/ source discovery, recovered admin-dash.php and VsDashLegacy.php, compatibility and source lineage reports",
+      "appearance/ recovered logos, synthetic fixture and all appearance reports"
+    ],
+    "scope_note": "Native P59 interfaces were read as a consumer contract to assess the other author's browser harness; this is not an independent verification of this reviewer's own source recovery.",
+    "primary_independent_reviewer": "/root/device",
+    "runtime_executed_by_this_reviewer": false,
+    "publication_performed_by_this_reviewer": false
+  },
+  "reviewed_snapshot": {
+    "task_id": "qa747-shop-browser-candidate-20261205-001",
+    "receipt": "submission/INPUT-RECEIPT.json as read for the 124281-byte attachment",
+    "baseline_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+    "source_baseline_commit": "091b28cd09cf3536104310331c02996f45da9808",
+    "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "attachment": {
+      "bytes": 124281,
+      "sha256": "7a936cd371b19b0e527ed0d405488e19d5462837a7b47747783b42cc7b0a6c88"
+    },
+    "files": [
+      {
+        "path": "runtime/run_qa747.py",
+        "bytes": 15059,
+        "sha256": "d596ef75c748076353385926f712c28d6a25aa9aed66be422d12094033882ee6"
+      },
+      {
+        "path": "readiness/chrome_flow.py",
+        "bundle_path": "browser/chrome_flow.py",
+        "bytes": 46964,
+        "sha256": "c8951a83b914c4606e2c49868f464d4c91a1a2203eb565ae8b8809b55c7c1e0c"
+      },
+      {
+        "path": "environment/linux_flow.py",
+        "bytes": 34596,
+        "sha256": "a52d91f3f0d2dc4aaadfbe830537726efbb5484c6707e055b026e07fdeb0e093"
+      },
+      {
+        "path": "environment/route_probe.php",
+        "bytes": 2417,
+        "sha256": "b41f63eaabbc2dec4f6560fd599bf0577400779fee5493294f015740b90e3a54"
+      }
+    ],
+    "compared_against": [
+      "QA74-6/environment-002/linux_flow.py",
+      "QA74-6/runtime-002/run_qa746.py",
+      "QA74-6/browser/chrome_flow.py",
+      "quote/source/api/v7/shop.php",
+      "quote/source/api/v7/_shop_lib.php",
+      "quote/source/api/v7/_lk_common.php",
+      "quote/source/js/vs-shop.min.js",
+      "pinned full136 native P59 JS and VsDash.php interfaces"
+    ]
+  },
+  "checks": [
+    {
+      "id": "CHAIN_AND_INDEPENDENT_STAFF_PROGRESS",
+      "status": "PASS",
+      "evidence": "The browser runs customer native login, storefront/cart/quote/COD/order visibility, then independent staff native login, order comparison and Today summary. A blocked customer chain does not suppress staff login or general summary. Fresh separate browser contexts are created; no session/cookie injection was found.",
+      "limitation": "Actual successful execution remains a runtime result."
+    },
+    {
+      "id": "CUSTOMER_SESSION_AND_READINESS",
+      "status": "PASS",
+      "evidence": "Both native check and shop/me response waits are attached before the sixth OTP digit is filled. Session evidence comes from native shop/me auth=true and storefront route. Bounded lifecycle/snapshots distinguish transport completion and native JS initialization without replacing the application.",
+      "limitation": "The review does not certify that the observed QA74-6 initialization failure is resolved in Chrome."
+    },
+    {
+      "id": "QUOTE_PUBLIC_SHAPE",
+      "status": "PASS",
+      "evidence": "Assertions match native vssA_quote/vssQuote/vssQuotePublic: one selected synthetic SKU32055 quantity1, one group, totals.n=1, nonnegative public numeric sums, group/overall total equality, 16-character hexadecimal quote_id, no top-level/group private underscore fields, stage2 and on_receipt availability.",
+      "source": "quote/source/api/v7/shop.php; quote/source/api/v7/_shop_lib.php; readiness/chrome_flow.py:assert_quote_contract",
+      "limitation": "These checks cover the agreed synthetic COD scenario; they are not an exhaustive price-engine audit."
+    },
+    {
+      "id": "NATIVE_CHECKOUT_HEADER",
+      "status": "PASS",
+      "evidence": "The CGI gateway now forwards the native Idempotency-Key header as HTTP_IDEMPOTENCY_KEY. The browser submits the native form and clicks the native order action; it does not fabricate a direct checkout request. Native CSRF/JSON/body guards remain in application code.",
+      "limitation": "No Origin-equality guarantee is claimed for vslInput; its observed guard is method, CSRF, JSON decoding and body-size limit."
+    },
+    {
+      "id": "SAME_ORDER_UI_AND_STATUS",
+      "status": "PASS",
+      "evidence": "The P55 native orders link, exact order id/number and new status are checked in the API projection and visible card. P59 opens the matching native order row and checks the same number/new status plus on_receipt text. Final P59 status selector .vds-rec__top:not(.vds-noprint) avoids ambiguity with the print-control block.",
+      "limitation": "Database postconditions and browser evidence must still be reconciled in the final runtime report."
+    },
+    {
+      "id": "TODAY_NATIVE_CONTRACT",
+      "status": "PASS",
+      "evidence": "The test clicks visible a.vd-item[data-key=today], observes native GET dash?action=today, waits for .vd-today and active aria-current. It reads data_status, accepts only ok/unavailable for the eleven known metrics, and requires integer/nonnegative values or null for the five simple counters. It does not depend on root data-screen changing.",
+      "limitation": "A safe native 200 with unavailable/null sources proves the fallback contract, not availability of all operational metrics. orders_today counts native paid vs_orders and is not the commerce COD ledger."
+    },
+    {
+      "id": "DISPATCH_PROBE_SCOPE",
+      "status": "PASS",
+      "evidence": "route_probe.php pins the routing candidate and checks allowed paths and methods plus denied cases without DB or network. Its own output explicitly limits the result to the pure dispatcher.",
+      "limitation": "The probe cannot substitute for PHP web execution or browser acceptance."
+    },
+    {
+      "id": "TLS_AND_STATIC_OBSERVATION",
+      "status": "PASS",
+      "evidence": "TLS handshake occurs in the per-connection worker with a finite timeout, avoiding the inherited listening-thread block on an idle Chrome preconnection. Static response observations include byte count, SHA-256 and MIME type. The final reviewed snapshot retains both recovered logo URLs and the synthetic image in changed_static_assets independently of the first100 gateway rows.",
+      "limitation": "The runtime must actually request each asset; no source-only statement proves served bytes."
+    },
+    {
+      "id": "CANDIDATE_AND_FIXTURE_SEPARATION",
+      "status": "PASS",
+      "evidence": "Full baseline pins and explicit candidate deltas are checked before the candidate tree digest. Synthetic media is added separately with its own hash. Native source integrity is checked after the run. The browser reports the candidate SHA from READY.",
+      "limitation": "This is a control-flow review, not a second complete inventory/hash audit; the primary reviewer owns that audit."
+    },
+    {
+      "id": "SCREENSHOT_HANDOFF_AND_STATUS_SCOPE",
+      "status": "PASS",
+      "evidence": "Screenshots are limited to four named native-root captures at desktop/mobile viewports, masked for fields/contact text/footer, then copied only from the owned browser directory with PNG/size/symlink checks and hashes. visual_checks remain separate from the17 functional step statuses.",
+      "limitation": "Functional status PASS must not be reported as accepted green theme or matching an unavailable visual reference. New-device policy acceptance and full summary data availability also remain distinct."
+    }
+  ],
+  "findings": [
+    {
+      "id": "STATIC_RECEIPTS_AFTER_FIRST100",
+      "severity": "EVIDENCE_GAP",
+      "status": "RESOLVED_IN_REVIEWED_SNAPSHOT",
+      "observed": "The original gateway report retained only the first100 rows. QA74-6/001 had112 requests, so late P59 logo byte/MIME evidence could be omitted in a longer order flow.",
+      "resolution": "Root added rows_truncated and a separate changed_static_assets projection for both logo paths and the synthetic image URL before the124281-byte snapshot was finalized.",
+      "functional_blocker": false
+    }
+  ],
+  "later_revision_outside_this_review": {
+    "attachment_bytes": 124711,
+    "reported_by": "/root",
+    "reported_change": "After this supporting review, the primary reviewer found a worst-case native STOPPED frame could exceed65KiB. Root added bounded_native_report: deduplicate the three changed asset paths and trim gateway rows above60KiB with explicit counts/flags while retaining critical data.",
+    "status": "NOT_INDEPENDENTLY_REVIEWED_HERE",
+    "required_owner": "/root/device validates the final bound and final exact input pins.",
+    "source_candidate_change_reported": false,
+    "note": "Do not present the124281-byte source review as an approval of the later124711-byte input bundle. The final matrix must use the primary review and exact final receipt."
+  },
+  "outcome": {
+    "functional_source_blockers_found_in_reviewed_scope": [],
+    "runtime_acceptance": "NOT_PERFORMED_BY_THIS_REVIEWER",
+    "deployment_acceptance": "NOT_CLAIMED",
+    "timeweb": "HOLD_UNCHANGED",
+    "follow_up": "Use the primary independent review for the latest bounded bundle and reconcile measured browser steps, native receipts, DB order rows, static receipts and environment identity before assigning final scenario PASS."
+  }
+}

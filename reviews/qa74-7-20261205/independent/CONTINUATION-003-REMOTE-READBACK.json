@@ -1,0 +1,73 @@
+{
+  "schema": "viksale.qa747.independent-result003-readback/v1",
+  "result_commit": "9c1135d5dbb6211358ec243a162a8fc953e042ef",
+  "result": {
+    "path": "persistent-results/47571565958/tasks/qa747-shop-browser-candidate-20261205-003/artifacts/QA747-EXECUTOR-RESULT.json",
+    "bytes": 170296,
+    "sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+    "git_blob": "e3fb93ac6ff53bad94a1513fb82c1b3312ad375a"
+  },
+  "workflow": {
+    "id": 47571565958,
+    "head_sha": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+    "status": "completed",
+    "conclusion": "success",
+    "event": "push",
+    "run_attempt": 1,
+    "created_at": "2026-12-05T21:30:31Z",
+    "updated_at": "2026-12-05T21:34:51Z",
+    "run_started_at": "2026-12-05T21:30:31Z",
+    "html_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47571565958"
+  },
+  "execution_inputs": [
+    {
+      "path": "uploads/qa747-shop-browser-candidate-20261205-003/qa747-attachment.zip",
+      "git_blob": "bc6d09e53eec424f9163559e7e13d43727bd6505",
+      "bytes": 128593
+    },
+    {
+      "path": "uploads/qa747-shop-browser-candidate-20261205-003/run_qa747.py",
+      "git_blob": "8215e6d8759faf9d93b523b155e50e5263096382",
+      "bytes": 15140
+    }
+  ],
+  "execution_inbox": {
+    "path": "inbox/qa747-shop-browser-candidate-20261205-003.json",
+    "git_blob": "677db1b8d78b7ed4f0fdd98643abd70e1a66d560",
+    "bytes": 4554,
+    "sha256": "bb7530461e25bf521e05f7c259b6126f730218092651b64ac140b4d87be9ca97"
+  },
+  "artifacts": [
+    {
+      "path": "persistent-results/47571565958/tasks/qa747-shop-browser-candidate-20261205-003/artifacts/P55-desktop.png",
+      "git_blob": "5fb5a3e3e78031c33b95b33026fcc5f365cc1d58",
+      "bytes": 110601
+    },
+    {
+      "path": "persistent-results/47571565958/tasks/qa747-shop-browser-candidate-20261205-003/artifacts/P55-mobile.png",
+      "git_blob": "de658e15b3571e074a244973dcfe804919dab2c5",
+      "bytes": 60973
+    },
+    {
+      "path": "persistent-results/47571565958/tasks/qa747-shop-browser-candidate-20261205-003/artifacts/P59-desktop.png",
+      "git_blob": "d3d24fdbc25bb41c24a8cccf3acd277dd8de8442",
+      "bytes": 60583
+    },
+    {
+      "path": "persistent-results/47571565958/tasks/qa747-shop-browser-candidate-20261205-003/artifacts/P59-mobile.png",
+      "git_blob": "ce469489fcc977cae19dcafb2f8ccb2c0cb77e63",
+      "bytes": 30749
+    },
+    {
+      "path": "persistent-results/47571565958/tasks/qa747-shop-browser-candidate-20261205-003/artifacts/QA747-EXECUTOR-RESULT.json",
+      "git_blob": "e3fb93ac6ff53bad94a1513fb82c1b3312ad375a",
+      "bytes": 170296
+    }
+  ],
+  "checked_at_utc": "2026-12-05 21:38:34 UTC",
+  "method": {
+    "result_and_inbox": "Independent exact-content GitHub connector read at immutable commit; SHA256 recomputed from returned UTF8.",
+    "workflow": "Independent Actions metadata read.",
+    "inputs_and_images": "Independent Git tree blob metadata at immutable execution/result commit; match local content-addressed SHA1 in final verifier."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "viksale.qa747.actions-receipt/v1",
+  "run_id": 47570067021,
+  "job_id": 145830630931,
+  "task_id": "qa747-shop-browser-candidate-20261205-002",
+  "source_execution_commit": "eac5f5b64fbbc2a81fbf3b7a16ec37a416ffe1cb",
+  "results_commit": "7d47f6063df7c59442d759155fc3ef40a7338c58",
+  "results_branch": "sandbox-results/run-47570067021-attempt-1",
+  "workflow_conclusion": "failure",
+  "executor_status": "BLOCKED",
+  "exit_code": 2,
+  "timed_out": false,
+  "persistence_status": "published",
+  "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/7d47f6063df7c59442d759155fc3ef40a7338c58/persistent-results/47570067021/tasks/qa747-shop-browser-candidate-20261205-002/artifacts/QA747-EXECUTOR-RESULT.json",
+  "primary": {
+    "path": "QA747-EXECUTOR-RESULT.json",
+    "bytes": 153774,
+    "sha256": "6a307cc24ab19fb9368eace22a6424980919b7852f64931857825aa91ebd422e",
+    "git_blob_sha1": "a0c02f98d087b27eb494ebc31efe82ce3d646da2"
+  },
+  "attachment_sha256": "dbc2a7dadd5fabdde1e0de2f5d7c2e6de203915ddb71490d850bdb6dec820a63",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "started_at_utc": "2026-12-05T21:15:17.964755+00:00",
+  "finished_at_utc": "2026-12-05T21:18:45.685869+00:00",
+  "browser_steps": {
+    "PASS": 11,
+    "BLOCKED": 1
+  },
+  "scope": "BOUNDED_CART_AND_NATIVE_STAFF_ORDERS_STYLES_DIAGNOSTIC_ONLY",
+  "native_source_after_run": {
+    "files": 141,
+    "all_exact": true,
+    "compared_to": "QA747_NATIVE_CANDIDATE_PLUS_EXPLICIT_SYNTHETIC_MEDIA"
+  },
+  "wsl_cleanup_ok": true,
+  "chrome_job_cleanup_ok": true,
+  "summary_as_published": {
+    "bytes": 1545,
+    "sha256": "0c7e4379d8739b32a5d2864e7048c4f685f4d95f842a2b36656a7b8c3e109a23",
+    "git_blob_sha1": "869196b20f9d4cce67de4ab913fd6e149975b525",
+    "git_line_endings_may_differ_from_windows_artifact": true
+  }
+}

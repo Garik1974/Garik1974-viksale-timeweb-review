@@ -1,0 +1,324 @@
+{
+  "schema": "viksale.qa747.p59-appearance-runtime-diagnosis/v1",
+  "checked_at_utc": "2026-12-05T21:09:25.360021+00:00",
+  "checked_at_moscow": "2026-12-06T00:09:25.360021+03:00",
+  "status": "BLOCKED_NATIVE_BASE_STYLES_NOT_APPLIED",
+  "evidence": {
+    "path": "evidence/001/QA747-EXECUTOR-RESULT.json",
+    "sha256": "799066f3711ffa7f2cc671a5beff4eedf328d9162606d663d89d3a20327cff74",
+    "workflow_commit": "5265eec4a10b72ed0e9e6730f61223b432cbb109",
+    "candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "attachment_sha256": "cb131e09c206d018cfedbfe58cba5241827ca3f8bb6d1efec7864a5d6cde603b",
+    "browser_http_rows": 158,
+    "browser_http_observations_truncated": false,
+    "browser_static_rows_removed": 0
+  },
+  "observed": {
+    "native_root_and_orders_heading": "PASS",
+    "native_today_contract": "PASS_SAFE_UNAVAILABLE_AWARE_RESPONSE",
+    "styles_applied": "BLOCKED",
+    "first_differing_observation": "After protected /admin2/ HTTP200, first11 literal CSS resources in exact layout have no response observation, while the subsequent7 CSS paths have HTTP200. The login page alone loaded the base vs-dash.min.css.",
+    "metrics": {
+      "actor": "P59",
+      "status": "PASS",
+      "captures": [
+        {
+          "file": "P59-desktop.png",
+          "bytes": 29969,
+          "sha256": "1a55b3c1a4397e5aed8275b76367d252e33597e3ead47a42f6c5ca4a6bcf0388",
+          "at_utc": "2026-12-05T21:04:09.492046+00:00",
+          "viewport": "desktop",
+          "metrics": {
+            "root_visible": true,
+            "root_width": 1264,
+            "viewport_width": 1280,
+            "viewport_height": 900,
+            "document_overflow_px": 0,
+            "root_background": "rgba(0, 0, 0, 0)",
+            "root_color": "rgb(0, 0, 0)",
+            "primary_button_background": "rgb(240, 240, 240)",
+            "primary_button_background_image": "none",
+            "primary_button_color": "rgb(0, 0, 0)",
+            "native_theme_vars": {
+              "--acc": "",
+              "--bg": "",
+              "--s0": "",
+              "--cta": "",
+              "--ok": ""
+            },
+            "side_background": "rgba(0, 0, 0, 0)",
+            "active_menu_background": "rgba(0, 0, 0, 0)",
+            "active_menu_color": "rgb(0, 0, 238)",
+            "html_theme": "dark",
+            "html_vd_dim": null
+          },
+          "contact_inputs_footer_and_address_text_masked": true
+        },
+        {
+          "file": "P59-mobile.png",
+          "bytes": 21859,
+          "sha256": "9dec0ddd2cdd51ba556322c03e2f2f6f38a511c9a50a487a3b33bc456fe41ee0",
+          "at_utc": "2026-12-05T21:04:09.648991+00:00",
+          "viewport": "mobile",
+          "metrics": {
+            "root_visible": true,
+            "root_width": 374,
+            "viewport_width": 390,
+            "viewport_height": 844,
+            "document_overflow_px": 0,
+            "root_background": "rgba(0, 0, 0, 0)",
+            "root_color": "rgb(0, 0, 0)",
+            "primary_button_background": "rgb(240, 240, 240)",
+            "primary_button_background_image": "none",
+            "primary_button_color": "rgb(0, 0, 0)",
+            "native_theme_vars": {
+              "--acc": "",
+              "--bg": "",
+              "--s0": "",
+              "--cta": "",
+              "--ok": ""
+            },
+            "side_background": "rgba(0, 0, 0, 0)",
+            "active_menu_background": "rgba(0, 0, 0, 0)",
+            "active_menu_color": "rgb(0, 0, 238)",
+            "html_theme": "dark",
+            "html_vd_dim": null
+          },
+          "contact_inputs_footer_and_address_text_masked": true
+        }
+      ],
+      "dom_or_theme_modified": false
+    },
+    "visual_inspection": [
+      "Desktop and mobile show both native logo variants simultaneously, default blue Admin link, white background and oversized black SVG shapes.",
+      "These images are consistent with missing base .vd CSS; they do not evidence an accepted mobile/green-theme layout."
+    ],
+    "interpretation_of_visual_checks_PASS": "Screenshot capture succeeded only. It must not be used as appearance acceptance."
+  },
+  "source_binding": {
+    "layout_sha256": "db2f089bbcd7d50dbf446c8104f5de2ab4c7e8596f203c046559b9449d25d697",
+    "body_class": "vd-body",
+    "root_selector": "div.vd[data-vd-root]",
+    "css_default_selector": ".vd",
+    "core_css_path": "admin2/assets/vs-dash.min.css",
+    "core_css_sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+    "core_dark_acc": "#A99FFF",
+    "core_dark_bg": "#17172B",
+    "root_selection_mismatch_found": false,
+    "known_native_css_missing_from_input": false,
+    "native_source_rewritten": false
+  },
+  "stylesheet_comparison": [
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash.min.css?v=59.20261124.3",
+      "path": "/admin2/assets/vs-dash.min.css",
+      "source_bytes": 37392,
+      "source_sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+      "in_full136": true,
+      "after_staff_document_response_count": 0,
+      "observed_http": []
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-acc.css?v=20261202.0128ad79acdb",
+      "path": "/admin2/assets/vs-dash-acc.css",
+      "source_bytes": 13459,
+      "source_sha256": "0128ad79acdba41dc6d49607e288ae5ffbe358779787b71317e7ccbf792dc8ad",
+      "in_full136": true,
+      "after_staff_document_response_count": 0,
+      "observed_http": []
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-receipts.css?v=20261202.d799b09a4a8d",
+      "path": "/admin2/assets/vs-dash-receipts.css",
+      "source_bytes": 3116,
+      "source_sha256": "d799b09a4a8d8a21c9d371dfa656b9374951da3edd323a8dd19618cf575dec5f",
+      "in_full136": true,
+      "after_staff_document_response_count": 0,
+      "observed_http": []
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-rates-expiry.css?v=20261202.8316c86bbbd2",
+      "path": "/admin2/assets/vs-dash-rates-expiry.css",
+      "source_bytes": 59351,
+      "source_sha256": "8316c86bbbd22b1d57a463f5c24f45508941caed8fd89aa5566b66975813c8de",
+      "in_full136": true,
+      "after_staff_document_response_count": 0,
+      "observed_http": []
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-anim.min.css?v=67.1",
+      "path": "/admin2/assets/vs-dash-anim.min.css",
+      "source_bytes": 5968,
+      "source_sha256": "601136ade17c8a51491da24ca577baa1ff2f83012ae4da19f315834ffb4e5851",
+      "in_full136": true,
+      "after_staff_document_response_count": 0,
+      "observed_http": []
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-kit.min.css?v=59.1",
+      "path": "/admin2/assets/vs-dash-kit.min.css",
+      "source_bytes": 8052,
+      "source_sha256": "cf62efff58e881cd2875518870832eebf3cc915ca486ce44bde371329ac20130",
+      "in_full136": true,
+      "after_staff_document_response_count": 0,
+      "observed_http": []
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-vip.min.css?v=59.1",
+      "path": "/admin2/assets/vs-dash-vip.min.css",
+      "source_bytes": 12815,
+      "source_sha256": "29ef9643e466b6d0b7daafea79bb67be9fa07355515f4a59339a97a2d47159fa",
+      "in_full136": true,
+      "after_staff_document_response_count": 0,
+      "observed_http": []
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-docs.min.css?v=59.1",
+      "path": "/admin2/assets/vs-dash-docs.min.css",
+      "source_bytes": 11073,
+      "source_sha256": "41e3a6401da2ee22dfc2973a3efd47e97b17ae2fba1f8c28e8646e20ee341c9d",
+      "in_full136": true,
+      "after_staff_document_response_count": 0,
+      "observed_http": []
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-shop.min.css?v=59.1",
+      "path": "/admin2/assets/vs-dash-shop.min.css",
+      "source_bytes": 18361,
+      "source_sha256": "bd1d33b8238cfe75c4155d2921a90fb10e4ff2dc9b8f085bb25da9a5bff3aa44",
+      "in_full136": true,
+      "after_staff_document_response_count": 0,
+      "observed_http": []
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-shopmoney.css?v=55.1",
+      "path": "/admin2/assets/vs-dash-shopmoney.css",
+      "source_bytes": 1490,
+      "source_sha256": "05474086c57aa311e48d83383ef81472d04efa0ba51ece41101853919eb0b839",
+      "in_full136": true,
+      "after_staff_document_response_count": 0,
+      "observed_http": []
+    },
+    {
+      "uri_in_pinned_layout": "/css/vs-suggest.min.css?v=20261124.2",
+      "path": "/css/vs-suggest.min.css",
+      "source_bytes": 11188,
+      "source_sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df",
+      "in_full136": true,
+      "after_staff_document_response_count": 0,
+      "observed_http": []
+    },
+    {
+      "uri_in_pinned_layout": "/css/vs-pick.min.css?v=1.0",
+      "path": "/css/vs-pick.min.css",
+      "source_bytes": 2647,
+      "source_sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae",
+      "in_full136": true,
+      "after_staff_document_response_count": 1,
+      "observed_http": [
+        200
+      ]
+    },
+    {
+      "uri_in_pinned_layout": "/css/vs-catpick.min.css?v=1.0",
+      "path": "/css/vs-catpick.min.css",
+      "source_bytes": 7887,
+      "source_sha256": "3d9f423699aaec5dfc5eb131f3a45a3132df9b0422e6543bbc826d8ea659779a",
+      "in_full136": true,
+      "after_staff_document_response_count": 1,
+      "observed_http": [
+        200
+      ]
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-dicts.min.css?v=59.1",
+      "path": "/admin2/assets/vs-dash-dicts.min.css",
+      "source_bytes": 5246,
+      "source_sha256": "1d069a182488576ab1270b9245b3fa2be99de0d0cd6549a72b5e78f4a57b22c7",
+      "in_full136": true,
+      "after_staff_document_response_count": 1,
+      "observed_http": [
+        200
+      ]
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-business.min.css?v=59.2",
+      "path": "/admin2/assets/vs-dash-business.min.css",
+      "source_bytes": 11493,
+      "source_sha256": "acd786ccd9d11b305f6969603cced55b116e5de776418003b25fef1caea54d67",
+      "in_full136": true,
+      "after_staff_document_response_count": 1,
+      "observed_http": [
+        200
+      ]
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-suggest.min.css?v=59.1",
+      "path": "/admin2/assets/vs-dash-suggest.min.css",
+      "source_bytes": 2333,
+      "source_sha256": "c443d365fabc8101e0522dbb7dbaf2892cbaf6218a2f3bb39f90cd6d3447337c",
+      "in_full136": true,
+      "after_staff_document_response_count": 1,
+      "observed_http": [
+        200
+      ]
+    },
+    {
+      "uri_in_pinned_layout": "/admin2/assets/vs-dash-citysuggest.min.css?v=59.1",
+      "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+      "source_bytes": 1690,
+      "source_sha256": "ed1be1ded8e5a58b2e899861e9e7708b65df176fa4e23d634e3becc066cf435f",
+      "in_full136": true,
+      "after_staff_document_response_count": 1,
+      "observed_http": [
+        200
+      ]
+    },
+    {
+      "uri_in_pinned_layout": "/css/vs-travel.min.css?v=72.1",
+      "path": "/css/vs-travel.min.css",
+      "source_bytes": 28787,
+      "source_sha256": "266ba802c437dedb6cac0c202833bd10fb68756fb28240e4da6fd136ba79a5f4",
+      "in_full136": true,
+      "after_staff_document_response_count": 1,
+      "observed_http": [
+        200
+      ]
+    }
+  ],
+  "root_cause_status": "NOT_YET_PROVEN: current observations distinguish loaded late CSS from missing initial base styles, but do not distinguish absent server HTML links, parsed-DOM loss, or failed browser requests. No missing-file, MIME rejection or snapshot-race cause is asserted without the diagnostic receipt.",
+  "minimum_repeat": {
+    "candidate": "SAME candidate tree, no CSS/DOM/theme mutation",
+    "owner": "/root/quote diagnostic harness; /root isolated runtime",
+    "bounded_fields_requested": [
+      "Known body/root class membership and readyState",
+      "Exact source-known stylesheet link presence in protected server response, boolean/count only",
+      "DOM link path, sanitized version, disabled/media/sheet presence",
+      "CSSOM stylesheet path, disabled, cssRules count or bounded exception enum",
+      "Resource timing stylesheet paths",
+      "Stylesheet requestfailed path and approved net::ERR enum",
+      "Console error category CSS_MIME/CSP/CSS_PARSE without raw text/nonce"
+    ],
+    "scope": "Target appearance state after native P59 login; preserve independent customer diagnostic result."
+  },
+  "unchanged_gaps": [
+    "Accepted green-theme source/reference is not pinned",
+    "Missing original-shell.css and theme-button.js remain separate source gaps"
+  ],
+  "Timeweb": "HOLD_UNCHANGED",
+  "source_filter_search": {
+    "scope": "All45 PHP files and all JS members in the exact full136 archive; existing test gateway/native-observer source read separately.",
+    "observed_pattern": "The11 stylesheet links with no protected-document response are each on a separate line; the7 observed links are grouped on later lines. This is a correlation, not an established filter.",
+    "php_buffer_files": [
+      "index.php",
+      "lib/VsCategoryPage.php",
+      "lib/VsPublicBrowse.php",
+      "lib_layout.php",
+      "templates/shop.php"
+    ],
+    "php_buffer_interpretation": "These are public rendering functions; no dashboard-wide output handler, head-line sanitizer or minifier was found in the pinned admin2 dependency chain.",
+    "javascript_head_operations": "Known matches append scripts, styles or links; no stylesheet deletion/head rewrite was found in searched members.",
+    "source_bytes_changed": false,
+    "conclusion": "Wait for the protected-document path counts and parsed DOM/CSSOM evidence; do not repair an assumed regex."
+  }
+}

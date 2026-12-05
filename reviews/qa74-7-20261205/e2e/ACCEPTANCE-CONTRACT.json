@@ -1,0 +1,47 @@
+{
+  "schema": "viksale.qa747.e2e-acceptance-contract/v1",
+  "status": "PASS_REQUIRED_SCOPED_CHAIN_RUN003",
+  "candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "browser_sha256": "9c1a60c95a2dd2135a556bf9d9554c7745f8555bbe71316533d66afd8359ce97",
+  "scope": "one fresh synthetic sandbox; ordinary client and moderator browser logins in separate empty contexts; local-only mail; COD only",
+  "steps_required": [
+    "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+    "P55_NATIVE_STOREFRONT_AFTER_LOGIN",
+    "P55_NATIVE_PRODUCT_ADD_TO_CART",
+    "P55_NATIVE_CART_AND_QUOTE",
+    "P55_NATIVE_COD_CHECKOUT",
+    "P55_NATIVE_CHECKOUT_CONFIRMATION",
+    "P55_NATIVE_ORDER_VISIBLE",
+    "STAFF_NATIVE_CODE_CHECK_AND_SESSION",
+    "P59_NATIVE_SHOP_SCREEN",
+    "P55_P59_SAME_ORDER_NUMBER_AND_STATUS"
+  ],
+  "primary_comparisons": [
+    "browser candidate hash exactly matches frozen candidate",
+    "native source_after_run all_exact and all included hashes",
+    "mail preflight PASS before each native send and closed FIFO only",
+    "browser.customer and browser.staff independent empty contexts",
+    "source-supported quote response one SKU32055 qty1",
+    "only native browser UI produces order",
+    "P55/P59/DB same id and number with status=new pay=on_receipt",
+    "fresh DB counts orders1/items1/checkouts1/reserved_units1",
+    "online payment required=false; no real providers",
+    "cleanup Windows job and WSL completed"
+  ],
+  "staff_policy_limit": "Explicit previously tested native password+own OTP profile sec_dev_code=0. Original new-device owner challenge is an independent open dependency unless separately proven. Never merge policy results.",
+  "unrelated_blocks_do_not_invalidate_scoped_measurement": [
+    "approved green-theme source absent",
+    "full dashboard data sources may return honest unavailable/null",
+    "original device-policy migration gap",
+    "Timeweb HOLD"
+  ],
+  "unrelated_blocks_must_still_be_reported": true,
+  "previous_browser_001_sha256": "c8951a83b914c4606e2c49868f464d4c91a1a2203eb565ae8b8809b55c7c1e0c",
+  "primary_003_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+  "open_scope_limits": [
+    "native fast-navigation race not repaired",
+    "P55 account summary404",
+    "known auth asset404",
+    "green visual reference/device-owner/Timeweb gaps remain"
+  ]
+}

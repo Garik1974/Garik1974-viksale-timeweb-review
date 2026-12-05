@@ -1,0 +1,191 @@
+{
+  "schema": "viksale.qa747.exact-inputs/v1",
+  "task_id": "qa747-shop-browser-candidate-20261205-001",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "baseline_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "input_files": {
+    "qa73-commerce-concurrency-input-002.zip": {
+      "repository_path": "uploads/qa743-shop-http-20261205-002/qa73-commerce-concurrency-input-002.zip",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6"
+    },
+    "qa65-inputs-v2.zip": {
+      "repository_path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0"
+    },
+    "wsl_bootstrap.py": {
+      "repository_path": "uploads/qa743-shop-http-20261205-002/wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415"
+    },
+    "windows_owned.py": {
+      "repository_path": "uploads/qa746-shop-login-browser-20261205-001/windows_owned.py",
+      "bytes": 5313,
+      "sha256": "37e1f9418a9242f2f7acac732524f657eeb52184c58391f747af79fbed9003ae"
+    },
+    "qa747-attachment.zip": {
+      "repository_path": "uploads/qa747-shop-browser-candidate-20261205-001/qa747-attachment.zip",
+      "bytes": 124711,
+      "sha256": "cb131e09c206d018cfedbfe58cba5241827ca3f8bb6d1efec7864a5d6cde603b"
+    },
+    "run_qa747.py": {
+      "repository_path": "uploads/qa747-shop-browser-candidate-20261205-001/run_qa747.py",
+      "bytes": 15059,
+      "sha256": "62c5eeb96a011db9afd73f6bbe4583cc2c72152687ae6eef6c0e58cdf10b6f2b"
+    }
+  },
+  "attachment": {
+    "schema": "viksale.qa746.browser-input/v1",
+    "stage": "QA74-7",
+    "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "source_baseline_commit": "091b28cd09cf3536104310331c02996f45da9808",
+    "native_auth_guards_changed": false,
+    "files": [
+      {
+        "path": "browser/chrome_flow.py",
+        "bytes": 46964,
+        "sha256": "c8951a83b914c4606e2c49868f464d4c91a1a2203eb565ae8b8809b55c7c1e0c"
+      },
+      {
+        "path": "candidate/CANDIDATE-PINS.json",
+        "bytes": 27079,
+        "sha256": "1d275d4fab0caa61742ad2eb7c135c1fc0eafedb06862769106a33328d2e21a5"
+      },
+      {
+        "path": "candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+        "bytes": 21173,
+        "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7"
+      },
+      {
+        "path": "candidate/admin2/assets/viksale-logo-text-293x88.png",
+        "bytes": 28332,
+        "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e"
+      },
+      {
+        "path": "candidate/api/v7/admin-dash.php",
+        "bytes": 29974,
+        "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0"
+      },
+      {
+        "path": "candidate/lib/VsPublicBrowse.php",
+        "bytes": 8177,
+        "sha256": "e31998e08d799a77be2d2a50d7c44435542455c0ab85c36b9cbba571e5ec9bdc"
+      },
+      {
+        "path": "candidate/lib/dash/VsDashLegacy.php",
+        "bytes": 5808,
+        "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61"
+      },
+      {
+        "path": "environment/FULL-SOURCE-PINS.json",
+        "bytes": 23768,
+        "sha256": "5558bdbf697ff398159cdd987e814ca85a250524434c69f3ce7aa5cd62166417"
+      },
+      {
+        "path": "environment/SQL-PROVENANCE.json",
+        "bytes": 1227,
+        "sha256": "c42cbaafd3c0c2c2b7dce11f2e75b52fc1d58581ecf1d7a029616208676c8190"
+      },
+      {
+        "path": "environment/baseline_shop_runtime.py",
+        "bytes": 11745,
+        "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97"
+      },
+      {
+        "path": "environment/customer-auth-ddl.sql",
+        "bytes": 4319,
+        "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2"
+      },
+      {
+        "path": "environment/linux_flow.py",
+        "bytes": 35840,
+        "sha256": "e4b65de77357839e82b38014cca47b70179e439d001ae9186089d1d60b563774"
+      },
+      {
+        "path": "environment/mail_preflight.php",
+        "bytes": 2493,
+        "sha256": "1be839cd66885cba6fd566fb25740f58544726ae10634afe43ee81871f345980"
+      },
+      {
+        "path": "environment/mail_receiver.py",
+        "bytes": 5544,
+        "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a"
+      },
+      {
+        "path": "environment/native-observer.php",
+        "bytes": 8860,
+        "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482"
+      },
+      {
+        "path": "environment/route_probe.php",
+        "bytes": 2417,
+        "sha256": "b41f63eaabbc2dec4f6560fd599bf0577400779fee5493294f015740b90e3a54"
+      },
+      {
+        "path": "environment/synthetic-fixture-supplement.sql",
+        "bytes": 1774,
+        "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b"
+      },
+      {
+        "path": "fixture/uploads/biz/p/qa32-sample.webp",
+        "bytes": 448,
+        "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3"
+      }
+    ]
+  },
+  "inbox_sha256": "9cc81df4b52549194f88a3a2aa1ee6d61f74aca8c2467bb7acd8881f7f344678",
+  "environment": "FRESH_WINDOWS_VM_OWNED_WSL1_REAL_CHROME",
+  "source_candidate_changes": 5,
+  "Timeweb": "HOLD_UNCHANGED",
+  "new_uploads": [
+    {
+      "path": "uploads/qa747-shop-browser-candidate-20261205-001/qa747-attachment.zip",
+      "bytes": 124711,
+      "sha256": "cb131e09c206d018cfedbfe58cba5241827ca3f8bb6d1efec7864a5d6cde603b",
+      "git_blob_sha1": "12e84aa799a01e44660c7182e28527432d9ce791"
+    },
+    {
+      "path": "uploads/qa747-shop-browser-candidate-20261205-001/run_qa747.py",
+      "bytes": 15059,
+      "sha256": "62c5eeb96a011db9afd73f6bbe4583cc2c72152687ae6eef6c0e58cdf10b6f2b",
+      "git_blob_sha1": "341a2b436d201f9ee07c26a64d1af4642fcb8e57"
+    },
+    {
+      "path": "candidates/qa74-7-20261205/CANDIDATE-PINS.json",
+      "bytes": 27079,
+      "sha256": "1d275d4fab0caa61742ad2eb7c135c1fc0eafedb06862769106a33328d2e21a5",
+      "git_blob_sha1": "560241ad8ac3e807b4d2ff889f5cfcf61f04d9bd"
+    },
+    {
+      "path": "candidates/qa74-7-20261205/lib/VsPublicBrowse.php",
+      "bytes": 8177,
+      "sha256": "e31998e08d799a77be2d2a50d7c44435542455c0ab85c36b9cbba571e5ec9bdc",
+      "git_blob_sha1": "6c16c6b09afc89d5f21ff423b483c9bfa12ff8d9"
+    },
+    {
+      "path": "candidates/qa74-7-20261205/api/v7/admin-dash.php",
+      "bytes": 29974,
+      "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0",
+      "git_blob_sha1": "afd7fc8bfa129eefa58179cf2c444f66a2e5813e"
+    },
+    {
+      "path": "candidates/qa74-7-20261205/lib/dash/VsDashLegacy.php",
+      "bytes": 5808,
+      "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61",
+      "git_blob_sha1": "e2faa836cc40ab965593ba8a354aabec5117215a"
+    },
+    {
+      "path": "candidates/qa74-7-20261205/admin2/assets/viksale-logo-text-293x88-light.png",
+      "bytes": 21173,
+      "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+      "git_blob_sha1": "a32430df906b92c17c247c2527ed8d128cc6ad16"
+    },
+    {
+      "path": "candidates/qa74-7-20261205/admin2/assets/viksale-logo-text-293x88.png",
+      "bytes": 28332,
+      "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+      "git_blob_sha1": "5bd1b634001542c55cca6e59e7c8df4ffd654a08"
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "schema": "viksale.qa747.device-origin-search/v1",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "lineage": {
+    "qa65_outer_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+    "assembly_member": "review/p55-p59/QA65-P55-P59-NATIVE-PINNED-ASSEMBLY.json",
+    "qa33_zip_sha256": "d50084e1d29b1a1a85c1edb7f58bd418b5ac111801e25f0375470a23fdada221",
+    "qa33_contracts_member": "evidence/contracts.json",
+    "qa33_contracts_sha256": "7c9cf3759838409cddace6c2ae2caca3164b3a91e7b684115d58fa73075e05f2"
+  },
+  "environment": "READ_ONLY_GITHUB_EXACT_ORIGIN",
+  "sql_files_read": 63,
+  "search_directories": [
+    "P59 sql",
+    "P47 sql",
+    "P49 sql",
+    "Core sql",
+    "common migrations",
+    "P13 profile SQL",
+    "P16 security SQL"
+  ],
+  "native_device_scope_migration": "NOT_FOUND_IN_LISTED_SCOPE",
+  "original_users_email_verified_at_executable_migration": "NOT_FOUND_IN_LISTED_SCOPE",
+  "original_users_email_verified_at_conditional_recipe": {
+    "path": "47_Регистрация — промокод друга и «Бизнес»/1_Файлы_для_сайта/sql/registration_18-10_sms_email_install.sql",
+    "line_start": 11,
+    "line_end": 12,
+    "ddl": "ALTER TABLE users ADD COLUMN email_verified_at DATETIME NULL;",
+    "source_form": "COMMENTED_CONDITIONAL_NATIVE_RECIPE",
+    "sha256": "c83e1c867de19c355dd5555db083f6227cd63e58ae2a26dc0704dc1e649132ca",
+    "interpretation": "Supports field type/nullable contract after metadata check; does not show migration execution or target compatibility."
+  },
+  "records": [
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/banners59_bots_rollback.sql",
+      "sha": "5e71b6d7f715eff4e4d36e3c10e1ebfc70df4432",
+      "size": 1294,
+      "sha256": "d291fae796f77d923aff1dec69be7c991d3f2a91aa250aa43ac5fc77f9c4ef51",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/banners59_bots_upgrade.sql",
+      "sha": "386bfdf377f7e872099f1d0d1341ea7956fc1f97",
+      "size": 4711,
+      "sha256": "f8dc6ed4548866ec866a5e98a48fc7c97eedaf5485826417077a6cb2e08382df",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/banners59_hero_v2_rollback.sql",
+      "sha": "78b53bd04ced9df35beaaeab5c198b65f7286b80",
+      "size": 819,
+      "sha256": "df658d85b959663b60e4f9cf6b832751f6c5b95a1ab8b31a62a3cb297a0afcf8",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/banners59_hero_v2_upgrade.sql",
+      "sha": "fc0a0931eaeebfdc9f5b7a3d47ae9703659519d8",
+      "size": 3413,
+      "sha256": "37c76484c1be02d08ad49b66abce59b7c9923171f1b3fc20928dc47ea72cb82d",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/banners59_infeed_rollback.sql",
+      "sha": "be3c8b8cdbd52cc9322dfa5a5b97174910712d8e",
+      "size": 605,
+      "sha256": "40f0a18e32cb031c7499775ed6c797c19cded1e853592d4da64c43f4a1769dfd",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/banners59_infeed_upgrade.sql",
+      "sha": "0d00ef1da1bb92bccc1e003e68a4a64e0063ac9c",
+      "size": 2605,
+      "sha256": "3642f92a32ab7174282909b827d6c4140d0b0926b01b8760fac05b664852fd25",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/banners59_install.sql",
+      "sha": "63161b28bf2d913c0d7bce47a5ab0d85be78cdb0",
+      "size": 6731,
+      "sha256": "c3971cb998d583c9cade7e42328dd84920358b8dde9fe9301b9a4ca9832f1e96",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/banners59_rollback.sql",
+      "sha": "64feed487e55fa14f4e234292fba2bfb349f25ed",
+      "size": 622,
+      "sha256": "0907a3f978e5711ed2729c92e47ac9561629006db1491d820412e7a04cb0a86e",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/biz59_install.sql",
+      "sha": "0390c20d0686b008846b0cdaf7ff83a76847021d",
+      "size": 19551,
+      "sha256": "5831a7b4d8a064fb8f0ae1fca29e8cc808ea261a5c7232ae39bc54e77c664436",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/biz59_rollback.sql",
+      "sha": "b31975111036ba4974d6124053e01c5a4c52a8fc",
+      "size": 1254,
+      "sha256": "c4f3df452330bb43c0ee448b9376ae28d097f7b3a5bc112e98a2924efdd2e60e",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/bizcrm_install.sql",
+      "sha": "996db7fabeca754a04c316eca0657876959fa10b",
+      "size": 8924,
+      "sha256": "bd97d793eb4b60c1087648369b54abe0274808a7a5e1799bb9dd1d31a5f06d5c",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/bizcrm_rollback.sql",
+      "sha": "779bdb2a4ca08beb6045988323e3d36ad6377071",
+      "size": 1221,
+      "sha256": "ddfbbd89f3a580dd7bb5f9319c7343d868437df684510311878ef1b0e0b8bf92",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_chat_install.sql",
+      "sha": "4c09085867083c82d2f9da2338cdf145f13d781f",
+      "size": 5437,
+      "sha256": "1a5c0d473ae273e61f468f69288aec20cbbf26c4e15006f7a6594eb049f7d836",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_chat_rollback.sql",
+      "sha": "be952b00d9dae80dcab8414652b437bd3dbddc8b",
+      "size": 538,
+      "sha256": "c1cc1b8fc2564a662ab5fcfe1547b4c29b85fa1162355d02d271843afa367fc0",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_consent_guard_install.sql",
+      "sha": "63cdca8354ca9a79de81984419c0f10c0dcfaebf",
+      "size": 6663,
+      "sha256": "1c8832784cfc99355f12fc45dfc563b41a762a6999fee57433cbb222c9ea2ae8",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_consent_guard_rollback.sql",
+      "sha": "5c94e7332d4b4c129b1c142af10d7a17d25e1098",
+      "size": 1085,
+      "sha256": "965bce835ecac4abd111dbf3793656e633d254d6f764f45c5e67d87f7d01b683",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_docs_install.sql",
+      "sha": "ba21ee87ec6cf5abf6f432535009fe6e4f0b6328",
+      "size": 11825,
+      "sha256": "d1e74ab814cf44b6b91b9a102cd96dc73705b1e8345bdb16d2d1d4d06d9e1243",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_docs_rollback.sql",
+      "sha": "bfc8c0108d63dd4417cee8c02d715acb8f0b447f",
+      "size": 985,
+      "sha256": "ce6f00b9cfb22d8317dcc0cd9f53327db51c4880563efd29353270cd232e7c4a",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "sha": "cc34305f54416b603d3b0113f5174ae1a52263cd",
+      "size": 15805,
+      "sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+      "read_complete": true,
+      "matches": [
+        {
+          "line": 122,
+          "text": "CREATE TABLE IF NOT EXISTS vs_dash_login_codes ("
+        }
+      ]
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_kit_install.sql",
+      "sha": "be653f8fb60dacff2ad5f6fb919590acab34142c",
+      "size": 7346,
+      "sha256": "c70ee930b19fdedecf593bb5fb1e3595e93746ed7c15eb6af0607c92d1896b71",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_kit_rollback.sql",
+      "sha": "b71c8b321327428dfbf1ca86e1ae7ad83ca7b2a2",
+      "size": 828,
+      "sha256": "28b6cbad2e717ee135cb78813e67760398566557ccfe58fb1d3308e3faa11c2f",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_phone_install.sql",
+      "sha": "4e98f8a0788b3fa619af140a655798d443bffca9",
+      "size": 6608,
+      "sha256": "5025d9e1605718c7a96160860bee048c369329e18106db3bac7e2b23cbe15e9a",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_rollback.sql",
+      "sha": "18b57bf0a9e71d025304fd7c0f839eac16792a1f",
+      "size": 1456,
+      "sha256": "4239d27e7d6a9df885808da697c8d479439e33172507463026d80a5298dde9c0",
+      "read_complete": true,
+      "matches": [
+        {
+          "line": 6,
+          "text": "DROP TABLE IF EXISTS vs_dash_login_codes;"
+        }
+      ]
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_shop_install.sql",
+      "sha": "b1ceb35633ea49c9eda634d10bdba8ae0c970a5c",
+      "size": 6642,
+      "sha256": "c0b2881f9036cf4150aa9fffb80df38a4889e23757a9bb9384dba108806658aa",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_shop_rollback.sql",
+      "sha": "931d1da6a1b42e237bd046c3986a81bb927997d7",
+      "size": 463,
+      "sha256": "792a18aa9745921129b61d3746ca7d26133dca57e7512abcce7530b7465cbdca",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_vip_install.sql",
+      "sha": "6c7b59540dbe7d8853c2a9c5374c593db8973d08",
+      "size": 7255,
+      "sha256": "88bb0357f062a93b43e3685db3c097c54839d846c82f24134f748cdccd6e1366",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_vip_rollback.sql",
+      "sha": "f10e316a793cc2cfce6f663cd8610f937a55fd75",
+      "size": 774,
+      "sha256": "dd9c5f3ef9b7334f6e38a52cdd503427ef653ee89b8738d1f9a9e2d11d83df8a",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/growth59_install.sql",
+      "sha": "ba78cc3e4f5a46be0f0ce21f4c1d8be090765101",
+      "size": 14432,
+      "sha256": "1118db9089249df17ad58ae8278822e92280a08dee848c8449231e26bdb9b733",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/growth59_rollback.sql",
+      "sha": "dc17d425c7dedee0498d8a7452ea89d2ff72f86b",
+      "size": 939,
+      "sha256": "1c0dde515ba58ff66211414dd8fe7e1ab471e078abb43bdd3f2f64bb95408901",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/privacy59_install.sql",
+      "sha": "0f3426fa0e4beab18d63f78c62145d8ef272f19a",
+      "size": 3664,
+      "sha256": "0966b8016d0d1d735f06df8a19ff6b61a1d965de7a6fcdd667b72d412c08c1c5",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/privacy59_rollback.sql",
+      "sha": "b552e31b0fa5bec7cb9c3b168155c8265c5418d3",
+      "size": 565,
+      "sha256": "e3945d4d677dd4e5ee3199ddf811277ce5c7a2bad2b265ddc84d8963ae4cbc3c",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/promo59_install.sql",
+      "sha": "93f85ed63ec76b984dd016c73ebeca72e34723b2",
+      "size": 9336,
+      "sha256": "366ec6a01d1d76b7eca135e2850502a1a2ecb8b438e70b5cf0eb04e4f942ea28",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/promo59_rollback.sql",
+      "sha": "3131b2b225b6a7dc7288ac1a57caa45bc9cbffad",
+      "size": 914,
+      "sha256": "b7a2a5aca4bd2ec932902125a3404648800efeb25ba1213a1b440cbf723ab9a8",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/promo59_v2_upgrade.sql",
+      "sha": "5d0a40ef575ce616e00744c406338a1839489380",
+      "size": 2096,
+      "sha256": "b63bea8f79770a39b1232b8eae91dd8842533aeb59fc76a5fe8cdb4d172effbb",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/sec59_install.sql",
+      "sha": "2f638a9e82f254d9595b28c26c49f95544d850ed",
+      "size": 10044,
+      "sha256": "176cde7c43ae2de54ca39c2831b0de113a55458f7d90ba3dda326e96887598d7",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/sec59_rollback.sql",
+      "sha": "2bb253f7ffe19cae173d38db48887ee6f0b31306",
+      "size": 859,
+      "sha256": "755922befd89ba01d0042a1defd01b7ae88a7aa332cf392d57f1414436e65feb",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "47_Регистрация — промокод друга и «Бизнес»/1_Файлы_для_сайта/sql/ref_guard_install.sql",
+      "sha": "af2c6660b697373e3d7ee80d029e1b3c85974e67",
+      "size": 3783,
+      "sha256": "c2b67adeb1342ee8e146ac4a7727dcd4b37638590af75c4470e368ec2b1b9f9f",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "47_Регистрация — промокод друга и «Бизнес»/1_Файлы_для_сайта/sql/registration_18-10_sms_email_install.sql",
+      "sha": "50ee35ec2d30e00f1aed51a92999fee305936285",
+      "size": 4204,
+      "sha256": "c83e1c867de19c355dd5555db083f6227cd63e58ae2a26dc0704dc1e649132ca",
+      "read_complete": true,
+      "matches": [
+        {
+          "line": 11,
+          "text": "-- users.email_verified_at — колонка пакета 13. Нет её (SHOW COLUMNS FROM users LIKE 'email_verified_at') — добавить:"
+        },
+        {
+          "line": 12,
+          "text": "-- ALTER TABLE users ADD COLUMN email_verified_at DATETIME NULL;"
+        }
+      ]
+    },
+    {
+      "path": "47_Регистрация — промокод друга и «Бизнес»/1_Файлы_для_сайта/sql/registration_18-10_sms_email_rollback.sql",
+      "sha": "7a0766152ee428936623e8d92c9feb82c51d2100",
+      "size": 1037,
+      "sha256": "77d11170057c8b3487723d687ec2534206baed728b7a5d201b7610ae047467a6",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "47_Регистрация — промокод друга и «Бизнес»/1_Файлы_для_сайта/sql/registration_install.sql",
+      "sha": "0e9b4b2d07e452994b2ddf24d292633e30d3e696",
+      "size": 5496,
+      "sha256": "ae0df7981ec3d51ad3df7fe1fd9e38f5daf55adecfacbf25a2b90fd06871537a",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "49_Согласия при регистрации и рассылки/3_Файлы для сайта/sql/consents_archive_install.sql",
+      "sha": "dde38937f1042990d113d1085f9b3a4c11d676cd",
+      "size": 5416,
+      "sha256": "4ef51c579c6077b56b6dc4a616a3555533a5120df92287921f54757ceabc0812",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "49_Согласия при регистрации и рассылки/3_Файлы для сайта/sql/legal_editions_install.sql",
+      "sha": "b1f5af2715d8a62707b3e3c6ac96eb8b6600b8af",
+      "size": 3642,
+      "sha256": "d5ead654096ac860bd901ce56d7bc0e5243f35b358aea067f3884dae2498ec08",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "49_Согласия при регистрации и рассылки/3_Файлы для сайта/sql/mail_install.sql",
+      "sha": "ee5132a6f5c420a89f8af3d07423c131619a5f2f",
+      "size": 12705,
+      "sha256": "5efaeb99785ea11d7bba5f984bcb2cbe8c77ec617abaf7971fb35e4b18fe1a70",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "49_Согласия при регистрации и рассылки/3_Файлы для сайта/sql/mail_rollback.sql",
+      "sha": "dac0b8786e196001e9934b4615fef796486488dd",
+      "size": 1402,
+      "sha256": "83ec805e6dea8a1ece5fe859ac2369667e40341a9809fb150afe1b0d65b437d4",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Общие_миграции (шаг M1, сроки хранения)/admin_roles.sql",
+      "sha": "059aab41ec91b1ab3c0ca6d1e196089f3e165636",
+      "size": 2552,
+      "sha256": "8f817fcca7f97c10fb80fec00de48e1150f6a98bd543270d2ecac30eb315f14f",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Общие_миграции (шаг M1, сроки хранения)/enum_product_type.sql",
+      "sha": "507406cbdabb08ec8c01591322b1760ebc71f146",
+      "size": 7630,
+      "sha256": "f1404bea4262339cc272eae64195ce271155665988970d815c09068a65139608",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Общие_миграции (шаг M1, сроки хранения)/enum_product_type_rollback.sql",
+      "sha": "3b4d6fcd01fd9962bb2ec55891259f7a29730611",
+      "size": 3992,
+      "sha256": "a2c762147cdf42a23a3ebd2e581fc34221a80998a60317d5d2e02ac5d3f78165",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/catpick_install.sql",
+      "sha": "c699b2885a5757ff96795fc2b29e47e8b6b23fc4",
+      "size": 2207,
+      "sha256": "96258ec0bc3989392f0ce3212a1034e814013669d5555ccb47b14ad4ff281239",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/catpick_rollback.sql",
+      "sha": "37a2d3701ac61bb23ae9d5335e9551ab840c80e6",
+      "size": 699,
+      "sha256": "8d77d9124768857ae0fa34ad7d38fb702108fc23f6384cfa9aeb62c064774b95",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/city_population_seed.sql",
+      "sha": "176a1a499f49d1dde9abeb010456f6c9b9a50362",
+      "size": 137043,
+      "sha256": "78e856c1a2f7ce723ac7dfc94d195749eede025c3c04935b0172825e74bca361",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/city_suggest_install.sql",
+      "sha": "23957b9509bf5563bc35ac6626ad264b98acef69",
+      "size": 6445,
+      "sha256": "9fc717de62ed5a1fb63ca936e8db263c21dcdb107ed6bd7b5772b856e66c351f",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/city_suggest_rollback.sql",
+      "sha": "807db960227b9cb0de02072a61d42a3c4e6c1bf9",
+      "size": 536,
+      "sha256": "bddbddd602da1230f2751462df634e5d0af065c8746193f89bef5fad53c1266c",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/lk_common_install.sql",
+      "sha": "930366dedd45789ccd8abf7af5f7824d86a0aafb",
+      "size": 1307,
+      "sha256": "32df0e3ec741e5c8f28228c34db3a2d45acdb3133c6adfe9cf3bf84c0475056e",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/phone_e164_install.sql",
+      "sha": "06fcc68c3ce45fd9d095b9a6dcb7c7a7372f7ac8",
+      "size": 1469,
+      "sha256": "7d7ec672042683973cc4cfac25d90874c7f09d15c9f6221444eee2f352fdc533",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/phone_e164_rollback.sql",
+      "sha": "df055dc9c2bd5c6f621eef36437b7f4e33c3eb2a",
+      "size": 351,
+      "sha256": "7e1f46d0b38d0b2cc324647a07c8c772d8ea20585f0cd18bdfee4eb6b16f8151",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/settlements_install.sql",
+      "sha": "2d98c7ff718976aa1e97031db76f4973b309a5ca",
+      "size": 6654,
+      "sha256": "0210509146ad50d4ed5287721bbe51123ea5f9a1f5d647f12c93dc355f454f4f",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/settlements_rollback.sql",
+      "sha": "f9acd58a8e5495083806de1142a04f958fcfb082",
+      "size": 461,
+      "sha256": "5b0e0df1066d52ec3c52f6757c587c3d70398d72941c1cbe2527e8d2c5410351",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/suggest_fields_install.sql",
+      "sha": "2f1acd28f0fc307c3783bb690b443fa67f891c95",
+      "size": 3426,
+      "sha256": "9cd0df5f406d402dfd4fd6b31f0130b009c3067d422210b8e1cb69b5b2d7c52c",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/suggest_fields_rollback.sql",
+      "sha": "07719bc4c8602bd3c396a789bf6952d560dc25a4",
+      "size": 428,
+      "sha256": "693ded629b46fb1c1ec7b09ba1aae17cdb407be2f34624050e1a17a7fc072181",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/suggest_install.sql",
+      "sha": "f6fe1a38a511f2c7a92697ebd1b4a3c2d693a2f6",
+      "size": 3757,
+      "sha256": "3cc49d78111a8f72c980981d6d543e57ce1bdd62f34996069c33e704f9d0f0d6",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "00_Ядро_ЛК (ставить первым)/1_Файлы_для_сайта/sql/suggest_rollback.sql",
+      "sha": "037a2d049a8e49cbd372ce10bf3e0030fb592481",
+      "size": 568,
+      "sha256": "48c9fa5264196a1a888fb72f4f91e117872798a632a129dc5af2774b47f097ae",
+      "read_complete": true,
+      "matches": []
+    },
+    {
+      "path": "13_Управление профилем/1_Файлы_для_сайта/sql/profile_install.sql",
+      "sha": "28d5d07b8fa44499045ac8e9385eb443ce10cb79",
+      "size": 4686,
+      "sha256": "229cf74f61f8771dd2a45a81f9febed4e4906c9da96b7c404788003334c68754",
+      "read_complete": true,
+      "matches": [
+        {
+          "line": 48,
+          "text": "-- (legal_hold, email_norm_hash, phone_verified_at, email_verified_at — из ТЗ v7 / Безопасность v1.1; если нет — СТОП, вопрос Игорю)"
+        }
+      ]
+    },
+    {
+      "path": "16_Безопасность/1_Файлы_для_сайта/sql/security_install.sql",
+      "sha": "518c5fd51aae4d7a5788921e306c053f7ef01d61",
+      "size": 4052,
+      "sha256": "192ea235cbc5c9e1197f59e4636704547796291b3fbcc36270e066c5e68d2a44",
+      "read_complete": true,
+      "matches": []
+    }
+  ],
+  "documents": [
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/patch/EDITS_безопасность_админки_17-10.txt",
+      "git_blob_sha": "a78422c817d5309d139d80a874cdcf220be89812",
+      "bytes": 22162,
+      "sha256": "8194b9df6fc58508d18661c63fa8c2ae5f9849254250fc09b3a84cdfaa5c6787",
+      "read_complete": true,
+      "login_codes_ddl_reference": false
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/06_БЕЗОПАСНОСТЬ_АДМИНКИ_протокол_для_GPT.txt",
+      "git_blob_sha": "90a81b02f5bed364228207e3501e699ab7fb5c36",
+      "bytes": 26346,
+      "sha256": "d645a203a7a6221f1da4ca1891f4dd303213cf25ba3e30e340ae367253a7b7dd",
+      "read_complete": true,
+      "login_codes_ddl_reference": false
+    }
+  ],
+  "excluded": "Other historical commits and unrelated packages not used; no unbounded all-repository absence claim.",
+  "raw_personal_source_literals_republished": false
+}

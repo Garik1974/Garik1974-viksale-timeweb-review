@@ -1,0 +1,47 @@
+{
+  "schema": "viksale.qa747.appearance-source/v1",
+  "checked_at_utc": "2026-12-05T20:53:55.271537+00:00",
+  "checked_at_moscow": "2026-12-05T23:53:55.271537+03:00",
+  "baseline_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "environment": "LOCAL_PINNED_SOURCE_INSPECTION",
+  "browser_runtime": "PENDING_ROOT_SINGLE_CANDIDATE_RUN",
+  "Timeweb": "HOLD_UNCHANGED",
+  "status": "BLOCKED_PARTIAL_VISUAL_ACCEPTANCE",
+  "items": [
+    {
+      "path": "assets/auth-original/original-shell.css",
+      "consumer": "templates/auth-original-page.php literal stylesheet",
+      "status": "BLOCKED_MISSING_ORIGINAL_SOURCE",
+      "search_evidence": [
+        "Absent in full136",
+        "Absent in pinned QA33, QA58 and QA55 archive entries",
+        "Fresh exact-origin GitHub file read returned404 NOT_FOUND"
+      ],
+      "source_scope_limit": "Not a claim about all external repos/history. No source body or hash known.",
+      "next": "Recover exact QA52 original CSS with provenance/hash or explicitly reviewed equivalent UI candidate."
+    },
+    {
+      "path": "assets/auth-original/theme-button.js",
+      "consumer": "templates/auth-original-page.php deferred script",
+      "status": "BLOCKED_MISSING_ORIGINAL_SOURCE",
+      "search_evidence": [
+        "Absent in full136",
+        "Absent in pinned QA33, QA58 and QA55 archive entries",
+        "Fresh exact-origin GitHub file read returned404 NOT_FOUND"
+      ],
+      "source_scope_limit": "Not a claim about all external repos/history. No source body or hash known.",
+      "next": "Recover exact QA52 original script with provenance/hash; do not stub theme action."
+    },
+    {
+      "path": "APPROVED_P59_GREEN_THEME",
+      "status": "BLOCKED_PIN_OR_REFERENCE_REQUIRED",
+      "evidence": "Pinned primary accent/CTA are violet; no source override or accepted green visual reference pinned in checked material.",
+      "next": "Provide source artifact and expected dark/light tokens/visual reference; preserve exact native colors meanwhile."
+    },
+    {
+      "path": "P55_P59_DESKTOP_MOBILE_VISUAL_REFERENCE",
+      "status": "BLOCKED_REFERENCE_NOT_PINNED",
+      "next": "Pin accepted reference alongside native screenshot evidence before pixel acceptance."
+    }
+  ]
+}

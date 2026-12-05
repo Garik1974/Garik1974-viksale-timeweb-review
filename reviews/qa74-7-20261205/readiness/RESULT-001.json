@@ -1,0 +1,78 @@
+{
+  "schema": "viksale.qa747.readiness-result/v1",
+  "run": "001",
+  "status": "PASS",
+  "meaning": "One measured fresh Chrome login->initialized native storefront on exact candidate, not proof of unlimited deterministic repetitions",
+  "primary": {
+    "path": "../evidence/001/QA747-EXECUTOR-RESULT.json",
+    "sha256": "799066f3711ffa7f2cc671a5beff4eedf328d9162606d663d89d3a20327cff74",
+    "workflow_run": 47568510203,
+    "workflow_commit": "5265eec4a10b72ed0e9e6730f61223b432cbb109"
+  },
+  "candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "customer_login_moscow": "2026-12-06T00:03:52.393197+03:00",
+  "native_me_authenticated": true,
+  "snapshots": [
+    {
+      "json_pointer": "/browser/readiness_snapshots/2",
+      "checkpoint": "native_storefront_me_authenticated",
+      "at_utc": "2026-12-05T21:03:52.389595+00:00",
+      "path": "/market/",
+      "facts": {
+        "ready_state": "complete",
+        "VSL_present": true,
+        "VSS_present": true,
+        "root_present": true,
+        "main_present": true,
+        "core_script_elements": 1,
+        "shop_script_elements": 1,
+        "core_resource_completions": 1,
+        "shop_resource_completions": 1
+      }
+    },
+    {
+      "json_pointer": "/browser/readiness_snapshots/3",
+      "checkpoint": "native_storefront_root_visible",
+      "at_utc": "2026-12-05T21:03:52.430589+00:00",
+      "path": "/market/",
+      "facts": {
+        "ready_state": "complete",
+        "VSL_present": true,
+        "VSS_present": true,
+        "root_present": true,
+        "main_present": true,
+        "core_script_elements": 1,
+        "shop_script_elements": 1,
+        "core_resource_completions": 1,
+        "shop_resource_completions": 1
+      }
+    }
+  ],
+  "core_completion_events": [
+    {
+      "json_pointer": "/browser/readiness_lifecycle/8",
+      "actor": "customer",
+      "event": "requestfinished",
+      "path": "/js/vs-lk-core.min.js",
+      "at_utc": "2026-12-05T21:03:52.169635+00:00",
+      "elapsed_ms": 4078.0,
+      "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+      "method": "GET",
+      "resource_type": "script"
+    },
+    {
+      "json_pointer": "/browser/readiness_lifecycle/16",
+      "actor": "customer",
+      "event": "requestfinished",
+      "path": "/js/vs-lk-core.min.js",
+      "at_utc": "2026-12-05T21:03:53.307483+00:00",
+      "elapsed_ms": 5219.0,
+      "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+      "method": "GET",
+      "resource_type": "script"
+    }
+  ],
+  "native_frontend_modified": false,
+  "prior_qa746_002_cause": "Not retrospectively established; controlled harness TLS fix and new successful observation are separate evidence",
+  "order_result": "BLOCKED at cart native control after quote200"
+}

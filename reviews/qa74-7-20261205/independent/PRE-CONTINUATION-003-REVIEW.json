@@ -1,0 +1,179 @@
+{
+  "schema": "viksale.qa747.pre-continuation003-review/v1",
+  "status": "PASS",
+  "decision": "PASS_FOR_EXACT_COD_CONTINUATION_AFTER_REMOTE_READBACK",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T21:29:08.212408+00:00",
+  "checked_at_moscow": "2026-12-06T00:29:08.212408+03:00",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "attachment": {
+    "bytes": 128593,
+    "sha256": "3a73dec592dbf19d7112071230dad4113298e901796e6e67958424804c69116a",
+    "git_blob": "bc6d09e53eec424f9163559e7e13d43727bd6505"
+  },
+  "browser_sha256": "9c1a60c95a2dd2135a556bf9d9554c7745f8555bbe71316533d66afd8359ce97",
+  "runner_sha256": "808b1a6d6a39b8b01871901f1785590dee0a7ff7f57a547d7bc6d9bf177daadc",
+  "inbox_sha256": "bb7530461e25bf521e05f7c259b6126f730218092651b64ac140b4d87be9ca97",
+  "changed_archive_members": [
+    "MANIFEST.json",
+    "browser/chrome_flow.py",
+    "environment/linux_flow.py"
+  ],
+  "native_candidate_auth_policy_SQL_mail_FiFO_unchanged": true,
+  "expected_steps": [
+    "CUSTOMER_NATIVE_LOGIN_FORM",
+    "CUSTOMER_CLOSED_MAIL_PRECONDITION",
+    "CUSTOMER_NATIVE_CODE_SEND",
+    "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+    "P55_NATIVE_STOREFRONT_AFTER_LOGIN",
+    "P55_NATIVE_PRODUCT_ADD_TO_CART",
+    "P55_NATIVE_CART_AND_QUOTE",
+    "P55_NATIVE_COD_CHECKOUT",
+    "P55_NATIVE_CHECKOUT_CONFIRMATION",
+    "P55_NATIVE_ORDER_VISIBLE",
+    "STAFF_NATIVE_LOGIN_FORM",
+    "STAFF_CLOSED_MAIL_PRECONDITION",
+    "STAFF_NATIVE_PASSWORD_AND_CODE_SEND",
+    "STAFF_NATIVE_CODE_CHECK_AND_SESSION",
+    "P59_NATIVE_SHOP_SCREEN",
+    "P55_P59_SAME_ORDER_NUMBER_AND_STATUS"
+  ],
+  "step_count": 16,
+  "reviewed_changes": [
+    "Observable native product feedback barrier before cart click; no DOM/app mutation.",
+    "Canonical native redirect accepted and final validated product URL held stable.",
+    "One native COD chain with separate customer/staff sessions; no Today/Board/concurrency repeat.",
+    "Native home/content and bounded P59 CSSOM readiness before targeted desktop/mobile captures; theme/reference acceptance explicitly false.",
+    "Owned fixed-loopback proxy/gateway queue128; fixed safe gateway operation/class/reason projections; accurate502 error receipt."
+  ],
+  "fixed_preexecution_findings": [
+    {
+      "id": "PREEXEC_003_CANONICAL_PRODUCT_URL",
+      "status": "PASS_FIXED_BEFORE_INBOX",
+      "scope": "new browser harness only",
+      "problem": "The new product completion barrier compared final page.url to the pre-redirect READY productPath. Primary001/diagnostic002 prove the native301 canonical redirect from /market/p/32055/ to /market/p/qa32-32055/; therefore the exact pre-redirect equality would reject normal successful native navigation.",
+      "required_fix": "Capture and validate the native final URL after goto, fixed origin and source-defined product route/id; ensure that exact validated final URL remains unchanged during add completion.",
+      "initial_revision_executed": false,
+      "no_inbox_statement_source": "Root confirmed inert inputs only and no inbox after reviewer BLOCKED verdict.",
+      "prior001_or002_affected": false,
+      "fixed_browser_sha256": "9c1a60c95a2dd2135a556bf9d9554c7745f8555bbe71316533d66afd8359ce97"
+    },
+    {
+      "id": "PREEXEC_003_P59_CSP_READINESS_OBSERVER",
+      "status": "PASS_FIXED_BEFORE_INBOX",
+      "scope": "new browser stylesheet readiness wait only",
+      "problem": "P59 native document enforces script-src self plus nonce without unsafe-eval. A prior confirmed QA73 string wait_for_function reproduced CSP EvalError. The new observer catches and ignores any such exception, permitting an immediate screenshot before the intended style readiness wait.",
+      "required_fix": "Use bounded polling through the already working read-only page.evaluate or another observer that does not compile a string in page context; retain native CSP and fixed stylesheet allowlist.",
+      "new003_runtime_failure_claimed": false,
+      "CSP_bypass_requested": false,
+      "fixed_browser_sha256": "9c1a60c95a2dd2135a556bf9d9554c7745f8555bbe71316533d66afd8359ce97"
+    }
+  ],
+  "canonical_guard_AST_cases": [
+    {
+      "case": "accepted_native_product",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "case": "accepted_native_product",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "case": "accepted_native_product",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "case": "rejected_outside_scope",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "case": "rejected_outside_scope",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "case": "rejected_outside_scope",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "case": "rejected_outside_scope",
+      "expected": false,
+      "observed": false
+    }
+  ],
+  "P59_CSP_safe_observer_AST_tests": {
+    "readiness_after_three_polls": "PASS",
+    "safe_CSP_error_projection": "PASS",
+    "CSP_bypass": false
+  },
+  "frame_test": {
+    "input_frame_bytes": 127027,
+    "output_frame_bytes_including_newline": 59368,
+    "pipe_limit": 65536,
+    "payload_bound": 60000,
+    "output_bound": {
+      "max_serialized_report_bytes": 60000,
+      "removed_successful_static_http_rows": 199,
+      "removed_other_http_rows": 0,
+      "removed_lifecycle_rows": 0,
+      "serialized_report_bytes": 59298
+    },
+    "diagnostics_and_captures_preserved": true
+  },
+  "python_AST": [
+    {
+      "path": "prepare_continuation_003.py",
+      "sha256": "32d875fb0d795ff137caf72bf1a6616c16e114345010f26268d189af5315039d",
+      "ast": "PASS"
+    },
+    {
+      "path": "transport/reproduce_connect_backlog.py",
+      "sha256": "84c16398176332b1fc707d4d196b30ccb6b3a9ae010b020808d8a8839b791c7a",
+      "ast": "PASS"
+    },
+    {
+      "path": "runs/003/run_qa747.py",
+      "sha256": "808b1a6d6a39b8b01871901f1785590dee0a7ff7f57a547d7bc6d9bf177daadc",
+      "ast": "PASS"
+    },
+    {
+      "path": "runs/003/task_entry.py",
+      "sha256": "c05f40c24cac8ccf8566c448054f7fd11083c2f8c1e2510cab073721314c9428",
+      "ast": "PASS"
+    },
+    {
+      "path": "runs/003/browser/chrome_flow.py",
+      "sha256": "9c1a60c95a2dd2135a556bf9d9554c7745f8555bbe71316533d66afd8359ce97",
+      "ast": "PASS"
+    },
+    {
+      "path": "runs/003/environment/mail_receiver.py",
+      "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a",
+      "ast": "PASS"
+    },
+    {
+      "path": "runs/003/environment/linux_flow.py",
+      "sha256": "463af8997daae17f384de49b7e0525ec6f44984d21488d18f9b39713f79d51ce",
+      "ast": "PASS"
+    },
+    {
+      "path": "runs/003/environment/baseline_shop_runtime.py",
+      "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97",
+      "ast": "PASS"
+    }
+  ],
+  "limits": [
+    "Source fast-navigation race remains unresolved; waiting for native completion is a harness operating condition, not application repair.",
+    "Controlled backlog test does not retrospectively prove earlier proxy failure causes.",
+    "Runtime/browser/COD/visual outcomes are not yet observed by this review.",
+    "Green theme and design reference remain open regardless of capture/rendering success.",
+    "Original new-device policy and Timeweb gates remain BLOCKED/HOLD."
+  ],
+  "application_executed_by_reviewer": false,
+  "Timeweb": "HOLD_UNCHANGED"
+}

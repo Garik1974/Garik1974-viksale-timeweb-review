@@ -1,0 +1,36 @@
+{
+  "schema": "viksale.qa746.sql-source-assembly/v1",
+  "source_path": "branches/native-account/input/ddl/schema.local.sql",
+  "source_sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+  "source_blocks": [
+    {
+      "table": "vs_reg_codes",
+      "sha256": "d39f35231c876f6b3b86f1606b588a8af3dacadc909ab0e60fb83ab9db8c905f",
+      "bytes": 1093
+    },
+    {
+      "table": "vs_lk_audit",
+      "sha256": "e3934a7bb2559e02b027ff13b95b60dd86497b15312debc594cfed0b65e14f5b",
+      "bytes": 472
+    },
+    {
+      "table": "vs_consents",
+      "sha256": "57c981863161168a8002c80509c62b3269e14c2a08b5503fcf541e15a5590939",
+      "bytes": 992
+    },
+    {
+      "table": "vs_legal_versions",
+      "sha256": "e3b27b56c936e689672ed123477f5a1839c70477a71fc883682cf78c73de18e1",
+      "bytes": 826
+    },
+    {
+      "table": "vs_phone_quarantine",
+      "sha256": "cff761c312c2d1427334aed20377de66d1706d183c65447d932d1cf8d52fdb46",
+      "bytes": 844
+    }
+  ],
+  "synthetic_supplement": "synthetic-fixture-supplement.sql",
+  "native_users_migration_retrieved": false,
+  "target_schema_compatibility": "BLOCKED",
+  "scope": "ONLY SYNTHETIC SANDBOX known-user auth; no original application bytes changed"
+}

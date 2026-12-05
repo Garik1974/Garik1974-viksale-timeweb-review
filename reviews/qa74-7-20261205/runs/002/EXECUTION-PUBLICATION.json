@@ -1,0 +1,27 @@
+{
+  "schema": "viksale.qa747.diagnostic-publication/v1",
+  "candidate_commit": "d73ce56fdaad3289db40def536579aef23e077d8",
+  "input_commit": "751365aa1581c409003616529ad9270cbdfd307c",
+  "input_tree": "52832b320e761756f4dd9737694c72625cbe6c5a",
+  "execution_commit": "eac5f5b64fbbc2a81fbf3b7a16ec37a416ffe1cb",
+  "readback": [
+    {
+      "path": "uploads/qa747-shop-browser-candidate-20261205-002/qa747-attachment.zip",
+      "git_blob": "2bb92cbe37e94a8ab44b986a08c4da9b565d97e8",
+      "bytes": 127365,
+      "match": true
+    },
+    {
+      "path": "uploads/qa747-shop-browser-candidate-20261205-002/run_qa747.py",
+      "git_blob": "bda2c3ec61737f1fb188da9a55717eb4014278b7",
+      "bytes": 15116,
+      "match": true
+    }
+  ],
+  "inbox_readback_exact": true,
+  "preexecution_gate": "PASS independent/PRE-DIAGNOSTIC-002-REVIEW.json",
+  "native_candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "application_changes_since001": [],
+  "actions_started": true,
+  "run_id": 47570067021
+}

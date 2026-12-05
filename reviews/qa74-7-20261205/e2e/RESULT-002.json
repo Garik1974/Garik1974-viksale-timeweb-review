@@ -1,0 +1,122 @@
+{
+  "schema": "viksale.qa747.e2e-result-002/v1",
+  "status": "BLOCKED_CART_RENDERING",
+  "run_scope": "BOUNDED_CART_AND_NATIVE_STAFF_ORDERS_STYLES_DIAGNOSTIC_ONLY",
+  "primary": {
+    "path": "../evidence/002/QA747-EXECUTOR-RESULT.json",
+    "sha256": "6a307cc24ab19fb9368eace22a6424980919b7852f64931857825aa91ebd422e",
+    "bytes": 153774,
+    "execution_commit": "eac5f5b64fbbc2a81fbf3b7a16ec37a416ffe1cb",
+    "workflow_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47570067021"
+  },
+  "candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "candidate_unchanged_from_001": true,
+  "started_at_moscow": "2026-12-06T00:15:17.964755+03:00",
+  "finished_at_moscow": "2026-12-06T00:18:45.685869+03:00",
+  "step_counts": {
+    "PASS": 11,
+    "BLOCKED": 1
+  },
+  "numeric_quote_contract": {
+    "groups": 1,
+    "selected_synthetic_pid": 32055,
+    "selected_quantity": 1,
+    "totals": {
+      "n": 1,
+      "items_full": 1599,
+      "disc": 0,
+      "promo": 0,
+      "delivery": 0,
+      "total": 1599
+    },
+    "quote_id_shape_valid": true,
+    "private_service_fields_absent": true,
+    "cod_available": true,
+    "stage": 2
+  },
+  "quote_http": 200,
+  "exact_stop": {
+    "step": "P55_NATIVE_CART_AND_QUOTE",
+    "reason": "P55_NATIVE_CART_UI_BLOCKED",
+    "exception_class": "TimeoutError",
+    "script_error_diagnostics": [
+      {
+        "actor": "customer",
+        "at_utc": "2026-12-05T21:18:18.106536+00:00",
+        "phase": "P55_NATIVE_CART_AND_QUOTE",
+        "name": "TypeError",
+        "category": "UNCLASSIFIED",
+        "native_symbol": null,
+        "property": null,
+        "frames": [
+          {
+            "path": "/js/vs-shop.min.js",
+            "line": 210,
+            "column": 226
+          },
+          {
+            "path": "/js/vs-shop.min.js",
+            "line": 209,
+            "column": 15
+          }
+        ]
+      }
+    ],
+    "native_data_co_present": false,
+    "native_order_buttons": 0
+  },
+  "cod_checkout_executed": false,
+  "same_order_acceptance_executed": false,
+  "native_fast_navigation_race_repaired": false,
+  "causality": "Source-supported late paintProd hypothesis; exact DOM deletion was not instrumented in002; next run waits observed native product completion without modifying application",
+  "steps": [
+    {
+      "step": "CUSTOMER_NATIVE_LOGIN_FORM",
+      "status": "PASS"
+    },
+    {
+      "step": "CUSTOMER_CLOSED_MAIL_PRECONDITION",
+      "status": "PASS"
+    },
+    {
+      "step": "CUSTOMER_NATIVE_CODE_SEND",
+      "status": "PASS"
+    },
+    {
+      "step": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "step": "P55_NATIVE_STOREFRONT_AFTER_LOGIN",
+      "status": "PASS"
+    },
+    {
+      "step": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+      "status": "PASS"
+    },
+    {
+      "step": "P55_NATIVE_CART_AND_QUOTE",
+      "status": "BLOCKED"
+    },
+    {
+      "step": "STAFF_NATIVE_LOGIN_FORM",
+      "status": "PASS"
+    },
+    {
+      "step": "STAFF_CLOSED_MAIL_PRECONDITION",
+      "status": "PASS"
+    },
+    {
+      "step": "STAFF_NATIVE_PASSWORD_AND_CODE_SEND",
+      "status": "PASS"
+    },
+    {
+      "step": "STAFF_NATIVE_CODE_CHECK_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "step": "P59_NATIVE_SHOP_SCREEN",
+      "status": "PASS"
+    }
+  ]
+}

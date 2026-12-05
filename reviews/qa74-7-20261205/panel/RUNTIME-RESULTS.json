@@ -1,0 +1,165 @@
+{
+  "schema": "viksale.qa747.panel-runtime-results/v1",
+  "checked_at_utc": "2026-12-05T21:37:14.490182+00:00",
+  "checked_at_moscow": "2026-12-06T00:37:14.490182+03:00",
+  "status": "PASS_NATIVE_ORDERS_AND_SAFE_SUMMARY_CONTRACT",
+  "operational_summary_completeness": "BLOCKED",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "runs": [
+    {
+      "run": "001",
+      "task_id": "qa747-shop-browser-candidate-20261205-001",
+      "workflow_commit": "5265eec4a10b72ed0e9e6730f61223b432cbb109",
+      "receipt_path": "evidence/001/QA747-EXECUTOR-RESULT.json",
+      "receipt_bytes": 134471,
+      "receipt_sha256": "799066f3711ffa7f2cc671a5beff4eedf328d9162606d663d89d3a20327cff74",
+      "attachment_sha256": "cb131e09c206d018cfedbfe58cba5241827ca3f8bb6d1efec7864a5d6cde603b",
+      "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+      "started_at_utc": "2026-12-05T20:59:36.651151+00:00",
+      "started_at_moscow": "2026-12-05T23:59:36.651151+03:00",
+      "finished_at_utc": "2026-12-05T21:04:28.025866+00:00",
+      "finished_at_moscow": "2026-12-06T00:04:28.025866+03:00"
+    },
+    {
+      "run": "003",
+      "task_id": "qa747-shop-browser-candidate-20261205-003",
+      "workflow_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+      "receipt_path": "evidence/003/QA747-EXECUTOR-RESULT.json",
+      "receipt_bytes": 170296,
+      "receipt_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+      "attachment_sha256": "3a73dec592dbf19d7112071230dad4113298e901796e6e67958424804c69116a",
+      "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+      "started_at_utc": "2026-12-05T21:31:01.124280+00:00",
+      "started_at_moscow": "2026-12-06T00:31:01.124280+03:00",
+      "finished_at_utc": "2026-12-05T21:34:40.216361+00:00",
+      "finished_at_moscow": "2026-12-06T00:34:40.216361+03:00"
+    }
+  ],
+  "same_application_candidate_between_runs": true,
+  "orders_result": {
+    "run": "003",
+    "native_screen": {
+      "step": "P59_NATIVE_SHOP_SCREEN",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:34:23.351460+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:34:23.362199+00:00",
+      "facts": {
+        "route": "/admin2/?s=shop_orders",
+        "native_admin_root": true,
+        "orders_heading_visible": true
+      }
+    },
+    "same_order_step": {
+      "step": "P55_P59_SAME_ORDER_NUMBER_AND_STATUS",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:34:23.793705+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:34:24.117989+00:00",
+      "facts": {
+        "number": "VS-261205-19058",
+        "p55_status": "new",
+        "p59_status": "new",
+        "payment": "on_receipt",
+        "native_row_opened": true,
+        "matching_native_dom": true,
+        "safe_dom_assertion_sha256": "98cba092cbb41fb6c6e17d06cc3e62a8074c079d25ea44f51ca09a2f7c722ee5"
+      }
+    },
+    "database_postconditions": {
+      "orders": [
+        {
+          "id": 1,
+          "number": "VS-261205-19058",
+          "status": "new",
+          "pay": "on_receipt"
+        }
+      ],
+      "counts": {
+        "orders": 1,
+        "items": 1,
+        "checkouts": 1,
+        "reserved_units": 1
+      },
+      "concurrency_test_repeated": false,
+      "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+    },
+    "staff_policy": "EXPLICIT_NATIVE_PASSWORD_AND_OWN_LOGIN_OTP",
+    "staff_role": "moderator",
+    "active_pass": true,
+    "setup_mode": false,
+    "separate_fresh_browser_contexts": true,
+    "native_php_fatals": 0,
+    "native_source_pins_match": true,
+    "unknown_includes": 0
+  },
+  "today_summary_result": {
+    "run": "001",
+    "retained_without_full_repeat_in003": true,
+    "native_step": {
+      "step": "P59_NATIVE_GENERAL_SUMMARY",
+      "status": "PASS",
+      "started_at_utc": "2026-12-05T21:04:09.693023+00:00",
+      "attempted": true,
+      "finished_at_utc": "2026-12-05T21:04:10.080673+00:00",
+      "facts": {
+        "http": 200,
+        "native_menu_clicked": true,
+        "native_summary_root": true,
+        "data_status": {
+          "reg_today": "ok",
+          "ads_today": "unavailable",
+          "ads_moder": "unavailable",
+          "orders_today": "unavailable",
+          "online": "unavailable",
+          "ads_by_hour": "unavailable",
+          "clicks": "unavailable",
+          "avg_time_sec": "unavailable",
+          "users_in_today": "unavailable",
+          "suspicious": "unavailable",
+          "problems": "unavailable"
+        },
+        "numeric_or_null_metrics": {
+          "reg_today": 2,
+          "ads_today": null,
+          "ads_moder": null,
+          "orders_today": null,
+          "users_in_today": null
+        },
+        "missing_sources_not_reported_as_zero": true,
+        "all_summary_sources_available": false,
+        "orders_today_is_paid_vs_orders_not_commerce_cod": true
+      }
+    },
+    "native_php_fatals": 0,
+    "data_status_missing_sources_preserved": true,
+    "scope": "Native menu/API/visible-root safe-response contract on a separate fresh synthetic database with the same application candidate. This is not a general summary of the003 order.",
+    "full_operational_metrics": "BLOCKED:10 of11 data_status fields are unavailable; reg_today is2 in the001 synthetic fixture.",
+    "orders_today_limit": "Native paid vs_orders counter is a different ledger from commerce COD vs_biz_orders; no counter equality or fabricated source table is claimed."
+  },
+  "visual_evidence_limit": "Orders desktop screenshot003 still shows loading, mobile screenshot has a partially visible sidebar; actual order API/DOM/SQL proof occurs later. Appearance has its own scoped report.",
+  "guards_and_scope": {
+    "native_auth_changed": false,
+    "new_roles_or_privileges": false,
+    "setup_bypass": false,
+    "owner_device_default_covered": false,
+    "panel_handlers_rewritten": false,
+    "Timeweb_requests": 0,
+    "external_mail_sent": 0,
+    "real_payments": 0
+  },
+  "Timeweb": "HOLD_UNCHANGED",
+  "environment_003": {
+    "kind": "FRESH_WINDOWS_VM_OWNED_WSL1_REAL_CHROME",
+    "chrome": "158.0.8127.89",
+    "playwright": "1.65.3",
+    "php_web": [
+      [
+        "8.3.6",
+        "cgi-fcgi"
+      ]
+    ],
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "mail_transport": "LOCAL_FIFO_RECEIVER"
+  }
+}

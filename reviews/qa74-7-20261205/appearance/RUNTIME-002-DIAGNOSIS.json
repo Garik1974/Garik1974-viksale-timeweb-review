@@ -1,0 +1,372 @@
+{
+  "schema": "viksale.qa747.p59-appearance-runtime-diagnosis/v2",
+  "status": "PASS_P59_STYLESHEET_DELIVERY_AND_CSSOM_ONLY",
+  "appearance_acceptance": "BLOCKED_REFERENCE_GREEN_THEME_AND_RENDER_RECHECK",
+  "checked_at_utc": "2026-12-05T21:21:15.407104+00:00",
+  "checked_at_moscow": "2026-12-06T00:21:15.407104+03:00",
+  "run": {
+    "task_id": "qa747-shop-browser-candidate-20261205-002",
+    "workflow_commit": "eac5f5b64fbbc2a81fbf3b7a16ec37a416ffe1cb",
+    "receipt_path": "evidence/002/QA747-EXECUTOR-RESULT.json",
+    "receipt_sha256": "6a307cc24ab19fb9368eace22a6424980919b7852f64931857825aa91ebd422e",
+    "attachment_sha256": "dbc2a7dadd5fabdde1e0de2f5d7c2e6de203915ddb71490d850bdb6dec820a63",
+    "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "same_candidate_as001": true,
+    "started_at_utc": "2026-12-05T21:15:17.964755+00:00",
+    "finished_at_utc": "2026-12-05T21:18:45.685869+00:00",
+    "observation_at_utc": "2026-12-05T21:18:32.520461+00:00",
+    "observation_at_moscow": "2026-12-06T00:18:32.520461+03:00",
+    "native_application_changed_for_diagnostic": false
+  },
+  "p59_source_to_dom": {
+    "protected_document_http": 200,
+    "protected_document_bytes": 8120,
+    "expected_literal_css_count": 18,
+    "all18_paths_exactly_once_in_response": true,
+    "DOM_stylesheet_count": 18,
+    "all18_DOM_links_have_sheet_and_are_enabled": true,
+    "CSSOM_external_stylesheet_count": 18,
+    "all18_CSSOM_have_positive_rules_without_error": true,
+    "root_has_vd": true,
+    "ready_state": "complete",
+    "stylesheet_rules": [
+      {
+        "path": "/admin2/assets/vs-dash.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 333,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-acc.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 112,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-receipts.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 31,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-rates-expiry.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 413,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-anim.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 69,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-kit.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 84,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-vip.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 130,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-docs.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 142,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-shop.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 217,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-shopmoney.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 12,
+        "error": null
+      },
+      {
+        "path": "/css/vs-suggest.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 77,
+        "error": null
+      },
+      {
+        "path": "/css/vs-pick.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 25,
+        "error": null
+      },
+      {
+        "path": "/css/vs-catpick.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 45,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-dicts.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 66,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-business.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 123,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-suggest.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 25,
+        "error": null
+      },
+      {
+        "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 26,
+        "error": null
+      },
+      {
+        "path": "/css/vs-travel.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": 267,
+        "error": null
+      }
+    ],
+    "resource_timings": [
+      {
+        "path": "/admin2/assets/vs-dash.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-acc.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-receipts.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-rates-expiry.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-anim.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-kit.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-vip.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-docs.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-shop.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-shopmoney.css",
+        "response_complete": true
+      },
+      {
+        "path": "/css/vs-suggest.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/css/vs-pick.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/css/vs-catpick.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-dicts.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-business.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-suggest.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+        "response_complete": true
+      },
+      {
+        "path": "/css/vs-travel.min.css",
+        "response_complete": true
+      }
+    ]
+  },
+  "static_receipts": [
+    {
+      "method": "GET",
+      "path": "/admin2/assets/vs-dash.min.css",
+      "status": 200,
+      "dispatch": "PINNED_STATIC",
+      "native_error_label": null,
+      "static": {
+        "bytes": 37392,
+        "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+        "content_type": "text/css"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/admin2/assets/vs-dash-shop.min.css",
+      "status": 200,
+      "dispatch": "PINNED_STATIC",
+      "native_error_label": null,
+      "static": {
+        "bytes": 18361,
+        "sha256": "bd1d33b8238cfe75c4155d2921a90fb10e4ff2dc9b8f085bb25da9a5bff3aa44",
+        "content_type": "text/css"
+      }
+    }
+  ],
+  "static_receipt_scope": "Per-path deduplicated receipts in the same pinned runtime. CSSOM independently confirms attachment to the protected document; base-css receipt may be the earlier login request to the same immutable static path.",
+  "p55_transport_observation": {
+    "status": "MEASURED_REQUEST_FAILURES",
+    "requestfailed": [
+      {
+        "actor": "customer",
+        "event": "requestfailed",
+        "path": "/assets/home-a.min.css",
+        "at_utc": "2026-12-05T21:18:16.040542+00:00",
+        "elapsed_ms": 3578.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "failure_category": "net::ERR_PROXY_CONNECTION_FAILED"
+      },
+      {
+        "actor": "customer",
+        "event": "requestfailed",
+        "path": "/assets/vs-ui.min.css",
+        "at_utc": "2026-12-05T21:18:16.040542+00:00",
+        "elapsed_ms": 3578.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "failure_category": "net::ERR_PROXY_CONNECTION_FAILED"
+      },
+      {
+        "actor": "customer",
+        "event": "requestfailed",
+        "path": "/assets/vs-unified-style.min.css",
+        "at_utc": "2026-12-05T21:18:16.041851+00:00",
+        "elapsed_ms": 3578.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "failure_category": "net::ERR_PROXY_CONNECTION_FAILED"
+      },
+      {
+        "actor": "customer",
+        "event": "requestfailed",
+        "path": "/assets/vs-lk-core.min.css",
+        "at_utc": "2026-12-05T21:18:16.046173+00:00",
+        "elapsed_ms": 3594.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "failure_category": "net::ERR_PROXY_CONNECTION_FAILED"
+      },
+      {
+        "actor": "customer",
+        "event": "requestfailed",
+        "path": "/assets/css/vs-site38.min.css",
+        "at_utc": "2026-12-05T21:18:16.047714+00:00",
+        "elapsed_ms": 3594.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "failure_category": "net::ERR_PROXY_CONNECTION_FAILED"
+      }
+    ],
+    "corresponding_cssom": [
+      {
+        "path": "/assets/home-a.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": null,
+        "error": "SecurityError"
+      },
+      {
+        "path": "/assets/vs-ui.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": null,
+        "error": "SecurityError"
+      },
+      {
+        "path": "/assets/vs-unified-style.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": null,
+        "error": "SecurityError"
+      },
+      {
+        "path": "/assets/vs-lk-core.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": null,
+        "error": "SecurityError"
+      },
+      {
+        "path": "/assets/css/vs-site38.min.css",
+        "inline": false,
+        "disabled": false,
+        "rules": null,
+        "error": "SecurityError"
+      }
+    ],
+    "interpretation": "Five native P55 CSS requests in002 failed with net::ERR_PROXY_CONNECTION_FAILED. This is measured test transport failure, not evidence that these exact pinned files are absent. It motivates a bounded isolated proxy/queue investigation by the root executor."
+  },
+  "comparison_and_limits": {
+    "001_result_preserved": "The001 desktop/mobile screenshots and empty P59 tokens remain valid observations of unstyled output.",
+    "001_failure_cause": "NOT_RETROSPECTIVELY_PROVEN:001 did not capture stylesheet requestfailed or CSSOM. The002 P55 proxy error cannot be relabeled as an observed001 P59 error.",
+    "postline_filter_hypothesis": "Not confirmed. In002 all18 literal server links and DOM/CSSOM bindings are present on unchanged source, including the first11 standalone-line links. No source output sanitizer was found in the prior scoped search.",
+    "render_evidence": "This diagnostic run intentionally has visual_checks=[] and exports no PNG or computed palette; loaded CSSOM is not desktop/mobile visual acceptance.",
+    "green_theme": "Still BLOCKED: approved green source/reference not supplied; pinned source primary accent remains violet.",
+    "missing_auth_resources": "original-shell.css and theme-button.js remain their separate source gaps.",
+    "no_CSS_or_DOM_patch": true,
+    "no_cross_run_pass_stitching": true
+  },
+  "next_step": "Root investigates the measured proxy failure with a bounded transport reproduction. After a separately pinned test-only correction, capture loaded CSS plus actual desktop/mobile metrics/screenshots and the affected functional steps on one unchanged application candidate.",
+  "Timeweb": "HOLD_UNCHANGED"
+}

@@ -1,0 +1,166 @@
+{
+  "schema": "viksale.qa747.e2e-result/v1",
+  "run": "001",
+  "status": "BLOCKED",
+  "primary": {
+    "path": "../evidence/001/QA747-EXECUTOR-RESULT.json",
+    "sha256": "799066f3711ffa7f2cc671a5beff4eedf328d9162606d663d89d3a20327cff74",
+    "workflow_run": 47568510203,
+    "workflow_commit": "5265eec4a10b72ed0e9e6730f61223b432cbb109"
+  },
+  "candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "started_at_moscow": "2026-12-05T23:59:36.651151+03:00",
+  "finished_at_moscow": "2026-12-06T00:04:28.025866+03:00",
+  "environment": {
+    "host": "FRESH_WINDOWS_VM_OWNED_WSL1_REAL_CHROME",
+    "windows": "10.0.26100",
+    "chrome": "158.0.8127.89",
+    "playwright": "1.65.3",
+    "php_cli": "8.3.6",
+    "php_web": "8.3.6",
+    "php_web_sapi": "cgi-fcgi",
+    "mysql": "8.0.46-0ubuntu0.24.04.5"
+  },
+  "steps": [
+    {
+      "step": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+      "status": "PASS",
+      "attempted": true,
+      "finished_at_moscow": "2026-12-06T00:03:52.393197+03:00",
+      "json_pointer": "/browser/steps/3"
+    },
+    {
+      "step": "P55_NATIVE_STOREFRONT_AFTER_LOGIN",
+      "status": "PASS",
+      "attempted": true,
+      "finished_at_moscow": "2026-12-06T00:03:52.432664+03:00",
+      "json_pointer": "/browser/steps/4"
+    },
+    {
+      "step": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+      "status": "PASS",
+      "attempted": true,
+      "finished_at_moscow": "2026-12-06T00:03:54.388662+03:00",
+      "json_pointer": "/browser/steps/5"
+    },
+    {
+      "step": "P55_NATIVE_CART_AND_QUOTE",
+      "status": "BLOCKED",
+      "attempted": true,
+      "finished_at_moscow": "2026-12-06T00:04:06.881489+03:00",
+      "json_pointer": "/browser/steps/6"
+    },
+    {
+      "step": "P55_NATIVE_COD_CHECKOUT",
+      "status": "BLOCKED",
+      "attempted": false,
+      "finished_at_moscow": "2026-12-06T00:04:10.665025+03:00",
+      "json_pointer": "/browser/steps/7"
+    },
+    {
+      "step": "P55_NATIVE_CHECKOUT_CONFIRMATION",
+      "status": "BLOCKED",
+      "attempted": false,
+      "finished_at_moscow": "2026-12-06T00:04:10.665025+03:00",
+      "json_pointer": "/browser/steps/8"
+    },
+    {
+      "step": "P55_NATIVE_ORDER_VISIBLE",
+      "status": "BLOCKED",
+      "attempted": false,
+      "finished_at_moscow": "2026-12-06T00:04:10.665025+03:00",
+      "json_pointer": "/browser/steps/9"
+    },
+    {
+      "step": "STAFF_NATIVE_CODE_CHECK_AND_SESSION",
+      "status": "PASS",
+      "attempted": true,
+      "finished_at_moscow": "2026-12-06T00:04:09.322298+03:00",
+      "json_pointer": "/browser/steps/13"
+    },
+    {
+      "step": "P59_NATIVE_SHOP_SCREEN",
+      "status": "PASS",
+      "attempted": true,
+      "finished_at_moscow": "2026-12-06T00:04:09.327887+03:00",
+      "json_pointer": "/browser/steps/14"
+    },
+    {
+      "step": "P55_P59_SAME_ORDER_NUMBER_AND_STATUS",
+      "status": "BLOCKED",
+      "attempted": true,
+      "finished_at_moscow": "2026-12-06T00:04:09.692034+03:00",
+      "json_pointer": "/browser/steps/15"
+    },
+    {
+      "step": "P59_NATIVE_GENERAL_SUMMARY",
+      "status": "PASS",
+      "attempted": true,
+      "finished_at_moscow": "2026-12-06T00:04:10.080673+03:00",
+      "json_pointer": "/browser/steps/16"
+    }
+  ],
+  "first_order_stop": {
+    "step": "P55_NATIVE_CART_AND_QUOTE",
+    "http": 200,
+    "native_route": "/api/v7/shop/quote",
+    "exception_class": "TimeoutError",
+    "failing_browser_criterion": "visible native [data-act=order] after quote response",
+    "quote_numeric_contract": "Helper returned before UI wait inferred from inspected source and exception class;001 did not persist actual safe numeric projection, so no numeric values reconstructed",
+    "js_error_count_customer": 1,
+    "js_error_phase_or_text_recorded": false,
+    "root_cause": "UNKNOWN_UNTIL_BOUNDED_DIAGNOSTIC"
+  },
+  "same_candidate_proofs": {
+    "two_fresh_separate_contexts": true,
+    "seeded_sessions": false,
+    "customer_native_login": "PASS",
+    "staff_native_login": "PASS",
+    "native_candidate_pins_match": true,
+    "files_including_separate_media": 141,
+    "complete_native_candidate_files": 140,
+    "candidate_database_is_fresh": true,
+    "staff_policy": "EXPLICIT_NATIVE_PASSWORD_AND_OWN_LOGIN_OTP",
+    "original_device_policy_closed": false
+  },
+  "database": {
+    "orders": [],
+    "counts": {
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0
+    },
+    "concurrency_test_repeated": false,
+    "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+  },
+  "no_order_number_fabricated": true,
+  "local_delivery": {
+    "preflight_status": "PASS",
+    "preflight_moscow": "2026-12-06T00:03:34.351921+03:00",
+    "accepted_by_purpose": {
+      "auth_code": 1,
+      "login_code": 1
+    },
+    "receiver_protocol_errors": 0,
+    "external_mail_sent": 0
+  },
+  "cleanup": {
+    "wsl": true,
+    "chrome_job": true,
+    "native": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true,
+      "staging_removed": true,
+      "completed": true
+    }
+  },
+  "independent_scopes": {
+    "native_summary": "PASS with honest unavailable/null source metrics; not full operational dashboard completeness",
+    "full_appearance": "not promoted from screenshot capture; separate appearance review",
+    "Timeweb": "HOLD"
+  },
+  "next_minimum_action": "Same candidate and fixture; two fresh native login prerequisites, customer until quote/control diagnostic and staff orders/styles only. Record safe JS phase+origin source location, numeric quote projection, readonly cart and CSSOM state. Do not retry checkout or fabricate controls."
+}

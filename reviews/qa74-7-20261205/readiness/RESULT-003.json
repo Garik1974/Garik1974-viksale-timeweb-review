@@ -1,0 +1,333 @@
+{
+  "schema": "viksale.qa747.readiness-result-003/v1",
+  "status": "PASS_NATIVE_SESSION_STOREFRONT_AND_HOME_CONTENT",
+  "primary_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+  "candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+  "execution_browser_sha256": "9c1a60c95a2dd2135a556bf9d9554c7745f8555bbe71316533d66afd8359ce97",
+  "started_at_moscow": "2026-12-06T00:31:01.124280+03:00",
+  "finished_at_moscow": "2026-12-06T00:34:40.216361+03:00",
+  "customer_session": {
+    "step": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+    "status": "PASS",
+    "started_at_utc": "2026-12-05T21:34:13.712567+00:00",
+    "attempted": true,
+    "finished_at_utc": "2026-12-05T21:34:15.952304+00:00",
+    "facts": {
+      "http": 200,
+      "native_code_autosubmit": true,
+      "native_redirect": "/market/",
+      "storefront_me_http": 200,
+      "native_authenticated_session": true,
+      "seeded_session": false
+    }
+  },
+  "native_home": {
+    "step": "P55_NATIVE_STOREFRONT_AFTER_LOGIN",
+    "status": "PASS",
+    "started_at_utc": "2026-12-05T21:34:15.952304+00:00",
+    "attempted": true,
+    "finished_at_utc": "2026-12-05T21:34:16.503001+00:00",
+    "facts": {
+      "route": "/market/",
+      "native_shop_root": true,
+      "native_home": {
+        "native_home_heading": true,
+        "native_home_feed_rendered": true,
+        "rendered_home_cards": 1,
+        "rendered_home_categories": 0,
+        "skeleton_cards": 0
+      }
+    }
+  },
+  "native_product_feedback": {
+    "step": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+    "status": "PASS",
+    "started_at_utc": "2026-12-05T21:34:16.834061+00:00",
+    "attempted": true,
+    "finished_at_utc": "2026-12-05T21:34:19.184143+00:00",
+    "facts": {
+      "http": 200,
+      "synthetic_product_id": 32055,
+      "added_quantity": 1,
+      "ordinary_native_button": true,
+      "native_product_feedback_ready": true,
+      "native_product_cart_link_visible": true,
+      "native_quantity_one_visible": true,
+      "native_toCart_replaced": true,
+      "canonical_product_route": "/market/p/qa32-32055/"
+    }
+  },
+  "readiness_snapshots": [
+    {
+      "checkpoint": "before_customer_native_code_check",
+      "at_utc": "2026-12-05T21:34:13.712567+00:00",
+      "path": "/login",
+      "facts": {
+        "ready_state": "complete",
+        "VSL_present": false,
+        "VSS_present": false,
+        "root_present": false,
+        "main_present": false,
+        "core_script_elements": 0,
+        "shop_script_elements": 0,
+        "core_resource_completions": 0,
+        "shop_resource_completions": 0
+      }
+    },
+    {
+      "checkpoint": "native_check_http200_before_storefront_read",
+      "at_utc": "2026-12-05T21:34:13.848956+00:00",
+      "path": "/login",
+      "facts": {
+        "ready_state": "complete",
+        "VSL_present": false,
+        "VSS_present": false,
+        "root_present": false,
+        "main_present": false,
+        "core_script_elements": 0,
+        "shop_script_elements": 0,
+        "core_resource_completions": 0,
+        "shop_resource_completions": 0
+      }
+    },
+    {
+      "checkpoint": "native_storefront_me_authenticated",
+      "at_utc": "2026-12-05T21:34:15.947209+00:00",
+      "path": "/market/",
+      "facts": {
+        "ready_state": "complete",
+        "VSL_present": true,
+        "VSS_present": true,
+        "root_present": true,
+        "main_present": true,
+        "core_script_elements": 1,
+        "shop_script_elements": 1,
+        "core_resource_completions": 1,
+        "shop_resource_completions": 1
+      }
+    },
+    {
+      "checkpoint": "native_storefront_root_visible",
+      "at_utc": "2026-12-05T21:34:16.004970+00:00",
+      "path": "/market/",
+      "facts": {
+        "ready_state": "complete",
+        "VSL_present": true,
+        "VSS_present": true,
+        "root_present": true,
+        "main_present": true,
+        "core_script_elements": 1,
+        "shop_script_elements": 1,
+        "core_resource_completions": 1,
+        "shop_resource_completions": 1
+      }
+    }
+  ],
+  "script_error_counts": {
+    "customer": 0,
+    "staff": 0
+  },
+  "same_candidate_as_001_002": true,
+  "native_javascript_modified": false,
+  "native_fast_navigation_race_repaired": false,
+  "historical_qa746_core_stall_cause_retrospectively_proven": false,
+  "csp_bypassed": false,
+  "screenshots": [
+    {
+      "actor": "P55",
+      "status": "PASS",
+      "capture_status": "PASS",
+      "rendering_status": "PASS",
+      "captures": [
+        {
+          "file": "P55-desktop.png",
+          "bytes": 110601,
+          "sha256": "ab1b2bf3656437f998ff5d6f7f3d91501ff484ae2e1e0d27f03012a46f845413",
+          "at_utc": "2026-12-05T21:34:16.661365+00:00",
+          "viewport": "desktop",
+          "metrics": {
+            "root_visible": true,
+            "root_width": 1280,
+            "viewport_width": 1280,
+            "viewport_height": 900,
+            "document_overflow_px": 0,
+            "root_background": "rgba(0, 0, 0, 0)",
+            "root_color": "rgb(233, 233, 245)",
+            "primary_button_background": "rgba(0, 0, 0, 0)",
+            "primary_button_background_image": "none",
+            "primary_button_color": "rgb(184, 185, 210)",
+            "native_theme_vars": {
+              "--acc": "#A99FFF",
+              "--bg": "#14142A",
+              "--s0": "#1C1C33",
+              "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+              "--ok": "#86D9B4"
+            },
+            "side_background": null,
+            "active_menu_background": null,
+            "active_menu_color": null,
+            "html_theme": "dark",
+            "html_vd_dim": null
+          },
+          "native_readiness": {
+            "native_home_heading": true,
+            "native_home_feed_rendered": true,
+            "rendered_home_cards": 1,
+            "rendered_home_categories": 0,
+            "skeleton_cards": 0
+          },
+          "contact_inputs_footer_and_address_text_masked": true
+        },
+        {
+          "file": "P55-mobile.png",
+          "bytes": 60973,
+          "sha256": "529d4e0ad814be10271f3f3e5a51e7aaa046b3cbf2268a62a93bf5480155ee7d",
+          "at_utc": "2026-12-05T21:34:16.812676+00:00",
+          "viewport": "mobile",
+          "metrics": {
+            "root_visible": true,
+            "root_width": 390,
+            "viewport_width": 390,
+            "viewport_height": 844,
+            "document_overflow_px": 0,
+            "root_background": "rgba(0, 0, 0, 0)",
+            "root_color": "rgb(233, 233, 245)",
+            "primary_button_background": "rgba(0, 0, 0, 0)",
+            "primary_button_background_image": "none",
+            "primary_button_color": "rgb(184, 185, 210)",
+            "native_theme_vars": {
+              "--acc": "#A99FFF",
+              "--bg": "#14142A",
+              "--s0": "#1C1C33",
+              "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+              "--ok": "#86D9B4"
+            },
+            "side_background": null,
+            "active_menu_background": null,
+            "active_menu_color": null,
+            "html_theme": "dark",
+            "html_vd_dim": null
+          },
+          "native_readiness": {
+            "native_home_heading": true,
+            "native_home_feed_rendered": true,
+            "rendered_home_cards": 1,
+            "rendered_home_categories": 0,
+            "skeleton_cards": 0
+          },
+          "contact_inputs_footer_and_address_text_masked": true
+        }
+      ],
+      "dom_or_theme_modified": false,
+      "approved_green_theme_verified": false,
+      "design_reference_match_claimed": false
+    },
+    {
+      "actor": "P59",
+      "status": "PASS",
+      "capture_status": "PASS",
+      "rendering_status": "PASS",
+      "captures": [
+        {
+          "file": "P59-desktop.png",
+          "bytes": 60583,
+          "sha256": "a44b14eca7f2efd278a026355e5ffc80493c6fd80d9fb983056f23de6df1335a",
+          "at_utc": "2026-12-05T21:34:23.604761+00:00",
+          "viewport": "desktop",
+          "metrics": {
+            "root_visible": true,
+            "root_width": 1280,
+            "viewport_width": 1280,
+            "viewport_height": 900,
+            "document_overflow_px": 0,
+            "root_background": "rgb(23, 23, 43)",
+            "root_color": "rgb(227, 227, 240)",
+            "primary_button_background": "rgba(0, 0, 0, 0)",
+            "primary_button_background_image": "none",
+            "primary_button_color": "rgb(152, 152, 182)",
+            "native_theme_vars": {
+              "--acc": "#A99FFF",
+              "--bg": "#17172B",
+              "--s0": "#1C1C33",
+              "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+              "--ok": "#5CC99A"
+            },
+            "side_background": "rgb(28, 28, 51)",
+            "active_menu_background": "rgb(54, 51, 95)",
+            "active_menu_color": "rgb(227, 227, 240)",
+            "html_theme": "dark",
+            "html_vd_dim": null
+          },
+          "native_readiness": {
+            "core_style_available": true,
+            "expected_stylesheet_count": 18,
+            "ready_stylesheet_count": 18,
+            "stylesheet_readiness_passed": true,
+            "approved_green_theme_verified": false,
+            "design_reference_match_claimed": false,
+            "bounded_wait_satisfied": true,
+            "readiness_deadline_hit": false,
+            "readiness_poll_count": 1
+          },
+          "contact_inputs_footer_and_address_text_masked": true
+        },
+        {
+          "file": "P59-mobile.png",
+          "bytes": 30749,
+          "sha256": "b3ad277e718f7a7d24cbc60a4023520e2d6542c5d891fd872d1673fa585fac68",
+          "at_utc": "2026-12-05T21:34:23.754777+00:00",
+          "viewport": "mobile",
+          "metrics": {
+            "root_visible": true,
+            "root_width": 390,
+            "viewport_width": 390,
+            "viewport_height": 844,
+            "document_overflow_px": 0,
+            "root_background": "rgb(23, 23, 43)",
+            "root_color": "rgb(227, 227, 240)",
+            "primary_button_background": "rgba(0, 0, 0, 0)",
+            "primary_button_background_image": "none",
+            "primary_button_color": "rgb(152, 152, 182)",
+            "native_theme_vars": {
+              "--acc": "#A99FFF",
+              "--bg": "#17172B",
+              "--s0": "#1C1C33",
+              "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+              "--ok": "#5CC99A"
+            },
+            "side_background": "rgb(28, 28, 51)",
+            "active_menu_background": "rgb(54, 51, 95)",
+            "active_menu_color": "rgb(227, 227, 240)",
+            "html_theme": "dark",
+            "html_vd_dim": null
+          },
+          "native_readiness": {
+            "core_style_available": true,
+            "expected_stylesheet_count": 18,
+            "ready_stylesheet_count": 18,
+            "stylesheet_readiness_passed": true,
+            "approved_green_theme_verified": false,
+            "design_reference_match_claimed": false,
+            "bounded_wait_satisfied": true,
+            "readiness_deadline_hit": false,
+            "readiness_poll_count": 1
+          },
+          "contact_inputs_footer_and_address_text_masked": true
+        }
+      ],
+      "dom_or_theme_modified": false,
+      "approved_green_theme_verified": false,
+      "design_reference_match_claimed": false
+    }
+  ],
+  "screenshot_interpretation": {
+    "source": "../appearance/RUNTIME-003-DIAGNOSIS.json",
+    "harness_rendering_pass_scope": "Root/style readiness only, not complete data loading or settled mobile layout",
+    "P55": "Home feed ready; top mobile crop does not display complete product card",
+    "P59_desktop": "Native loading message still visible in PNG",
+    "P59_mobile": "Approximately112px sidebar strip obscures content; transition cause only plausible, not measured",
+    "complete_visual_mobile_acceptance": "BLOCKED",
+    "native_order_comparison": "Performed after capture; API+DOM and SQL proof separate from PNG"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "viksale.qa747.loopback-listener-capacity/v1",
+  "observed_at_utc": "2026-12-05T21:22:15.625092+00:00",
+  "runtime": "3.12.16",
+  "os": "Linux",
+  "loopback_only": true,
+  "application_database_mail_used": false,
+  "baseline_default": {
+    "request_queue_size": 5,
+    "attempts": 40,
+    "connected": 6,
+    "connect_timeout": 34,
+    "connect_oserror": 0,
+    "controlled_accept_pause": true,
+    "all_client_sockets_closed": true,
+    "server_thread_stopped": true
+  },
+  "bounded_capacity_candidate": {
+    "request_queue_size": 128,
+    "attempts": 40,
+    "connected": 40,
+    "connect_timeout": 0,
+    "connect_oserror": 0,
+    "controlled_accept_pause": true,
+    "all_client_sockets_closed": true,
+    "server_thread_stopped": true
+  },
+  "status": "PASS",
+  "scope": "Controlled queue capacity while accept is deliberately paused. Does not prove the cause of earlier browser resource failures.",
+  "proposed_test_only_change": "Explicit queue capacity128 in owned CONNECT proxy and TLS gateway; no new destinations or native application changes."
+}

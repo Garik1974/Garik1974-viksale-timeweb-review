@@ -1,0 +1,234 @@
+{
+  "schema": "viksale.qa747.source-and-input-index/v2",
+  "baseline_results_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "baseline_application_commit": "091b28cd09cf3536104310331c02996f45da9808",
+  "candidate_commit": "d73ce56fdaad3289db40def536579aef23e077d8",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "candidate_manifest": "candidate/CANDIDATE-PINS.json",
+  "native_source_lineage": "panel/SOURCE-PINS.json",
+  "quote_source": "quote/SOURCE-PINS.json",
+  "appearance_source": "appearance/SOURCE-PINS.json",
+  "synthetic_photo": "appearance/FIXTURE-PINS.json",
+  "runs": [
+    {
+      "run": "001",
+      "run_id": 47568510203,
+      "execution_commit": "5265eec4a10b72ed0e9e6730f61223b432cbb109",
+      "input_commit": "fa55b9ae4ca20022d3f6c8a694cf92505f894724",
+      "results_commit": "3b54b0b0334ab4178b9f84f0e5d7bf37e93b43e7",
+      "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/3b54b0b0334ab4178b9f84f0e5d7bf37e93b43e7/persistent-results/47568510203/tasks/qa747-shop-browser-candidate-20261205-001/artifacts/QA747-EXECUTOR-RESULT.json",
+      "evidence": "evidence/001/QA747-EXECUTOR-RESULT.json",
+      "primary_sha256": "799066f3711ffa7f2cc671a5beff4eedf328d9162606d663d89d3a20327cff74",
+      "input_receipt": "submission/INPUT-RECEIPT.json",
+      "publication": "submission/EXECUTION-PUBLICATION.json",
+      "attachment_sha256": "cb131e09c206d018cfedbfe58cba5241827ca3f8bb6d1efec7864a5d6cde603b",
+      "status": "BLOCKED",
+      "step_counts": {
+        "PASS": 12,
+        "BLOCKED": 5
+      },
+      "scope": "Native COD acceptance attempt",
+      "started_at_utc": "2026-12-05T20:59:36.651151+00:00",
+      "finished_at_utc": "2026-12-05T21:04:28.025866+00:00",
+      "started_at_moscow": "05.12.2026 23:59:36 МСК",
+      "finished_at_moscow": "06.12.2026 00:04:28 МСК",
+      "same_candidate_verified": true,
+      "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+      "environment": "FRESH_WINDOWS_VM_OWNED_WSL1_REAL_CHROME",
+      "windows_version": "10.0.26100",
+      "chrome_version": "158.0.8127.89",
+      "playwright_version": "1.65.3",
+      "native_environment": {
+        "kind": "OWNED_FRESH_WSL1",
+        "php_cli": {
+          "version": "8.3.6",
+          "sapi": "cli",
+          "extensions": {
+            "PDO": true,
+            "pdo_mysql": true,
+            "mbstring": true,
+            "ctype": true,
+            "json": true,
+            "session": true,
+            "hash": true,
+            "openssl": true,
+            "filter": true,
+            "fileinfo": true,
+            "iconv": true,
+            "sodium": true
+          },
+          "sodium_secretbox": true,
+          "host_ini_loaded": false
+        },
+        "mysql": "8.0.46-0ubuntu0.24.04.5",
+        "source_files": 141,
+        "php_lint_files": 47,
+        "mail_transport": "LOCAL_FIFO_RECEIVER"
+      },
+      "gateway_error_count": 0,
+      "native_source_after_run": {
+        "files": 141,
+        "all_exact": true,
+        "compared_to": "QA747_NATIVE_CANDIDATE_PLUS_EXPLICIT_SYNTHETIC_MEDIA"
+      },
+      "wsl_cleanup_ok": true,
+      "chrome_job_cleanup_ok": true,
+      "native_cleanup": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true,
+        "staging_removed": true,
+        "completed": true
+      }
+    },
+    {
+      "run": "002",
+      "run_id": 47570067021,
+      "execution_commit": "eac5f5b64fbbc2a81fbf3b7a16ec37a416ffe1cb",
+      "input_commit": "751365aa1581c409003616529ad9270cbdfd307c",
+      "results_commit": "7d47f6063df7c59442d759155fc3ef40a7338c58",
+      "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/7d47f6063df7c59442d759155fc3ef40a7338c58/persistent-results/47570067021/tasks/qa747-shop-browser-candidate-20261205-002/artifacts/QA747-EXECUTOR-RESULT.json",
+      "evidence": "evidence/002/QA747-EXECUTOR-RESULT.json",
+      "primary_sha256": "6a307cc24ab19fb9368eace22a6424980919b7852f64931857825aa91ebd422e",
+      "input_receipt": "runs/002/INPUT-RECEIPT.json",
+      "publication": "runs/002/EXECUTION-PUBLICATION.json",
+      "attachment_sha256": "dbc2a7dadd5fabdde1e0de2f5d7c2e6de203915ddb71490d850bdb6dec820a63",
+      "status": "BLOCKED",
+      "step_counts": {
+        "PASS": 11,
+        "BLOCKED": 1
+      },
+      "scope": "BOUNDED_CART_AND_NATIVE_STAFF_ORDERS_STYLES_DIAGNOSTIC_ONLY",
+      "started_at_utc": "2026-12-05T21:15:17.964755+00:00",
+      "finished_at_utc": "2026-12-05T21:18:45.685869+00:00",
+      "started_at_moscow": "06.12.2026 00:15:17 МСК",
+      "finished_at_moscow": "06.12.2026 00:18:45 МСК",
+      "same_candidate_verified": true,
+      "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+      "environment": "FRESH_WINDOWS_VM_OWNED_WSL1_REAL_CHROME",
+      "windows_version": "10.0.26100",
+      "chrome_version": "158.0.8127.89",
+      "playwright_version": "1.65.3",
+      "native_environment": {
+        "kind": "OWNED_FRESH_WSL1",
+        "php_cli": {
+          "version": "8.3.6",
+          "sapi": "cli",
+          "extensions": {
+            "PDO": true,
+            "pdo_mysql": true,
+            "mbstring": true,
+            "ctype": true,
+            "json": true,
+            "session": true,
+            "hash": true,
+            "openssl": true,
+            "filter": true,
+            "fileinfo": true,
+            "iconv": true,
+            "sodium": true
+          },
+          "sodium_secretbox": true,
+          "host_ini_loaded": false
+        },
+        "mysql": "8.0.46-0ubuntu0.24.04.5",
+        "source_files": 141,
+        "php_lint_files": 47,
+        "mail_transport": "LOCAL_FIFO_RECEIVER"
+      },
+      "gateway_error_count": 5,
+      "native_source_after_run": {
+        "files": 141,
+        "all_exact": true,
+        "compared_to": "QA747_NATIVE_CANDIDATE_PLUS_EXPLICIT_SYNTHETIC_MEDIA"
+      },
+      "wsl_cleanup_ok": true,
+      "chrome_job_cleanup_ok": true,
+      "native_cleanup": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true,
+        "staging_removed": true,
+        "completed": true
+      }
+    },
+    {
+      "run": "003",
+      "run_id": 47571565958,
+      "execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+      "input_commit": "8616adbafd9755bf0dbcf413636b2577f2330235",
+      "results_commit": "9c1135d5dbb6211358ec243a162a8fc953e042ef",
+      "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/9c1135d5dbb6211358ec243a162a8fc953e042ef/persistent-results/47571565958/tasks/qa747-shop-browser-candidate-20261205-003/artifacts/QA747-EXECUTOR-RESULT.json",
+      "evidence": "evidence/003/QA747-EXECUTOR-RESULT.json",
+      "primary_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+      "input_receipt": "runs/003/INPUT-RECEIPT.json",
+      "publication": "runs/003/EXECUTION-PUBLICATION.json",
+      "attachment_sha256": "3a73dec592dbf19d7112071230dad4113298e901796e6e67958424804c69116a",
+      "status": "PASS",
+      "step_counts": {
+        "PASS": 16,
+        "BLOCKED": 0
+      },
+      "scope": "SAME_CANDIDATE_COD_ORDER_CONTINUATION_WITH_NATIVE_UI_READINESS",
+      "started_at_utc": "2026-12-05T21:31:01.124280+00:00",
+      "finished_at_utc": "2026-12-05T21:34:40.216361+00:00",
+      "started_at_moscow": "06.12.2026 00:31:01 МСК",
+      "finished_at_moscow": "06.12.2026 00:34:40 МСК",
+      "same_candidate_verified": true,
+      "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+      "environment": "FRESH_WINDOWS_VM_OWNED_WSL1_REAL_CHROME",
+      "windows_version": "10.0.26100",
+      "chrome_version": "158.0.8127.89",
+      "playwright_version": "1.65.3",
+      "native_environment": {
+        "kind": "OWNED_FRESH_WSL1",
+        "php_cli": {
+          "version": "8.3.6",
+          "sapi": "cli",
+          "extensions": {
+            "PDO": true,
+            "pdo_mysql": true,
+            "mbstring": true,
+            "ctype": true,
+            "json": true,
+            "session": true,
+            "hash": true,
+            "openssl": true,
+            "filter": true,
+            "fileinfo": true,
+            "iconv": true,
+            "sodium": true
+          },
+          "sodium_secretbox": true,
+          "host_ini_loaded": false
+        },
+        "mysql": "8.0.46-0ubuntu0.24.04.5",
+        "source_files": 141,
+        "php_lint_files": 47,
+        "mail_transport": "LOCAL_FIFO_RECEIVER"
+      },
+      "gateway_error_count": 0,
+      "native_source_after_run": {
+        "files": 141,
+        "all_exact": true,
+        "compared_to": "QA747_NATIVE_CANDIDATE_PLUS_EXPLICIT_SYNTHETIC_MEDIA"
+      },
+      "wsl_cleanup_ok": true,
+      "chrome_job_cleanup_ok": true,
+      "native_cleanup": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true,
+        "staging_removed": true,
+        "completed": true
+      }
+    }
+  ],
+  "native_device_fixture": "draft only; never included or executed",
+  "mail_adapter_sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482",
+  "mail_receiver_sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a",
+  "Timeweb": "HOLD_UNCHANGED"
+}

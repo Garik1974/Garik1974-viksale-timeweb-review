@@ -1,0 +1,16 @@
+{
+  "baseline_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "baseline_environment": "reviews/qa74-6-20261205/environment-002",
+  "local_only_mail_files_unchanged": true,
+  "default_owner_device_policy_closed": false,
+  "accepted_explicit_staff_policy": "QA746002 sec_dev_code=0 with password, own OTP and moderator pass",
+  "production_changes": false,
+  "test_only_delta": [
+    "explicit candidate pin overlay",
+    "pure dispatcher probe",
+    "safe screenshots export",
+    "readiness diagnostics supplied separately",
+    "bounded TLS handshake per owned worker",
+    "forward native browser Idempotency-Key to CGI unchanged"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schema": "viksale.qa747.panel-source/v1",
+  "checked_at_utc": "2026-12-05T20:50:01.655404+00:00",
+  "checked_at_moscow": "2026-12-05T23:50:01.655404+03:00",
+  "baseline_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "native_source_origin_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "environment": "LOCAL_READ_ONLY_SOURCE_AND_AUTHORIZED_GITHUB_CONNECTOR",
+  "application_executed": false,
+  "Timeweb": "HOLD_UNCHANGED",
+  "status": "PASS_SOURCE_FOUND_IN_PINNED_LINEAGE",
+  "searched_archives": [
+    {
+      "archive_id": "QA65_OUTER",
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "pin_match": true,
+      "entries": 70,
+      "matching_members": []
+    },
+    {
+      "archive_id": "FULL136",
+      "bytes": 1294689,
+      "sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+      "pin_match": true,
+      "entries": 136,
+      "matching_members": []
+    },
+    {
+      "archive_id": "COMMERCE",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "pin_match": true,
+      "entries": 83,
+      "matching_members": []
+    },
+    {
+      "archive_id": "NATIVE_ACCOUNT",
+      "bytes": 1384375,
+      "sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+      "pin_match": true,
+      "entries": 405,
+      "matching_members": [
+        {
+          "member": "app/public_html/api/v7/admin-dash.php",
+          "bytes": 1524,
+          "sha256": "edbdca8278d6bf7f40ec6c6dad5bf2cc5ac3e144f8af5b648d0e8341c5db0417",
+          "git_blob": "48f0e230a2885e0fc04d1878171221fe45043aee"
+        }
+      ]
+    },
+    {
+      "archive_id": "QA33",
+      "bytes": 1455184,
+      "sha256": "d50084e1d29b1a1a85c1edb7f58bd418b5ac111801e25f0375470a23fdada221",
+      "pin_match": true,
+      "entries": 156,
+      "matching_members": []
+    },
+    {
+      "archive_id": "QA58",
+      "bytes": 139493,
+      "sha256": "485ff80c5f38f3be37cc902fd23bd1ed1997e3ac4be2a6b9dc0abb3e7e242277",
+      "pin_match": true,
+      "entries": 60,
+      "matching_members": []
+    },
+    {
+      "archive_id": "QA55",
+      "bytes": 1590927,
+      "sha256": "339618dda564358c48d849219e30813d6e03b4bfbf176a0c44ef2cf49ff69725",
+      "pin_match": true,
+      "entries": 32,
+      "matching_members": []
+    },
+    {
+      "archive_id": "QA743_ATTACHMENT",
+      "bytes": 26131,
+      "sha256": "2bfd9108b1f56b49b5257bf784ec88c7bb2bb831a40b85184a186a5475399f68",
+      "pin_match": true,
+      "entries": 8,
+      "matching_members": []
+    },
+    {
+      "archive_id": "SAFE_FRONTEND11",
+      "bytes": 104063,
+      "sha256": "02314c0b7a190685267e2a0a94b0ae624314db4d48a54ec86b1ee69c37ab35bc",
+      "pin_match": true,
+      "entries": 12,
+      "matching_members": []
+    }
+  ],
+  "source_chain": [
+    {
+      "source": "QA74-5 shop/SOURCE-PINS.json@091b28cd09cf3536104310331c02996f45da9808",
+      "next": "QA65_OUTER",
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0"
+    },
+    {
+      "source": "QA65_OUTER",
+      "member": "review/p55-p59/QA65-P55-P59-NATIVE-PINNED-ASSEMBLY.json",
+      "bytes": 45482,
+      "sha256": "a00364426708771ae339fdc7fac535e6327981eaad6ea138ce27e299568dae03",
+      "next": "archives.QA33",
+      "next_sha256": "d50084e1d29b1a1a85c1edb7f58bd418b5ac111801e25f0375470a23fdada221"
+    },
+    {
+      "source": "QA33",
+      "member": "evidence/contracts.json",
+      "bytes": 8605,
+      "sha256": "7c9cf3759838409cddace6c2ae2caca3164b3a91e7b684115d58fa73075e05f2",
+      "next": "copy_source",
+      "next_value": "Garik1974/COPY-VikSale@00d76fdd0c078e675ad673cdfffe02339e819c48"
+    }
+  ],
+  "fresh_connector_read_files": [
+    "api/v7/_lk_common.php",
+    "lib/dash/VsDashAccess.php",
+    "lib/dash/VsDash.php",
+    "lib/dash/config59.php",
+    "admin2/index.php",
+    "api/v7/admin-dash.php",
+    "lib/dash/VsDashLegacy.php"
+  ],
+  "native_source_search_limit": "Named approved input archives plus exact QA33 copy_source commit. Historical AP124 copies used only as search leads, not candidate provenance.",
+  "Board_variant_rejected": {
+    "archive": "NATIVE_ACCOUNT",
+    "member": "app/public_html/api/v7/admin-dash.php",
+    "sha256": "edbdca8278d6bf7f40ec6c6dad5bf2cc5ac3e144f8af5b648d0e8341c5db0417",
+    "reason": "One-argument vsdGate differs from native two-argument scope contract; users/ads model differs from P59 admins and commerce fixture."
+  }
+}

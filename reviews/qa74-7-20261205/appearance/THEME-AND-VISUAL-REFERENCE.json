@@ -1,0 +1,95 @@
+{
+  "schema": "viksale.qa747.appearance-source/v1",
+  "checked_at_utc": "2026-12-05T20:53:55.271537+00:00",
+  "checked_at_moscow": "2026-12-05T23:53:55.271537+03:00",
+  "baseline_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "environment": "LOCAL_PINNED_SOURCE_INSPECTION",
+  "browser_runtime": "QA747_003_SCOPED_CSS_CAPTURE_READINESS_PASS_FULL_VISUAL_ACCEPTANCE_BLOCKED",
+  "Timeweb": "HOLD_UNCHANGED",
+  "status": "BLOCKED_REFERENCE_AND_GREEN_THEME",
+  "theme": {
+    "source_path": "admin2/assets/vs-dash.min.css",
+    "source_sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+    "default_selector": ".vd",
+    "dark": {
+      "--acc": "#A99FFF",
+      "--focus": "#A99FFF",
+      "--bg": "#17172B",
+      "--s0": "#1C1C33",
+      "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+      "--ok": "#5CC99A"
+    },
+    "light": {
+      "--acc": "#5047C9",
+      "--focus": "#5047C9",
+      "--ok": "#1F9A6A"
+    },
+    "finding": "Primary accent/CTA in pinned native CSS is violet; green is a status color, not proof of accepted green theme.",
+    "theme_acceptance": "BLOCKED_APPROVED_GREEN_THEME_SOURCE_OR_REFERENCE_NOT_IDENTIFIED",
+    "synthetic_theme_substitution": false,
+    "viewport_requirements": [
+      {
+        "width": 1280,
+        "height": 900
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "browser_measurements_required": [
+      "html data-theme and data-vd-dim",
+      "getComputedStyle([data-vd-root]) --acc,--bg,--s0,--cta,--ok",
+      "computed .vd-side backgroundColor",
+      "computed .vd-item[aria-current] color/backgroundColor",
+      "document and root clientWidth/scrollWidth",
+      "masked P55/P59 screenshots",
+      "loaded static bytes/MIME hashes for newly added resources"
+    ],
+    "source_only_mobile_features": {
+      "p55_grid": {
+        "default_columns": 2,
+        "min640": 3,
+        "min1000": 4,
+        "home_min1200": 5
+      },
+      "p55_product_columns": {
+        "default": 1,
+        "min768": 2
+      },
+      "p59_breakpoints": [
+        "max1023 header title wraps",
+        "max767 or pointer:coarse help controls44x44"
+      ],
+      "claim": "CSS rules inspected only; actual rendering awaits browser evidence."
+    }
+  },
+  "approved_visual_reference": {
+    "image_or_design_id_pinned_in_QA745_QA746_inputs": false,
+    "available_comparator": "Exact native templates/CSS/JS and preserved source observation from QA745",
+    "pixel_equivalence_claim": false,
+    "previous_windows_reference_not_accessible_as_local_file": true,
+    "next_input": "Exact accepted P55/P59 desktop/mobile reference and approved green-theme source/path/hash; do not infer brand palette."
+  },
+  "source_search": {
+    "named_input_archives": "See ../panel/SEARCH-COVERAGE.json; QA33/QA58/QA55/QA73 members inspected for native missing refs",
+    "source_origin": "COPY-VikSale@00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "bounded_local_reference_search": "Named QA745/746 paths plus prior QA65/QA72 artifacts; broad local filenames/search provided leads only."
+  },
+  "runtime_evidence_updated_at_utc": "2026-12-05T21:38:32.710746+00:00",
+  "latest_runtime_evidence": {
+    "artifact": "RUNTIME-003-DIAGNOSIS.json",
+    "primary": "../evidence/003/QA747-EXECUTOR-RESULT.json",
+    "primary_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+    "measured_primary_palette": "VIOLET_MATCHES_PINNED_NATIVE_CSS",
+    "all_four_document_overflow_px": 0,
+    "p59_stylesheets_ready": "18/18",
+    "approved_green_theme_verified": false,
+    "visual_reference_match_claimed": false,
+    "capture_limits": [
+      "P59 desktop order list still loading at capture; same-run later API/DOM/SQL proof passed.",
+      "P59 mobile contains partial sidebar; settled mobile layout not accepted.",
+      "P55 mobile captures upper viewport; full card below fold, one rendered native card confirmed by same-run DOM."
+    ]
+  }
+}

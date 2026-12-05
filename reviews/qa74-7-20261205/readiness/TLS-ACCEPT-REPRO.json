@@ -1,0 +1,42 @@
+{
+  "schema": "viksale.qa747.transport-reproduction/v1",
+  "started_at_utc": "2026-12-05T20:48:58.841960+00:00",
+  "environment": {
+    "os": "Linux",
+    "python": "3.12.16",
+    "openssl": "OpenSSL 3.5.9 29 Sep 2026",
+    "address": "IPv4 loopback only"
+  },
+  "scope": "Controlled reproduction of harness head-of-line blocking; not attribution of QA746 run002",
+  "external_connections": 0,
+  "application_or_db_or_mail_executed": false,
+  "baseline_architecture": {
+    "tls_handshake_location": "accept_thread",
+    "raw_idle_connection_opened_first": true,
+    "active_request_while_idle_open": {
+      "result": "TLS_HANDSHAKE_TIMEOUT",
+      "elapsed_ms": 702.304
+    },
+    "active_request_after_idle_closed": {
+      "result": "HTTP_200",
+      "elapsed_ms": 11.718
+    },
+    "owned_listener_closed": true
+  },
+  "worker_handshake_architecture": {
+    "tls_handshake_location": "worker",
+    "raw_idle_connection_opened_first": true,
+    "active_request_while_idle_open": {
+      "result": "HTTP_200",
+      "elapsed_ms": 3.65
+    },
+    "active_request_after_idle_closed": {
+      "result": "HTTP_200",
+      "elapsed_ms": 3.869
+    },
+    "owned_listener_closed": true
+  },
+  "temporary_certificates_removed": true,
+  "finished_at_utc": "2026-12-05T20:49:00.644903+00:00",
+  "status": "PASS"
+}

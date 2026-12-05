@@ -1,0 +1,417 @@
+{
+  "schema": "viksale.qa747.e2e-result-003/v1",
+  "status": "PASS_SCOPED_NATIVE_COD_CHAIN",
+  "primary": {
+    "path": "../evidence/003/QA747-EXECUTOR-RESULT.json",
+    "bytes": 170296,
+    "sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+    "workflow_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47571565958",
+    "execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+    "input_commit": "8616adbafd9755bf0dbcf413636b2577f2330235",
+    "result_commit": "9c1135d5dbb6211358ec243a162a8fc953e042ef"
+  },
+  "candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "author_browser_sha256": "5c7ee36f79a0a28fe8f03511aacc30ade9a4edb6e76ef717bad7d1b878b308f2",
+  "execution_browser_sha256": "9c1a60c95a2dd2135a556bf9d9554c7745f8555bbe71316533d66afd8359ce97",
+  "attachment_sha256": "3a73dec592dbf19d7112071230dad4113298e901796e6e67958424804c69116a",
+  "run_scope": "SAME_CANDIDATE_COD_ORDER_CONTINUATION_WITH_NATIVE_UI_READINESS",
+  "started_at_moscow": "2026-12-06T00:31:01.124280+03:00",
+  "finished_at_moscow": "2026-12-06T00:34:40.216361+03:00",
+  "environment": {
+    "windows": "10.0.26100",
+    "windows_python": "3.12.10",
+    "chrome": "158.0.8127.89",
+    "playwright": "1.65.3",
+    "native": {
+      "kind": "OWNED_FRESH_WSL1",
+      "php_cli": {
+        "version": "8.3.6",
+        "sapi": "cli",
+        "extensions": {
+          "PDO": true,
+          "pdo_mysql": true,
+          "mbstring": true,
+          "ctype": true,
+          "json": true,
+          "session": true,
+          "hash": true,
+          "openssl": true,
+          "filter": true,
+          "fileinfo": true,
+          "iconv": true,
+          "sodium": true
+        },
+        "sodium_secretbox": true,
+        "host_ini_loaded": false
+      },
+      "mysql": "8.0.46-0ubuntu0.24.04.5",
+      "source_files": 141,
+      "php_lint_files": 47,
+      "mail_transport": "LOCAL_FIFO_RECEIVER"
+    },
+    "web_php_sapi": "cgi-fcgi"
+  },
+  "step_counts": {
+    "PASS": 16,
+    "BLOCKED": 0
+  },
+  "steps": [
+    {
+      "step": "CUSTOMER_NATIVE_LOGIN_FORM",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:13.258777+03:00",
+      "facts": {
+        "http": 200,
+        "native_widget": true,
+        "native_js_control": true,
+        "route": "/login"
+      }
+    },
+    {
+      "step": "CUSTOMER_CLOSED_MAIL_PRECONDITION",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:13.258777+03:00",
+      "facts": {
+        "native_call_confirmed": true,
+        "local_only": true,
+        "out_of_list_denied_before_transport": true
+      }
+    },
+    {
+      "step": "CUSTOMER_NATIVE_CODE_SEND",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:13.712049+03:00",
+      "facts": {
+        "http": 200,
+        "native_code_form_visible": true,
+        "demo_code_absent": true
+      }
+    },
+    {
+      "step": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:15.952304+03:00",
+      "facts": {
+        "http": 200,
+        "native_code_autosubmit": true,
+        "native_redirect": "/market/",
+        "storefront_me_http": 200,
+        "native_authenticated_session": true,
+        "seeded_session": false
+      }
+    },
+    {
+      "step": "P55_NATIVE_STOREFRONT_AFTER_LOGIN",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:16.503001+03:00",
+      "facts": {
+        "route": "/market/",
+        "native_shop_root": true,
+        "native_home": {
+          "native_home_heading": true,
+          "native_home_feed_rendered": true,
+          "rendered_home_cards": 1,
+          "rendered_home_categories": 0,
+          "skeleton_cards": 0
+        }
+      }
+    },
+    {
+      "step": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:19.184143+03:00",
+      "facts": {
+        "http": 200,
+        "synthetic_product_id": 32055,
+        "added_quantity": 1,
+        "ordinary_native_button": true,
+        "native_product_feedback_ready": true,
+        "native_product_cart_link_visible": true,
+        "native_quantity_one_visible": true,
+        "native_toCart_replaced": true,
+        "canonical_product_route": "/market/p/qa32-32055/"
+      }
+    },
+    {
+      "step": "P55_NATIVE_CART_AND_QUOTE",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:19.561772+03:00",
+      "facts": {
+        "native_spa_cart_link_clicked": true,
+        "native_browser_route": "/market/cart/",
+        "quote_http": 200,
+        "native_checkout_controls": true,
+        "public_quote_contract": {
+          "groups": 1,
+          "selected_synthetic_pid": 32055,
+          "selected_quantity": 1,
+          "totals": {
+            "n": 1,
+            "items_full": 1599,
+            "disc": 0,
+            "promo": 0,
+            "delivery": 0,
+            "total": 1599
+          },
+          "quote_id_shape_valid": true,
+          "private_service_fields_absent": true,
+          "cod_available": true,
+          "stage": 2
+        }
+      }
+    },
+    {
+      "step": "P55_NATIVE_COD_CHECKOUT",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:19.931580+03:00",
+      "facts": {
+        "http": 200,
+        "order_reference": {
+          "id": 1,
+          "number": "VS-261205-19058"
+        },
+        "online_payment_needed": false,
+        "native_ui_submit": true,
+        "status_read_pending": true
+      }
+    },
+    {
+      "step": "P55_NATIVE_CHECKOUT_CONFIRMATION",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:20.245127+03:00",
+      "facts": {
+        "native_confirmation_visible": true,
+        "number": "VS-261205-19058",
+        "checkout_info_http": 200
+      }
+    },
+    {
+      "step": "P55_NATIVE_ORDER_VISIBLE",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:20.492008+03:00",
+      "facts": {
+        "http": 200,
+        "number": "VS-261205-19058",
+        "status": "new",
+        "native_order_card_visible": true,
+        "native_spa_orders_link_clicked": true,
+        "safe_dom_assertion_sha256": "7106e32afe5a740ead5a78e37be561882109f5f24eba18f545264b5f80dd537c"
+      }
+    },
+    {
+      "step": "STAFF_NATIVE_LOGIN_FORM",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:20.943675+03:00",
+      "facts": {
+        "http": 200,
+        "native_form": true,
+        "native_api": "/admin2/api/login"
+      }
+    },
+    {
+      "step": "STAFF_CLOSED_MAIL_PRECONDITION",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:20.943675+03:00",
+      "facts": {
+        "native_call_confirmed": true,
+        "local_only": true,
+        "out_of_list_denied_before_transport": true
+      }
+    },
+    {
+      "step": "STAFF_NATIVE_PASSWORD_AND_CODE_SEND",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:21.360783+03:00",
+      "facts": {
+        "http": 200,
+        "ordinary_password_to_code": true,
+        "demo_code_absent": true,
+        "native_code_form": true
+      }
+    },
+    {
+      "step": "STAFF_NATIVE_CODE_CHECK_AND_SESSION",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:23.351460+03:00",
+      "facts": {
+        "http": 200,
+        "native_redirect": "/admin2/",
+        "native_code_required": true,
+        "protected_document_http": 200,
+        "native_dashboard_root": true,
+        "seeded_session": false
+      }
+    },
+    {
+      "step": "P59_NATIVE_SHOP_SCREEN",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:23.362199+03:00",
+      "facts": {
+        "route": "/admin2/?s=shop_orders",
+        "native_admin_root": true,
+        "orders_heading_visible": true
+      }
+    },
+    {
+      "step": "P55_P59_SAME_ORDER_NUMBER_AND_STATUS",
+      "status": "PASS",
+      "finished_at_moscow": "2026-12-06T00:34:24.117989+03:00",
+      "facts": {
+        "number": "VS-261205-19058",
+        "p55_status": "new",
+        "p59_status": "new",
+        "payment": "on_receipt",
+        "native_row_opened": true,
+        "matching_native_dom": true,
+        "safe_dom_assertion_sha256": "98cba092cbb41fb6c6e17d06cc3e62a8074c079d25ea44f51ca09a2f7c722ee5"
+      }
+    }
+  ],
+  "quote_contract": {
+    "groups": 1,
+    "selected_synthetic_pid": 32055,
+    "selected_quantity": 1,
+    "totals": {
+      "n": 1,
+      "items_full": 1599,
+      "disc": 0,
+      "promo": 0,
+      "delivery": 0,
+      "total": 1599
+    },
+    "quote_id_shape_valid": true,
+    "private_service_fields_absent": true,
+    "cod_available": true,
+    "stage": 2
+  },
+  "order": {
+    "id": 1,
+    "number": "VS-261205-19058",
+    "status": "new",
+    "pay": "on_receipt",
+    "p55_visible": true
+  },
+  "database_postconditions": {
+    "orders": [
+      {
+        "id": 1,
+        "number": "VS-261205-19058",
+        "status": "new",
+        "pay": "on_receipt"
+      }
+    ],
+    "counts": {
+      "orders": 1,
+      "items": 1,
+      "checkouts": 1,
+      "reserved_units": 1
+    },
+    "concurrency_test_repeated": false,
+    "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+  },
+  "triple_match": {
+    "P55_native_orders": {
+      "http": 200,
+      "number": "VS-261205-19058",
+      "status": "new",
+      "native_order_card_visible": true,
+      "native_spa_orders_link_clicked": true,
+      "safe_dom_assertion_sha256": "7106e32afe5a740ead5a78e37be561882109f5f24eba18f545264b5f80dd537c"
+    },
+    "P59_native_order_card": {
+      "number": "VS-261205-19058",
+      "p55_status": "new",
+      "p59_status": "new",
+      "payment": "on_receipt",
+      "native_row_opened": true,
+      "matching_native_dom": true,
+      "safe_dom_assertion_sha256": "98cba092cbb41fb6c6e17d06cc3e62a8074c079d25ea44f51ca09a2f7c722ee5"
+    },
+    "SQL": {
+      "id": 1,
+      "number": "VS-261205-19058",
+      "status": "new",
+      "pay": "on_receipt"
+    },
+    "status": "PASS"
+  },
+  "staff_policy": {
+    "staff_role": "moderator",
+    "staff_active_pass": true,
+    "staff_policy": "EXPLICIT_NATIVE_PASSWORD_AND_OWN_LOGIN_OTP",
+    "additional_owner_device_challenge": false,
+    "default_device_policy_001_result": "BLOCKED_NOT_REPLACED",
+    "native_security_code_changed": false,
+    "seeded_sessions": false
+  },
+  "native_receiver": {
+    "transport": "LOCAL_FIFO_RECEIVER",
+    "accepted_by_purpose": {
+      "auth_code": 1,
+      "login_code": 1
+    },
+    "protocol_errors": 0,
+    "raw_mail_or_otp_exported": false
+  },
+  "source_after_run": {
+    "files": 141,
+    "all_exact": true,
+    "compared_to": "QA747_NATIVE_CANDIDATE_PLUS_EXPLICIT_SYNTHETIC_MEDIA"
+  },
+  "route_probe": {
+    "status": "PASS",
+    "cases": 14
+  },
+  "observations": {
+    "script_error_counts": {
+      "customer": 0,
+      "staff": 0
+    },
+    "script_errors": [],
+    "gateway_errors": [],
+    "gateway_error_diagnostics": [],
+    "browser_http_count": 175,
+    "browser_http_truncated": false,
+    "readiness_lifecycle_truncated": false,
+    "gateway_rows_truncated": true,
+    "output_bound": {
+      "max_serialized_report_bytes": 60000,
+      "removed_successful_static_http_rows": 0,
+      "removed_other_http_rows": 0,
+      "removed_lifecycle_rows": 0,
+      "serialized_report_bytes": 53912
+    }
+  },
+  "test_only_transport": {
+    "listener_queue_size": 128,
+    "tls_handshake_in_worker": true,
+    "native_idempotency_key_forwarded": "See pinned environment input; no injected key"
+  },
+  "safety": {
+    "timeweb_requests": 0,
+    "external_mail_sent": 0,
+    "real_payments": 0,
+    "production_data_used": false,
+    "inherited_credentials_forwarded": false,
+    "wsl_cleanup_ok": true,
+    "chrome_job_cleanup_ok": true
+  },
+  "cleanup": {
+    "attempted": true,
+    "processes_stopped": true,
+    "private_tree_removed": true,
+    "otp_ram_cleared": true,
+    "staging_removed": true,
+    "completed": true
+  },
+  "open_scope_limits": [
+    "Native fast product-to-cart navigation callback race was not repaired;003 waits observable completion",
+    "Original new-device owner challenge is not proven by explicit password+ownOTP policy",
+    "Accepted green theme and visual reference remain outside this scopedPASS",
+    "Login original-shell.css and theme-button.js HTTP404; native P55 account summary HTTP404",
+    "Timeweb admission remains HOLD; web-PHP/production configuration parity not established",
+    "One synthetic order does not cover payments,providers,otherdelivery,status transitions,refunds or concurrency",
+    "P59 desktop PNG still loading and mobile partly obscured by sidebar; CSS/capture PASS is not complete visual/mobile acceptance"
+  ],
+  "staff_policy_interpretation": "In original enabled owner/device branch, owner OTP replaces own employee OTP; this run only proves explicit own-login-OTP profile"
+}

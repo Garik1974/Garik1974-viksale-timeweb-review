@@ -1,0 +1,28 @@
+--- a/lib/VsPublicBrowse.php
++++ b/lib/VsPublicBrowse.php
+@@ -4,19 +4,23 @@
+ /** Native packages 19/52/55: finite public browse dispatch. No configuration writes. */
+ function vsBrowseRoute(string $path, array $query = []): ?array {
+     if (strlen($path) > 240 || preg_match('/[\x00-\x20\x7f\\\\]/', $path)) return null;
++    // QA74-7: native P55 quote is POST-only, as declared by shop.php.
++    if ($path === '/api/v7/shop/quote') {
++        return ['kind'=>'api', 'module'=>'market', 'action'=>'quote', 'methods'=>['POST']];
++    }
+     if ($path === '/api/v7/shop/checkout') {
+         return ['kind'=>'api', 'module'=>'market', 'action'=>'checkout', 'methods'=>['POST']];
+     }
+     if ($path === '/api/v7/shop/cart-set') {
+         return ['kind'=>'api', 'module'=>'market', 'action'=>'cart-set', 'methods'=>['POST']];
+     }
+-    $shopRead = ['me','tree','list','home','cards','compare','suggest','product','reviews','questions','seller','doc','cart-count','fav-ids','orders','cart'];
++    $shopRead = ['me','tree','list','home','cards','compare','suggest','product','reviews','questions','seller','doc','cart-count','fav-ids','orders','cart','checkout-info'];
+     foreach ($shopRead as $action) {
+         if ($path === '/api/v7/shop/' . $action || $path === '/api/v7/shop/' . $action . '/') {
+             return ['kind'=>'api', 'module'=>'market', 'action'=>$action];
+         }
+     }
+-    if (preg_match('~^/market(?:/(?:search|compare)|/c/[a-z0-9-]{1,64}|/p/(?:[a-z0-9-]*-)?[0-9]{1,12}|/s/[0-9]{1,12}|/rules/(?:shop-terms|shop-seller-offer|shop-ranking))?/?$~D', $path)) {
++    if (preg_match('~^/market(?:/(?:search|compare|cart)|/done/[0-9]{1,12}|/c/[a-z0-9-]{1,64}|/p/(?:[a-z0-9-]*-)?[0-9]{1,12}|/s/[0-9]{1,12}|/rules/(?:shop-terms|shop-seller-offer|shop-ranking))?/?$~D', $path)) {
+         return str_ends_with($path, '/') ? ['kind'=>'page','module'=>'market'] : ['kind'=>'redirect','module'=>'market','target'=>$path . '/'];
+     }
+     // Same finite address grammar as the native vslbShopRoute; portfolio is a separate package.

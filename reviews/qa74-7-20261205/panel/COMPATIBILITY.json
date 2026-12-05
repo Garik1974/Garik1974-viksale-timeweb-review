@@ -1,0 +1,100 @@
+{
+  "schema": "viksale.qa747.panel-source/v1",
+  "checked_at_utc": "2026-12-05T20:50:01.655404+00:00",
+  "checked_at_moscow": "2026-12-05T23:50:01.655404+03:00",
+  "baseline_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "native_source_origin_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "environment": "LOCAL_READ_ONLY_SOURCE_AND_AUTHORIZED_GITHUB_CONNECTOR",
+  "application_executed": false,
+  "Timeweb": "HOLD_UNCHANGED",
+  "status": "PASS_SOURCE_CONTRACT",
+  "compatibility": {
+    "route": {
+      "native_index_sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a",
+      "uri": "/admin2/api/dash",
+      "handler": "api/v7/admin-dash.php",
+      "dispatcher_changed": false
+    },
+    "entry_dependencies": [
+      "api/v7/_lk_common.php",
+      "lib/dash/VsDashAccess.php",
+      "lib/dash/VsDash.php",
+      "lib/dash/config59.php",
+      "lib/dash/VsDashLegacy.php"
+    ],
+    "guards": [
+      "vsdOn feature",
+      "vsdAdmin: currentAdmin, native role, twofa and vsagCheck",
+      "method allowlist GET/POST",
+      "native vslRate",
+      "vsdGate(A,login) except original explicit minimal actions",
+      "vslInput POST: native method, CSRF, JSON and 64 KiB size checks; no general Origin equality guarantee",
+      "native vsdNeed scope checks per action"
+    ],
+    "summary": {
+      "screen": "/admin2/?s=today",
+      "root": "[data-vd-root] with visible .vd-today",
+      "actions": [
+        "badges",
+        "today",
+        "team",
+        "access"
+      ],
+      "expected": "Native safe JSON without PHP fatal. Today uses data_status, do not interpret missing tables as healthy zeroes.",
+      "required_scope": "today requires login OTP; badges/team/access use original exceptions after vsdAdmin",
+      "known_schema_partial": "Commerce/auth schema lacks general Board/ads/payment/metrics tables. No synthetic replacements prepared.",
+      "tables_from_direct_calls": [
+        "users",
+        "admins",
+        "vs_admin_roles",
+        "vs_dash_cache",
+        "vs_dash_online",
+        "vs_dash_seen_day",
+        "vs_dash_team",
+        "vs_dash_prefs",
+        "vs_admin_notify",
+        "vs_admin_notify_read",
+        "vs_bots",
+        "vs_bot_errors",
+        "ads",
+        "vs_orders",
+        "vs_ad_native_campaigns",
+        "ads_creatives",
+        "vs_ad_native_stat",
+        "vs_ad_campaigns",
+        "vs_ad_creatives",
+        "ad_impressions",
+        "vsg_stat_day"
+      ],
+      "orders_today_is_not_commerce_orders": "VSDASH_SQL orders_today counts paid vs_orders, not COD vs_biz_orders; it is not the acceptance count for this user scenario.",
+      "native_navigation": "a.vd-item[data-key=\"today\"] URL /admin2/; native SPA updates aria-current/history but does not mutate data-screen"
+    },
+    "orders": {
+      "screen": "/admin2/?s=shop_orders",
+      "native_api": "/admin2/api/dash-shop?action=orders",
+      "detail_api": "/admin2/api/dash-shop?action=order&id=<VS-YYMMDD-NNNNN>",
+      "handler_sha256": "341291d490acdd2ba44ed02ee90aa63e846169be97b975f2f847538bb10d52af",
+      "library_sha256": "7439c36a624bb59097c94be56ea35ea3eb575a2e096701046b3ddbb25dc300f6",
+      "allowed_test_role": "moderator per VSDS_CAN.orders and native menu; no setup role extension",
+      "store": [
+        "vs_biz_orders",
+        "vs_biz_order_items",
+        "vs_biz_products",
+        "vs_biz_companies",
+        "vs_business_cards",
+        "vs_dash_shop_note"
+      ],
+      "money": "vsdsOk applies vsdsNoMoney; compare order number/status not prices",
+      "zero_rows_not_alone_schema_proof": "Use same-run actually created order; exact number and status must agree between P55, P59 and bounded SQL projection."
+    },
+    "native_legacy_library": {
+      "required_at_handler_load": true,
+      "has_include_or_require": false,
+      "maps": "VSDASH_LEGACY empty; secret screens preserve USE_OLD; no schema access at include",
+      "additional_transitive_required_files": []
+    },
+    "static_defined_functions": "Handler native callable functions are in full136 plus Legacy; optional vsAdminSessionsKill is guarded by function_exists. Function-name regex is a source review aid, not PHP runtime execution."
+  },
+  "runtime_acceptance": "BLOCKED_PENDING_MEASUREMENT",
+  "full_summary_metrics": "BLOCKED_MISSING_MODULE_SCHEMA"
+}

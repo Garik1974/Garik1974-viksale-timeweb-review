@@ -1,0 +1,46 @@
+{
+  "schema": "viksale.qa747.device-mail-preflight-contract/v1",
+  "status": "PREPARED_NOT_EXECUTED",
+  "native_application_patch": false,
+  "native_function_signature": "vsMailSystem(string $to, string $subj, string $text, array $opt = []): bool",
+  "transport": "LOCAL_FIFO_RECEIVER",
+  "native_kind": "login_code",
+  "logical_routes": [
+    {
+      "purpose": "staff_login_code",
+      "recipient_fixture": "staff@qa746.invalid",
+      "required_native_chain": ["vsdCodeSend", "vsdMailSystem", "vsMailSystem"],
+      "pin_required": ["lib/dash/VsDashAccess.php"],
+      "assert_absent_callers": ["vsagDeviceCodeNeeded", "vsagLoginAlert"]
+    },
+    {
+      "purpose": "owner_device_code",
+      "recipient_fixture": "owner@qa746.invalid",
+      "required_native_chain": ["vsagDeviceCodeNeeded", "vsagDeliver", "vsdMailSystem", "vsMailSystem"],
+      "pin_required": ["lib/dash/VsAdminGuard.php", "lib/dash/VsDashAccess.php"],
+      "assert_absent_callers": ["vsdCodeSend", "vsagCodeSendChief", "vsagLoginAlert"]
+    }
+  ],
+  "before_either_send": [
+    "Original native caller pins match the candidate; guarded test binding source and SHA-256 recorded separately.",
+    "Before activating the proposed fixture, verify original scope ENUM exactly; require zero login codes, zero device/trust records and zero staff/customer sessions.",
+    "Fresh private browser contexts have no cookies or storage-state imports.",
+    "Measured staff role remains moderator; setup_mode=0, sec_level=recommended, sec_dev_code=1, active shop_orders pass and password check preserved.",
+    "Owner channel is mail only; all phone fields and secondary/accountant recipients are empty; SMS disabled.",
+    "Customer auth_code, staff_login_code and owner_device_code exact recipients are distinct; reject cross-purpose substitutions before transport.",
+    "Reject external recipients and CR/LF/NUL recipients before transport; receiver accepted-message counts stay zero during negative preflight.",
+    "PHP mail/mb_send_mail, sockets/stream sockets, cURL and process-launch functions disabled; URL fopen/include off; sendmail path closed; same settings on every CGI request.",
+    "Each FIFO is type FIFO, owned by runtime, mode 0600; parent owned mode 0700, no symlinks, inode checked after opening.",
+    "Receiver has no TCP/SMTP/DNS client, external forwarding, durable spool or fallback; OTP/body remain only in FIFO/RAM.",
+    "Native vsagLoginAlert also emits kind=login_code; do not classify it as OTP. Deny unapproved callers before transport or define a separately reviewed local-only notification route and count it separately.",
+    "No OTP values or short OTP hashes, passwords, cookies, mail bodies, recipient addresses or config values exported into runtime evidence."
+  ],
+  "runtime_acceptance": [
+    "Native password action creates pending device challenge and local owner message before any authenticated session exists.",
+    "Only the code emitted by that native request is entered through native browser controls.",
+    "Native action=code verifies scope=device, consumes stored code and issues secure staff session.",
+    "Staff remains moderator with same pass. Protected shop_orders UI is accessible; unrelated sections remain denied.",
+    "New device record is created only by native successful login; source hashes remain fixed.",
+    "Report scoped synthetic-policy result separately from original-migration and Timeweb compatibility, which remain BLOCKED without authorized original DDL."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "viksale.qa747.cart-diagnostic-input/v1",
+  "source_candidate_unchanged_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "trigger_primary_sha256": "799066f3711ffa7f2cc671a5beff4eedf328d9162606d663d89d3a20327cff74",
+  "trigger_stop": "Run001 P55_NATIVE_CART_AND_QUOTE HTTP200 then TimeoutError waiting native order button, one unclassified customer script error",
+  "baseline_browser_sha256": "c8951a83b914c4606e2c49868f464d4c91a1a2203eb565ae8b8809b55c7c1e0c",
+  "diagnostic_browser_sha256": "7e208cb19c0d2630fc3c4452881066694bde93e3bd6e7eb3c8aedccd43a67345",
+  "diagnostic_browser_bytes": 55208,
+  "scope": "Only two fresh native logins as prerequisites, customer through cart UI, staff native orders/styles; no checkout,confirmation,customer-orders,Today,same-order,duplicate screenshots",
+  "code_validation": "Python py_compile PASS",
+  "changes": [
+    "Persist bounded numeric quote contract immediately after assert before UIwait",
+    "JS pageerror safe name/category/whitelisted symbol/property plus sourcefile/line/column, actor/time/phase; no raw messages or stack",
+    "Readonly cart root/order control count/visibility and VSL helper presence",
+    "Readonly same-origin stylesheet DOM,CSSOM,resource timings,disabled/media/version,known root classes",
+    "Protected native document RAM-only literal fixed18 stylesheet path occurrence counts",
+    "Stylesheet requestfailed safe net::ERR category and CSS/MIME/CSP console category",
+    "Stop after cart even if controls succeed; stop staff orders/style view before same-number or Today read; retain12 bounded functionalsteps",
+    "Keep same exact native candidate, original auth/CSRF/routes,local receiver and no prepared sessions"
+  ],
+  "preserved_input_001": true,
+  "raw_html_text_contacts_otp_cookies_or_tokens_exported": false,
+  "dom_or_theme_modified": false,
+  "application_js_modified": false,
+  "status": "EXECUTED_002_QUOTE_PASS_CART_UI_BLOCKED",
+  "runtime_primary_sha256": "6a307cc24ab19fb9368eace22a6424980919b7852f64931857825aa91ebd422e",
+  "runtime_execution_commit": "eac5f5b64fbbc2a81fbf3b7a16ec37a416ffe1cb",
+  "runtime_step_counts": {
+    "PASS": 11,
+    "BLOCKED": 1
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schema": "viksale.qa747.independent-preexecution-review/v1",
+  "status": "PASS",
+  "decision": "PASS_FOR_EXACT_ISOLATED_SANDBOX_DISPATCH_AFTER_REMOTE_INPUT_READBACK",
+  "reviewer": "/root/device",
+  "independence": {
+    "authored_candidate": false,
+    "authored_browser": false,
+    "authored_runtime": false,
+    "authored_device_and_hosting_reports": true,
+    "scope": "Independent candidate/runtime input and safety review; not independent authorship review of own direction5/7 reports."
+  },
+  "checked_at_utc": "2026-12-05T20:58:06.040361+00:00",
+  "checked_at_moscow": "2026-12-05T23:58:06.040361+03:00",
+  "environment": "READ_ONLY_LOCAL_SOURCE_AND_AUTHORIZED_GITHUB_CONNECTOR",
+  "baseline_results_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "baseline_application_commit": "091b28cd09cf3536104310331c02996f45da9808",
+  "native_origin_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "attachment": {
+    "path": "uploads/qa747-shop-browser-candidate-20261205-001/qa747-attachment.zip",
+    "bytes": 124711,
+    "sha256": "cb131e09c206d018cfedbfe58cba5241827ca3f8bb6d1efec7864a5d6cde603b",
+    "git_blob_sha1": "12e84aa799a01e44660c7182e28527432d9ce791",
+    "exact": true
+  },
+  "runner": {
+    "path": "uploads/qa747-shop-browser-candidate-20261205-001/run_qa747.py",
+    "bytes": 15059,
+    "sha256": "62c5eeb96a011db9afd73f6bbe4583cc2c72152687ae6eef6c0e58cdf10b6f2b",
+    "git_blob_sha1": "341a2b436d201f9ee07c26a64d1af4642fcb8e57",
+    "exact": true
+  },
+  "browser": {
+    "path": "browser/chrome_flow.py",
+    "bytes": 46964,
+    "sha256": "c8951a83b914c4606e2c49868f464d4c91a1a2203eb565ae8b8809b55c7c1e0c",
+    "ast": "PASS"
+  },
+  "linux_environment": {
+    "path": "environment/linux_flow.py",
+    "bytes": 35840,
+    "sha256": "e4b65de77357839e82b38014cca47b70179e439d001ae9186089d1d60b563774",
+    "ast": "PASS"
+  },
+  "inbox_sha256": "9cc81df4b52549194f88a3a2aa1ee6d61f74aca8c2467bb7acd8881f7f344678",
+  "rows": [
+    {
+      "check": "BASELINE_AND_LINEAGE",
+      "status": "PASS",
+      "finding": "136 native files verified from pinned QA65; QA65 assembly → QA33 contracts → COPY-VikSale exact origin00d76fdd0c078e675ad673cdfffe02339e819c48."
+    },
+    {
+      "check": "CANDIDATE_CLOSURE",
+      "status": "PASS",
+      "finding": "140 native files reconstructed independently; one router replacement, two exact PHP additions, two exact PNG additions; separate explicit synthetic WebP fixture."
+    },
+    {
+      "check": "ORIGIN_READBACK",
+      "status": "PASS",
+      "finding": "Both PHP bodies independently refetched with SHA-256 and Git blob equality. Both binary PNGs checked using exact-ref Git blob/size metadata against locally computed Git blobs; binary fetch_file was unsupported."
+    },
+    {
+      "check": "INPUT_AND_ARCHIVE_PINS",
+      "status": "PASS",
+      "finding": "Six input files, 19 ZIP entries including manifest, all 18 members, task entry and inbox pins agree. No duplicate/normalized duplicate/traversal/symlink/encrypted entry."
+    },
+    {
+      "check": "PYTHON_SYNTAX",
+      "status": "PASS",
+      "finding": "Ten Python sources plus embedded staging/extraction/provision snippets parsed without execution."
+    },
+    {
+      "check": "AUTH_ROLE_AND_POLICY",
+      "status": "PASS",
+      "finding": "Auth/native index bytes unchanged; clean browser contexts, ordinary native forms and native OTPs; no prepared session/device. Moderator and accepted QA746002 explicit sec_dev_code=0 fixture unchanged. Original default device branch remains BLOCKED."
+    },
+    {
+      "check": "MAIL_AND_EXECUTION_BOUNDARY",
+      "status": "PASS",
+      "finding": "QA746002 observer, allowlist/preflight, FIFO receiver, policy fixture and owned helper bytes unchanged. No external transport fallback, secrets inherited from parent environment or Timeweb operations added."
+    },
+    {
+      "check": "NATIVE_TRANSPORT_CORRECTIONS",
+      "status": "PASS",
+      "finding": "TLS handshake in owned worker avoids accept-loop blockage. Idempotency-Key only forwarded from the native UI request, with no manufactured value. New candidate routes remain source dispatcher changes, not gateway fallback."
+    },
+    {
+      "check": "BROWSER_AND_ORDER_CONTRACT",
+      "status": "PASS",
+      "finding": "Separate clean customer/staff contexts; UI product/cart/quote/COD/order steps; P59 ordinary summary and same-number/status read. Staff checks continue after P55 stop. All unattempted steps remain BLOCKED."
+    },
+    {
+      "check": "SAFE_EVIDENCE_AND_FRAME_LIMITS",
+      "status": "PASS",
+      "finding": "No body/header/cookie/OTP/raw account data exported. Source/policy/mail aggregates retained. Browser/native report bounds independently tested by extracting only pure limiter functions; PREEXEC_001 corrected."
+    },
+    {
+      "check": "RUNTIME_ACCEPTANCE",
+      "status": "BLOCKED",
+      "finding": "Not yet executed by this reviewer. A static PASS is permission to dispatch the exact reviewed sandbox input after remote readback; it is not browser/SQL/visual/order acceptance."
+    },
+    {
+      "check": "ORIGINAL_DEVICE_POLICY",
+      "status": "BLOCKED",
+      "finding": "Native scope=device migration and original owner-code profile remain open; synthetic draft is not integrated."
+    },
+    {
+      "check": "HOSTING",
+      "status": "BLOCKED",
+      "finding": "QA74-5 six Timeweb gates remain open; no live hosting probes, changes, mail or provider messages were performed."
+    }
+  ],
+  "corrected_findings": [
+    {
+      "id": "PREEXEC_001_NATIVE_FINAL_FRAME_OVERFLOW",
+      "status": "PASS_FIXED_BY_ROOT",
+      "before": "Legal trace/row caps could create a STOPPED frame above65536 bytes; failure would discard the detailed final receipt.",
+      "fix": "Root added bounded_native_report: deduplicate changed asset URLs, bounded payload60000, explicit row removal counters/flags, retained critical sections.",
+      "independent_test": {
+        "original_issue": "PREEXEC_001_NATIVE_FINAL_FRAME_OVERFLOW",
+        "input_frame_bytes": 128910,
+        "output_frame_bytes_including_newline": 60024,
+        "pipe_limit": 65536,
+        "status": "PASS_FIXED_BY_ROOT",
+        "critical_sections_and_native_aggregates_unchanged": true,
+        "unbounded_critical_section_fails_closed": true,
+        "retention": {
+          "frame_limit_bytes": 65536,
+          "payload_limit_bytes": 60000,
+          "duplicate_changed_asset_rows_removed": 249,
+          "gateway_rows_removed": 7,
+          "native_trace_rows_removed": 0,
+          "critical_aggregates_preserved": true
+        }
+      }
+    }
+  ],
+  "browser_frame_test": {
+    "input_frame_bytes": 104061,
+    "output_frame_bytes_including_newline": 59254,
+    "pipe_limit": 65536,
+    "status": "PASS",
+    "truncation": {
+      "max_serialized_report_bytes": 60000,
+      "removed_successful_static_http_rows": 134,
+      "removed_other_http_rows": 0,
+      "removed_lifecycle_rows": 0,
+      "serialized_report_bytes": 59184
+    }
+  },
+  "limits": [
+    "No application/browser/SQL scenario was run by this reviewer.",
+    "Official dependency provisioning uses network before application run; application mail/network closure is separate. No OS-kernel browser egress filter is claimed.",
+    "Gateway/native trace lists can be truncated explicitly; counts, source union and integrity aggregates are retained. The final report must disclose truncation.",
+    "Unavailable native summary metrics must remain null/unavailable and cannot be reported as zero or as complete metric coverage.",
+    "Screenshot masking is checked in source; actual images and mobile/green-theme results require post-run visual inspection.",
+    "The reviewed sec_dev_code=0 policy does not prove original new-device owner-code compatibility.",
+    "Exact remote publication and executed workflow commit must be verified by root before dispatch/reporting."
+  ],
+  "evidence": [
+    "BYTECHECKS.json",
+    "SOURCE-READBACK.json",
+    "verify_preexecution.py"
+  ],
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "application_executed": false,
+  "prior_suite_repeated": false
+}

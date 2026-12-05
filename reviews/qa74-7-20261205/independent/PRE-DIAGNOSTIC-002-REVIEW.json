@@ -1,0 +1,124 @@
+{
+  "schema": "viksale.qa747.pre-diagnostic002-review/v1",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T21:14:26.288547+00:00",
+  "checked_at_moscow": "2026-12-06T00:14:26.288547+03:00",
+  "decision": "PASS_FOR_EXACT_NARROW_DIAGNOSTIC_INPUT_AFTER_REMOTE_READBACK",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "attachment": {
+    "bytes": 127365,
+    "sha256": "dbc2a7dadd5fabdde1e0de2f5d7c2e6de203915ddb71490d850bdb6dec820a63",
+    "git_blob": "2bb92cbe37e94a8ab44b986a08c4da9b565d97e8"
+  },
+  "browser_sha256": "7e208cb19c0d2630fc3c4452881066694bde93e3bd6e7eb3c8aedccd43a67345",
+  "runner_sha256": "e7886174c5599db664099a525bee363e7bbb7a922f928d03c66113a2b5b4b940",
+  "inbox_sha256": "22fde192ec45efb7077390f112b26a25c443acda1b9f998c22f10965586eede4",
+  "changed_archive_members": [
+    "MANIFEST.json",
+    "browser/chrome_flow.py",
+    "environment/linux_flow.py"
+  ],
+  "candidate_and_fixture_unchanged": true,
+  "mail_policy_auth_ddl_receiver_unchanged": true,
+  "environment_delta": "Only two fixed native CSS URL paths added to filtered static receipt; payload limiter and transport unchanged.",
+  "diagnostic_steps": [
+    "CUSTOMER_NATIVE_LOGIN_FORM",
+    "CUSTOMER_CLOSED_MAIL_PRECONDITION",
+    "CUSTOMER_NATIVE_CODE_SEND",
+    "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+    "P55_NATIVE_STOREFRONT_AFTER_LOGIN",
+    "P55_NATIVE_PRODUCT_ADD_TO_CART",
+    "P55_NATIVE_CART_AND_QUOTE",
+    "STAFF_NATIVE_LOGIN_FORM",
+    "STAFF_CLOSED_MAIL_PRECONDITION",
+    "STAFF_NATIVE_PASSWORD_AND_CODE_SEND",
+    "STAFF_NATIVE_CODE_CHECK_AND_SESSION",
+    "P59_NATIVE_SHOP_SCREEN"
+  ],
+  "step_count": 12,
+  "scope_review": {
+    "native_logins_only_as_fresh_session_prerequisites": true,
+    "customer_cart_and_quote_only": true,
+    "P59_orders_styles_only": true,
+    "checkout_unreachable_with_fixed_DIAGNOSTIC_ONLY": true,
+    "staff_summary_not_called": true,
+    "same_order_check_unreachable": true,
+    "screenshots_not_called": true,
+    "unused_baseline_function_definitions_retained": true,
+    "prepared_sessions_or_direct_API_calls_added": false,
+    "candidate_code_or_permissions_changed": false
+  },
+  "privacy_review": {
+    "script_error_raw_text_and_stack_not_exported": true,
+    "exception_class_and_symbol_property_enum_only": true,
+    "script_frames_same_origin_static_path_line_column_only": true,
+    "queries_and_contacts_omitted": true,
+    "console_categories_only": true,
+    "protected_HTML_only_fixed_stylesheet_counts_exported": true,
+    "CSSOM_read_only_paths_counts_flags_functions_only": true,
+    "pure_sentinel_tests": "PASS",
+    "raw_response_or_DOM_persisted": false
+  },
+  "frame_test": {
+    "kind": "AST-only pure report limiter, diagnostic caps and static known-path records",
+    "input_frame_bytes": 148991,
+    "output_frame_bytes_including_newline": 59387,
+    "pipe_limit_bytes": 65536,
+    "payload_bound": 60000,
+    "output_bound": {
+      "max_serialized_report_bytes": 60000,
+      "removed_successful_static_http_rows": 240,
+      "removed_other_http_rows": 0,
+      "removed_lifecycle_rows": 25,
+      "serialized_report_bytes": 59317
+    },
+    "diagnostic_sections_retained": true,
+    "application_runtime_executed": false
+  },
+  "python_ast": [
+    {
+      "path": "prepare_diagnostic_002.py",
+      "sha256": "980fec2f25647f6d6c5dfaece87b1e3c6dc43a9084a585db726ed4fbb4c66f66",
+      "ast": "PASS"
+    },
+    {
+      "path": "runs/002/run_qa747.py",
+      "sha256": "e7886174c5599db664099a525bee363e7bbb7a922f928d03c66113a2b5b4b940",
+      "ast": "PASS"
+    },
+    {
+      "path": "runs/002/task_entry.py",
+      "sha256": "80d690e425c96b827be6e260d26b47002b6c420185133684584f568c059ec7fe",
+      "ast": "PASS"
+    },
+    {
+      "path": "runs/002/browser/chrome_flow.py",
+      "sha256": "7e208cb19c0d2630fc3c4452881066694bde93e3bd6e7eb3c8aedccd43a67345",
+      "ast": "PASS"
+    },
+    {
+      "path": "runs/002/environment/baseline_shop_runtime.py",
+      "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97",
+      "ast": "PASS"
+    },
+    {
+      "path": "runs/002/environment/linux_flow.py",
+      "sha256": "ecf99852f3f4517b34bbade799640eb90f415f990f1216e360b18bd50d852216",
+      "ast": "PASS"
+    },
+    {
+      "path": "runs/002/environment/mail_receiver.py",
+      "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a",
+      "ast": "PASS"
+    }
+  ],
+  "limits": [
+    "Static scope/privacy review only; diagnostics may still return BLOCKED.",
+    "Retained unused checkout/summary functions are unreachable under the single fixed DIAGNOSTIC_ONLY=True guard.",
+    "Native business/schema/green-theme changes require new supported source and cannot be inferred as accepted from diagnostic success.",
+    "Default device policy and Timeweb gates remain open."
+  ],
+  "Timeweb": "HOLD_UNCHANGED",
+  "external_mail_or_payments": false
+}

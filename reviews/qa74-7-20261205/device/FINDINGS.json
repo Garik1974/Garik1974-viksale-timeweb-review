@@ -1,0 +1,199 @@
+{
+  "schema": "viksale.qa747.device-source-audit/v1",
+  "baseline_report_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "baseline_application_commit": "091b28cd09cf3536104310331c02996f45da9808",
+  "environment": "LOCAL_READ_ONLY_PINNED_ARCHIVES",
+  "checked_at_utc": "2026-12-05T20:47:50.019609+00:00",
+  "checked_at_moscow": "2026-12-05T23:47:50.019609+03:00",
+  "input_hash_verification": "PASS",
+  "full136_hash_matches": 136,
+  "archive_pins": [
+    {
+      "id": "QA65_OUTER",
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "source_commit": "b6a0dd66855619a27188d5a808480c294fdaa397",
+      "repository_path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip"
+    },
+    {
+      "id": "QA73_COMMERCE",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "source_commit": "93449b4e27d460b40b1834c1d9051a5a61401bf5",
+      "repository_path": "reviews/qa74-2-20261205/candidate/inputs/qa73-commerce-concurrency-input-002.zip",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/inputs/qa73-commerce-concurrency-input-002.zip"
+    },
+    {
+      "id": "QA73_NATIVE",
+      "bytes": 1384375,
+      "sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+      "source_commit": "93449b4e27d460b40b1834c1d9051a5a61401bf5",
+      "repository_path": "reviews/qa74-2-20261205/candidate/inputs/qa73-native-account-input.zip",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/inputs/qa73-native-account-input.zip"
+    },
+    {
+      "id": "QA743_ATTACHMENT",
+      "bytes": 26131,
+      "sha256": "2bfd9108b1f56b49b5257bf784ec88c7bb2bb831a40b85184a186a5475399f68",
+      "source_commit": "e303f6cca0140c5903c2f95ac9d259ceca3c368d",
+      "repository_path": "reviews/qa74-3-20261205/candidate/shop/qa743-shop-input-002.zip",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/e303f6cca0140c5903c2f95ac9d259ceca3c368d/reviews/qa74-3-20261205/candidate/shop/qa743-shop-input-002.zip"
+    },
+    {
+      "id": "QA742_FRONTEND",
+      "bytes": 104063,
+      "sha256": "02314c0b7a190685267e2a0a94b0ae624314db4d48a54ec86b1ee69c37ab35bc",
+      "source_commit": "93449b4e27d460b40b1834c1d9051a5a61401bf5",
+      "repository_path": "reviews/qa74-2-20261205/candidate/inputs/qa742-p55-frontend-source-11.zip",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/93449b4e27d460b40b1834c1d9051a5a61401bf5/reviews/qa74-2-20261205/candidate/inputs/qa742-p55-frontend-source-11.zip"
+    }
+  ],
+  "coverage": [
+    {
+      "archive": "QA65_OUTER!extras/p55-source-136.zip",
+      "members": 136,
+      "sql_members": 0,
+      "all_member_bytes_read": true,
+      "source_ddl_pattern_scan": "CREATE/ALTER TABLE vs_dash_login_codes in SQL/PHP"
+    },
+    {
+      "archive": "QA65_OUTER",
+      "members": 70,
+      "sql_members": 0,
+      "all_member_bytes_read": true,
+      "source_ddl_pattern_scan": "CREATE/ALTER TABLE vs_dash_login_codes in SQL/PHP"
+    },
+    {
+      "archive": "QA73_COMMERCE",
+      "members": 83,
+      "sql_members": 28,
+      "all_member_bytes_read": true,
+      "source_ddl_pattern_scan": "CREATE/ALTER TABLE vs_dash_login_codes in SQL/PHP"
+    },
+    {
+      "archive": "QA73_NATIVE",
+      "members": 405,
+      "sql_members": 2,
+      "all_member_bytes_read": true,
+      "source_ddl_pattern_scan": "CREATE/ALTER TABLE vs_dash_login_codes in SQL/PHP"
+    },
+    {
+      "archive": "QA743_ATTACHMENT",
+      "members": 8,
+      "sql_members": 1,
+      "all_member_bytes_read": true,
+      "source_ddl_pattern_scan": "CREATE/ALTER TABLE vs_dash_login_codes in SQL/PHP"
+    },
+    {
+      "archive": "QA742_FRONTEND",
+      "members": 12,
+      "sql_members": 0,
+      "all_member_bytes_read": true,
+      "source_ddl_pattern_scan": "CREATE/ALTER TABLE vs_dash_login_codes in SQL/PHP"
+    }
+  ],
+  "ddl_hits": [
+    {
+      "archive": "QA73_COMMERCE",
+      "member": "inputs/ddl/qa58/vs_dash_login_codes.sql",
+      "bytes": 585,
+      "sha256": "14d6c99ccc37062223ac9b9ccb4953cacd379e9984769df87f1590cd102e021c",
+      "scope_enum": [
+        "admin",
+        "journal",
+        "accounting",
+        "login",
+        "confirm"
+      ],
+      "supports_device": false
+    },
+    {
+      "archive": "QA73_NATIVE",
+      "member": "ddl/schema.local.sql",
+      "bytes": 61857,
+      "sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+      "scope_enum": [
+        "admin",
+        "journal",
+        "accounting",
+        "login",
+        "confirm"
+      ],
+      "supports_device": false
+    }
+  ],
+  "native_source_pins": [
+    {
+      "member": "api/v7/admin-login.php",
+      "bytes": 17161,
+      "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02",
+      "source": "QA65_OUTER!extras/p55-source-136.zip",
+      "qa745_pin_matches": true
+    },
+    {
+      "member": "lib/dash/VsAdminGuard.php",
+      "bytes": 84770,
+      "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b",
+      "source": "QA65_OUTER!extras/p55-source-136.zip",
+      "qa745_pin_matches": true
+    },
+    {
+      "member": "lib/dash/VsDashAccess.php",
+      "bytes": 42969,
+      "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18",
+      "source": "QA65_OUTER!extras/p55-source-136.zip",
+      "qa745_pin_matches": true
+    },
+    {
+      "member": "lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "source": "QA65_OUTER!extras/p55-source-136.zip",
+      "qa745_pin_matches": true
+    },
+    {
+      "member": "lib/dash/config59.php",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+      "source": "QA65_OUTER!extras/p55-source-136.zip",
+      "qa745_pin_matches": true
+    },
+    {
+      "member": "lib/dash/menu59.json",
+      "bytes": 77996,
+      "sha256": "9eb93cc917a513f6e408f9129137d07b7ed638c38d9f913be1d539c19ea5ca6d",
+      "source": "QA65_OUTER!extras/p55-source-136.zip",
+      "qa745_pin_matches": true
+    },
+    {
+      "member": "admin2/login.php",
+      "bytes": 2295,
+      "sha256": "e5ed58f411e7808f6b47432e7297ce2859b6480967f80b1a4508a1d7efeb435f",
+      "source": "QA65_OUTER!extras/p55-source-136.zip",
+      "qa745_pin_matches": true
+    },
+    {
+      "member": "admin2/assets/vs-dash.min.js",
+      "bytes": 196083,
+      "sha256": "c9382ff4980ac7e5cd8d06a637bb8fe7a4c3411a8372da4cc7d6b79016961d23",
+      "source": "QA65_OUTER!extras/p55-source-136.zip",
+      "qa745_pin_matches": true
+    }
+  ],
+  "source_contract_checks": {
+    "default_sec_dev_code_enabled": true,
+    "device_code_persisted_before_delivery": true,
+    "native_device_checks_actual_device_cookie_and_db": true,
+    "device_scope_selected_from_native_pending": true,
+    "device_code_replaces_staff_login_code": true,
+    "native_transport_kind_login_code": true,
+    "both_device_and_staff_callers_unmodified": true
+  },
+  "original_device_migration": "BLOCKED_NOT_FOUND_IN_LISTED_AUTHORIZED_INPUTS",
+  "synthetic_schema_contract_proposal": "device-policy-fixture.sql; explicitly not original migration",
+  "native_application_modified": false,
+  "runtime_executed": false,
+  "external_mail_or_timeweb_access": false,
+  "caveat": "Coverage is the listed authorized QA745/QA746 package, not all historical repositories or undisclosed archives."
+}

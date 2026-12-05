@@ -1,0 +1,96 @@
+{
+  "schema": "viksale.qa747.p55-summary-route-gap/v1",
+  "status": "BLOCKED_HTTP404_NOT_IN_SELECTED_ORDER_CHAIN",
+  "observed_in": {
+    "run": "003",
+    "primary_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+    "candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+    "browser_http_observations": 175,
+    "browser_http_truncated": false,
+    "observation": {
+      "actor": "customer",
+      "method": "GET",
+      "path": "/api/v7/shop/summary",
+      "action": null,
+      "http": 404,
+      "resource_type": "fetch"
+    }
+  },
+  "source_package": {
+    "archive_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+    "full_source_files_verified": 136,
+    "lineage": "Pinned P55 full136 already authorized; no alternate implementation needed"
+  },
+  "files": [
+    {
+      "path": "js/vs-shop.min.js",
+      "sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+      "bytes": 138590,
+      "role": "native caller",
+      "source_location": "get() line7; vAcc() line233"
+    },
+    {
+      "path": "api/v7/shop.php",
+      "sha256": "70b3c9e9c57b7c518bbc6ecb3e9ccdf834b7111d11d414b28b830325bd888887",
+      "bytes": 72158,
+      "role": "native implementation",
+      "source_location": "vssA_summary lines270-280; MAP line588; GET-only guard line598"
+    },
+    {
+      "path": "api/v7/_shop_lib.php",
+      "sha256": "f0c4d3192430e6eb7c372dc8eb26e9dafc606669685d03dba715cc3b4b257076",
+      "bytes": 57717,
+      "role": "native constants",
+      "source_location": "VSS_T_RET,VSS_T_REVLINK,VSS_T_FOLLOW lines18-19"
+    },
+    {
+      "path": "lib/VsPublicBrowse.php",
+      "sha256": "e31998e08d799a77be2d2a50d7c44435542455c0ab85c36b9cbba571e5ec9bdc",
+      "bytes": 8177,
+      "role": "executed finite dispatcher omits summary from shopRead"
+    }
+  ],
+  "caller": {
+    "native_function": "vAcc(r)",
+    "method": "GET",
+    "path": "/api/v7/shop/summary",
+    "query_parameters": [],
+    "reason": "Read native customer account tab counts, active orders badge and account home summary",
+    "concurrent_native_order_read": "accOrders(r) dispatches independently when tab=orders",
+    "failure_behavior": "if(!x.ok)return; leaves summary counters unfilled; selected order listing still runs"
+  },
+  "implementation": {
+    "present": true,
+    "function": "vssA_summary",
+    "map_action": "summary",
+    "compatible_same_pinned_package": true,
+    "required_auth": "vslUid(); own buyer_user_id/user_id predicates",
+    "native_method": "GET only, all other methods rejected by native guard",
+    "cache_control": "private, no-store",
+    "mutations": false,
+    "balance_or_coin_operations": false
+  },
+  "contract": {
+    "envelope": "vslOk({counts:c}); data.counts after native client unwrap",
+    "counts": {
+      "orders": "integer: own checkout orders whose status not done/cancelled",
+      "purchases": "integer: own order items joined to done orders",
+      "shops": "integer: own vs_shop_follows rows",
+      "returns": "integer: own vs_shop_returns excluding refunded/closed/cancelled",
+      "favorites": "integer: count(favoritesListingIds(uid)) if helper exists, else native0 fallback",
+      "wait_review": "integer: own done order items with no vs_shop_review_links row",
+      "feedback": "same integer as wait_review"
+    },
+    "client_effect": "Fill corresponding [data-cnt] tabs, update S.me.orders_active, badges(); invoke accHome only on home tab"
+  },
+  "first_missing_dependency": "GET summary is absent from the finite VsPublicBrowse shopRead allowlist, before the existing native handler",
+  "minimal_next_step": [
+    "Prepare separately pinned source-supported finite GET summary route entry preserving vslUid and native method guard",
+    "Then perform only focused own-account summary browser read and compare counts to its synthetic database; validate guest/method refusal without full prior suite",
+    "Do not change measured003 candidate or claim HTTP200 before a new measured receipt"
+  ],
+  "changes_applied_now": false,
+  "new_runtime_performed_for_gap": false,
+  "does_not_negate_scoped16_of16_order_acceptance": true
+}

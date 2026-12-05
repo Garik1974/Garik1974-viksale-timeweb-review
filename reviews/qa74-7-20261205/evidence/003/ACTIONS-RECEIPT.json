@@ -1,0 +1,73 @@
+{
+  "schema": "viksale.qa747.actions-receipt/v1",
+  "run_id": 47571565958,
+  "job_id": 145835373220,
+  "task_id": "qa747-shop-browser-candidate-20261205-003",
+  "source_execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+  "results_commit": "9c1135d5dbb6211358ec243a162a8fc953e042ef",
+  "results_branch": "sandbox-results/run-47571565958-attempt-1",
+  "workflow_conclusion": "success",
+  "executor_status": "PASS",
+  "exit_code": 0,
+  "timed_out": false,
+  "persistence_status": "published",
+  "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/9c1135d5dbb6211358ec243a162a8fc953e042ef/persistent-results/47571565958/tasks/qa747-shop-browser-candidate-20261205-003/artifacts/QA747-EXECUTOR-RESULT.json",
+  "primary": {
+    "path": "QA747-EXECUTOR-RESULT.json",
+    "bytes": 170296,
+    "sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+    "git_blob_sha1": "e3fb93ac6ff53bad94a1513fb82c1b3312ad375a"
+  },
+  "attachment_sha256": "3a73dec592dbf19d7112071230dad4113298e901796e6e67958424804c69116a",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "started_at_utc": "2026-12-05T21:31:01.124280+00:00",
+  "finished_at_utc": "2026-12-05T21:34:40.216361+00:00",
+  "browser_steps": {
+    "PASS": 16,
+    "BLOCKED": 0
+  },
+  "scope": "SAME_CANDIDATE_COD_ORDER_CONTINUATION_WITH_NATIVE_UI_READINESS",
+  "native_source_after_run": {
+    "files": 141,
+    "all_exact": true,
+    "compared_to": "QA747_NATIVE_CANDIDATE_PLUS_EXPLICIT_SYNTHETIC_MEDIA"
+  },
+  "wsl_cleanup_ok": true,
+  "chrome_job_cleanup_ok": true,
+  "screenshots": [
+    {
+      "path": "P55-desktop.png",
+      "bytes": 110601,
+      "sha256": "ab1b2bf3656437f998ff5d6f7f3d91501ff484ae2e1e0d27f03012a46f845413",
+      "source": "native UI in this same synthetic candidate run",
+      "contact_masking": "browser harness locator masks"
+    },
+    {
+      "path": "P55-mobile.png",
+      "bytes": 60973,
+      "sha256": "529d4e0ad814be10271f3f3e5a51e7aaa046b3cbf2268a62a93bf5480155ee7d",
+      "source": "native UI in this same synthetic candidate run",
+      "contact_masking": "browser harness locator masks"
+    },
+    {
+      "path": "P59-desktop.png",
+      "bytes": 60583,
+      "sha256": "a44b14eca7f2efd278a026355e5ffc80493c6fd80d9fb983056f23de6df1335a",
+      "source": "native UI in this same synthetic candidate run",
+      "contact_masking": "browser harness locator masks"
+    },
+    {
+      "path": "P59-mobile.png",
+      "bytes": 30749,
+      "sha256": "b3ad277e718f7a7d24cbc60a4023520e2d6542c5d891fd872d1673fa585fac68",
+      "source": "native UI in this same synthetic candidate run",
+      "contact_masking": "browser harness locator masks"
+    }
+  ],
+  "summary_as_published": {
+    "bytes": 1853,
+    "sha256": "965a9850326cac5edd7939a1d8f305bfba9dd9e98cc70b6f93e106d6094a7572",
+    "git_blob_sha1": "c7b1459a891bfca75083e840cc52fbd5d39e037b",
+    "git_line_endings_may_differ_from_windows_artifact": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "viksale.qa747.assignments/v1",
+  "maximum_concurrent_subagents": 3,
+  "root": "shared input verification, candidate assembly, owned environment, publication and final evidence",
+  "directions": [
+    {"id": 1, "agent": "quote", "wave": 1, "owned_path": "quote/", "subject": "P55 native quote contract and minimal dispatcher candidate"},
+    {"id": 2, "agent": "panel", "wave": 1, "owned_path": "panel/", "subject": "Native P59 dashboard and dependencies"},
+    {"id": 3, "agent": "quote", "wave": 2, "owned_path": "readiness/", "subject": "Clean Chrome bootstrap lifecycle and targeted transport reproduction"},
+    {"id": 4, "agent": "panel", "wave": 2, "owned_path": "appearance/", "subject": "Pinned assets, mobile captures and accepted-theme gaps"},
+    {"id": 5, "agent": "device", "wave": 1, "owned_path": "device/", "subject": "Native owner-device policy, exact schema source and separate synthetic draft"},
+    {"id": 6, "agent": "quote", "wave": 3, "owned_path": "e2e/", "subject": "One candidate: ordinary customer/staff logins and linked COD order"},
+    {"id": 7, "agent": "device", "wave": 2, "owned_path": "hosting/", "subject": "Six deduplicated Timeweb evidence receipts, metadata only"},
+    {"id": 8, "agent": "device", "wave": 3, "owned_path": "independent/", "subject": "Independent candidate/browser/runtime/evidence verification", "secondary_reviewer": "panel: only other authors' quote/browser/runtime; own panel/appearance excluded"}
+  ],
+  "environment_separation": {
+    "source_workspaces": "All agent directories disjoint; QA74-5/6 baseline read-only",
+    "transport_reproduction": "Ephemeral loopback-only process; no application, DB or mail",
+    "browser_runs": "001, 002, 003 each use their own fresh Windows VM/WSL1 and database; the native candidate stays byte-identical; each run uses two empty Chrome contexts",
+    "device_fixture": "Draft only; not included or executed in candidate run",
+    "Timeweb": "No live actions; existing agreed sources read only; HOLD"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "viksale.qa747.readiness-baseline-comparison/v1",
+  "basis": "Previously accepted source/evidence only; no previous suite rerun",
+  "records": [
+    {
+      "run": "001",
+      "sha256": "a9343f9fc5538cd16f7c6471c58403982aebe52ad4699881226528b665876fb1",
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/19d21143d6f97b720732bd04b94f79b848591639/reviews/qa74-6-20261205/evidence/001/QA746-EXECUTOR-RESULT.json",
+      "customer_readiness_status": "PASS",
+      "selected_response_events": [
+        {
+          "json_pointer": "/browser/http_observations/8",
+          "actor": "customer",
+          "method": "POST",
+          "path": "/api/v7/auth/enter/check",
+          "action": null,
+          "http": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "json_pointer": "/browser/http_observations/9",
+          "actor": "customer",
+          "method": "GET",
+          "path": "/market/",
+          "action": null,
+          "http": 200,
+          "resource_type": "document"
+        },
+        {
+          "json_pointer": "/browser/http_observations/28",
+          "actor": "customer",
+          "method": "GET",
+          "path": "/js/vs-lk-core.min.js",
+          "action": null,
+          "http": 200,
+          "resource_type": "script"
+        },
+        {
+          "json_pointer": "/browser/http_observations/42",
+          "actor": "customer",
+          "method": "GET",
+          "path": "/js/vs-shop.min.js",
+          "action": null,
+          "http": 200,
+          "resource_type": "script"
+        },
+        {
+          "json_pointer": "/browser/http_observations/46",
+          "actor": "customer",
+          "method": "GET",
+          "path": "/api/v7/shop/me",
+          "action": null,
+          "http": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "json_pointer": "/browser/http_observations/72",
+          "actor": "customer",
+          "method": "GET",
+          "path": "/js/vs-lk-core.min.js",
+          "action": null,
+          "http": 200,
+          "resource_type": "script"
+        },
+        {
+          "json_pointer": "/browser/http_observations/86",
+          "actor": "customer",
+          "method": "GET",
+          "path": "/js/vs-shop.min.js",
+          "action": null,
+          "http": 200,
+          "resource_type": "script"
+        },
+        {
+          "json_pointer": "/browser/http_observations/91",
+          "actor": "customer",
+          "method": "GET",
+          "path": "/api/v7/shop/me",
+          "action": null,
+          "http": 200,
+          "resource_type": "fetch"
+        }
+      ],
+      "requestfinished_or_requestfailed_recorded": false
+    },
+    {
+      "run": "002",
+      "sha256": "2ee2051c759be65faf434a06a9a10a98878fc4c74cc2192769b189496748db07",
+      "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/19d21143d6f97b720732bd04b94f79b848591639/reviews/qa74-6-20261205/evidence/002/QA746-EXECUTOR-RESULT.json",
+      "customer_readiness_status": "BLOCKED",
+      "selected_response_events": [
+        {
+          "json_pointer": "/browser/http_observations/8",
+          "actor": "customer",
+          "method": "POST",
+          "path": "/api/v7/auth/enter/check",
+          "action": null,
+          "http": 200,
+          "resource_type": "fetch"
+        },
+        {
+          "json_pointer": "/browser/http_observations/9",
+          "actor": "customer",
+          "method": "GET",
+          "path": "/market/",
+          "action": null,
+          "http": 200,
+          "resource_type": "document"
+        },
+        {
+          "json_pointer": "/browser/http_observations/12",
+          "actor": "customer",
+          "method": "GET",
+          "path": "/js/vs-shop.min.js",
+          "action": null,
+          "http": 200,
+          "resource_type": "script"
+        }
+      ],
+      "requestfinished_or_requestfailed_recorded": false
+    }
+  ],
+  "first_distinguishing_observation": "Both runs record native check200 and /market/200. Run001 records core-script response200 then shop me200; Run002 has no core-script response event and no shop me response, although shop JS response200 is present.",
+  "precision": "Playwright response records response headers; old receipts do not prove complete resource bodies. New instrumentation observes requestfinished/requestfailed.",
+  "causal_limit": "No existing connection-level trace proves why002 lacked core completion. Controlled TLS reproduction demonstrates harness susceptibility only, not retrospectively measured002 cause."
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "viksale.qa747.continuation-publication/v1",
+  "candidate_commit": "d73ce56fdaad3289db40def536579aef23e077d8",
+  "input_commit": "8616adbafd9755bf0dbcf413636b2577f2330235",
+  "input_tree": "183662608d546f65f0588c0ed8a29fa40577bab5",
+  "execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+  "readback": [
+    {
+      "path": "uploads/qa747-shop-browser-candidate-20261205-003/qa747-attachment.zip",
+      "git_blob": "bc6d09e53eec424f9163559e7e13d43727bd6505",
+      "bytes": 128593,
+      "match": true
+    },
+    {
+      "path": "uploads/qa747-shop-browser-candidate-20261205-003/run_qa747.py",
+      "git_blob": "8215e6d8759faf9d93b523b155e50e5263096382",
+      "bytes": 15140,
+      "match": true
+    }
+  ],
+  "preexecution_gate": "PASS independent/PRE-CONTINUATION-003-REVIEW.json",
+  "native_candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "application_changes_since001": [],
+  "superseded_inert_input": {
+    "commit": "f1d313388921b3db9c075404c1963728a6b85844",
+    "inputs": [
+      {
+        "path": "uploads/qa747-shop-browser-candidate-20261205-003/qa747-attachment.zip",
+        "bytes": 128201,
+        "sha256": "880fcb988b0e13a976dc5e03f1f351dfca8f84d095c527a04998645c1eff61a2",
+        "git_blob_sha1": "f4b669322a708c740d61180bb92ad2ad2ba65e98"
+      },
+      {
+        "path": "uploads/qa747-shop-browser-candidate-20261205-003/run_qa747.py",
+        "bytes": 15140,
+        "sha256": "cd0906ef223ab8846950edc12c825803830e2fa70363756624dea32de4d2c530",
+        "git_blob_sha1": "ca8c46e861f87a01ad4ec52a0e99795d9b7749e0"
+      }
+    ],
+    "executed": false,
+    "reason": "PREEXEC_003_CANONICAL_PRODUCT_URL and CSP-safe observer corrected before inbox"
+  },
+  "actions_started": true,
+  "inbox_readback_exact": true,
+  "run_id": 47571565958
+}

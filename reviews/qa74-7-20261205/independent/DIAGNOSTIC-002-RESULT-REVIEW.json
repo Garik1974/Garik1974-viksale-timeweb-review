@@ -1,0 +1,335 @@
+{
+  "schema": "viksale.qa747.independent-diagnostic002-result-review/v1",
+  "status": "PASS_REVIEW_WITH_ACCEPTANCE_BLOCKED",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T21:22:14.068914+00:00",
+  "checked_at_moscow": "2026-12-06T00:22:14.068914+03:00",
+  "run_id": 47570067021,
+  "result_commit": "7d47f6063df7c59442d759155fc3ef40a7338c58",
+  "execution_commit": "eac5f5b64fbbc2a81fbf3b7a16ec37a416ffe1cb",
+  "workflow_conclusion": "failure",
+  "result": {
+    "path": "persistent-results/47570067021/tasks/qa747-shop-browser-candidate-20261205-002/artifacts/QA747-EXECUTOR-RESULT.json",
+    "bytes": 153774,
+    "sha256": "6a307cc24ab19fb9368eace22a6424980919b7852f64931857825aa91ebd422e",
+    "git_blob": "a0c02f98d087b27eb494ebc31efe82ce3d646da2"
+  },
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "attachment_sha256": "dbc2a7dadd5fabdde1e0de2f5d7c2e6de203915ddb71490d850bdb6dec820a63",
+  "period_moscow": {
+    "started": "2026-12-06T00:15:17.964755+03:00",
+    "finished": "2026-12-06T00:18:45.685869+03:00"
+  },
+  "rows": [
+    {
+      "id": "EXACT_PUBLISHED_INPUT_RESULT",
+      "status": "PASS",
+      "finding": "Result, workflow head, exact execution input blobs and inbox independently read back; same candidate and141 runtime pins exact."
+    },
+    {
+      "id": "NARROW_DIAGNOSTIC_SCOPE",
+      "status": "PASS",
+      "finding": "12steps11PASS/1BLOCKED. No checkout, same-order, Today or screenshots executed. Native logins used only as prerequisites."
+    },
+    {
+      "id": "QUOTE_BACKEND_CONTRACT",
+      "status": "PASS",
+      "finding": "POST quote200; one32055 item×1;1599 subtotal and total,zero discount/promo/delivery;stage2;CODavailable;public-field contract valid."
+    },
+    {
+      "id": "CART_UI",
+      "status": "BLOCKED",
+      "finding": "No cart container/markup/order button at stop; customer TypeError at pinned vs-shop.min.js210:226 and209:15. Raw message/category beyond UNCLASSIFIED not available."
+    },
+    {
+      "id": "P59_CSS_LOAD_002",
+      "status": "PASS",
+      "finding": "18native CSS references in protected document and18readable CSSOM sheets; two pinned dashboard CSS bodies200 text/css. Does not prove green-theme visual acceptance or retroactively repair001screenshots."
+    },
+    {
+      "id": "P55_STYLES_TRANSPORT",
+      "status": "BLOCKED",
+      "finding": "Five base stylesheets ERR_PROXY_CONNECTION_FAILED, their CSSOM reads SecurityError. Five generic gateway failures recorded; exact common cause not measured."
+    },
+    {
+      "id": "COD_AND_SAME_ORDER",
+      "status": "BLOCKED",
+      "finding": "Intentionally outside diagnostic scope; orders/items/checkouts/reserve0. No success can be inferred from quote."
+    },
+    {
+      "id": "LOCAL_MAIL_SOURCE_CLEANUP",
+      "status": "PASS",
+      "finding": "One native customer/staff FIFO code each,no external forwarding;141exact sources;owned runtime cleanup confirmed."
+    },
+    {
+      "id": "ORIGINAL_DEVICE_AND_TIMEWEB",
+      "status": "BLOCKED",
+      "finding": "Default owner device policy not covered; same explicit staff policy. TimewebHOLD,no hosting requests."
+    }
+  ],
+  "step_counts": {
+    "PASS": 11,
+    "BLOCKED": 1
+  },
+  "measured_quote": {
+    "groups": 1,
+    "selected_synthetic_pid": 32055,
+    "selected_quantity": 1,
+    "totals": {
+      "n": 1,
+      "items_full": 1599,
+      "disc": 0,
+      "promo": 0,
+      "delivery": 0,
+      "total": 1599
+    },
+    "quote_id_shape_valid": true,
+    "private_service_fields_absent": true,
+    "cod_available": true,
+    "stage": 2
+  },
+  "script_error": {
+    "actor": "customer",
+    "at_utc": "2026-12-05T21:18:18.106536+00:00",
+    "phase": "P55_NATIVE_CART_AND_QUOTE",
+    "name": "TypeError",
+    "category": "UNCLASSIFIED",
+    "native_symbol": null,
+    "property": null,
+    "frames": [
+      {
+        "path": "/js/vs-shop.min.js",
+        "line": 210,
+        "column": 226
+      },
+      {
+        "path": "/js/vs-shop.min.js",
+        "line": 209,
+        "column": 15
+      }
+    ]
+  },
+  "cart_dom_flags": {
+    "cart_container_present": false,
+    "cart_markup_present": false,
+    "order_button_count": 0,
+    "visible_order_buttons": 0,
+    "cart_group_count": 0,
+    "summary_markup_present": false
+  },
+  "P59_stylesheets": [
+    {
+      "path": "/admin2/assets/vs-dash.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 333,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-acc.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 112,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-receipts.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 31,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-rates-expiry.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 413,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-anim.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 69,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-kit.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 84,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-vip.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 130,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-docs.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 142,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-shop.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 217,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-shopmoney.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 12,
+      "error": null
+    },
+    {
+      "path": "/css/vs-suggest.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 77,
+      "error": null
+    },
+    {
+      "path": "/css/vs-pick.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 25,
+      "error": null
+    },
+    {
+      "path": "/css/vs-catpick.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 45,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-dicts.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 66,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-business.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 123,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-suggest.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 25,
+      "error": null
+    },
+    {
+      "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 26,
+      "error": null
+    },
+    {
+      "path": "/css/vs-travel.min.css",
+      "inline": false,
+      "disabled": false,
+      "rules": 267,
+      "error": null
+    }
+  ],
+  "P55_stylesheet_transport_failures": [
+    {
+      "actor": "customer",
+      "event": "requestfailed",
+      "path": "/assets/home-a.min.css",
+      "at_utc": "2026-12-05T21:18:16.040542+00:00",
+      "elapsed_ms": 3578.0,
+      "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+      "method": "GET",
+      "resource_type": "stylesheet",
+      "failure_category": "net::ERR_PROXY_CONNECTION_FAILED"
+    },
+    {
+      "actor": "customer",
+      "event": "requestfailed",
+      "path": "/assets/vs-ui.min.css",
+      "at_utc": "2026-12-05T21:18:16.040542+00:00",
+      "elapsed_ms": 3578.0,
+      "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+      "method": "GET",
+      "resource_type": "stylesheet",
+      "failure_category": "net::ERR_PROXY_CONNECTION_FAILED"
+    },
+    {
+      "actor": "customer",
+      "event": "requestfailed",
+      "path": "/assets/vs-unified-style.min.css",
+      "at_utc": "2026-12-05T21:18:16.041851+00:00",
+      "elapsed_ms": 3578.0,
+      "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+      "method": "GET",
+      "resource_type": "stylesheet",
+      "failure_category": "net::ERR_PROXY_CONNECTION_FAILED"
+    },
+    {
+      "actor": "customer",
+      "event": "requestfailed",
+      "path": "/assets/vs-lk-core.min.css",
+      "at_utc": "2026-12-05T21:18:16.046173+00:00",
+      "elapsed_ms": 3594.0,
+      "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+      "method": "GET",
+      "resource_type": "stylesheet",
+      "failure_category": "net::ERR_PROXY_CONNECTION_FAILED"
+    },
+    {
+      "actor": "customer",
+      "event": "requestfailed",
+      "path": "/assets/css/vs-site38.min.css",
+      "at_utc": "2026-12-05T21:18:16.047714+00:00",
+      "elapsed_ms": 3594.0,
+      "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+      "method": "GET",
+      "resource_type": "stylesheet",
+      "failure_category": "net::ERR_PROXY_CONNECTION_FAILED"
+    }
+  ],
+  "generic_gateway_failures": [
+    "BOUNDED_GATEWAY_FAILURE",
+    "BOUNDED_GATEWAY_FAILURE",
+    "BOUNDED_GATEWAY_FAILURE",
+    "BOUNDED_GATEWAY_FAILURE",
+    "BOUNDED_GATEWAY_FAILURE"
+  ],
+  "observation_limits": {
+    "gateway_rows_retained": 100,
+    "gateway_requests": 163,
+    "gateway_rows_truncated": true,
+    "native_traces_retained": 35,
+    "native_traces_truncated": false,
+    "browser_http_truncated": false,
+    "lifecycle_truncated": false,
+    "native_payload_bytes": 49003,
+    "browser_payload_bytes": 46668,
+    "script_error_raw_message_not_recorded": true,
+    "CSSOM_success_not_visual_acceptance": true,
+    "no_new_images": true
+  },
+  "source_inference": {
+    "status": "INFERENCE_ONLY",
+    "finding": "The pinned source at210:226 is near box.innerHTML; together with missing container this supports a DOM/render failure hypothesis. Raw TypeError wording and exact causal interleaving were not captured."
+  },
+  "scope_preserved": true,
+  "privacy_projection_check": "PASS",
+  "final_matrix_review": "PENDING_ROOT_ARTIFACTS",
+  "original_device_policy": "BLOCKED",
+  "Timeweb": "HOLD_UNCHANGED"
+}

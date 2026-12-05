@@ -1,0 +1,39 @@
+{
+  "schema": "viksale.qa747.panel-source/v1",
+  "checked_at_utc": "2026-12-05T20:50:01.655404+00:00",
+  "checked_at_moscow": "2026-12-05T23:50:01.655404+03:00",
+  "baseline_commit": "19d21143d6f97b720732bd04b94f79b848591639",
+  "native_source_origin_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "environment": "LOCAL_READ_ONLY_SOURCE_AND_AUTHORIZED_GITHUB_CONNECTOR",
+  "application_executed": false,
+  "Timeweb": "HOLD_UNCHANGED",
+  "status": "PREPARED_NOT_EXECUTED",
+  "single_candidate_required": true,
+  "steps": [
+    {
+      "id": "P59_NATIVE_LOGIN",
+      "action": "Use existing approved moderator native password + code UI from fresh separate context, local receiver only. No session/device seeding.",
+      "pass": "Native protected dashboard and staff_authenticated=true."
+    },
+    {
+      "id": "P59_NATIVE_SUMMARY",
+      "action": "Click native a.vd-item[data-key=\"today\"] (/admin2/), observe native dash actions and visible .vd-today; root data-screen remains unchanged during SPA navigation.",
+      "pass": "Expected HTTP200 JSON, native dashboard/today root, no fatal; save data_status values as returned.",
+      "limit": "PASS for safe summary contract does not prove complete module metrics."
+    },
+    {
+      "id": "P59_NATIVE_ORDERS",
+      "action": "Open /admin2/?s=shop_orders, inspect native dash-shop orders + order UI after same-candidate COD order exists.",
+      "pass": "Same number/status and item quantity as P55/bounded SQL, no denied money fields.",
+      "limit": "No preseeded order substitutes for browser flow."
+    },
+    {
+      "id": "P59_GUEST_GUARD",
+      "action": "Read protected P59 in clean guest context.",
+      "pass": "Original login/unauthorized behavior; no order rows or staff data."
+    }
+  ],
+  "no_tables_invented": true,
+  "summary_supplement_sql_prepared": false,
+  "no_external_mail_or_payments": true
+}

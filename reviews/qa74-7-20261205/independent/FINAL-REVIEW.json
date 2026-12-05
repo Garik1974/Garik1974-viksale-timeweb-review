@@ -1,0 +1,469 @@
+{
+  "schema": "viksale.qa747.independent-final-review/v1",
+  "status": "PASS",
+  "status_scope": "Accuracy, provenance, same-candidate correspondence and bounded claims of the reviewed QA747 evidence/report; not full candidate admission.",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T21:41:41.819427+00:00",
+  "checked_at_moscow": "2026-12-06T00:41:41.819427+03:00",
+  "final_root_document_hashes": true,
+  "root_direction8_status_at_review": "PASS",
+  "root_regeneration_required": false,
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "candidate_commit": "d73ce56fdaad3289db40def536579aef23e077d8",
+  "main_order_run": "003",
+  "main_order_status": "PASS",
+  "full_candidate_admission": "BLOCKED",
+  "Timeweb": "HOLD_UNCHANGED",
+  "run_history": [
+    {
+      "run": "001",
+      "run_id": 47568510203,
+      "status": "BLOCKED",
+      "step_counts": {
+        "PASS": 12,
+        "BLOCKED": 5
+      },
+      "result_sha256": "799066f3711ffa7f2cc671a5beff4eedf328d9162606d663d89d3a20327cff74",
+      "execution_commit": "5265eec4a10b72ed0e9e6730f61223b432cbb109",
+      "started_at_moscow": "2026-12-05T23:59:36.651151+03:00",
+      "finished_at_moscow": "2026-12-06T00:04:28.025866+03:00"
+    },
+    {
+      "run": "002",
+      "run_id": 47570067021,
+      "status": "BLOCKED",
+      "step_counts": {
+        "PASS": 11,
+        "BLOCKED": 1
+      },
+      "result_sha256": "6a307cc24ab19fb9368eace22a6424980919b7852f64931857825aa91ebd422e",
+      "execution_commit": "eac5f5b64fbbc2a81fbf3b7a16ec37a416ffe1cb",
+      "started_at_moscow": "2026-12-06T00:15:17.964755+03:00",
+      "finished_at_moscow": "2026-12-06T00:18:45.685869+03:00"
+    },
+    {
+      "run": "003",
+      "run_id": 47571565958,
+      "status": "PASS",
+      "step_counts": {
+        "PASS": 16,
+        "BLOCKED": 0
+      },
+      "result_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+      "execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+      "started_at_moscow": "2026-12-06T00:31:01.124280+03:00",
+      "finished_at_moscow": "2026-12-06T00:34:40.216361+03:00"
+    }
+  ],
+  "main_execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+  "main_result_commit": "9c1135d5dbb6211358ec243a162a8fc953e042ef",
+  "main_attachment_sha256": "3a73dec592dbf19d7112071230dad4113298e901796e6e67958424804c69116a",
+  "step_matrix_historical_rows_verified": 45,
+  "main_rows_verified": 16,
+  "checks": [
+    {
+      "id": "IMMUTABLE_PRIMARY_AND_EXECUTION_003",
+      "status": "PASS",
+      "finding": "Exact remote result and inbox bytes, workflow completed/success head and attempt, plus execution input blobs verified independently."
+    },
+    {
+      "id": "CANDIDATE_SOURCES_AND_ONE_ENVIRONMENT",
+      "status": "PASS",
+      "finding": "140 native files reconstructed from accepted136 plus5 declared changes; all runs same tree plus1 explicit media fixture. Native auth/index and all policy/SQL/FIFO bytes unchanged between runs. Runtime141/141 exact after each run."
+    },
+    {
+      "id": "NATIVE_COD_SAME_ORDER_003",
+      "status": "PASS",
+      "finding": "16/16 prescribed native steps; separate clean sessions, quote1599, native COD submit and confirmation; VS-261205-19058/new/on_receipt matches P55,P59 and one fresh SQL database; counts1/1/1/1."
+    },
+    {
+      "id": "HISTORICAL_ROWS_AND_SCOPES",
+      "status": "PASS",
+      "finding": "45 historical rows and16 main rows compared to exact primary pointers/facts/times. 00112/5,00211/1,00316/0 remain distinct. Today evidence stays001; no cross-run order synthesis."
+    },
+    {
+      "id": "ARTIFACT_PRIVACY_MAIL_AND_CLEANUP",
+      "status": "PASS",
+      "finding": "Actual browser/native frames below60000; projection contains no forbidden secret/body/message fields or addresses. Exact closed web-CGI/FIFO preflight, one customer/staff native OTP each, no external forwarding or Timeweb/payments; owned cleanup confirmed."
+    },
+    {
+      "id": "FOUR_PNG_AND_VISUAL_LIMITS",
+      "status": "PASS",
+      "finding": "All four PNG match raw SHA256 and remote Git blob metadata and were visually inspected. Native purple CSS applied; P59 desktop still loading at capture and mobile sidebar overlaps content. These limits are preserved; visual acceptance remainsBLOCKED."
+    },
+    {
+      "id": "SOURCE_INFERENCES_NOT_PROMOTED",
+      "status": "PASS",
+      "finding": "Fast-navigation race remains open; observed native completion is a run condition, not an app fix. TLS/backlog tests do not retrospectively prove earlier failures. Three404s including account summary retained."
+    },
+    {
+      "id": "DEFAULT_DEVICE_AND_HOSTING_CROSS_REVIEW",
+      "status": "PASS",
+      "finding": "Different reviewer panel cross-checked device/hosting. Exact reviewed hashes still match. Draft device migration/preflight not executed; native default policy remainsBLOCKED. Six target gates remain open,0closed,TimewebHOLD."
+    },
+    {
+      "id": "REPORT_CHECKLIST_JOURNAL",
+      "status": "PASS",
+      "finding": "Directions/checklist/next steps agree with raw scoped facts. Real Moscow date is06.12.2026. Existing journal prefix preserved byte-for-byte; only the declared entry appended."
+    }
+  ],
+  "blocking_review_findings": [],
+  "functional_open_items": [
+    "P55_ACCOUNT_SUMMARY_ROUTE",
+    "P55_FAST_NAVIGATION_RACE",
+    "P55_P59_ACCEPTED_APPEARANCE",
+    "P59_FULL_SUMMARY_SOURCES",
+    "P59_ORIGINAL_DEVICE_POLICY",
+    "TIMEWEB_SIX_RECEIPTS"
+  ],
+  "measured_order": {
+    "id": 1,
+    "number": "VS-261205-19058",
+    "status": "new",
+    "pay": "on_receipt",
+    "p55_visible": true
+  },
+  "measured_quote": {
+    "groups": 1,
+    "selected_synthetic_pid": 32055,
+    "selected_quantity": 1,
+    "totals": {
+      "n": 1,
+      "items_full": 1599,
+      "disc": 0,
+      "promo": 0,
+      "delivery": 0,
+      "total": 1599
+    },
+    "quote_id_shape_valid": true,
+    "private_service_fields_absent": true,
+    "cod_available": true,
+    "stage": 2
+  },
+  "database_postconditions": {
+    "orders": [
+      {
+        "id": 1,
+        "number": "VS-261205-19058",
+        "status": "new",
+        "pay": "on_receipt"
+      }
+    ],
+    "counts": {
+      "orders": 1,
+      "items": 1,
+      "checkouts": 1,
+      "reserved_units": 1
+    },
+    "concurrency_test_repeated": false,
+    "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+  },
+  "actual_http404": [
+    {
+      "actor": "customer",
+      "method": "GET",
+      "path": "/assets/auth-original/original-shell.css",
+      "action": null,
+      "http": 404,
+      "resource_type": "stylesheet"
+    },
+    {
+      "actor": "customer",
+      "method": "GET",
+      "path": "/assets/auth-original/theme-button.js",
+      "action": null,
+      "http": 404,
+      "resource_type": "script"
+    },
+    {
+      "actor": "customer",
+      "method": "GET",
+      "path": "/api/v7/shop/summary",
+      "action": null,
+      "http": 404,
+      "resource_type": "fetch"
+    }
+  ],
+  "visual_evidence": [
+    {
+      "path": "evidence/003/P55-desktop.png",
+      "bytes": 110601,
+      "sha256": "ab1b2bf3656437f998ff5d6f7f3d91501ff484ae2e1e0d27f03012a46f845413",
+      "git_blob": "5fb5a3e3e78031c33b95b33026fcc5f365cc1d58",
+      "visually_inspected": true
+    },
+    {
+      "path": "evidence/003/P55-mobile.png",
+      "bytes": 60973,
+      "sha256": "529d4e0ad814be10271f3f3e5a51e7aaa046b3cbf2268a62a93bf5480155ee7d",
+      "git_blob": "de658e15b3571e074a244973dcfe804919dab2c5",
+      "visually_inspected": true
+    },
+    {
+      "path": "evidence/003/P59-desktop.png",
+      "bytes": 60583,
+      "sha256": "a44b14eca7f2efd278a026355e5ffc80493c6fd80d9fb983056f23de6df1335a",
+      "git_blob": "d3d24fdbc25bb41c24a8cccf3acd277dd8de8442",
+      "visually_inspected": true
+    },
+    {
+      "path": "evidence/003/P59-mobile.png",
+      "bytes": 30749,
+      "sha256": "b3ad277e718f7a7d24cbc60a4023520e2d6542c5d891fd872d1673fa585fac68",
+      "git_blob": "ce469489fcc977cae19dcafb2f8ccb2c0cb77e63",
+      "visually_inspected": true
+    }
+  ],
+  "independence": {
+    "candidate_runtime_browser_authors": "quote/panel/root; not this reviewer",
+    "device_and_hosting_author": "this reviewer",
+    "device_and_hosting_independent_reviewer": "/root/panel",
+    "cross_review": "independent/DEVICE-HOSTING-CROSS-REVIEW.json",
+    "cross_review_file_sha256": "6b6999f67f4722ec64fa857aec525ac1f692d01c0a997ddf70c2f2b59bf4fc6c"
+  },
+  "observation_limits": {
+    "browser_payload_bytes": 53944,
+    "native_payload_bytes": 51357,
+    "browser_http_rows": 175,
+    "browser_http_truncated": false,
+    "gateway_rows": 100,
+    "gateway_requests": 175,
+    "gateway_rows_truncated": true,
+    "native_trace_rows": 41,
+    "native_traces_truncated": false,
+    "global_kernel_firewall_claimed": false,
+    "approved_green_theme_verified": false,
+    "default_device_policy_tested": false,
+    "fast_navigation_race_fixed": false
+  },
+  "historical_preexecution_findings_preserved": [
+    "Evidence-frame bound corrected before001 dispatch, pure stress proof in PRE-EXECUTION-REVIEW.json.",
+    "003 canonical URL defect and CSP observer defect corrected before inbox; inert128201B source never executed."
+  ],
+  "reviewed_files": [
+    {
+      "path": "QA74-7-REPORT.md",
+      "bytes": 26965,
+      "sha256": "91b8148d649ee50bf647ca390f9c546b0b208e8a8f771ae4738153652fc1013e"
+    },
+    {
+      "path": "DIRECTION-MATRIX.json",
+      "bytes": 4208,
+      "sha256": "f67ec37acf5637cb04de0ad6a40a174a68bae8a3629c4bfc4245492370a478e4"
+    },
+    {
+      "path": "STEP-MATRIX.json",
+      "bytes": 81043,
+      "sha256": "f2e656b4aa891162032fe144063d4ec6af3994cff4d06df1230415bf726acf2b"
+    },
+    {
+      "path": "CHECKLIST-QA74-7.json",
+      "bytes": 4515,
+      "sha256": "05fc232d4e92243dda75d6bf66ae2eba1716b6583deb10558e93b55d0029c7c5"
+    },
+    {
+      "path": "SOURCE-AND-INPUT-INDEX.json",
+      "bytes": 9499,
+      "sha256": "5a68c5498c9f9f97486d7cf032e0fc3d05c5d00c268372b8e997657844d2db2b"
+    },
+    {
+      "path": "NEXT-STEPS.json",
+      "bytes": 2465,
+      "sha256": "4f44b506b5fa32caa918f4ce7ace2a5c4df624fb43e59053b8f6e805b7e9684d"
+    },
+    {
+      "path": "BUILD-JOURNAL-ENTRY.md",
+      "bytes": 2954,
+      "sha256": "a1e6dd4e5087ebe6a415f1835c5929a16b37f86f868ddece85228ddd44b2f460"
+    },
+    {
+      "path": "JOURNAL-APPEND-RECEIPT.json",
+      "bytes": 532,
+      "sha256": "6bbe8ba9a96c4f6257978fda275feaf7037e7603bdc99d9317641f997730ad6e"
+    },
+    {
+      "path": "publication/BUILD-JOURNAL-QA72.md",
+      "bytes": 60757,
+      "sha256": "f676c57186601c7e3b12a2cb1516c207558cba42a9e09a5ce634c96f8cce5c23"
+    },
+    {
+      "path": "candidate/CANDIDATE-PINS.json",
+      "bytes": 27079,
+      "sha256": "1d275d4fab0caa61742ad2eb7c135c1fc0eafedb06862769106a33328d2e21a5"
+    },
+    {
+      "path": "runs/003/INPUT-RECEIPT.json",
+      "bytes": 7090,
+      "sha256": "1656f47c48352b91a7b808fbad6a422e7cd0842316639355cf1126a3453b67ce"
+    },
+    {
+      "path": "runs/003/EXECUTION-PUBLICATION.json",
+      "bytes": 1833,
+      "sha256": "32fd2bd8eee17feacd51dd05ef5050dc757ae4d2c2c11ccd5816107022006a46"
+    },
+    {
+      "path": "appearance/RUNTIME-RESOURCES.json",
+      "bytes": 22006,
+      "sha256": "bc1e94f8d94707650574292dd27dc59328f87dc6009681011408fbe96e23ec07"
+    },
+    {
+      "path": "appearance/RUNTIME-003-DIAGNOSIS.json",
+      "bytes": 16412,
+      "sha256": "4cd29afb4cd38595830ec22342e3d9bed69c7da68ee02c98171cf3ec52bfe8a2"
+    },
+    {
+      "path": "e2e/RESULT-003.json",
+      "bytes": 12835,
+      "sha256": "dc59c2bdeb26603807cc45b55398c880ff59905da5fb8600414a8139b5cc8b1b"
+    },
+    {
+      "path": "readiness/RESULT-003.json",
+      "bytes": 12130,
+      "sha256": "4df54c2967be2e476f779f49bb9b44060534e05cf8342d2e76ed14650c1b6905"
+    },
+    {
+      "path": "quote/SUMMARY-ROUTE-GAP.json",
+      "bytes": 4258,
+      "sha256": "a70f28394bc143a41d49a2a3def3cd5e5c2b9d2834791065eef3446e2fcdffc3"
+    },
+    {
+      "path": "independent/DEVICE-HOSTING-CROSS-REVIEW.json",
+      "bytes": 6600,
+      "sha256": "6b6999f67f4722ec64fa857aec525ac1f692d01c0a997ddf70c2f2b59bf4fc6c"
+    },
+    {
+      "path": "independent/CONTINUATION-003-REMOTE-READBACK.json",
+      "bytes": 3054,
+      "sha256": "bead0917c316ce0b9f3c7401618bb320accf76feda8e4be895e3e9cc647da885"
+    },
+    {
+      "path": "quote/REPORT.md",
+      "bytes": 13966,
+      "sha256": "5a894ddf38bb0228d1c60bed29af98367cc370c052fc0bb48fbeaf3c80a3173e"
+    },
+    {
+      "path": "quote/QUOTE-CONTRACT.json",
+      "bytes": 5086,
+      "sha256": "ed727213e0c17b932c744696d0ba7fecc3286a2a34fc43fcb62a2c8e56affedb"
+    },
+    {
+      "path": "quote/SOURCE-PINS.json",
+      "bytes": 9191,
+      "sha256": "48f5d1a6b50e215b0b51d070915686e0f39cac9ab3b68a3785fb6b9f180a66c9"
+    },
+    {
+      "path": "panel/REPORT.md",
+      "bytes": 9542,
+      "sha256": "56d12c308b1d6674f6dc81f5a6a4cca211e21d7eaf8ba566cfc5106e037ced9f"
+    },
+    {
+      "path": "panel/SOURCE-PINS.json",
+      "bytes": 4593,
+      "sha256": "892da8118e5d6dbd879e109e4a1b3b2d45767f1b23a6f32420acf5b1e0307700"
+    },
+    {
+      "path": "panel/COMPATIBILITY.json",
+      "bytes": 4332,
+      "sha256": "c8a70cd177444a6e123cd5595752f132055840b68281398af896a6d72fb49008"
+    },
+    {
+      "path": "panel/RUNTIME-RESULTS.json",
+      "bytes": 6423,
+      "sha256": "caf655a2d7bf624ab73c47bb62a63e7be02505df67633e4c09f490ab18ec9417"
+    },
+    {
+      "path": "appearance/REPORT.md",
+      "bytes": 17736,
+      "sha256": "3af484a80970b39b66fe2b4652f31b5213d8f9da7e5a391b9c83201dd2fd06c2"
+    },
+    {
+      "path": "appearance/RESOURCE-MATRIX.json",
+      "bytes": 27452,
+      "sha256": "655bf3d49d749163a6cb199d597b3b9412e0b4366502b1b56c42709a773582af"
+    },
+    {
+      "path": "appearance/MISSING-INPUTS.json",
+      "bytes": 2242,
+      "sha256": "a900cc89b3f376c735ccbd98b6744e3417afdf36dfe2c71119f5cfff83de79cd"
+    },
+    {
+      "path": "appearance/SOURCE-PINS.json",
+      "bytes": 2149,
+      "sha256": "cf2a98a38a4250a2885ce842474b3fcafbe8c0c33d935dff2690ab2b3dd942cb"
+    },
+    {
+      "path": "appearance/FIXTURE-PINS.json",
+      "bytes": 900,
+      "sha256": "0507da883731878186ad75ce16fa7f19af76416a982635d34c8ef0203a2359df"
+    },
+    {
+      "path": "readiness/REPORT.md",
+      "bytes": 17115,
+      "sha256": "6aabddae5f61023440f6e115daaf7767fdd8bdffd3a11a78358e0dce45b60b87"
+    },
+    {
+      "path": "readiness/continuation003/REPORT.md",
+      "bytes": 7151,
+      "sha256": "0ac6e184496ad8c84ef4b9eaca74e2fc0a6f41b8ccd5f066c456b66ddcd4e861"
+    },
+    {
+      "path": "e2e/REPORT.md",
+      "bytes": 13438,
+      "sha256": "f05469e3a81b3be3432be174e866f4811018644e2a0c1d4137a62606bd6cdb0b"
+    },
+    {
+      "path": "e2e/ACCEPTANCE-CONTRACT.json",
+      "bytes": 2376,
+      "sha256": "4b8e6b8aec5f240fb46465d2653e89faf15c1168299121919cc24981ade6e418"
+    },
+    {
+      "path": "independent/SOURCE-READBACK.json",
+      "bytes": 1279,
+      "sha256": "e1c85d02257d1224bd7e5d10d355086035fd8cb030a607d4f950b0fa2f9953e2"
+    },
+    {
+      "path": "independent/BYTECHECKS.json",
+      "bytes": 11343,
+      "sha256": "b07d3a66767b9d3aba2f45943b687cf95936191aa91a861edac83c6fefaccd03"
+    },
+    {
+      "path": "independent/PRE-EXECUTION-REVIEW.json",
+      "bytes": 8249,
+      "sha256": "2c686e08c521cc05118f8250c8d2266b5f1573d04129dfc56688f9307eb700df"
+    },
+    {
+      "path": "independent/PRE-DIAGNOSTIC-002-REVIEW.json",
+      "bytes": 4941,
+      "sha256": "b441a45698cc3a6dc59b511a9ffc6b716990f664290aaa6ec55757c2e2851889"
+    },
+    {
+      "path": "independent/PRE-CONTINUATION-003-REVIEW.json",
+      "bytes": 7408,
+      "sha256": "f88615ed0470885fbe0dd8e621c117eee8b7d57d9d5e8ccd0641dabac69a2979"
+    },
+    {
+      "path": "independent/PREEXEC-003-FINDINGS.json",
+      "bytes": 2615,
+      "sha256": "2f542177066b879718028e8fe77ec65dfaf13e78b0087a9c6930fee2f97025f4"
+    },
+    {
+      "path": "independent/PRIMARY-001-REVIEW.json",
+      "bytes": 15424,
+      "sha256": "e4cafdda3543e287775b8e716d124693dc4dfdfbe0e136e8dd674969a92411f0"
+    },
+    {
+      "path": "independent/DIAGNOSTIC-002-RESULT-REVIEW.json",
+      "bytes": 10042,
+      "sha256": "b0efe88d80f3ece4ba2e86643e1043fff0ca9fa01223b25b098d6147c348dc0b"
+    }
+  ],
+  "publication_scope": "This review binds the listed local document bytes and independently read published source/input/result commits. Final report publication commit/readback is performed by root and is not preclaimed.",
+  "reviewer_actions": {
+    "application_browser_or_database_execution": 0,
+    "timeweb_requests": 0,
+    "mail": 0,
+    "payments": 0,
+    "candidate_or_root_report_edits": 0,
+    "only_independent_review_files_written": true
+  }
+}

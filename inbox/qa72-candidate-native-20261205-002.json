@@ -1,0 +1,23 @@
+{
+  "name": "QA72 targeted native login browser synchronization and native guest check",
+  "tasks": [
+    {
+      "code": "\"\"\"Standard private QA72 inbox entry, verified commit and allowlisted child environment.\"\"\"\nimport hashlib\nimport json\nimport os\nfrom pathlib import Path\nimport re\nimport subprocess\nimport sys\nimport tempfile\nimport zipfile\n\nTASK = \"qa72-candidate-native-20261205-002\"\nNAME = \"qa72-native-candidate-input.zip\"\n\n\ndef require(value, label):\n    if not value:\n        raise RuntimeError(label)\n\n\ndef main():\n    require(sys.platform == \"win32\" and Path(__file__).name == \"_cloud_task.py\", \"WINDOWS_INBOX_REQUIRED\")\n    dest=Path(os.environ.get(\"CLOUD_TASK_ARTIFACTS\",\"\")).resolve()\n    require(dest.name==\"artifacts\" and dest.parent.name==TASK,\"INBOX_TASK_CONTEXT\")\n    path=Path(NAME).resolve(strict=True)\n    pin=os.environ.get(\"QA72_NATIVE_INPUT_SHA256\",\"\")\n    require(re.fullmatch(r\"[a-f0-9]{64}\",pin) and path.stat().st_size<=4194304\n            and hashlib.sha256(path.read_bytes()).hexdigest()==pin,\"INBOX_INPUT_PIN\")\n    allowed={\"PATH\",\"SYSTEMROOT\",\"WINDIR\",\"TEMP\",\"TMP\",\"COMSPEC\",\"PATHEXT\",\"USERPROFILE\",\"LOCALAPPDATA\",\"APPDATA\",\n             \"PROGRAMDATA\",\"PROGRAMFILES\",\"PROGRAMFILES(X86)\",\"PROCESSOR_ARCHITECTURE\",\"PROCESSOR_ARCHITEW6432\",\n             \"CLOUD_TASK_WORKSPACE\",\"CLOUD_TASK_ARTIFACTS\",\"CLOUD_SHARED_WORKSPACE\",\"CLOUD_SANDBOX_HELPERS\",\n             \"GITHUB_WORKSPACE\",\"GITHUB_SHA\"}\n    env={k:v for k,v in os.environ.items() if k.upper() in allowed}\n    checkout=Path(os.environ[\"CLOUD_SANDBOX_HELPERS\"]).resolve().parent\n    proc=subprocess.run([\"git\",\"-C\",str(checkout),\"rev-parse\",\"HEAD\"],stdin=subprocess.DEVNULL,capture_output=True,env=env,timeout=15)\n    commit=proc.stdout.decode(\"ascii\").strip()\n    require(proc.returncode==0 and re.fullmatch(r\"[a-f0-9]{40}\",commit) and\n            (not os.environ.get(\"GITHUB_SHA\") or os.environ[\"GITHUB_SHA\"]==commit),\"CHECKOUT_COMMIT_PIN\")\n    env[\"QA72_NATIVE_VERIFIED_COMMIT\"]=commit\n    with tempfile.TemporaryDirectory(prefix=\"qa72-native-windows-\") as temp, zipfile.ZipFile(path) as archive:\n        chosen=(\"windows_flow.py\",\"windows_owned.py\",\"wsl_bootstrap.py\",\"chrome_flow.py\")\n        require(len(archive.namelist())==len(set(archive.namelist()))<=800,\"INPUT_ARCHIVE_NAMES\")\n        for name in chosen:\n            b=archive.read(name)\n            require(len(b)<=32768,\"WINDOWS_HELPER_BOUND\")\n            (Path(temp)/name).write_bytes(b)\n        proc=subprocess.run([sys.executable,\"-I\",str(Path(temp)/\"windows_flow.py\"),str(path),pin],stdin=subprocess.DEVNULL,\n                            stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,env=env,timeout=1740)\n        require(len(proc.stdout)<=4096,\"WORKFLOW_SUMMARY_BOUND\")\n        result=json.loads(proc.stdout.decode(\"utf-8\"))\n        print(json.dumps({\"task_id\":TASK,\"status\":result.get(\"status\"),\"phase\":result.get(\"phase\"),\n                          \"timeweb_requests\":0,\"wsl_cleanup_ok\":result.get(\"wsl_cleanup_ok\")},separators=(\",\",\":\")))\n        return proc.returncode\n\n\nif __name__==\"__main__\":\n    try:\n        raise SystemExit(main())\n    except Exception as exc:\n        label=str(exc) if isinstance(exc,RuntimeError) and re.fullmatch(r\"[A-Z0-9_]{1,80}\",str(exc)) else \"INBOX_RUNTIME_FAILED\"\n        print(json.dumps({\"task_id\":TASK,\"status\":\"BLOCKED\",\"reason\":label},separators=(\",\",\":\")))\n        raise SystemExit(2)\n",
+      "env": {
+        "QA72_NATIVE_INPUT_SHA256": "323b5c58c57a1737a0c8c2496a04c121cfabff47a4a0dbeef8aa9485e8b962f0"
+      },
+      "files": {
+        "qa72-native-candidate-input.zip": {
+          "repository_path": "uploads/qa72-candidate-native-20261205-002/qa72-native-candidate-input.zip"
+        }
+      },
+      "id": "qa72-candidate-native-20261205-002",
+      "max_retries": 0,
+      "name": "QA72 targeted native login browser synchronization and native guest check",
+      "timeout_seconds": 1800
+    }
+  ],
+  "timeout_seconds": 1800,
+  "version": 1,
+  "workers": 1
+}

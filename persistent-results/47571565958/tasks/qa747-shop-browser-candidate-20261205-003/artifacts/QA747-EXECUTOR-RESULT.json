@@ -1,0 +1,5675 @@
+{
+  "schema": "viksale.qa747.executor/v1",
+  "status": "PASS",
+  "phase": "COMPLETE",
+  "task_id": "qa747-shop-browser-candidate-20261205-003",
+  "started_at_utc": "2026-12-05T21:31:01.124280+00:00",
+  "environment": "FRESH_WINDOWS_VM_OWNED_WSL1_REAL_CHROME",
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "inherited_credentials_forwarded": false,
+  "windows_features_or_defaults_changed": false,
+  "workflow_changed": false,
+  "candidate_unchanged_from_qa747_001": true,
+  "native_ui_completion_wait_added": true,
+  "source_application_modified": true,
+  "source_delta_manifest": "candidate/CANDIDATE-PINS.json",
+  "seeded_sessions": false,
+  "board_or_concurrency_suite_repeated": false,
+  "wsl_cleanup_ok": true,
+  "provider_questions_sent": false,
+  "timeweb_admission": "HOLD",
+  "apt_requested_packages": [
+    "ca-certificates",
+    "openssl",
+    "mysql-server-core-8.0",
+    "mysql-client-core-8.0",
+    "php8.3-cli",
+    "php8.3-cgi",
+    "php8.3-mysql",
+    "php8.3-mbstring",
+    "php8.3-gd"
+  ],
+  "workflow_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+  "windows_version": "10.0.26100",
+  "windows_python_version": "3.12.10",
+  "attachment_sha256": "3a73dec592dbf19d7112071230dad4113298e901796e6e67958424804c69116a",
+  "source_archive_pins": {
+    "qa73-commerce-concurrency-input-002.zip": {
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6"
+    },
+    "qa65-inputs-v2.zip": {
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0"
+    }
+  },
+  "rootfs_sha256": "2a790896740b14d637dbdc583cce1ba081ac53b9e9cdb46dc09a2f73abbd9934",
+  "rootfs_sha256_verified": true,
+  "screenshots": [
+    {
+      "path": "P55-desktop.png",
+      "bytes": 110601,
+      "sha256": "ab1b2bf3656437f998ff5d6f7f3d91501ff484ae2e1e0d27f03012a46f845413",
+      "source": "native UI in this same synthetic candidate run",
+      "contact_masking": "browser harness locator masks"
+    },
+    {
+      "path": "P55-mobile.png",
+      "bytes": 60973,
+      "sha256": "529d4e0ad814be10271f3f3e5a51e7aaa046b3cbf2268a62a93bf5480155ee7d",
+      "source": "native UI in this same synthetic candidate run",
+      "contact_masking": "browser harness locator masks"
+    },
+    {
+      "path": "P59-desktop.png",
+      "bytes": 60583,
+      "sha256": "a44b14eca7f2efd278a026355e5ffc80493c6fd80d9fb983056f23de6df1335a",
+      "source": "native UI in this same synthetic candidate run",
+      "contact_masking": "browser harness locator masks"
+    },
+    {
+      "path": "P59-mobile.png",
+      "bytes": 30749,
+      "sha256": "b3ad277e718f7a7d24cbc60a4023520e2d6542c5d891fd872d1673fa585fac68",
+      "source": "native UI in this same synthetic candidate run",
+      "contact_masking": "browser harness locator masks"
+    }
+  ],
+  "browser": {
+    "schema": "viksale.qa747.browser-flow/v1",
+    "status": "PASS",
+    "phase": "COMPLETE",
+    "run_scope": "SAME_CANDIDATE_COD_ORDER_CONTINUATION_WITH_NATIVE_UI_READINESS",
+    "previous_001_and_002_preserved": true,
+    "previous_qa_suites_repeated": false,
+    "native_fast_navigation_race_repaired": false,
+    "previous_today_summary_repeated": false,
+    "cod_checkout_executed": true,
+    "same_order_acceptance_attempted": true,
+    "same_order_acceptance_executed": true,
+    "started_at_utc": "2026-12-05T21:34:03.167974+00:00",
+    "environment": "OWNED_WINDOWS_CHROME_TO_FRESH_WSL_LOOPBACK",
+    "steps": [
+      {
+        "step": "CUSTOMER_NATIVE_LOGIN_FORM",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:12.534569+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:13.258777+00:00",
+        "facts": {
+          "http": 200,
+          "native_widget": true,
+          "native_js_control": true,
+          "route": "/login"
+        }
+      },
+      {
+        "step": "CUSTOMER_CLOSED_MAIL_PRECONDITION",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:13.258777+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:13.258777+00:00",
+        "facts": {
+          "native_call_confirmed": true,
+          "local_only": true,
+          "out_of_list_denied_before_transport": true
+        }
+      },
+      {
+        "step": "CUSTOMER_NATIVE_CODE_SEND",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:13.258777+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:13.712049+00:00",
+        "facts": {
+          "http": 200,
+          "native_code_form_visible": true,
+          "demo_code_absent": true
+        }
+      },
+      {
+        "step": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:13.712567+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:15.952304+00:00",
+        "facts": {
+          "http": 200,
+          "native_code_autosubmit": true,
+          "native_redirect": "/market/",
+          "storefront_me_http": 200,
+          "native_authenticated_session": true,
+          "seeded_session": false
+        }
+      },
+      {
+        "step": "P55_NATIVE_STOREFRONT_AFTER_LOGIN",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:15.952304+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:16.503001+00:00",
+        "facts": {
+          "route": "/market/",
+          "native_shop_root": true,
+          "native_home": {
+            "native_home_heading": true,
+            "native_home_feed_rendered": true,
+            "rendered_home_cards": 1,
+            "rendered_home_categories": 0,
+            "skeleton_cards": 0
+          }
+        }
+      },
+      {
+        "step": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:16.834061+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:19.184143+00:00",
+        "facts": {
+          "http": 200,
+          "synthetic_product_id": 32055,
+          "added_quantity": 1,
+          "ordinary_native_button": true,
+          "native_product_feedback_ready": true,
+          "native_product_cart_link_visible": true,
+          "native_quantity_one_visible": true,
+          "native_toCart_replaced": true,
+          "canonical_product_route": "/market/p/qa32-32055/"
+        }
+      },
+      {
+        "step": "P55_NATIVE_CART_AND_QUOTE",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:19.184143+00:00",
+        "attempted": true,
+        "observed_quote_http": 200,
+        "observed_quote_route": "/api/v7/shop/quote",
+        "observed_public_quote_contract": {
+          "groups": 1,
+          "selected_synthetic_pid": 32055,
+          "selected_quantity": 1,
+          "totals": {
+            "n": 1,
+            "items_full": 1599,
+            "disc": 0,
+            "promo": 0,
+            "delivery": 0,
+            "total": 1599
+          },
+          "quote_id_shape_valid": true,
+          "private_service_fields_absent": true,
+          "cod_available": true,
+          "stage": 2
+        },
+        "finished_at_utc": "2026-12-05T21:34:19.561772+00:00",
+        "facts": {
+          "native_spa_cart_link_clicked": true,
+          "native_browser_route": "/market/cart/",
+          "quote_http": 200,
+          "native_checkout_controls": true,
+          "public_quote_contract": {
+            "groups": 1,
+            "selected_synthetic_pid": 32055,
+            "selected_quantity": 1,
+            "totals": {
+              "n": 1,
+              "items_full": 1599,
+              "disc": 0,
+              "promo": 0,
+              "delivery": 0,
+              "total": 1599
+            },
+            "quote_id_shape_valid": true,
+            "private_service_fields_absent": true,
+            "cod_available": true,
+            "stage": 2
+          }
+        }
+      },
+      {
+        "step": "P55_NATIVE_COD_CHECKOUT",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:19.562773+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:19.931580+00:00",
+        "facts": {
+          "http": 200,
+          "order_reference": {
+            "id": 1,
+            "number": "VS-261205-19058"
+          },
+          "online_payment_needed": false,
+          "native_ui_submit": true,
+          "status_read_pending": true
+        }
+      },
+      {
+        "step": "P55_NATIVE_CHECKOUT_CONFIRMATION",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:19.931580+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:20.245127+00:00",
+        "facts": {
+          "native_confirmation_visible": true,
+          "number": "VS-261205-19058",
+          "checkout_info_http": 200
+        }
+      },
+      {
+        "step": "P55_NATIVE_ORDER_VISIBLE",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:20.245127+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:20.492008+00:00",
+        "facts": {
+          "http": 200,
+          "number": "VS-261205-19058",
+          "status": "new",
+          "native_order_card_visible": true,
+          "native_spa_orders_link_clicked": true,
+          "safe_dom_assertion_sha256": "7106e32afe5a740ead5a78e37be561882109f5f24eba18f545264b5f80dd537c"
+        }
+      },
+      {
+        "step": "STAFF_NATIVE_LOGIN_FORM",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:20.492008+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:20.943675+00:00",
+        "facts": {
+          "http": 200,
+          "native_form": true,
+          "native_api": "/admin2/api/login"
+        }
+      },
+      {
+        "step": "STAFF_CLOSED_MAIL_PRECONDITION",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:20.943675+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:20.943675+00:00",
+        "facts": {
+          "native_call_confirmed": true,
+          "local_only": true,
+          "out_of_list_denied_before_transport": true
+        }
+      },
+      {
+        "step": "STAFF_NATIVE_PASSWORD_AND_CODE_SEND",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:20.943675+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:21.360783+00:00",
+        "facts": {
+          "http": 200,
+          "ordinary_password_to_code": true,
+          "demo_code_absent": true,
+          "native_code_form": true
+        }
+      },
+      {
+        "step": "STAFF_NATIVE_CODE_CHECK_AND_SESSION",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:21.360783+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:23.351460+00:00",
+        "facts": {
+          "http": 200,
+          "native_redirect": "/admin2/",
+          "native_code_required": true,
+          "protected_document_http": 200,
+          "native_dashboard_root": true,
+          "seeded_session": false
+        }
+      },
+      {
+        "step": "P59_NATIVE_SHOP_SCREEN",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:23.351460+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:23.362199+00:00",
+        "facts": {
+          "route": "/admin2/?s=shop_orders",
+          "native_admin_root": true,
+          "orders_heading_visible": true
+        }
+      },
+      {
+        "step": "P55_P59_SAME_ORDER_NUMBER_AND_STATUS",
+        "status": "PASS",
+        "started_at_utc": "2026-12-05T21:34:23.793705+00:00",
+        "attempted": true,
+        "finished_at_utc": "2026-12-05T21:34:24.117989+00:00",
+        "facts": {
+          "number": "VS-261205-19058",
+          "p55_status": "new",
+          "p59_status": "new",
+          "payment": "on_receipt",
+          "native_row_opened": true,
+          "matching_native_dom": true,
+          "safe_dom_assertion_sha256": "98cba092cbb41fb6c6e17d06cc3e62a8074c079d25ea44f51ca09a2f7c722ee5"
+        }
+      }
+    ],
+    "http_observations": [
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/login",
+        "action": null,
+        "http": 200,
+        "resource_type": "document"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/auth-original/logo-text.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/auth-original/logo-text-light.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/auth-original/vs-ui-original.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-enter.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/auth-original/original-shell.css",
+        "action": null,
+        "http": 404,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/auth-original/theme-button.js",
+        "action": null,
+        "http": 404,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "POST",
+        "path": "/api/v7/auth/enter/send",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "POST",
+        "path": "/api/v7/auth/enter/check",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/market/",
+        "action": null,
+        "http": 200,
+        "resource_type": "document"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/home-a.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-ui.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-unified-style.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-lk-core.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/css/vs-site38.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/css/vs-suggest.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-acct.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-fav.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-infeed.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/css/vs-theme-fix.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/css/vs-pick.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/css/vs-lk-core.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/css/vs-gallery.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/css/vs-call.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/css/vs-shop.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/js/vs-site38.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-suggest.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-city-boot.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-lk-core.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-pick.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-gallery.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-call.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-shop.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/rutube-logo.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/vkvideo-logo.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-rustore.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-appstore.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-appgallery.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-googleplay.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-galaxy.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/theme-boot.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-ui.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/logo-text.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-acct.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/vk-logo.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/telegram-logo.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/logo-text-light.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/me",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/cart-count",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/fav-ids",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/tree",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/home",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/uploads/biz/p/qa32-sample.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/market/p/32055/",
+        "action": null,
+        "http": 301,
+        "resource_type": "document"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/market/p/qa32-32055/",
+        "action": null,
+        "http": 200,
+        "resource_type": "document"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/home-a.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-ui.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-unified-style.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-lk-core.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/css/vs-suggest.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/css/vs-site38.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-acct.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-fav.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-infeed.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/css/vs-theme-fix.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/css/vs-lk-core.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/css/vs-pick.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/css/vs-gallery.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/css/vs-call.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/css/vs-shop.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/js/vs-site38.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-city-boot.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-suggest.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-lk-core.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-pick.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/rutube-logo.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-appstore.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-googleplay.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-galaxy.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-rustore.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/telegram-logo.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/logo-text.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/vk-logo.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/vkvideo-logo.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/stores/store-appgallery.svg",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-gallery.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-call.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/js/vs-shop.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/theme-boot.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-ui.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/vs-acct.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/assets/img/logo-text-light.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/me",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/cart-count",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/fav-ids",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/product",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/uploads/biz/p/qa32-sample.webp",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/reviews",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/questions",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "POST",
+        "path": "/api/v7/shop/cart-set",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/cart-count",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/reviews",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/questions",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/cart",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "POST",
+        "path": "/api/v7/shop/quote",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "POST",
+        "path": "/api/v7/shop/checkout",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/cart-count",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/checkout-info",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/summary",
+        "action": null,
+        "http": 404,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "method": "GET",
+        "path": "/api/v7/shop/orders",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/login.php",
+        "action": null,
+        "http": 200,
+        "resource_type": "document"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-sec.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88.png",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "staff",
+        "method": "POST",
+        "path": "/admin2/api/login",
+        "action": "password",
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "POST",
+        "path": "/admin2/api/login",
+        "action": "code",
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/",
+        "action": null,
+        "http": 200,
+        "resource_type": "document"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-acc.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-receipts.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-rates-expiry.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-anim.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-kit.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-docs.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-vip.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-shopmoney.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-shop.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/css/vs-suggest.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/css/vs-pick.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/css/vs-catpick.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-dicts.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-business.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-suggest.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/css/vs-travel.min.css",
+        "action": null,
+        "http": 200,
+        "resource_type": "stylesheet"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-acc.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-receipts.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-rates-expiry.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88.png",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-proposal.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-alerts.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-shopmoney.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-session.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-owner.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-docs.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-promo.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/js/vs-city-boot.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-kit.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-users.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-lists.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-chat.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-phone.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-vip.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-sec.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-mascot.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-shop.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-support.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/api/dash",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/js/vs-anim.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-anim.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/js/vs-phone.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/js/vs-pick.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-dicts.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/js/vs-catpick.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-catpick.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+        "action": null,
+        "http": 200,
+        "resource_type": "image"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/js/vs-suggest.min.js",
+        "action": null,
+        "http": 200,
+        "resource_type": "script"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/api/dash",
+        "action": "badges",
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/api/dash-shop",
+        "action": "orders",
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/api/dash",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/api/sec",
+        "action": null,
+        "http": 200,
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "method": "GET",
+        "path": "/admin2/api/dash-shop",
+        "action": "order",
+        "http": 200,
+        "resource_type": "fetch"
+      }
+    ],
+    "http_observations_truncated": false,
+    "observer_shape_rejections": 0,
+    "browser_script_error_counts": {
+      "customer": 0,
+      "staff": 0
+    },
+    "readiness_lifecycle": [
+      {
+        "actor": "customer",
+        "event": "requestfailed",
+        "path": "/assets/auth-original/original-shell.css",
+        "at_utc": "2026-12-05T21:34:12.939732+00:00",
+        "elapsed_ms": 406.0,
+        "phase": "CUSTOMER_NATIVE_LOGIN_FORM",
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "failure_category": "net::ERR_ABORTED"
+      },
+      {
+        "actor": "customer",
+        "event": "domcontentloaded",
+        "path": "/login",
+        "at_utc": "2026-12-05T21:34:12.979111+00:00",
+        "elapsed_ms": 453.0,
+        "phase": "CUSTOMER_NATIVE_LOGIN_FORM"
+      },
+      {
+        "actor": "customer",
+        "event": "load",
+        "path": "/login",
+        "at_utc": "2026-12-05T21:34:13.149961+00:00",
+        "elapsed_ms": 625.0,
+        "phase": "CUSTOMER_NATIVE_LOGIN_FORM"
+      },
+      {
+        "actor": "customer",
+        "event": "request",
+        "path": "/api/v7/auth/enter/check",
+        "at_utc": "2026-12-05T21:34:13.729959+00:00",
+        "elapsed_ms": 1203.0,
+        "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+        "method": "POST",
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "event": "requestfinished",
+        "path": "/api/v7/auth/enter/check",
+        "at_utc": "2026-12-05T21:34:13.850382+00:00",
+        "elapsed_ms": 1328.0,
+        "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+        "method": "POST",
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "event": "request",
+        "path": "/market/",
+        "at_utc": "2026-12-05T21:34:15.093484+00:00",
+        "elapsed_ms": 2562.0,
+        "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+        "method": "GET",
+        "resource_type": "document"
+      },
+      {
+        "actor": "customer",
+        "event": "requestfinished",
+        "path": "/market/",
+        "at_utc": "2026-12-05T21:34:15.259921+00:00",
+        "elapsed_ms": 2734.0,
+        "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+        "method": "GET",
+        "resource_type": "document"
+      },
+      {
+        "actor": "customer",
+        "event": "request",
+        "path": "/js/vs-lk-core.min.js",
+        "at_utc": "2026-12-05T21:34:15.286664+00:00",
+        "elapsed_ms": 2765.0,
+        "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+        "method": "GET",
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "event": "request",
+        "path": "/js/vs-shop.min.js",
+        "at_utc": "2026-12-05T21:34:15.294663+00:00",
+        "elapsed_ms": 2765.0,
+        "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+        "method": "GET",
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "event": "requestfinished",
+        "path": "/js/vs-lk-core.min.js",
+        "at_utc": "2026-12-05T21:34:15.527144+00:00",
+        "elapsed_ms": 3000.0,
+        "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+        "method": "GET",
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "event": "requestfinished",
+        "path": "/js/vs-shop.min.js",
+        "at_utc": "2026-12-05T21:34:15.626943+00:00",
+        "elapsed_ms": 3094.0,
+        "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+        "method": "GET",
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "event": "request",
+        "path": "/api/v7/shop/me",
+        "at_utc": "2026-12-05T21:34:15.628976+00:00",
+        "elapsed_ms": 3094.0,
+        "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+        "method": "GET",
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "event": "domcontentloaded",
+        "path": "/market/",
+        "at_utc": "2026-12-05T21:34:15.763133+00:00",
+        "elapsed_ms": 3234.0,
+        "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION"
+      },
+      {
+        "actor": "customer",
+        "event": "load",
+        "path": "/market/",
+        "at_utc": "2026-12-05T21:34:15.811282+00:00",
+        "elapsed_ms": 3281.0,
+        "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION"
+      },
+      {
+        "actor": "customer",
+        "event": "requestfinished",
+        "path": "/api/v7/shop/me",
+        "at_utc": "2026-12-05T21:34:15.944203+00:00",
+        "elapsed_ms": 3422.0,
+        "phase": "CUSTOMER_NATIVE_CODE_CHECK_AND_SESSION",
+        "method": "GET",
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "event": "request",
+        "path": "/js/vs-lk-core.min.js",
+        "at_utc": "2026-12-05T21:34:17.165395+00:00",
+        "elapsed_ms": 4640.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "method": "GET",
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "event": "request",
+        "path": "/js/vs-shop.min.js",
+        "at_utc": "2026-12-05T21:34:17.170391+00:00",
+        "elapsed_ms": 4640.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "method": "GET",
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "event": "requestfinished",
+        "path": "/js/vs-lk-core.min.js",
+        "at_utc": "2026-12-05T21:34:17.414110+00:00",
+        "elapsed_ms": 4890.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "method": "GET",
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "event": "requestfinished",
+        "path": "/js/vs-shop.min.js",
+        "at_utc": "2026-12-05T21:34:17.585240+00:00",
+        "elapsed_ms": 5062.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "method": "GET",
+        "resource_type": "script"
+      },
+      {
+        "actor": "customer",
+        "event": "request",
+        "path": "/api/v7/shop/me",
+        "at_utc": "2026-12-05T21:34:17.588245+00:00",
+        "elapsed_ms": 5062.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "method": "GET",
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "customer",
+        "event": "domcontentloaded",
+        "path": "/market/p/qa32-32055/",
+        "at_utc": "2026-12-05T21:34:17.711621+00:00",
+        "elapsed_ms": 5187.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART"
+      },
+      {
+        "actor": "customer",
+        "event": "load",
+        "path": "/market/p/qa32-32055/",
+        "at_utc": "2026-12-05T21:34:17.745080+00:00",
+        "elapsed_ms": 5219.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART"
+      },
+      {
+        "actor": "customer",
+        "event": "requestfinished",
+        "path": "/api/v7/shop/me",
+        "at_utc": "2026-12-05T21:34:17.959971+00:00",
+        "elapsed_ms": 5437.0,
+        "phase": "P55_NATIVE_PRODUCT_ADD_TO_CART",
+        "method": "GET",
+        "resource_type": "fetch"
+      },
+      {
+        "actor": "staff",
+        "event": "domcontentloaded",
+        "path": "/admin2/login.php",
+        "at_utc": "2026-12-05T21:34:20.870325+00:00",
+        "elapsed_ms": 8344.0,
+        "phase": "STAFF_NATIVE_LOGIN_FORM"
+      },
+      {
+        "actor": "staff",
+        "event": "load",
+        "path": "/admin2/login.php",
+        "at_utc": "2026-12-05T21:34:20.909661+00:00",
+        "elapsed_ms": 8375.0,
+        "phase": "STAFF_NATIVE_LOGIN_FORM"
+      },
+      {
+        "actor": "staff",
+        "event": "domcontentloaded",
+        "path": "/admin2/",
+        "at_utc": "2026-12-05T21:34:23.269742+00:00",
+        "elapsed_ms": 10734.0,
+        "phase": "STAFF_NATIVE_CODE_CHECK_AND_SESSION"
+      },
+      {
+        "actor": "staff",
+        "event": "load",
+        "path": "/admin2/",
+        "at_utc": "2026-12-05T21:34:23.302137+00:00",
+        "elapsed_ms": 10781.0,
+        "phase": "STAFF_NATIVE_CODE_CHECK_AND_SESSION"
+      }
+    ],
+    "readiness_lifecycle_truncated": false,
+    "readiness_snapshots": [
+      {
+        "checkpoint": "before_customer_native_code_check",
+        "at_utc": "2026-12-05T21:34:13.712567+00:00",
+        "path": "/login",
+        "facts": {
+          "ready_state": "complete",
+          "VSL_present": false,
+          "VSS_present": false,
+          "root_present": false,
+          "main_present": false,
+          "core_script_elements": 0,
+          "shop_script_elements": 0,
+          "core_resource_completions": 0,
+          "shop_resource_completions": 0
+        }
+      },
+      {
+        "checkpoint": "native_check_http200_before_storefront_read",
+        "at_utc": "2026-12-05T21:34:13.848956+00:00",
+        "path": "/login",
+        "facts": {
+          "ready_state": "complete",
+          "VSL_present": false,
+          "VSS_present": false,
+          "root_present": false,
+          "main_present": false,
+          "core_script_elements": 0,
+          "shop_script_elements": 0,
+          "core_resource_completions": 0,
+          "shop_resource_completions": 0
+        }
+      },
+      {
+        "checkpoint": "native_storefront_me_authenticated",
+        "at_utc": "2026-12-05T21:34:15.947209+00:00",
+        "path": "/market/",
+        "facts": {
+          "ready_state": "complete",
+          "VSL_present": true,
+          "VSS_present": true,
+          "root_present": true,
+          "main_present": true,
+          "core_script_elements": 1,
+          "shop_script_elements": 1,
+          "core_resource_completions": 1,
+          "shop_resource_completions": 1
+        }
+      },
+      {
+        "checkpoint": "native_storefront_root_visible",
+        "at_utc": "2026-12-05T21:34:16.004970+00:00",
+        "path": "/market/",
+        "facts": {
+          "ready_state": "complete",
+          "VSL_present": true,
+          "VSS_present": true,
+          "root_present": true,
+          "main_present": true,
+          "core_script_elements": 1,
+          "shop_script_elements": 1,
+          "core_resource_completions": 1,
+          "shop_resource_completions": 1
+        }
+      }
+    ],
+    "script_error_diagnostics": [],
+    "console_error_categories": [],
+    "native_dom_diagnostics": [
+      {
+        "actor": "customer",
+        "checkpoint": "cart_quote_native_controls_visible",
+        "at_utc": "2026-12-05T21:34:19.549147+00:00",
+        "path": "/market/cart/",
+        "facts": {
+          "ready_state": "complete",
+          "body_known_classes": {
+            "vd": false,
+            "vds": false,
+            "vsl": false,
+            "vss": false,
+            "shop": true
+          },
+          "root_known_classes": {
+            "vd": false,
+            "vds": false,
+            "vsl": true,
+            "vss": true,
+            "shop": false
+          },
+          "main_present": true,
+          "cart_container_present": true,
+          "order_button_count": 1,
+          "visible_order_buttons": 1,
+          "cart_markup_present": true,
+          "cart_group_count": 2,
+          "summary_markup_present": true,
+          "VSL_functions": {
+            "esc": true,
+            "safeUrl": true,
+            "safeImg": true,
+            "ic": true,
+            "num": true,
+            "rub": true,
+            "pl": true,
+            "date": true,
+            "q": true
+          },
+          "stylesheet_links": [
+            {
+              "path": "/assets/home-a.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/assets/vs-ui.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/assets/vs-unified-style.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/assets/vs-lk-core.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/assets/css/vs-site38.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/css/vs-suggest.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/assets/vs-acct.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/assets/vs-fav.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/assets/vs-infeed.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/assets/css/vs-theme-fix.css",
+              "version": "2026110511",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/css/vs-lk-core.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/css/vs-suggest.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/css/vs-pick.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/css/vs-gallery.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/css/vs-call.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/css/vs-shop.min.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            }
+          ],
+          "stylesheets": [
+            {
+              "path": "/assets/home-a.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 397,
+              "error": null
+            },
+            {
+              "path": "/assets/vs-ui.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 74,
+              "error": null
+            },
+            {
+              "path": "/assets/vs-unified-style.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 51,
+              "error": null
+            },
+            {
+              "path": "/assets/vs-lk-core.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 321,
+              "error": null
+            },
+            {
+              "path": "/assets/css/vs-site38.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 279,
+              "error": null
+            },
+            {
+              "path": "/css/vs-suggest.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 77,
+              "error": null
+            },
+            {
+              "path": "/assets/vs-acct.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 16,
+              "error": null
+            },
+            {
+              "path": "/assets/vs-fav.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 33,
+              "error": null
+            },
+            {
+              "path": "/assets/vs-infeed.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 13,
+              "error": null
+            },
+            {
+              "path": null,
+              "inline": true,
+              "disabled": false,
+              "rules": 38,
+              "error": null
+            },
+            {
+              "path": null,
+              "inline": true,
+              "disabled": false,
+              "rules": 1,
+              "error": null
+            },
+            {
+              "path": null,
+              "inline": true,
+              "disabled": false,
+              "rules": 1,
+              "error": null
+            },
+            {
+              "path": null,
+              "inline": true,
+              "disabled": false,
+              "rules": 1,
+              "error": null
+            },
+            {
+              "path": null,
+              "inline": true,
+              "disabled": false,
+              "rules": 2,
+              "error": null
+            },
+            {
+              "path": "/assets/css/vs-theme-fix.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 65,
+              "error": null
+            },
+            {
+              "path": "/css/vs-lk-core.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 320,
+              "error": null
+            },
+            {
+              "path": "/css/vs-suggest.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 77,
+              "error": null
+            },
+            {
+              "path": "/css/vs-pick.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 25,
+              "error": null
+            },
+            {
+              "path": "/css/vs-gallery.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 28,
+              "error": null
+            },
+            {
+              "path": "/css/vs-call.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 21,
+              "error": null
+            },
+            {
+              "path": "/css/vs-shop.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 316,
+              "error": null
+            }
+          ],
+          "stylesheet_resource_timings": [
+            {
+              "path": "/assets/home-a.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/assets/vs-ui.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/assets/vs-unified-style.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/assets/vs-lk-core.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/assets/css/vs-site38.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/css/vs-suggest.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/assets/vs-acct.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/assets/vs-fav.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/assets/vs-infeed.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/assets/css/vs-theme-fix.css",
+              "response_complete": true
+            },
+            {
+              "path": "/css/vs-lk-core.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/css/vs-pick.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/css/vs-gallery.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/css/vs-call.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/css/vs-shop.min.css",
+              "response_complete": true
+            }
+          ]
+        }
+      },
+      {
+        "actor": "staff",
+        "checkpoint": "native_orders_stylesheet_state",
+        "at_utc": "2026-12-05T21:34:23.362199+00:00",
+        "path": "/admin2/",
+        "facts": {
+          "ready_state": "complete",
+          "body_known_classes": {
+            "vd": false,
+            "vds": false,
+            "vsl": false,
+            "vss": false,
+            "shop": false
+          },
+          "root_known_classes": {
+            "vd": true,
+            "vds": false,
+            "vsl": false,
+            "vss": false,
+            "shop": false
+          },
+          "main_present": false,
+          "cart_container_present": false,
+          "order_button_count": 0,
+          "visible_order_buttons": 0,
+          "cart_markup_present": false,
+          "cart_group_count": 0,
+          "summary_markup_present": false,
+          "VSL_functions": {
+            "esc": false,
+            "safeUrl": false,
+            "safeImg": false,
+            "ic": false,
+            "num": false,
+            "rub": false,
+            "pl": false,
+            "date": false,
+            "q": false
+          },
+          "stylesheet_links": [
+            {
+              "path": "/admin2/assets/vs-dash.min.css",
+              "version": "59.20261124.3",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-acc.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-receipts.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-rates-expiry.css",
+              "version": null,
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-anim.min.css",
+              "version": "67.1",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-kit.min.css",
+              "version": "59.1",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-vip.min.css",
+              "version": "59.1",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-docs.min.css",
+              "version": "59.1",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-shop.min.css",
+              "version": "59.1",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-shopmoney.css",
+              "version": "55.1",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/css/vs-suggest.min.css",
+              "version": "20261124.2",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/css/vs-pick.min.css",
+              "version": "1.0",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/css/vs-catpick.min.css",
+              "version": "1.0",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-dicts.min.css",
+              "version": "59.1",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-business.min.css",
+              "version": "59.2",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-suggest.min.css",
+              "version": "59.1",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+              "version": "59.1",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            },
+            {
+              "path": "/css/vs-travel.min.css",
+              "version": "72.1",
+              "disabled": false,
+              "media": "",
+              "sheet_present": true
+            }
+          ],
+          "stylesheets": [
+            {
+              "path": "/admin2/assets/vs-dash.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 333,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-acc.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 112,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-receipts.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 31,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-rates-expiry.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 413,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-anim.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 69,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-kit.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 84,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-vip.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 130,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-docs.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 142,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-shop.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 217,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-shopmoney.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 12,
+              "error": null
+            },
+            {
+              "path": "/css/vs-suggest.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 77,
+              "error": null
+            },
+            {
+              "path": "/css/vs-pick.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 25,
+              "error": null
+            },
+            {
+              "path": "/css/vs-catpick.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 45,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-dicts.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 66,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-business.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 123,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-suggest.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 25,
+              "error": null
+            },
+            {
+              "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 26,
+              "error": null
+            },
+            {
+              "path": "/css/vs-travel.min.css",
+              "inline": false,
+              "disabled": false,
+              "rules": 267,
+              "error": null
+            },
+            {
+              "path": null,
+              "inline": true,
+              "disabled": false,
+              "rules": 29,
+              "error": null
+            },
+            {
+              "path": null,
+              "inline": true,
+              "disabled": false,
+              "rules": 40,
+              "error": null
+            },
+            {
+              "path": null,
+              "inline": true,
+              "disabled": false,
+              "rules": 74,
+              "error": null
+            }
+          ],
+          "stylesheet_resource_timings": [
+            {
+              "path": "/admin2/assets/vs-dash.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-acc.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-receipts.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-rates-expiry.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-anim.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-kit.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-vip.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-docs.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-shop.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-shopmoney.css",
+              "response_complete": true
+            },
+            {
+              "path": "/css/vs-suggest.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/css/vs-pick.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/css/vs-catpick.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-dicts.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-business.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-suggest.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+              "response_complete": true
+            },
+            {
+              "path": "/css/vs-travel.min.css",
+              "response_complete": true
+            }
+          ]
+        }
+      }
+    ],
+    "visual_checks": [
+      {
+        "actor": "P55",
+        "status": "PASS",
+        "capture_status": "PASS",
+        "rendering_status": "PASS",
+        "captures": [
+          {
+            "file": "P55-desktop.png",
+            "bytes": 110601,
+            "sha256": "ab1b2bf3656437f998ff5d6f7f3d91501ff484ae2e1e0d27f03012a46f845413",
+            "at_utc": "2026-12-05T21:34:16.661365+00:00",
+            "viewport": "desktop",
+            "metrics": {
+              "root_visible": true,
+              "root_width": 1280,
+              "viewport_width": 1280,
+              "viewport_height": 900,
+              "document_overflow_px": 0,
+              "root_background": "rgba(0, 0, 0, 0)",
+              "root_color": "rgb(233, 233, 245)",
+              "primary_button_background": "rgba(0, 0, 0, 0)",
+              "primary_button_background_image": "none",
+              "primary_button_color": "rgb(184, 185, 210)",
+              "native_theme_vars": {
+                "--acc": "#A99FFF",
+                "--bg": "#14142A",
+                "--s0": "#1C1C33",
+                "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+                "--ok": "#86D9B4"
+              },
+              "side_background": null,
+              "active_menu_background": null,
+              "active_menu_color": null,
+              "html_theme": "dark",
+              "html_vd_dim": null
+            },
+            "native_readiness": {
+              "native_home_heading": true,
+              "native_home_feed_rendered": true,
+              "rendered_home_cards": 1,
+              "rendered_home_categories": 0,
+              "skeleton_cards": 0
+            },
+            "contact_inputs_footer_and_address_text_masked": true
+          },
+          {
+            "file": "P55-mobile.png",
+            "bytes": 60973,
+            "sha256": "529d4e0ad814be10271f3f3e5a51e7aaa046b3cbf2268a62a93bf5480155ee7d",
+            "at_utc": "2026-12-05T21:34:16.812676+00:00",
+            "viewport": "mobile",
+            "metrics": {
+              "root_visible": true,
+              "root_width": 390,
+              "viewport_width": 390,
+              "viewport_height": 844,
+              "document_overflow_px": 0,
+              "root_background": "rgba(0, 0, 0, 0)",
+              "root_color": "rgb(233, 233, 245)",
+              "primary_button_background": "rgba(0, 0, 0, 0)",
+              "primary_button_background_image": "none",
+              "primary_button_color": "rgb(184, 185, 210)",
+              "native_theme_vars": {
+                "--acc": "#A99FFF",
+                "--bg": "#14142A",
+                "--s0": "#1C1C33",
+                "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+                "--ok": "#86D9B4"
+              },
+              "side_background": null,
+              "active_menu_background": null,
+              "active_menu_color": null,
+              "html_theme": "dark",
+              "html_vd_dim": null
+            },
+            "native_readiness": {
+              "native_home_heading": true,
+              "native_home_feed_rendered": true,
+              "rendered_home_cards": 1,
+              "rendered_home_categories": 0,
+              "skeleton_cards": 0
+            },
+            "contact_inputs_footer_and_address_text_masked": true
+          }
+        ],
+        "dom_or_theme_modified": false,
+        "approved_green_theme_verified": false,
+        "design_reference_match_claimed": false
+      },
+      {
+        "actor": "P59",
+        "status": "PASS",
+        "capture_status": "PASS",
+        "rendering_status": "PASS",
+        "captures": [
+          {
+            "file": "P59-desktop.png",
+            "bytes": 60583,
+            "sha256": "a44b14eca7f2efd278a026355e5ffc80493c6fd80d9fb983056f23de6df1335a",
+            "at_utc": "2026-12-05T21:34:23.604761+00:00",
+            "viewport": "desktop",
+            "metrics": {
+              "root_visible": true,
+              "root_width": 1280,
+              "viewport_width": 1280,
+              "viewport_height": 900,
+              "document_overflow_px": 0,
+              "root_background": "rgb(23, 23, 43)",
+              "root_color": "rgb(227, 227, 240)",
+              "primary_button_background": "rgba(0, 0, 0, 0)",
+              "primary_button_background_image": "none",
+              "primary_button_color": "rgb(152, 152, 182)",
+              "native_theme_vars": {
+                "--acc": "#A99FFF",
+                "--bg": "#17172B",
+                "--s0": "#1C1C33",
+                "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+                "--ok": "#5CC99A"
+              },
+              "side_background": "rgb(28, 28, 51)",
+              "active_menu_background": "rgb(54, 51, 95)",
+              "active_menu_color": "rgb(227, 227, 240)",
+              "html_theme": "dark",
+              "html_vd_dim": null
+            },
+            "native_readiness": {
+              "core_style_available": true,
+              "expected_stylesheet_count": 18,
+              "ready_stylesheet_count": 18,
+              "stylesheet_readiness_passed": true,
+              "approved_green_theme_verified": false,
+              "design_reference_match_claimed": false,
+              "bounded_wait_satisfied": true,
+              "readiness_deadline_hit": false,
+              "readiness_poll_count": 1
+            },
+            "contact_inputs_footer_and_address_text_masked": true
+          },
+          {
+            "file": "P59-mobile.png",
+            "bytes": 30749,
+            "sha256": "b3ad277e718f7a7d24cbc60a4023520e2d6542c5d891fd872d1673fa585fac68",
+            "at_utc": "2026-12-05T21:34:23.754777+00:00",
+            "viewport": "mobile",
+            "metrics": {
+              "root_visible": true,
+              "root_width": 390,
+              "viewport_width": 390,
+              "viewport_height": 844,
+              "document_overflow_px": 0,
+              "root_background": "rgb(23, 23, 43)",
+              "root_color": "rgb(227, 227, 240)",
+              "primary_button_background": "rgba(0, 0, 0, 0)",
+              "primary_button_background_image": "none",
+              "primary_button_color": "rgb(152, 152, 182)",
+              "native_theme_vars": {
+                "--acc": "#A99FFF",
+                "--bg": "#17172B",
+                "--s0": "#1C1C33",
+                "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+                "--ok": "#5CC99A"
+              },
+              "side_background": "rgb(28, 28, 51)",
+              "active_menu_background": "rgb(54, 51, 95)",
+              "active_menu_color": "rgb(227, 227, 240)",
+              "html_theme": "dark",
+              "html_vd_dim": null
+            },
+            "native_readiness": {
+              "core_style_available": true,
+              "expected_stylesheet_count": 18,
+              "ready_stylesheet_count": 18,
+              "stylesheet_readiness_passed": true,
+              "approved_green_theme_verified": false,
+              "design_reference_match_claimed": false,
+              "bounded_wait_satisfied": true,
+              "readiness_deadline_hit": false,
+              "readiness_poll_count": 1
+            },
+            "contact_inputs_footer_and_address_text_masked": true
+          }
+        ],
+        "dom_or_theme_modified": false,
+        "approved_green_theme_verified": false,
+        "design_reference_match_claimed": false
+      }
+    ],
+    "external_page_requests_blocked": {
+      "customer": 0,
+      "staff": 0
+    },
+    "otp_password_cookie_or_session_values_exported": false,
+    "seeded_sessions": false,
+    "direct_api_test_bypass": false,
+    "native_dispatch_modified": true,
+    "candidate_dispatcher_sha256": "e31998e08d799a77be2d2a50d7c44435542455c0ab85c36b9cbba571e5ec9bdc",
+    "native_application_javascript_modified": false,
+    "timeweb_requests": 0,
+    "real_payment_requests": 0,
+    "prior_concurrency_or_board_suite_repeated": false,
+    "candidate_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "playwright_version": "1.65.3",
+    "chrome_version": "158.0.8127.89",
+    "separate_fresh_browser_contexts": true,
+    "protected_document_stylesheets": {
+      "at_utc": "2026-12-05T21:34:23.336602+00:00",
+      "raw_html_exported": false,
+      "http": 200,
+      "body_bytes": 8120,
+      "expected_stylesheets": [
+        {
+          "path": "/admin2/assets/vs-dash.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-acc.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-receipts.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-rates-expiry.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-anim.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-kit.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-vip.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-docs.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-shop.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-shopmoney.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/css/vs-suggest.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/css/vs-pick.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/css/vs-catpick.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-dicts.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-business.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-suggest.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        },
+        {
+          "path": "/css/vs-travel.min.css",
+          "literal_path_occurrences": 1,
+          "link_tag_occurrences": 1
+        }
+      ]
+    },
+    "customer_native_login": "PASS",
+    "staff_native_login": "PASS",
+    "order": {
+      "id": 1,
+      "number": "VS-261205-19058",
+      "status": "new",
+      "pay": "on_receipt",
+      "p55_visible": true
+    },
+    "closed_browser_transport": {
+      "kind": "CONNECT_PROXY_TO_FIXED_OWNED_IPV4_LOOPBACK",
+      "accepted_connects": 175,
+      "denied_connects": 19,
+      "forwarded_nonloopback": 0,
+      "synthetic_origin_only": true,
+      "private_tls_spki_pinned": true,
+      "service_workers_blocked": true,
+      "os_kernel_browser_egress_filter_claimed": false
+    },
+    "step_counts": {
+      "PASS": 16,
+      "BLOCKED": 0
+    },
+    "finished_at_utc": "2026-12-05T21:34:24.722396+00:00",
+    "output_bound": {
+      "max_serialized_report_bytes": 60000,
+      "removed_successful_static_http_rows": 0,
+      "removed_other_http_rows": 0,
+      "removed_lifecycle_rows": 0,
+      "serialized_report_bytes": 53912
+    }
+  },
+  "native_otp_bridge_purposes": [
+    "customer",
+    "staff"
+  ],
+  "native": {
+    "schema": "viksale.qa747.environment/v1",
+    "status": "PASS",
+    "started_utc": "2026-12-05T21:33:33.211896+00:00",
+    "steps": [
+      {
+        "step": "PINNED_NATIVE_INPUTS",
+        "status": "PASS"
+      },
+      {
+        "step": "FRESH_SYNTHETIC_DATABASE_NO_SESSIONS",
+        "status": "PASS"
+      },
+      {
+        "step": "BOTH_MAIL_PURPOSES_LOCAL_ONLY_BEFORE_BROWSER",
+        "status": "PASS"
+      },
+      {
+        "step": "CUSTOMER_NATIVE_CODE_DELIVERED",
+        "status": "PASS",
+        "reason": null
+      },
+      {
+        "step": "STAFF_NATIVE_CODE_DELIVERED",
+        "status": "PASS",
+        "reason": null
+      },
+      {
+        "step": "OWNED_RUNTIME_CLEANUP",
+        "status": "PASS"
+      }
+    ],
+    "timeweb_requests": 0,
+    "live_site_login_requests": 0,
+    "real_payments": false,
+    "external_mail_sent": 0,
+    "production_data_used": false,
+    "otp_password_session_data_exported": false,
+    "timeweb_admission": "HOLD_UNCHANGED",
+    "phase": "COMPLETE",
+    "scope": "Environment/runtime/local native mail delivery; browser login/order acceptance is separate",
+    "sources": {
+      "qa745_commit": "091b28cd09cf3536104310331c02996f45da9808",
+      "commerce_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "full_source_outer_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "full_source_inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+      "full_source_files": 136,
+      "accepted_native_overlap": 46,
+      "native_runtime_sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80",
+      "application_bytes_modified": true,
+      "original_contact_bearing_source_republished": false,
+      "synthetic_sql_supplement_explicit": true,
+      "target_schema_compatibility": "BLOCKED",
+      "native_baseline_verified_files": 136,
+      "candidate_files": 140,
+      "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+      "candidate_changes": [
+        {
+          "path": "lib/VsPublicBrowse.php",
+          "operation": "replace",
+          "before_sha256": "cd2ee989336725dc9f544668ff57da34c0c76760af2a9905d70beb8d0ae7b37c",
+          "bytes": 8177,
+          "sha256": "e31998e08d799a77be2d2a50d7c44435542455c0ab85c36b9cbba571e5ec9bdc",
+          "kind": "source-supported routing integration",
+          "source_evidence": "quote/SOURCE-PINS.json"
+        },
+        {
+          "path": "api/v7/admin-dash.php",
+          "operation": "add",
+          "before_sha256": null,
+          "bytes": 29974,
+          "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0",
+          "kind": "exact native dependency recovery",
+          "source_evidence": "panel/SOURCE-PINS.json"
+        },
+        {
+          "path": "lib/dash/VsDashLegacy.php",
+          "operation": "add",
+          "before_sha256": null,
+          "bytes": 5808,
+          "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61",
+          "kind": "exact native dependency recovery",
+          "source_evidence": "panel/SOURCE-PINS.json"
+        },
+        {
+          "path": "admin2/assets/viksale-logo-text-293x88-light.png",
+          "operation": "add",
+          "before_sha256": null,
+          "bytes": 21173,
+          "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+          "kind": "exact native appearance dependency recovery",
+          "source_evidence": "appearance/SOURCE-PINS.json"
+        },
+        {
+          "path": "admin2/assets/viksale-logo-text-293x88.png",
+          "operation": "add",
+          "before_sha256": null,
+          "bytes": 28332,
+          "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+          "kind": "exact native appearance dependency recovery",
+          "source_evidence": "appearance/SOURCE-PINS.json"
+        }
+      ],
+      "source_lineage_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "native_auth_code_modified": false,
+      "synthetic_media_fixtures": [
+        {
+          "path": "uploads/biz/p/qa32-sample.webp",
+          "bytes": 448,
+          "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+          "kind": "explicit synthetic test media; not native product visual"
+        }
+      ]
+    },
+    "route_probe": {
+      "schema": "viksale.qa747.quote-route-probe/v1",
+      "scope": "pure dispatcher only, not PHP web/DB/browser acceptance",
+      "php": "8.3.6",
+      "candidate_sha256": "e31998e08d799a77be2d2a50d7c44435542455c0ab85c36b9cbba571e5ec9bdc",
+      "status": "PASS",
+      "cases": [
+        {
+          "id": "quote_post",
+          "status": "PASS",
+          "method": "POST",
+          "path": "/api/v7/shop/quote",
+          "route_kind": "api",
+          "action": "quote",
+          "dispatch_status": 200,
+          "native_common_required": true
+        },
+        {
+          "id": "quote_get_denied",
+          "status": "PASS",
+          "method": "GET",
+          "path": "/api/v7/shop/quote",
+          "route_kind": "api",
+          "action": "quote",
+          "dispatch_status": 405,
+          "native_common_required": false
+        },
+        {
+          "id": "quote_head_denied",
+          "status": "PASS",
+          "method": "HEAD",
+          "path": "/api/v7/shop/quote",
+          "route_kind": "api",
+          "action": "quote",
+          "dispatch_status": 405,
+          "native_common_required": false
+        },
+        {
+          "id": "quote_delete_denied",
+          "status": "PASS",
+          "method": "DELETE",
+          "path": "/api/v7/shop/quote",
+          "route_kind": "api",
+          "action": "quote",
+          "dispatch_status": 405,
+          "native_common_required": false
+        },
+        {
+          "id": "checkout_info_get",
+          "status": "PASS",
+          "method": "GET",
+          "path": "/api/v7/shop/checkout-info",
+          "route_kind": "api",
+          "action": "checkout-info",
+          "dispatch_status": 200,
+          "native_common_required": true
+        },
+        {
+          "id": "checkout_info_post_denied",
+          "status": "PASS",
+          "method": "POST",
+          "path": "/api/v7/shop/checkout-info",
+          "route_kind": "api",
+          "action": "checkout-info",
+          "dispatch_status": 405,
+          "native_common_required": false
+        },
+        {
+          "id": "cart_get",
+          "status": "PASS",
+          "method": "GET",
+          "path": "/market/cart/",
+          "route_kind": "page",
+          "action": null,
+          "dispatch_status": 200,
+          "native_common_required": true
+        },
+        {
+          "id": "cart_head",
+          "status": "PASS",
+          "method": "HEAD",
+          "path": "/market/cart/",
+          "route_kind": "page",
+          "action": null,
+          "dispatch_status": 200,
+          "native_common_required": true
+        },
+        {
+          "id": "cart_post_denied",
+          "status": "PASS",
+          "method": "POST",
+          "path": "/market/cart/",
+          "route_kind": "page",
+          "action": null,
+          "dispatch_status": 405,
+          "native_common_required": false
+        },
+        {
+          "id": "cart_redirect",
+          "status": "PASS",
+          "method": "GET",
+          "path": "/market/cart",
+          "route_kind": "redirect",
+          "action": null,
+          "dispatch_status": 200,
+          "native_common_required": true
+        },
+        {
+          "id": "done_get",
+          "status": "PASS",
+          "method": "GET",
+          "path": "/market/done/7/",
+          "route_kind": "page",
+          "action": null,
+          "dispatch_status": 200,
+          "native_common_required": true
+        },
+        {
+          "id": "done_head",
+          "status": "PASS",
+          "method": "HEAD",
+          "path": "/market/done/7/",
+          "route_kind": "page",
+          "action": null,
+          "dispatch_status": 200,
+          "native_common_required": true
+        },
+        {
+          "id": "done_bad_id_denied",
+          "status": "PASS",
+          "method": "GET",
+          "path": "/market/done/invalid/",
+          "route_kind": null,
+          "action": null,
+          "dispatch_status": null,
+          "native_common_required": false
+        },
+        {
+          "id": "unlisted_api_denied",
+          "status": "PASS",
+          "method": "POST",
+          "path": "/api/v7/shop/not-authorized",
+          "route_kind": null,
+          "action": null,
+          "dispatch_status": null,
+          "native_common_required": false
+        }
+      ]
+    },
+    "fixture": {
+      "fresh_database": true,
+      "source_ddl_count": 27,
+      "auth_create_tables": 5,
+      "explicit_synthetic_users_supplement": true,
+      "native_users_migration_claimed": false,
+      "synthetic_accounts": 2,
+      "customer_verified_contact": true,
+      "staff_role": "moderator",
+      "staff_active_pass": true,
+      "setup_mode": false,
+      "sms_enabled": false,
+      "staff_policy_measured_from_synthetic_database": true,
+      "staff_policy": "EXPLICIT_NATIVE_PASSWORD_AND_OWN_LOGIN_OTP",
+      "additional_owner_device_challenge": false,
+      "default_device_policy_001_result": "BLOCKED_NOT_REPLACED",
+      "native_security_code_changed": false,
+      "seeded_sessions": false,
+      "initial_session_files": 0,
+      "payment": "on_receipt_only",
+      "online_payment_flags_disabled": true,
+      "database_transport": "LITERAL_IPV4_LOOPBACK",
+      "credentials_exported": false,
+      "sql_ledger": [
+        {
+          "source": "ddl/qa33/biz_install.sql",
+          "sha256": "3ecb76358e6727acbaa19d45b698c6d792c19cea362a3e744cdb9b59735a144a"
+        },
+        {
+          "source": "ddl/qa33/shop_install.sql",
+          "sha256": "f95cd731b4ae481f79ad229260f374aed3cc14fa93c425819486be534924f23d"
+        },
+        {
+          "source": "ddl/qa33/shop_brand_install.sql",
+          "sha256": "3d63ece79c5a973c6230913af7681beac038e42354c356216a251340fdeef8fb"
+        },
+        {
+          "source": "ddl/qa33/core-dependencies.sql",
+          "sha256": "6af895da8c0a21af77aaeb5f9b8b0160e90ee1515f0847a3de05a64679221e02"
+        },
+        {
+          "source": "ddl/qa33/note.sql",
+          "sha256": "8aecac5130fad18c664f32143b976f6de058140f433db60b984def295cb87311"
+        },
+        {
+          "source": "ddl/qa33/case.sql",
+          "sha256": "20b21aca08e99fcc9d00a0f72053af7a542b00c28a2ef7ab5a1c17bf3f2245f7"
+        },
+        {
+          "source": "ddl/qa33/complaints-structure.sql",
+          "sha256": "921d1f47d0e51e56086b88c544d17ebab45a4d1db3d4c9d01d6af28bf3022399"
+        },
+        {
+          "source": "ddl/qa33/local-synthetic-seed.sql",
+          "sha256": "65fa83e0b81c970e32dbd6b713b33120cdf56bc69d33ee9a5cf240d0a805c768"
+        },
+        {
+          "source": "ddl/qa63-users.sql",
+          "sha256": "e0b7db5a86c8bcf24877588f3fc27be495afbda21ff92b5bec541e9fdfe85035"
+        },
+        {
+          "source": "ddl/qa58/admins.sql",
+          "sha256": "2b8a5e936b7368974a9625f875707ee0bd9d65ff3bfb4c53939e44c54fc8a577"
+        },
+        {
+          "source": "ddl/qa58/vs_admin_roles.sql",
+          "sha256": "9b0212e6726bc9c71c5db3adcf959b4bf292c35564b0eca1746d3a7e3801df90"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_devices.sql",
+          "sha256": "e8eff0cdb9171b4a8d7d9a6e605e8570bf27b4257eab8bfb95251717d088d5b6"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_log.sql",
+          "sha256": "6b7eb05b0a8c04303973dfca242212a8ec04e6bcf541bf5591667bf1b84b6d0a"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_login_codes.sql",
+          "sha256": "14d6c99ccc37062223ac9b9ccb4953cacd379e9984769df87f1590cd102e021c"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_login_fail.sql",
+          "sha256": "7d986bb6d96459390363398d63c1ca270862bbddbab3f37565cff4fc2851258d"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_owner_audit.sql",
+          "sha256": "430951bcf003fe84d6e1a6a91e34cad68ebf5248b4a8edad794b64a944fa6914"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_settings.sql",
+          "sha256": "206a9bf63b66e2d04d2ffde9d11e212afdd54e935b0fd5b10bb19b87ab190663"
+        },
+        {
+          "source": "ddl/qa58/vs_dash_staff.sql",
+          "sha256": "7313683361ff1002ce91cbfdcc7f851a469bfdcdfa5e2eac2b032eccbec5b17d"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_ack.sql",
+          "sha256": "1666b74730284dc53a2f227b3e88151e617ea26e7aa1d356539e9fba69a6cd56"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_events.sql",
+          "sha256": "68acc7663f25e1c5e09f9ee9c4051f214d2a64cb41e887befc0cac2b4fd178d5"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_geo.sql",
+          "sha256": "3fb9dcfce3b981c025fe79a461170c09cc165ef0d24352532e24c6c73edd3180"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_links.sql",
+          "sha256": "01582d14826934a93acc223824c358223b4dc610981ee92f078fa0860dc2028d"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_owner_reset.sql",
+          "sha256": "1eaf7730471fd9daab9784ca74f384634a3932f9e4c02f3e85e54583eca46afe"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_passes.sql",
+          "sha256": "46613a140211dc1e849d2646f0fecc25dcedd36d341c16a76999386ec0d615db"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_pwver.sql",
+          "sha256": "44326f848b4692d3bdc69de368552778bb31dbe3a386b28dae0a1f76bf7a65f7"
+        },
+        {
+          "source": "ddl/qa58/vs_sec_sessions.sql",
+          "sha256": "693a0aa89a01e81b4887051c45042f33170ade85ff8ae8512a0211ae56c078aa"
+        },
+        {
+          "source": "ddl/qa72-synthetic.sql",
+          "sha256": "fff309c1dd7099686201c07232222369ef26db3b0053f30edb0cb11c63ff91a2"
+        },
+        {
+          "test_attachment": "customer-auth-ddl.sql",
+          "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2"
+        },
+        {
+          "test_attachment": "synthetic-fixture-supplement.sql",
+          "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b"
+        }
+      ]
+    },
+    "environment": {
+      "kind": "OWNED_FRESH_WSL1",
+      "php_cli": {
+        "version": "8.3.6",
+        "sapi": "cli",
+        "extensions": {
+          "PDO": true,
+          "pdo_mysql": true,
+          "mbstring": true,
+          "ctype": true,
+          "json": true,
+          "session": true,
+          "hash": true,
+          "openssl": true,
+          "filter": true,
+          "fileinfo": true,
+          "iconv": true,
+          "sodium": true
+        },
+        "sodium_secretbox": true,
+        "host_ini_loaded": false
+      },
+      "mysql": "8.0.46-0ubuntu0.24.04.5",
+      "source_files": 141,
+      "php_lint_files": 47,
+      "mail_transport": "LOCAL_FIFO_RECEIVER"
+    },
+    "mail_preflight": {
+      "schema": "viksale.qa746.mail-preflight/v1",
+      "php": "8.3.6",
+      "sapi": "cgi-fcgi",
+      "modules": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "disabled_functions": {
+        "mail": true,
+        "mb_send_mail": true,
+        "fsockopen": true,
+        "pfsockopen": true,
+        "stream_socket_client": true,
+        "stream_socket_server": true,
+        "stream_socket_accept": true,
+        "socket_create": true,
+        "socket_create_listen": true,
+        "socket_connect": true,
+        "socket_send": true,
+        "socket_sendto": true,
+        "socket_sendmsg": true,
+        "curl_exec": true,
+        "curl_multi_exec": true,
+        "exec": true,
+        "passthru": true,
+        "shell_exec": true,
+        "system": true,
+        "popen": true,
+        "proc_open": true,
+        "pcntl_exec": true
+      },
+      "allow_url_fopen_disabled": true,
+      "allow_url_include_disabled": true,
+      "sendmail_path_disabled": true,
+      "adapter_selected": true,
+      "local_fifo_pair_type_owner_mode": true,
+      "purposes": {
+        "customer": {
+          "allowed_synthetic_policy": true,
+          "outside_allowlist_denied": true,
+          "cross_purpose_denied": true,
+          "outside_send_denied_before_transport": true,
+          "external_domain_denied": true
+        },
+        "staff": {
+          "allowed_synthetic_policy": true,
+          "outside_allowlist_denied": true,
+          "cross_purpose_denied": true,
+          "outside_send_denied_before_transport": true,
+          "external_domain_denied": true
+        }
+      },
+      "outbound_transport_calls": 0,
+      "receiver": {
+        "transport": "LOCAL_FIFO_RECEIVER",
+        "address_family": "NONE",
+        "tcp_listener": false,
+        "relay": false,
+        "forwarding": false,
+        "queue_or_spool": false,
+        "persistent_message_storage": false,
+        "directory_owner_matches_runtime": true,
+        "directory_mode_private": true,
+        "private_fifo_pairs_verified": true,
+        "channels_created": 1,
+        "accepted_by_purpose": {
+          "auth_code": 0,
+          "login_code": 0
+        },
+        "rejected": 0,
+        "protocol_errors": 0,
+        "native_calls": [],
+        "otp_storage": "RAM_ONLY",
+        "raw_mail_or_otp_exported": false
+      },
+      "native_call_source_pin_confirmed": true,
+      "scope": "PHP web-CGI transport capabilities plus closed FIFO receiver; no host-wide kernel firewall claim",
+      "observed_at_utc": "2026-12-05T21:34:02.586323+00:00",
+      "status": "PASS"
+    },
+    "safe_php_diagnostics": {
+      "sqlstates": [],
+      "vendor_numbers": [],
+      "labels": [],
+      "raw_log_exported": false,
+      "messages_paths_query_values_exported": false
+    },
+    "database_postconditions": {
+      "orders": [
+        {
+          "id": 1,
+          "number": "VS-261205-19058",
+          "status": "new",
+          "pay": "on_receipt"
+        }
+      ],
+      "counts": {
+        "orders": 1,
+        "items": 1,
+        "checkouts": 1,
+        "reserved_units": 1
+      },
+      "concurrency_test_repeated": false,
+      "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+    },
+    "native_http": {
+      "requests": 41,
+      "all_source_pins_match": true,
+      "unknown_includes": 0,
+      "fatal_requests": 0,
+      "profiles": [
+        [
+          "8.3.6",
+          "cgi-fcgi"
+        ]
+      ],
+      "included_source_paths_union": [
+        "admin2/_layout.php",
+        "admin2/index.php",
+        "admin2/login.php",
+        "api/v7/_biz_lib.php",
+        "api/v7/_lk_common.php",
+        "api/v7/_shop_lib.php",
+        "api/v7/admin-dash-shop.php",
+        "api/v7/admin-dash.php",
+        "api/v7/admin-login.php",
+        "api/v7/admin-sec.php",
+        "api/v7/lk-enter-lib.php",
+        "api/v7/lk-enter.php",
+        "api/v7/lk-pro-sitelink.php",
+        "api/v7/lk-register-lib.php",
+        "api/v7/shop.php",
+        "bootstrap.php",
+        "index.php",
+        "lib/VsCategoryPage.php",
+        "lib/VsOwnerCfg.php",
+        "lib/VsPublicBrowse.php",
+        "lib/VsPublicShell.php",
+        "lib/auth/VsAuthOriginalPolicy.php",
+        "lib/auth/VsPublicAuthAdapter.php",
+        "lib/bonus/VsBonusRead.php",
+        "lib/dash/VsAdminGuard.php",
+        "lib/dash/VsAdminSessionBridge.php",
+        "lib/dash/VsDash.php",
+        "lib/dash/VsDashAccess.php",
+        "lib/dash/VsDashLegacy.php",
+        "lib/dash/VsDashShop.php",
+        "lib/dash/config59.php",
+        "lib/prices-tariff.php",
+        "lib/shop/VsVerifiedContacts.php",
+        "lib_layout.php",
+        "templates/auth-original-page.php",
+        "templates/market.php"
+      ],
+      "traces": [
+        {
+          "event": "HTTP_FINISH",
+          "path": "/__qa746_preflight.php",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 0
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/login",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 8
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/assets/auth-original/original-shell.css",
+          "status": 404,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 8
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/assets/auth-original/theme-button.js",
+          "status": 404,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 8
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/auth/enter/send",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/auth/enter/check",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/market/",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/me",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/cart-count",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/fav-ids",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/tree",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/home",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/market/p/32055/",
+          "status": 301,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/market/p/qa32-32055/",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/me",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/fav-ids",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/cart-count",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/product",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/reviews",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/questions",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/cart-set",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/cart-count",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/reviews",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/questions",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/cart",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/quote",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/checkout",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/cart-count",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/checkout-info",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/summary",
+          "status": 404,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 5
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/api/v7/shop/orders",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": true,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 14
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/login.php",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 12
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/login",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": false,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/login",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 13
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/dash",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 16
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/dash",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 16
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/dash",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 16
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/dash-shop",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 18
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/sec",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 15
+        },
+        {
+          "event": "HTTP_FINISH",
+          "path": "/admin2/api/dash-shop",
+          "status": 200,
+          "sapi": "cgi-fcgi",
+          "php": "8.3.6",
+          "source_pins_match": true,
+          "unknown_includes": 0,
+          "fatal_type": null,
+          "customer_authenticated": false,
+          "staff_authenticated": true,
+          "adapter_selected": true,
+          "included_source_count": 18
+        }
+      ],
+      "traces_truncated": false,
+      "environment_PASS_scope": "input/runtime/local delivery only; browser scenarios have independent step statuses"
+    },
+    "mail_events": [
+      {
+        "event": "MAIL_DENIED",
+        "purpose": "auth_code",
+        "reason": "RECIPIENT_OR_PURPOSE",
+        "before_transport": true
+      },
+      {
+        "event": "MAIL_DENIED",
+        "purpose": "login_code",
+        "reason": "RECIPIENT_OR_PURPOSE",
+        "before_transport": true
+      },
+      {
+        "event": "MAIL_RESULT",
+        "purpose": "auth_code",
+        "accepted": true,
+        "transport": "LOCAL_FIFO_RECEIVER",
+        "native_callers": [
+          "vsMailSystem",
+          "vseMailSend",
+          "vsaoNativeMailCodeSend",
+          "vsaoWithMailLocks",
+          "vseMailCodeSend",
+          "require"
+        ],
+        "source_caller_pin_match": true
+      },
+      {
+        "event": "MAIL_RESULT",
+        "purpose": "login_code",
+        "accepted": true,
+        "transport": "LOCAL_FIFO_RECEIVER",
+        "native_callers": [
+          "vsMailSystem",
+          "vsdMailSystem",
+          "vsdCodeSend",
+          "require"
+        ],
+        "source_caller_pin_match": true
+      }
+    ],
+    "mail_receiver": {
+      "transport": "LOCAL_FIFO_RECEIVER",
+      "address_family": "NONE",
+      "tcp_listener": false,
+      "relay": false,
+      "forwarding": false,
+      "queue_or_spool": false,
+      "persistent_message_storage": false,
+      "directory_owner_matches_runtime": true,
+      "directory_mode_private": true,
+      "private_fifo_pairs_verified": true,
+      "channels_created": 41,
+      "accepted_by_purpose": {
+        "auth_code": 1,
+        "login_code": 1
+      },
+      "rejected": 0,
+      "protocol_errors": 0,
+      "native_calls": [
+        {
+          "purpose": "auth_code",
+          "native_callers": [
+            "vsMailSystem",
+            "vseMailSend",
+            "vsaoNativeMailCodeSend",
+            "vsaoWithMailLocks",
+            "vseMailCodeSend",
+            "require"
+          ],
+          "accepted": true
+        },
+        {
+          "purpose": "login_code",
+          "native_callers": [
+            "vsMailSystem",
+            "vsdMailSystem",
+            "vsdCodeSend",
+            "require"
+          ],
+          "accepted": true
+        }
+      ],
+      "otp_storage": "RAM_ONLY",
+      "raw_mail_or_otp_exported": false
+    },
+    "gateway": {
+      "application_route_delta_pinned": true,
+      "requests": 175,
+      "rows": [
+        {
+          "method": "GET",
+          "path": "/login",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/auth-original/logo-text.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 8816,
+            "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/auth-original/vs-ui-original.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 25359,
+            "sha256": "268294fb1e02ec02a58466f6ea315b64e028e4242cc367f5f10b6d390b3201d3",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/auth-original/logo-text-light.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 15130,
+            "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-enter.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 36542,
+            "sha256": "aceee0e1b31c352337a3c6c1b01458f64669d6bb32972f338f41cb8c8fb78a16",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/auth-original/original-shell.css",
+          "status": 404,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/auth-original/theme-button.js",
+          "status": 404,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "POST",
+          "path": "/api/v7/auth/enter/send",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "POST",
+          "path": "/api/v7/auth/enter/check",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/market/",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-ui.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 16157,
+            "sha256": "54ce13d394f2f0fe616b83c6437a6d5e2ca8f84114dafbd1f2896616f39ecc8a",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/home-a.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 42425,
+            "sha256": "417bba926aee24932e3c408e661240fde90674f1e1bf24b623092684c19eef2e",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-unified-style.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 12576,
+            "sha256": "86ed472f92090a81cbf18a595dceec6c6e92b88a7b50280fda5967c167eb9f88",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/css/vs-site38.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 30373,
+            "sha256": "562e2b1e1b0c4ca13cbd83dc2678e58735b0a78a63a5870554f96c549a969845",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-lk-core.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 50304,
+            "sha256": "6677cbc0dbe1b574c06a5cdc7180446d1989a1bfb35d4f26a579832599ba8707",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-suggest.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 11188,
+            "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-acct.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2315,
+            "sha256": "2b0df55c0bf4a2251c6dae74ae99074c09f7037c4f587200c1a15f48691ba56e",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-fav.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 4338,
+            "sha256": "ef0d0f79629c1f451ee8430be95d0ca868b190a318820d136771fc41bfa43d16",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-infeed.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 1237,
+            "sha256": "e6ffce6a6f36901e9f21f14e6a70207392ce2b32000bc23a41bc5679b75897fd",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/css/vs-theme-fix.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 9231,
+            "sha256": "0392373db09ebc9275af039c750e0529ad40587bfac266f34bc639cb84cdcd83",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-pick.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2647,
+            "sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-gallery.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2798,
+            "sha256": "eee9d2f4c66a414e206fc78d3e998163660398b65d7a07bab8b6b6a1448d24e2",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-lk-core.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 49262,
+            "sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-call.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2175,
+            "sha256": "2d73dc75b435fd23ad309ba5f18118dbd667e19bd4dfdcf9cd9b23f31b64470c",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-shop.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 31012,
+            "sha256": "0f25255962dfaa7fff9c74e5273b20dd6b301f3798ef4be0028cd474c1f4fae2",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-suggest.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 63798,
+            "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/js/vs-site38.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 13654,
+            "sha256": "acd0ff3cc9e0de774c0d40e889db736d6b64fb5b275fe0b5e1044c347e888f04",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-city-boot.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2440,
+            "sha256": "b57e641ea4ed4ba08409f568ef51af348ab7a62a79434d68da65bd5513b69ee0",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-lk-core.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 71026,
+            "sha256": "d9429c3df11796991ba9006185144557c99ae9ef132a90fd59a2be06fca77848",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-pick.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 14462,
+            "sha256": "3d4e199552c343cd4892824e82582b3f53c9bb2ae5041f972a5e7e70dfdaadad",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-gallery.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 7759,
+            "sha256": "99e9c8c02e61f7dd5b67297038d0e37f9db14ed4acfd11f204696977fe747c02",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-call.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 9385,
+            "sha256": "9cce3d0abe003bb7bebf4e04728e86e7c323ce51cfdf6d7703e936de8cc578f5",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-shop.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 138590,
+            "sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/vkvideo-logo.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 762,
+            "sha256": "b4ef19ed1781aaab83534fab1924c8ab3cb245445e3e123dba26fab67fc35bc8",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/rutube-logo.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 762,
+            "sha256": "d271433e7ef7d4e4675dd6a1f33008254996549861b04d5f7dae4c6ed627174b",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-rustore.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 1239,
+            "sha256": "dfe6b70dfb7ee68b44ac625b92a08311c8ac69c434809e66fd06e23a8ffed610",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-appgallery.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 1467,
+            "sha256": "997c9ced55297e71ee1429465685624f9a72302310509bd62d1ba8ab72a02790",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-appstore.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 3241,
+            "sha256": "830a29325498c8d7a4140f6abc0bc1d91e3693f92321b60a1d267b36271470ea",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-googleplay.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 534,
+            "sha256": "4277a35ec9954283d5537cf069cb142a6933704938b9b33fea2658d85dc08dd4",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-galaxy.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2690,
+            "sha256": "dbf3a77d33c8e1def64b46e23e68480d4960a037381c590581b0e4a951ae7a6b",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/theme-boot.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 1978,
+            "sha256": "3cb39b293a3ded453ba5db1586d24e19f048c7d749ee09d028343ae001ac7cf9",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-ui.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 28174,
+            "sha256": "ccba333234542ae3f46b674a817488724e29b0ad3cc4abece796018824e05864",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-acct.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2768,
+            "sha256": "f73f3c929125de561f1d41c83d6d6bf52d7d0ee90727c293080317eda4a0f083",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/logo-text.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 8816,
+            "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/vk-logo.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 759,
+            "sha256": "1811053dc0f3b262fe387618d3497f596aa7caff78f4bf8ea792c16c36a67ac2",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/telegram-logo.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 1546,
+            "sha256": "8c7ce44ab84c5b5f01b8f116837a5487ca79a1291c03f5e2c52b783d6996375c",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/logo-text-light.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 15130,
+            "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/api/v7/shop/me",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/api/v7/shop/cart-count",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/api/v7/shop/fav-ids",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/api/v7/shop/tree",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/api/v7/shop/home",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/uploads/biz/p/qa32-sample.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 448,
+            "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/market/p/32055/",
+          "status": 301,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/market/p/qa32-32055/",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/assets/home-a.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 42425,
+            "sha256": "417bba926aee24932e3c408e661240fde90674f1e1bf24b623092684c19eef2e",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-ui.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 16157,
+            "sha256": "54ce13d394f2f0fe616b83c6437a6d5e2ca8f84114dafbd1f2896616f39ecc8a",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-unified-style.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 12576,
+            "sha256": "86ed472f92090a81cbf18a595dceec6c6e92b88a7b50280fda5967c167eb9f88",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-lk-core.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 50304,
+            "sha256": "6677cbc0dbe1b574c06a5cdc7180446d1989a1bfb35d4f26a579832599ba8707",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-suggest.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 11188,
+            "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/css/vs-site38.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 30373,
+            "sha256": "562e2b1e1b0c4ca13cbd83dc2678e58735b0a78a63a5870554f96c549a969845",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-acct.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2315,
+            "sha256": "2b0df55c0bf4a2251c6dae74ae99074c09f7037c4f587200c1a15f48691ba56e",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-fav.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 4338,
+            "sha256": "ef0d0f79629c1f451ee8430be95d0ca868b190a318820d136771fc41bfa43d16",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-infeed.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 1237,
+            "sha256": "e6ffce6a6f36901e9f21f14e6a70207392ce2b32000bc23a41bc5679b75897fd",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/css/vs-theme-fix.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 9231,
+            "sha256": "0392373db09ebc9275af039c750e0529ad40587bfac266f34bc639cb84cdcd83",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-lk-core.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 49262,
+            "sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-pick.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2647,
+            "sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-call.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2175,
+            "sha256": "2d73dc75b435fd23ad309ba5f18118dbd667e19bd4dfdcf9cd9b23f31b64470c",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-gallery.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2798,
+            "sha256": "eee9d2f4c66a414e206fc78d3e998163660398b65d7a07bab8b6b6a1448d24e2",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/css/vs-shop.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 31012,
+            "sha256": "0f25255962dfaa7fff9c74e5273b20dd6b301f3798ef4be0028cd474c1f4fae2",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/js/vs-site38.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 13654,
+            "sha256": "acd0ff3cc9e0de774c0d40e889db736d6b64fb5b275fe0b5e1044c347e888f04",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-suggest.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 63798,
+            "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-lk-core.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 71026,
+            "sha256": "d9429c3df11796991ba9006185144557c99ae9ef132a90fd59a2be06fca77848",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-city-boot.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2440,
+            "sha256": "b57e641ea4ed4ba08409f568ef51af348ab7a62a79434d68da65bd5513b69ee0",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-pick.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 14462,
+            "sha256": "3d4e199552c343cd4892824e82582b3f53c9bb2ae5041f972a5e7e70dfdaadad",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/rutube-logo.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 762,
+            "sha256": "d271433e7ef7d4e4675dd6a1f33008254996549861b04d5f7dae4c6ed627174b",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-appstore.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 3241,
+            "sha256": "830a29325498c8d7a4140f6abc0bc1d91e3693f92321b60a1d267b36271470ea",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-googleplay.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 534,
+            "sha256": "4277a35ec9954283d5537cf069cb142a6933704938b9b33fea2658d85dc08dd4",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-galaxy.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2690,
+            "sha256": "dbf3a77d33c8e1def64b46e23e68480d4960a037381c590581b0e4a951ae7a6b",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/telegram-logo.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 1546,
+            "sha256": "8c7ce44ab84c5b5f01b8f116837a5487ca79a1291c03f5e2c52b783d6996375c",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-rustore.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 1239,
+            "sha256": "dfe6b70dfb7ee68b44ac625b92a08311c8ac69c434809e66fd06e23a8ffed610",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/logo-text.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 8816,
+            "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/vk-logo.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 759,
+            "sha256": "1811053dc0f3b262fe387618d3497f596aa7caff78f4bf8ea792c16c36a67ac2",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/stores/store-appgallery.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 1467,
+            "sha256": "997c9ced55297e71ee1429465685624f9a72302310509bd62d1ba8ab72a02790",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-gallery.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 7759,
+            "sha256": "99e9c8c02e61f7dd5b67297038d0e37f9db14ed4acfd11f204696977fe747c02",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/vkvideo-logo.svg",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 762,
+            "sha256": "b4ef19ed1781aaab83534fab1924c8ab3cb245445e3e123dba26fab67fc35bc8",
+            "content_type": "image/svg+xml"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-call.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 9385,
+            "sha256": "9cce3d0abe003bb7bebf4e04728e86e7c323ce51cfdf6d7703e936de8cc578f5",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/js/vs-shop.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 138590,
+            "sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/theme-boot.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 1978,
+            "sha256": "3cb39b293a3ded453ba5db1586d24e19f048c7d749ee09d028343ae001ac7cf9",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-ui.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 28174,
+            "sha256": "ccba333234542ae3f46b674a817488724e29b0ad3cc4abece796018824e05864",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/vs-acct.min.js",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 2768,
+            "sha256": "f73f3c929125de561f1d41c83d6d6bf52d7d0ee90727c293080317eda4a0f083",
+            "content_type": "text/javascript"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/assets/img/logo-text-light.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 15130,
+            "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/api/v7/shop/me",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/api/v7/shop/cart-count",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/api/v7/shop/fav-ids",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/api/v7/shop/product",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/uploads/biz/p/qa32-sample.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 448,
+            "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/api/v7/shop/reviews",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "GET",
+          "path": "/api/v7/shop/questions",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        },
+        {
+          "method": "POST",
+          "path": "/api/v7/shop/cart-set",
+          "status": 200,
+          "dispatch": "NATIVE_INDEX",
+          "native_error_label": null,
+          "static": null
+        }
+      ],
+      "rows_truncated": true,
+      "changed_static_assets": [
+        {
+          "method": "GET",
+          "path": "/uploads/biz/p/qa32-sample.webp",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 448,
+            "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+            "content_type": "image/webp"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 37392,
+            "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+            "content_type": "text/css"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/viksale-logo-text-293x88.png",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 28332,
+            "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+            "content_type": "image/png"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 21173,
+            "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+            "content_type": "image/png"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/admin2/assets/vs-dash-shop.min.css",
+          "status": 200,
+          "dispatch": "PINNED_STATIC",
+          "native_error_label": null,
+          "static": {
+            "bytes": 18361,
+            "sha256": "bd1d33b8238cfe75c4155d2921a90fb10e4ff2dc9b8f085bb25da9a5bff3aa44",
+            "content_type": "text/css"
+          }
+        }
+      ],
+      "errors": [],
+      "error_diagnostics": [],
+      "listener_queue_size": 128,
+      "tls_handshake_in_worker": true,
+      "tls_handshake_timeout_seconds": 8,
+      "native_index_unchanged": true,
+      "missing_api_routes_added": false,
+      "direct_handler_fallbacks_added": false
+    },
+    "source_after_run": {
+      "files": 141,
+      "all_exact": true,
+      "compared_to": "QA747_NATIVE_CANDIDATE_PLUS_EXPLICIT_SYNTHETIC_MEDIA"
+    },
+    "cleanup": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true,
+      "staging_removed": true,
+      "completed": true
+    },
+    "finished_utc": "2026-12-05T21:34:26.633642+00:00",
+    "evidence_retention": {
+      "frame_limit_bytes": 65536,
+      "payload_limit_bytes": 60000,
+      "duplicate_changed_asset_rows_removed": 4,
+      "gateway_rows_removed": 0,
+      "native_trace_rows_removed": 0,
+      "critical_aggregates_preserved": true
+    }
+  },
+  "browser_exit_code": 0,
+  "native_exit_code": 0,
+  "chrome_job_cleanup_ok": true,
+  "finished_at_utc": "2026-12-05T21:34:40.216361+00:00"
+}

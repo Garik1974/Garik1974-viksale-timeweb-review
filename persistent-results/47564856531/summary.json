@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-05T20:21:19.369988+00:00",
+  "finished_at_utc": "2026-12-05T20:25:10.541612+00:00",
+  "total_duration_seconds": 231.167,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "qa746-shop-login-browser-20261205-002",
+      "name": "QA746 real Chrome native customer and staff login; local-only mail; synthetic COD order",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 2,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 231.142,
+      "started_at_utc": "2026-12-05T20:21:19.393728+00:00",
+      "finished_at_utc": "2026-12-05T20:25:10.539585+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\Garik1974-viksale-timeweb-review\\Garik1974-viksale-timeweb-review\\cloud-sandbox-output\\tasks\\qa746-shop-login-browser-20261205-002\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/qa746-shop-login-browser-20261205-002/workspace",
+      "stdout": "tasks/qa746-shop-login-browser-20261205-002/stdout.log",
+      "stderr": "tasks/qa746-shop-login-browser-20261205-002/stderr.log",
+      "artifacts": [
+        "tasks/qa746-shop-login-browser-20261205-002/artifacts/QA746-EXECUTOR-RESULT.json"
+      ],
+      "error": "Task process exited with code 2.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

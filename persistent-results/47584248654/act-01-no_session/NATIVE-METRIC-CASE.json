@@ -1,0 +1,173 @@
+{
+    "schema": "viksale.qa7410.metric-case/v1",
+    "case": "ACT-01",
+    "variant": "no_session",
+    "status": "PASS",
+    "started_utc": "2026-12-05T23:47:44Z",
+    "steps": [
+        {
+            "step": "PINNED_INPUTS",
+            "started_utc": "2026-12-05T23:47:44Z",
+            "status": "PASS",
+            "facts": {
+                "manifest_sha256": "a59991be0f63f4e34edbd5e317223b9de5a6b0fff0c569e7b50da21df73b399c",
+                "plan_sha256": "5a16580452ed16a8acd5389552dfd8e1231bf451478978393368e3bdc8fbc689",
+                "schema_sha256": "54c1c234aef432c395b2c24982c4f48d9c303c01ccf941e783ba2fbc2e3fd7d1",
+                "prior_freeze_sha256": "876900a665a376e6d2be3c0b8eaa0877a4b87992236c133340653d000a3bebc0",
+                "native_sources_exact": 4
+            },
+            "finished_utc": "2026-12-05T23:47:44Z"
+        },
+        {
+            "step": "RUNTIME_CAPABILITY",
+            "started_utc": "2026-12-05T23:47:44Z",
+            "status": "PASS",
+            "facts": {
+                "php": "8.3.6",
+                "sapi": "cli",
+                "pdo_mysql": true,
+                "mbstring": true,
+                "url_io_disabled": true,
+                "network_mail_process_functions_disabled": true,
+                "network_namespace_receipt": "REQUIRED_FROM_ROOT_WRAPPER"
+            },
+            "finished_utc": "2026-12-05T23:47:44Z"
+        },
+        {
+            "step": "EXACT_UNIX_SOCKET_EMPTY_DATABASE",
+            "started_utc": "2026-12-05T23:47:44Z",
+            "status": "PASS",
+            "facts": {
+                "name": "qa7410_m_act_no_session_0ecc96e441e8",
+                "transport": "UNIX_SOCKET",
+                "preexisting_tables": 0,
+                "mysql_version": "8.0.46-0ubuntu0.24.04.5"
+            },
+            "finished_utc": "2026-12-05T23:47:44Z"
+        },
+        {
+            "step": "EXACT_SELECTED_NATIVE_CREATE_BLOCKS",
+            "started_utc": "2026-12-05T23:47:44Z",
+            "status": "PASS",
+            "facts": {
+                "tables": [
+                    "vs_dash_online",
+                    "vs_dash_seen_day"
+                ],
+                "blocks": [
+                    {
+                        "table": "vs_dash_online",
+                        "statement_sha256": "4f71b52e10db06f9df63fd4cbdcb7450f49512a18e87e8bbb126406866c59800"
+                    },
+                    {
+                        "table": "vs_dash_seen_day",
+                        "statement_sha256": "c67affff3cb9f91a0fc23c2c7cf4e65fe7fc6b4ec4a2389fd89512f0838bacd7"
+                    }
+                ],
+                "package_sql_executed": false
+            },
+            "finished_utc": "2026-12-05T23:47:44Z"
+        },
+        {
+            "step": "LOAD_EXACT_NATIVE_FUNCTIONS",
+            "started_utc": "2026-12-05T23:47:44Z",
+            "status": "PASS",
+            "facts": {
+                "native_function_sources_loaded": 2,
+                "app_bootstrap_loaded": false,
+                "private_fixture_only": true
+            },
+            "finished_utc": "2026-12-05T23:47:44Z"
+        },
+        {
+            "step": "ACT_NO_SESSION_NATIVE_GUARD",
+            "started_utc": "2026-12-05T23:47:44Z",
+            "status": "PASS",
+            "facts": {
+                "online_ok": true,
+                "seen_ok": true,
+                "guest_rows": 0,
+                "user_rows": 0,
+                "online_rows": 0,
+                "seen_today": 0
+            },
+            "finished_utc": "2026-12-05T23:47:44Z"
+        },
+        {
+            "step": "FINAL_MODULE_BOUNDARY",
+            "started_utc": "2026-12-05T23:47:44Z",
+            "status": "PASS",
+            "facts": {
+                "selected_table_set_exact": true,
+                "auth_fixture_added": false,
+                "application_bootstrap_loaded": false,
+                "clock_day_stable": true,
+                "native_stdout_bytes": 0
+            },
+            "finished_utc": "2026-12-05T23:47:44Z"
+        }
+    ],
+    "stop": null,
+    "plan_commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+    "candidate_tree_reference": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "application_candidate_acceptance": false,
+    "new_authentication_or_role_fixture": false,
+    "network_mail_payment_cron_browser_consent_execution": false,
+    "observations": {
+        "native_log": {
+            "lines": 0,
+            "classes": [],
+            "unclassified": 0,
+            "expected_absent_source_errors": 0
+        }
+    },
+    "warnings": [],
+    "source_after": [
+        {
+            "path": "src/lib/dash/VsDash.php",
+            "exact": true,
+            "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571"
+        },
+        {
+            "path": "src/lib/dash/config59.php",
+            "exact": true,
+            "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204"
+        },
+        {
+            "path": "src/lib/growth/Stat.php",
+            "exact": true,
+            "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b"
+        },
+        {
+            "path": "src/lib/growth/Core.php",
+            "exact": true,
+            "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a"
+        }
+    ],
+    "private_cleanup": {
+        "status": "PASS",
+        "scope": "Only executor-owned session/spool/www/error-log paths; root drops exact owned DB instance separately."
+    },
+    "runtime": {
+        "php": "8.3.6",
+        "sapi": "cli",
+        "pdo_mysql": true,
+        "mbstring": true,
+        "url_io_disabled": true,
+        "network_mail_process_functions_disabled": true,
+        "network_namespace_receipt": "REQUIRED_FROM_ROOT_WRAPPER"
+    },
+    "db": {
+        "name": "qa7410_m_act_no_session_0ecc96e441e8",
+        "transport": "UNIX_SOCKET",
+        "preexisting_tables": 0,
+        "mysql_version": "8.0.46-0ubuntu0.24.04.5"
+    },
+    "finished_utc": "2026-12-05T23:47:44Z",
+    "sources": {
+        "manifest_sha256": "a59991be0f63f4e34edbd5e317223b9de5a6b0fff0c569e7b50da21df73b399c",
+        "plan_sha256": "5a16580452ed16a8acd5389552dfd8e1231bf451478978393368e3bdc8fbc689",
+        "schema_sha256": "54c1c234aef432c395b2c24982c4f48d9c303c01ccf941e783ba2fbc2e3fd7d1",
+        "native_origin_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48"
+    }
+}

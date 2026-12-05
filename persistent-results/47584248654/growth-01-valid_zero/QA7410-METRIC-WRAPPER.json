@@ -1,0 +1,43 @@
+{
+  "schema": "viksale.qa7410.metric-wrapper/v1",
+  "case": "GROWTH-01",
+  "variant": "valid_zero",
+  "status": "PASS",
+  "started_utc": "2026-12-05T23:48:08.064769+00:00",
+  "checkout_commit": "07145da6f87e692db53eb941e295d3ceb44b3478",
+  "fresh_server_per_variant": true,
+  "fresh_database_per_variant": true,
+  "network_transport": "UNIX_SOCKET_SKIP_NETWORKING",
+  "external_mail_sent": 0,
+  "installations": 0,
+  "application_integration_claimed": false,
+  "ten_unproven_metrics": "UNAVAILABLE_UNCHANGED",
+  "phase": "EXACT_NATIVE_PHP_MODULE_CASE",
+  "database": {
+    "name": "qa7410_m_growth_valid_zero_4ba03727ec49",
+    "fresh_datadir": true,
+    "transport": "UNIX_SOCKET",
+    "skip_networking": true,
+    "mysql_version": "8.0.46-0ubuntu0.24.04.5",
+    "preexisting_tables": 0
+  },
+  "php_return_code": 0,
+  "native_result": {
+    "path": "NATIVE-METRIC-CASE.json",
+    "bytes": 9223,
+    "sha256": "c696c2a740724c93301fb1d4782bb3839da8f55281a373929c6f389fe5461f63",
+    "status": "PASS",
+    "step_count": 9,
+    "stop": null
+  },
+  "cleanup": {
+    "database_created": true,
+    "database_drop_verified": true,
+    "php_stopped": true,
+    "mysql_stopped": true,
+    "private_ownership_established": true,
+    "owned_datadir_private_tree_removed": true,
+    "completed": true
+  },
+  "finished_utc": "2026-12-05T23:48:11.796597+00:00"
+}

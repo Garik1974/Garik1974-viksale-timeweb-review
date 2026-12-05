@@ -1,0 +1,110 @@
+{
+  "schema": "viksale.qa7410.no-install-preflight/v1",
+  "status": "BLOCKED",
+  "started_utc": "2026-12-05T23:47:10.460631+00:00",
+  "installations": 0,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "original_inbox_dispatcher_used": false,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "request": "qa7410-requests/qa7410-checks-20261206-001.json",
+  "checkout_commit": "07145da6f87e692db53eb941e295d3ceb44b3478",
+  "capabilities": {
+    "status": "PASS",
+    "scope": "READ_ONLY_EXISTING_COMPONENTS_AND_PHP_CLI_ONLY",
+    "components": {
+      "php_cli": {
+        "path": "/usr/bin/php8.3",
+        "exists": true,
+        "version": "PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)"
+      },
+      "php_cgi": {
+        "path": "/usr/bin/php-cgi8.3",
+        "exists": true,
+        "version": "PHP 8.3.6 (cgi-fcgi) (built: Nov 18 2026 23:42:07)"
+      },
+      "mysql": {
+        "path": "/usr/bin/mysql",
+        "exists": true,
+        "version": "/usr/bin/mysql  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+      },
+      "mysqld": {
+        "path": "/usr/sbin/mysqld",
+        "exists": true,
+        "version": "/usr/sbin/mysqld  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+      },
+      "openssl": {
+        "path": "/usr/bin/openssl",
+        "exists": true,
+        "version": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)"
+      },
+      "python": {
+        "path": "/usr/bin/python3",
+        "exists": true
+      },
+      "unshare": {
+        "path": "/usr/bin/unshare",
+        "exists": true
+      },
+      "ip": {
+        "path": "/usr/sbin/ip",
+        "exists": true
+      },
+      "chrome": {
+        "path": "/usr/bin/google-chrome",
+        "exists": true,
+        "version": "Google Chrome 158.0.8127.88"
+      },
+      "chromedriver": {
+        "path": "/usr/bin/chromedriver",
+        "exists": true,
+        "version": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})"
+      }
+    },
+    "installations": 0,
+    "downloads": 0,
+    "services_started": 0,
+    "database_writes": 0,
+    "browser_launched": false,
+    "web_cgi_profile_tested": false,
+    "chrome_driver_session_tested": false,
+    "stage": "COMPLETE",
+    "php_explicit_ini_profile": {
+      "version": "8.3.6",
+      "sapi": "cli",
+      "required": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "sodium_secretbox": true
+    },
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "python_version": "3.12.3"
+  },
+  "execution": {
+    "status": "BLOCKED",
+    "primary_sha256": "bc18ea7dee6ac601e99dbd00586bf920aa0611eaba2febde622c18d98c2f6906",
+    "primary_bytes": 14541,
+    "case_count": 11,
+    "return_code": 2
+  },
+  "reason": "EXECUTION_SCENARIOS_BLOCKED",
+  "finished_utc": "2026-12-05T23:48:11.825344+00:00"
+}

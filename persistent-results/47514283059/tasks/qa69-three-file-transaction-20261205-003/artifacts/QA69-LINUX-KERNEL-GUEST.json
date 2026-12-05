@@ -1,0 +1,185 @@
+{
+  "schema": "viksale.qa69.full-linux-guest/v1",
+  "status": "PASS",
+  "phase": "FINISHED",
+  "full_linux_kernel": true,
+  "guest_tmpfs": true,
+  "qemu_cleanup_ok": true,
+  "private_cleanup_ok": true,
+  "harness_exitcode": 0,
+  "harness_result": {
+    "application_tests_executed": false,
+    "case_count": 2,
+    "cases": {
+      "existing_probe_refused_without_changes": {
+        "all_fixture_bytes_and_identities_unchanged": true,
+        "creation_attempted": false,
+        "private_marker_bytes_written": 0,
+        "probe_status": "BLOCKED_PRIVATE_RENAME_CAPABILITY",
+        "reason": "PROBE_DIRECTORY_EXISTS",
+        "rename_calls": 0,
+        "stages": [],
+        "status": "PASS"
+      },
+      "private_three_call_sequence": {
+        "filesystem_class": "TMPFS",
+        "final_a_absent_b_is_A_c_is_B": true,
+        "old_marker_classification": "INITIAL_A_B",
+        "private_marker_bytes_written": 12,
+        "probe_directory_retained_until_fixture_cleanup": true,
+        "probe_status": "PASS_PRIVATE_RENAME_CAPABILITY",
+        "rename_calls": 3,
+        "scope_flags_verified": true,
+        "stages": [
+          {
+            "errno": 17,
+            "flag": 1,
+            "postcondition": true,
+            "return_code": -1,
+            "stage": "NOREPLACE_EXISTING"
+          },
+          {
+            "errno": 0,
+            "flag": 2,
+            "postcondition": true,
+            "return_code": 0,
+            "stage": "EXCHANGE"
+          },
+          {
+            "errno": 0,
+            "flag": 1,
+            "postcondition": true,
+            "return_code": 0,
+            "stage": "NOREPLACE_ABSENT"
+          }
+        ],
+        "status": "PASS",
+        "three_target_and_old_backup_sentinels_unchanged": true
+      }
+    },
+    "cleanup": {
+      "own_private_roots_removed": true
+    },
+    "fixture_count": 1,
+    "installer_executed": false,
+    "os_functions_monkeypatched": false,
+    "phase": "FINISHED",
+    "php_sql_auth_http_mail_executed": false,
+    "private_fixture_values_or_hashes_exported": false,
+    "probe_cases_completed": true,
+    "probe_observation": {
+      "final_phase": "FINAL_CLOSE_4",
+      "private_marker_bytes_written": 12,
+      "probe_directory_created": true,
+      "probe_directory_creation_attempted": true,
+      "probe_directory_retained": true,
+      "rename_calls": 3,
+      "stages": [
+        {
+          "errno": 17,
+          "flag": 1,
+          "postcondition": true,
+          "return_code": -1,
+          "stage": "NOREPLACE_EXISTING"
+        },
+        {
+          "errno": 0,
+          "flag": 2,
+          "postcondition": true,
+          "return_code": 0,
+          "stage": "EXCHANGE"
+        },
+        {
+          "errno": 0,
+          "flag": 1,
+          "postcondition": true,
+          "return_code": 0,
+          "stage": "NOREPLACE_ABSENT"
+        }
+      ],
+      "status": "PASS_PRIVATE_RENAME_CAPABILITY"
+    },
+    "probe_source_sha256": "e68b7a6c23cf00cae58ba2cd32f0802ea89771bf536c3500c5366179e8bf108c",
+    "production_cli_executed": false,
+    "profile": "Private three-call rename probe in full Linux QEMU TCG guest; tmpfs fixture",
+    "python_version": "3.12.3",
+    "rename_calls": 3,
+    "repeat_probe_observation": {
+      "failed_phase": "NEW_PROBE_ABSENCE",
+      "final_phase": "FINAL_CLOSE_2",
+      "private_marker_bytes_written": 0,
+      "probe_directory_created": false,
+      "probe_directory_creation_attempted": false,
+      "probe_directory_retained": true,
+      "reason": "PROBE_DIRECTORY_EXISTS",
+      "rename_calls": 0,
+      "stages": [],
+      "status": "BLOCKED_PRIVATE_RENAME_CAPABILITY"
+    },
+    "schema": "viksale.qa69.private-rename-probe-tests/v1",
+    "secrets_emitted": false,
+    "status": "PASS",
+    "timeweb_requests": 0
+  },
+  "secrets_emitted": false,
+  "timeweb_requests": 0,
+  "php_sql_auth_http_mail_executed": false,
+  "probe_executed_in_wsl_parent": false,
+  "installer_executed": false,
+  "workload": "PRIVATE_RENAME_PROBE",
+  "acceleration": "TCG_SINGLE_THREAD",
+  "guest_network_devices": 0,
+  "guest_shared_mounts": 0,
+  "guest_disk_images": 0,
+  "windows_features_changed": false,
+  "source_pins": {
+    "diagnostics/probe_private_rename.py": [
+      18755,
+      "e68b7a6c23cf00cae58ba2cd32f0802ea89771bf536c3500c5366179e8bf108c"
+    ],
+    "harness/run.py": [
+      14808,
+      "2e9a78f0038e21a56d2e9a65aae0e18ce7516c3dfe29e86e55413acf028e83a3"
+    ]
+  },
+  "installed_package_versions": {
+    "busybox-static": "1:1.36.1-6ubuntu3.1",
+    "libpython3.12-stdlib": "3.12.3-1ubuntu0.18",
+    "python3.12": "3.12.3-1ubuntu0.18",
+    "qemu-system-x86": "1:8.2.2+ds-0ubuntu1.20"
+  },
+  "kernel_package": {
+    "name": "linux-image-6.8.0-155-generic",
+    "version": "6.8.0-155.155",
+    "deb_sha256": "eab1d540837a2c00ef51d32292eeaebff4513356c8de77de90889c989b1723fd",
+    "image_bytes": 15124872,
+    "image_sha256": "83c9ad01c3198d234cdf451e416bb10f969c369b04855be1b5bcf9133b0c13cd",
+    "release": "6.8.0-155-generic"
+  },
+  "qemu_binary_sha256": "774bfda7b6e41beece5b3abff3568b08b268e0df126eb3b301c1d533a25f2510",
+  "apt_authenticated_metadata_required": true,
+  "kernel_package_installed": false,
+  "initramfs": {
+    "private": true,
+    "member_count": 718,
+    "uncompressed_content_bytes": 47682014,
+    "seed_exported": false,
+    "image_exported": false,
+    "device_nodes_created_on_host": false
+  },
+  "qemu_exitcode": 0,
+  "guest_phase": "FINISHED",
+  "kernel_release": "6.8.0-155-generic",
+  "last_tool": "qemu-system-x86_64",
+  "last_tool_exitcode": 0,
+  "boot_diagnostics": {
+    "result_marker_seen": true,
+    "init_missing_marker": false,
+    "kernel_panic_marker": false,
+    "dynamic_loader_marker": false,
+    "init_mount_block_marker": false,
+    "qemu_acceleration_error_marker": false,
+    "output_limit_hit": false,
+    "timeout_hit": false
+  }
+}

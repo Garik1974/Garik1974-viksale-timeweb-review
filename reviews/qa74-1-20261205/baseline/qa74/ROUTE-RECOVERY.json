@@ -1,0 +1,36 @@
+{
+  "schema": "viksale.qa74.authorized-read-route/v1",
+  "baseline_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+  "target_host": "viksale-review-cc131013.tw1.ru",
+  "status": "PASS",
+  "route": "EXISTING_CONNECTED_EDGE_AUTHENTICATED_TIMEWEB_PANEL_TO_SSH_CONSOLE",
+  "recovery": "FRESH_AGENT_TAB_IN_THE_SAME_SELECTED_CONNECTED_BROWSER",
+  "previous_user_tabs": "CONTROL_TIMEOUTS_NOT_SITE_EVIDENCE",
+  "credentials_requested_in_chat": false,
+  "new_credentials_or_permissions_created": false,
+  "browser_security_flags_changed": false,
+  "site_handler_called": false,
+  "cloud_agent_jobs_submitted": false,
+  "old_actions_empty_value_interpretation": "NO_AUTHENTICATED_TARGET_REQUEST_IN_THAT_RUN_ONLY",
+  "site_handler_reason_not_used": "REVIEWED_BOOTSTRAP_ENSURE_MIGRATE_AND_SITEFILES_GC_HAVE_POSSIBLE_PERSISTENT_SIDE_EFFECTS",
+  "live_evidence": [
+    "web-bindings/QA74-LIVE-PANEL-BINDING.json",
+    "web-bindings/QA74-LIVE-PANEL-PHP.json",
+    "web-bindings/QA74-LIVE-DB-PANEL.json",
+    "web-bindings/QA74-LIVE-CONFIG-SHAPES.json",
+    "web-bindings/QA74-LIVE-BOARD-DB-METADATA.json",
+    "web-bindings/QA74-LIVE-SHOP-SOURCE.json",
+    "background/QA74-LIVE-CRON-PANEL-READY.json",
+    "background/QA74-LIVE-CRON-LEXICAL.json",
+    "mail/QA74-LIVE-MAIL-CAPTURE.json",
+    "web-bindings/QA74-LIVE-TARGET-SHOP-ROUTE-V2.json"
+  ],
+  "site_installed_or_modified": false,
+  "site_business_tables_read": false,
+  "mail_sent_or_queued": false,
+  "main_domain_changed": false,
+  "observation_window_utc": {
+    "from": "2026-12-05T15:54:31.268Z",
+    "through": "2026-12-05T16:30:25.384927+00:00"
+  }
+}

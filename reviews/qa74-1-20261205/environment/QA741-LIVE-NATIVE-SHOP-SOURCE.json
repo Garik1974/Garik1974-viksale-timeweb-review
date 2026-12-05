@@ -1,0 +1,63 @@
+{
+  "schema": "viksale.qa74-1.native-shop-source-shapes/v1",
+  "status": "BLOCKED",
+  "target_origin": "https://viksale-shop-review-cc131013.tw1.ru/",
+  "observed_at_utc": "2026-12-05T17:01:46.800340+00:00",
+  "root_domain_binding_checked_by_observer": false,
+  "scope": "SEPARATE_SHOP_TEST_ROOT_THREE_PINNED_SOURCES_TWO_STAT_ONLY_RUNTIME_FILES",
+  "php_tokenizer_executed": false,
+  "application_or_config_executed": false,
+  "database_accessed": false,
+  "network_or_mail_requested": false,
+  "site_files_or_configuration_written": false,
+  "runtime_configuration_values_read": false,
+  "protected_handler_config_db_accessed": false,
+  "key_files_or_htpasswd_read": false,
+  "configuration_values_unknown_hashes_or_environment_exported": false,
+  "effective_web_binding_observed": false,
+  "web_php_execution_observed": false,
+  "source_files": {
+    "public_html/shop/index.php": {
+      "read": true,
+      "regular_owned_single_link": true,
+      "known_source_pin_matches": {
+        "NATIVE_SHOP_ENTRY": true
+      },
+      "any_known_pin_matches": true,
+      "unknown_source_hash_or_body_exported": false
+    },
+    "public_html/shop/lib/Db.php": {
+      "read": true,
+      "regular_owned_single_link": true,
+      "known_source_pin_matches": {
+        "NATIVE_SHOP_DB_FACTORY": true
+      },
+      "any_known_pin_matches": true,
+      "unknown_source_hash_or_body_exported": false
+    },
+    "config/shop.php": {
+      "read": true,
+      "regular_owned_single_link": true,
+      "known_source_pin_matches": {
+        "REVIEW_SHOP_CONFIG_LOADER": false
+      },
+      "any_known_pin_matches": false,
+      "unknown_source_hash_or_body_exported": false
+    }
+  },
+  "runtime_candidates": {
+    "config/db.local.php": {
+      "exists": true,
+      "regular_owned_single_link_no_group_other_write": true,
+      "content_read": false,
+      "values_or_hash_exported": false
+    },
+    "config/shop.runtime.php": {
+      "exists": false,
+      "content_read": false,
+      "reason": "EXACT_RUNTIME_FILE_MISSING"
+    }
+  },
+  "reason": "THREE_EXACT_NATIVE_SOURCE_PINS_REQUIRED",
+  "fixed_test_root_owner_guard_passed": true
+}

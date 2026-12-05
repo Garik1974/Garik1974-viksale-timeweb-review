@@ -1,0 +1,49 @@
+{
+  "schema": "viksale.qa74-1.closed-test-mail-independent-source-review/v1",
+  "status": "PASS_WITH_LIMITS",
+  "observed_at_utc": "2026-12-05T16:52:41.988929+00:00",
+  "reviewer": "native_account",
+  "must_fix": [],
+  "files": [
+    {
+      "path": "candidate/private/test-mail/ClosedTestLoginMail.php",
+      "bytes": 6058,
+      "sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4"
+    },
+    {
+      "path": "harness/php_case.php",
+      "bytes": 2305,
+      "sha256": "909cf9218961fd842d92daceb3506b8ae508c81d9f0a2bb35fea883f8397bf3e"
+    },
+    {
+      "path": "harness/run.py",
+      "bytes": 13681,
+      "sha256": "19d11157b92e88571920adb677f4a1d23fd976a724a6ab98fccb6521ae4b3357"
+    },
+    {
+      "path": "harness/sink.py",
+      "bytes": 6571,
+      "sha256": "54aa766959bbf7ccfa6dcf4e28340c25d898a39b620bd51f256d7e6b377c980e"
+    }
+  ],
+  "source_checks": {
+    "policy_and_allowlists_checked_before_transport": true,
+    "separate_customer_and_staff_invalid_recipients": true,
+    "literal_ipv4_loopback_socket_target": true,
+    "spy_delegates_to_real_global_socket": true,
+    "receiver_independently_counts_tcp_rcpt_data_acceptance": true,
+    "receiver_checks_utf8_subject_and_body_in_memory": true,
+    "negative_cases_require_zero_connect_invocations_and_unchanged_sink_counters": true,
+    "no_relay_or_fallback_implemented": true,
+    "runtime_requests_secrets_messages_not_printed": true,
+    "native_gateway_sha_enforced": true
+  },
+  "limitations": [
+    "Source review only; no PHP/socket/remote execution by reviewer.",
+    "DISPOSABLE_VM_LOOPBACK is a coordinator precondition, not an observed kernel egress firewall.",
+    "Native mail callback acceptance is tested; full login/email-code generation flow is intentionally not repeated.",
+    "This candidate does not prove Timeweb native mail transport or MTA routing."
+  ],
+  "executed_php": false,
+  "target_accessed": false
+}

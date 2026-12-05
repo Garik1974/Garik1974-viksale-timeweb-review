@@ -1,0 +1,50 @@
+{
+  "schema": "viksale.qa74-1.board-maintenance-static-gates/v1",
+  "status": "STATIC_MAINTENANCE_GATES_OBSERVED",
+  "target_origin": "https://viksale-review-cc131013.tw1.ru/",
+  "observed_at_utc": "2026-12-05T17:08:56.801311+00:00",
+  "scope": "BOARD_PINNED_LOADER_AND_LITERAL_EXAMPLE_ONLY_THREE_MAINTENANCE_GATES",
+  "root_domain_binding_checked_by_observer": false,
+  "application_or_config_executed": false,
+  "php_executed": false,
+  "database_accessed": false,
+  "scheduled_job_executed": false,
+  "network_or_mail_requested": false,
+  "site_files_or_configuration_written": false,
+  "runtime_carriers_or_secrets_read": false,
+  "protected_handler_config_db_accessed": false,
+  "configuration_values_or_unknown_hashes_exported": false,
+  "native_job_environment_observed": false,
+  "all_background_consumers_absent_proven": false,
+  "reason": "STATIC_GATE_AND_ROLE_METADATA_ONLY",
+  "known_after_loader_pin_matches": true,
+  "example_pure_literal_array": true,
+  "maintenance": {
+    "method": "PINNED_LOADER_AND_PURE_LITERAL_EXAMPLE_NO_PHP",
+    "root_literal_matches_confirmed_root": true,
+    "board_origin_matches_target": true,
+    "example_import_and_maintenance_non_override_verified": true,
+    "database_accounts_reset_and_no_exact_role_assignment_verified": true,
+    "gates": {
+      "listing_expiry": {
+        "enabled_in_static_config": false,
+        "database_account_registered_in_static_config": false
+      },
+      "review_correction_expiry": {
+        "enabled_in_static_config": false,
+        "database_account_registered_in_static_config": false
+      },
+      "favorite_maintenance": {
+        "enabled_in_static_config": false,
+        "database_account_registered_in_static_config": false
+      }
+    },
+    "gate_semantics": "SOURCE_STRICT_TRUE_TEST_ON_FEATURES_MAINTENANCE_ROLE",
+    "source_gate_and_role_semantics_reused_from_pinned_application": true,
+    "application_entrypoint_or_factory_read_again": false,
+    "runtime_carriers_read_again": false,
+    "native_job_environment_observed": false,
+    "scheduled_or_external_consumer_inventory_complete": false
+  },
+  "anchors_files_and_python_unchanged": true
+}

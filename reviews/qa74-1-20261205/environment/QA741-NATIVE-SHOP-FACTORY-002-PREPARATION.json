@@ -1,0 +1,23 @@
+{
+  "schema": "viksale.qa74-1.native-shop-factory-002-preparation/v1",
+  "status": "READY_FOR_ROOT_REVIEW_NOT_EXECUTED",
+  "prepared_at_utc": "2026-12-05T17:05:15.836775+00:00",
+  "source_bytes": 19601,
+  "source_sha256": "89a3279bae845207ec4cb611308ae3d53a3b98d6aeea3c6a7cbcb3db9b239eb7",
+  "scope": [
+    "public_html/shop/index.php",
+    "public_html/shop/lib/Db.php"
+  ],
+  "prior_live_pins_matched": true,
+  "removed_operations": [
+    "unknown config/shop.php source read",
+    "config/db.local.php stat",
+    "config/shop.runtime.php stat"
+  ],
+  "source_tokenizer_redaction_unchanged": true,
+  "runtime_values_read": false,
+  "php_config_or_application_executed": false,
+  "local_php_execution": false,
+  "target_accessed_by_preparer": false,
+  "next_gate": "Resolve Db source dependencies and unknown shop settings ordering before any runtime-content or database step."
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "viksale.qa74-1.mail-source-provenance/v1",
+  "baseline_commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+  "current_source_observation": "QA74-LIVE-MAIL-CAPTURE.json",
+  "current_source_observation_sha256": "96b614d4f5caf3c63c9fecc9975feb53d6450429fe7c7a68e9b8aa3f138e127c",
+  "native_input_archive": {
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/7d988dd1ee0fe626c6937d6f7c504486d5a09112/uploads/qa72-candidate-native-20261205-005/qa72-native-candidate-input.zip",
+    "sha256": "68f2c64ff6504631c62a8a4531081d6654a66fe1cbe7f12236be1a8fe6c4d39e"
+  },
+  "native_files": [
+    {
+      "path": "native/private/board-database.php",
+      "bytes": 585,
+      "sha256": "0f37d0c26d8eb747951f82bf3bbceb0166a0914c651b14ad8d3a11a108b008fc"
+    },
+    {
+      "path": "native/private/hosting/FullBoardEnvironment.php",
+      "bytes": 14761,
+      "sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6"
+    },
+    {
+      "path": "native/private/hosting/PrivateWebFiles.php",
+      "bytes": 3690,
+      "sha256": "13a12bad016f8096308a5f89e20eb2c12e4597885a8b09ddbd90173c47372d5b"
+    }
+  ],
+  "existing_callback": {
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/4cb96d75e0dc90d7562f4c029a70a1990abd3584/reviews/qa68-native-mail-20261205/candidate/private/customer-mail/CustomerLoginMail.php",
+    "sha256": "7ca31fbfb94d1146f0b9cca5070658a738c39fe4247edbd32bd5c7955ebc05fe",
+    "modified": false
+  },
+  "candidate_type": "NEW_OPT_IN_TEST_ONLY_MODULE_DISABLED_EXAMPLE",
+  "native_gateway_changed": false,
+  "live_deployment": false,
+  "runtime_result": "PENDING"
+}

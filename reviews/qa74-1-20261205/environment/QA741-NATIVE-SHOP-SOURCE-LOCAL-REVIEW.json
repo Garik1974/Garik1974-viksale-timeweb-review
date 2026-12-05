@@ -1,0 +1,23 @@
+{
+  "schema": "viksale.qa74-1.native-shop-source-local-review/v1",
+  "status": "PASS_SOURCE_ONLY",
+  "observed_at_utc": "2026-12-05T16:52:04.060696+00:00",
+  "source_bytes": 19655,
+  "source_sha256": "20004cd1551bb1c4c6663df5fdfe79311d8f1e73b26b4aa914b30b4212194ce0",
+  "checks": {
+    "python_ast": true,
+    "exact_loader_pin": true,
+    "mutated_loader_pin_rejected": true,
+    "three_source_allowlist": true,
+    "two_runtime_stat_only_allowlist": true,
+    "handler_db_and_native_runtime_content_excluded": true,
+    "tokenizer_no_source_evaluation": true
+  },
+  "php_executed": false,
+  "target_accessed": false,
+  "limitations": [
+    "PHP tokenizer runtime syntax not exercised locally; fixed implementation derives from live-PASS QA74 tokenizer.",
+    "Fresh separate Shop panel binding is mandatory external precondition.",
+    "No claim about effective web environment or native DB identity."
+  ]
+}

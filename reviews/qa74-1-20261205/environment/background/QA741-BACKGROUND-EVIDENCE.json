@@ -1,0 +1,488 @@
+{
+  "schema": "viksale.qa74-1.background-evidence/v1",
+  "status": "BLOCKED",
+  "scope": "Complete background consumer inventory and native environment of the target test host",
+  "source_review_status": "PASS",
+  "baseline_commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "environment": "Source review plus two root-executed native metadata observers: current EUID snapshot and Board static maintenance gates; no Cron repeat, application, PHP or DB execution",
+  "generated_utc": "2026-12-05T17:02:48.964749+00:00",
+  "target_host": "viksale-review-cc131013.tw1.ru",
+  "reused_qa74": {
+    "panel_visible_rows": 0,
+    "panel_loading": false,
+    "panel_observed_moscow": "2026-12-05 19:00:32–19:00:42",
+    "cli_read_count": 4,
+    "cli_semantics": "TECHNICAL_PANEL_EDITING_NOTICE_NOT_JOB_LIST",
+    "cron_empty_proven": false,
+    "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/4cb96d75e0dc90d7562f4c029a70a1990abd3584/reviews/qa74-timeweb-readiness-20261205/background/QA74-BACKGROUND-FINAL.json",
+    "new_cron_calls": 0
+  },
+  "source_verification": {
+    "schema": "viksale.qa74-1.background-source-verification/v1",
+    "status": "PASS_SOURCE_PINS",
+    "baseline": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+    "files": [
+      {
+        "path": "sandbox/dispatch_worker.py",
+        "git_blob_sha1": "9a786185dddfe49facdbe9b5a2ec1d7a0f4d92d6",
+        "sha256": "fc6b22b25a9fb5230a704dfaa549ea620dd6ffbeb63f1369b5feb4e3780f814d",
+        "bytes": 18677
+      },
+      {
+        "path": "sandbox/queue_server.py",
+        "git_blob_sha1": "078fce17f6953843bed36ee941bf62730a2900d1",
+        "sha256": "252f7522b8633b837c77af1bf9b34cce93526ce7cc57facc1400fa2e08d03b82",
+        "bytes": 19443
+      },
+      {
+        "path": "sandbox/worker.py",
+        "git_blob_sha1": "b038c2b772480eb2dedc2c4c48b8d0e53bf2db77",
+        "sha256": "08eb7d2c3117ec8a169f61ea704f946b7f05f62a24d478c6577e8a0332f4c126",
+        "bytes": 27285
+      },
+      {
+        "path": "sandbox/queue_client.py",
+        "git_blob_sha1": "c2a7172c5883e872897e0cb54a94c12d3806aae3",
+        "sha256": "c60358430447a16df3d6629b1f3e1a900bec8342747aa0b235b42f3790ae0332",
+        "bytes": 16822
+      },
+      {
+        "path": "sandbox/queue_store.py",
+        "git_blob_sha1": "75d2f6ce6e09b3724d632d94313675b499b9e206",
+        "sha256": "11d1e0c02de04a835686c90d87c1cbe2f99c5d84718e90c8050dfc7a931cdb35",
+        "bytes": 2800
+      }
+    ],
+    "qa65_archive": {
+      "path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+      "git_blob_sha1": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "bytes": 2849929
+    },
+    "all_twelve_workflow_blobs_unchanged_from_qa74": true,
+    "target_requests": 0,
+    "database_accessed": false,
+    "application_executed": false
+  },
+  "board": {
+    "pinned_file_count": 618,
+    "entrypoints": [
+      {
+        "path": "private/listing-expiry/expire-ads.php",
+        "sha256": "94f87550294e64df583aaa004e2931aa05408ff002f78e71811359073b0936be",
+        "bytes": 1349,
+        "pin_matches": true,
+        "maintenance_feature": "listing_expiry",
+        "db_role": "listing_expiry",
+        "kind": "MUTATING_CLI_SOURCE",
+        "live_schedule_proven": false,
+        "native_identity_proven": false,
+        "executed": false
+      },
+      {
+        "path": "private/board-reviews/review-correction-expiry.php",
+        "sha256": "9fc96d7a15d9bbf7e24939f44aa80a0f7ac9e8a98f5dcffd6f5b5df4d2004004",
+        "bytes": 1122,
+        "pin_matches": true,
+        "maintenance_feature": "review_correction_expiry",
+        "db_role": "review_correction_expiry",
+        "kind": "MUTATING_CLI_SOURCE",
+        "live_schedule_proven": false,
+        "native_identity_proven": false,
+        "executed": false
+      },
+      {
+        "path": "private/favorites/favorite-maintenance.php",
+        "sha256": "85a47444e8f766805ec85be36240ad386e99cbbc91f3aa525b0efae71cf4db3d",
+        "bytes": 1099,
+        "pin_matches": true,
+        "maintenance_feature": "favorite_maintenance",
+        "db_role": "favorite_maintenance",
+        "kind": "MUTATING_CLI_SOURCE",
+        "live_schedule_proven": false,
+        "native_identity_proven": false,
+        "executed": false
+      }
+    ],
+    "factory": {
+      "path": "private/hosting/FullBoardEnvironment.php",
+      "sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+      "bytes": 14761,
+      "pin_matches": true,
+      "requires_exact_role_array": true,
+      "fallback_to_other_role": false,
+      "factory_executed": false
+    },
+    "supervisor_definition_found_in_reviewed_component": false,
+    "missing_roles_inferred_from_qa74_db_observer": false
+  },
+  "p55_component": {
+    "archive": {
+      "path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+      "git_blob_sha1": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "bytes": 2849929
+    },
+    "inner_path": "extras/p55-source-136.zip",
+    "inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+    "inner_bytes": 1294689,
+    "file_count": 136,
+    "candidates": [
+      {
+        "path": "pay/support-gifts.php",
+        "sha256": "3251675d8afe3071c749ad3401d2dbb31bbde34d14630c89312bed93458dfa75",
+        "bytes": 43644,
+        "kind": "MUTATING_CLI_SOURCE",
+        "finding": "CLI cron branch calls support gift logic.",
+        "native_installed_proven": false,
+        "live_schedule_proven": false,
+        "executed": false
+      },
+      {
+        "path": "api/v7/_shop_lib.php",
+        "sha256": "f0c4d3192430e6eb7c372dc8eb26e9dafc606669685d03dba715cc3b4b257076",
+        "bytes": 57717,
+        "kind": "REQUEST_LIFECYCLE_CALLBACK",
+        "finding": "vssAfterCommit uses DB::afterCommit when available, otherwise register_shutdown_function.",
+        "native_installed_proven": false,
+        "live_schedule_proven": false,
+        "executed": false
+      },
+      {
+        "path": "api/v7/_biz_lib.php",
+        "sha256": "21026d3c1d2141d54759a05e1d1ba3f425c82fc69c2e79325e6215174d068db6",
+        "bytes": 80104,
+        "kind": "REFERENCE_ONLY",
+        "finding": "Comment references cron/biz-import-worker.php, absent from this component.",
+        "native_installed_proven": false,
+        "live_schedule_proven": false,
+        "executed": false
+      },
+      {
+        "path": "lib/dash/VsDashShop.php",
+        "sha256": "7439c36a624bb59097c94be56ea35ea3eb575a2e096701046b3ddbb25dc300f6",
+        "bytes": 115023,
+        "kind": "REFERENCE_ONLY",
+        "finding": "Comment references cron/dash59-shop-watch.php, absent from this component.",
+        "native_installed_proven": false,
+        "live_schedule_proven": false,
+        "executed": false
+      },
+      {
+        "path": "api/v7/lk-pro-sitelink.php",
+        "sha256": "ad3b6fceb02fef6c56dd0d40756cd8d915b01d2581f1d2616307c56d10952248",
+        "bytes": 76148,
+        "kind": "CALLABLE_SOURCE_SCHEDULER_UNRESOLVED",
+        "finding": "Due maintenance functions have cron comments; scheduler entrypoint not established.",
+        "native_installed_proven": false,
+        "live_schedule_proven": false,
+        "executed": false
+      }
+    ],
+    "native_current_package_binding_claimed": false
+  },
+  "root_scope_correction": {
+    "qa72_shop_entry_observed_on_separate_shop_test_root": true,
+    "qa74_stage_a_shop_stat_scope": "BOARD_ROOT_ONLY",
+    "absence_in_board_root_implies_absence_in_separate_shop_root": false,
+    "p55_vs_env_used_as_actual_native_shop_factory": false,
+    "actual_native_shop_package_is_separate_environment_branch": true
+  },
+  "workflows": {
+    "count": 12,
+    "baseline_tree_count": 506,
+    "truncated": false,
+    "all_blobs_unchanged_from_qa74": true,
+    "schedule_found": false,
+    "workflow_run_found": false,
+    "push_and_manual_producers_exist": true,
+    "live_active_or_queued_runs_fetched_in_this_branch": false,
+    "other_external_consumers_excluded": false
+  },
+  "queue": {
+    "source_git_blob_sha1": "078fce17f6953843bed36ee941bf62730a2900d1",
+    "read_route": "GET /tasks",
+    "list_method_mutates_store_or_executes_tasks": false,
+    "constructor_mutates_store_and_may_restore_queued_work": true,
+    "known_running_instance_address": null,
+    "target_binding_proven": false,
+    "server_client_or_manager_started": false
+  },
+  "official_sources": [
+    {
+      "id": "TIMEWEB_CRON",
+      "url": "https://timeweb.com/ru/docs/virtualnyj-hosting/planirovshchik-zadanij-cron/",
+      "finding": "Panel management and crontab editing restriction; no explicit exhaustive account/service/external coverage guarantee found on reviewed page.",
+      "retrieval_ref": "turn394858902search2"
+    },
+    {
+      "id": "TIMEWEB_SHARED_HOSTING_API",
+      "url": "https://timeweb.com/ru/docs/publichnyj-api-timeweb/metody-api-dlya-virtualnogo-hostinga/",
+      "finding": "Reviewed documented catalogue provides no discovered cron-list method; not proof no internal endpoint exists.",
+      "retrieval_ref": "turn223681896view0"
+    },
+    {
+      "id": "TIMEWEB_BACKGROUND_PROCESSES",
+      "url": "https://timeweb.com/ru/services/hosting/python/",
+      "finding": "Provider FAQ describes background processes with duration limits; empty Cron cannot on its own exclude a running process.",
+      "retrieval_ref": "turn341721554view0"
+    },
+    {
+      "id": "PROCPS_PS",
+      "url": "https://man7.org/linux/man-pages/man1/ps.1.html",
+      "finding": "ps snapshot, EUID selection and comm semantics support bounded name-only projection.",
+      "retrieval_ref": "turn341721554view1"
+    },
+    {
+      "id": "LINUX_PROC",
+      "url": "https://docs.kernel.org/filesystems/proc.html",
+      "finding": "Per-process metadata scope and access restrictions; process snapshot is not exhaustive scheduler inventory.",
+      "retrieval_ref": "turn341721554view2"
+    },
+    {
+      "id": "GITHUB_RUNS",
+      "url": "https://docs.github.com/en/rest/actions/workflow-runs#list-workflow-runs-for-a-repository",
+      "finding": "Read-only list route, statuses, pages and filtered-query 1000 limit.",
+      "retrieval_ref": "turn771153469view0"
+    }
+  ],
+  "prepared_observer": {
+    "schema": "viksale.qa74-1.process-observer-preparation/v1",
+    "status": "READY_FOR_ROOT_REVIEW_NOT_EXECUTED",
+    "source_sha256": "2f8bfa0419560918617a3849b6cb383eceb99f520223f17edd48c995488cbd5b",
+    "source_bytes": 9083,
+    "command_sha256": "3818b235a2d4e94cedc5d36842d1cd4706e540e17043235c54ce78417c8800d5",
+    "command_bytes": 5406,
+    "local_parser_cases": [
+      {
+        "case": "fixed_classes_and_redacted_unknown",
+        "passed": true
+      },
+      {
+        "case": "other_uid",
+        "passed": true
+      },
+      {
+        "case": "duplicate_pid",
+        "passed": true
+      },
+      {
+        "case": "no_observer",
+        "passed": true
+      },
+      {
+        "case": "malformed",
+        "passed": true
+      }
+    ],
+    "queue_projection_cases": [
+      {
+        "case": "secret_unrelated_fields_not_exported",
+        "passed": true
+      },
+      {
+        "case": "inconsistent_counts_blocked",
+        "passed": true
+      }
+    ],
+    "target_requests": 0,
+    "live_ps_calls": 0,
+    "live_crontab_calls": 0,
+    "application_jobs_executed": 0,
+    "db_accessed": false,
+    "no_command_arguments_or_environment_requested": true,
+    "raw_process_values_or_hashes_exported": false,
+    "guard_source": "QA74 nonroot/root-owned system binary/test Board root metadata guard",
+    "scope": "Current EUID snapshot, command-name classes only; not full scheduler inventory or source/native binding.",
+    "historical_preparation_only": true
+  },
+  "minimum_next": "No additional observers currently assigned. Obtain existing authoritative metadata of the exact uncovered account/service/external consumer scope, then native metadata for any active consumer; do not enable, create or run jobs.",
+  "missing_facts": [
+    "Authoritative coverage of all account/service/external producers and workers able to address the test host or its databases, with exact exclusions and source/runtime binding.",
+    "For any active consumer: source entrypoint, native runtime and config precedence, effective SQL identity alias and privilege categories in that exact task context."
+  ],
+  "safety": {
+    "timeweb_requests": 2,
+    "timeweb_writes": false,
+    "installed": false,
+    "application_or_php_executed": false,
+    "cron_or_worker_executed": false,
+    "database_accessed": false,
+    "real_payments": false,
+    "emails_sent": false,
+    "primary_domain_changed": false,
+    "frozen_qa74_modified": false,
+    "raw_commands_config_or_sensitive_raw_hashes_exported": false,
+    "shop_acceptance_rerun": false,
+    "timeweb_request_kind": "ROOT_EXECUTED_METADATA_OBSERVERS_ONLY",
+    "process_snapshot_calls": 1,
+    "maintenance_static_observer_calls": 1,
+    "new_cron_calls": 0
+  },
+  "journal_summary_ru": "QA74-1 фон: BLOCKED по полноте inventory/native окружению; source review и два metadata наблюдения PASS в узкой области. QA74 Cron переиспользован без повторения. В 20:03:08 МСК process snapshot: SHELL_NAME=1 вне двух диагностических процессов, guards PASS, exit0/stderr0. В 20:08:56 МСК pinned loader + literal example: все три maintenance gates выключены, exact role accounts отсутствуют; runtime carriers/секреты не читались, PHP/DB/app/job/mail не запускались. 12 workflow pins неизменны; push/manual producers существуют; queue GET допустим только существующему экземпляру, bootstrap не использовался. Исторический P55 не подменяет отдельный native Shop. Нужен authoritative scoped actor inventory и native metadata действующих consumers. Новых observers сейчас нет.",
+  "process_observation": {
+    "status": "PASS_CURRENT_EUID_SNAPSHOT_SCOPE_PARTIAL",
+    "evidence_path": "QA741-LIVE-PROCESS-METADATA.json",
+    "sha256": "0eabb8cc2bf9d544dd30237828398a138f7d5986b700dbb13bd171da9f34307f",
+    "executed_by": "root via authorized native WebConsole",
+    "primary": {
+      "all_background_consumers_absent_proven": false,
+      "application_or_scheduled_job_executed": false,
+      "classification_is_command_name_only": true,
+      "command_arguments_or_environment_requested": false,
+      "crontab_repeated": false,
+      "database_accessed": false,
+      "diagnostic_processes_excluded": 2,
+      "entrypoint_or_root_binding_proven": false,
+      "external_workers_covered": false,
+      "kernel_or_provider_process_visibility_complete_proven": false,
+      "maximum_read_attempts_in_this_observer": 1,
+      "name_class_counts": {
+        "SHELL_NAME": 1
+      },
+      "native_environment_and_rights_proven": false,
+      "network_or_mail_requested": false,
+      "observed_non_diagnostic_process_count": 1,
+      "observed_utc": "2026-12-05T17:03:08.407986+00:00",
+      "other_uids_or_service_scopes_covered": false,
+      "parent_context_process_present": true,
+      "php_executed": false,
+      "process_ids_parent_ids_uid_and_original_names_exported": false,
+      "ps_exit_code": 0,
+      "raw_process_output_or_hash_exported": false,
+      "read_attempts": 1,
+      "reason": "SNAPSHOT_DOES_NOT_ENUMERATE_DORMANT_JOBS_EXTERNAL_ACTORS_OR_NATIVE_DB_RIGHTS",
+      "root_anchor_scope": "CONFIRMED_BOARD_ROOT_ONLY_NOT_SEPARATE_SHOP_ROOT",
+      "root_and_binaries_stable": true,
+      "scheduled_job_inventory_complete": false,
+      "schema": "viksale.qa74-1.current-account-process-metadata/v1",
+      "scope": "CURRENT_EFFECTIVE_UID_ACTIVE_PROCESS_SNAPSHOT_ONLY",
+      "selected_effective_uid_verified_in_each_row": true,
+      "site_files_or_configuration_written": false,
+      "status": "PROCESS_METADATA_OBSERVED_SCOPE_PARTIAL",
+      "stderr_bytes": 0,
+      "stderr_empty": true,
+      "target_host": "viksale-review-cc131013.tw1.ru"
+    }
+  },
+  "prepared_maintenance_observer": {
+    "schema": "viksale.qa74-1.board-maintenance-observer-preparation/v1",
+    "status": "READY_FOR_ROOT_REVIEW_NOT_EXECUTED",
+    "source_sha256": "81f168f08a2b6c26f08d4ef62ebf343545d5d9d64c40137f357f3d2b75b0c00a",
+    "source_bytes": 19250,
+    "command_sha256": "384200a6953f38d9b64cfc19f69e45729eed6966f446e6a72375e96ff8afb716",
+    "command_bytes": 8285,
+    "fixed_reads": [
+      "config/full-board.php",
+      "config/full-board.example.php"
+    ],
+    "runtime_carriers_read": false,
+    "source_template": "qa74-1/environment/read_board_optional_binding.py",
+    "source_template_sha256": "f8d67471638aca8cfcd6057ab9c302dafee6cab7c8a80725613cae3cca12c771",
+    "reused_functions": [
+      "Blocked",
+      "FixedReads",
+      "assignments",
+      "data_expression",
+      "directory_signature",
+      "one_assignment",
+      "php_tokens",
+      "signature",
+      "system_binary_state"
+    ],
+    "local_pure_cases": [
+      {
+        "case": "strict_true_and_role_absence_no_value_export",
+        "passed": true
+      },
+      {
+        "case": "gate_override",
+        "passed": true
+      },
+      {
+        "case": "present_maintenance_role",
+        "passed": true
+      },
+      {
+        "case": "non_literal_example",
+        "passed": true
+      },
+      {
+        "case": "wrong_example_import",
+        "passed": true
+      }
+    ],
+    "target_calls": 0,
+    "php_or_application_executed": false,
+    "database_accessed": false,
+    "scope": "Three maintenance static booleans and exact role absence after pinned reset; not active schedule or effective native job environment",
+    "source_gate_semantics": {
+      "feature_section": "features.maintenance",
+      "test": "value is strictly PHP true",
+      "roles": [
+        "listing_expiry",
+        "review_correction_expiry",
+        "favorite_maintenance"
+      ]
+    },
+    "historical_preparation_only": true
+  },
+  "maintenance_observation": {
+    "status": "PASS_STATIC_CONFIGURATION_SCOPE_ONLY",
+    "evidence_path": "QA741-LIVE-BOARD-MAINTENANCE-GATES.json",
+    "sha256": "e686c58a5af07bcefdbbb56224053462edd230d19dda6cbfd045f5ace024f171",
+    "executed_by": "root via authorized native WebConsole",
+    "primary": {
+      "schema": "viksale.qa74-1.board-maintenance-static-gates/v1",
+      "status": "STATIC_MAINTENANCE_GATES_OBSERVED",
+      "target_origin": "https://viksale-review-cc131013.tw1.ru/",
+      "observed_at_utc": "2026-12-05T17:08:56.801311+00:00",
+      "scope": "BOARD_PINNED_LOADER_AND_LITERAL_EXAMPLE_ONLY_THREE_MAINTENANCE_GATES",
+      "root_domain_binding_checked_by_observer": false,
+      "application_or_config_executed": false,
+      "php_executed": false,
+      "database_accessed": false,
+      "scheduled_job_executed": false,
+      "network_or_mail_requested": false,
+      "site_files_or_configuration_written": false,
+      "runtime_carriers_or_secrets_read": false,
+      "protected_handler_config_db_accessed": false,
+      "configuration_values_or_unknown_hashes_exported": false,
+      "native_job_environment_observed": false,
+      "all_background_consumers_absent_proven": false,
+      "reason": "STATIC_GATE_AND_ROLE_METADATA_ONLY",
+      "known_after_loader_pin_matches": true,
+      "example_pure_literal_array": true,
+      "maintenance": {
+        "method": "PINNED_LOADER_AND_PURE_LITERAL_EXAMPLE_NO_PHP",
+        "root_literal_matches_confirmed_root": true,
+        "board_origin_matches_target": true,
+        "example_import_and_maintenance_non_override_verified": true,
+        "database_accounts_reset_and_no_exact_role_assignment_verified": true,
+        "gates": {
+          "listing_expiry": {
+            "enabled_in_static_config": false,
+            "database_account_registered_in_static_config": false
+          },
+          "review_correction_expiry": {
+            "enabled_in_static_config": false,
+            "database_account_registered_in_static_config": false
+          },
+          "favorite_maintenance": {
+            "enabled_in_static_config": false,
+            "database_account_registered_in_static_config": false
+          }
+        },
+        "gate_semantics": "SOURCE_STRICT_TRUE_TEST_ON_FEATURES_MAINTENANCE_ROLE",
+        "source_gate_and_role_semantics_reused_from_pinned_application": true,
+        "application_entrypoint_or_factory_read_again": false,
+        "runtime_carriers_read_again": false,
+        "native_job_environment_observed": false,
+        "scheduled_or_external_consumer_inventory_complete": false
+      },
+      "anchors_files_and_python_unchanged": true
+    }
+  },
+  "journal_entry_file": "BUILD-JOURNAL-ENTRY.md"
+}

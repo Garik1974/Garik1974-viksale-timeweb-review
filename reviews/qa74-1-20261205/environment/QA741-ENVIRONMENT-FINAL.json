@@ -1,0 +1,229 @@
+{
+  "schema": "viksale.qa74-1.environment-final/v1",
+  "status": "BLOCKED",
+  "baseline_commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+  "last_live_observed_at_utc": "2026-12-05T17:16:18.671954+00:00",
+  "last_live_observed_at_moscow": "2026-12-05T20:16:18.671954+03:00",
+  "frozen_after_last_read": true,
+  "target_origins": {
+    "board": "https://viksale-review-cc131013.tw1.ru/",
+    "separate_native_shop": "https://viksale-shop-review-cc131013.tw1.ru/"
+  },
+  "overall_reason": "Target web runtime/identity and full effective scope remain unproved; separate Shop declared schema/principal differ from Board; consumer inventory is partial.",
+  "branches": [
+    {
+      "branch": "provider_web_php",
+      "status": "PASS",
+      "environment": "WEB_PROVIDER",
+      "observed_at_utc": "2026-12-05T16:49:39.628Z",
+      "facts": {
+        "php_version": "8.4.28",
+        "server_api_recognized": false,
+        "target_web_runtime_proven": false
+      },
+      "evidence": "QA741-PROVIDER-WEB-PHP.json",
+      "minimum_next_fact": "Target-vhost-specific existing runtime evidence for PHP_VERSION and PHP_SAPI; provider execution alone is insufficient."
+    },
+    {
+      "branch": "target_web_runtime",
+      "status": "BLOCKED",
+      "environment": "WEB_TARGET",
+      "evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/4cb96d75e0dc90d7562f4c029a70a1990abd3584/reviews/qa74-timeweb-readiness-20261205/web-bindings/QA74-WEB-BINDINGS-ROUTE-AUDIT.json",
+      "minimum_next_fact": "Existing side-effect-free authorized target-specific metadata route or provider evidence; none established in inspected sources. Do not invoke bootstrap migration/GC/ledger handler paths."
+    },
+    {
+      "branch": "board_static_optional",
+      "status": "PASS",
+      "environment": "STATIC_CONFIG",
+      "observed_at_utc": "2026-12-05T17:01:27.981456+00:00",
+      "facts": {
+        "shop_strip_enabled": false,
+        "shop_strip_account_registered": false,
+        "database_accessed": false
+      },
+      "evidence": "QA741-LIVE-BOARD-OPTIONAL-BINDING.json",
+      "minimum_next_fact": "No repeat needed; web execution and effective identity remain a separate unresolved scope."
+    },
+    {
+      "branch": "board_effective_web_scope",
+      "status": "BLOCKED",
+      "environment": "QA74_CLI_METADATA_REUSED_NOT_WEB_TARGET",
+      "facts": {
+        "public_client_security_writer_same_static_tuple_reused": true,
+        "schema_grant_pattern_broader_than_one_literal_schema_reused": true,
+        "global_usage_is_not_global_data_access": true,
+        "foreign_or_production_schema_access_tested": false
+      },
+      "evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/4cb96d75e0dc90d7562f4c029a70a1990abd3584/reviews/qa74-timeweb-readiness-20261205/web-bindings/QA74-LIVE-BOARD-DB-METADATA.json",
+      "minimum_next_fact": "Native web identity plus effective/transitive scope and deliberate test isolation; no production probes."
+    },
+    {
+      "branch": "separate_shop_panel_and_source",
+      "status": "PASS",
+      "environment": "PANEL_AND_SOURCE",
+      "facts": {
+        "exact_test_origin_binding_confirmed": true,
+        "native_entry_pin_matches": true,
+        "native_db_file_pin_matches": true,
+        "historical_settings_loader_pin_matches": false,
+        "settings_lineage_unresolved": true,
+        "pdo_named_function_declares_db_local_input": true,
+        "direct_new_PDO_constructor_proven": false,
+        "web_execution_proven": false
+      },
+      "evidence": [
+        "QA741-NATIVE-SHOP-PANEL-BINDING.json",
+        "QA741-LIVE-NATIVE-SHOP-SOURCE.json",
+        "QA741-LIVE-NATIVE-SHOP-FACTORY-003.json"
+      ],
+      "minimum_next_fact": "Unknown settings loader and constructor alias remain unresolved; current source evidence is not actual web binding."
+    },
+    {
+      "branch": "separate_shop_declared_db_input",
+      "status": "PASS",
+      "environment": "STATIC_CONFIG_ONLY",
+      "observed_at_utc": "2026-12-05T17:16:18.671954+00:00",
+      "facts": {
+        "representation": "PURE_JSON_BASE64_CARRIER",
+        "declared_field_types_comparable": true,
+        "host_equal_to_board": true,
+        "port_equal_to_board": true,
+        "schema_equal_to_board": false,
+        "username_equal_to_board": false,
+        "same_tuple": false,
+        "secret_field_comparison_not_republished_in_summary": true,
+        "new_database_connection_attempted": false
+      },
+      "evidence": "QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json",
+      "minimum_next_fact": "Independent test-context mapping for distinct Shop schema/principal before any new PDO metadata connection; Board grants cannot transfer."
+    },
+    {
+      "branch": "separate_shop_identity_and_grants",
+      "status": "BLOCKED",
+      "environment": "NOT_CONNECTED",
+      "evidence": "QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json",
+      "minimum_next_fact": "Confirm distinct Shop database/account are the authorized test context, then separately review metadata-only observation. Actual web factory remains unproved."
+    },
+    {
+      "branch": "background_limited_observations",
+      "status": "PASS",
+      "environment": "CURRENT_EUID_SNAPSHOT_AND_STATIC_CONFIG",
+      "facts": {
+        "one_shell_class_process_outside_two_diagnostics": true,
+        "listing_expiry_enabled": false,
+        "listing_expiry_account_registered": false,
+        "review_correction_expiry_enabled": false,
+        "review_correction_expiry_account_registered": false,
+        "favorite_maintenance_enabled": false,
+        "favorite_maintenance_account_registered": false,
+        "cron_repeated": false,
+        "application_job_executed": false
+      },
+      "evidence": [
+        "background/QA741-LIVE-PROCESS-METADATA.json",
+        "background/QA741-LIVE-BOARD-MAINTENANCE-GATES.json"
+      ],
+      "minimum_next_fact": "No repeat needed; limited observations do not enumerate all dormant/service/external consumers."
+    },
+    {
+      "branch": "background_full_registry_and_native_scope",
+      "status": "BLOCKED",
+      "environment": "ACCOUNT_SERVICE_EXTERNAL_SCOPE_UNCONFIRMED",
+      "evidence": "background/QA741-BACKGROUND-EVIDENCE.json",
+      "minimum_next_fact": "Authoritative registry with explicit account/service/external coverage and bindings for actual consumers. Do not start a queue server to inspect it."
+    }
+  ],
+  "history": [
+    {
+      "attempt": "shop_source_v1",
+      "status": "BLOCKED",
+      "reason": "Historical settings-loader pin mismatch; not proof of host drift. Known entry/Db pins matched."
+    },
+    {
+      "attempt": "shop_factory_002",
+      "status": "BLOCKED",
+      "reason": "Incomplete terminal capture; end marker is not accepted as proof."
+    },
+    {
+      "attempt": "shop_factory_003",
+      "status": "PASS",
+      "reason": "Complete compact redacted projection accepted."
+    },
+    {
+      "attempt": "shop_static_input_v1",
+      "status": "BLOCKED",
+      "reason": "Literal-only parser rejected source data format."
+    },
+    {
+      "attempt": "shop_static_input_v2",
+      "status": "PASS",
+      "reason": "Exact reviewed JSON/base64 carrier accepted, distinct schema/principal observed."
+    }
+  ],
+  "safety": {
+    "timeweb_installations": 0,
+    "timeweb_file_or_database_writes": 0,
+    "timeweb_mail_sends": 0,
+    "main_domain_switched": false,
+    "application_or_config_php_executed": false,
+    "new_shop_database_connections": 0,
+    "working_rows_exported": false,
+    "config_values_credentials_pii_or_raw_identities_exported": false,
+    "host_root_literals_omitted_from_public_summary": true
+  },
+  "evidence_integrity": [
+    {
+      "path": "QA741-PROVIDER-WEB-PHP.json",
+      "bytes": 452,
+      "sha256": "e5985286885c755e3f67db07b2bac0c39c84bea0501c24d2c4cf4d19667ba4c9"
+    },
+    {
+      "path": "QA741-NATIVE-SHOP-PANEL-BINDING.json",
+      "bytes": 605,
+      "sha256": "3f886505599bb5da530c5097550acb31860ee29103b8db1158a3913bdaa43800"
+    },
+    {
+      "path": "QA741-LIVE-BOARD-OPTIONAL-BINDING.json",
+      "bytes": 1385,
+      "sha256": "f9cf2219e317a61b6d090bc8943b270eea52849824160e503af74365cadaedd5"
+    },
+    {
+      "path": "QA741-LIVE-NATIVE-SHOP-SOURCE.json",
+      "bytes": 2131,
+      "sha256": "0d0b90b7bf30000171bbf07134a756e1f69322ad822693077471505d3b72d290"
+    },
+    {
+      "path": "QA741-SHOP-FACTORY-002-CAPTURE-LIMIT.json",
+      "bytes": 763,
+      "sha256": "37d7fb963da765356ba935f6ee5fe5b9ffaf7df6bc4e75d04e3492614ac76d4a"
+    },
+    {
+      "path": "QA741-LIVE-NATIVE-SHOP-FACTORY-003.json",
+      "bytes": 5933,
+      "sha256": "3280f7b80dd21afaf205a456be734449264296ed0179db61b069d9d3b868518b"
+    },
+    {
+      "path": "QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT.json",
+      "bytes": 1074,
+      "sha256": "440f3461da9c2e61def08498fb9cb3b576b10840827ecbad869682aa6a1b46ea"
+    },
+    {
+      "path": "QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json",
+      "bytes": 2271,
+      "sha256": "1757c2a01305a3c8f56d9131af58e3acfd801385e7fc02516209db020b71f6c4"
+    },
+    {
+      "path": "background/QA741-LIVE-PROCESS-METADATA.json",
+      "bytes": 1643,
+      "sha256": "0eabb8cc2bf9d544dd30237828398a138f7d5986b700dbb13bd171da9f34307f"
+    },
+    {
+      "path": "background/QA741-LIVE-BOARD-MAINTENANCE-GATES.json",
+      "bytes": 2152,
+      "sha256": "e686c58a5af07bcefdbbb56224053462edd230d19dda6cbfd045f5ace024f171"
+    }
+  ],
+  "observer_provenance": "QA741-SAFE-OBSERVER-PROVENANCE.json",
+  "report": "QA741-ENVIRONMENT-REPORT.md",
+  "new_live_work_planned": false
+}

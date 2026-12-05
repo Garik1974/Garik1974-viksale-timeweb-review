@@ -1,0 +1,968 @@
+{
+  "schema": "viksale.qa74.qa73-restoration-assembly-audit/v1",
+  "review_date": "2026-12-05",
+  "baseline_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+  "status_by_scope": {
+    "archive_and_checksums": "PASS",
+    "materialized_inputs_for_passed_qa73_scenarios": "PASS",
+    "board_ddl_and_form_dependencies": "PASS",
+    "saved_photo_listing_review_public_linkage": "PASS_REUSED_QA73_NOT_RETESTED",
+    "historical_queue_replay_from_zip_alone": "BLOCKED_EXTERNAL_REPOSITORY_INPUTS_AND_RUNNER",
+    "airgapped_os_runtime_replay": "BLOCKED_EXTERNAL_OS_AND_BROWSER_DEPENDENCIES"
+  },
+  "audit_method": "Fresh local safe extraction and hash/manifest/source-closure checks; only the isolated pure PNG generator was called. No PHP, HTTP, MySQL, native scenario, WSL provisioner or task entry executed.",
+  "main_archive": {
+    "path": "/workspace/scratch/1f8ebefdf500/output/VikSale-QA73-Continuation.zip",
+    "archive_bytes": 3309235,
+    "archive_sha256": "e03ed6a63696af6da9c207c802ccd7ba2f1a108b15a0fd54f8e2e62a08d2d6e7",
+    "entries": 100,
+    "regular_files": 100,
+    "uncompressed_bytes": 5105667,
+    "safe_paths_no_symlinks_no_collisions": true,
+    "crc_and_size_verified_during_read": true
+  },
+  "main_checksums": {
+    "status": "PASS",
+    "records": 99,
+    "checked_files": 99,
+    "coverage_excluding_self": "COMPLETE",
+    "live_directory_payload_matches_zip": true,
+    "live_directory_extra_files": []
+  },
+  "nested_archives": {
+    "native": {
+      "archive_bytes": 1384375,
+      "archive_sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+      "entries": 405,
+      "regular_files": 405,
+      "uncompressed_bytes": 3654580,
+      "safe_paths_no_symlinks_no_collisions": true,
+      "crc_and_size_verified_during_read": true,
+      "package_member": "tests/native/qa73-native-account-input.zip"
+    },
+    "board": {
+      "archive_bytes": 1325553,
+      "archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "entries": 407,
+      "regular_files": 407,
+      "uncompressed_bytes": 3450986,
+      "safe_paths_no_symlinks_no_collisions": true,
+      "crc_and_size_verified_during_read": true,
+      "package_member": "tests/board/qa73-board-input-003.zip"
+    },
+    "shop": {
+      "archive_bytes": 1362514,
+      "archive_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "entries": 83,
+      "regular_files": 83,
+      "uncompressed_bytes": 1349688,
+      "safe_paths_no_symlinks_no_collisions": true,
+      "crc_and_size_verified_during_read": true,
+      "package_member": "tests/shop/qa73-commerce-concurrency-input-002.zip"
+    },
+    "candidate": {
+      "archive_bytes": 99336,
+      "archive_sha256": "27102a8ae34f455a88ec4ff579dc2998d6b6492ec3be46c7440775e5c5b7b7fb",
+      "entries": 15,
+      "regular_files": 15,
+      "uncompressed_bytes": 265039,
+      "safe_paths_no_symlinks_no_collisions": true,
+      "crc_and_size_verified_during_read": true,
+      "package_member": "candidate/VikSale-QA72-Native-Route-UI-Test-Candidate.zip"
+    }
+  },
+  "manifest_verification": {
+    "native_manifest": {
+      "status": "PASS",
+      "files": 404,
+      "coverage": "all archive files except self"
+    },
+    "native_app_manifest": {
+      "status": "PASS",
+      "files": 383
+    },
+    "board_manifest": {
+      "status": "PASS",
+      "app_files": 382,
+      "ddl_files": 15,
+      "config_files": 2
+    },
+    "shop_manifest": {
+      "status": "PASS",
+      "application_files": 47,
+      "ddl_other_files": 27,
+      "ddl_order_complete": true
+    },
+    "candidate_pairs": {
+      "status": "PASS",
+      "files": 4,
+      "versions": 2,
+      "candidate_application_not_run": true
+    }
+  },
+  "source_pin_catalog_coverage": [
+    {
+      "name": "native",
+      "catalog_entries": 618,
+      "present_matching": 254,
+      "absent_from_scenario_subset": 364,
+      "mismatches": []
+    },
+    {
+      "name": "board",
+      "catalog_entries": 618,
+      "present_matching": 256,
+      "absent_from_scenario_subset": 362,
+      "mismatches": []
+    }
+  ],
+  "scope_limit": "The 618-entry deployment source catalog is wider than each scenario fixture. Included files match every corresponding source pin; the package is not a full-site or production-data backup.",
+  "board_ddl_closure": {
+    "status": "PASS_INPUT_CLOSURE",
+    "ordered_files": [
+      "schema.local.sql",
+      "client-security-history.local.sql",
+      "release/board_chat_privacy.sql",
+      "release/board_draft_settlements.sql",
+      "placement-location.sql",
+      "release/board_placement_identity.sql",
+      "release/board_listing_ext.sql",
+      "placement-quota.sql",
+      "release/board_reviewed_photos.sql",
+      "client-notifications.local.sql",
+      "public-grants.local.sql",
+      "public-ad-settlements.local.sql",
+      "public-local-test-photo-view.local.sql",
+      "public-approved-photos.local.sql",
+      "placement-new-seller.local.sql"
+    ],
+    "order_count": 15,
+    "outer_source_copies_equal": true
+  },
+  "board_ddl_provenance": {
+    "status": "PASS",
+    "source_catalog_originally_executed": false,
+    "catalog_members": 74,
+    "selected_exact_members": 14,
+    "separate_exact_view_members": 1,
+    "all_15_match_successful_run_original_pins": true,
+    "files": [
+      {
+        "path": "ddl/schema.local.sql",
+        "sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+        "in_source_only_catalog": true,
+        "source": "install/schema.local.sql"
+      },
+      {
+        "path": "ddl/client-security-history.local.sql",
+        "sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d",
+        "in_source_only_catalog": true,
+        "source": "install/client-security-history.local.sql"
+      },
+      {
+        "path": "ddl/release/board_listing_ext.sql",
+        "sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b",
+        "in_source_only_catalog": true,
+        "source": "install/release/board_listing_ext.sql"
+      },
+      {
+        "path": "ddl/release/board_placement_identity.sql",
+        "sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c",
+        "in_source_only_catalog": true,
+        "source": "install/release/board_placement_identity.sql"
+      },
+      {
+        "path": "ddl/release/board_reviewed_photos.sql",
+        "sha256": "36565ef0826d4eaa3a663523683797f96be684e1676fcba4a55e7a52698c0ead",
+        "in_source_only_catalog": true,
+        "source": "install/release/board_reviewed_photos.sql"
+      },
+      {
+        "path": "ddl/placement-quota.sql",
+        "sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd",
+        "in_source_only_catalog": true,
+        "source": "install/placement-quota.sql"
+      },
+      {
+        "path": "ddl/client-notifications.local.sql",
+        "sha256": "e05523aec705ab234eabb926cff47d87ede6e7edda8ad77bc6fcc3a55cf640cd",
+        "in_source_only_catalog": true,
+        "source": "install/client-notifications.local.sql"
+      },
+      {
+        "path": "ddl/release/board_draft_settlements.sql",
+        "sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484",
+        "in_source_only_catalog": true,
+        "source": "install/release/board_draft_settlements.sql"
+      },
+      {
+        "path": "ddl/release/board_chat_privacy.sql",
+        "sha256": "ad0aafa8fa2b9fd17c037392fa66978c09d81d20c3a802f6213c884fcb89ee04",
+        "in_source_only_catalog": true,
+        "source": "install/release/board_chat_privacy.sql"
+      },
+      {
+        "path": "ddl/placement-location.sql",
+        "sha256": "d0e88520ab8ad9ba9a18dad76b707f0f3d78e56cbf4577d07c9bf77f17314a7e",
+        "in_source_only_catalog": true,
+        "source": "install/placement-location.sql"
+      },
+      {
+        "path": "ddl/public-grants.local.sql",
+        "sha256": "a41959d0cf55bd87369d25b8538b59c3552e01e793d7d1a0e23847504cf76f99",
+        "in_source_only_catalog": true,
+        "source": "install/public-grants.local.sql"
+      },
+      {
+        "path": "ddl/public-ad-settlements.local.sql",
+        "sha256": "adf51add6996a51e8c2aee997889efc386ee88510314ffe21c9c5a662fa62f90",
+        "in_source_only_catalog": true,
+        "source": "install/public-ad-settlements.local.sql"
+      },
+      {
+        "path": "ddl/public-approved-photos.local.sql",
+        "sha256": "3293d3db4e943701b1c16a1a561fb153f41c760c03d10f88d58a9dcc4efabc51",
+        "in_source_only_catalog": true,
+        "source": "install/public-approved-photos.local.sql"
+      },
+      {
+        "path": "ddl/placement-new-seller.local.sql",
+        "sha256": "7070d367f4817d56c6c8d1c182961ce37d4978a9e296120917c0c381b0f75897",
+        "in_source_only_catalog": true,
+        "source": "install/placement-new-seller.local.sql"
+      },
+      {
+        "path": "ddl/public-local-test-photo-view.local.sql",
+        "sha256": "bbdbb247c7c0c329e5f498f567afde44520337161a99fb592c5a79b15d27cd7b",
+        "in_source_only_catalog": false,
+        "source": "separate pinned public-local-test-photo-view source artifact"
+      }
+    ]
+  },
+  "board_form_json": [
+    {
+      "path": "private/submit/addad_schemas.json",
+      "bytes": 17441,
+      "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914",
+      "input_manifest_and_source_catalog_match": true
+    },
+    {
+      "path": "private/submit/addad_hints.json",
+      "bytes": 6955,
+      "sha256": "aa02b406182107632618c622e4016c16b9f52068ab1d0f5a29874ec9164e214d",
+      "input_manifest_and_source_catalog_match": true
+    }
+  ],
+  "synthetic_photo": {
+    "status": "PASS_LOCAL_PURE_GENERATOR_ONLY",
+    "generator": "board/harness/board_http.py::png_fixture",
+    "source_sha256": "e22d77da92e05c5ff1434418c95471440f27b2c6fa76febfb7a607eabc63dfc4",
+    "source_lines": [
+      33,
+      41
+    ],
+    "width": 64,
+    "height": 64,
+    "png_bytes": 278,
+    "png_sha256": "76a3f0b38c3d540d1a46765fffadf62486016c7f223b3079ecaf95510d340026",
+    "all_chunk_crc_valid": true,
+    "rgb_scanline_bytes": 12352,
+    "external_image_dependency": false,
+    "php_http_or_database_invoked": false
+  },
+  "photo_listing_review_public_linkage": {
+    "status": "PASS_SAVED_SOURCE_AND_QA73_EVIDENCE",
+    "static_checks_present": [
+      "photo_upload_bound_to_draft",
+      "listing_bound_to_draft",
+      "public_card_references_same_photo",
+      "review_uses_same_ad_and_photo",
+      "sql_join_draft_listing_owner",
+      "sql_join_photo_listing_owner",
+      "sql_join_review_photo_moderation",
+      "public_digest_matches_reviewed_photo",
+      "five_linkage_counts_exactly_one",
+      "local_test_false_enforced"
+    ],
+    "source_sha256": "e22d77da92e05c5ff1434418c95471440f27b2c6fa76febfb7a607eabc63dfc4",
+    "successful_evidence_member": "evidence/board/003/qa73-board.json",
+    "successful_evidence_sha256": "0548cfa9a345e078f3f2d6e4d3b7ca5ce0eff0eae33c0b2dd741ccfc756a45d2",
+    "reused_run_id": 47535676570,
+    "reused_result_commit": "c7304059fae4776388eec947c445fc0ed2b8cd4b",
+    "draft_id": 1,
+    "photo_id": 1,
+    "ad_id": 1,
+    "public_photo_sha256": "e924a2926b8b0201b5e899776bac66663f4bae08bbf93c02c0480b0e200e0f16",
+    "native_scenario_repeated": false
+  },
+  "historical_queue_replay": [
+    {
+      "branch": "native",
+      "manifest": "tests/manifests/qa73-native-timeweb-20261205-001.json",
+      "historical_task_id": "qa73-native-account-20261205-001",
+      "historical_manifest_task_count": 2,
+      "external_repository_inputs": [
+        {
+          "staged_name": "qa72-native-candidate-input.zip",
+          "repository_path": "uploads/qa72-candidate-native-20261205-005/qa72-native-candidate-input.zip",
+          "path_present_inside_package": false
+        }
+      ],
+      "original_expected_archive_sha256": "68f2c64ff6504631c62a8a4531081d6654a66fe1cbe7f12236be1a8fe6c4d39e",
+      "original_input_bytes_present_anywhere_in_package": false,
+      "same_input_package_alternative": null,
+      "materialized_runtime_input": "tests/native/qa73-native-account-input.zip",
+      "materialized_sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1",
+      "overlays": [
+        {
+          "path": "chrome_flow.py",
+          "sha256": "5d110f067190e76c5aac840a267bb16695028230efa68761bb4c359fc6dded06",
+          "manifest_inline_equals_materialized": true
+        },
+        {
+          "path": "windows_flow.py",
+          "sha256": "85f515a504a935bf4631b63c8ea58fc38653163b9e4228d90accc932620e0740",
+          "manifest_inline_equals_materialized": true
+        }
+      ],
+      "old_ids_must_not_be_resubmitted": true
+    },
+    {
+      "branch": "shop",
+      "manifest": "tests/manifests/qa73-shop-timeweb-20261205-002.json",
+      "historical_task_id": "qa73-commerce-concurrency-20261205-002",
+      "historical_manifest_task_count": 2,
+      "external_repository_inputs": [
+        {
+          "staged_name": "qa72-commerce-shop-retry-inputs.zip",
+          "repository_path": "uploads/qa72-commerce-shop-20261205-002/qa72-commerce-shop-retry-inputs.zip",
+          "path_present_inside_package": false
+        }
+      ],
+      "original_expected_archive_sha256": "ff5fae4ebef5ee6794182fc04e0301a7ed88da5583467ba2e214fb73e5f6dc2c",
+      "original_input_bytes_present_anywhere_in_package": false,
+      "same_input_package_alternative": null,
+      "materialized_runtime_input": "tests/shop/qa73-commerce-concurrency-input-002.zip",
+      "materialized_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "overlays": [
+        {
+          "path": "harness/run.py",
+          "sha256": "3e4378345e2f169e261d10132fae3c029081fcd53d57a9f8407dc3e2dfc9340b",
+          "manifest_inline_equals_materialized": true
+        },
+        {
+          "path": "harness/concurrency.py",
+          "sha256": "ed4e82dba8a374615e720ff240fab4c68674d0c6ab83e7cdf1dd8043afa8a0c0",
+          "manifest_inline_equals_materialized": true
+        }
+      ],
+      "old_ids_must_not_be_resubmitted": true
+    },
+    {
+      "branch": "board",
+      "manifest": "tests/manifests/qa73-board-20261205-003.json",
+      "historical_task_id": "qa73-board-20261205-003",
+      "historical_manifest_task_count": 1,
+      "external_repository_inputs": [
+        {
+          "staged_name": "qa73-board-input.zip",
+          "repository_path": "uploads/qa73-board-20261205-003/qa73-board-input.zip",
+          "path_present_inside_package": false
+        }
+      ],
+      "original_expected_archive_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "original_input_bytes_present_anywhere_in_package": true,
+      "same_input_package_alternative": "tests/board/qa73-board-input-003.zip",
+      "materialized_runtime_input": "tests/board/qa73-board-input-003.zip",
+      "materialized_sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48",
+      "overlays": [],
+      "old_ids_must_not_be_resubmitted": true
+    }
+  ],
+  "external_os_dependencies": {
+    "status": "BLOCKED_FOR_AIRGAPPED_REPLAY",
+    "windows_wsl1_enabled_environment_required": true,
+    "python_and_inbox_runner_required": true,
+    "native_chrome_and_playwright_required": true,
+    "browser_binaries_or_playwright_wheels_bundled": false,
+    "network_dependency_availability_tested": false,
+    "branches": [
+      {
+        "branch": "native",
+        "rootfs_url": "https://cloud-images.ubuntu.com/wsl/releases/noble/current/ubuntu-noble-wsl-amd64-24.04lts.rootfs.tar.gz",
+        "rootfs_sha256": "2a790896740b14d637dbdc583cce1ba081ac53b9e9cdb46dc09a2f73abbd9934",
+        "rootfs_bundled": false,
+        "ubuntu_packages": [
+          "ca-certificates",
+          "openssl",
+          "mysql-server-core-8.0",
+          "mysql-client-core-8.0",
+          "php8.3-cli",
+          "php8.3-cgi",
+          "php8.3-mysql",
+          "php8.3-mbstring",
+          "lighttpd",
+          "lighttpd-mod-openssl",
+          "apache2-bin"
+        ],
+        "package_binaries_bundled": false,
+        "packages_version_pinned_in_install_command": false
+      },
+      {
+        "branch": "board",
+        "rootfs_url": "https://cloud-images.ubuntu.com/wsl/releases/noble/current/ubuntu-noble-wsl-amd64-24.04lts.rootfs.tar.gz",
+        "rootfs_sha256": "2a790896740b14d637dbdc583cce1ba081ac53b9e9cdb46dc09a2f73abbd9934",
+        "rootfs_bundled": false,
+        "ubuntu_packages": [
+          "ca-certificates",
+          "openssl",
+          "mysql-server-core-8.0",
+          "mysql-client-core-8.0",
+          "php8.3-cli",
+          "php8.3-cgi",
+          "php8.3-mysql",
+          "php8.3-mbstring",
+          "php8.3-gd",
+          "lighttpd",
+          "lighttpd-mod-openssl"
+        ],
+        "package_binaries_bundled": false,
+        "packages_version_pinned_in_install_command": false
+      },
+      {
+        "branch": "shop",
+        "rootfs_url": "https://cloud-images.ubuntu.com/wsl/releases/noble/current/ubuntu-noble-wsl-amd64-24.04lts.rootfs.tar.gz",
+        "rootfs_sha256": "2a790896740b14d637dbdc583cce1ba081ac53b9e9cdb46dc09a2f73abbd9934",
+        "rootfs_bundled": false,
+        "ubuntu_packages": [
+          "ca-certificates",
+          "openssl",
+          "mysql-server-core-8.0",
+          "mysql-client-core-8.0",
+          "php8.3-cli",
+          "php8.3-cgi",
+          "php8.3-mysql",
+          "php8.3-mbstring",
+          "lighttpd",
+          "lighttpd-mod-openssl"
+        ],
+        "package_binaries_bundled": false,
+        "packages_version_pinned_in_install_command": false
+      }
+    ]
+  },
+  "safety": {
+    "timeweb_requests": 0,
+    "database_operations": 0,
+    "php_execution": false,
+    "http_acceptance_repeated": false,
+    "native_acceptance_repeated": false,
+    "qa73_archive_or_directory_changed": false,
+    "candidate_code_changed": false,
+    "root_owned_review_directory_modified": false,
+    "local_synthetic_png_generated": true
+  },
+  "nearest_minimal_change": "Add the scope/replay dependency note from RESTORE-READINESS.md to the next handoff. Keep immutable QA73 ZIP and historical manifests unchanged. No source/candidate/runtime change is needed for this assembly audit.",
+  "checked_outer_members": [
+    {
+      "path": "VikSale-QA73-Continuation/BUILD-JOURNAL-QA72.md",
+      "bytes": 26742,
+      "sha256": "d4ec4a0c600c65460f8785a2e2afe7e0ff62c357808f4b1e46d3cec82fd58e84"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/CHECKSUMS.sha256",
+      "bytes": 10618,
+      "sha256": "a0977e6bfc043492244dfecbe412bf7ca92e44b9777053af8c5b2bc44e99dea5"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/HANDOFF.md",
+      "bytes": 5288,
+      "sha256": "2810ce1ea5925b5f5b84230a82f3869147a6e1bca40a5241e6e97c15c4394d5d"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/PUBLICATION-RECEIPT.json",
+      "bytes": 1417,
+      "sha256": "09bf4cf543fbdcf877c82b037ba150d03bc04c0c3bf35b91ce0c8a9b54c42973"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/QA73-CONTINUATION-REPORT.md",
+      "bytes": 22928,
+      "sha256": "5ff3105e01e9dbce53f12cc8ce5ce95b6f885e2797a5b503fc1f5442ad420256"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/QA73-SUBMISSION-RECEIPTS.json",
+      "bytes": 2147,
+      "sha256": "9ee5acfd006e38274a7beb304fa732ef6121690d8065e74ad2ee80d29aa17608"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/STATUS.json",
+      "bytes": 3003,
+      "sha256": "4278230732c63bf41f58bc8aba21f0a2c72fa857eab9dcd4cad2de17c046d039"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/candidate/VikSale-QA72-Native-Route-UI-Test-Candidate.zip",
+      "bytes": 99336,
+      "sha256": "27102a8ae34f455a88ec4ff579dc2998d6b6492ec3be46c7440775e5c5b7b7fb"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/001/DIAGNOSIS.json",
+      "bytes": 1208,
+      "sha256": "78a5e9c8bf27837fe95c9cfdbd43cc84626cc78de4c4a13ee1fb15b5ea39cd3b"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/001/PERSISTENCE_MANIFEST.json",
+      "bytes": 3345,
+      "sha256": "049037334d6a221e9bf93cdf15cff5b891dab9959783808a86ee4f26935044d2"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/001/QA73-BOARD-SOURCE-PROVENANCE.json",
+      "bytes": 746,
+      "sha256": "a6b73f2b221da88c79d40b242b3c835b7ac5b7d540a17c8d61909473fb8dd0a6"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/001/RESULT-INTEGRITY.json",
+      "bytes": 3152,
+      "sha256": "19954d8c1a40c336de29fd01d8dfa34cea0984c0b778dcf2bea93af048436797"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/001/qa73-board-windows.json",
+      "bytes": 1386,
+      "sha256": "77fa6ce7172e2e5a2b9da0d49aa137cdb1e972a47d2297b10c8c73674b9afc6a"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/001/qa73-board.json",
+      "bytes": 3882,
+      "sha256": "dd21852e65b46542041df39875479198039a404aec0f6a8d6796322fbe19d1e7"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/001/summary.json",
+      "bytes": 1554,
+      "sha256": "6f1207d83a1a999d847e97015ffd370d80c4c426b1a1f69b06065ffb38aefcc3"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/002/DIAGNOSIS.json",
+      "bytes": 1059,
+      "sha256": "db4e3c0ff16478bb576182df7c6838cb89ef3a573c97320b570b8e4ef74248a8"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/002/PERSISTENCE_MANIFEST.json",
+      "bytes": 3345,
+      "sha256": "6f7320ef7efe2c5909a70a3a492b4b819a60311c009bc2a42ef0776ec090f13c"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/002/QA73-BOARD-SOURCE-PROVENANCE.json",
+      "bytes": 746,
+      "sha256": "e7f90ca6397a084876aa7844de457eee4f948ffb7acd78e91e36bb7176ae8f4d"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/002/RESULT-INTEGRITY.json",
+      "bytes": 3152,
+      "sha256": "11e331856713e3bbbc984117c195b8b85b840b5ca7d6faad0fed34d9eb20b7a1"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/002/qa73-board-windows.json",
+      "bytes": 1386,
+      "sha256": "06177202adff702c922e3e8b55b6d8b02c24019b06aa87cc9eef26b3c3c9e8bc"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/002/qa73-board.json",
+      "bytes": 6250,
+      "sha256": "81d84d6a508dbaeaf709c8b1b5cc9582cef90ddf3e1810b988ad75dcbc1a846a"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/002/summary.json",
+      "bytes": 1555,
+      "sha256": "ffc42ea341de75455a9fb49b54fa71d4b00cc35d30db924d665a6380ea6dd176"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/003/ACCEPTANCE.json",
+      "bytes": 2764,
+      "sha256": "f019bc13eeda58c37d49c8aa80b5b25377e0669c0752e9ff6d8a7ec9d661c195"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/003/PERSISTENCE_MANIFEST.json",
+      "bytes": 3347,
+      "sha256": "9a51e3b9b30c1638d00fa46847398c78abf70df8c92b8d960fa73f207212e635"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/003/QA73-BOARD-SOURCE-PROVENANCE.json",
+      "bytes": 746,
+      "sha256": "38cb05e75f14b4ccef2c8fb9a42ea13f455649538cc646c6c5cd7bdde88af2dd"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/003/RESULT-INTEGRITY.json",
+      "bytes": 3154,
+      "sha256": "124d60371b08a95a85242549f67d24fc0f0d65a28a18991e9e796094967672a3"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/003/qa73-board-windows.json",
+      "bytes": 1402,
+      "sha256": "3f7b122c687f2c0902533a39d4fda98fca8fe92c32c2ab69e3748ab6181a449f"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/003/qa73-board.json",
+      "bytes": 10636,
+      "sha256": "0548cfa9a345e078f3f2d6e4d3b7ca5ce0eff0eae33c0b2dd741ccfc756a45d2"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/003/summary.json",
+      "bytes": 1527,
+      "sha256": "a96adcc2eadc55552994cf6dad60ae958df8090e4e009147a4a0351e728acf50"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/BOARD-002-INDEPENDENT-DIFF-REVIEW.json",
+      "bytes": 1754,
+      "sha256": "93377c65d2574650e6ecd236c0784098c10437d027190d39ef2d022588f0fbf2"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/BOARD-003-INDEPENDENT-DIFF-REVIEW.json",
+      "bytes": 14577,
+      "sha256": "913f716416a87dabf9630626712c5c2a95662f31bdc525767d5f25b86a5bf918"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/BOARD-INDEPENDENT-STATIC-REVIEW.json",
+      "bytes": 3201,
+      "sha256": "4b3a31642440091cf20de88546ac0e44743d1b6e6ab639adb2c2872f65e3685a"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/QA73-BOARD-002-GUARD-CHECK.json",
+      "bytes": 1959,
+      "sha256": "7412134538895b57bf08bf925488be4b7165d6c43feb7b4903c30d70b0cba81a"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/QA73-BOARD-002-HARNESS.diff",
+      "bytes": 1548,
+      "sha256": "66584ddf7a069f7c0622ee04013701e36300c2096f7ae316458e5cacaf148424"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/QA73-BOARD-003-FIXTURE-CHECK.json",
+      "bytes": 6305,
+      "sha256": "34095ba977caadd3865e3d02fc0ab0ad73d57ffcb2c5316f332d9ace2cedcd5b"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/QA73-BOARD-003-HARNESS.diff",
+      "bytes": 3005,
+      "sha256": "c9e9406d8efe21f7a971b523af9938ca276dbf66b35835c67f59f72d5454155b"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/QA73-BOARD-SOURCE-MAPPING.json",
+      "bytes": 38933,
+      "sha256": "987c25cf281e5d4728f00e929094081ddf245ee4431784b15782931c222ea659"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/exact-dependency-pins.json",
+      "bytes": 1593,
+      "sha256": "e0bea92b1b0944e31eefe15ecebf2ccb75475daf0678ee887c5e91ed97db7be5"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/board/native-ddl-integrity.json",
+      "bytes": 3435,
+      "sha256": "e104aed1d4656f91ec7c501a267f5562a87d185f349c8962129ad5dcde10bee7"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/native/PERSISTENCE_MANIFEST.json",
+      "bytes": 4177,
+      "sha256": "3f02504885189133befcd6bcd918e841206c2b55c925e5717f0eda6e3870e031"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/native/QA73-NATIVE-ARTIFACT-VERIFICATION.json",
+      "bytes": 2259,
+      "sha256": "4ee1b1d83941777b0d41cd4aa902ee52f9c8a6898afbffdd259986e6dd15fe70"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/native/QA73-NATIVE-CONTINUATION.json",
+      "bytes": 9289,
+      "sha256": "4e7024b4243dc903d73eab16e3a764d550c0052bbb141ca7946899154aff9d93"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/native/QA73-NATIVE-INPUT-RECEIPT.json",
+      "bytes": 607,
+      "sha256": "98f80737a996b21d310f59da380d86760f37554b790f9a3d84b9fa5e0e19d094"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/001/OBSERVER-FAILURE.md",
+      "bytes": 4657,
+      "sha256": "fdb9d4bbae9621047581880befc1beee9baa3bd28d613d1eabe894ae653babd4"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/001/PERSISTENCE_MANIFEST.json",
+      "bytes": 4202,
+      "sha256": "dc79321c0beae03c33ad261c8775fd79e2c6f60245cbf03384a3d969c028a97d"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/001/QA73-COMMERCE-SOURCE-PROVENANCE.json",
+      "bytes": 6234,
+      "sha256": "179b60840926183f8446c76d411f01d766e50fed3c56b3675c76051d019d8e67"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/001/README.md",
+      "bytes": 684,
+      "sha256": "b6077069831bed4c6e379987890cb50d2a68b44e8420394e8b3029b30e37a64e"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/001/VERIFICATION.json",
+      "bytes": 1744,
+      "sha256": "46613331b6855fe21916a3a9d00c3f1c7a9416c90784581b5be6aa59a45f68c9"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/001/qa72-commerce-shop.json",
+      "bytes": 3266,
+      "sha256": "1fb7bc1242784699c477a56dacc22a34d92ba48c90955343960b4b3211a05623"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/001/qa72-commerce-windows.json",
+      "bytes": 1348,
+      "sha256": "665d2657efb02507bd0ff113beb31db9d4db5ef8da592b907ab75d952f349b30"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/001/summary.json",
+      "bytes": 1683,
+      "sha256": "ae173fe23fe82dab5da3d6847b3b333e85271290b1d0c4dcb5395d34857a42f1"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/002/PERSISTENCE_MANIFEST.json",
+      "bytes": 5199,
+      "sha256": "aea342ecfc4e818f5e7592d8f91d4d43a06685069951f9f19de3d2bc71824559"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/002/QA73-COMMERCE-SOURCE-PROVENANCE.json",
+      "bytes": 6381,
+      "sha256": "7f55874019b3b2c29f984b54ebd2b0f34d2fd4a575ba58d9838ff7327fee2a6d"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/002/README.md",
+      "bytes": 685,
+      "sha256": "27e13519afb1edafadade4a21adebc3c669e593846c49eab885d0cc57925da06"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/002/VERIFICATION.json",
+      "bytes": 1740,
+      "sha256": "039a904d141043d9b424cd31f753eac42ce22efff3f43a23c21741353a52b489"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/002/qa72-commerce-shop.json",
+      "bytes": 6141,
+      "sha256": "666f8dd4afbed8b921105c6e55a7fc99d1ca6cd081541b95ded8183ab4f4e8a3"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/002/qa72-commerce-windows.json",
+      "bytes": 1364,
+      "sha256": "34805bf80139cbf6e03be2d3f266a482890172bc46dd5ba18bc679a1ac57faf5"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/002/summary.json",
+      "bytes": 2768,
+      "sha256": "241799d06d3866df9d44d89bf8a29dff24864af4d4f252d8002ace41ad19b1c1"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/shop/QA73-COMMERCE-EVIDENCE.json",
+      "bytes": 7088,
+      "sha256": "2a0df62c3563dfb0c1ad9930a319353c625150166a0ae77eccbf8c631f16c0e8"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/timeweb/002/PERSISTENCE_MANIFEST.json",
+      "bytes": 5200,
+      "sha256": "b19c86ba4ea12efb6a68cbeb2ea4d90a698f911a489bdb234807817b5906a80d"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/timeweb/002/QA73-TIMEWEB-002-VERIFICATION.json",
+      "bytes": 837,
+      "sha256": "13ea705011ba146284b40fa1de940dc6cbd1f5165c580139f45785e8edf3568b"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/timeweb/002/QA73-TIMEWEB-READONLY-002.json",
+      "bytes": 1798,
+      "sha256": "2fab5424ab4ca5dd51b4213ea096655f7082abcc65c03dc2fcd32bcc9a0bcc90"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/timeweb/QA73-BROWSER-ACCESS.json",
+      "bytes": 1042,
+      "sha256": "0dbbacf869e7e242ec56d3bc4b3c8a8082dcd3f410e920735a0c619a3b2bbf99"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/timeweb/QA73-TIMEWEB-READONLY-001.json",
+      "bytes": 1613,
+      "sha256": "a3a0dcfa6fb3cdc3852e228c20bd868e77972da8dce19752cbe1d2eb7e41d199"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/evidence/timeweb/TIMEWEB-002-LOCAL-VALIDATION.json",
+      "bytes": 1703,
+      "sha256": "234e3169f7357885d9633d597e86e07d8e8fa687ec1d2ba8e76cb357d481b4cd"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/reports/NATIVE-ACCOUNT-REPORT.md",
+      "bytes": 10690,
+      "sha256": "8f6095ecc3cd71a1810e8841459ce8017628bee8222a7beb46a5d305c21e9e55"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/reports/QA73-BOARD-REPORT.md",
+      "bytes": 27611,
+      "sha256": "187370501acd5db82d6c7a7567a75f0c6584c2f4b3edf4fa55d05a1293a143bc"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/reports/QA73-COMMERCE-REPORT.md",
+      "bytes": 15630,
+      "sha256": "cc937407d8add4b174a25e91667cc6ddfc380975d04a6f4c420b2481a2821a16"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/reports/QA73-TIMEWEB-REPORT.md",
+      "bytes": 9620,
+      "sha256": "48d430a326a7e1057e513ffff5350f359d37bb86f1a488ccb3f11c9932d913aa"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/reports/TIMEWEB-002-RESULT.md",
+      "bytes": 4924,
+      "sha256": "7ddd81be24a18ffcb277a0772fac9e5f808db09effb106e120dd0667cb43b953"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/BOARD_SQL_SOURCE.json",
+      "bytes": 322207,
+      "sha256": "a89f4faf563c591b153dfcbacd94489d51bf99b238b8a0b9a998c8533696ebd1"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/QA72-CANDIDATE-REPORT.md",
+      "bytes": 10142,
+      "sha256": "037c184c25fe979a8a74c445219fb48d1b016f9fba2112b9589318d6dac9b16e"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/client-notifications.local.sql",
+      "bytes": 1108,
+      "sha256": "e05523aec705ab234eabb926cff47d87ede6e7edda8ad77bc6fcc3a55cf640cd"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/client-security-history.local.sql",
+      "bytes": 3038,
+      "sha256": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/placement-location.sql",
+      "bytes": 410,
+      "sha256": "d0e88520ab8ad9ba9a18dad76b707f0f3d78e56cbf4577d07c9bf77f17314a7e"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/placement-new-seller.local.sql",
+      "bytes": 3846,
+      "sha256": "7070d367f4817d56c6c8d1c182961ce37d4978a9e296120917c0c381b0f75897"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/placement-quota.sql",
+      "bytes": 2028,
+      "sha256": "a65aa36480a5d9967c1d2a5df06b3a1766aa9ec3c29835a4e22906ca52a1afcd"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/public-ad-settlements.local.sql",
+      "bytes": 3005,
+      "sha256": "adf51add6996a51e8c2aee997889efc386ee88510314ffe21c9c5a662fa62f90"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/public-approved-photos.local.sql",
+      "bytes": 2725,
+      "sha256": "3293d3db4e943701b1c16a1a561fb153f41c760c03d10f88d58a9dcc4efabc51"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/public-grants.local.sql",
+      "bytes": 4678,
+      "sha256": "a41959d0cf55bd87369d25b8538b59c3552e01e793d7d1a0e23847504cf76f99"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/public-local-test-photo-view.local.sql",
+      "bytes": 1391,
+      "sha256": "bbdbb247c7c0c329e5f498f567afde44520337161a99fb592c5a79b15d27cd7b"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/release/board_chat_privacy.sql",
+      "bytes": 708,
+      "sha256": "ad0aafa8fa2b9fd17c037392fa66978c09d81d20c3a802f6213c884fcb89ee04"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/release/board_draft_settlements.sql",
+      "bytes": 4596,
+      "sha256": "4c17a9fcf3d7e1ce73a4399a34d8a42593dc7ff1588c58aee51c2fb6e890e484"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/release/board_listing_ext.sql",
+      "bytes": 1934,
+      "sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/release/board_placement_identity.sql",
+      "bytes": 1212,
+      "sha256": "457e51e9a3e5e226d7560329cf545636b429d5e115ed2bfecb6313f180233b1c"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/release/board_reviewed_photos.sql",
+      "bytes": 1194,
+      "sha256": "36565ef0826d4eaa3a663523683797f96be684e1676fcba4a55e7a52698c0ead"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/sources/ddl/schema.local.sql",
+      "bytes": 61857,
+      "sha256": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/board/INPUT-RECEIPT-003.json",
+      "bytes": 333,
+      "sha256": "c034dc02c51038a4b15f9e5fd6fd7a417804a2f84f5e9f5b3c925260f020278e"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/board/qa73-board-input-003.zip",
+      "bytes": 1325553,
+      "sha256": "164786775c94a4842a97688734f102d2e007616257375901c3643a7e8c3bef48"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/manifests/qa73-board-20261205-001.json",
+      "bytes": 6291,
+      "sha256": "b795e29acb3920b11cd9762dc60d2c006668605a58ae1cccb5f3c8a006c32746"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/manifests/qa73-board-20261205-002.json",
+      "bytes": 6311,
+      "sha256": "c8d795729c4f9bcd9b494f084e8065bf712c5a1ab2d85d1fa7be28d74e940cfe"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/manifests/qa73-board-20261205-003.json",
+      "bytes": 6292,
+      "sha256": "8844292263d2b2c4ef7b73702470c0e7a06c74c320b84b66ed00a4c2550c00fc"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/manifests/qa73-commerce-concurrency-20261205-001.json",
+      "bytes": 30756,
+      "sha256": "90c0b1ce383bd8e7916c6005d7933231660ee085a650b8961c568d7edf570351"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/manifests/qa73-native-timeweb-20261205-001.json",
+      "bytes": 43147,
+      "sha256": "9b20d2a96b4003c635176b49e28a683de063c4d459e68aa2d081f47776875946"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/manifests/qa73-shop-timeweb-20261205-002.json",
+      "bytes": 44604,
+      "sha256": "09c2ac781778bff986363f92ca794b7bca846e719d1fae9c243f7d3982e2a385"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/native/NATIVE-INPUT-RECONSTRUCTION.json",
+      "bytes": 703,
+      "sha256": "7eca8a5a8871a55b3faeca34100bc1ae6be84e6cbb16e136c8f119280978f993"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/native/qa73-native-account-input.zip",
+      "bytes": 1384375,
+      "sha256": "b06033f0ce49fccf2ec8cbf845475647ebb2cc0734aaa0358ffb3e3e7aa580b1"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/shop/qa73-commerce-concurrency-input-002.zip",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/timeweb/read_handler_metadata_001.py",
+      "bytes": 3950,
+      "sha256": "41b022e84eb17665fc304da76cb0dc62566d56cea3b9f2063bc527f1550877ac"
+    },
+    {
+      "path": "VikSale-QA73-Continuation/tests/timeweb/read_handler_metadata_002.py",
+      "bytes": 8444,
+      "sha256": "cb49eb773ccb44305c97b1a20422910629e43ddac9e5937f202c84366d2e00a6"
+    }
+  ]
+}

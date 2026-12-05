@@ -1,0 +1,34 @@
+{
+  "schema": "viksale.qa741.coordinator-mail-reconciliation/v1",
+  "status": "PASS",
+  "reviewed_at_utc": "2026-12-05 17:13:31 UTC",
+  "baseline_commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+  "input_commit": "731fcadaff7d27740992b006292b4aef5af9e674",
+  "submission_commit": "77421c5f578be7403ba079fdaef57dff73ad49ad",
+  "run_id": 47545143550,
+  "result_commit": "3d848433f398672e456263b7a2fdad2eb894d2e1",
+  "primary_files": [
+    {
+      "git_blob_sha1": "597274bfa2533d670c840298a46eadb4b300bd0f",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/3d848433f398672e456263b7a2fdad2eb894d2e1/persistent-results/47545143550/PERSISTENCE_MANIFEST.json",
+      "status": "published"
+    },
+    {
+      "git_blob_sha1": "cbfe8b73d811897dd9c426c4b2c3906bab6fd734",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/3d848433f398672e456263b7a2fdad2eb894d2e1/persistent-results/47545143550/tasks/qa741-mail-20261205-001/artifacts/QA741-MAIL-RESULT.json",
+      "status": "PASS"
+    },
+    {
+      "git_blob_sha1": "cf9ed954435addb521e0e67dd62d86dbb3de7d2a",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/3d848433f398672e456263b7a2fdad2eb894d2e1/persistent-results/47545143550/tasks/qa741-mail-20261205-001/artifacts/QA741-EXECUTOR-RESULT.json",
+      "status": "PASS"
+    }
+  ],
+  "cases_pass": true,
+  "received_messages": 2,
+  "allowed_cases_have_one_real_connection_each": true,
+  "negative_cases_stop_before_transport": true,
+  "native_gateway_exact": true,
+  "inner_cleanup": true,
+  "outer_cleanup": true
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "viksale.qa74-1.safe-observer-provenance/v1",
+  "updated_at_utc": "2026-12-05T17:19:26.762741+00:00",
+  "host_root_literals_omitted": true,
+  "observer_code_transports_and_raw_source_cache_not_required_for_publication": true,
+  "observers": [
+    {
+      "observer_name": "read_native_shop_source_shapes.py",
+      "bytes": 19655,
+      "sha256": "20004cd1551bb1c4c6663df5fdfe79311d8f1e73b26b4aa914b30b4212194ce0",
+      "state": "EXECUTED_BLOCKED_SETTINGS_PIN",
+      "evidence": "QA741-LIVE-NATIVE-SHOP-SOURCE.json"
+    },
+    {
+      "observer_name": "read_native_shop_factory_shapes_002.py",
+      "bytes": 19601,
+      "sha256": "89a3279bae845207ec4cb611308ae3d53a3b98d6aeea3c6a7cbcb3db9b239eb7",
+      "state": "EXECUTED_CAPTURE_INCOMPLETE_NOT_ACCEPTED",
+      "evidence": "QA741-SHOP-FACTORY-002-CAPTURE-LIMIT.json"
+    },
+    {
+      "observer_name": "read_native_shop_factory_shapes_003.py",
+      "bytes": 24374,
+      "sha256": "34bbccb712c893d3c47664f5b4c3c7a9deb2213d82373de407e127286195a364",
+      "state": "EXECUTED_COMPACT_SOURCE_PROJECTION_PASS",
+      "evidence": "QA741-LIVE-NATIVE-SHOP-FACTORY-003.json"
+    },
+    {
+      "observer_name": "read_board_optional_binding.py",
+      "bytes": 25100,
+      "sha256": "f8d67471638aca8cfcd6057ab9c302dafee6cab7c8a80725613cae3cca12c771",
+      "state": "EXECUTED_STATIC_CONFIG_PASS",
+      "evidence": "QA741-LIVE-BOARD-OPTIONAL-BINDING.json"
+    },
+    {
+      "observer_name": "observe_current_process_metadata.py",
+      "bytes": 9083,
+      "sha256": "2f8bfa0419560918617a3849b6cb383eceb99f520223f17edd48c995488cbd5b",
+      "state": "EXECUTED_PARTIAL_SNAPSHOT_PASS",
+      "evidence": "background/QA741-LIVE-PROCESS-METADATA.json"
+    },
+    {
+      "observer_name": "read_board_maintenance_gates.py",
+      "bytes": 19250,
+      "sha256": "81f168f08a2b6c26f08d4ef62ebf343545d5d9d64c40137f357f3d2b75b0c00a",
+      "state": "EXECUTED_STATIC_CONFIG_PASS",
+      "evidence": "background/QA741-LIVE-BOARD-MAINTENANCE-GATES.json"
+    },
+    {
+      "observer_name": "read_native_shop_static_db_input.py",
+      "bytes": 25687,
+      "sha256": "893fe7f320a4e18ee2a682e88fdaedb9baca8f948bcc179b3ded4a6ceaae3f60",
+      "state": "EXECUTED_LITERAL_FORMAT_BLOCKED_RESOLVED_BY_V2",
+      "evidence": "QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT.json"
+    },
+    {
+      "observer_name": "read_native_shop_static_db_input_v2.py",
+      "bytes": 27818,
+      "sha256": "353f18028cf1dfa24d862c42177616df6e98bcd9aadc35097cd20b784c3dcf8e",
+      "state": "EXECUTED_STATIC_DECLARED_INPUT_PASS_DISTINCT_SCHEMA_PRINCIPAL",
+      "evidence": "QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json"
+    }
+  ]
+}

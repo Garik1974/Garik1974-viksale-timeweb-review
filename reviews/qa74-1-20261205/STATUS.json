@@ -1,0 +1,62 @@
+{
+  "schema": "viksale.qa74-1.final/v1",
+  "status": "BLOCKED",
+  "test_installation_admission": "BLOCKED",
+  "baseline_commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+  "target_origin": "https://viksale-review-cc131013.tw1.ru/",
+  "assembled_at_utc": "2026-12-05 17:21:16 UTC",
+  "last_timeweb_observation_utc": "2026-12-05T17:16:18.671954+00:00",
+  "last_timeweb_observation_moscow": "2026-12-05T20:16:18.671954+03:00",
+  "read_access": "PASS_REUSED_QA74",
+  "qa73_account_board_shop": "PASS_REUSED_SANDBOXES",
+  "qa73_inputs": "PASS_REUSED_QA74_AUDIT",
+  "baseline_candidate_sha256": "27102a8ae34f455a88ec4ff579dc2998d6b6492ec3be46c7440775e5c5b7b7fb",
+  "environment": {
+    "status": "BLOCKED",
+    "report": "environment/QA741-ENVIRONMENT-REPORT.md",
+    "details": "environment/QA741-ENVIRONMENT-FINAL.json",
+    "provider_web_php": "8.4.28",
+    "target_web_php": null,
+    "target_web_sapi": null,
+    "shop_declared_schema_and_principal_differ_from_board": true,
+    "shop_database_connection_attempted": false
+  },
+  "mail": {
+    "status": "PASS",
+    "environment": "DISPOSABLE_VM_LOOPBACK",
+    "php": "8.3.6",
+    "sapi": "cli",
+    "python": "3.12.3",
+    "cases": 9,
+    "accepted_messages": 2,
+    "negative_cases_before_transport": 7,
+    "inner_cleanup": true,
+    "outer_cleanup": true,
+    "run_id": 47545143550,
+    "result_commit": "3d848433f398672e456263b7a2fdad2eb894d2e1",
+    "candidate_sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4",
+    "input_zip_sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81",
+    "timeweb_status": "BLOCKED",
+    "full_http_login_repeated": false,
+    "kernel_egress_firewall_claimed": false
+  },
+  "remaining_gates": [
+    "TARGET_WEB_VERSION_SAPI_IDENTITY",
+    "BOARD_EFFECTIVE_TEST_PRIVILEGE_SCOPE",
+    "SEPARATE_SHOP_TEST_DB_BINDING_FACTORY_AND_GRANTS",
+    "COMPLETE_CONSUMER_REGISTRY_AND_NATIVE_CONTEXT",
+    "TIMEWEB_EFFECTIVE_CLOSED_MAIL_BINDING_AND_EXTERNAL_DENIAL"
+  ],
+  "timeweb_safety": {
+    "installations": 0,
+    "file_or_database_writes": 0,
+    "mail_sends": 0,
+    "new_database_connections": 0,
+    "application_or_config_php_executed": false,
+    "background_jobs_executed": false,
+    "working_data_read_or_exported": false,
+    "main_domain_switched": false
+  },
+  "journal": "BUILD-JOURNAL-QA72.md",
+  "report": "QA74-1-REPORT.md"
+}

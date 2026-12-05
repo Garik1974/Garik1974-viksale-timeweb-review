@@ -1,0 +1,87 @@
+{
+  "schema": "viksale.qa74-1.native-shop-source-reference/v1",
+  "status": "SOURCE_REFERENCES_VERIFIED_LIVE_BINDING_PENDING",
+  "baseline_commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+  "verified_at_utc": "2026-12-05T16:56:36.943322+00:00",
+  "source_repository": "Garik1974/chatgpt-cloud-agent",
+  "source_commit": "af6024fca45c54ccf08e76de69664c1d9c2984d4",
+  "package_manifest": {
+    "path": "artifacts/c22a313ddc9e4773b30123255dd5187e/SHOP_PACKAGE_MANIFEST.json",
+    "git_blob": "1f0ad36db99d64c5b81b1b05cd271e44f3f36088",
+    "source_bytes": 297053,
+    "source_sha256": "d4d731535ee3ee37c078aa00e9d09034da93009949b35296c5723821b281e812"
+  },
+  "test_context_reference": {
+    "origin": "https://viksale-shop-review-cc131013.tw1.ru/",
+    "fresh_panel_binding_proven": true,
+    "root_alias": "SEPARATE_NATIVE_SHOP_TEST_ROOT",
+    "document_root_relative": "public_html",
+    "panel_evidence": "QA741-NATIVE-SHOP-PANEL-BINDING.json"
+  },
+  "source_pins": [
+    {
+      "path": "config/db.example.php",
+      "bytes": 87,
+      "sha256": "640f683370a5ded3741fa5216b76e1a75e7ee08b87b7bf32bd6924a401a96d04",
+      "origin": "full native package",
+      "source_sha256": "640f683370a5ded3741fa5216b76e1a75e7ee08b87b7bf32bd6924a401a96d04"
+    },
+    {
+      "path": "config/shop.php",
+      "bytes": 3636,
+      "sha256": "ab51aefae68a58bfbb13ba6111f4ecd2ffbb487a87481bd7fc91530580475d6a",
+      "origin": "review patch material",
+      "source_sha256": "ab51aefae68a58bfbb13ba6111f4ecd2ffbb487a87481bd7fc91530580475d6a"
+    },
+    {
+      "path": "config/shop.review.example.php",
+      "bytes": 7591,
+      "sha256": "4fa3515655fa57b42732a46cc328ca3352b2d2d4bcd6eb1843e1f5323bc1c3e9",
+      "origin": "bound complete native example",
+      "source_sha256": "4e5c4bda199bd0a735c3e3e03a43f12417b9471850c48d6531031934d4e742b9"
+    },
+    {
+      "path": "config/shop.runtime.example.php",
+      "bytes": 568,
+      "sha256": "ebe5c0d504fd38b0947cc25bf7fad84ad74ebd9b8752a7be078626e3da94981a",
+      "origin": "review patch material",
+      "source_sha256": "ebe5c0d504fd38b0947cc25bf7fad84ad74ebd9b8752a7be078626e3da94981a"
+    },
+    {
+      "path": "public_html/shop/index.php",
+      "bytes": 16843,
+      "sha256": "c86248e3213d05a677b740669913911c77478013d09eedf8810871ec01ccf5db",
+      "origin": "full native package",
+      "source_sha256": "eab60310996473763633d58c8dd37dcf756671b1038a9c7888335f4b5aa0a017"
+    },
+    {
+      "path": "public_html/shop/lib/Db.php",
+      "bytes": 6598,
+      "sha256": "e019ee57b230a31c144085653feedd59c2ca715bc8b881ec21ccb16d0f08bddf",
+      "origin": "full native package",
+      "source_sha256": "e019ee57b230a31c144085653feedd59c2ca715bc8b881ec21ccb16d0f08bddf"
+    }
+  ],
+  "native_runtime_candidates": {
+    "config/db.local.php": "STAT_ONLY_UNTIL_DB_FACTORY_SHAPE_CONFIRMED",
+    "config/shop.runtime.php": "STAT_ONLY_NOT_NEEDED_FOR_DB_UNTIL_SOURCE_PROOF"
+  },
+  "excluded_secrets": [
+    "config/customer-sso.key",
+    "config/staff-sso.key",
+    "private/review.htpasswd",
+    "handler/config/db.php"
+  ],
+  "loader_source_fact": {
+    "exact_bytes_available_locally": true,
+    "db_connection_data_present_in_loader": false,
+    "requires_runtime_example_and_sso_key_files": true,
+    "sets_environment_and_session_options": true,
+    "must_not_execute_for_metadata": true
+  },
+  "limitations": [
+    "This is the separate native Shop package; P55/P59 vs.env bootstrap is not its verified factory.",
+    "QA74 missing Shop files were observed only in Board root; they do not prove absence in this separate context.",
+    "Source pin match is not effective web execution identity."
+  ]
+}

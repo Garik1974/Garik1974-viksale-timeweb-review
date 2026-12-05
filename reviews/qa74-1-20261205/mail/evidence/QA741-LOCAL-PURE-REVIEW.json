@@ -1,0 +1,18 @@
+{
+  "schema": "viksale.qa74-1.mail-local-pure-review/v1",
+  "status": "PASS",
+  "checks": {
+    "mime_subject_multibyte_folds": true,
+    "canonical_body_preserved": true,
+    "no_parser_defects": true,
+    "smtp_rcpt_slice": true,
+    "smtp_auth_slice": true,
+    "harness/run.py_ast": true,
+    "harness/sink.py_ast": true,
+    "manifest_all_match": true
+  },
+  "php_executed": false,
+  "socket_created": false,
+  "smtp_delivery_executed": false,
+  "runtime_acceptance": "PENDING"
+}

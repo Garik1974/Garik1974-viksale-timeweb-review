@@ -1,0 +1,54 @@
+{
+  "schema": "viksale.qa74-1.disposable-mail-wrapper-independent-review/v1",
+  "status": "PASS_WITH_LIMITS",
+  "reviewed_at_utc": "2026-12-05T16:58:48.443640+00:00",
+  "must_fix": [],
+  "files": [
+    {
+      "path": "run_qa741_mail.py",
+      "bytes": 8201,
+      "sha256": "0907b174771c1d640a93ed905f25cf29ba0427dfbabf58b3c91888a02e340db3"
+    },
+    {
+      "path": "wsl_bootstrap.py",
+      "bytes": 9093,
+      "sha256": "a28503b26d9a837e233091c8a0dd00c614d4c0948412a727facb87382e47e415"
+    },
+    {
+      "path": "task_entry.py",
+      "bytes": 2893,
+      "sha256": "9aeb3e54e4d1cb0d2fd22bb8f08ee8d6238172bbff45bf91892c64f5f276a851"
+    },
+    {
+      "path": "qa741-mail-20261205-001.json",
+      "bytes": 3705,
+      "sha256": "54769350ad257070b7a54ebec426ca1dfd3fe8c88c4db592bc732f63b133da8b"
+    },
+    {
+      "path": "../mail/qa741-mail-input.zip",
+      "bytes": 21355,
+      "sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81"
+    }
+  ],
+  "source_checks": {
+    "entry_manifest_code_equal": true,
+    "one_worker_zero_retries": true,
+    "fixed_input_pins_verified": true,
+    "fresh_uuid_WSL1_import_only": true,
+    "existing_distros_or_defaults_not_modified": true,
+    "two_stage_environment_allowlist_and_env_i": true,
+    "no_site_keys_forwarded": true,
+    "publisher_https_redirect_and_rootfs_sha_bound": true,
+    "fixed_archive_size_sha_members_path_and_symlink_guards": true,
+    "apt_cli_only_with_policy_rc_d_101": true,
+    "safe_summary_and_artifact_source_reviewed": true,
+    "cleanup_only_owned_random_distro_and_temp": true,
+    "runtime_budget_1500_plus_bounded_two_45_second_cleanup_calls_under_task_timeout": true
+  },
+  "limitations": [
+    "Read-only source review; no WSL/PHP/socket/network execution by reviewer.",
+    "DISPOSABLE_VM_LOOPBACK does not prove a kernel egress firewall.",
+    "Python rmtree is not separately timed, and execution success/cleanup must be confirmed from runtime artifact.",
+    "Ubuntu current image URL is pinned by digest; changed upstream bytes must BLOCK rather than silently update."
+  ]
+}

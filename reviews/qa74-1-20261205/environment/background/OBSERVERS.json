@@ -1,0 +1,75 @@
+{
+  "schema": "viksale.qa741.observer-fingerprints/v1",
+  "observers": [
+    {
+      "source": "background/observe_current_process_metadata.py",
+      "bytes": 9083,
+      "sha256": "2f8bfa0419560918617a3849b6cb383eceb99f520223f17edd48c995488cbd5b",
+      "raw_source_published": false,
+      "reason": "Concrete host-root literals excluded from public deliverable; safe results and exact observer fingerprints retained."
+    },
+    {
+      "source": "background/read_board_maintenance_gates.py",
+      "bytes": 19250,
+      "sha256": "81f168f08a2b6c26f08d4ef62ebf343545d5d9d64c40137f357f3d2b75b0c00a",
+      "raw_source_published": false,
+      "reason": "Concrete host-root literals excluded from public deliverable; safe results and exact observer fingerprints retained."
+    },
+    {
+      "source": "background/safe_queue_projection.py",
+      "bytes": 2031,
+      "sha256": "2fbc8fd7f35ceeba5c121ff4f9041a3bd456223e5bdab30159c7bacd3066cad6",
+      "raw_source_published": false,
+      "reason": "Concrete host-root literals excluded from public deliverable; safe results and exact observer fingerprints retained."
+    },
+    {
+      "source": "read_board_optional_binding.py",
+      "bytes": 25100,
+      "sha256": "f8d67471638aca8cfcd6057ab9c302dafee6cab7c8a80725613cae3cca12c771",
+      "raw_source_published": false,
+      "reason": "Concrete host-root literals excluded from public deliverable; safe results and exact observer fingerprints retained."
+    },
+    {
+      "source": "read_native_shop_factory_shapes_002.py",
+      "bytes": 19601,
+      "sha256": "89a3279bae845207ec4cb611308ae3d53a3b98d6aeea3c6a7cbcb3db9b239eb7",
+      "raw_source_published": false,
+      "reason": "Concrete host-root literals excluded from public deliverable; safe results and exact observer fingerprints retained."
+    },
+    {
+      "source": "read_native_shop_factory_shapes_003.py",
+      "bytes": 24374,
+      "sha256": "34bbccb712c893d3c47664f5b4c3c7a9deb2213d82373de407e127286195a364",
+      "raw_source_published": false,
+      "reason": "Concrete host-root literals excluded from public deliverable; safe results and exact observer fingerprints retained."
+    },
+    {
+      "source": "read_native_shop_source_shapes.py",
+      "bytes": 19655,
+      "sha256": "20004cd1551bb1c4c6663df5fdfe79311d8f1e73b26b4aa914b30b4212194ce0",
+      "raw_source_published": false,
+      "reason": "Concrete host-root literals excluded from public deliverable; safe results and exact observer fingerprints retained."
+    },
+    {
+      "source": "read_native_shop_static_db_input.py",
+      "bytes": 25687,
+      "sha256": "893fe7f320a4e18ee2a682e88fdaedb9baca8f948bcc179b3ded4a6ceaae3f60",
+      "raw_source_published": false,
+      "reason": "Concrete host-root literals excluded from public deliverable; safe results and exact observer fingerprints retained."
+    },
+    {
+      "source": "read_native_shop_static_db_input_v2.py",
+      "bytes": 27818,
+      "sha256": "353f18028cf1dfa24d862c42177616df6e98bcd9aadc35097cd20b784c3dcf8e",
+      "raw_source_published": false,
+      "reason": "Concrete host-root literals excluded from public deliverable; safe results and exact observer fingerprints retained."
+    }
+  ],
+  "host_scripts_installed": false,
+  "source_values_or_keys_published": false,
+  "notes": [
+    "Observer code was reviewed before each in-memory read.",
+    "Factory002 had incomplete UI capture and is not accepted as a result.",
+    "Source guards and static data parsers do not establish web execution identity."
+  ]
+}

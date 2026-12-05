@@ -1,0 +1,120 @@
+{
+  "schema": "viksale.qa74-1.mail-branch-final/v1",
+  "status": "PASS",
+  "scope": "TEST_ONLY_CALLBACK_NATIVE_GATEWAY_AND_REAL_CLOSED_LOOPBACK_SMTP",
+  "baseline_commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+  "run_id": 47545143550,
+  "run_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47545143550",
+  "task_id": "qa741-mail-20261205-001",
+  "result_commit": "3d848433f398672e456263b7a2fdad2eb894d2e1",
+  "runtime_observed_at_utc": "2026-12-05T17:01:55.120122+00:00",
+  "runtime_started_at_utc": "2026-12-05T16:59:43.270783+00:00",
+  "runtime_finished_at_utc": "2026-12-05T17:02:09.798185+00:00",
+  "attempts_used": 1,
+  "retries": 0,
+  "environment": {
+    "mode": "DISPOSABLE_VM_LOOPBACK",
+    "disposable_vm_attested_by_coordinator": true,
+    "sink_bind": "127.0.0.1",
+    "random_port": true,
+    "ephemeral_authentication": true,
+    "kernel_egress_denial_claimed": false,
+    "timeweb_runtime_claimed": false,
+    "python_version": "3.12.3",
+    "kernel": "4.4.0-26100-Microsoft",
+    "php_version": "8.3.6",
+    "php_sapi": "cli",
+    "windows_version": "10.0.26100",
+    "windows_python_version": "3.12.10",
+    "rootfs_sha256": "2a790896740b14d637dbdc583cce1ba081ac53b9e9cdb46dc09a2f73abbd9934",
+    "rootfs_sha256_verified": true
+  },
+  "acceptance": {
+    "customer_delivery": "PASS",
+    "staff_delivery": "PASS",
+    "each_positive": {
+      "transport_invocations": 1,
+      "tcp_connections": 1,
+      "auth_attempts": 1,
+      "rcpt_commands": 1,
+      "data_commands": 1,
+      "receiver_acceptances": 1
+    },
+    "negative_cases": [
+      "OUTSIDE_ALLOWLIST_CUSTOMER",
+      "OUTSIDE_ALLOWLIST_STAFF",
+      "CROSS_PURPOSE_RECIPIENT",
+      "CRLF_RECIPIENT",
+      "UNKNOWN_PURPOSE",
+      "TEST_MODE_DISABLED",
+      "POLICY_MISSING"
+    ],
+    "each_negative": {
+      "callback_result": false,
+      "transport_invocations": 0,
+      "tcp_connections": 0,
+      "rcpt_commands": 0,
+      "data_commands": 0,
+      "new_receipts": 0,
+      "all_receiver_counters_unchanged": true
+    },
+    "accepted_messages_total": 2,
+    "all_private_payload_checks_passed": true,
+    "queue_backend_configured": false,
+    "spool_files_created": 0,
+    "scope_of_queue_statement": "The closed receiver has no queue/spool implementation. System queues of unrelated MTAs were not inspected.",
+    "case_count": 9,
+    "all_cases_passed": true
+  },
+  "cleanup": {
+    "inner_fixture_removed": true,
+    "policy_and_inputs_removed": true,
+    "sink_listener_closed": true,
+    "outer_wsl_removed": true
+  },
+  "pins": {
+    "input_archive_sha256": "409955dcf9eecdd7f1492cb2f6ba66fa21bcec3a404d3775c1e326d30541cb81",
+    "input_manifest_sha256": "97ef336f95b16c9dd9223bc008c9ec42ef0abb6d225b696a36a2d5c3787c9be2",
+    "candidate_sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4",
+    "native_gateway_sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+    "native_gateway_exact_unmodified": true
+  },
+  "primary_evidence": {
+    "mail_result": {
+      "path": "evidence/run-47545143550/QA741-MAIL-RESULT.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/3d848433f398672e456263b7a2fdad2eb894d2e1/persistent-results/47545143550/tasks/qa741-mail-20261205-001/artifacts/QA741-MAIL-RESULT.json",
+      "published_sha256": "fdcde1eed03ec44777323d6008ce7e03c1b7ab518c6da984b87e504b1067d575"
+    },
+    "executor_result": {
+      "path": "evidence/run-47545143550/QA741-EXECUTOR-RESULT.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/3d848433f398672e456263b7a2fdad2eb894d2e1/persistent-results/47545143550/tasks/qa741-mail-20261205-001/artifacts/QA741-EXECUTOR-RESULT.json",
+      "published_sha256": "bf9026b8cc5746ca826a653984fb0d18864ed5cd6a9742c1095432e70f7f08da"
+    },
+    "integrity": "evidence/run-47545143550/INTEGRITY.json"
+  },
+  "integrity": {
+    "git_blob_verified_files": 4,
+    "published_lf_to_original_crlf_reconstruction_verified": 3,
+    "details": "Both published-byte hashes and original persistence-manifest CRLF hashes retained in INTEGRITY.json."
+  },
+  "caller_mapping": "evidence/QA741-NATIVE-CALLER-MAPPING.json",
+  "limitations": {
+    "full_customer_http_login_tested": false,
+    "full_staff_http_login_tested": false,
+    "native_otp_db_generation_executed": false,
+    "kernel_egress_firewall_claimed": false,
+    "timeweb_web_runtime_tested": false,
+    "timeweb_callback_installed_or_selected": false,
+    "timeweb_receiver_exists_and_is_bound": "UNKNOWN"
+  },
+  "remaining_timeweb_status": "BLOCKED",
+  "nearest_next_step": "Preserve the passed isolated candidate; obtain existing authoritative effective web-loader, runtime and closed-receiver binding evidence for the test Timeweb scope before any separately authorized installation or message send.",
+  "safety": {
+    "timeweb_requests": 0,
+    "timeweb_file_or_database_writes": 0,
+    "external_mail_recipients_used": false,
+    "raw_otp_or_messages_exported": false,
+    "real_payments": false,
+    "native_login_acceptance_repeated": false
+  }
+}

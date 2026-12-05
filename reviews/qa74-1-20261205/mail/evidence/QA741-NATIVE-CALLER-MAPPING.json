@@ -1,0 +1,119 @@
+{
+  "schema": "viksale.qa74-1.native-mail-caller-mapping/v1",
+  "status": "SOURCE_MAPPING_PASS_RUNTIME_BINDING_NOT_CLAIMED",
+  "baseline_commit": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+  "basis": "Exact authorized QA72/QA73 native input source, compared with APP-MANIFEST; QA74 live readback matched the gateway, ClientRuntime and bootstrap pins. HTTP selection of all route files is not newly observed.",
+  "source_archive_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/7d988dd1ee0fe626c6937d6f7c504486d5a09112/uploads/qa72-candidate-native-20261205-005/qa72-native-candidate-input.zip",
+  "source_archive_sha256": "68f2c64ff6504631c62a8a4531081d6654a66fe1cbe7f12236be1a8fe6c4d39e",
+  "files": [
+    {
+      "path": "public_html/customer-dispatch.php",
+      "bytes": 14579,
+      "sha256": "f0e25d7ee51e7d5d5ed8c060b7a1aecbdb30904b9cc2c77d63a41266cc91a147",
+      "qa72_app_manifest_matches": true
+    },
+    {
+      "path": "public_html/client-entry.php",
+      "bytes": 27035,
+      "sha256": "cf0a872c7e633bdf07a6071ba8896fb23bbc9afe345f869b9de63234bd2aeffc",
+      "qa72_app_manifest_matches": true
+    },
+    {
+      "path": "public_html/customer-bootstrap.php",
+      "bytes": 3264,
+      "sha256": "8a7deadef6c544c32d333b3c274aa3cf59241370acd10fa1a5f4c2c27f72db75",
+      "qa72_app_manifest_matches": true
+    },
+    {
+      "path": "public_html/lib/NativeOtp.php",
+      "bytes": 8692,
+      "sha256": "5ecf87489ccdd0d9b50518c591848c097bbc44c9774494391798ceef3c40defc",
+      "qa72_app_manifest_matches": true
+    },
+    {
+      "path": "public_html/lib/ClientRuntime.php",
+      "bytes": 15067,
+      "sha256": "d90402f9d828540c67d12dc2fffc3f1c76a2d43230d1c0b040d917deba042706",
+      "qa72_app_manifest_matches": true
+    },
+    {
+      "path": "public_html/staff-dispatch.php",
+      "bytes": 6173,
+      "sha256": "97a3729dce76b39e260661c2d5e901d0e4a0702ed36d32bf35a9c85b92b1212d",
+      "qa72_app_manifest_matches": true
+    },
+    {
+      "path": "public_html/api/v7/admin-login.php",
+      "bytes": 6209,
+      "sha256": "e3f7c266337403258d7dd040e04f0a4e58e5390c663566b5e5d6da9291ff1226",
+      "qa72_app_manifest_matches": true
+    },
+    {
+      "path": "public_html/bootstrap.php",
+      "bytes": 4983,
+      "sha256": "1527010ffbff84c211bdcd395ba862bcfbaa5d2771f8fc60737c47be3b840aa0",
+      "qa72_app_manifest_matches": true
+    },
+    {
+      "path": "public_html/lib/dash/VsDashAccess.php",
+      "bytes": 5842,
+      "sha256": "ce416ff06e4a909a9e64a06f2ef6a11bf278df75c3458f74cb8a2895bfc483ae",
+      "qa72_app_manifest_matches": true
+    },
+    {
+      "path": "private/hosting/FullBoardEnvironment.php",
+      "bytes": 14761,
+      "sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+      "qa72_app_manifest_matches": true
+    }
+  ],
+  "customer": {
+    "url": "POST /account/api/enter/send",
+    "chain": [
+      "customer-dispatch.php: send route, VIKSALE_CLIENT_ENTRY/ROUTE",
+      "client-entry.php: customer-bootstrap, consent/rate/lock/session guards",
+      "customer-bootstrap.php: ClientRuntime.php and NativeOtp.php",
+      "NativeOtp.php::vseMailCodeSend: code creation and vs_reg_codes state, then vseMailSend",
+      "ClientRuntime.php::vseMailSend: six-digit validation and native message construction",
+      "vsFullBoardMail(customer_login, recipient, subject, body)",
+      "mail.send Closure"
+    ],
+    "harness_starts_at": "vsFullBoardMail(customer_login, ...)",
+    "upstream_http_otp_db_and_session_flow_executed_in_qa741": false
+  },
+  "staff": {
+    "url": "POST /admin2/api/login?action=password or action=resend",
+    "chain": [
+      "staff-dispatch.php: allowlisted login action to api/v7/admin-login.php",
+      "admin-login.php: bootstrap, password/staff/session guards; vsdCodeSend(admin, login)",
+      "bootstrap.php: loads VsDashAccess.php and defines vsdMailSystem/vsMailSystem",
+      "VsDashAccess.php::vsdCodeSend: code creation, vs_dash_login_codes state, vsdCodeTo and vsdMailSystem",
+      "bootstrap.php::vsdMailSystem -> vsMailSystem",
+      "vsFullBoardMail(staff_login, recipient, subject, body)",
+      "mail.send Closure"
+    ],
+    "source_conditional": "VsDashAccess has an owner/accountant early branch to vsagCodeSendChief only if that function exists; this mapping does not assert coverage of externally supplied additional runtime definitions.",
+    "payload_boundary": "Native staff message construction puts the code in its subject as well as body. The QA741 test supplies a synthetic valid subject/body directly at the gateway; it does not execute staff code construction.",
+    "harness_starts_at": "vsFullBoardMail(staff_login, ...)",
+    "full_staff_http_login_executed_in_qa741": false
+  },
+  "candidate_wiring": {
+    "module": "candidate/private/test-mail/ClosedTestLoginMail.php",
+    "module_sha256": "36b609d0463d06476f644b61a94f74656e583141826353ade525abc9201270e4",
+    "default_example": "candidate/config/closed-test-mail.example.php",
+    "default_enabled": false,
+    "required_selection": "The effective test full-board loader must explicitly choose the new Closure for mail.send and provide mail.test_only plus a complete enabled test_policy. Native FullBoardMailReady alone checks enabled/Closure and does not attest policy or receiver.",
+    "current_customer_only_callback_modified_or_replaced_on_timeweb": false,
+    "private_current_loader_exported_or_patched": false,
+    "real_target_wiring_and_new_deployed_source_pin": "NOT_OBSERVED",
+    "harness_wiring": "Ephemeral synthetic config/full-board.php selects the new candidate Closure, while the gateway file remains exact."
+  },
+  "limits": [
+    "Static caller mapping is not current effective web-route proof.",
+    "Gateway/SMTP acceptance is not customer or staff HTTP login acceptance.",
+    "No DB calls, OTP table writes, sessions, passwords or real user records are part of this test.",
+    "No old QA73 functional PASS is repeated or newly claimed here."
+  ],
+  "executed_php_for_mapping": false,
+  "timeweb_accessed_for_mapping": false
+}

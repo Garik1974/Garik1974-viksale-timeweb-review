@@ -1,0 +1,17 @@
+{
+  "schema": "viksale.qa741.browser-capture-limitation/v1",
+  "status": "BLOCKED_CAPTURE",
+  "observer": "native_shop_factory_002",
+  "source_sha256": "89a3279bae845207ec4cb611308ae3d53a3b98d6aeea3c6a7cbcb3db9b239eb7",
+  "command_submitted_once": true,
+  "complete_json_received": false,
+  "visible_terminal_text_chars": 120633,
+  "begin_marker_count": 0,
+  "end_marker_count": 1,
+  "schema_present": false,
+  "traceback_present": false,
+  "assertion_error_present": false,
+  "tokenizer_timeout_label_present": false,
+  "interpretation": "Terminal DOM did not retain the beginning of the large redacted output; execution success is not asserted from an end marker.",
+  "next_step": "Bound only the observer output, keep exact source pins and read-only scope."
+}

@@ -1,0 +1,270 @@
+{
+  "schema": "viksale.qa74-1.background-safe-read-plan/v1",
+  "status": "R1_AND_R2_OBSERVED_PARTIAL_REMAINING_COVERAGE_UNPROVEN",
+  "baseline": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+  "authorization_note": "Operations are bounded technical plans for central review; the per-observer read bound is not a user permission quota. No new approval requirement is invented.",
+  "remote_owner": "root only",
+  "operations": [
+    {
+      "id": "R1_CURRENT_EUID_PROCESSES",
+      "state": "PASS_CURRENT_EUID_SNAPSHOT_SCOPE_PARTIAL",
+      "route": "existing root-reviewed native console; guarded in-memory Python calling root-owned system ps",
+      "source": "observe_current_process_metadata.py",
+      "sha256": "2f8bfa0419560918617a3849b6cb383eceb99f520223f17edd48c995488cbd5b",
+      "fixed_argv": [
+        "ps",
+        "-u",
+        "<current-effective-uid-in-RAM>",
+        "-o",
+        "pid=",
+        "-o",
+        "ppid=",
+        "-o",
+        "euid=",
+        "-o",
+        "comm="
+      ],
+      "limits": {
+        "seconds": 5,
+        "stdout_bytes": 65536,
+        "stderr_bytes": 8192,
+        "rows": 256,
+        "reads_in_this_observer": 1
+      },
+      "output_allowlist": [
+        "fixed_command_name_class_counts",
+        "aggregate_non_diagnostic_process_count",
+        "diagnostic_exclusion_count",
+        "parent_context_visible_boolean",
+        "guards",
+        "utc",
+        "fixed_status_reason"
+      ],
+      "not_requested": [
+        "command arguments",
+        "process environment",
+        "process file contents",
+        "network",
+        "DB",
+        "cron"
+      ],
+      "not_exported": [
+        "UID",
+        "PID",
+        "PPID",
+        "raw names",
+        "raw output",
+        "raw output hashes",
+        "stderr text"
+      ],
+      "guards": [
+        "nonroot same real/effective UID",
+        "owner/stable confirmed Board root metadata",
+        "root-owned non-writable system Python and ps",
+        "isolated Python/no site/no bytecode",
+        "valid rows with selected EUID",
+        "observer present in snapshot"
+      ],
+      "stop": [
+        "ACCOUNT_CONTEXT_REQUIRED",
+        "TEST_ROOT_OWNER_GUARD",
+        "SYSTEM_BINARY_GUARD",
+        "PS_BINARY_UNAVAILABLE_NO_INSTALL",
+        "PROCESS_LIST_UNAVAILABLE_NO_RAW_ERROR",
+        "PROCESS_ROW_CONTRACT",
+        "ROOT_OR_BINARY_CHANGED_DURING_READ"
+      ],
+      "minimum_next_if_blocked": "Obtain existing provider/deployment process metadata for this exact scope; do not install utilities or elevate privileges.",
+      "does_not_prove": [
+        "source/root/entrypoint binding",
+        "dormant/future tasks",
+        "other UID or provider service scopes",
+        "external workers",
+        "native DB rights",
+        "complete background absence"
+      ],
+      "target_execution_in_branch": true,
+      "executed_by": "root via authorized native WebConsole",
+      "primary_evidence": "QA741-LIVE-PROCESS-METADATA.json",
+      "observed_utc": "2026-12-05T17:03:08.407986+00:00",
+      "result_summary": {
+        "non_diagnostic_count": 1,
+        "name_class_counts": {
+          "SHELL_NAME": 1
+        },
+        "diagnostic_processes_excluded": 2,
+        "exit_code": 0,
+        "stderr_bytes": 0,
+        "guards_stable": true
+      }
+    },
+    {
+      "id": "R2_BOARD_MAINTENANCE_GATES",
+      "state": "PASS_STATIC_MAINTENANCE_GATES_SCOPE_ONLY",
+      "route": "Two fixed no-atime reads: pinned config/full-board.php and pure literal config/full-board.example.php; Python parsing only",
+      "output_allowlist": [
+        "listing_expiry_feature_enabled",
+        "listing_expiry_role_present",
+        "review_correction_expiry_feature_enabled",
+        "review_correction_expiry_role_present",
+        "favorite_maintenance_feature_enabled",
+        "favorite_maintenance_role_present",
+        "pin_and_guard_booleans"
+      ],
+      "stop": "UNKNOWN_LOADER_PIN_OR_NONLITERAL_EXAMPLE_OR_MAINTENANCE_OVERRIDE_OR_ROLE_ASSIGNMENT",
+      "minimum_next_if_blocked": "Read exact authorized source definition for the bounded unknown; do not eval/include PHP or open PDO.",
+      "does_not_prove": [
+        "active schedule",
+        "full account role set",
+        "effective credentials of existing job",
+        "all external consumers",
+        "fresh runtime-carrier purity or effects outside these two source files"
+      ],
+      "target_execution_in_branch": true,
+      "fixed_reads": [
+        "config/full-board.php",
+        "config/full-board.example.php"
+      ],
+      "source_gate_and_factory_pins_reused": [
+        "private/listing-expiry/expire-ads.php",
+        "private/board-reviews/review-correction-expiry.php",
+        "private/favorites/favorite-maintenance.php",
+        "private/hosting/FullBoardEnvironment.php"
+      ],
+      "source": "read_board_maintenance_gates.py",
+      "source_sha256": "81f168f08a2b6c26f08d4ef62ebf343545d5d9d64c40137f357f3d2b75b0c00a",
+      "runtime_carriers_or_secrets_read": false,
+      "executed_by": "root via authorized native WebConsole",
+      "primary_evidence": "QA741-LIVE-BOARD-MAINTENANCE-GATES.json",
+      "observed_utc": "2026-12-05T17:08:56.801311+00:00",
+      "result_summary": {
+        "three_features_enabled": false,
+        "three_exact_role_accounts_registered": false,
+        "loader_pin_matches": true,
+        "pure_literal_example": true,
+        "guards_stable": true,
+        "runtime_carriers_read": false
+      }
+    },
+    {
+      "id": "R3_EXISTING_GITHUB_RUN_METADATA",
+      "state": "SOURCE_VERIFIED_READ_ROUTE_NOT_CALLED",
+      "route": "GET /repos/Garik1974/Garik1974-viksale-timeweb-review/actions/runs via existing authorized connector",
+      "documented_filters": {
+        "status": [
+          "in_progress",
+          "queued",
+          "requested",
+          "waiting",
+          "pending"
+        ],
+        "per_page_max": 100
+      },
+      "completeness_notes": [
+        "Use current noncompleted-state queries or a stated finite observation window, retaining totals and all pages.",
+        "Filtered query maximum is 1000 results; reached cap or changing totals means incomplete.",
+        "API pages are not an atomic snapshot; record observation window and any instability, never claim universal future absence."
+      ],
+      "output_allowlist": [
+        "known_repository",
+        "workflow_id",
+        "run_id",
+        "head_sha",
+        "status",
+        "conclusion",
+        "created_at",
+        "updated_at",
+        "safe_event_enum",
+        "totals",
+        "pages",
+        "complete_within_declared_query_boolean"
+      ],
+      "not_exported": [
+        "actor/name/email",
+        "commit message",
+        "run display title",
+        "logs",
+        "artifact contents",
+        "credentials",
+        "env"
+      ],
+      "stop": "READ_PERMISSION_OR_PAGINATION_OR_RESPONSE_SCOPE_UNRESOLVED",
+      "minimum_next_if_blocked": "State exact missing read permission/page/query coverage, using existing connector only; do not dispatch/rerun or change workflow.",
+      "does_not_prove": [
+        "other repositories",
+        "other schedulers",
+        "target binding without separate metadata",
+        "all native workers"
+      ],
+      "target_execution_in_branch": false
+    },
+    {
+      "id": "R4_EXISTING_QUEUE_METADATA",
+      "state": "BLOCKED_INSTANCE_AND_TARGET_BINDING_NOT_OBSERVED",
+      "route": "GET /tasks of an already running observed queue instance only",
+      "source_path": "sandbox/queue_server.py",
+      "source_git_blob_sha1": "078fce17f6953843bed36ee941bf62730a2900d1",
+      "projection": "safe_queue_projection.py",
+      "projection_sha256": "2fbc8fd7f35ceeba5c121ff4f9041a3bd456223e5bdab30159c7bacd3066cad6",
+      "output_allowlist": [
+        "task_count",
+        "fixed_status_counts",
+        "unknown_status_task_count",
+        "active_workers",
+        "workers_available",
+        "max_simultaneous_workers",
+        "totals_consistent"
+      ],
+      "not_exported": [
+        "task IDs",
+        "names",
+        "code",
+        "commands",
+        "env",
+        "logs",
+        "results",
+        "errors",
+        "paths",
+        "raw queue state"
+      ],
+      "stop": "EXISTING_RUNNING_INSTANCE_ADDRESS_OR_TARGET_BINDING_UNKNOWN",
+      "minimum_next_if_blocked": "Obtain existing instance/deployment metadata. Do not instantiate QueueManager or start queue_client/server; do not inspect raw SQLite.",
+      "bootstrap_side_effects": [
+        "QueueStore creates directory/SQLite/WAL/schema",
+        "_restore writes failed interrupted states and submits queued work"
+      ],
+      "does_not_prove": [
+        "other queue instances",
+        "all schedulers",
+        "native Timeweb identity"
+      ],
+      "target_execution_in_branch": false
+    },
+    {
+      "id": "R5_AUTHORITATIVE_COVERAGE",
+      "state": "BLOCKED_SCOPED_ACTOR_INVENTORY_MISSING",
+      "route": "existing provider/account/deployment metadata; no invented endpoint",
+      "output_allowlist": [
+        "scope_kind",
+        "complete_within_named_scope",
+        "safe_actor_alias",
+        "enabled",
+        "active",
+        "test_host_binding",
+        "Board_or_separate_Shop_root_alias",
+        "source_entrypoint_match",
+        "native_runtime_alias",
+        "native_role_alias",
+        "privilege_categories"
+      ],
+      "missing_fact": "Authoritative coverage of all account/service/external producers and workers able to address the test host or its databases, with exact exclusions and source/runtime binding.",
+      "stop": "NO_EXISTING_READ_ONLY_SOURCE_FOR_NAMED_SCOPE",
+      "minimum_next_if_blocked": "Name the uncovered scope and existing metadata needed from its owner; no enabling, creating, installing or running tasks.",
+      "target_execution_in_branch": false
+    }
+  ],
+  "target_calls_made": 2,
+  "cron_repeated": false,
+  "all_operations_required": false,
+  "no_more_observers_currently_needed": true
+}

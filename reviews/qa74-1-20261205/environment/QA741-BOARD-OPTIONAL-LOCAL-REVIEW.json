@@ -1,0 +1,21 @@
+{
+  "schema": "viksale.qa74-1.board-optional-local-review/v1",
+  "status": "PASS_SOURCE_AND_SYNTHETIC_PARSER_ONLY",
+  "source_bytes": 25100,
+  "source_sha256": "f8d67471638aca8cfcd6057ab9c302dafee6cab7c8a80725613cae3cca12c771",
+  "checks": {
+    "python_ast": true,
+    "pure_json_data": true,
+    "code_carrier_rejected": true,
+    "duplicate_json_keys_rejected": true,
+    "disabled_branch_not_registered": true,
+    "enabled_same_tuple_label": true,
+    "enabled_different_tuple_label": true,
+    "conditional_mismatch_rejected": true
+  },
+  "php_or_database_or_remote_execution": false,
+  "limitations": [
+    "Optional parser tests isolate its known Board base resolution with synthetic metadata; no real target configuration is present locally.",
+    "Effective web runtime identity is not observed."
+  ]
+}

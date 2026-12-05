@@ -1,0 +1,162 @@
+{
+  "schema": "viksale.qa74.web-bindings-route-audit/v1",
+  "status": "BLOCKED",
+  "scope": "Static read-only discovery of existing observation routes; no target request, no task publication, no runtime acceptance",
+  "target": "https://viksale-review-cc131013.tw1.ru/",
+  "qa73_sandbox_results_reused": true,
+  "target_requests": 0,
+  "cloud_agent_jobs_published": 0,
+  "files_or_database_writes_on_target": 0,
+  "observed_web_php": null,
+  "observed_native_bindings": null,
+  "observed_effective_grant_scope": null,
+  "repository_sources": {
+    "review_commit": "a75b922eee59a21530283400f70789ef8ea21c92",
+    "cloud_agent_work_repository": "Garik1974/chatgpt-cloud-agent",
+    "cloud_agent_instructions_commit": "af6024fca45c54ccf08e76de69664c1d9c2984d4",
+    "manifest_version": "1.2.7",
+    "current_stream_id_confirmed_by_this_branch": false
+  },
+  "reviewed_routes": [
+    {
+      "name": "handler_capabilities_v2",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/site-handler/handler/handler.php",
+      "lines": [
+        879,
+        926
+      ],
+      "can_report": [
+        "handler PHP_VERSION",
+        "handler PHP_SAPI",
+        "extensions",
+        "database capability flag"
+      ],
+      "cannot_establish": [
+        "application web entrypoint uses this PHP pool",
+        "native board client/security_writer binding",
+        "native shop binding",
+        "native complete grants"
+      ],
+      "route_body_db_reads": "Optional metadata inspection of handler operation ledger via config/db.php; does not initialize ledger",
+      "shared_pre_route_effects": "Key/private storage preparation, chmod, legacy migration and deny-rule ensure execute before action dispatch",
+      "ordinary_server_logging_not_used_as_sole_blocker": true,
+      "execution_permitted_under_current_no_ensure_migrate_policy": false
+    },
+    {
+      "name": "site_files_v1 op=capabilities/db_ping/db_query",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/site-handler/handler/handler_security.php",
+      "lines": [
+        2834,
+        3011
+      ],
+      "can_report": [
+        "handler web PHP version/SAPI",
+        "handler connection MySQL version",
+        "bounded SELECT/SHOW metadata"
+      ],
+      "native_context_selector_present": false,
+      "db_config_binding": "Only existing config/db.php, read internally by handler; never exported",
+      "additional_effects": "dch_private_gc(privateDir) executes before every operation except ping",
+      "execution_permitted_under_current_no_gc_policy": false
+    },
+    {
+      "name": "site_files_v1 op=ping",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/site-handler/handler/handler_security.php",
+      "lines": [
+        2834,
+        2888
+      ],
+      "skips_dispatcher_gc": true,
+      "shared_bootstrap_still_runs": true,
+      "can_report": [
+        "registered operation names"
+      ],
+      "cannot_establish": [
+        "web PHP version/SAPI",
+        "native bindings",
+        "grant scope"
+      ],
+      "execution_permitted_under_current_policy": false
+    },
+    {
+      "name": "Native application internal identity guards",
+      "source_archive": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/uploads/qa72-candidate-native-20261205-005/qa72-native-candidate-input.zip",
+      "source_archive_sha256": "68f2c64ff6504631c62a8a4531081d6654a66fe1cbe7f12236be1a8fe6c4d39e",
+      "inspected_files": [
+        "private/hosting/FullBoardEnvironment.php",
+        "private/hosting/BoardHostingDatabase.php",
+        "private/hosting/BoardHostingRoutes.php",
+        "public_html/__viksale_dispatch.php"
+      ],
+      "finding": "Internal DATABASE/CURRENT_USER/version/role/grant assertions exist; no dedicated HTTP diagnostic route exposing a sanitized metadata contract was found in the inspected candidate routes",
+      "installed_on_target_not_confirmed": true,
+      "not_used_as_actual_target_evidence": true
+    }
+  ],
+  "source_proven_behavior": [
+    {
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/site-handler/handler/handler.php",
+      "lines": [
+        131,
+        155
+      ],
+      "fact": "All actions follow dch_load_or_migrate_api_key and migration/ensure calls before request action is selected"
+    },
+    {
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/site-handler/handler/handler_security.php",
+      "lines": [
+        254,
+        266,
+        602,
+        665
+      ],
+      "fact": "Private directory and existing key paths can invoke chmod; environment-key route may delete old copies; no documented read-only bootstrap option in inspected source"
+    },
+    {
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/site-handler/handler/handler_security.php",
+      "lines": [
+        1276,
+        1350
+      ],
+      "fact": "dch_db_context connects only from config/db.php; role and config selector are absent"
+    },
+    {
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/site-handler/handler/handler_security.php",
+      "lines": [
+        2843,
+        2865
+      ],
+      "fact": "Automatic private GC precedes capabilities/db_ping/db_query; operation payload accepts no skip_gc or native role selector"
+    },
+    {
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/a75b922eee59a21530283400f70789ef8ea21c92/site-handler/handler/handler_security.php",
+      "lines": [
+        2812,
+        2830,
+        2979,
+        3011
+      ],
+      "fact": "db_query validates single read-only SELECT/SHOW/DESCRIBE/EXPLAIN and forbids specified writes/locks/file access; this does not remove dispatcher or bootstrap side effects"
+    }
+  ],
+  "blockers": [
+    "CURRENT_INSTALLED_HANDLER_SOURCE_AND_NON_MUTATING_ENTRY_NOT_OBSERVED",
+    "REVIEWED_HANDLER_BOOTSTRAP_HAS_ENSURE_MIGRATE_CHMOD_AND_SITE_FILES_GC",
+    "NO_EXISTING_NATIVE_CONNECTION_METADATA_ROUTE_CONFIRMED",
+    "CURRENT_STREAM_BINDING_MUST_BE_OBTAINED_FROM_AUTHORIZED_CONFIGURATION"
+  ],
+  "exact_missing_facts": [
+    "Current installed read-only diagnostic route and immutable source/version proving that it skips preparation/migration/GC under the authorized operation",
+    "Mapping of that measured web request to the actual Board and Shop PHP entrypoints/pool; a handler-only SAPI value cannot silently stand for all applications",
+    "Actual application connection role/schema equality labels for Board client/security_writer and Shop web, taken in the native web context without exporting credentials/config",
+    "Complete own grant scope, including wildcard schemas, active and applicable roles, partial revokes, grant option and callable definer context, with explicit visibility/truncation flags"
+  ],
+  "limits": [
+    "No conclusion about absent installed endpoints: static search is limited to the inspected authorized sources.",
+    "No current PHP version inferred from historical 8.4.28 or from QA73 PHP8.3.6.",
+    "No full native privilege claim can be made from handler config/db.php connection.",
+    "No permission change, workflow change, upload, execute_php, direct PDO/MySQL connection, business-row export, mail or target request was performed.",
+    "Ordinary access logging is not the reason for the block; explicit ensure/migrate/chmod/GC and missing native binding are."
+  ],
+  "next_step": "Root may use existing panel read-only evidence to identify an already installed non-mutating diagnostic route and current stream; review that exact implementation before any observer request. Other branches need not wait."
+}

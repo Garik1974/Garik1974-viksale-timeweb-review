@@ -1,0 +1,26 @@
+{
+  "schema": "viksale.qa74-1.native-shop-static-db-input-v2-preparation/v1",
+  "status": "READY_FOR_ROOT_REVIEW_NOT_EXECUTED",
+  "prepared_at_utc": "2026-12-05T17:15:40.992940+00:00",
+  "source_bytes": 27818,
+  "source_sha256": "353f18028cf1dfa24d862c42177616df6e98bcd9aadc35097cd20b784c3dcf8e",
+  "change_scope": "Only static-data parser fallback + fixed diagnostic booleans; source pins/paths/guards/projection unchanged",
+  "accepted_formats": [
+    "PURE_LITERAL_RETURN_ARRAY",
+    "EXACT_JSON_BASE64_CARRIER"
+  ],
+  "fallback_diagnostic": "known json_decode/base64_decode/getenv call-shape booleans and variable/require presence only; unknown literals/names not emitted",
+  "runtime_file_read_once_per_run": true,
+  "php_or_config_evaluation": false,
+  "database_or_network": false,
+  "upstream_settings_constructor_and_web_context_still_unresolved": true,
+  "pure_local_cases": {
+    "literal_accepted": true,
+    "carrier_accepted": true,
+    "environment_expression_not_evaluated_or_accepted": true,
+    "trailing_code_rejected": true,
+    "secret_marker_not_exported": true,
+    "invalid_carrier_not_accepted_call_shape_only": true
+  },
+  "target_accessed_by_preparer": false
+}

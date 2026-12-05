@@ -1,0 +1,268 @@
+{
+  "schema": "viksale.qa74.board-static-cli-metadata/v1",
+  "status": "STATIC_CONFIG_AND_CLI_METADATA_OBSERVED",
+  "target_origin": "https://viksale-review-cc131013.tw1.ru/",
+  "observed_at_utc": "2026-12-05T16:16:25.892500+00:00",
+  "root_domain_binding_checked_by_observer": false,
+  "application_or_config_php_executed": false,
+  "native_factory_executed": false,
+  "protected_config_db_accessed": false,
+  "shop_config_or_environment_accessed": false,
+  "site_files_written": false,
+  "database_write_statements_requested": false,
+  "business_rows_queried": false,
+  "mail_or_http_requested": false,
+  "raw_values_identities_grants_or_runtime_hashes_exported": false,
+  "web_php_execution_observed": false,
+  "files": {
+    "config/full-board.php": {
+      "read": true,
+      "regular_owned_single_link": true,
+      "known_source_pin_matches": true
+    },
+    "config/full-board.runtime.php": {
+      "read": true,
+      "regular_owned_single_link": true
+    },
+    "private/hosting/FullBoardEnvironment.php": {
+      "read": true,
+      "regular_owned_single_link": true,
+      "known_source_pin_matches": true
+    }
+  },
+  "static_binding": {
+    "method": "PINNED_LITERAL_DATA_EXTRACTION_NO_PHP_CONFIG_EXECUTION",
+    "root_literal_matches_confirmed_root": true,
+    "board_origin_matches_target": true,
+    "runtime_enabled": true,
+    "runtime_json_duplicate_keys_rejected": true,
+    "database_section_replaced_by_loader": true,
+    "public_client_security_writer_same_tuple": true,
+    "roles": {
+      "public": {
+        "static_account_present": true,
+        "metadata_connection": "SHARED_CLIENT_TUPLE",
+        "reason": "PINNED_LOADER_EQUALITY"
+      },
+      "client": {
+        "static_account_present": true,
+        "metadata_connection": "SHARED_CLIENT_TUPLE",
+        "reason": "PINNED_LOADER_EQUALITY"
+      },
+      "security_writer": {
+        "static_account_present": true,
+        "metadata_connection": "SHARED_CLIENT_TUPLE",
+        "reason": "PINNED_LOADER_EQUALITY"
+      },
+      "staff": {
+        "static_account_present": false,
+        "metadata_connection": "NOT_ATTEMPTED",
+        "reason": "NO_ACCOUNT_ASSIGNMENT_AFTER_DATABASE_RESET"
+      },
+      "placement": {
+        "static_account_present": false,
+        "metadata_connection": "NOT_ATTEMPTED",
+        "reason": "NO_ACCOUNT_ASSIGNMENT_AFTER_DATABASE_RESET"
+      }
+    },
+    "other_role_assignments_not_resolved": 1,
+    "example_and_travel_not_needed_for_replaced_database_section": true
+  },
+  "pdo_collector_process_executed": true,
+  "cli_metadata": {
+    "status": "CLI_METADATA_OBSERVED",
+    "connected": true,
+    "php_cli_sapi": "cli",
+    "web_php_execution_observed": false,
+    "native_application_connection_executed": false,
+    "one_static_client_tuple_attempted": true,
+    "business_rows_queried": false,
+    "session_set_statements_requested": false,
+    "query_trace": [
+      {
+        "operation": "IDENTITY",
+        "status": "OBSERVED"
+      },
+      {
+        "operation": "DIRECT_GRANTS",
+        "status": "OBSERVED"
+      },
+      {
+        "operation": "ROLE_SETTINGS",
+        "status": "OBSERVED"
+      },
+      {
+        "operation": "APPLICABLE_ROLES",
+        "status": "OBSERVED"
+      },
+      {
+        "operation": "ENABLED_ROLES",
+        "status": "OBSERVED"
+      },
+      {
+        "operation": "VIEWS",
+        "status": "OBSERVED"
+      },
+      {
+        "operation": "ROUTINES",
+        "status": "OBSERVED"
+      },
+      {
+        "operation": "TRIGGERS",
+        "status": "OBSERVED"
+      },
+      {
+        "operation": "EVENTS",
+        "status": "OBSERVED"
+      },
+      {
+        "operation": "ACTIVE_ROLE_EXPANSION",
+        "status": "NOT_REQUIRED_NO_ROLES"
+      },
+      {
+        "operation": "AVAILABLE_ROLE_EXPANSION",
+        "status": "NOT_REQUIRED_NO_ROLES"
+      }
+    ],
+    "php_cli_version": "8.4.28",
+    "identity_checks": {
+      "schema_matches_static_config": true,
+      "principal_matches_static_config": true,
+      "port_matches_static_config": true,
+      "server_version_matches_static_config": true,
+      "server_is_mysql8_or_later": true
+    },
+    "role_settings": {
+      "partial_revokes": false,
+      "activate_all_roles_on_login": false
+    },
+    "grants": {
+      "DIRECT_GRANTS": {
+        "status": "OBSERVED",
+        "rows": [
+          {
+            "kind": "PRIVILEGE_GRANT",
+            "privileges": [
+              "USAGE"
+            ],
+            "scope": {
+              "level": "GLOBAL",
+              "schema": {
+                "label": "ALL_SCHEMAS",
+                "pattern": false,
+                "matches_selected_schema": true,
+                "can_cover_other_schema_names": true
+              },
+              "all_objects": true
+            },
+            "grantee": "CURRENT_ACCOUNT",
+            "grant_option": false,
+            "fully_parsed": true
+          },
+          {
+            "kind": "PRIVILEGE_GRANT",
+            "privileges": [
+              "ALL PRIVILEGES"
+            ],
+            "scope": {
+              "level": "SCHEMA",
+              "schema": {
+                "label": "SCHEMA_SUBJECT_1",
+                "pattern": true,
+                "pattern_shape": [
+                  "LITERAL",
+                  "ONE_CHAR",
+                  "LITERAL"
+                ],
+                "matches_selected_schema_case_sensitive": true,
+                "can_cover_other_schema_names": true,
+                "case_folding_not_inferred": true
+              },
+              "all_objects": true
+            },
+            "grantee": "CURRENT_ACCOUNT",
+            "grant_option": false,
+            "fully_parsed": true
+          }
+        ],
+        "all_rows_parsed": true
+      },
+      "ACTIVE_ROLE_EXPANSION": {
+        "status": "NOT_REQUIRED_NO_ROLES"
+      },
+      "AVAILABLE_ROLE_EXPANSION": {
+        "status": "NOT_REQUIRED_NO_ROLES"
+      }
+    },
+    "roles": {
+      "APPLICABLE_ROLES": {
+        "status": "OBSERVED",
+        "rows": []
+      },
+      "ENABLED_ROLES": {
+        "status": "OBSERVED",
+        "rows": []
+      }
+    },
+    "selected_schema_definers": {
+      "VIEWS": {
+        "status": "OBSERVED_VISIBLE_METADATA_ONLY",
+        "objects": [
+          {
+            "object": "OBJECT_1",
+            "definer": "CURRENT_ACCOUNT",
+            "security_context": "DEFINER"
+          },
+          {
+            "object": "OBJECT_2",
+            "definer": "CURRENT_ACCOUNT",
+            "security_context": "DEFINER"
+          },
+          {
+            "object": "OBJECT_3",
+            "definer": "CURRENT_ACCOUNT",
+            "security_context": "DEFINER"
+          },
+          {
+            "object": "OBJECT_4",
+            "definer": "CURRENT_ACCOUNT",
+            "security_context": "DEFINER"
+          },
+          {
+            "object": "OBJECT_5",
+            "definer": "CURRENT_ACCOUNT",
+            "security_context": "DEFINER"
+          }
+        ],
+        "absence_does_not_prove_no_hidden_objects": true
+      },
+      "ROUTINES": {
+        "status": "OBSERVED_VISIBLE_METADATA_ONLY",
+        "objects": [],
+        "absence_does_not_prove_no_hidden_objects": true
+      },
+      "TRIGGERS": {
+        "status": "OBSERVED_VISIBLE_METADATA_ONLY",
+        "objects": [],
+        "absence_does_not_prove_no_hidden_objects": true
+      },
+      "EVENTS": {
+        "status": "OBSERVED_VISIBLE_METADATA_ONLY",
+        "objects": [],
+        "absence_does_not_prove_no_hidden_objects": true
+      }
+    },
+    "coverage": {
+      "own_direct_grant_rows_complete_and_parsed": true,
+      "active_role_grants_expanded_or_no_roles": true,
+      "available_role_grants_expanded_or_no_roles": true,
+      "schema_pattern_mode_observed": true,
+      "definer_privileges_of_other_accounts_resolved": false,
+      "objects_outside_selected_schema_inventoried": false,
+      "full_transitive_privilege_isolation_proven": false,
+      "native_web_connection_identity_proven": false,
+      "configured_staff_or_placement_connections_attempted": false
+    }
+  },
+  "anchors_and_files_unchanged": true
+}

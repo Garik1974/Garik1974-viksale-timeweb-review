@@ -1,0 +1,72 @@
+{
+  "schema": "viksale.qa74-1.independent-publication-audit/v1",
+  "reviewer": "board_schema",
+  "status": "PASS_WITH_LIMITS",
+  "must_fix": [],
+  "observed_at_utc": "2026-12-05T17:22:12.645795+00:00",
+  "scope": "Read-only local publication audit: consolidated report, appended QA74-1 journal, environmental final/primary pins, mail primary/cleanup/caller scope and selected package text/source.",
+  "reviewed_documents": [
+    {
+      "path": "QA74-1-REPORT.md",
+      "bytes": 17449,
+      "sha256": "8ff6bcd419180d545ff469831b45482e25f59934a8bef9f1bc2d4b0399132354"
+    },
+    {
+      "path": "BUILD-JOURNAL-QA72.md",
+      "bytes": 40826,
+      "sha256": "09b6a325980d26423dec22df2fc1d56be9c18a8fa2e319ceb3d4f8a157e312d4"
+    },
+    {
+      "path": "environment/QA741-ENVIRONMENT-FINAL.json",
+      "bytes": 9595,
+      "sha256": "d849a823fa948dab79a67b320d9af96c9f739b77876a1a9f2f41605b4868668f"
+    },
+    {
+      "path": "mail/QA741-MAIL-FINAL.json",
+      "bytes": 5110,
+      "sha256": "63094132a8ec38e47f3d3b82dba22c6fa771cb38ac264418403e4708aa761fa6"
+    },
+    {
+      "path": "mail/QA741-MAIL-REPORT.md",
+      "bytes": 14750,
+      "sha256": "496692d18e79d2a931a1322c2e5172b0a1acef99a6b198b338c3d11257a8af5e"
+    }
+  ],
+  "checks": {
+    "overall_timeweb_gate_remains_blocked": true,
+    "provider_php_vs_target_web_scope_separated": true,
+    "static_board_binding_and_reused_cli_not_promoted_to_web_identity": true,
+    "distinct_shop_schema_principal_not_assigned_board_grants": true,
+    "shop_factory_alias_and_settings_gaps_preserved": true,
+    "background_snapshot_and_disabled_gates_not_full_inventory": true,
+    "mail_two_real_smtp_receipts_supported_by_primary": true,
+    "mail_seven_negative_cases_zero_transport_and_sink_counter_deltas": true,
+    "full_customer_staff_http_login_not_claimed": true,
+    "inner_and_outer_cleanup_supported_by_primaries": true,
+    "mail_kernel_egress_firewall_not_claimed": true,
+    "timeweb_callback_installation_or_delivery_not_claimed": true,
+    "qa73_pass_reused_not_new_acceptance": true,
+    "moscow_times_match_utc_plus_three": true,
+    "submission_result_candidate_input_pins_consistent": true,
+    "published_candidate_matches_independently_reviewed_frozen_sha": true,
+    "journal_previous_prefix_hash_verified": true,
+    "environment_primary_hashes_verified": 10,
+    "source_read_failures_capture_failure_and_parser_revision_distinguished": true
+  },
+  "privacy_review": {
+    "selected_text_file_count": 77,
+    "host_private_home_root_literal_indicator_hits": 0,
+    "private_key_or_token_or_credential_url_indicator_hits": 0,
+    "nonexample_literal_password_indicator_hits": 0,
+    "non_synthetic_email_address_indicator_hits": 0,
+    "raw_config_values_or_otp_in_reviewed_report_and_journal": false,
+    "values_from_scans_exported": false,
+    "method_limit": "Local indicator scans and manual review of selected source/evidence/report fields, not a proof of absence of every conceivable secret."
+  },
+  "limits": [
+    "No new runtime, PHP, browser, network or Timeweb operation was performed.",
+    "Publication audit does not replace effective web identity/grants, receiver binding or complete consumer inventory.",
+    "Archive standalone replay dependencies are not newly audited in this pass."
+  ],
+  "edits_to_reviewed_deliverables": false
+}

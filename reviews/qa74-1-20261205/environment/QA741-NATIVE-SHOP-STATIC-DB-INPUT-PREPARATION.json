@@ -1,0 +1,33 @@
+{
+  "schema": "viksale.qa74-1.native-shop-static-db-input-preparation/v1",
+  "status": "READY_FOR_ROOT_REVIEW_NOT_EXECUTED",
+  "prepared_at_utc": "2026-12-05T17:13:16.580404+00:00",
+  "source_bytes": 25687,
+  "source_sha256": "893fe7f320a4e18ee2a682e88fdaedb9baca8f948bcc179b3ded4a6ceaae3f60",
+  "fixed_files_by_alias": {
+    "BOARD_TEST_ROOT": [
+      "config/full-board.php",
+      "config/full-board.runtime.php"
+    ],
+    "SEPARATE_NATIVE_SHOP_TEST_ROOT": [
+      "public_html/shop/lib/Db.php",
+      "config/db.local.php"
+    ]
+  },
+  "output_scope": "five known input field types and literal tuple equality labels only",
+  "read_purpose": "new statically declared Shop input, comparison to reused Board test input without DB connection",
+  "php_or_config_evaluation": false,
+  "database_or_network": false,
+  "protected_handler_config_or_keys": false,
+  "unresolved_upstream_settings_and_constructor_alias_retained": true,
+  "pure_local_cases": {
+    "literal_data": true,
+    "same_tuple": true,
+    "different_tuple": true,
+    "function_expression_rejected": true,
+    "trailing_code_rejected": true,
+    "duplicate_key_rejected": true,
+    "variables_rejected": true
+  },
+  "target_accessed_by_preparer": false
+}

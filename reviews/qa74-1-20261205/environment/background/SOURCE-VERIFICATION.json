@@ -1,0 +1,47 @@
+{
+  "schema": "viksale.qa74-1.background-source-verification/v1",
+  "status": "PASS_SOURCE_PINS",
+  "baseline": "4cb96d75e0dc90d7562f4c029a70a1990abd3584",
+  "files": [
+    {
+      "path": "sandbox/dispatch_worker.py",
+      "git_blob_sha1": "9a786185dddfe49facdbe9b5a2ec1d7a0f4d92d6",
+      "sha256": "fc6b22b25a9fb5230a704dfaa549ea620dd6ffbeb63f1369b5feb4e3780f814d",
+      "bytes": 18677
+    },
+    {
+      "path": "sandbox/queue_server.py",
+      "git_blob_sha1": "078fce17f6953843bed36ee941bf62730a2900d1",
+      "sha256": "252f7522b8633b837c77af1bf9b34cce93526ce7cc57facc1400fa2e08d03b82",
+      "bytes": 19443
+    },
+    {
+      "path": "sandbox/worker.py",
+      "git_blob_sha1": "b038c2b772480eb2dedc2c4c48b8d0e53bf2db77",
+      "sha256": "08eb7d2c3117ec8a169f61ea704f946b7f05f62a24d478c6577e8a0332f4c126",
+      "bytes": 27285
+    },
+    {
+      "path": "sandbox/queue_client.py",
+      "git_blob_sha1": "c2a7172c5883e872897e0cb54a94c12d3806aae3",
+      "sha256": "c60358430447a16df3d6629b1f3e1a900bec8342747aa0b235b42f3790ae0332",
+      "bytes": 16822
+    },
+    {
+      "path": "sandbox/queue_store.py",
+      "git_blob_sha1": "75d2f6ce6e09b3724d632d94313675b499b9e206",
+      "sha256": "11d1e0c02de04a835686c90d87c1cbe2f99c5d84718e90c8050dfc7a931cdb35",
+      "bytes": 2800
+    }
+  ],
+  "qa65_archive": {
+    "path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+    "git_blob_sha1": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+    "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+    "bytes": 2849929
+  },
+  "all_twelve_workflow_blobs_unchanged_from_qa74": true,
+  "target_requests": 0,
+  "database_accessed": false,
+  "application_executed": false
+}

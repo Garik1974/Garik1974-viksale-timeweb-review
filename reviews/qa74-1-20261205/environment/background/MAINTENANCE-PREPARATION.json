@@ -1,0 +1,61 @@
+{
+  "schema": "viksale.qa74-1.board-maintenance-observer-preparation/v1",
+  "status": "READY_FOR_ROOT_REVIEW_NOT_EXECUTED",
+  "source_sha256": "81f168f08a2b6c26f08d4ef62ebf343545d5d9d64c40137f357f3d2b75b0c00a",
+  "source_bytes": 19250,
+  "command_sha256": "384200a6953f38d9b64cfc19f69e45729eed6966f446e6a72375e96ff8afb716",
+  "command_bytes": 8285,
+  "fixed_reads": [
+    "config/full-board.php",
+    "config/full-board.example.php"
+  ],
+  "runtime_carriers_read": false,
+  "source_template": "qa74-1/environment/read_board_optional_binding.py",
+  "source_template_sha256": "f8d67471638aca8cfcd6057ab9c302dafee6cab7c8a80725613cae3cca12c771",
+  "reused_functions": [
+    "Blocked",
+    "FixedReads",
+    "assignments",
+    "data_expression",
+    "directory_signature",
+    "one_assignment",
+    "php_tokens",
+    "signature",
+    "system_binary_state"
+  ],
+  "local_pure_cases": [
+    {
+      "case": "strict_true_and_role_absence_no_value_export",
+      "passed": true
+    },
+    {
+      "case": "gate_override",
+      "passed": true
+    },
+    {
+      "case": "present_maintenance_role",
+      "passed": true
+    },
+    {
+      "case": "non_literal_example",
+      "passed": true
+    },
+    {
+      "case": "wrong_example_import",
+      "passed": true
+    }
+  ],
+  "target_calls": 0,
+  "php_or_application_executed": false,
+  "database_accessed": false,
+  "scope": "Three maintenance static booleans and exact role absence after pinned reset; not active schedule or effective native job environment",
+  "source_gate_semantics": {
+    "feature_section": "features.maintenance",
+    "test": "value is strictly PHP true",
+    "roles": [
+      "listing_expiry",
+      "review_correction_expiry",
+      "favorite_maintenance"
+    ]
+  }
+}

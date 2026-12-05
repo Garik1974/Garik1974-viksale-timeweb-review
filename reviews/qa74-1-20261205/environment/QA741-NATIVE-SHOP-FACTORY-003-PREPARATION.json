@@ -1,0 +1,20 @@
+{
+  "schema": "viksale.qa74-1.native-shop-factory-003-preparation/v1",
+  "status": "READY_FOR_ROOT_REVIEW_NOT_EXECUTED",
+  "prepared_at_utc": "2026-12-05T17:09:56.334506+00:00",
+  "source_bytes": 24374,
+  "source_sha256": "34bbccb712c893d3c47664f5b4c3c7a9deb2213d82373de407e127286195a364",
+  "change_scope": "Output projection/capture only; fixed two source paths/pins/guards unchanged",
+  "sources": [
+    "public_html/shop/index.php",
+    "public_html/shop/lib/Db.php"
+  ],
+  "index_projection": "counts and lexical order only, no full index shape",
+  "db_projection": "complete selected functions containing PDO constructor or db.local dependency, <=900tokens each /1100total",
+  "maximum_public_json_chars": 18000,
+  "prior_002_capture_failed": true,
+  "prior_002_no_acceptance_claim": true,
+  "python_ast_valid": true,
+  "tokenizer_source_not_locally_executed": true,
+  "target_accessed_by_preparer": false
+}

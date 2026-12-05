@@ -1,0 +1,49 @@
+{
+  "schema": "viksale.qa74-1.authorized-source-integrity/v1",
+  "verified_at_utc": "2026-12-05T16:59:42.798376+00:00",
+  "repository": "Garik1974/chatgpt-cloud-agent",
+  "commit": "af6024fca45c54ccf08e76de69664c1d9c2984d4",
+  "method": "Git blob SHA-1 over reconstructed original bytes; original package SHA-256 additionally matches build receipt. Connector text transfer normalized CRLF and local patch appended one LF. No content substitutions.",
+  "sources": [
+    {
+      "local_path": "SHOP_PACKAGE_MANIFEST.json",
+      "repository_path": "artifacts/c22a313ddc9e4773b30123255dd5187e/SHOP_PACKAGE_MANIFEST.json",
+      "git_blob": "1f0ad36db99d64c5b81b1b05cd271e44f3f36088",
+      "bytes": 297053,
+      "sha256": "d4d731535ee3ee37c078aa00e9d09034da93009949b35296c5723821b281e812",
+      "normalized_staging_sha256": "a0fa735758a44a63e58017bf0259102a244adf3ea77a953f47e3b2068f35b141",
+      "normalization_reversed": "remove_one_appended_terminal_LF_then_LF_to_CRLF",
+      "exact_git_blob_verified": true
+    },
+    {
+      "local_path": "SHOP_BUILD_RECEIPT.json",
+      "repository_path": "artifacts/c22a313ddc9e4773b30123255dd5187e/SHOP_BUILD_RECEIPT.json",
+      "git_blob": "f50593dc91689838f7e1f377374d11c167ebf2bc",
+      "bytes": 1837,
+      "sha256": "21fc39152ee39ac8d386ab3251b8c34b75fb3b491033905a52e625237b94aa78",
+      "normalized_staging_sha256": "697f9d5901b5f52bec26b027a0a5acc36a4bf38a2273ea37c2ba0f42271a3b45",
+      "normalization_reversed": "remove_one_appended_terminal_LF",
+      "exact_git_blob_verified": true
+    },
+    {
+      "local_path": "SHOP_TRANSFER_RECEIPT.json",
+      "repository_path": "artifacts/0ac36bf3f2ff4c8a8907d4f68fcc45db/SHOP_TRANSFER_RECEIPT.json",
+      "git_blob": "8a1ed0b87b1f22b3f37ee7eea826da67f5a79d64",
+      "bytes": 1498,
+      "sha256": "0c406d4c9239434d9c33c5085aa92b33c5380e0906a9777e9f16ac4f7ffa63d7",
+      "normalized_staging_sha256": "432ee9e0969846a1557ab6a1fb8c9d394f8637ea2dc3b86eb5552401a0f38097",
+      "normalization_reversed": "remove_one_appended_terminal_LF",
+      "exact_git_blob_verified": true
+    },
+    {
+      "local_path": "SHOP_PATCH_BUNDLE.json",
+      "repository_path": "uploads/c22a313ddc9e4773b30123255dd5187e/PATCH_BUNDLE.json",
+      "git_blob": "4bb0c60bff92d94b72f39ebdfe5e93e512054d89",
+      "bytes": 45714,
+      "sha256": "a2621ff645405caec39dbe3aa3e483b0ab4eaf7cb1bddcd71b76e836da69be4d",
+      "normalized_staging_sha256": "066fd9072b6ee416516c7da39048a0f0984da8c3ed0f1a394def876b4e1e5fff",
+      "normalization_reversed": "remove_one_appended_terminal_LF",
+      "exact_git_blob_verified": true
+    }
+  ]
+}

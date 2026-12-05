@@ -1,0 +1,416 @@
+{
+  "schema": "viksale.qa67.config-native-http-results/v1",
+  "status": "PASS",
+  "phase": "FINISHED",
+  "scope": "isolated-effective-config-integration-model",
+  "current_host_exact_config": "UNKNOWN_NOT_READ",
+  "full_production_acceptance": false,
+  "live_timeweb_acceptance": "NOT_TESTED_BY_THIS_RUN",
+  "timeweb_requests": 0,
+  "server_route_profile": "direct-native-front-controller",
+  "hosting_webserver_route_replayed": false,
+  "modeled_schema_and_rights": true,
+  "site_service_started": true,
+  "business_cases_completed": true,
+  "secrets_emitted": false,
+  "manual_session_seed": false,
+  "native_guards_unchanged": true,
+  "existing_keys_unchanged": true,
+  "private_configuration_exported": false,
+  "private_model_data_hashed": false,
+  "snapshots": "sanitized-fixed-facts-only",
+  "fixtures": {
+    "config_delta": {
+      "scope": "fresh-owned-synthetic-fixture",
+      "http": {
+        "status": "PASS",
+        "phase": "FINISHED",
+        "cases": {
+          "before": {
+            "form": 200,
+            "send": {
+              "http": 503,
+              "error_code": "CHANNEL_OFF",
+              "owner_data_absent": true
+            },
+            "native_csrf": true,
+            "server_cookies_only": true,
+            "challenge_rows_zero": true,
+            "smtp_delivery_zero": true
+          },
+          "after": {
+            "login": {
+              "A": {
+                "form": 200,
+                "send": 200,
+                "check": 200,
+                "native_csrf": true,
+                "server_cookies_only": true,
+                "local_smtp_delivery": true,
+                "manual_session_seed": false
+              },
+              "B": {
+                "form": 200,
+                "send": 200,
+                "check": 200,
+                "native_csrf": true,
+                "server_cookies_only": true,
+                "local_smtp_delivery": true,
+                "manual_session_seed": false
+              },
+              "C": {
+                "form": 200,
+                "send": 200,
+                "check": 200,
+                "native_csrf": true,
+                "server_cookies_only": true,
+                "local_smtp_delivery": true,
+                "manual_session_seed": false
+              }
+            },
+            "native_security_hook_records": true,
+            "owners": {
+              "A": {
+                "http": 200,
+                "ads_total": 2,
+                "ads_fix": 1,
+                "own_bound_refs_match": true,
+                "owner_session_match": true,
+                "foreign_id_parameters": false
+              },
+              "B": {
+                "http": 200,
+                "ads_total": 3,
+                "ads_fix": 2,
+                "own_bound_refs_match": true,
+                "owner_session_match": true,
+                "foreign_id_parameters": false
+              },
+              "C": {
+                "http": 200,
+                "ads_total": 0,
+                "ads_fix": 0,
+                "own_bound_refs_match": true,
+                "owner_session_match": true,
+                "foreign_id_parameters": false
+              }
+            },
+            "foreign_owner_parameters": {
+              "A": {
+                "http": 200,
+                "ads_total": 2,
+                "ads_fix": 1,
+                "own_bound_refs_match": true,
+                "owner_session_match": true,
+                "foreign_id_parameters": true
+              },
+              "B": {
+                "http": 200,
+                "ads_total": 3,
+                "ads_fix": 2,
+                "own_bound_refs_match": true,
+                "owner_session_match": true,
+                "foreign_id_parameters": true
+              },
+              "C": {
+                "http": 200,
+                "ads_total": 0,
+                "ads_fix": 0,
+                "own_bound_refs_match": true,
+                "owner_session_match": true,
+                "foreign_id_parameters": true
+              }
+            },
+            "A_after_B_C": {
+              "http": 200,
+              "ads_total": 2,
+              "ads_fix": 1,
+              "own_bound_refs_match": true,
+              "owner_session_match": true,
+              "foreign_id_parameters": false
+            },
+            "guest": {
+              "get": {
+                "http": 401,
+                "owner_data_absent": true,
+                "empty_body": false
+              },
+              "head": {
+                "http": 401,
+                "owner_data_absent": true,
+                "empty_body": true
+              },
+              "foreign_id": {
+                "http": 401,
+                "owner_data_absent": true,
+                "empty_body": false
+              }
+            }
+          },
+          "rollback": {
+            "existing_session": {
+              "http": 503,
+              "content_type": "text/plain",
+              "fixed_unavailable_message": true,
+              "owner_data_absent": true,
+              "authenticated_success": false
+            },
+            "fresh_send": {
+              "form": 200,
+              "send": {
+                "http": 503,
+                "error_code": "CHANNEL_OFF",
+                "owner_data_absent": true
+              },
+              "native_csrf": true,
+              "server_cookies_only": true
+            },
+            "before_template_bytes_restored": true,
+            "after_reapplied_same_native_session": {
+              "http": 200,
+              "ads_total": 2,
+              "ads_fix": 1,
+              "own_bound_refs_match": true,
+              "owner_session_match": true,
+              "foreign_id_parameters": false
+            }
+          }
+        },
+        "before_config": {
+          "status": "PASS",
+          "profile": "before",
+          "keys_unchanged": true,
+          "other_values_unchanged": true,
+          "security_policy_matches": true,
+          "prepared_writer_mapping_matches": true,
+          "mail_mapping_matches": true,
+          "host_configuration_read": false,
+          "credentials_emitted": false
+        },
+        "after_config": {
+          "status": "PASS",
+          "profile": "after",
+          "keys_unchanged": true,
+          "other_values_unchanged": true,
+          "security_policy_matches": true,
+          "prepared_writer_mapping_matches": true,
+          "mail_mapping_matches": true,
+          "host_configuration_read": false,
+          "credentials_emitted": false
+        },
+        "rollback_config": {
+          "status": "PASS",
+          "profile": "before",
+          "keys_unchanged": true,
+          "other_values_unchanged": true,
+          "security_policy_matches": true,
+          "prepared_writer_mapping_matches": true,
+          "mail_mapping_matches": true,
+          "host_configuration_read": false,
+          "credentials_emitted": false
+        }
+      },
+      "environment": {
+        "php": "8.3.6",
+        "mysql": "8.0.46-0ubuntu0.24.04.5",
+        "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+        "tls_verification": true,
+        "php_linted_files": 23,
+        "matches_timeweb_php_version": false,
+        "timeweb_php_observed": "8.4.28",
+        "connections": "LOOPBACK_ONLY",
+        "mysql_datadir": "FRESH_EMPTY",
+        "mysql_native_aio": false,
+        "profile": "WSL1_SYNTHETIC",
+        "timeweb_version_is_historical_reference": true
+      },
+      "bootstrap": {
+        "status": "COMPLETE",
+        "profile": "synthetic-ready",
+        "source": "fresh-reviewed-ddl",
+        "modeled_schema_and_rights": true,
+        "live_timeweb_acceptance": "PENDING",
+        "initial_owners": 3,
+        "initial_ads": 5,
+        "initial_bound_refs": 2,
+        "initial_service_tables_empty": true,
+        "native_security_hook_enabled": true,
+        "datadir_private": true,
+        "credentials_emitted": false,
+        "ddl_sha256": {
+          "schema.local.sql": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+          "client-security-history.local.sql": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d"
+        },
+        "expected_counts": {
+          "A": [
+            2,
+            1
+          ],
+          "B": [
+            3,
+            2
+          ],
+          "C": [
+            0,
+            0
+          ]
+        }
+      },
+      "original_generated_config_bytes_restored": true,
+      "private_model_data_exported": false,
+      "runtime_phase": "CGI_TLS_READY",
+      "cleanup": {
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      }
+    },
+    "proof_without_security": {
+      "scope": "fresh-owned-synthetic-fixture",
+      "http": {
+        "status": "PASS",
+        "phase": "FINISHED",
+        "after_config": {
+          "status": "PASS",
+          "profile": "after",
+          "keys_unchanged": true,
+          "other_values_unchanged": true,
+          "security_policy_matches": true,
+          "prepared_writer_mapping_matches": true,
+          "mail_mapping_matches": true,
+          "host_configuration_read": false,
+          "credentials_emitted": false
+        },
+        "native_send": {
+          "form": 200,
+          "send": 200,
+          "native_csrf": true,
+          "server_cookies_only": true,
+          "local_smtp_delivery": true
+        },
+        "before_config": {
+          "status": "PASS",
+          "profile": "before",
+          "keys_unchanged": true,
+          "other_values_unchanged": true,
+          "security_policy_matches": true,
+          "prepared_writer_mapping_matches": true,
+          "mail_mapping_matches": true,
+          "host_configuration_read": false,
+          "credentials_emitted": false
+        },
+        "check_under_before": {
+          "http": 503,
+          "content_type": "text/plain",
+          "fixed_unavailable_message": true,
+          "owner_data_absent": true,
+          "authenticated_success": false
+        },
+        "native_proof_consumed": true,
+        "security_session_rows_zero": true,
+        "successful_security_log_rows_zero": true,
+        "manual_session_seed": false,
+        "native_cooldown_changed": false,
+        "same_incomplete_session": {
+          "http": 401,
+          "error_code": "AUTH",
+          "owner_data_absent": true
+        },
+        "identity_without_security_token_did_not_authorize": true
+      },
+      "environment": {
+        "php": "8.3.6",
+        "mysql": "8.0.46-0ubuntu0.24.04.5",
+        "cgi_binary": "UBUNTU_PHP_8_3_CGI",
+        "tls_verification": true,
+        "php_linted_files": 23,
+        "matches_timeweb_php_version": false,
+        "timeweb_php_observed": "8.4.28",
+        "connections": "LOOPBACK_ONLY",
+        "mysql_datadir": "FRESH_EMPTY",
+        "mysql_native_aio": false,
+        "profile": "WSL1_SYNTHETIC",
+        "timeweb_version_is_historical_reference": true
+      },
+      "bootstrap": {
+        "status": "COMPLETE",
+        "profile": "synthetic-ready",
+        "source": "fresh-reviewed-ddl",
+        "modeled_schema_and_rights": true,
+        "live_timeweb_acceptance": "PENDING",
+        "initial_owners": 3,
+        "initial_ads": 5,
+        "initial_bound_refs": 2,
+        "initial_service_tables_empty": true,
+        "native_security_hook_enabled": true,
+        "datadir_private": true,
+        "credentials_emitted": false,
+        "ddl_sha256": {
+          "schema.local.sql": "3b7684b52cf254142e6fa88dbcdaf92153e5af3ec4fda939e59246f364e9dc77",
+          "client-security-history.local.sql": "39a6cf39c3e3fa4564ae2e22905737561abe22d590acdef6b3d207ac0615ad4d"
+        },
+        "expected_counts": {
+          "A": [
+            2,
+            1
+          ],
+          "B": [
+            3,
+            2
+          ],
+          "C": [
+            0,
+            0
+          ]
+        }
+      },
+      "original_generated_config_bytes_restored": true,
+      "private_model_data_exported": false,
+      "runtime_phase": "CGI_TLS_READY",
+      "cleanup": {
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      }
+    }
+  },
+  "source_manifest_sha256": "ce89053ee565c8d64191677bb514cda8ccd3e62909d3882a1673fb73a39fc537",
+  "config_model_source": {
+    "manifest_sha256": "b433d747ac3e9f928ffb1b8787182617ef8ee530f44b6e1bd97fffe7f81d3863",
+    "files": [
+      {
+        "path": "before/config/full-board.php",
+        "bytes": 209,
+        "sha256": "8ac8c7a260bea389b679354096cedcdf1b72f2d8983bae47d8617d914b312330"
+      },
+      {
+        "path": "overlay/config/full-board.php",
+        "bytes": 1018,
+        "sha256": "6b870b9e152a5791b83428d2ef36d30dc8b1ae58d8baf3b76b684415d257866c"
+      },
+      {
+        "path": "rollback/config/full-board.php",
+        "bytes": 209,
+        "sha256": "8ac8c7a260bea389b679354096cedcdf1b72f2d8983bae47d8617d914b312330"
+      },
+      {
+        "path": "support/config/qa67-model-input.php",
+        "bytes": 6729,
+        "sha256": "9bbcae62b25515eb051b7f3101e414ef5a65c92e66d72436307b47fecb16bebc"
+      },
+      {
+        "path": "build_model_input.py",
+        "bytes": 2017,
+        "sha256": "541799cf942cc2e462dbcb5f2a83cfe9f3d171babb171dbdb5a4820aa398e29b"
+      }
+    ],
+    "private_model_data_hashed": false
+  },
+  "active_fixture": "proof_without_security",
+  "cleanup": {
+    "processes_stopped": true,
+    "private_tree_removed": true,
+    "otp_ram_cleared": true
+  },
+  "disposable_fixture_count": 2
+}

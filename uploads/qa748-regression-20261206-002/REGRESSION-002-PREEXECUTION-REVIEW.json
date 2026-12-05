@@ -1,0 +1,91 @@
+{
+  "schema": "viksale.qa748.regression002-preexecution-independent-review/v1",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T22:24:07.531335+00:00",
+  "checked_at_moscow": "2026-12-06T01:24:07.531335+03:00",
+  "decision": "PASS_EXACT_TEST_TRANSPORT_DELTA_AFTER_REMOTE_READBACK",
+  "baseline_gate": "REGRESSION-PREEXECUTION-REVIEW.json",
+  "baseline_bundle_sha256": "7d7d89bc56f42448f4f99307f44a641e5d3a67cf3876f1489a4f3d1f49037f4b",
+  "bundle": {
+    "bytes": 255084,
+    "sha256": "d189a54e0a8e49a18fdba63b5a3201bc113c9251a1c1ab7ec5f5ba9258dac2b1"
+  },
+  "changed_archive_entries": [
+    "webdriver.py",
+    "MANIFEST.json"
+  ],
+  "driver": {
+    "bytes": 18621,
+    "sha256": "0a9768fecbefd8770e8215ecc5332e58abf9f4c3086f2ed46049c01aa7e79499"
+  },
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "unchanged_payload_files": 28,
+  "native_candidate_probes_caseworker_auth_SQL_receiver_exact": true,
+  "coordinator_dispatch_scope_exact": true,
+  "all_current_manifest_pins_exact": true,
+  "checks": [
+    {
+      "id": "D01_SCOPE",
+      "status": "PASS",
+      "finding": "Only webdriver.py and its manifest pin changed. All app/probe/auth/SQL/receiver/coordinator/dispatcher bytes remain exact. Four001 cases stopped before native forms; retry covers only their unfinished narrow scenarios, no checkout."
+    },
+    {
+      "id": "D02_TRANSPORT",
+      "status": "PASS",
+      "finding": "Adds EXCLUDE127.0.0.1 to preserve resolution of literal owned proxy endpoint. Catch-all deny, fixed CONNECT target, no fallback/direct bypass, IPv4 loopback upstream and owned SPKI remain unchanged."
+    },
+    {
+      "id": "D03_DIAGNOSTICS",
+      "status": "PASS",
+      "finding": "13 fixed network enums and11 fixed WebDriver enums; command rows capped20. Raw messages, URLs, credentials, response bodies and headers are not exported. Three pure projection models pass."
+    },
+    {
+      "id": "D04_CAUSALITY",
+      "status": "PASS_WITH_LIMIT",
+      "finding": "001 proves zero CONNECT/gateway activity with successful CGI capabilities/driver sessions. Chromium primary sources support proxy exclusion hypothesis; missing001 error enum prevents claiming exact retrospective cause.002 must preserve first differing observation."
+    },
+    {
+      "id": "D05_CLEANUP_AND_NO_INSTALL",
+      "status": "PASS",
+      "finding": "Previously reviewed owned-group cleanup,1000<1400<1500 budget and no-install gate unchanged. Actual002 cleanup must still be measured."
+    }
+  ],
+  "projection_models": [
+    {
+      "input_class": "unknown_private_text",
+      "output": null
+    },
+    {
+      "input_class": "known_enum_embedded_in_private_text",
+      "output": "ERR_PROXY_CONNECTION_FAILED"
+    },
+    {
+      "input_class": "known_enum_embedded_in_private_text",
+      "output": "ERR_NAME_NOT_RESOLVED"
+    }
+  ],
+  "required_before_request": "Exact published ZIP/manifest/code readback; existing approved dispatcher and pinned coordinator only.",
+  "actual_browser_results": "NOT_YET_RUN",
+  "original001cause": "SOURCE_SUPPORTED_HYPOTHESIS_NOT_ESTABLISHED_BY001",
+  "full_admission": "BLOCKED",
+  "Timeweb": "HOLD_UNCHANGED",
+  "primary_technical_sources": [
+    {
+      "url": "https://chromium.googlesource.com/chromium/src/+/master/net/base/host_mapping_rules.cc",
+      "scope": "Host pattern then exclusions before resolver; current source, not a byte pin to Chrome158 build."
+    },
+    {
+      "url": "https://chromium.googlesource.com/playground/chromium-org-site/+/refs/heads/main/developers/design-documents/network-stack/socks-proxy.md",
+      "scope": "Official Chromium explanation requires excluding proxy itself when catch-all host resolver rule is used; SOCKS document supports general resolver diagnosis, not exact HTTP CONNECT runtime proof."
+    }
+  ],
+  "reviewer_actions": {
+    "real_browser_application_or_database_runs": 0,
+    "installations": 0,
+    "Timeweb_requests": 0,
+    "external_mail_or_payments": 0,
+    "publication_or_dispatch": 0,
+    "authored_runtime_files_edited": 0
+  }
+}

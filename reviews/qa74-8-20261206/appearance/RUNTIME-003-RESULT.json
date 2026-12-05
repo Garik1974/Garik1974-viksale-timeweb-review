@@ -1,0 +1,272 @@
+{
+  "schema": "viksale.qa748.appearance-runtime-result/v1",
+  "reviewed_at_utc": "2026-12-05T22:39:29.844082+00:00",
+  "reviewed_at_moscow": "2026-12-06T01:39:29.844082+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "execution_commit": "0c88e0b929276375ef79cabc36ffdfdc88fce84e",
+  "result_commit": "4ebf5cf5a66b35fcd1b5b60aab60883a215a827b",
+  "workflow_run_id": 47577647072,
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "primary": {
+    "path": "evidence/003/p59/QA748-SCENARIO.json",
+    "bytes": 129506,
+    "sha256": "34e106576e00fc90c235ddf80c78631d5c24d39c0e40b7909850b1815aed98f1"
+  },
+  "started_utc": "2026-12-05T22:34:30.097388+00:00",
+  "started_moscow": "2026-12-06T01:34:30.097388+03:00",
+  "finished_utc": "2026-12-05T22:34:46.606665+00:00",
+  "finished_moscow": "2026-12-06T01:34:46.606665+03:00",
+  "scenario_status": "PASS",
+  "runtime_executed_by": "root-owned isolated existing-component runner",
+  "runtime_executed_by_this_reviewer": false,
+  "status": "PASS",
+  "appearance_primary": {
+    "path": "evidence/003/p59/P59-SETTLED-APPEARANCE.json",
+    "bytes": 53231,
+    "sha256": "ac8608cf04561b00d186990d32aac4953f96d9d68e66a642420ed7625ff92abd"
+  },
+  "scope": "Native guarded staff login with explicit unchanged own-OTP fixture, empty Orders loaded, all 18 CSS ready, settled desktop/responsive-mobile layout, masked captures, short partial Today response. Not complete visual/source acceptance.",
+  "same_application_candidate_as_002": true,
+  "executed_probe": {
+    "path": "appearance/browser_probe.py",
+    "bytes": 27275,
+    "sha256": "d03efc0da722ef0b5c452b99be91ec6df41dacbb19d982fdb2344a8bb1d7fe24"
+  },
+  "executed_bundle": {
+    "path": "runtime/qa748-input.zip",
+    "bytes": 255602,
+    "sha256": "1dbe6958bae02c346c01fc55640a801005e927c509c93972162c328d0ed67255",
+    "probe_member": "appearance_probe.py",
+    "probe_member_sha256": "d03efc0da722ef0b5c452b99be91ec6df41dacbb19d982fdb2344a8bb1d7fe24",
+    "probe_matches_own_file": true
+  },
+  "navigation": {
+    "decision": "REUSE_EXACT_NATIVE_ORDERS_DOCUMENT",
+    "same_origin_and_guarded_root": true,
+    "exact_orders_path_query_and_empty_fragment": true,
+    "native_get_performed": false,
+    "resource_timeline_cleared": false
+  },
+  "native_admin_document_get_count": 1,
+  "viewports": [
+    {
+      "label": "desktop",
+      "status": "PASS",
+      "actual_viewport": {
+        "device_pixel_ratio": 1,
+        "height": 900,
+        "width": 1280
+      },
+      "native_orders": {
+        "active_menu": true,
+        "completed_native_orders_resource_count": 1,
+        "empty_state": true,
+        "error_box_present": false,
+        "loader_present": false,
+        "native_api_attribute": true,
+        "native_api_path": "/admin2/api/dash-shop",
+        "ready": true,
+        "row_count": 0,
+        "table_present": true
+      },
+      "stylesheets_expected": 18,
+      "stylesheets_ready_count": 18,
+      "stylesheets_exact_membership": true,
+      "fonts_ready": true,
+      "document_complete": true,
+      "settle_elapsed_ms": 147.2,
+      "stable_frames": 4,
+      "animations": {
+        "cancelled_css_events": 0,
+        "cancelled_promises": 0,
+        "completed_css_events": 0,
+        "finished_promises": 0,
+        "finite_peak": 0,
+        "ignored_infinite_decorative": 1,
+        "infinite_layout": 0
+      },
+      "menu_open": false,
+      "sidebar": {
+        "content_overlap": {
+          "area": 0,
+          "height": 499.375,
+          "width": 0
+        },
+        "position": "sticky",
+        "transform": "none",
+        "transition_duration": "0s",
+        "transition_property": "all",
+        "visible_intersection": {
+          "area": 248400,
+          "height": 900,
+          "width": 276
+        }
+      },
+      "document_overflow_x": 0,
+      "table_scroll": {
+        "client_width": 958,
+        "overflow_style": "auto",
+        "overflow_x": 22,
+        "scroll_width": 980
+      },
+      "occlusion_samples_clear": true,
+      "after_capture_same_layout": true,
+      "after_capture_ready": true,
+      "palette": {
+        "active_background": "rgb(54, 51, 95)",
+        "active_color": "rgb(227, 227, 240)",
+        "sidebar_background": "rgb(28, 28, 51)",
+        "theme": "dark",
+        "vars": {
+          "--acc": "#A99FFF",
+          "--bg": "#17172B",
+          "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+          "--focus": "#A99FFF",
+          "--ok": "#5CC99A",
+          "--s0": "#1C1C33"
+        }
+      },
+      "screenshot": {
+        "path": "evidence/003/p59/P59-settled-desktop.png",
+        "bytes": 77503,
+        "sha256": "80e125a48c5c58f7f496c976738530c7a14c1edfcfbf022f211d883be3231f76"
+      },
+      "screenshot_visual_reviewed": true,
+      "mask_color": "#FF00FF",
+      "unmasked_png_written": false
+    },
+    {
+      "label": "mobile",
+      "status": "PASS",
+      "actual_viewport": {
+        "device_pixel_ratio": 1,
+        "height": 844,
+        "width": 390
+      },
+      "native_orders": {
+        "active_menu": true,
+        "completed_native_orders_resource_count": 1,
+        "empty_state": true,
+        "error_box_present": false,
+        "loader_present": false,
+        "native_api_attribute": true,
+        "native_api_path": "/admin2/api/dash-shop",
+        "ready": true,
+        "row_count": 0,
+        "table_present": true
+      },
+      "stylesheets_expected": 18,
+      "stylesheets_ready_count": 18,
+      "stylesheets_exact_membership": true,
+      "fonts_ready": true,
+      "document_complete": true,
+      "settle_elapsed_ms": 288.1,
+      "stable_frames": 4,
+      "animations": {
+        "cancelled_css_events": 0,
+        "cancelled_promises": 0,
+        "completed_css_events": 1,
+        "finished_promises": 1,
+        "finite_peak": 1,
+        "ignored_infinite_decorative": 0,
+        "infinite_layout": 0
+      },
+      "menu_open": false,
+      "sidebar": {
+        "content_overlap": {
+          "area": 0,
+          "height": 655.125,
+          "width": 0
+        },
+        "position": "fixed",
+        "transform": "matrix(1, 0, 0, 1, -326.4, 0)",
+        "transition_duration": "0.22s",
+        "transition_property": "transform",
+        "visible_intersection": {
+          "area": 0,
+          "height": 844,
+          "width": 0
+        }
+      },
+      "document_overflow_x": 0,
+      "table_scroll": {
+        "client_width": 345,
+        "overflow_style": "auto",
+        "overflow_x": 635,
+        "scroll_width": 980
+      },
+      "occlusion_samples_clear": true,
+      "after_capture_same_layout": true,
+      "after_capture_ready": true,
+      "palette": {
+        "active_background": "rgb(54, 51, 95)",
+        "active_color": "rgb(227, 227, 240)",
+        "sidebar_background": "rgb(28, 28, 51)",
+        "theme": "dark",
+        "vars": {
+          "--acc": "#A99FFF",
+          "--bg": "#17172B",
+          "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+          "--focus": "#A99FFF",
+          "--ok": "#5CC99A",
+          "--s0": "#1C1C33"
+        }
+      },
+      "screenshot": {
+        "path": "evidence/003/p59/P59-settled-mobile.png",
+        "bytes": 43323,
+        "sha256": "12e4788255cf4663021a60b11973cfe4df27750e2fafedcdeb55b49ff240e431"
+      },
+      "screenshot_visual_reviewed": true,
+      "mask_color": "#FF00FF",
+      "unmasked_png_written": false
+    }
+  ],
+  "quality_gates": {
+    "steps_total": 4,
+    "steps_pass": 4,
+    "gateway_requests": 66,
+    "gateway_errors": [],
+    "gateway_error_diagnostics": [],
+    "native_fatal_requests": 0,
+    "browser_javascript_error_count": 0,
+    "webdriver_command_errors": [],
+    "source_after_run_files": 141,
+    "source_after_run_all_exact": true,
+    "cleanup_completed": true,
+    "database_order_count": 0
+  },
+  "environment": {
+    "kind": "EXISTING_UBUNTU_2404_COMPONENTS_OWNED_FRESH_MYSQL_NATIVE_CGI_CHROME",
+    "versions": {
+      "browser": "158.0.8127.88",
+      "driver": "158.0.8127.88",
+      "automation": "W3C WebDriver HTTP through Python standard library",
+      "responsive_emulation": true,
+      "physical_phone": false,
+      "chrome_sandbox": "disabled inside disposable owned GitHub VM; no host sandbox claim"
+    },
+    "physical_phone_test": false,
+    "installations": 0,
+    "Chrome_sandbox_note": "disabled inside disposable owned GitHub VM; no host sandbox claim"
+  },
+  "remaining_acceptance": {
+    "green_theme": "BLOCKED_SOURCE_OR_REFERENCE",
+    "exact_visual_reference": "BLOCKED_REFERENCE",
+    "auth_original_resources": "BLOCKED_SOURCE",
+    "observed_favicon_routes": "BLOCKED_SOURCE_OR_ROUTE_MAPPING",
+    "full_native_metrics": "BLOCKED_TEN_UNAVAILABLE",
+    "original_new_device_policy": "BLOCKED_SEPARATE_POLICY_DIRECTION"
+  },
+  "prior_002_preserved": {
+    "receipt": "RUNTIME-002-DIAGNOSIS.json",
+    "scenario_status": "BLOCKED",
+    "exact_SSL_cause_proven": false
+  },
+  "causal_limit": "003 records one native Orders document and no gateway failure after the conditional-navigation harness correction and bounded transport diagnostic update. It does not retrospectively identify the exact 002 TLS exception.",
+  "application_or_CSS_changed_by_this_direction": false,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "more_runs_requested_by_reviewer": false
+}

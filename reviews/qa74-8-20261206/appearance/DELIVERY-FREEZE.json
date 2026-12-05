@@ -1,0 +1,76 @@
+{
+  "schema": "viksale.qa748.direction-freeze/v1",
+  "direction": "appearance",
+  "frozen_at_utc": "2026-12-05T22:41:05.553540+00:00",
+  "frozen_at_moscow": "2026-12-06T01:41:05.553540+03:00",
+  "status": "FROZEN_FOR_ROOT_PUBLICATION",
+  "application_candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "latest_narrow_runtime_sequence": "003",
+  "latest_scenario_status": "PASS",
+  "result_commit": "4ebf5cf5a66b35fcd1b5b60aab60883a215a827b",
+  "own_application_changes": [],
+  "own_additional_runs_requested": false,
+  "prior_002_preserved": true,
+  "files": [
+    {
+      "path": "appearance/MISSING-INPUTS.json",
+      "bytes": 2607,
+      "sha256": "1c4265a2833d82e867c66123407e59b01df00ea1a038a00817c82f17ea18589d"
+    },
+    {
+      "path": "appearance/OBSERVED-RESOURCE-GAPS-002.json",
+      "bytes": 6189,
+      "sha256": "4c2b0c17bd436cad9935779f412888ad72ded83553d1d4763f99b4a2d1bb28bb"
+    },
+    {
+      "path": "appearance/ORIGIN-THEME-READBACK.json",
+      "bytes": 3719,
+      "sha256": "8bdd863fc6ff8dc9dc05e43713442509270a29ff984d88ece0615c4577de62f6"
+    },
+    {
+      "path": "appearance/PROBE-CONTRACT.json",
+      "bytes": 6106,
+      "sha256": "28560e528b38784801a7c9863735e2424d6311c8206bca5e1eaf072a3628eb64"
+    },
+    {
+      "path": "appearance/REPORT.md",
+      "bytes": 20040,
+      "sha256": "f1456dfa5f5d10dac9890981fc2cfe8426c0e5c313ac2a4e1d933504f7ed6c09"
+    },
+    {
+      "path": "appearance/RUNTIME-002-DIAGNOSIS.json",
+      "bytes": 11577,
+      "sha256": "c087d504d849a7c51b7045860c1e5839d39ce2d4e7418621ab87f9d981ccfb9a"
+    },
+    {
+      "path": "appearance/RUNTIME-003-RESULT.json",
+      "bytes": 9367,
+      "sha256": "0f8eb19e6c2292b14b8ce1d30214bd0e89f311ecfb011f453ecab349730a14c2"
+    },
+    {
+      "path": "appearance/RUNTIME-003-RESULT.md",
+      "bytes": 6485,
+      "sha256": "2e7cae69a8407d1dc4e60305131335ac3cf11bf852be48e6bd1f84c554f03261"
+    },
+    {
+      "path": "appearance/SOURCE-PINS.json",
+      "bytes": 8717,
+      "sha256": "22a823e3fe333179d567146f72ef724ca4fb18cd87b36b92056d5348a1ab8b7c"
+    },
+    {
+      "path": "appearance/SOURCE-SEARCH.json",
+      "bytes": 10843,
+      "sha256": "06178f33f4d50ffdfdef8a43fb8797f19b7810ae175fdfab80bf303ce4da4670"
+    },
+    {
+      "path": "appearance/VALIDATION.json",
+      "bytes": 2540,
+      "sha256": "a118a4936f6397e6028d01b50ba009eedf584d16da7251f483899e94a0b7c026"
+    },
+    {
+      "path": "appearance/browser_probe.py",
+      "bytes": 27275,
+      "sha256": "d03efc0da722ef0b5c452b99be91ec6df41dacbb19d982fdb2344a8bb1d7fe24"
+    }
+  ]
+}

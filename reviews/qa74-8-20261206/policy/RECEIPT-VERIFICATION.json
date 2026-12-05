@@ -1,0 +1,116 @@
+{
+  "schema": "viksale.qa748.policy-receipt-verification/v1",
+  "status": "PASS",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "checked_at_utc": "2026-12-05T21:54:39.168339+00:00",
+  "checked_at_moscow": "2026-12-06T00:54:39.168339+03:00",
+  "environment": "READ_ONLY_GITHUB_IMMUTABLE_FILES_AND_EXISTING_LOCAL_ARCHIVE_BYTES",
+  "remote_readback": "REMOTE-READBACK.json",
+  "baseline_files": [
+    {
+      "path": "device/REPORT.md",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/device/REPORT.md",
+      "bytes": 12835,
+      "sha256": "332fb994585f7e7279587af556cd1dedfeb77b0e846e5632cdd14e2632edc6d2",
+      "git_blob": "9b8d17016f8e1073554641045ca0d711438b1620",
+      "local_equals_published": true
+    },
+    {
+      "path": "device/FINDINGS.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/device/FINDINGS.json",
+      "bytes": 7891,
+      "sha256": "d474c89762ceb5d3da7727ec8f65cc3220e596deab6f9fc98cc82b40622423d0",
+      "git_blob": "89651d09a950dbe501df21a321ee7478dec2038b",
+      "local_equals_published": true
+    },
+    {
+      "path": "device/ORIGIN-SEARCH.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/device/ORIGIN-SEARCH.json",
+      "bytes": 25534,
+      "sha256": "39a5068c616baea6709b6eeed0a83f7308331756c9dbdc3bd210afc99219ba6f",
+      "git_blob": "34592773cbf5fe06ec0a2353059fa8362bd50bfb",
+      "local_equals_published": true
+    },
+    {
+      "path": "device/MAIL-PREFLIGHT-CONTRACT.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/device/MAIL-PREFLIGHT-CONTRACT.json",
+      "bytes": 3509,
+      "sha256": "bdff81adbbb25d5606ed97887f65d232609c3c06abac2ce8a47b22776b2e0776",
+      "git_blob": "23578a6c042d1ec6a8fdbc9325e240e7bbecf22d",
+      "local_equals_published": true
+    },
+    {
+      "path": "independent/DEVICE-HOSTING-CROSS-REVIEW.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/independent/DEVICE-HOSTING-CROSS-REVIEW.json",
+      "bytes": 6600,
+      "sha256": "6b6999f67f4722ec64fa857aec525ac1f692d01c0a997ddf70c2f2b59bf4fc6c",
+      "git_blob": "dd8256cd66a4833d1397bf46f07abe03836298f5",
+      "local_equals_published": true
+    },
+    {
+      "path": "independent/DEVICE-HOSTING-ORIGIN-READBACK.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/independent/DEVICE-HOSTING-ORIGIN-READBACK.json",
+      "bytes": 1532,
+      "sha256": "22d52ebcec84e45d63f7082c16cbdbceb175f668051c569d375a8cbc0c81a13f",
+      "git_blob": "4e803fb776891fd39ee181b5cd15aabfe14b561c",
+      "local_equals_published": true
+    },
+    {
+      "path": "candidate/CANDIDATE-PINS.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/candidate/CANDIDATE-PINS.json",
+      "bytes": 27079,
+      "sha256": "1d275d4fab0caa61742ad2eb7c135c1fc0eafedb06862769106a33328d2e21a5",
+      "git_blob": "560241ad8ac3e807b4d2ff889f5cfcf61f04d9bd",
+      "local_equals_published": true
+    },
+    {
+      "path": "evidence/003/QA747-EXECUTOR-RESULT.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/evidence/003/QA747-EXECUTOR-RESULT.json",
+      "bytes": 170296,
+      "sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+      "git_blob": "e3fb93ac6ff53bad94a1513fb82c1b3312ad375a",
+      "local_equals_published": true
+    }
+  ],
+  "prior_cross_review_preserved": {
+    "reviewer": "/root/panel",
+    "status": "PASS",
+    "device_files_match_all_pins": true
+  },
+  "source_search_scope": {
+    "prior_full_search_reused": true,
+    "prior_sql_files": 63,
+    "prior_sql_search_repeated": false,
+    "new_origin_sql_searches": 0,
+    "new_direct_archive_member_checks": [
+      "3 native PHP files",
+      "old login_codes DDL",
+      "assembly/contracts lineage members"
+    ]
+  },
+  "historical_qa747003": {
+    "result_sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+    "execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+    "run_id": 47571565958,
+    "order_reference": "VS-261205-19058",
+    "status": "PASS_SCOPED_HISTORICAL_ONLY",
+    "policy": "EXPLICIT_NATIVE_PASSWORD_AND_OWN_LOGIN_OTP",
+    "original_device_policy_covered": false,
+    "raw_receipt_modified": false,
+    "runtime_reused": false,
+    "owned_runtime_cleaned_up": true
+  },
+  "actions": {
+    "baseline_edits": 0,
+    "policy_or_schema_changes": 0,
+    "role_or_SQL_changes": 0,
+    "receiver_changes": 0,
+    "installations": 0,
+    "application_database_browser_runs": 0,
+    "actions_dispatches": 0,
+    "timeweb_requests": 0,
+    "external_mail": 0,
+    "payments": 0,
+    "deployment": 0
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "viksale.qa748.appearance-source-independent-review/v1",
+  "status": "PASS_BOUNDED_SOURCE_AUDIT_VISUAL_REFERENCE_BLOCKED",
+  "reviewer": "/root/device",
+  "author": "/root/panel",
+  "checked_at_utc": "2026-12-05 22:21:58 UTC",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "independently_refetched_files": [
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/01_ИНСТРУКЦИЯ_и_ПРОТОКОЛ_для_GPT.txt",
+      "bytes": 244463,
+      "sha256": "548cd47ffba530ba57be2206f762d0cfad69630b4e45ea4cee720823653722d3",
+      "git_blob": "db5d55106369c9b5a21a4758c83b2a2d6d7413d8",
+      "pins_match": true
+    },
+    {
+      "path": "00_Единый стиль (шрифты, цифры, цвета)/00_ПРОТОКОЛ_для_GPT.txt",
+      "bytes": 59058,
+      "sha256": "8e4ee4003582275c941a81f8c1a4d2a85c0a3384ba9ab7712341dc9270f772cc",
+      "git_blob": "7e8613f091738cdcd57eaa60abc47f0866077f82",
+      "pins_match": true
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/2_Демо/vs-dash.min.css",
+      "bytes": 34815,
+      "sha256": "b428c5fb30c2ddf04089214aa3a9128969240d72a08f5deff188a43b2fee65f4",
+      "git_blob": "235b83d745dbeb096fe169f7f696a613eb4fdd41",
+      "pins_match": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "A01_THEME_ORIGIN",
+      "status": "PASS",
+      "finding": "Both exact protocol sources and demo CSS independently refetched; bytes, SHA-256 and Git blobs equal. P59 light Coffee-with-milk and later common Cappuccino clauses keep the dark palette. Green is specified for statuses; these documents do not provide the requested pinned green-panel theme or accepted screenshot."
+    },
+    {
+      "id": "A02_NATIVE_VS_DEMO",
+      "status": "PASS",
+      "finding": "Demo CSS also uses violet #A99FFF and #6C5CBC to #5D4DB2; its distinct SHA is preserved and bytes are not substituted into native140 tree."
+    },
+    {
+      "id": "A03_BOUNDED_REFERENCE_GAP",
+      "status": "PASS",
+      "finding": "Author's five-archive, named-text/suffix search is explicitly bounded. Original-shell.css/theme-button.js gap is retained; historical404 is not mislabeled as a new remote read. Reviewer did not repeat the full archive term search or claim exhaustive repository absence."
+    },
+    {
+      "id": "A04_RUNTIME_CAUSALITY_LIMIT",
+      "status": "PASS",
+      "finding": "Old003 two-frame screenshot is not accepted as settled geometry. Existing native transition motivates the new event/stability test; old sidebar artifact is not retrospectively assigned a proven cause. No guessed CSS patch authored."
+    },
+    {
+      "id": "A05_PROBE",
+      "status": "PASS",
+      "finding": "Exact helper336eb6... already independently checked in APPEARANCE-COMPONENT-REVIEW.json and included in final runtime gate. Actual layout/images remain pending."
+    }
+  ],
+  "scope_limits": {
+    "approved_green_theme": "BLOCKED",
+    "exact_visual_reference": "BLOCKED",
+    "two_original_auth_assets": "BLOCKED",
+    "actual_settled_mobile_layout": "PENDING_RUNTIME",
+    "source_document_commands_treated_as_new_authorization": false
+  },
+  "raw_source_bodies_republished": false,
+  "candidate_or_styles_changed": 0,
+  "installations": 0,
+  "browser_runs": 0,
+  "Timeweb_actions": 0,
+  "external_mail_or_payments": 0,
+  "checked_at_moscow": "2026-12-06T01:21:58+03:00"
+}

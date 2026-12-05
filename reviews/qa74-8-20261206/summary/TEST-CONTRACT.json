@@ -1,0 +1,90 @@
+{
+  "schema": "viksale.qa748.p55-summary-test-contract/v1",
+  "status": "PREPARED_AWAITING_NATIVE_RUNTIME",
+  "isolation": "Separate fresh summary synthetic DB; three distinct initially empty guest/customer/staff-only browser profiles; no session injection",
+  "approved_accounts": {
+    "customer_user_id": 32002,
+    "other_existing_user_id_used_only_for_SQL_and_query_comparison": 32001,
+    "existing_company_id": 32001,
+    "staff_admin_id": 32003,
+    "staff_policy": "Unchanged approved moderator + active pass + native password/own login OTP profile",
+    "other_user_login_or_role_grant_added": false
+  },
+  "synthetic_follow_fixture": {
+    "file": "synthetic-summary-follow.sql",
+    "statement": "INSERT INTO vs_shop_follows (user_id, company_id) VALUES (32002, 32001);",
+    "before": [
+      "Fresh DB and pinned seed inputs confirmed",
+      "Exactly two existing users match id IN (32001,32002)",
+      "Exactly one existing company matches company_id=32001",
+      "vs_shop_follows total rows=0; own32002=0; other32001=0",
+      "Commerce orders total rows=0"
+    ],
+    "after": [
+      "vs_shop_follows total rows=1",
+      "user_id32002/company_id32001 exact row count1",
+      "own32002 follows=1; other32001 follows=0",
+      "Auth fixtures, role configuration and native application handlers unchanged"
+    ],
+    "refusal": "If any source ID or freshness count differs, stop fixture application; no invented IDs, INSERT IGNORE or corrective delete",
+    "scope": "Only summary fresh DB; not race pre/post or any production database"
+  },
+  "wire_response": {
+    "method": "GET",
+    "path": "/api/v7/shop/summary",
+    "http": 200,
+    "top_level_keys": ["counts"],
+    "counts_keys": ["orders", "purchases", "shops", "returns", "favorites", "wait_review", "feedback"],
+    "types": "All count values nonnegative integers; bool is not an integer for this assertion",
+    "equality": "feedback == wait_review",
+    "fixture_shops_count": 1,
+    "wrapper_precision": "Wire JSON is {counts:{...}}, not {data:{counts}}. Native req() wraps the parsed body as r.data for vAcc."
+  },
+  "steps": [
+    {
+      "id": "GUEST_GET_REFUSED",
+      "action": "Same-origin read-only GET in fresh unauthenticated profile",
+      "expect": {"http": 401, "error_code": "AUTH", "counts_absent": true}
+    },
+    {
+      "id": "CUSTOMER_NATIVE_ACCOUNT_SUMMARY",
+      "action": "Normal client login via native form/local OTP; open native purchases/orders link. Observe native vAcc GET summary and counts DOM, with no direct API substitute for this main read.",
+      "native_link": "#vss .vss-icons a.vss-ib[data-nav][href=\"/account/purchases/orders/\"]",
+      "native_counter": "#vss [data-cnt=\"shops\"]",
+      "expect": {"http": 200, "shops": 1, "native_shops_counter_visible": true, "native_shops_counter_numeric_value": 1}
+    },
+    {
+      "id": "CUSTOMER_OTHER_UID_QUERY_IGNORED",
+      "action": "Narrow authorized read-only access-control check in the same customer session: GET /api/v7/shop/summary?uid=32001&user_id=32001&buyer_user_id=32001",
+      "expect": {"http": 200, "same_counts_as_native_customer_read": true, "shops": 1, "different_from_other_user_SQL_shops_0": true}
+    },
+    {
+      "id": "CUSTOMER_POST_REFUSED",
+      "action": "POST {} to exact summary route in customer session; no application mutation should be dispatched",
+      "expect": {"http": 405, "allow": "GET", "error_code": "METHOD", "counts_absent": true}
+    },
+    {
+      "id": "STAFF_ONLY_GET_REFUSED",
+      "action": "Separate initially empty profile; unchanged normal staff login; no customer login in this profile. Read-only GET summary.",
+      "expect": {"http": 401, "error_code": "AUTH", "counts_absent": true}
+    },
+    {
+      "id": "NO_STORE_MEASURED",
+      "action": "Record only normalized Cache-Control from the actual native successful response",
+      "expect": {"no_store_directive": true}
+    },
+    {
+      "id": "PRIVATE_DIRECTIVE_MEASURED_SEPARATELY",
+      "action": "Record private independently from no-store; do not infer it from handler source or authentication",
+      "source_warning": "vssA_summary sets private,no-store then vslOk calls vslJsonHeaders which sets no-store again; native helper may replace the earlier private directive",
+      "if_absent": "BLOCKED_NATIVE_HEADER_CONTRACT_GAP; do not change handler/common or relabel private as PASS"
+    },
+    {
+      "id": "BUSINESS_READ_ONLY_POSTCONDITIONS",
+      "action": "Read SQL after guard cases",
+      "expect": {"follow_rows": 1, "own_follows": 1, "other_follows": 0, "orders": 0, "order_items": 0, "checkouts": 0}
+    }
+  ],
+  "no_changes": ["No handler implementation edit", "No authentication edit", "No role expansion", "No production/Timeweb access", "No external mail/payment", "No new software installation"],
+  "publication_and_execution_owner": "root"
+}

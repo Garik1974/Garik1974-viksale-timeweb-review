@@ -1,0 +1,130 @@
+{
+  "schema": "viksale.qa748.runtime-freeze/v1",
+  "status": "PREPARED_AWAITING_INDEPENDENT_GATE",
+  "files": [
+    {
+      "path": "runtime/qa748-no-install.yml",
+      "bytes": 1207,
+      "sha256": "1e4afc850673931186f5ebb8bfda098b2458c37b73bde5148e0df3e4bd67e43f"
+    },
+    {
+      "path": "runtime/dispatch.py",
+      "bytes": 7376,
+      "sha256": "e92f36ecb3e4e928ff814a8934d4a25e9615eae4c1245179ae41baaf29c0116f"
+    },
+    {
+      "path": "runtime/run_cases.py",
+      "bytes": 6886,
+      "sha256": "bab125f4e2026c29f3bae3df455ebfef4a53eb15af0b7d5ebcd96a60d7c92cab"
+    },
+    {
+      "path": "runtime/REGRESSION-SCOPE.json",
+      "bytes": 2093,
+      "sha256": "f90d78c90ca76f35046b67fa502fe650853aaf5e188172012b8dfaca0317788a"
+    },
+    {
+      "path": "runtime/qa748-input.zip",
+      "bytes": 254684,
+      "sha256": "7d7d89bc56f42448f4f99307f44a641e5d3a67cf3876f1489a4f3d1f49037f4b"
+    },
+    {
+      "path": "runtime/INPUT-MANIFEST.json",
+      "bytes": 5107,
+      "sha256": "ba704999b4d1d124757218c8633cfdd54d3ea595290ab997e77ef70b5d263891"
+    }
+  ],
+  "package_members": 29,
+  "python_AST_files": [
+    "runtime/package/appearance_probe.py",
+    "runtime/package/case_worker.py",
+    "runtime/package/environment/baseline_shop_runtime.py",
+    "runtime/package/environment/linux_flow.py",
+    "runtime/package/environment/mail_receiver.py",
+    "runtime/package/race_probe.py",
+    "runtime/package/webdriver.py",
+    "runtime/dispatch.py",
+    "runtime/run_cases.py"
+  ],
+  "embedded_js_syntax": [
+    {
+      "path": "runtime/package/case_worker.py",
+      "line": 44,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/case_worker.py",
+      "line": 49,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/case_worker.py",
+      "line": 57,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/case_worker.py",
+      "line": 61,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/case_worker.py",
+      "line": 70,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/case_worker.py",
+      "line": 79,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/case_worker.py",
+      "line": 83,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/case_worker.py",
+      "line": 102,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/case_worker.py",
+      "line": 143,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/case_worker.py",
+      "line": 192,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/case_worker.py",
+      "line": 194,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/case_worker.py",
+      "line": 71,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/webdriver.py",
+      "line": 182,
+      "status": "PASS"
+    },
+    {
+      "path": "runtime/package/webdriver.py",
+      "line": 231,
+      "status": "PASS"
+    }
+  ],
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "tests_not_run_by_freeze": [
+    "web-CGI",
+    "Chrome native scenarios",
+    "database fixtures"
+  ],
+  "installations": 0,
+  "new_workflow_separate_from_inbox": true,
+  "native_auth_SQL_receiver_unchanged": true,
+  "new_synthetic_business_fixture_only": "summary-fixture.sql"
+}

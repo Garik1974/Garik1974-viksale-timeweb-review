@@ -1,0 +1,47 @@
+{
+  "schema": "viksale.qa748.regression-scope/v1",
+  "cases": [
+    {
+      "name": "baseline-race",
+      "candidate": "QA747140files",
+      "writes": "native login and one cart-set; no checkout",
+      "browser_assertions": "Two immediate trusted W3C pointer clicks in one zero-pause sequence. Measured overlap with cart-count. Expect stale product repaint. Same probe as patched case.",
+      "db": "fresh isolated instance/database"
+    },
+    {
+      "name": "candidate-race",
+      "candidate": "QA748140files",
+      "writes": "native login and one cart-set; no checkout",
+      "browser_assertions": "Identical immediate pointer pair, measured overlap, no stale repaint/error, cart/order DOM and native quote qty1,total1599; SQLcart32002/32055 qty1",
+      "db": "separate fresh isolated instance/database"
+    },
+    {
+      "name": "summary",
+      "candidate": "same QA748140files",
+      "writes": "existing native logins and one explicitly synthetic follow(32002,32001); access policy unchanged",
+      "browser_assertions": "Native account UI fetch/shops badge; guest/customer/staff-only; other UID query ignored; wrong method refused; actual Cache-Control measured",
+      "db": "separate fresh isolated instance/database"
+    },
+    {
+      "name": "p59",
+      "candidate": "same QA748140files",
+      "writes": "ordinary native staff login only",
+      "browser_assertions": "Orders ready,18CSS complete,finite animation finished,stable desktop/mobile geometry and masked PNG; one native Today read retaining unavailable",
+      "db": "separate fresh isolated instance/database"
+    }
+  ],
+  "all_cases_order_counts_required": {
+    "orders": 0,
+    "items": 0,
+    "checkouts": 0,
+    "reserved_units": 0
+  },
+  "historical_qa747_003": "Original16PASS evidence immutable; not repeated or promoted to new candidate order PASS",
+  "software_installations": 0,
+  "existing_image_components_only": true,
+  "original_access_policy_changes": false,
+  "original_device_policy_deployment": false,
+  "timeweb": "HOLD_UNCHANGED",
+  "external_mail": false,
+  "real_payments": false
+}

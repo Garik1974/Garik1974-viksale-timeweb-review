@@ -1,0 +1,273 @@
+{
+  "schema": "viksale.qa748.result003-independent-review/v1",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T22:39:44.597750+00:00",
+  "checked_at_moscow": "2026-12-06T01:39:44.597750+03:00",
+  "scope": "P59-only strict actual result, pins, readiness, safety and measured cleanup. No complete appearance/metric/default-device/hosting admission.",
+  "result_commit": "4ebf5cf5a66b35fcd1b5b60aab60883a215a827b",
+  "execution_commit": "0c88e0b929276375ef79cabc36ffdfdc88fce84e",
+  "run_id": 47577647072,
+  "run_started_moscow": "2026-12-06T01:34:30.022228+03:00",
+  "run_finished_moscow": "2026-12-06T01:34:46.628179+03:00",
+  "remote_files_byte_exact": 7,
+  "remote_readback": "RESULT-003-REMOTE-READBACK.json",
+  "primary": {
+    "path": "evidence/003/p59/QA748-SCENARIO.json",
+    "bytes": 129506,
+    "sha256": "34e106576e00fc90c235ddf80c78631d5c24d39c0e40b7909850b1815aed98f1"
+  },
+  "aggregate": {
+    "path": "evidence/003/QA748-REGRESSION.json",
+    "bytes": 2033,
+    "sha256": "e9230556ff3cd45064ffd3e0018fadd317d1c3f045dc4db9a1f8181dee503715"
+  },
+  "selected_cases": [
+    "p59"
+  ],
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "functional_steps_passed": 4,
+  "actual_case_status": "PASS",
+  "actual_workflow_conclusion": "success",
+  "navigation": {
+    "decision": "REUSE_EXACT_NATIVE_ORDERS_DOCUMENT",
+    "same_origin_and_guarded_root": true,
+    "exact_orders_path_query_and_empty_fragment": true,
+    "native_get_performed": false,
+    "resource_timeline_cleared": false
+  },
+  "native_admin_document_GETs": 1,
+  "relevant_native_API_requests": [
+    {
+      "path": "/admin2/api/dash",
+      "action": null,
+      "request_t": 37.673598,
+      "status": 200,
+      "finished_t": 37.915018
+    },
+    {
+      "path": "/admin2/api/dash",
+      "action": "badges",
+      "request_t": 37.679482,
+      "status": 200,
+      "finished_t": 38.013839
+    },
+    {
+      "path": "/admin2/api/dash",
+      "action": null,
+      "request_t": 37.728381,
+      "status": 200,
+      "finished_t": 38.047852
+    },
+    {
+      "path": "/admin2/api/dash-shop",
+      "action": "orders",
+      "request_t": 37.790552,
+      "status": 200,
+      "finished_t": 38.008739
+    },
+    {
+      "path": "/admin2/api/sec",
+      "action": null,
+      "request_t": 37.796198,
+      "status": 200,
+      "finished_t": 38.011852
+    },
+    {
+      "path": "/admin2/api/dash",
+      "action": "today",
+      "request_t": 39.453132,
+      "status": 200,
+      "finished_t": 39.563648
+    }
+  ],
+  "geometry_and_masked_captures": [
+    {
+      "label": "desktop",
+      "viewport": {
+        "device_pixel_ratio": 1,
+        "height": 900,
+        "width": 1280
+      },
+      "sidebar_transform": "none",
+      "sidebar_content_overlap_area": 0,
+      "document_overflow_x": 0,
+      "table_internal_overflow_x": 22,
+      "matched_completed_CSS": 18,
+      "native_orders_completed": 1,
+      "stable_frames": 4,
+      "settled_ms": 147.2,
+      "animations": {
+        "cancelled_css_events": 0,
+        "cancelled_promises": 0,
+        "completed_css_events": 0,
+        "finished_promises": 0,
+        "finite_peak": 0,
+        "ignored_infinite_decorative": 1,
+        "infinite_layout": 0
+      },
+      "screenshot": {
+        "file": "P59-settled-desktop.png",
+        "bytes": 77503,
+        "sha256": "80e125a48c5c58f7f496c976738530c7a14c1edfcfbf022f211d883be3231f76",
+        "masked": true,
+        "mask_rectangles": 3,
+        "mask_color": "#FF00FF",
+        "unmasked_png_written": false
+      },
+      "independent_masked_image_view": "Both exact PNGs viewed. No closed sidebar overlay; native violet theme, table internal scroll retained."
+    },
+    {
+      "label": "mobile",
+      "viewport": {
+        "device_pixel_ratio": 1,
+        "height": 844,
+        "width": 390
+      },
+      "sidebar_transform": "matrix(1, 0, 0, 1, -326.4, 0)",
+      "sidebar_content_overlap_area": 0,
+      "document_overflow_x": 0,
+      "table_internal_overflow_x": 635,
+      "matched_completed_CSS": 18,
+      "native_orders_completed": 1,
+      "stable_frames": 4,
+      "settled_ms": 288.1,
+      "animations": {
+        "cancelled_css_events": 0,
+        "cancelled_promises": 0,
+        "completed_css_events": 1,
+        "finished_promises": 1,
+        "finite_peak": 1,
+        "ignored_infinite_decorative": 0,
+        "infinite_layout": 0
+      },
+      "screenshot": {
+        "file": "P59-settled-mobile.png",
+        "bytes": 43323,
+        "sha256": "12e4788255cf4663021a60b11973cfe4df27750e2fafedcdeb55b49ff240e431",
+        "masked": true,
+        "mask_rectangles": 2,
+        "mask_color": "#FF00FF",
+        "unmasked_png_written": false
+      },
+      "independent_masked_image_view": "Both exact PNGs viewed. No closed sidebar overlay; native violet theme, table internal scroll retained."
+    }
+  ],
+  "Today": {
+    "http": 200,
+    "native_menu_clicked": true,
+    "data_status": {
+      "reg_today": "ok",
+      "ads_today": "unavailable",
+      "ads_moder": "unavailable",
+      "orders_today": "unavailable",
+      "online": "unavailable",
+      "ads_by_hour": "unavailable",
+      "clicks": "unavailable",
+      "avg_time_sec": "unavailable",
+      "users_in_today": "unavailable",
+      "suspicious": "unavailable",
+      "problems": "unavailable"
+    },
+    "numeric_or_null_metrics": {
+      "reg_today": 2,
+      "ads_today": null,
+      "ads_moder": null,
+      "orders_today": null,
+      "users_in_today": null
+    },
+    "source_metrics_not_fabricated": true,
+    "orders_today_uses_paid_vs_orders_not_cod": true
+  },
+  "source_files_exact": 141,
+  "native_requests": 12,
+  "native_fatal_requests": 0,
+  "unknown_includes": 0,
+  "gateway_requests": 66,
+  "gateway_errors": [],
+  "browser_JS_errors": 0,
+  "webdriver_errors": 0,
+  "PHP_diagnostics_empty": true,
+  "database_isolation": {
+    "fresh_private_datadir": true,
+    "scenario": "p59",
+    "database_fingerprint": "3b8369985988469843150bfaa95fd8dfde8815a52fa94e025f06ae70575f9274",
+    "shared_with_other_scenario": false
+  },
+  "nine_distinct_databases_across001002003": true,
+  "zero_order_counts": {
+    "orders": 0,
+    "items": 0,
+    "checkouts": 0,
+    "reserved_units": 0
+  },
+  "fixture_exact_vs002": true,
+  "ordinary_native_moderator_own_OTP_only": true,
+  "default_device_policy_claimed": false,
+  "mail_preflight": "PASS_WEB_CGI",
+  "local_mail_accepted_by_purpose": {
+    "auth_code": 0,
+    "login_code": 1
+  },
+  "forwarded_nonloopback": 0,
+  "cleanup": {
+    "native": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true
+    },
+    "browsers_closed": true,
+    "browser_details": [
+      {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      }
+    ],
+    "staging_removed": true,
+    "completed": true
+  },
+  "environment": {
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "PHP": "8.3.6 CLI and measured cgi-fcgi",
+    "MySQL": "8.0.46-0ubuntu0.24.04.5",
+    "Chrome": "158.0.8127.88",
+    "ChromeDriver": "158.0.8127.88",
+    "automation": "W3C via Python standard library",
+    "software_installations": 0,
+    "physical_phone": false,
+    "host_kernel_or_browser_sandbox_claim": false
+  },
+  "first_difference_from002": "Exact native Orders document reused; only one admin document GET. Badges/Orders/security requests all completed200; gateway66/errors0, versus002 second document GET and one unclassified response-write error.",
+  "causality_limit": "003 confirms the narrow harness remedy and clean current run. It does not reconstruct the exact class/timestamp of002 unclassified gateway failure or establish the cause of historicalQA747003 early screenshot.",
+  "successful002_cases_preserved_without_repeat": [
+    "baseline-race expected reproduction6PASS",
+    "candidate-race6PASS",
+    "summary11PASS"
+  ],
+  "selected_positive_regression_steps": 21,
+  "negative_control_steps": 6,
+  "same_candidate_across_selected_positive_cases": true,
+  "different_fresh_DB_per_case": true,
+  "historical_QA747003_order": "Preserved without repetition; historical baseline tree8f5550, not newly claimed on62e639",
+  "full_visual_acceptance": "BLOCKED_GREEN_REFERENCE_AND_MISSING_AUTH_RESOURCES",
+  "full_metric_runtime": "BLOCKED_SOURCE_COLLECTION_MIGRATION_GAPS",
+  "default_device_policy": "BLOCKED_ORIGINAL_INPUTS_ABSENT",
+  "summary_private_header": "BLOCKED_NATIVE_HEADER_CONTRACT_GAP",
+  "Timeweb": "HOLD_UNCHANGED",
+  "full_admission": "BLOCKED",
+  "reviewer_actions": {
+    "real_browser_application_or_database_runs": 0,
+    "installations": 0,
+    "Timeweb_requests": 0,
+    "external_mail_or_payments": 0,
+    "publication_or_dispatch": 0,
+    "runtime_or_candidate_edits": 0
+  }
+}

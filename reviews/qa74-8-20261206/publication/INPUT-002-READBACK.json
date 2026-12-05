@@ -1,0 +1,73 @@
+{
+  "schema": "viksale.qa748.input-publication-readback/v1",
+  "sequence": "002",
+  "status": "PASS",
+  "input_commit": "66e1f88a6f34d2e8505e60e77a1dbd8e99163c8f",
+  "checks": [
+    {
+      "path": "uploads/qa748-regression-20261206-002/RUNTIME-FREEZE.json",
+      "full_bytes_exact": true,
+      "git_blob": "486565d88bd6d4397d3ba81105b11c09707cfde7",
+      "bytes": 3335,
+      "sha256": "d8d9f1c3c882cd603b25025c017f74b14eb668f2c44be2bd13572e2e7a628473"
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-002/INPUT-MANIFEST.json",
+      "full_bytes_exact": true,
+      "git_blob": "59836cab297f145610bb20b1bb17585235e80a04",
+      "bytes": 5107,
+      "sha256": "d50c8a16c4bf9eff3417695e50584372494eeacd61b6df8d77a17ae23666297d"
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-002/REGRESSION-SCOPE.json",
+      "full_bytes_exact": true,
+      "git_blob": "0fcb8d3670e4bdeb9d3291dc23038133834458ac",
+      "bytes": 2093,
+      "sha256": "f90d78c90ca76f35046b67fa502fe650853aaf5e188172012b8dfaca0317788a"
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-002/REGRESSION-002-PREEXECUTION-REVIEW.json",
+      "full_bytes_exact": true,
+      "git_blob": "c88e772390d3b41d0dc6ec6b7b6cf99e96eb5f0d",
+      "bytes": 4099,
+      "sha256": "05af19b577515b5cda729b2985682fc6131e1924224ae38b0ef9c793f6b3f586"
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-002/TRANSPORT-CORRECTION-002.json",
+      "full_bytes_exact": true,
+      "git_blob": "febca4d41b8c27045879d0d92c5b03a7296a94d8",
+      "bytes": 1412,
+      "sha256": "dc0ad8e399882ff2a0a755e731ba95422611eb52935421d0dcdac57810af90d0"
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-002/qa748-input.zip",
+      "full_bytes_exact": true,
+      "git_blob": "8c9d4da89ce7f08335efb7d82c1cc1fa005fc1f7",
+      "bytes": 255084,
+      "sha256": "d189a54e0a8e49a18fdba63b5a3201bc113c9251a1c1ab7ec5f5ba9258dac2b1"
+    },
+    {
+      "path": ".github/workflows/qa748-no-install.yml",
+      "full_bytes_exact": true,
+      "git_blob": "f4e8d4b3438e36961a41e64a25a8988ec6028377",
+      "bytes": 1207,
+      "sha256": "1e4afc850673931186f5ebb8bfda098b2458c37b73bde5148e0df3e4bd67e43f"
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/dispatch.py",
+      "full_bytes_exact": true,
+      "git_blob": "8358894601175907e14ab9fcf84d0628da3883dc",
+      "bytes": 7376,
+      "sha256": "e92f36ecb3e4e928ff814a8934d4a25e9615eae4c1245179ae41baaf29c0116f"
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/run_cases.py",
+      "full_bytes_exact": true,
+      "git_blob": "03caccc863a6b3e566dba2749ae21a1139349412",
+      "bytes": 6886,
+      "sha256": "bab125f4e2026c29f3bae3df455ebfef4a53eb15af0b7d5ebcd96a60d7c92cab"
+    }
+  ],
+  "Timeweb": "HOLD_UNCHANGED",
+  "request_dispatched": false
+}

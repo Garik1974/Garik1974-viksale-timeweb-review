@@ -1,0 +1,90 @@
+{
+  "schema": "viksale.qa748.appearance-component-preexecution-review/v1",
+  "status": "PASS_SCOPED_PREPARED_HELPER",
+  "reviewer": "/root/device",
+  "author": "/root/panel",
+  "file": "appearance/browser_probe.py",
+  "bytes": 26485,
+  "sha256": "336eb6bb80a18be93712e83c48d766ca6e22feba4c731846d06dc8b3ae120a0c",
+  "scope": "Independent static/helper review. Full regression runtime and actual browser/layout acceptance remain pending.",
+  "native_behavior": {
+    "navigation": "One same-origin native GET /admin2/?s=shop_orders in an already authenticated owned session.",
+    "api_aliases": [
+      "/api/v7/admin/dash-shop",
+      "/admin2/api/dash-shop"
+    ],
+    "alias_scope": "Exact same-origin native source aliases only.",
+    "direct_application_API_call": false,
+    "login_or_session_injection": false,
+    "role_or_policy_change": false,
+    "application_JS_CSS_or_theme_change": false
+  },
+  "readiness": {
+    "all18_CSS_exact_membership": true,
+    "readable_positive_CSSOM": true,
+    "completed_CSS_ResourceTiming": true,
+    "document_complete_and_fonts_ready": true,
+    "native_orders_table_or_empty_state": true,
+    "no_loader_or_error_box": true,
+    "completed_native_orders_resource_required": true,
+    "finite_animations_finished": true,
+    "layout_infinite_animation_is_BLOCKED": true,
+    "stable_animation_frames": 4,
+    "actual_inner_viewport_required": true,
+    "device_scope": "Responsive desktop Chrome at1280x900 and390x844; not physical phone"
+  },
+  "privacy": {
+    "unmasked_screenshot": "RAM only",
+    "published_images": "Opaque magenta rectangles, using existing Python stdlib",
+    "raw_DOM_HTML_contacts_tokens_bodies_exported": false,
+    "DOM_or_styles_mutated_for_masking": false,
+    "bounds": "150 mask rectangles/15000 text nodes; scan overflow or unsupported/oversized/mismatched PNG fails closed.",
+    "source_graphics_mutation_claimed": false
+  },
+  "fixed_findings": [
+    {
+      "id": "APPEARANCE_PRE_POST_OVERFLOW",
+      "status": "FIXED_BEFORE_RUNTIME_FREEZE",
+      "initial_pin": "af554f832d3ac1bcdb76fb1a211533d0de83b80464f268ad3982365ad17c01d0",
+      "problem": "Same outer rectangles could pass _same_layout while document overflow or internal table scroll changed before/after screenshot.",
+      "fix": "Both JS stable geometry and Python pre/post comparison now compare document_overflow_x and table_scroll.",
+      "proof": "Pure AST function cases: exact geometry=true, changed document overflow=false, changed table scroll=false."
+    },
+    {
+      "id": "APPEARANCE_NATIVE_ORDERS_COMPLETION",
+      "status": "FIXED_BEFORE_RUNTIME_FREEZE",
+      "problem": "Native orders response completion count was measured but did not gate ordersReady.",
+      "fix": "ordersReady explicitly requires apiTiming.length>0 for the exact same-origin native orders alias."
+    }
+  ],
+  "validation": {
+    "python_AST": "PASS",
+    "pure_geometry_cases": [
+      {
+        "case": "same",
+        "expected": true,
+        "actual": true
+      },
+      {
+        "case": "new_document_overflow",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "case": "new_table_scroll",
+        "expected": false,
+        "actual": false
+      }
+    ],
+    "real_browser_or_application_execution": 0
+  },
+  "unproven": [
+    "Actual animations/layout in the new runtime.",
+    "Approved green theme or exact visual reference.",
+    "Native bytes/HTTP contracts must still match full runtime source receipts.",
+    "Physical mobile device behavior."
+  ],
+  "required_before_dispatch": "Review exact combined candidate/runtime archive and isolated environment gates.",
+  "Timeweb": "HOLD_UNCHANGED",
+  "checked_at_utc": "2026-12-05 22:05:47 UTC"
+}

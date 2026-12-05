@@ -1,0 +1,97 @@
+{
+  "schema": "viksale.qa748.original-device-missing-inputs/v1",
+  "status": "BLOCKED",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "checked_at_moscow": "2026-12-06T00:54:39.168339+03:00",
+  "rows": [
+    {
+      "id": "ND-01_NATIVE_DEVICE_SCOPE_MIGRATION",
+      "status": "BLOCKED",
+      "needed": "Authorized original executable CREATE/ALTER migration for vs_dash_login_codes.scope supporting literal device, compatible with exact native Guard/Access.",
+      "present_evidence": "Old five-value ENUM only; no executable device migration in confirmed bounded coverage.",
+      "source_evidence": "SOURCE-PINS.json#/old_scope_DDL; baseline device/ORIGIN-SEARCH.json",
+      "acceptance_criterion": [
+        "Exact original repository/path/commit and SHA-256; show lineage and compatible schema preconditions.",
+        "Preserve existing scope literals and PRIMARY KEY(admin_id,scope); retain admin_id INT UNSIGNED, code_hash CHAR(64), expires_at/sent_at DATETIME, tries TINYINT UNSIGNED default0, nullable blocked_until.",
+        "A generated synthetic ALTER is not proof of original migration provenance."
+      ],
+      "qa748_action": "Document only. Do not write, integrate or execute migration."
+    },
+    {
+      "id": "ND-02_ORIGINAL_POLICY_AND_OWNER_CHANNEL_INPUTS",
+      "status": "BLOCKED",
+      "needed": "Exact source-supported policy/channel fixture inputs for a separate original-device test; secret recipient remains a private synthetic reference.",
+      "present_evidence": "Native default sec_dev_code=1, strict when setup_mode!=1; staff password/role/pass checks precede new-device challenge. Existing accepted QA747 runtime deliberately measures different explicit policy.",
+      "acceptance_criterion": [
+        "Document approved staff role moderator and existing pass scope without elevating rights; setup_mode=0 and original device policy remain explicit.",
+        "Read-only settings contract records source/equality for email_owner and sec_ch_owner; primary owner route only, synthetic local recipient distinct from staff/customer; no real address export.",
+        "SMS/secondary/accountant/duty delivery must remain closed in an isolated proposal; no policy/config changes in QA748."
+      ],
+      "qa748_action": "Only record the missing binding/setting evidence; current SQL, policy, roles and receiver remain unchanged."
+    },
+    {
+      "id": "ND-03_NATIVE_OWNER_CODE_LOCAL_BINDING",
+      "status": "BLOCKED",
+      "needed": "Independently reviewed, purpose-specific local owner-code delivery contract and its effective preflight receipt.",
+      "present_evidence": "Current unchanged adapter accepts staff login_code only with vsdCodeSend; new-device path uses vsagDeviceCodeNeeded → vsagDeliver → vsdMailSystem → vsMailSystem and does not satisfy this caller condition.",
+      "acceptance_criterion": [
+        "Pin Guard/Access and transport binding; distinguish owner_device_code from staff_login_code even though both native kind values are login_code.",
+        "Verify exact synthetic recipient purpose and native callers; reject cross-purpose, outside-list, malformed and external recipients before transport.",
+        "Treat vsagLoginAlert separately: it can also emit login_code but is not the OTP challenge. No fallback or automatic expansion of recipient/caller allowlists.",
+        "Before any future native send, measure effective CGI disabled functions, URL wrappers, closed sendmail, private FIFO ownership/mode/inode, and receiver with no TCP/SMTP/forwarding/durable spool."
+      ],
+      "qa748_action": "Contract/gap only; no receiver/adapter changes and no mail send."
+    },
+    {
+      "id": "ND-04_ORIGINAL_DEVICE_BROWSER_RECEIPT",
+      "status": "BLOCKED",
+      "needed": "A separate native browser receipt for the original owner-device branch after source and sender prerequisites are supplied and execution is allowed.",
+      "present_evidence": "QA747003 confirms native password + own staff OTP only. Old QA746001 stopped with HTTP500 before mail; exact historical SQLSTATE was not measured.",
+      "acceptance_criterion": [
+        "Fresh independent browser context and initial absence of staff sessions, device/trust records and codes; never seed authenticated state.",
+        "Native password/role/pass checks → scope=device storage → pending.dev=1 → local owner code → native action=code verification/consumption → native staff session and post-success device record.",
+        "Owner code replaces the staff own login OTP in this branch; it is not an extra second staff OTP. Only the exact native-generated code is entered.",
+        "Same approved staff role/pass after login, protected shop_orders access and unrelated denial; bounded redacted proof and cleanup."
+      ],
+      "qa748_action": "Do not execute this policy branch in QA748; retain BLOCKED."
+    }
+  ],
+  "bounded_absence": {
+    "authorized_archive_receipt": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/device/FINDINGS.json",
+    "exact_origin_receipt": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/device/ORIGIN-SEARCH.json",
+    "sql_files_in_prior_origin_coverage": 63,
+    "directories": [
+      "P59 sql",
+      "P47 sql",
+      "P49 sql",
+      "Core sql",
+      "common migrations",
+      "P13 profile SQL",
+      "P16 security SQL"
+    ],
+    "historical_documents": 2,
+    "all_repository_or_all_history_absence_claimed": false,
+    "full_search_repeated_in_QA748": false
+  },
+  "related_schema_gap": {
+    "column": "users.email_verified_at",
+    "source_form": "COMMENTED_CONDITIONAL_NATIVE_RECIPE",
+    "source_sha256": "c83e1c867de19c355dd5555db083f6227cd63e58ae2a26dc0704dc1e649132ca",
+    "scope": "Adjacent users schema provenance; not substituted for device-scope migration.",
+    "original_executable_migration": "BLOCKED_IN_CONFIRMED_SCOPE",
+    "target_schema_compatibility": "BLOCKED"
+  },
+  "historical_synthetic_fixture": "QA747 device-policy-fixture.sql remains historical, not copied into QA748 as executable input and not integrated.",
+  "no_install_runtime_constraint": "Separate existing-tool capability gate is required for any newly authorized runtime. Prior QA747 cleanup succeeded; former fresh WSL plus apt runner is not reusable permission.",
+  "current_permissions": {
+    "documents_only": true,
+    "policy_changes": false,
+    "schema_changes": false,
+    "role_changes": false,
+    "SQL_changes": false,
+    "receiver_changes": false,
+    "installations": false,
+    "deploy": false
+  },
+  "Timeweb": "HOLD_UNCHANGED"
+}

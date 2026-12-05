@@ -1,0 +1,91 @@
+{
+  "schema": "viksale.qa748.result002-independent-remote-readback/v1",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "result_commit": "31dcc4785823ee4faabbd157b32e829148c6b627",
+  "execution_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+  "run_id": 47576743571,
+  "remote_prefix": "persistent-results/47576743571",
+  "workflow": {
+    "head_sha": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+    "status": "completed",
+    "conclusion": "failure",
+    "run_attempt": 1,
+    "created_at": "2026-12-05T22:24:46Z",
+    "updated_at": "2026-12-05T22:26:19Z",
+    "path": ".github/workflows/qa748-no-install.yml"
+  },
+  "files": [
+    {
+      "path": "QA748-NO-INSTALL-CAPABILITIES.json",
+      "bytes": 2952,
+      "sha256": "f3fadaae844b903803a397bf61b37aefda8191615a67a33b4ecb85cf356809d9",
+      "blob_sha": "937e87cfae1ece28d73ae73cf288023fdd7cede3",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "QA748-REGRESSION.json",
+      "bytes": 6177,
+      "sha256": "5b03a68c1daa3d04b048360428e40502be152a3a8657cc07a6624bf7fe7cbd6e",
+      "blob_sha": "80bdf67b2b624a642f6f94d29c728cfc44883b09",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "baseline-race/QA748-SCENARIO.json",
+      "bytes": 116359,
+      "sha256": "8dc9088956227cbf799d4be4e2d54e9611ab9339947b41f97bc1418f642c23f6",
+      "blob_sha": "febe9e693832c057c736cbabde8fd1cf4116e4c3",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "candidate-race/QA748-SCENARIO.json",
+      "bytes": 113433,
+      "sha256": "64d00c5eeb298c7a8524f2ffa534b9ae3ccb8c8b04abbfa3a89ef3ca0e99ba5c",
+      "blob_sha": "e1afd5bc82236df6d6bd52ba869615948594f65e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "summary/QA748-SCENARIO.json",
+      "bytes": 143375,
+      "sha256": "d9a3c6b6ca166572889ec649b9ed9b0f38936784ecba3eb8ce5af392d4405102",
+      "blob_sha": "dea8806180b141e36ba2fa3864a24a2677064ea9",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "p59/QA748-SCENARIO.json",
+      "bytes": 163915,
+      "sha256": "ac65ff7212abc5d5b7e515ca645cd65631e3d73c179bb46dc3ed86b3f8f5a7ad",
+      "blob_sha": "c74930eeada4f5218e9eb08af743e4e1c8da8c8a",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "p59/P59-SETTLED-APPEARANCE.json",
+      "bytes": 52983,
+      "sha256": "29391e90080265c06803cfc2b295e35ca4662fcdf17ab662fe9c75ddc6a24d59",
+      "blob_sha": "6e7f9240ae4e68618f05ff6b0205c733195bd5ce",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "PERSISTENCE_MANIFEST.json",
+      "bytes": 2501,
+      "sha256": "79e4849dc1a17ea3591150377a4d4b0e9f1dc55a972b066c668c2f2191d8dbaa",
+      "blob_sha": "362f4f65403f74db8f6d3a32fc6cd61cf3a10a87",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "p59/P59-settled-desktop.png",
+      "bytes": 77546,
+      "sha256": "3b00d37010b11109ac49135f6ee6057fa083e7ddd52729b450f88fffe6a3aaad",
+      "blob_sha": "194e8d05df0e25aced669c945f4a072b201be108",
+      "encoding": "base64"
+    },
+    {
+      "path": "p59/P59-settled-mobile.png",
+      "bytes": 43285,
+      "sha256": "4bcc61c02891f2ebea54c9b9c69e6f65a68920c8066da6f4005f85479ea3563c",
+      "blob_sha": "7c4ef37c7542b17429f7671639dea2852652a181",
+      "encoding": "base64"
+    }
+  ]
+}

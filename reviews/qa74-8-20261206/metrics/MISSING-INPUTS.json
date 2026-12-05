@@ -1,0 +1,70 @@
+{
+  "schema": "viksale.qa748.metrics-source/v1",
+  "checked_at_utc": "2026-12-05T22:11:22.000Z",
+  "checked_at_moscow": "2026-12-06T01:11:22.000+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "environment": "READ_ONLY_APPROVED_SOURCE_LINEAGE_AND_LOCAL_BASELINE",
+  "candidate_changed": false,
+  "SQL_executed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "BLOCKED_FULL_METRICS",
+  "items": [
+    {
+      "id": "MT-01_NATIVE_ADS_BASE_SCHEMA",
+      "status": "BLOCKED",
+      "needed": "Exact authorized original CREATE/compatible migrations for ads with at least created_at/status and the native ad-source hook contract.",
+      "coverage": "P29 addad_install explicitly assumes existing ads; no CREATE ads in checked ten origin SQL files or named four archives. Bounded finding, not whole-history absence."
+    },
+    {
+      "id": "MT-02_NATIVE_PAID_ORDER_BASE_SCHEMA",
+      "status": "BLOCKED",
+      "needed": "Exact authorized original v7 vs_orders schema and paid-status/paid_at contract. No payment execution requested.",
+      "coverage": "P26 source is receipt_email upgrade only; P31 explicitly defers money tables to v7 ledger; P60 installs connector/support tables. No CREATE vs_orders in checked files.",
+      "not_a_substitute": "The accepted COD vs_biz_orders table, order number and status."
+    },
+    {
+      "id": "MT-03_COMPLETE_NATIVE_MODULE_BINDING",
+      "status": "BLOCKED",
+      "needed": "A separately reviewed compatible module/schema/config binding for the found native definitions. Full scripts contain other settings/tables and are not an approved minimal fixture.",
+      "source_found_tables": 14,
+      "action_in_QA748": "Read-only contracts/pins, no SQL execution or synthetic CREATE/ALTER."
+    },
+    {
+      "id": "MT-04_NATIVE_STAT_COHORT_PIPELINE_RECEIPT",
+      "status": "BLOCKED",
+      "needed": "Effective growth flags, private spool/key binding, native public/st.php ingress+client hookup, exact root collector and matching DB factory/DDL; synthetic consenting and nonconsenting event receipt with same cohort.",
+      "root_collector_available": true,
+      "older_packaged_collector_rejected": true,
+      "no_fake_average": "Do not populate _consented by a guessed direct SQL row or interpret absent sample as zero."
+    },
+    {
+      "id": "MT-05_NATIVE_METRIC_RUNTIME_RECEIPT",
+      "status": "BLOCKED",
+      "needed": "One-candidate isolated test in an already available allowed environment, native table/producer/consumer binding and bounded metric values/statuses. Previous safe HTTP200 does not prove complete metrics.",
+      "installations_allowed": false,
+      "Timeweb_allowed": "No new action in this direction.",
+      "partial_receipt_002": "A new native Today HTTP200/status receipt exists: reg_today=2 ok, ten unavailable. It does not supply missing native producer/schema/consumer binding; full input remains BLOCKED.",
+      "partial_receipt_003": "Narrow P59 scenario is now PASS with zero gateway errors; safe partial Today remains reg_today=2 ok and ten unavailable. Missing producer/schema/collector binding remains BLOCKED."
+    }
+  ],
+  "unavailable_status_preserved": true,
+  "candidate_or_schema_changed": false,
+  "runtime_review_002": {
+    "receipt": "RUNTIME-002-RECEIPT.json",
+    "safe_partial_contract": "PASS",
+    "full_metrics": "BLOCKED",
+    "scenario": "BLOCKED"
+  },
+  "runtime_review_003": {
+    "receipt": "RUNTIME-003-RECEIPT.json",
+    "safe_partial_contract": "PASS",
+    "full_metrics": "BLOCKED",
+    "scenario": "PASS"
+  }
+}

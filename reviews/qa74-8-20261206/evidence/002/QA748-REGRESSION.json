@@ -1,0 +1,186 @@
+{
+  "schema": "viksale.qa748.regression/v1",
+  "status": "BLOCKED",
+  "started_utc": "2026-12-05T22:25:01.334309+00:00",
+  "checkout_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+  "installations": 0,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "fresh_database_per_case": true,
+  "order_qa747_003_preserved": true,
+  "full_order_chain_repeated": false,
+  "cases": [
+    {
+      "case": "baseline-race",
+      "return_code": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "primary_path": "baseline-race/QA748-SCENARIO.json",
+      "primary_bytes": 116359,
+      "primary_sha256": "8dc9088956227cbf799d4be4e2d54e9611ab9339947b41f97bc1418f642c23f6",
+      "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+      "steps": 6,
+      "step_statuses": {
+        "CUSTOMER_NATIVE_FORM": "PASS",
+        "CUSTOMER_NATIVE_LOGIN_AND_STOREFRONT": "PASS",
+        "P55_NATIVE_PRODUCT": "PASS",
+        "BASELINE_FAST_RACE_REPRODUCTION": "PASS",
+        "P55_NATIVE_QUOTE_SHORT_REGRESSION": "PASS",
+        "P55_CART_NATIVE_WRITE_SQL_READBACK": "PASS"
+      },
+      "cleanup": {
+        "native": {
+          "attempted": true,
+          "processes_stopped": true,
+          "private_tree_removed": true,
+          "otp_ram_cleared": true
+        },
+        "browsers_closed": true,
+        "browser_details": [
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          }
+        ],
+        "staging_removed": true,
+        "completed": true
+      }
+    },
+    {
+      "case": "candidate-race",
+      "return_code": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "primary_path": "candidate-race/QA748-SCENARIO.json",
+      "primary_bytes": 113433,
+      "primary_sha256": "64d00c5eeb298c7a8524f2ffa534b9ae3ccb8c8b04abbfa3a89ef3ca0e99ba5c",
+      "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+      "steps": 6,
+      "step_statuses": {
+        "CUSTOMER_NATIVE_FORM": "PASS",
+        "CUSTOMER_NATIVE_LOGIN_AND_STOREFRONT": "PASS",
+        "P55_NATIVE_PRODUCT": "PASS",
+        "PATCHED_NATIVE_FAST_NAVIGATION": "PASS",
+        "P55_NATIVE_QUOTE_SHORT_REGRESSION": "PASS",
+        "P55_CART_NATIVE_WRITE_SQL_READBACK": "PASS"
+      },
+      "cleanup": {
+        "native": {
+          "attempted": true,
+          "processes_stopped": true,
+          "private_tree_removed": true,
+          "otp_ram_cleared": true
+        },
+        "browsers_closed": true,
+        "browser_details": [
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          }
+        ],
+        "staging_removed": true,
+        "completed": true
+      }
+    },
+    {
+      "case": "summary",
+      "return_code": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "primary_path": "summary/QA748-SCENARIO.json",
+      "primary_bytes": 143375,
+      "primary_sha256": "d9a3c6b6ca166572889ec649b9ed9b0f38936784ecba3eb8ce5af392d4405102",
+      "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+      "steps": 11,
+      "step_statuses": {
+        "SUMMARY_ASYMMETRIC_SYNTHETIC_BUSINESS_FIXTURE": "PASS",
+        "SUMMARY_GUEST_GET_REFUSED": "PASS",
+        "CUSTOMER_NATIVE_FORM": "PASS",
+        "CUSTOMER_NATIVE_LOGIN_AND_STOREFRONT": "PASS",
+        "SUMMARY_CUSTOMER_NATIVE_ACCOUNT_UI": "PASS",
+        "SUMMARY_CUSTOMER_OTHER_UID_QUERY_IGNORED": "PASS",
+        "SUMMARY_CUSTOMER_POST_REFUSED": "PASS",
+        "STAFF_NATIVE_FORM": "PASS",
+        "STAFF_NATIVE_PASSWORD_OTP_AND_SESSION": "PASS",
+        "SUMMARY_STAFF_ONLY_GET_REFUSED": "PASS",
+        "SUMMARY_BUSINESS_READ_POSTCONDITIONS": "PASS"
+      },
+      "cleanup": {
+        "native": {
+          "attempted": true,
+          "processes_stopped": true,
+          "private_tree_removed": true,
+          "otp_ram_cleared": true
+        },
+        "browsers_closed": true,
+        "browser_details": [
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          },
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          },
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          }
+        ],
+        "staging_removed": true,
+        "completed": true
+      }
+    },
+    {
+      "case": "p59",
+      "return_code": 2,
+      "timed_out": false,
+      "status": "BLOCKED",
+      "primary_path": "p59/QA748-SCENARIO.json",
+      "primary_bytes": 163915,
+      "primary_sha256": "ac65ff7212abc5d5b7e515ca645cd65631e3d73c179bb46dc3ed86b3f8f5a7ad",
+      "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+      "steps": 4,
+      "step_statuses": {
+        "STAFF_NATIVE_FORM": "PASS",
+        "STAFF_NATIVE_PASSWORD_OTP_AND_SESSION": "PASS",
+        "P59_SETTLED_NATIVE_ORDERS_DESKTOP_MOBILE": "PASS",
+        "P59_NATIVE_METRIC_UNAVAILABLE_SHORT_READ": "PASS"
+      },
+      "cleanup": {
+        "native": {
+          "attempted": true,
+          "processes_stopped": true,
+          "private_tree_removed": true,
+          "otp_ram_cleared": true
+        },
+        "browsers_closed": true,
+        "browser_details": [
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          }
+        ],
+        "staging_removed": true,
+        "completed": true
+      }
+    }
+  ],
+  "input_bundle": {
+    "bytes": 255084,
+    "sha256": "d189a54e0a8e49a18fdba63b5a3201bc113c9251a1c1ab7ec5f5ba9258dac2b1"
+  },
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "baseline_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "owned_package_removed": true,
+  "finished_utc": "2026-12-05T22:26:12.560902+00:00"
+}

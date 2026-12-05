@@ -1,0 +1,41 @@
+{
+  "schema": "viksale.qa748.webdriver-preliminary-review/v1",
+  "status": "ADDRESSED_IN_LATER_DRAFT_FINAL_RUNTIME_GATE_PENDING",
+  "reviewer": "/root/device",
+  "path": "runtime/package/webdriver.py",
+  "observed_draft_sha256": "3b61009ac469efeadd3d826124b445018c98a40d0f948cd2b44027bcac399644",
+  "observed_draft_bytes": 13527,
+  "positive_observation": "immediate_click_pair uses one genuine W3C pointer action sequence, no explicit pause, no wait for add response/native completion, no JavaScript .click.",
+  "findings": [
+    {
+      "id": "WD_BOUNDED_ERROR_PROJECTION",
+      "status": "OPEN_IN_DRAFT",
+      "finding": "Observer error array lacks a count bound; unhandledrejection.name is an arbitrary string and error filename basename may retain query data. safe_observations returns the object directly.",
+      "required": "Bound retained errors and count/truncation; use a fixed error-name/category enum and a safe URL pathname projection with no query or raw exception message."
+    },
+    {
+      "id": "WD_DOCUMENT_VERSUS_RUN_ERROR_SCOPE",
+      "status": "OPEN_IN_DRAFT",
+      "finding": "window.__qa748 is recreated on every full navigation. Browser logs are enabled but not consumed by this client. Current observations cover the current document, not automatically the whole login/run.",
+      "required": "Accumulate bounded safe projections before navigation, or explicitly restrict reported error counts to the observed document/case."
+    },
+    {
+      "id": "WD_FAST_CLICK_OBSERVED_ORDER",
+      "status": "OPEN_IN_DRAFT",
+      "finding": "One pointer sequence alone does not establish that the cart click preceded native add completion. Click performance.now values and CDP Network timestamp values are not currently linked by a measured common clock.",
+      "required": "Record an explicit clock mapping or bounded ResourceTiming/PerformanceObserver facts for the native add/cart-count requests. Claim fast-navigation overlap only when actual timing proves it; otherwise state that the branch was not stressed."
+    }
+  ],
+  "review_scope": "Draft client only. Full regression package and runtime have not been independently reviewed or authorized by this artifact.",
+  "application_or_browser_executed_by_reviewer": false,
+  "runtime_files_edited_by_reviewer": false,
+  "installations": 0,
+  "Actions_dispatched": 0,
+  "Timeweb": "HOLD_UNCHANGED",
+  "resolution": {
+    "reviewed_draft_sha256": "9f33ea991bc15221cd5e5c4594272e0ab63e1d9c317792f710a8ef894c5288d2",
+    "errors": "Bounded30, fixed name enum, safe pathname without query",
+    "scope": "CURRENT_DOCUMENT_ONLY plus separate accumulated browser Javascript log counts/truncation",
+    "race_timing": "Read-only PerformanceObserver resource startTime/responseEnd shares DOCUMENT_PERFORMANCE_TIME with click events; actual overlap assertion still to be checked in final runtime."
+  }
+}

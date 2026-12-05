@@ -1,0 +1,63 @@
+{
+  "schema": "viksale.qa748.regression/v1",
+  "status": "PASS",
+  "started_utc": "2026-12-05T22:34:30.022228+00:00",
+  "checkout_commit": "0c88e0b929276375ef79cabc36ffdfdc88fce84e",
+  "installations": 0,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "fresh_database_per_case": true,
+  "order_qa747_003_preserved": true,
+  "full_order_chain_repeated": false,
+  "cases": [
+    {
+      "case": "p59",
+      "return_code": 0,
+      "timed_out": false,
+      "status": "PASS",
+      "primary_path": "p59/QA748-SCENARIO.json",
+      "primary_bytes": 129506,
+      "primary_sha256": "34e106576e00fc90c235ddf80c78631d5c24d39c0e40b7909850b1815aed98f1",
+      "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+      "steps": 4,
+      "step_statuses": {
+        "STAFF_NATIVE_FORM": "PASS",
+        "STAFF_NATIVE_PASSWORD_OTP_AND_SESSION": "PASS",
+        "P59_SETTLED_NATIVE_ORDERS_DESKTOP_MOBILE": "PASS",
+        "P59_NATIVE_METRIC_UNAVAILABLE_SHORT_READ": "PASS"
+      },
+      "cleanup": {
+        "native": {
+          "attempted": true,
+          "processes_stopped": true,
+          "private_tree_removed": true,
+          "otp_ram_cleared": true
+        },
+        "browsers_closed": true,
+        "browser_details": [
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          }
+        ],
+        "staging_removed": true,
+        "completed": true
+      }
+    }
+  ],
+  "input_bundle": {
+    "bytes": 255602,
+    "sha256": "1dbe6958bae02c346c01fc55640a801005e927c509c93972162c328d0ed67255"
+  },
+  "selected_cases": [
+    "p59"
+  ],
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "baseline_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "owned_package_removed": true,
+  "finished_utc": "2026-12-05T22:34:46.628179+00:00"
+}

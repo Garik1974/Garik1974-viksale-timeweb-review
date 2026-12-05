@@ -1,0 +1,56 @@
+{
+  "schema": "viksale.qa748.timeweb-status/v1",
+  "status": "HOLD_UNCHANGED",
+  "baseline_receipt_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/hosting/REQUIRED-TIMEWEB-RECEIPTS.json",
+  "baseline_receipt_sha256": "71f524a08160d0ae4672a95afae0da1db26b4f86972b50921080b756c3ed633c",
+  "new_target_evidence": false,
+  "target_gates_closed": 0,
+  "target_gates_required": 6,
+  "new_Timeweb_requests": 0,
+  "target_changes": 0,
+  "receipts": [
+    {
+      "id": "TW-01",
+      "gate_id": "TARGET_EFFECTIVE_WEB_PHP",
+      "title": "Фактический web-PHP и связь каждого vhost с worker",
+      "acceptance": "Все обязательные поля относятся к тому же actual web worker каждого exact vhost. N/A для FPM допустимо только при доказанной альтернативной архитектуре. CLI/provider phpinfo не подставляются; конкретное расхождение профиля получает ограниченную проверку в песочнице.",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "TW-02",
+      "gate_id": "BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+      "title": "Доска: фактический loader, SQL-роль и границы прав",
+      "acceptance": "Для каждой выбранной роли установлена actual цепь web→loader→principal→literal test schema; транзитивные операции остаются внутри согласованной тестовой границы. Неустранённый wildcard/неизвестный DEFINER scope сохраняет BLOCKED.",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "TW-03",
+      "gate_id": "SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+      "title": "Магазин: текущий source context и привязка предлагаемого П55/П59",
+      "acceptance": "Текущий и будущий source contexts явно разделены; конечный P55/P59 manifest и маршруты закреплены; все назначенные factories/principals и объекты укладываются в exact test boundary. Неизвестные includes/links вне site root не допускаются.",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "TW-04",
+      "gate_id": "BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT",
+      "title": "Полный scoped реестр фоновых и внешних потребителей",
+      "acceptance": "Каждая область имеет явный охват и полный перечень либо авторитетный ноль. Каждый сохраняемый active consumer связан с нужным root/runtime/test DB/mail; неизвестных включённых consumers и старых Shop references нет. Snapshot ps или пустой Crontab не равны полноте.",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "TW-05",
+      "gate_id": "TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL",
+      "title": "Целевой почтовый путь клиента/сотрудника и запрет внешней доставки",
+      "acceptance": "Обе требуемые цепи выбирают один предусмотренный закрытый receiver по своему назначению; адресаты вне точного синтетического allowlist отвергаются до транспорта; все достижимые альтернативные выходы закрыты. Default owner-device policy остаётся отдельной веткой направления5.",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "TW-06",
+      "gate_id": "TARGET_RELEASE_AND_ROLLBACK_READINESS",
+      "title": "Полный before, существующая закрытая копия и проверяемый обратный порядок",
+      "acceptance": "100% планируемых code/config/media/DB/rights/links/runtime/mail/consumer изменений покрыты согласованным before и доступной копией в одной точке согласованности; after hashes конечны; полный обратный порядок и отсутствие смешанной runtime revision проверяемы. Пробел любого обязательного объекта сохраняет HOLD.",
+      "status": "BLOCKED"
+    }
+  ],
+  "candidate_revision_note": "QA748 isolated candidate is not the currently installed Timeweb Shop; no deployment or default device-policy changes."
+}

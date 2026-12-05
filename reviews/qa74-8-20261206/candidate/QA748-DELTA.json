@@ -1,0 +1,36 @@
+{
+  "schema": "viksale.qa748.delta/v1",
+  "baseline_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "changes": [
+    {
+      "path": "js/vs-shop.min.js",
+      "owner": "quote",
+      "operation": "replace",
+      "before_sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+      "before_bytes": 138590,
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+      "bytes": 138610,
+      "purpose": "native late product repaint guard"
+    },
+    {
+      "path": "lib/VsPublicBrowse.php",
+      "owner": "quote",
+      "operation": "replace",
+      "before_sha256": "e31998e08d799a77be2d2a50d7c44435542455c0ab85c36b9cbba571e5ec9bdc",
+      "before_bytes": 8177,
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4",
+      "bytes": 8187,
+      "purpose": "finite existing summary GET route"
+    }
+  ],
+  "other_138_files_exact": true,
+  "synthetic_media_outside_app_tree_unchanged": [
+    {
+      "path": "uploads/biz/p/qa32-sample.webp",
+      "bytes": 448,
+      "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+      "kind": "explicit synthetic test media; not native product visual"
+    }
+  ]
+}

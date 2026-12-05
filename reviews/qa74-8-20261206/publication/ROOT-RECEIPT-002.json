@@ -1,0 +1,54 @@
+{
+  "schema": "viksale.qa748.root-observed-002/v1",
+  "result_commit": "31dcc4785823ee4faabbd157b32e829148c6b627",
+  "execution_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+  "readback_files_verified": 9,
+  "all_saved_primary_and_capture_bytes_match_manifest": true,
+  "root_viewed_both_masked_PNGs": true,
+  "visible_observations": [
+    "Desktop native Orders table and sidebar are separate; horizontal scroll remains inside the table wrapper.",
+    "Mobile closed sidebar is not visible over the page. Native content wraps within the responsive viewport; table retains internal horizontal scrolling.",
+    "Purple native palette; bright magenta evidence masks are privacy redactions, not application styling."
+  ],
+  "approved_visual_reference_claimed": false,
+  "native_green_theme_claimed": false,
+  "P59_functional_steps": [
+    {
+      "step": "STAFF_NATIVE_FORM",
+      "status": "PASS"
+    },
+    {
+      "step": "STAFF_NATIVE_PASSWORD_OTP_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "step": "P59_SETTLED_NATIVE_ORDERS_DESKTOP_MOBILE",
+      "status": "PASS"
+    },
+    {
+      "step": "P59_NATIVE_METRIC_UNAVAILABLE_SHORT_READ",
+      "status": "PASS"
+    }
+  ],
+  "P59_case_status": "BLOCKED",
+  "P59_postcondition_reason": "NATIVE_RUNTIME_ERROR",
+  "P59_gateway_diagnostics": [
+    {
+      "path": "/admin2/api/dash",
+      "operation": "response-write",
+      "exception_class": "UNCLASSIFIED",
+      "safe_reason": "UNCLASSIFIED"
+    }
+  ],
+  "P59_cleanup": true,
+  "summary_cache_control": {
+    "value": "no-store",
+    "no_store": true,
+    "private": false,
+    "private_directive_status": "BLOCKED_NATIVE_HEADER_CONTRACT_GAP",
+    "required_for_route_and_role_regression": false,
+    "native_handler_and_common_unchanged": true
+  },
+  "full_run_002_status": "BLOCKED",
+  "preserve_prior_evidence": true
+}

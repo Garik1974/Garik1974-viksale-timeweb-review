@@ -1,0 +1,56 @@
+{
+  "schema": "viksale.qa748.next-steps/v1",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "closed": [
+    "P55_FAST_NAVIGATION_RACE",
+    "P55_ACCOUNT_SUMMARY_ROUTE",
+    "P59_SETTLED_CLOSED_MENU_OVERLAP_CHECK"
+  ],
+  "preserve_confirmed_runs": true,
+  "full_prior_suites_to_repeat": [],
+  "rows": [
+    {
+      "id": "VISUAL_REFERENCE_AND_GREEN_THEME",
+      "status": "BLOCKED",
+      "required": "Точный принятый desktop/mobile эталон и исходник зелёной темы с путём, ревизией, SHA-256 и условиями темы/viewport.",
+      "source": "appearance/MISSING-INPUTS.json",
+      "minimum_next": "Сверить представленный оригинал с тем же кандидатом; CSS менять только по подтверждённому отличию."
+    },
+    {
+      "id": "ORIGINAL_AUTH_AND_FAVICON_ASSETS",
+      "status": "BLOCKED",
+      "required": "Исходники original-shell.css, theme-button.js; выяснить предусмотренное происхождение favicon URL, вернувших404.",
+      "source": "appearance/OBSERVED-RESOURCE-GAPS-002.json",
+      "minimum_next": "Точечная сверка оригинальных ресурсов/manifest, без заглушек."
+    },
+    {
+      "id": "P59_COMPLETE_METRIC_BINDINGS",
+      "status": "BLOCKED",
+      "required": "Родные ads и paid vs_orders, совместимая связка найденных14таблиц, модулей, producers и consent-cohort pipeline.",
+      "source": "metrics/MISSING-INPUTS.json",
+      "minimum_next": "Отдельно закрепить source/schema/config/producers. Сохранять unavailable/null до фактической проверки; COD не подставлять в paid метрику."
+    },
+    {
+      "id": "P59_ORIGINAL_DEVICE_POLICY",
+      "status": "BLOCKED",
+      "required": "Четыре входа ND-01…ND-04: executable scope=device migration, исходные policy/owner-channel binding, purpose-specific local receiver/preflight, отдельная native browser receipt.",
+      "source": "policy/MISSING-INPUTS.json",
+      "minimum_next": "Только работа в будущей явно согласованной области. QA748 не изменяет и не развёртывает политику."
+    },
+    {
+      "id": "SUMMARY_PRIVATE_HEADER_CONTRACT",
+      "status": "BLOCKED",
+      "required": "Решение по несоответствию handler private,no-store и общего JSON writer no-store.",
+      "source": "summary/RUNTIME-RESULT.json",
+      "minimum_next": "Не расширять текущий route-only patch; фактический no-store и role refusals уже подтверждены."
+    },
+    {
+      "id": "TIMEWEB_SIX_TARGET_RECEIPTS",
+      "status": "BLOCKED",
+      "required": "TW-01…TW-06 с прежними критериями; целевых условий закрыто0/6.",
+      "source": "hosting/STATUS.json",
+      "minimum_next": "Только предусмотренное чтение существующих источников, без нового endpoint, писем, изменений домена, приложения или данных."
+    }
+  ],
+  "Timeweb": "HOLD"
+}

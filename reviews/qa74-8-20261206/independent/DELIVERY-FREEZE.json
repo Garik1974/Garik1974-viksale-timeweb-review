@@ -1,0 +1,235 @@
+{
+  "schema": "viksale.qa748.independent-delivery-freeze/v1",
+  "status": "FROZEN_FOR_ROOT_PUBLICATION",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T22:46:06.485004+00:00",
+  "checked_at_moscow": "2026-12-06T01:46:06.485004+03:00",
+  "scope": "Device-authored policy and independent artifacts; policy cross-review authored by panel is preserved and indexed, not re-authored.",
+  "final_review_sha256": "419eb83f000896bb94c0fe220c7210abe67ff4bf5ba9afaaf7bfdb721fe02e07",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "review_verdict": "PASS",
+  "full_admission": "BLOCKED",
+  "Timeweb": "HOLD_UNCHANGED",
+  "files": [
+    {
+      "path": "policy/MISSING-INPUTS.json",
+      "bytes": 6736,
+      "sha256": "728cb90ed877ae78adddcfb08bcdf51b972e2d00a228da3fc52d5dd07bba6ada"
+    },
+    {
+      "path": "policy/RECEIPT-VERIFICATION.json",
+      "bytes": 5293,
+      "sha256": "11d7a2914cbf5a04e71b97da4cf0b7a888a52fb5a0c5fd1109dfdd91ecb44509"
+    },
+    {
+      "path": "policy/REMOTE-READBACK.json",
+      "bytes": 3143,
+      "sha256": "7be869e00154e9ce47ad307b52cc0c42fb2c085ca7d6ca0ceafd61df5c27a2e0"
+    },
+    {
+      "path": "policy/REPORT.md",
+      "bytes": 11539,
+      "sha256": "29c90a0ac44736fd2cf8983f6b40bed763b76d20cdca8e259d07bce4da5403b5"
+    },
+    {
+      "path": "policy/SOURCE-PINS.json",
+      "bytes": 5620,
+      "sha256": "7d3f5fd300b73a52cc7b04556f1a6b1a04edd6b03ca75e3384d08d230cb8a60f"
+    },
+    {
+      "path": "policy/build_policy_receipts.py",
+      "bytes": 23543,
+      "sha256": "a35633e0956602bfd60b4e38f233278e206326cf44fcd5aa18fca56d28da9444"
+    },
+    {
+      "path": "independent/APPEARANCE-COMPONENT-REVIEW.json",
+      "bytes": 3724,
+      "sha256": "34c8fc8408b8fc3a84e591b6bf73fe7e06ba2771b6282e26d5a9e2f9f483a2b5"
+    },
+    {
+      "path": "independent/APPEARANCE-SOURCE-REVIEW.json",
+      "bytes": 3443,
+      "sha256": "e41222ecb9ddf83e244bce90b4bbf8834c53511aec853518791690dda0ef17a1"
+    },
+    {
+      "path": "independent/CAPABILITY-PREEXECUTION-REVIEW.json",
+      "bytes": 5419,
+      "sha256": "f3d15a047582f6b3502cd075759e2cacdf8d74c723b4ebf47e4b962111ad6947"
+    },
+    {
+      "path": "independent/CAPABILITY-PREEXECUTION-REVIEW.md",
+      "bytes": 3765,
+      "sha256": "d867044b087a1beeb9cb65e5a8b9627f0ba25379c5d0e8887cea29fdedc63c6b"
+    },
+    {
+      "path": "independent/CAPABILITY-RESULT-REVIEW.json",
+      "bytes": 6517,
+      "sha256": "0d87115d0e1eb275d1f128e1beb47b44c39b1cbd44bedb0fdc32054cdbccdbfc"
+    },
+    {
+      "path": "independent/FINAL-JOURNAL-BASE-READBACK.json",
+      "bytes": 276,
+      "sha256": "c03d1d4b115260b28dfdcfd5e7cda12e1b0d17710fb2f2c5626f5623851d50ff"
+    },
+    {
+      "path": "independent/FINAL-REVIEW.json",
+      "bytes": 10594,
+      "sha256": "419eb83f000896bb94c0fe220c7210abe67ff4bf5ba9afaaf7bfdb721fe02e07"
+    },
+    {
+      "path": "independent/FINAL-REVIEW.md",
+      "bytes": 4210,
+      "sha256": "28419f36afb119b9fe1e9b3210358922ebe4c962e54c13d4c4bc716b1881c4ff"
+    },
+    {
+      "path": "independent/INPUT-002-PUBLICATION-REVIEW.json",
+      "bytes": 3542,
+      "sha256": "2f16a8a6cc3cc4e70619feaad415e22812266fffbf115fcd2776392f991a57d2"
+    },
+    {
+      "path": "independent/INPUT-003-PUBLICATION-REVIEW.json",
+      "bytes": 2736,
+      "sha256": "3fba6169c259a40751ee7fe46a222912d35e586be6995a79448c27b89746ca27"
+    },
+    {
+      "path": "independent/INPUT-PUBLICATION-REVIEW.json",
+      "bytes": 4493,
+      "sha256": "09a395db6ce9fe2590f5587791247bb6375e8b6a9f708889d4d7d8c950864cd3"
+    },
+    {
+      "path": "independent/METRICS-SOURCE-REVIEW.json",
+      "bytes": 16408,
+      "sha256": "ae8a982951dff8821d0c60b1d8e18166d9c7121b6bbe9a08ecc28714cfa877a6"
+    },
+    {
+      "path": "independent/METRICS-SOURCE-REVIEW.md",
+      "bytes": 2943,
+      "sha256": "bf63ceec4b6e00f9a93767dc33a3d4758b51978af1b5e5cc056a621211d86810"
+    },
+    {
+      "path": "independent/POLICY-CROSS-REVIEW.json",
+      "bytes": 9510,
+      "sha256": "90a715ad91840b0a5446b6342be5f71cb0d8d53a1690bfbf72bc756924dd607e"
+    },
+    {
+      "path": "independent/POLICY-CROSS-REVIEW.md",
+      "bytes": 2548,
+      "sha256": "b040283e7d78187e6b3af06ac1c573069408794b310b746d74ec867482525278"
+    },
+    {
+      "path": "independent/REGRESSION-002-PREEXECUTION-REVIEW.json",
+      "bytes": 4099,
+      "sha256": "05af19b577515b5cda729b2985682fc6131e1924224ae38b0ef9c793f6b3f586"
+    },
+    {
+      "path": "independent/REGRESSION-003-PREEXECUTION-REVIEW.json",
+      "bytes": 5491,
+      "sha256": "13dcbd3f0844aa0cd1f8395814e43d2ec0cc1d4ee38d4f4225512b5af065f132"
+    },
+    {
+      "path": "independent/REGRESSION-003-PREEXECUTION-REVIEW.md",
+      "bytes": 3325,
+      "sha256": "58b9cc269a6255a79fe2b900bf52e0e8910ff26e7685a978abc1de9838863a84"
+    },
+    {
+      "path": "independent/REGRESSION-MECHANICAL-REVIEW.json",
+      "bytes": 5759,
+      "sha256": "85f71bf8795931448f682f86cdb62e34a646be2140f95fd43c5f10a2f182839e"
+    },
+    {
+      "path": "independent/REGRESSION-PREEXECUTION-REVIEW.json",
+      "bytes": 11784,
+      "sha256": "3eda67d940b4bb0ca3ecc4e6e750a939e4d09576b94f12746f8952218923f7da"
+    },
+    {
+      "path": "independent/REGRESSION-PREEXECUTION-REVIEW.md",
+      "bytes": 7560,
+      "sha256": "8973cdda21d81ae9ee787f4fbc2ac538472665fefa9722cb898f678b69dde4ca"
+    },
+    {
+      "path": "independent/RESULT-001-REMOTE-READBACK.json",
+      "bytes": 2173,
+      "sha256": "bcd9a9271ee51b8fffacbdc3128ae4e2ff1df811bf5ffb6576430cb1f6c808ea"
+    },
+    {
+      "path": "independent/RESULT-001-REVIEW.json",
+      "bytes": 10270,
+      "sha256": "3cbe405faa2e422de89d1401bd92e2e96c7ee9a45e0237b2c5199ba6ff59a069"
+    },
+    {
+      "path": "independent/RESULT-001-REVIEW.md",
+      "bytes": 3695,
+      "sha256": "8de6217ff9ba1a2c331b97f5ad00415ec7d94e50a0bdbe45094db7a9d63f9a64"
+    },
+    {
+      "path": "independent/RESULT-002-REMOTE-READBACK.json",
+      "bytes": 3239,
+      "sha256": "185cbcab109408afb24cacb41d336a159ef1ca233aa79fa55c037f7fbae3d1a4"
+    },
+    {
+      "path": "independent/RESULT-002-REVIEW.json",
+      "bytes": 13646,
+      "sha256": "7ea11aee29f008026c7d3706f23988965fb6888c357b1bad89bbd671b7b91be2"
+    },
+    {
+      "path": "independent/RESULT-002-REVIEW.md",
+      "bytes": 11472,
+      "sha256": "6aa901982d7c3aff79f7f8be290f92364664c1b2931f60428804ab9427ad1580"
+    },
+    {
+      "path": "independent/RESULT-003-REMOTE-READBACK.json",
+      "bytes": 2467,
+      "sha256": "bb23bf268ec4a9fc5f7c6f256caaedb1bad7547c62d0e31333b2c01002821525"
+    },
+    {
+      "path": "independent/RESULT-003-REVIEW.json",
+      "bytes": 8916,
+      "sha256": "2dff0a477a6f5418179d55c5c615b6b75715c122106e211e0cb3bc50c52dab3a"
+    },
+    {
+      "path": "independent/RESULT-003-REVIEW.md",
+      "bytes": 6240,
+      "sha256": "e93efcc27a625f31c0e3c54ca3c5b556fdee7428e613051d5b9e50b09aacfb5f"
+    },
+    {
+      "path": "independent/WEBDRIVER-PRELIMINARY-FINDINGS.json",
+      "bytes": 2875,
+      "sha256": "57b2b3e5ba4276f552227ff148baf4c14795d0d26c23efada84b3c3887472a4e"
+    },
+    {
+      "path": "independent/review_capabilities_preexec.py",
+      "bytes": 11698,
+      "sha256": "071c5e4c5a12f8f749176fd3574843ba9216095561b2744ee9279d2574611605"
+    },
+    {
+      "path": "independent/review_final.py",
+      "bytes": 20688,
+      "sha256": "8308cc2ba46ec7d17a7db666e93cf48f4ba21812cac556735b2429628f1ca4f9"
+    },
+    {
+      "path": "independent/review_regression_preexec.py",
+      "bytes": 14081,
+      "sha256": "65008fbe800978d077f4b3d4b7d4c87b97767ff2be13f24d58a16ffa5c0a460c"
+    },
+    {
+      "path": "independent/review_result_002.py",
+      "bytes": 14775,
+      "sha256": "094caa4f1cdf0952aa9000be9619d8b182e375dbff195dc850a5445af90a7ed8"
+    },
+    {
+      "path": "independent/review_result_003.py",
+      "bytes": 11331,
+      "sha256": "4839022992178457ba679d9ea1208dc1a3230d3ec47789b3bce419e89b974ddb"
+    },
+    {
+      "path": "independent/write_regression_gate.py",
+      "bytes": 17664,
+      "sha256": "622f71b53200a0c2cf962ca2cb486f2464cc0e4180b83192d26a7ddeaf3d56e5"
+    }
+  ],
+  "excluded_to_avoid_self_reference": [
+    "independent/DELIVERY-FREEZE.json",
+    "independent/SHA256SUMS.txt"
+  ],
+  "more_runtime_requested": false
+}

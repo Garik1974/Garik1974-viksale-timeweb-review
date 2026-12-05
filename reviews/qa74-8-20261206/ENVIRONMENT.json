@@ -1,0 +1,184 @@
+{
+  "schema": "viksale.qa748.environment/v1",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "hosting": "Private GitHub Actions disposable ubuntu-24.04 runner; owned loopback native PHP-CGI/MySQL/Chrome",
+  "image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "existing_components": {
+    "php_cli": {
+      "path": "/usr/bin/php8.3",
+      "exists": true,
+      "version": "PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)"
+    },
+    "php_cgi": {
+      "path": "/usr/bin/php-cgi8.3",
+      "exists": true,
+      "version": "PHP 8.3.6 (cgi-fcgi) (built: Nov 18 2026 23:42:07)"
+    },
+    "mysql": {
+      "path": "/usr/bin/mysql",
+      "exists": true,
+      "version": "/usr/bin/mysql  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+    },
+    "mysqld": {
+      "path": "/usr/sbin/mysqld",
+      "exists": true,
+      "version": "/usr/sbin/mysqld  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+    },
+    "openssl": {
+      "path": "/usr/bin/openssl",
+      "exists": true,
+      "version": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)"
+    },
+    "python": {
+      "path": "/usr/bin/python3",
+      "exists": true
+    },
+    "chrome": {
+      "path": "/usr/bin/google-chrome",
+      "exists": true,
+      "version": "Google Chrome 158.0.8127.88"
+    },
+    "chromedriver": {
+      "path": "/usr/bin/chromedriver",
+      "exists": true,
+      "version": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})"
+    }
+  },
+  "python_version": "3.12.3",
+  "web_php": "8.3.6",
+  "web_sapi": "cgi-fcgi",
+  "web_php_modules": {
+    "PDO": true,
+    "pdo_mysql": true,
+    "mbstring": true,
+    "ctype": true,
+    "json": true,
+    "session": true,
+    "hash": true,
+    "openssl": true,
+    "filter": true,
+    "fileinfo": true,
+    "iconv": true,
+    "sodium": true
+  },
+  "host_ini_loaded": false,
+  "chrome_driver_versions": {
+    "browser": "158.0.8127.88",
+    "driver": "158.0.8127.88",
+    "automation": "W3C WebDriver HTTP through Python standard library",
+    "responsive_emulation": true,
+    "physical_phone": false,
+    "chrome_sandbox": "disabled inside disposable owned GitHub VM; no host sandbox claim"
+  },
+  "transport_scope": {
+    "mode": "FIXED_CONNECT_PROXY_TO_OWNED_IPV4_LOOPBACK",
+    "allowed_target": "qa746-shop.example.test:443",
+    "accepted_connections": 66,
+    "denied_other_connections": 7,
+    "forwarded_nonloopback": 0,
+    "tls_exception": "ONLY_OWNED_CERTIFICATE_SPKI",
+    "host_wide_kernel_firewall_claimed": false
+  },
+  "fixture": {
+    "staff_role": "moderator",
+    "staff_active_pass": true,
+    "accepted_staff_policy": "QA746002 native password + own OTP, sec_dev_code=0, setup_mode=0, SMS disabled",
+    "policy_unchanged_from_QA747": true,
+    "seeded_authenticated_sessions": false,
+    "default_device_policy_tested": false,
+    "business_follow_fixture": "summary only, existing32002→32001, one row",
+    "new_full_order": false
+  },
+  "isolated_database_fingerprints": [
+    {
+      "sequence": "001",
+      "case": "baseline-race",
+      "fresh_private_datadir": true,
+      "scenario": "baseline-race",
+      "database_fingerprint": "33c927cf358968d29c2f4cc99e025c45ad4a112343070c249138f88f53aa8f57",
+      "shared_with_other_scenario": false
+    },
+    {
+      "sequence": "001",
+      "case": "candidate-race",
+      "fresh_private_datadir": true,
+      "scenario": "candidate-race",
+      "database_fingerprint": "586ef7c380a93414b1b6d218c8e3ffb4a535380ac01b74e662d76be7c5665976",
+      "shared_with_other_scenario": false
+    },
+    {
+      "sequence": "001",
+      "case": "summary",
+      "fresh_private_datadir": true,
+      "scenario": "summary",
+      "database_fingerprint": "133b650d980c411af4b3750d3191a628e964463197eaf3ff1cc046380dbd4932",
+      "shared_with_other_scenario": false
+    },
+    {
+      "sequence": "001",
+      "case": "p59",
+      "fresh_private_datadir": true,
+      "scenario": "p59",
+      "database_fingerprint": "28a3b2abe1e38b25f5cf65d3750c03a68a21ea35d43b488b5503d2145c6fc5e7",
+      "shared_with_other_scenario": false
+    },
+    {
+      "sequence": "002",
+      "case": "baseline-race",
+      "fresh_private_datadir": true,
+      "scenario": "baseline-race",
+      "database_fingerprint": "9d62304e631660c088b491cb939d0c4597bec233b1ed0ff263866258631aa95c",
+      "shared_with_other_scenario": false
+    },
+    {
+      "sequence": "002",
+      "case": "candidate-race",
+      "fresh_private_datadir": true,
+      "scenario": "candidate-race",
+      "database_fingerprint": "4a1e58dc94ec96a1a7e1231446fa940f0b6a8b71aa63c1d1c4b9793d4afffc8a",
+      "shared_with_other_scenario": false
+    },
+    {
+      "sequence": "002",
+      "case": "summary",
+      "fresh_private_datadir": true,
+      "scenario": "summary",
+      "database_fingerprint": "6e3a1bcc09cd0fd3f7a4537da655fa655b816b219142faf83522df867787cdc1",
+      "shared_with_other_scenario": false
+    },
+    {
+      "sequence": "002",
+      "case": "p59",
+      "fresh_private_datadir": true,
+      "scenario": "p59",
+      "database_fingerprint": "4380e230b4a6bfb6580f2b71c19c70efb06f90afbd23107f9f3623c58287b9c5",
+      "shared_with_other_scenario": false
+    },
+    {
+      "sequence": "003",
+      "case": "p59",
+      "fresh_private_datadir": true,
+      "scenario": "p59",
+      "database_fingerprint": "3b8369985988469843150bfaa95fd8dfde8815a52fa94e025f06ae70575f9274",
+      "shared_with_other_scenario": false
+    }
+  ],
+  "nine_databases_claimed": true,
+  "selected_positive_cases_same_application_manifest": true,
+  "same_process_or_database_claimed": false,
+  "same_environment_as_QA747_claimed": false,
+  "QA747_environment_difference": "Prior QA747 Windows/WSL and Chrome158.0.8127.89; QA748 preinstalled Linux Chrome158.0.8127.88. Source identity is separately pinned.",
+  "software_installations": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "Timeweb_requests": 0,
+  "production_or_domain_changes": false,
+  "timeweb_admission": "HOLD",
+  "first_capability_moscow": "2026-12-06T00:58:29.410+03:00",
+  "last_scenario_moscow": "2026-12-06T01:34:46.606+03:00"
+}

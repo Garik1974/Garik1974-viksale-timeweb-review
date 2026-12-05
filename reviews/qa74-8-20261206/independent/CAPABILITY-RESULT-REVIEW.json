@@ -1,0 +1,176 @@
+{
+  "schema": "viksale.qa748.independent-capability-result-review/v1",
+  "status": "PASS",
+  "status_scope": "Exact no-install capability receipt and published code provenance; existing binaries/version checks plus PHP CLI requirements only.",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05 22:01:20 UTC",
+  "run_id": 47574162725,
+  "execution_commit": "41dcf1b50717a25987b8a751572490dd5ba22b10",
+  "input_commit": "c4bf4cec25e10cfc21cc140bd021c1af18bb8db3",
+  "result_commit": "ce0e0aa83d0c2cc9106c41ba44405e62785b0a11",
+  "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/ce0e0aa83d0c2cc9106c41ba44405e62785b0a11/persistent-results/47574162725/QA748-NO-INSTALL-CAPABILITIES.json",
+  "remote_readback": {
+    "result": {
+      "bytes": 2700,
+      "sha256": "bc15dcd90155d6bb2b12b6d7f2cbb74e96ad9f6f81b45edc4a8d96f3428afb4b",
+      "git_blob": "2e1ab20a0ab071551be4652fe8e66e7c840962ae"
+    },
+    "workflow": {
+      "id": 47574162725,
+      "head_sha": "41dcf1b50717a25987b8a751572490dd5ba22b10",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "created_at": "2026-12-05T21:58:18Z",
+      "updated_at": "2026-12-05T21:58:37Z",
+      "html_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47574162725"
+    },
+    "executed_dispatch": {
+      "bytes": 5351,
+      "sha256": "fe1bb95a2046990d00d81f1af4ffb7995ce7ba5e9f7891b98140eaa76ce6e6d9",
+      "git_blob": "ce28b0b73c2e437608da5a8572ca3fb71e3ecca0"
+    },
+    "executed_workflow": {
+      "bytes": 1207,
+      "sha256": "1e4afc850673931186f5ebb8bfda098b2458c37b73bde5148e0df3e4bd67e43f",
+      "git_blob": "f4e8d4b3438e36961a41e64a25a8988ec6028377"
+    },
+    "request": {
+      "bytes": 246,
+      "sha256": "72189ac513fba804bd8f87775b06de83ca6a7c193f90d5e626782a0de2bf78c9",
+      "git_blob": "24f3edf19170bbaa8bc0a6f1a83a61886c861abd"
+    }
+  },
+  "local_primary_exact": true,
+  "request": {
+    "version": 1,
+    "task": "capabilities",
+    "scope": "READ_ONLY_EXISTING_COMPONENTS_NO_INSTALLATIONS",
+    "baseline": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+    "input_commit": "c4bf4cec25e10cfc21cc140bd021c1af18bb8db3",
+    "max_retries": 0
+  },
+  "measured_capabilities": {
+    "status": "PASS",
+    "scope": "READ_ONLY_EXISTING_COMPONENTS_AND_PHP_CLI_ONLY",
+    "components": {
+      "php_cli": {
+        "path": "/usr/bin/php8.3",
+        "exists": true,
+        "version": "PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)"
+      },
+      "php_cgi": {
+        "path": "/usr/bin/php-cgi8.3",
+        "exists": true,
+        "version": "PHP 8.3.6 (cgi-fcgi) (built: Nov 18 2026 23:42:07)"
+      },
+      "mysql": {
+        "path": "/usr/bin/mysql",
+        "exists": true,
+        "version": "/usr/bin/mysql  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+      },
+      "mysqld": {
+        "path": "/usr/sbin/mysqld",
+        "exists": true,
+        "version": "/usr/sbin/mysqld  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+      },
+      "openssl": {
+        "path": "/usr/bin/openssl",
+        "exists": true,
+        "version": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)"
+      },
+      "python": {
+        "path": "/usr/bin/python3",
+        "exists": true
+      },
+      "chrome": {
+        "path": "/usr/bin/google-chrome",
+        "exists": true,
+        "version": "Google Chrome 158.0.8127.88"
+      },
+      "chromedriver": {
+        "path": "/usr/bin/chromedriver",
+        "exists": true,
+        "version": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})"
+      }
+    },
+    "installations": 0,
+    "downloads": 0,
+    "services_started": 0,
+    "database_writes": 0,
+    "browser_launched": false,
+    "web_cgi_profile_tested": false,
+    "chrome_driver_session_tested": false,
+    "stage": "COMPLETE",
+    "php_explicit_ini_profile": {
+      "version": "8.3.6",
+      "sapi": "cli",
+      "required": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "sodium_secretbox": true
+    },
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "python_version": "3.12.3"
+  },
+  "started_at_utc": "2026-12-05T21:58:29.410059+00:00",
+  "finished_at_utc": "2026-12-05T21:58:30.878075+00:00",
+  "measured_period_moscow": "06.12.2026 00:58:29–00:58:30 МСК",
+  "checks": [
+    {
+      "id": "EXACT_EXECUTED_CODE",
+      "status": "PASS",
+      "finding": "Workflow and dispatch fetched at the execution commit have the exact hashes independently approved before dispatch."
+    },
+    {
+      "id": "IMMUTABLE_RESULT",
+      "status": "PASS",
+      "finding": "Published result byte length, SHA256 and Git blob verified. Local primary is exact. Workflow completed/success,attempt1,matching head."
+    },
+    {
+      "id": "EXISTING_COMPONENTS_AND_CLI",
+      "status": "PASS",
+      "finding": "All8 listed binaries found; PHP8.3.6 explicit CLI profile has all12required extensions/functions and sodium_secretbox. Chrome/Driver version strings both158.0.8127.88."
+    },
+    {
+      "id": "NO_INSTALL_LIMIT",
+      "status": "PASS",
+      "finding": "Exact executed workflow/dispatch contain no package installer/dependency downloader; measured stage records installations0, services0, DBwrites0, browser session not started. Repository checkout and result publication are separate platform transfer operations."
+    }
+  ],
+  "not_proven": [
+    "Effective web-CGI profile or native application execution.",
+    "Actual ChromeDriver browser session or W3C event fidelity.",
+    "Race overlap/bug fix, summary route behavior or layout acceptance.",
+    "Original new-device policy; unchanged BLOCKED.",
+    "Target Timeweb environment; unchanged HOLD."
+  ],
+  "environment_difference_from_QA747": "This capability run uses the provided Ubuntu24 image20261129.29.1, Python3.12.3 and Chrome158.0.8127.88. QA747003 used fresh Windows/WSL and Chrome158.0.8127.89. The environments are not claimed byte-identical.",
+  "reviewer_actions": {
+    "application_execution": 0,
+    "browser_launch": 0,
+    "database_start_or_writes": 0,
+    "installations": 0,
+    "Actions_dispatch": 0,
+    "external_mail": 0,
+    "timeweb_requests": 0,
+    "payments": 0
+  },
+  "Timeweb": "HOLD_UNCHANGED"
+}

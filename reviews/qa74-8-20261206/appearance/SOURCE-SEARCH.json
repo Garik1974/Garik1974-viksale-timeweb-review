@@ -1,0 +1,312 @@
+{
+  "schema": "viksale.qa748.appearance-source/v1",
+  "checked_at_utc": "2026-12-05T22:00:43.896241+00:00",
+  "checked_at_moscow": "2026-12-06T01:00:43.896241+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "baseline_candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "scope": "READ_ONLY_PINNED_LOCAL_SOURCES_AND_PREPARED_BROWSER_PROBE",
+  "runtime_executed": false,
+  "candidate_changed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "status": "BLOCKED_APPROVED_GREEN_THEME_AND_EXACT_REFERENCE_NOT_IDENTIFIED",
+  "archives": [
+    {
+      "archive_id": "FULL136",
+      "local_archive_reused": true,
+      "bytes": 1294689,
+      "sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+      "expected_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+      "pin_match": true,
+      "entries": 136,
+      "missing_auth_exact_suffix_matches": {
+        "assets/auth-original/original-shell.css": [],
+        "assets/auth-original/theme-button.js": []
+      },
+      "reference_or_raster_filename_matches": [],
+      "text_search": {
+        "extensions": [
+          "md",
+          "txt",
+          "json",
+          "html"
+        ],
+        "max_member_bytes": 1000000,
+        "terms": [
+          "зелён/зелен",
+          "green",
+          "эталон",
+          "reference",
+          "original-shell",
+          "theme-button"
+        ],
+        "hits": [
+          {
+            "path": "lib/dash/menu59.json",
+            "bytes": 77996,
+            "sha256": "9eb93cc917a513f6e408f9129137d07b7ed638c38d9f913be1d539c19ea5ca6d",
+            "match_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "archive_id": "QA33",
+      "local_archive_reused": true,
+      "bytes": 1455184,
+      "sha256": "d50084e1d29b1a1a85c1edb7f58bd418b5ac111801e25f0375470a23fdada221",
+      "expected_sha256": "d50084e1d29b1a1a85c1edb7f58bd418b5ac111801e25f0375470a23fdada221",
+      "pin_match": true,
+      "entries": 156,
+      "missing_auth_exact_suffix_matches": {
+        "assets/auth-original/original-shell.css": [],
+        "assets/auth-original/theme-button.js": []
+      },
+      "reference_or_raster_filename_matches": [],
+      "text_search": {
+        "extensions": [
+          "md",
+          "txt",
+          "json",
+          "html"
+        ],
+        "max_member_bytes": 1000000,
+        "terms": [
+          "зелён/зелен",
+          "green",
+          "эталон",
+          "reference",
+          "original-shell",
+          "theme-button"
+        ],
+        "hits": [
+          {
+            "path": "evidence/contracts.json",
+            "bytes": 8605,
+            "sha256": "7c9cf3759838409cddace6c2ae2caca3164b3a91e7b684115d58fa73075e05f2",
+            "match_count": 1
+          },
+          {
+            "path": "evidence/p59-orders-before-after.json",
+            "bytes": 3030,
+            "sha256": "979d6aeae7f9a637965a684df16de53688692b4f57ac13929899f5ea89437abc",
+            "match_count": 1
+          },
+          {
+            "path": "loopback/pages/p44.html",
+            "bytes": 83241,
+            "sha256": "b11b135e1fe3198511d2b690c8fea9d2650c1e2a339a3af63cf8280934affbd2",
+            "match_count": 1
+          },
+          {
+            "path": "payload/web/lib/dash/menu59.json",
+            "bytes": 77996,
+            "sha256": "9eb93cc917a513f6e408f9129137d07b7ed638c38d9f913be1d539c19ea5ca6d",
+            "match_count": 2
+          }
+        ]
+      }
+    },
+    {
+      "archive_id": "QA58",
+      "local_archive_reused": true,
+      "bytes": 139493,
+      "sha256": "485ff80c5f38f3be37cc902fd23bd1ed1997e3ac4be2a6b9dc0abb3e7e242277",
+      "expected_sha256": "485ff80c5f38f3be37cc902fd23bd1ed1997e3ac4be2a6b9dc0abb3e7e242277",
+      "pin_match": true,
+      "entries": 60,
+      "missing_auth_exact_suffix_matches": {
+        "assets/auth-original/original-shell.css": [],
+        "assets/auth-original/theme-button.js": []
+      },
+      "reference_or_raster_filename_matches": [],
+      "text_search": {
+        "extensions": [
+          "md",
+          "txt",
+          "json",
+          "html"
+        ],
+        "max_member_bytes": 1000000,
+        "terms": [
+          "зелён/зелен",
+          "green",
+          "эталон",
+          "reference",
+          "original-shell",
+          "theme-button"
+        ],
+        "hits": [
+          {
+            "path": "evidence/qa55-existing-order.json",
+            "bytes": 4170,
+            "sha256": "f09f4f7d115c623cb2a0f1f389be0026fafe8517e2cbb92df312bc96041454af",
+            "match_count": 1
+          },
+          {
+            "path": "manifest.json",
+            "bytes": 12333,
+            "sha256": "32e088305e9578185451826ca70d5fafe46df80e3a26686a0d460265be868b5b",
+            "match_count": 1
+          },
+          {
+            "path": "audit-parity/cli.json",
+            "bytes": 804,
+            "sha256": "070980c5805e33ae0377d5d276b82290a54b1f9873df114197234706fa713a58",
+            "match_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "archive_id": "QA55",
+      "local_archive_reused": true,
+      "bytes": 1590927,
+      "sha256": "339618dda564358c48d849219e30813d6e03b4bfbf176a0c44ef2cf49ff69725",
+      "expected_sha256": "339618dda564358c48d849219e30813d6e03b4bfbf176a0c44ef2cf49ff69725",
+      "pin_match": true,
+      "entries": 32,
+      "missing_auth_exact_suffix_matches": {
+        "assets/auth-original/original-shell.css": [],
+        "assets/auth-original/theme-button.js": []
+      },
+      "reference_or_raster_filename_matches": [],
+      "text_search": {
+        "extensions": [
+          "md",
+          "txt",
+          "json",
+          "html"
+        ],
+        "max_member_bytes": 1000000,
+        "terms": [
+          "зелён/зелен",
+          "green",
+          "эталон",
+          "reference",
+          "original-shell",
+          "theme-button"
+        ],
+        "hits": [
+          {
+            "path": "README.md",
+            "bytes": 6586,
+            "sha256": "bdb1a4ea717f6748ef1382174de477d8e55b1e490bc6310e600df5efb1663ae1",
+            "match_count": 2
+          },
+          {
+            "path": "evidence/qa55-existing-order.json",
+            "bytes": 4170,
+            "sha256": "f09f4f7d115c623cb2a0f1f389be0026fafe8517e2cbb92df312bc96041454af",
+            "match_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "archive_id": "QA65_OUTER",
+      "local_archive_reused": true,
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "expected_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "pin_match": true,
+      "entries": 70,
+      "missing_auth_exact_suffix_matches": {
+        "assets/auth-original/original-shell.css": [],
+        "assets/auth-original/theme-button.js": []
+      },
+      "reference_or_raster_filename_matches": [],
+      "text_search": {
+        "extensions": [
+          "md",
+          "txt",
+          "json",
+          "html"
+        ],
+        "max_member_bytes": 1000000,
+        "terms": [
+          "зелён/зелен",
+          "green",
+          "эталон",
+          "reference",
+          "original-shell",
+          "theme-button"
+        ],
+        "hits": [
+          {
+            "path": "restoration/host-source-phase3-pinned-allowlist.json",
+            "bytes": 128654,
+            "sha256": "2dd3ab4f77a855c16a713d150eca081cca3bad13c29d5c51113471a101c9da9e",
+            "match_count": 87
+          },
+          {
+            "path": "restoration/host-source-phase4-runtime-allowlist.json",
+            "bytes": 29167,
+            "sha256": "40beec581ce66ff2ddc8c4f59d060a3dcfbd80324cf42a850af48f512e72c4ca",
+            "match_count": 8
+          },
+          {
+            "path": "restoration/host-source-read-allowlist.json",
+            "bytes": 79380,
+            "sha256": "ae213fbf327481843bace96eb1f865dab7a8052ef3bcefc972e46a138ae8f629",
+            "match_count": 20
+          },
+          {
+            "path": "restoration/known-required-paths.json",
+            "bytes": 90428,
+            "sha256": "3fd9c696340caa824dee4cf0e88241cf1c2970c6e61c181b1a3532525280347c",
+            "match_count": 16
+          },
+          {
+            "path": "restoration/restoration-contract.json",
+            "bytes": 137705,
+            "sha256": "aef9dba9aa569f12f5d6c9bb137b806e9245dca3e8ed7cffc359b15b02917661",
+            "match_count": 33
+          },
+          {
+            "path": "restoration/restored-dependency-analysis-after-phase3.json",
+            "bytes": 649594,
+            "sha256": "8052846d408a49d51a5d34644a83d2caf948258a99a33db3d6e0e0c2a19866d4",
+            "match_count": 974
+          },
+          {
+            "path": "review/p55-p59/QA65-P55-P59-BUILD-MAP.json",
+            "bytes": 23872,
+            "sha256": "8459b593766155048582a59bad2fa2d86e8eda365e55adf19e7f3d8c565490f5",
+            "match_count": 1
+          },
+          {
+            "path": "review/restoration/known-required-paths.json",
+            "bytes": 90428,
+            "sha256": "3fd9c696340caa824dee4cf0e88241cf1c2970c6e61c181b1a3532525280347c",
+            "match_count": 16
+          },
+          {
+            "path": "review/restoration/restoration-contract.json",
+            "bytes": 137705,
+            "sha256": "aef9dba9aa569f12f5d6c9bb137b806e9245dca3e8ed7cffc359b15b02917661",
+            "match_count": 33
+          }
+        ]
+      }
+    }
+  ],
+  "new_large_archive_downloads": 0,
+  "new_remote_reads": 3,
+  "prior_remote_scope": "QA747 exact-origin COPY-VikSale@00d76fdd0c078e675ad673cdfffe02339e819c48 exact auth asset reads returned404; historical evidence reused, not presented as new reads.",
+  "qa55_original_missing_auth_statement": {
+    "archive": "QA55",
+    "member": "README.md",
+    "bytes": 6586,
+    "sha256": "bdb1a4ea717f6748ef1382174de477d8e55b1e490bc6310e600df5efb1663ae1"
+  },
+  "lead_assessment": [
+    "QA55 README explicitly states the two old original-form resources were not in its confirmed source set.",
+    "FULL136/QA33 green/reference text hit in menu59 concerns watermark self-test on photos, not P59 theme approval.",
+    "Other reference hits describe source/schema/read receipts, not an accepted P55/P59 raster or design."
+  ],
+  "scope_limit": "Five named pinned archives and baseline named receipts; additionally three exact files in two source-origin theme/P59 subtrees at COPY@00d76fdd. No all-history absence claim. A green status token, demo title or similar filename is not a theme approval.",
+  "approved_reference": "NOT_IDENTIFIED_IN_CHECKED_SCOPE",
+  "candidate_additions": [],
+  "targeted_origin_followup": "ORIGIN-THEME-READBACK.json"
+}

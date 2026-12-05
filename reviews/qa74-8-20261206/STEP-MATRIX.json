@@ -1,0 +1,1184 @@
+{
+  "schema": "viksale.qa748.step-matrix/v1",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "status": "PASS_SELECTED_SCOPED_REGRESSION",
+  "historical_failed_receipts_preserved": true,
+  "same_application_candidate_for_selected_positive_cases": true,
+  "same_execution_or_database_claimed": false,
+  "selected_receipts": [
+    {
+      "sequence": "002",
+      "case": "baseline-race",
+      "status": "PASS",
+      "application_candidate": false,
+      "evidence": "evidence/002/baseline-race/QA748-SCENARIO.json"
+    },
+    {
+      "sequence": "002",
+      "case": "candidate-race",
+      "status": "PASS",
+      "application_candidate": true,
+      "evidence": "evidence/002/candidate-race/QA748-SCENARIO.json"
+    },
+    {
+      "sequence": "002",
+      "case": "summary",
+      "status": "PASS",
+      "application_candidate": true,
+      "evidence": "evidence/002/summary/QA748-SCENARIO.json"
+    },
+    {
+      "sequence": "003",
+      "case": "p59",
+      "status": "PASS",
+      "application_candidate": true,
+      "evidence": "evidence/003/p59/QA748-SCENARIO.json"
+    }
+  ],
+  "runs": [
+    {
+      "sequence": "001",
+      "status": "BLOCKED",
+      "execution_commit": "abbae8a394e5214379e843270056e7b28ebdfcb7",
+      "result_commit": "576cd93a7474a6eead44bfaa57a7c73bbf6ac096",
+      "environment": {
+        "ImageOS": "ubuntu24",
+        "ImageVersion": "20261129.29.1",
+        "RUNNER_OS": "Linux",
+        "RUNNER_ARCH": "X64"
+      },
+      "cases": [
+        {
+          "case": "baseline-race",
+          "status": "BLOCKED",
+          "reason": "WEBDRIVER_COMMAND_FAILED",
+          "postcondition_reason": null,
+          "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+          "primary_path": "evidence/001/baseline-race/QA748-SCENARIO.json",
+          "primary_sha256": "cbbddba2c7e8ddd8f4b894e58e7c5a90aedf9cef6cab4709632af662a3019f78",
+          "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/576cd93a7474a6eead44bfaa57a7c73bbf6ac096/persistent-results/47576317467/baseline-race/QA748-SCENARIO.json",
+          "started_utc": "2026-12-05T22:20:38.943459+00:00",
+          "started_moscow": "2026-12-06T01:20:38.943+03:00",
+          "finished_utc": "2026-12-05T22:20:55.387167+00:00",
+          "finished_moscow": "2026-12-06T01:20:55.387+03:00",
+          "steps": [
+            {
+              "step": "CUSTOMER_NATIVE_FORM",
+              "status": "BLOCKED",
+              "started_utc": "2026-12-05T22:20:53.573006+00:00",
+              "attempted": true,
+              "reason": "WEBDRIVER_COMMAND_FAILED",
+              "finished_utc": "2026-12-05T22:20:53.918869+00:00"
+            }
+          ],
+          "database_isolation": {
+            "fresh_private_datadir": true,
+            "scenario": "baseline-race",
+            "database_fingerprint": "33c927cf358968d29c2f4cc99e025c45ad4a112343070c249138f88f53aa8f57",
+            "shared_with_other_scenario": false
+          },
+          "postconditions": {
+            "order_counts": {
+              "orders": 0,
+              "items": 0,
+              "checkouts": 0,
+              "reserved_units": 0
+            },
+            "native_fatal_requests": 0,
+            "unknown_includes": 0,
+            "source_pins_match": true,
+            "source_after_run": {
+              "files": 141,
+              "all_exact": true,
+              "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+            },
+            "gateway_errors": [],
+            "gateway_error_diagnostics": [],
+            "cleanup": {
+              "native": {
+                "attempted": true,
+                "processes_stopped": true,
+                "private_tree_removed": true,
+                "otp_ram_cleared": true
+              },
+              "browsers_closed": true,
+              "browser_details": [
+                {
+                  "driver_stopped": true,
+                  "owned_process_group_absent": true,
+                  "completed": true
+                }
+              ],
+              "staging_removed": true,
+              "completed": true
+            }
+          },
+          "baseline_negative_control": true
+        },
+        {
+          "case": "candidate-race",
+          "status": "BLOCKED",
+          "reason": "WEBDRIVER_COMMAND_FAILED",
+          "postcondition_reason": null,
+          "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+          "primary_path": "evidence/001/candidate-race/QA748-SCENARIO.json",
+          "primary_sha256": "1f3b636490886dc67c0964a6c4b23216a39d994fbd3f2f993eccd5204747b872",
+          "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/576cd93a7474a6eead44bfaa57a7c73bbf6ac096/persistent-results/47576317467/candidate-race/QA748-SCENARIO.json",
+          "started_utc": "2026-12-05T22:20:55.477218+00:00",
+          "started_moscow": "2026-12-06T01:20:55.477+03:00",
+          "finished_utc": "2026-12-05T22:21:03.240799+00:00",
+          "finished_moscow": "2026-12-06T01:21:03.240+03:00",
+          "steps": [
+            {
+              "step": "CUSTOMER_NATIVE_FORM",
+              "status": "BLOCKED",
+              "started_utc": "2026-12-05T22:21:01.576688+00:00",
+              "attempted": true,
+              "reason": "WEBDRIVER_COMMAND_FAILED",
+              "finished_utc": "2026-12-05T22:21:01.906934+00:00"
+            }
+          ],
+          "database_isolation": {
+            "fresh_private_datadir": true,
+            "scenario": "candidate-race",
+            "database_fingerprint": "586ef7c380a93414b1b6d218c8e3ffb4a535380ac01b74e662d76be7c5665976",
+            "shared_with_other_scenario": false
+          },
+          "postconditions": {
+            "order_counts": {
+              "orders": 0,
+              "items": 0,
+              "checkouts": 0,
+              "reserved_units": 0
+            },
+            "native_fatal_requests": 0,
+            "unknown_includes": 0,
+            "source_pins_match": true,
+            "source_after_run": {
+              "files": 141,
+              "all_exact": true,
+              "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+            },
+            "gateway_errors": [],
+            "gateway_error_diagnostics": [],
+            "cleanup": {
+              "native": {
+                "attempted": true,
+                "processes_stopped": true,
+                "private_tree_removed": true,
+                "otp_ram_cleared": true
+              },
+              "browsers_closed": true,
+              "browser_details": [
+                {
+                  "driver_stopped": true,
+                  "owned_process_group_absent": true,
+                  "completed": true
+                }
+              ],
+              "staging_removed": true,
+              "completed": true
+            }
+          },
+          "baseline_negative_control": false
+        },
+        {
+          "case": "summary",
+          "status": "BLOCKED",
+          "reason": "WEBDRIVER_COMMAND_FAILED",
+          "postcondition_reason": null,
+          "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+          "primary_path": "evidence/001/summary/QA748-SCENARIO.json",
+          "primary_sha256": "de33cc4d81418b688d4a619491e3eab423881153399cebfa61f2990c9f5301a9",
+          "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/576cd93a7474a6eead44bfaa57a7c73bbf6ac096/persistent-results/47576317467/summary/QA748-SCENARIO.json",
+          "started_utc": "2026-12-05T22:21:03.330005+00:00",
+          "started_moscow": "2026-12-06T01:21:03.330+03:00",
+          "finished_utc": "2026-12-05T22:21:11.305692+00:00",
+          "finished_moscow": "2026-12-06T01:21:11.305+03:00",
+          "steps": [
+            {
+              "step": "SUMMARY_ASYMMETRIC_SYNTHETIC_BUSINESS_FIXTURE",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:21:09.048983+00:00",
+              "attempted": true,
+              "facts": {
+                "fixture_sha256": "fe49d451a24a939ac4a2ed6deac91563e2b7c75a92f279f0441c7968cd5d1169",
+                "fresh_before": true,
+                "existing_users": 2,
+                "existing_company": 1,
+                "follow_rows_after": 1,
+                "own_follows": 1,
+                "other_follows": 0,
+                "security_fixture_changed": false
+              },
+              "finished_utc": "2026-12-05T22:21:09.090565+00:00"
+            }
+          ],
+          "database_isolation": {
+            "fresh_private_datadir": true,
+            "scenario": "summary",
+            "database_fingerprint": "133b650d980c411af4b3750d3191a628e964463197eaf3ff1cc046380dbd4932",
+            "shared_with_other_scenario": false
+          },
+          "postconditions": {
+            "order_counts": {
+              "orders": 0,
+              "items": 0,
+              "checkouts": 0,
+              "reserved_units": 0
+            },
+            "native_fatal_requests": 0,
+            "unknown_includes": 0,
+            "source_pins_match": true,
+            "source_after_run": {
+              "files": 141,
+              "all_exact": true,
+              "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+            },
+            "gateway_errors": [],
+            "gateway_error_diagnostics": [],
+            "cleanup": {
+              "native": {
+                "attempted": true,
+                "processes_stopped": true,
+                "private_tree_removed": true,
+                "otp_ram_cleared": true
+              },
+              "browsers_closed": true,
+              "browser_details": [
+                {
+                  "driver_stopped": true,
+                  "owned_process_group_absent": true,
+                  "completed": true
+                }
+              ],
+              "staging_removed": true,
+              "completed": true
+            }
+          },
+          "baseline_negative_control": false
+        },
+        {
+          "case": "p59",
+          "status": "BLOCKED",
+          "reason": "WEBDRIVER_COMMAND_FAILED",
+          "postcondition_reason": null,
+          "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+          "primary_path": "evidence/001/p59/QA748-SCENARIO.json",
+          "primary_sha256": "6293f38b213bbb3c05ddc9b15fcc4eabdce53e043ca72097f11967c0a998ad12",
+          "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/576cd93a7474a6eead44bfaa57a7c73bbf6ac096/persistent-results/47576317467/p59/QA748-SCENARIO.json",
+          "started_utc": "2026-12-05T22:21:11.396462+00:00",
+          "started_moscow": "2026-12-06T01:21:11.396+03:00",
+          "finished_utc": "2026-12-05T22:21:21.083158+00:00",
+          "finished_moscow": "2026-12-06T01:21:21.083+03:00",
+          "steps": [
+            {
+              "step": "STAFF_NATIVE_FORM",
+              "status": "BLOCKED",
+              "started_utc": "2026-12-05T22:21:18.618039+00:00",
+              "attempted": true,
+              "reason": "WEBDRIVER_COMMAND_FAILED",
+              "finished_utc": "2026-12-05T22:21:18.950936+00:00"
+            }
+          ],
+          "database_isolation": {
+            "fresh_private_datadir": true,
+            "scenario": "p59",
+            "database_fingerprint": "28a3b2abe1e38b25f5cf65d3750c03a68a21ea35d43b488b5503d2145c6fc5e7",
+            "shared_with_other_scenario": false
+          },
+          "postconditions": {
+            "order_counts": {
+              "orders": 0,
+              "items": 0,
+              "checkouts": 0,
+              "reserved_units": 0
+            },
+            "native_fatal_requests": 0,
+            "unknown_includes": 0,
+            "source_pins_match": true,
+            "source_after_run": {
+              "files": 141,
+              "all_exact": true,
+              "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+            },
+            "gateway_errors": [],
+            "gateway_error_diagnostics": [],
+            "cleanup": {
+              "native": {
+                "attempted": true,
+                "processes_stopped": true,
+                "private_tree_removed": true,
+                "otp_ram_cleared": true
+              },
+              "browsers_closed": true,
+              "browser_details": [
+                {
+                  "driver_stopped": true,
+                  "owned_process_group_absent": true,
+                  "completed": true
+                }
+              ],
+              "staging_removed": true,
+              "completed": true
+            }
+          },
+          "baseline_negative_control": false
+        }
+      ]
+    },
+    {
+      "sequence": "002",
+      "status": "BLOCKED",
+      "execution_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+      "result_commit": "31dcc4785823ee4faabbd157b32e829148c6b627",
+      "environment": {
+        "ImageOS": "ubuntu24",
+        "ImageVersion": "20261129.29.1",
+        "RUNNER_OS": "Linux",
+        "RUNNER_ARCH": "X64"
+      },
+      "cases": [
+        {
+          "case": "baseline-race",
+          "status": "PASS",
+          "reason": null,
+          "postcondition_reason": null,
+          "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+          "primary_path": "evidence/002/baseline-race/QA748-SCENARIO.json",
+          "primary_sha256": "8dc9088956227cbf799d4be4e2d54e9611ab9339947b41f97bc1418f642c23f6",
+          "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/31dcc4785823ee4faabbd157b32e829148c6b627/persistent-results/47576743571/baseline-race/QA748-SCENARIO.json",
+          "started_utc": "2026-12-05T22:25:01.408988+00:00",
+          "started_moscow": "2026-12-06T01:25:01.408+03:00",
+          "finished_utc": "2026-12-05T22:25:29.702750+00:00",
+          "finished_moscow": "2026-12-06T01:25:29.702+03:00",
+          "steps": [
+            {
+              "step": "CUSTOMER_NATIVE_FORM",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:22.111096+00:00",
+              "attempted": true,
+              "facts": {
+                "native_form": true,
+                "empty_browser_profile": true,
+                "prepared_session": false
+              },
+              "finished_utc": "2026-12-05T22:25:22.919908+00:00"
+            },
+            {
+              "step": "CUSTOMER_NATIVE_LOGIN_AND_STOREFRONT",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:22.919931+00:00",
+              "attempted": true,
+              "facts": {
+                "native_code_autosubmit": true,
+                "native_session": true,
+                "native_me_http": 200,
+                "local_delivery": true,
+                "ui_home_ready": true
+              },
+              "finished_utc": "2026-12-05T22:25:26.132733+00:00"
+            },
+            {
+              "step": "P55_NATIVE_PRODUCT",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:26.132755+00:00",
+              "attempted": true,
+              "facts": {
+                "native_product": true,
+                "pid": 32055,
+                "fresh_cart": true
+              },
+              "finished_utc": "2026-12-05T22:25:27.074844+00:00"
+            },
+            {
+              "step": "BASELINE_FAST_RACE_REPRODUCTION",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:27.534117+00:00",
+              "attempted": true,
+              "facts": {
+                "baseline_defect_reproduced": true,
+                "application_behavior": "FAIL_EXPECTED_BASELINE",
+                "same_probe_as_candidate": true,
+                "one_sequence_no_pause": true
+              },
+              "finished_utc": "2026-12-05T22:25:27.534139+00:00"
+            },
+            {
+              "step": "P55_NATIVE_QUOTE_SHORT_REGRESSION",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:27.534142+00:00",
+              "attempted": true,
+              "facts": {
+                "http": 200,
+                "pid": 32055,
+                "qty": 1,
+                "totals": {
+                  "n": 1,
+                  "items_full": 1599,
+                  "disc": 0,
+                  "promo": 0,
+                  "delivery": 0,
+                  "total": 1599
+                },
+                "stage": 2,
+                "cod_available": true,
+                "private_service_fields_absent": true
+              },
+              "finished_utc": "2026-12-05T22:25:27.565935+00:00"
+            },
+            {
+              "step": "P55_CART_NATIVE_WRITE_SQL_READBACK",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:27.565950+00:00",
+              "attempted": true,
+              "facts": {
+                "user_id": 32002,
+                "product_id": 32055,
+                "qty": 1,
+                "is_on": true,
+                "seen_price_kop": 159900,
+                "rows": 1,
+                "same_scenario_database": true
+              },
+              "finished_utc": "2026-12-05T22:25:27.582715+00:00"
+            }
+          ],
+          "database_isolation": {
+            "fresh_private_datadir": true,
+            "scenario": "baseline-race",
+            "database_fingerprint": "9d62304e631660c088b491cb939d0c4597bec233b1ed0ff263866258631aa95c",
+            "shared_with_other_scenario": false
+          },
+          "postconditions": {
+            "order_counts": {
+              "orders": 0,
+              "items": 0,
+              "checkouts": 0,
+              "reserved_units": 0
+            },
+            "native_fatal_requests": 0,
+            "unknown_includes": 0,
+            "source_pins_match": true,
+            "source_after_run": {
+              "files": 141,
+              "all_exact": true,
+              "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+            },
+            "gateway_errors": [],
+            "gateway_error_diagnostics": [],
+            "cleanup": {
+              "native": {
+                "attempted": true,
+                "processes_stopped": true,
+                "private_tree_removed": true,
+                "otp_ram_cleared": true
+              },
+              "browsers_closed": true,
+              "browser_details": [
+                {
+                  "driver_stopped": true,
+                  "owned_process_group_absent": true,
+                  "completed": true
+                }
+              ],
+              "staging_removed": true,
+              "completed": true
+            }
+          },
+          "baseline_negative_control": true
+        },
+        {
+          "case": "candidate-race",
+          "status": "PASS",
+          "reason": null,
+          "postcondition_reason": null,
+          "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+          "primary_path": "evidence/002/candidate-race/QA748-SCENARIO.json",
+          "primary_sha256": "64d00c5eeb298c7a8524f2ffa534b9ae3ccb8c8b04abbfa3a89ef3ca0e99ba5c",
+          "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/31dcc4785823ee4faabbd157b32e829148c6b627/persistent-results/47576743571/candidate-race/QA748-SCENARIO.json",
+          "started_utc": "2026-12-05T22:25:29.782457+00:00",
+          "started_moscow": "2026-12-06T01:25:29.782+03:00",
+          "finished_utc": "2026-12-05T22:25:42.643941+00:00",
+          "finished_moscow": "2026-12-06T01:25:42.643+03:00",
+          "steps": [
+            {
+              "step": "CUSTOMER_NATIVE_FORM",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:36.705754+00:00",
+              "attempted": true,
+              "facts": {
+                "native_form": true,
+                "empty_browser_profile": true,
+                "prepared_session": false
+              },
+              "finished_utc": "2026-12-05T22:25:37.152085+00:00"
+            },
+            {
+              "step": "CUSTOMER_NATIVE_LOGIN_AND_STOREFRONT",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:37.152106+00:00",
+              "attempted": true,
+              "facts": {
+                "native_code_autosubmit": true,
+                "native_session": true,
+                "native_me_http": 200,
+                "local_delivery": true,
+                "ui_home_ready": true
+              },
+              "finished_utc": "2026-12-05T22:25:39.611889+00:00"
+            },
+            {
+              "step": "P55_NATIVE_PRODUCT",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:39.611911+00:00",
+              "attempted": true,
+              "facts": {
+                "native_product": true,
+                "pid": 32055,
+                "fresh_cart": true
+              },
+              "finished_utc": "2026-12-05T22:25:40.409611+00:00"
+            },
+            {
+              "step": "PATCHED_NATIVE_FAST_NAVIGATION",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:40.749091+00:00",
+              "attempted": true,
+              "facts": {
+                "late_product_repaint": false,
+                "cart_and_order_control_preserved": true,
+                "trusted_pair": true,
+                "race_window_measured": true,
+                "inter_click_task_delay_ms": 0
+              },
+              "finished_utc": "2026-12-05T22:25:40.749111+00:00"
+            },
+            {
+              "step": "P55_NATIVE_QUOTE_SHORT_REGRESSION",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:40.749115+00:00",
+              "attempted": true,
+              "facts": {
+                "http": 200,
+                "pid": 32055,
+                "qty": 1,
+                "totals": {
+                  "n": 1,
+                  "items_full": 1599,
+                  "disc": 0,
+                  "promo": 0,
+                  "delivery": 0,
+                  "total": 1599
+                },
+                "stage": 2,
+                "cod_available": true,
+                "private_service_fields_absent": true
+              },
+              "finished_utc": "2026-12-05T22:25:40.774795+00:00"
+            },
+            {
+              "step": "P55_CART_NATIVE_WRITE_SQL_READBACK",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:40.774811+00:00",
+              "attempted": true,
+              "facts": {
+                "user_id": 32002,
+                "product_id": 32055,
+                "qty": 1,
+                "is_on": true,
+                "seen_price_kop": 159900,
+                "rows": 1,
+                "same_scenario_database": true
+              },
+              "finished_utc": "2026-12-05T22:25:40.795029+00:00"
+            }
+          ],
+          "database_isolation": {
+            "fresh_private_datadir": true,
+            "scenario": "candidate-race",
+            "database_fingerprint": "4a1e58dc94ec96a1a7e1231446fa940f0b6a8b71aa63c1d1c4b9793d4afffc8a",
+            "shared_with_other_scenario": false
+          },
+          "postconditions": {
+            "order_counts": {
+              "orders": 0,
+              "items": 0,
+              "checkouts": 0,
+              "reserved_units": 0
+            },
+            "native_fatal_requests": 0,
+            "unknown_includes": 0,
+            "source_pins_match": true,
+            "source_after_run": {
+              "files": 141,
+              "all_exact": true,
+              "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+            },
+            "gateway_errors": [],
+            "gateway_error_diagnostics": [],
+            "cleanup": {
+              "native": {
+                "attempted": true,
+                "processes_stopped": true,
+                "private_tree_removed": true,
+                "otp_ram_cleared": true
+              },
+              "browsers_closed": true,
+              "browser_details": [
+                {
+                  "driver_stopped": true,
+                  "owned_process_group_absent": true,
+                  "completed": true
+                }
+              ],
+              "staging_removed": true,
+              "completed": true
+            }
+          },
+          "baseline_negative_control": false
+        },
+        {
+          "case": "summary",
+          "status": "PASS",
+          "reason": null,
+          "postcondition_reason": null,
+          "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+          "primary_path": "evidence/002/summary/QA748-SCENARIO.json",
+          "primary_sha256": "d9a3c6b6ca166572889ec649b9ed9b0f38936784ecba3eb8ce5af392d4405102",
+          "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/31dcc4785823ee4faabbd157b32e829148c6b627/persistent-results/47576743571/summary/QA748-SCENARIO.json",
+          "started_utc": "2026-12-05T22:25:42.728860+00:00",
+          "started_moscow": "2026-12-06T01:25:42.728+03:00",
+          "finished_utc": "2026-12-05T22:26:00.568096+00:00",
+          "finished_moscow": "2026-12-06T01:26:00.568+03:00",
+          "steps": [
+            {
+              "step": "SUMMARY_ASYMMETRIC_SYNTHETIC_BUSINESS_FIXTURE",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:49.231608+00:00",
+              "attempted": true,
+              "facts": {
+                "fixture_sha256": "fe49d451a24a939ac4a2ed6deac91563e2b7c75a92f279f0441c7968cd5d1169",
+                "fresh_before": true,
+                "existing_users": 2,
+                "existing_company": 1,
+                "follow_rows_after": 1,
+                "own_follows": 1,
+                "other_follows": 0,
+                "security_fixture_changed": false
+              },
+              "finished_utc": "2026-12-05T22:25:49.269369+00:00"
+            },
+            {
+              "step": "SUMMARY_GUEST_GET_REFUSED",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:50.348377+00:00",
+              "attempted": true,
+              "facts": {
+                "allow": null,
+                "authenticated": null,
+                "cache": "no-store",
+                "counts": null,
+                "error_code": "AUTH",
+                "http": 401,
+                "top_keys": [
+                  "error"
+                ]
+              },
+              "finished_utc": "2026-12-05T22:25:50.504857+00:00"
+            },
+            {
+              "step": "CUSTOMER_NATIVE_FORM",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:51.494276+00:00",
+              "attempted": true,
+              "facts": {
+                "native_form": true,
+                "empty_browser_profile": true,
+                "prepared_session": false
+              },
+              "finished_utc": "2026-12-05T22:25:51.837224+00:00"
+            },
+            {
+              "step": "CUSTOMER_NATIVE_LOGIN_AND_STOREFRONT",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:51.837248+00:00",
+              "attempted": true,
+              "facts": {
+                "native_code_autosubmit": true,
+                "native_session": true,
+                "native_me_http": 200,
+                "local_delivery": true,
+                "ui_home_ready": true
+              },
+              "finished_utc": "2026-12-05T22:25:54.504466+00:00"
+            },
+            {
+              "step": "SUMMARY_CUSTOMER_NATIVE_ACCOUNT_UI",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:54.504489+00:00",
+              "attempted": true,
+              "facts": {
+                "http": 200,
+                "wire_top_keys": [
+                  "counts"
+                ],
+                "counts": {
+                  "orders": 0,
+                  "purchases": 0,
+                  "shops": 1,
+                  "returns": 0,
+                  "favorites": 0,
+                  "feedback": 0,
+                  "wait_review": 0
+                },
+                "native_link_clicked": true,
+                "shops_counter_visible": true,
+                "shops_counter": 1,
+                "no_store": true
+              },
+              "finished_utc": "2026-12-05T22:25:54.708039+00:00"
+            },
+            {
+              "step": "SUMMARY_CUSTOMER_OTHER_UID_QUERY_IGNORED",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:54.708059+00:00",
+              "attempted": true,
+              "facts": {
+                "http": 200,
+                "same_current_user_counts": true,
+                "own_shops": 1,
+                "other_user_SQL_shops": 0,
+                "query_identity_override_ignored": true
+              },
+              "finished_utc": "2026-12-05T22:25:54.820944+00:00"
+            },
+            {
+              "step": "SUMMARY_CUSTOMER_POST_REFUSED",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:54.820967+00:00",
+              "attempted": true,
+              "facts": {
+                "allow": "GET",
+                "authenticated": null,
+                "cache": "no-store",
+                "counts": null,
+                "error_code": "METHOD",
+                "http": 405,
+                "top_keys": [
+                  "error"
+                ]
+              },
+              "finished_utc": "2026-12-05T22:25:54.930733+00:00"
+            },
+            {
+              "step": "STAFF_NATIVE_FORM",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:55.524238+00:00",
+              "attempted": true,
+              "facts": {
+                "native_form": true,
+                "empty_browser_profile": true,
+                "role": "moderator",
+                "policy": "EXPLICIT_QA746_002_PASSWORD_AND_OWN_OTP_UNCHANGED"
+              },
+              "finished_utc": "2026-12-05T22:25:55.855445+00:00"
+            },
+            {
+              "step": "STAFF_NATIVE_PASSWORD_OTP_AND_SESSION",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:55.855466+00:00",
+              "attempted": true,
+              "facts": {
+                "native_password": true,
+                "own_otp_required": true,
+                "guarded_document": true,
+                "local_delivery": true,
+                "prepared_session": false,
+                "original_device_policy_claim": false
+              },
+              "finished_utc": "2026-12-05T22:25:57.192840+00:00"
+            },
+            {
+              "step": "SUMMARY_STAFF_ONLY_GET_REFUSED",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:57.192863+00:00",
+              "attempted": true,
+              "facts": {
+                "allow": null,
+                "authenticated": null,
+                "cache": "no-store",
+                "counts": null,
+                "error_code": "AUTH",
+                "http": 401,
+                "top_keys": [
+                  "error"
+                ],
+                "ordinary_moderator_only": true,
+                "customer_identity": false
+              },
+              "finished_utc": "2026-12-05T22:25:57.423593+00:00"
+            },
+            {
+              "step": "SUMMARY_BUSINESS_READ_POSTCONDITIONS",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:25:57.423612+00:00",
+              "attempted": true,
+              "facts": {
+                "follow_rows": 1,
+                "own_follows": 1,
+                "other_follows": 0,
+                "read_checks_changed_follows": false
+              },
+              "finished_utc": "2026-12-05T22:25:57.440806+00:00"
+            }
+          ],
+          "database_isolation": {
+            "fresh_private_datadir": true,
+            "scenario": "summary",
+            "database_fingerprint": "6e3a1bcc09cd0fd3f7a4537da655fa655b816b219142faf83522df867787cdc1",
+            "shared_with_other_scenario": false
+          },
+          "postconditions": {
+            "order_counts": {
+              "orders": 0,
+              "items": 0,
+              "checkouts": 0,
+              "reserved_units": 0
+            },
+            "native_fatal_requests": 0,
+            "unknown_includes": 0,
+            "source_pins_match": true,
+            "source_after_run": {
+              "files": 141,
+              "all_exact": true,
+              "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+            },
+            "gateway_errors": [],
+            "gateway_error_diagnostics": [],
+            "cleanup": {
+              "native": {
+                "attempted": true,
+                "processes_stopped": true,
+                "private_tree_removed": true,
+                "otp_ram_cleared": true
+              },
+              "browsers_closed": true,
+              "browser_details": [
+                {
+                  "driver_stopped": true,
+                  "owned_process_group_absent": true,
+                  "completed": true
+                },
+                {
+                  "driver_stopped": true,
+                  "owned_process_group_absent": true,
+                  "completed": true
+                },
+                {
+                  "driver_stopped": true,
+                  "owned_process_group_absent": true,
+                  "completed": true
+                }
+              ],
+              "staging_removed": true,
+              "completed": true
+            }
+          },
+          "baseline_negative_control": false
+        },
+        {
+          "case": "p59",
+          "status": "BLOCKED",
+          "reason": null,
+          "postcondition_reason": "NATIVE_RUNTIME_ERROR",
+          "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+          "primary_path": "evidence/002/p59/QA748-SCENARIO.json",
+          "primary_sha256": "ac65ff7212abc5d5b7e515ca645cd65631e3d73c179bb46dc3ed86b3f8f5a7ad",
+          "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/31dcc4785823ee4faabbd157b32e829148c6b627/persistent-results/47576743571/p59/QA748-SCENARIO.json",
+          "started_utc": "2026-12-05T22:26:00.654382+00:00",
+          "started_moscow": "2026-12-06T01:26:00.654+03:00",
+          "finished_utc": "2026-12-05T22:26:12.521693+00:00",
+          "finished_moscow": "2026-12-06T01:26:12.521+03:00",
+          "steps": [
+            {
+              "step": "STAFF_NATIVE_FORM",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:26:07.490933+00:00",
+              "attempted": true,
+              "facts": {
+                "native_form": true,
+                "empty_browser_profile": true,
+                "role": "moderator",
+                "policy": "EXPLICIT_QA746_002_PASSWORD_AND_OWN_OTP_UNCHANGED"
+              },
+              "finished_utc": "2026-12-05T22:26:07.865174+00:00"
+            },
+            {
+              "step": "STAFF_NATIVE_PASSWORD_OTP_AND_SESSION",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:26:07.865196+00:00",
+              "attempted": true,
+              "facts": {
+                "native_password": true,
+                "own_otp_required": true,
+                "guarded_document": true,
+                "local_delivery": true,
+                "prepared_session": false,
+                "original_device_policy_claim": false
+              },
+              "finished_utc": "2026-12-05T22:26:08.940097+00:00"
+            },
+            {
+              "step": "P59_SETTLED_NATIVE_ORDERS_DESKTOP_MOBILE",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:26:08.951557+00:00",
+              "attempted": true,
+              "facts": {
+                "desktop_mobile_settled": true,
+                "native_orders_loaded": true,
+                "approved_green_theme": "BLOCKED_SOURCE_OR_REFERENCE",
+                "physical_phone": false
+              },
+              "finished_utc": "2026-12-05T22:26:10.699727+00:00"
+            },
+            {
+              "step": "P59_NATIVE_METRIC_UNAVAILABLE_SHORT_READ",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:26:10.699732+00:00",
+              "attempted": true,
+              "facts": {
+                "http": 200,
+                "native_menu_clicked": true,
+                "data_status": {
+                  "reg_today": "ok",
+                  "ads_today": "unavailable",
+                  "ads_moder": "unavailable",
+                  "orders_today": "unavailable",
+                  "online": "unavailable",
+                  "ads_by_hour": "unavailable",
+                  "clicks": "unavailable",
+                  "avg_time_sec": "unavailable",
+                  "users_in_today": "unavailable",
+                  "suspicious": "unavailable",
+                  "problems": "unavailable"
+                },
+                "numeric_or_null_metrics": {
+                  "reg_today": 2,
+                  "ads_today": null,
+                  "ads_moder": null,
+                  "orders_today": null,
+                  "users_in_today": null
+                },
+                "source_metrics_not_fabricated": true,
+                "orders_today_uses_paid_vs_orders_not_cod": true
+              },
+              "finished_utc": "2026-12-05T22:26:10.892522+00:00"
+            }
+          ],
+          "database_isolation": {
+            "fresh_private_datadir": true,
+            "scenario": "p59",
+            "database_fingerprint": "4380e230b4a6bfb6580f2b71c19c70efb06f90afbd23107f9f3623c58287b9c5",
+            "shared_with_other_scenario": false
+          },
+          "postconditions": {
+            "order_counts": {
+              "orders": 0,
+              "items": 0,
+              "checkouts": 0,
+              "reserved_units": 0
+            },
+            "native_fatal_requests": 0,
+            "unknown_includes": 0,
+            "source_pins_match": true,
+            "source_after_run": {
+              "files": 141,
+              "all_exact": true,
+              "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+            },
+            "gateway_errors": [
+              "BOUNDED_GATEWAY_FAILURE"
+            ],
+            "gateway_error_diagnostics": [
+              {
+                "path": "/admin2/api/dash",
+                "operation": "response-write",
+                "exception_class": "UNCLASSIFIED",
+                "safe_reason": "UNCLASSIFIED"
+              }
+            ],
+            "cleanup": {
+              "native": {
+                "attempted": true,
+                "processes_stopped": true,
+                "private_tree_removed": true,
+                "otp_ram_cleared": true
+              },
+              "browsers_closed": true,
+              "browser_details": [
+                {
+                  "driver_stopped": true,
+                  "owned_process_group_absent": true,
+                  "completed": true
+                }
+              ],
+              "staging_removed": true,
+              "completed": true
+            }
+          },
+          "baseline_negative_control": false
+        }
+      ]
+    },
+    {
+      "sequence": "003",
+      "status": "PASS",
+      "execution_commit": "0c88e0b929276375ef79cabc36ffdfdc88fce84e",
+      "result_commit": "4ebf5cf5a66b35fcd1b5b60aab60883a215a827b",
+      "environment": {
+        "ImageOS": "ubuntu24",
+        "ImageVersion": "20261129.29.1",
+        "RUNNER_OS": "Linux",
+        "RUNNER_ARCH": "X64"
+      },
+      "cases": [
+        {
+          "case": "p59",
+          "status": "PASS",
+          "reason": null,
+          "postcondition_reason": null,
+          "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+          "primary_path": "evidence/003/p59/QA748-SCENARIO.json",
+          "primary_sha256": "34e106576e00fc90c235ddf80c78631d5c24d39c0e40b7909850b1815aed98f1",
+          "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/4ebf5cf5a66b35fcd1b5b60aab60883a215a827b/persistent-results/47577647072/p59/QA748-SCENARIO.json",
+          "started_utc": "2026-12-05T22:34:30.097388+00:00",
+          "started_moscow": "2026-12-06T01:34:30.097+03:00",
+          "finished_utc": "2026-12-05T22:34:46.606665+00:00",
+          "finished_moscow": "2026-12-06T01:34:46.606+03:00",
+          "steps": [
+            {
+              "step": "STAFF_NATIVE_FORM",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:34:41.351162+00:00",
+              "attempted": true,
+              "facts": {
+                "native_form": true,
+                "empty_browser_profile": true,
+                "role": "moderator",
+                "policy": "EXPLICIT_QA746_002_PASSWORD_AND_OWN_OTP_UNCHANGED"
+              },
+              "finished_utc": "2026-12-05T22:34:41.739031+00:00"
+            },
+            {
+              "step": "STAFF_NATIVE_PASSWORD_OTP_AND_SESSION",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:34:41.739047+00:00",
+              "attempted": true,
+              "facts": {
+                "native_password": true,
+                "own_otp_required": true,
+                "guarded_document": true,
+                "local_delivery": true,
+                "prepared_session": false,
+                "original_device_policy_claim": false
+              },
+              "finished_utc": "2026-12-05T22:34:42.830312+00:00"
+            },
+            {
+              "step": "P59_SETTLED_NATIVE_ORDERS_DESKTOP_MOBILE",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:34:42.840797+00:00",
+              "attempted": true,
+              "facts": {
+                "desktop_mobile_settled": true,
+                "native_orders_loaded": true,
+                "approved_green_theme": "BLOCKED_SOURCE_OR_REFERENCE",
+                "physical_phone": false
+              },
+              "finished_utc": "2026-12-05T22:34:44.339079+00:00"
+            },
+            {
+              "step": "P59_NATIVE_METRIC_UNAVAILABLE_SHORT_READ",
+              "status": "PASS",
+              "started_utc": "2026-12-05T22:34:44.339086+00:00",
+              "attempted": true,
+              "facts": {
+                "http": 200,
+                "native_menu_clicked": true,
+                "data_status": {
+                  "reg_today": "ok",
+                  "ads_today": "unavailable",
+                  "ads_moder": "unavailable",
+                  "orders_today": "unavailable",
+                  "online": "unavailable",
+                  "ads_by_hour": "unavailable",
+                  "clicks": "unavailable",
+                  "avg_time_sec": "unavailable",
+                  "users_in_today": "unavailable",
+                  "suspicious": "unavailable",
+                  "problems": "unavailable"
+                },
+                "numeric_or_null_metrics": {
+                  "reg_today": 2,
+                  "ads_today": null,
+                  "ads_moder": null,
+                  "orders_today": null,
+                  "users_in_today": null
+                },
+                "source_metrics_not_fabricated": true,
+                "orders_today_uses_paid_vs_orders_not_cod": true
+              },
+              "finished_utc": "2026-12-05T22:34:44.529311+00:00"
+            }
+          ],
+          "database_isolation": {
+            "fresh_private_datadir": true,
+            "scenario": "p59",
+            "database_fingerprint": "3b8369985988469843150bfaa95fd8dfde8815a52fa94e025f06ae70575f9274",
+            "shared_with_other_scenario": false
+          },
+          "postconditions": {
+            "order_counts": {
+              "orders": 0,
+              "items": 0,
+              "checkouts": 0,
+              "reserved_units": 0
+            },
+            "native_fatal_requests": 0,
+            "unknown_includes": 0,
+            "source_pins_match": true,
+            "source_after_run": {
+              "files": 141,
+              "all_exact": true,
+              "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+            },
+            "gateway_errors": [],
+            "gateway_error_diagnostics": [],
+            "cleanup": {
+              "native": {
+                "attempted": true,
+                "processes_stopped": true,
+                "private_tree_removed": true,
+                "otp_ram_cleared": true
+              },
+              "browsers_closed": true,
+              "browser_details": [
+                {
+                  "driver_stopped": true,
+                  "owned_process_group_absent": true,
+                  "completed": true
+                }
+              ],
+              "staging_removed": true,
+              "completed": true
+            }
+          },
+          "baseline_negative_control": false
+        }
+      ]
+    }
+  ],
+  "full_candidate_admission": "BLOCKED",
+  "Timeweb": "HOLD"
+}

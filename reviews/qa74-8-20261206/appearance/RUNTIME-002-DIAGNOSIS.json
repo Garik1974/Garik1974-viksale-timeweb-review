@@ -1,0 +1,341 @@
+{
+  "schema": "viksale.qa748.appearance-runtime-diagnosis/v1",
+  "reviewed_at_utc": "2026-12-05T22:32:37.463680+00:00",
+  "reviewed_at_moscow": "2026-12-06T01:32:37.463680+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "execution_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+  "result_commit": "31dcc4785823ee4faabbd157b32e829148c6b627",
+  "workflow_run_id": 47576743571,
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "primary": {
+    "path": "evidence/002/p59/QA748-SCENARIO.json",
+    "bytes": 163915,
+    "sha256": "ac65ff7212abc5d5b7e515ca645cd65631e3d73c179bb46dc3ed86b3f8f5a7ad"
+  },
+  "started_utc": "2026-12-05T22:26:00.654382+00:00",
+  "started_moscow": "2026-12-06T01:26:00.654382+03:00",
+  "finished_utc": "2026-12-05T22:26:12.521693+00:00",
+  "finished_moscow": "2026-12-06T01:26:12.521693+03:00",
+  "scenario_status": "BLOCKED",
+  "runtime_executed_by": "root-owned isolated existing-component runner",
+  "runtime_executed_by_this_reviewer": false,
+  "scoped_appearance_status": "PASS",
+  "full_case_status": "BLOCKED",
+  "scope": "Native empty Orders loaded, all 18 CSS ready, fonts ready, actual settled geometry and masked desktop/responsive-mobile captures. Not a populated-order visual acceptance.",
+  "appearance_primary": {
+    "path": "evidence/002/p59/P59-SETTLED-APPEARANCE.json",
+    "bytes": 52983,
+    "sha256": "29391e90080265c06803cfc2b295e35ca4662fcdf17ab662fe9c75ddc6a24d59"
+  },
+  "executed_probe": {
+    "path": "runtime/revisions/002/appearance_probe.py",
+    "bytes": 26485,
+    "sha256": "336eb6bb80a18be93712e83c48d766ca6e22feba4c731846d06dc8b3ae120a0c"
+  },
+  "viewports": [
+    {
+      "label": "desktop",
+      "status": "PASS",
+      "actual_viewport": {
+        "device_pixel_ratio": 1,
+        "height": 900,
+        "width": 1280
+      },
+      "native_orders": {
+        "active_menu": true,
+        "completed_native_orders_resource_count": 1,
+        "empty_state": true,
+        "error_box_present": false,
+        "loader_present": false,
+        "native_api_attribute": true,
+        "native_api_path": "/admin2/api/dash-shop",
+        "ready": true,
+        "row_count": 0,
+        "table_present": true
+      },
+      "stylesheets_expected": 18,
+      "stylesheets_ready_count": 18,
+      "stylesheets_exact_membership": true,
+      "fonts_ready": true,
+      "document_complete": true,
+      "settle_elapsed_ms": 211.6,
+      "stable_frames": 4,
+      "animations": {
+        "cancelled_css_events": 0,
+        "cancelled_promises": 0,
+        "completed_css_events": 0,
+        "finished_promises": 0,
+        "finite_peak": 0,
+        "ignored_infinite_decorative": 1,
+        "infinite_layout": 0
+      },
+      "menu_open": false,
+      "sidebar": {
+        "content_overlap": {
+          "area": 0,
+          "height": 499.375,
+          "width": 0
+        },
+        "position": "sticky",
+        "transform": "none",
+        "transition_duration": "0s",
+        "transition_property": "all",
+        "visible_intersection": {
+          "area": 248400,
+          "height": 900,
+          "width": 276
+        }
+      },
+      "document_overflow_x": 0,
+      "table_scroll": {
+        "client_width": 958,
+        "overflow_style": "auto",
+        "overflow_x": 22,
+        "scroll_width": 980
+      },
+      "occlusion_samples_clear": true,
+      "after_capture_same_layout": true,
+      "after_capture_ready": true,
+      "palette": {
+        "active_background": "rgb(54, 51, 95)",
+        "active_color": "rgb(227, 227, 240)",
+        "sidebar_background": "rgb(28, 28, 51)",
+        "theme": "dark",
+        "vars": {
+          "--acc": "#A99FFF",
+          "--bg": "#17172B",
+          "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+          "--focus": "#A99FFF",
+          "--ok": "#5CC99A",
+          "--s0": "#1C1C33"
+        }
+      },
+      "screenshot": {
+        "path": "evidence/002/p59/P59-settled-desktop.png",
+        "bytes": 77546,
+        "sha256": "3b00d37010b11109ac49135f6ee6057fa083e7ddd52729b450f88fffe6a3aaad"
+      },
+      "screenshot_visual_reviewed": true,
+      "mask_color": "#FF00FF",
+      "unmasked_png_written": false
+    },
+    {
+      "label": "mobile",
+      "status": "PASS",
+      "actual_viewport": {
+        "device_pixel_ratio": 1,
+        "height": 844,
+        "width": 390
+      },
+      "native_orders": {
+        "active_menu": true,
+        "completed_native_orders_resource_count": 1,
+        "empty_state": true,
+        "error_box_present": false,
+        "loader_present": false,
+        "native_api_attribute": true,
+        "native_api_path": "/admin2/api/dash-shop",
+        "ready": true,
+        "row_count": 0,
+        "table_present": true
+      },
+      "stylesheets_expected": 18,
+      "stylesheets_ready_count": 18,
+      "stylesheets_exact_membership": true,
+      "fonts_ready": true,
+      "document_complete": true,
+      "settle_elapsed_ms": 289.4,
+      "stable_frames": 4,
+      "animations": {
+        "cancelled_css_events": 0,
+        "cancelled_promises": 0,
+        "completed_css_events": 1,
+        "finished_promises": 1,
+        "finite_peak": 1,
+        "ignored_infinite_decorative": 0,
+        "infinite_layout": 0
+      },
+      "menu_open": false,
+      "sidebar": {
+        "content_overlap": {
+          "area": 0,
+          "height": 655.125,
+          "width": 0
+        },
+        "position": "fixed",
+        "transform": "matrix(1, 0, 0, 1, -326.4, 0)",
+        "transition_duration": "0.22s",
+        "transition_property": "transform",
+        "visible_intersection": {
+          "area": 0,
+          "height": 844,
+          "width": 0
+        }
+      },
+      "document_overflow_x": 0,
+      "table_scroll": {
+        "client_width": 345,
+        "overflow_style": "auto",
+        "overflow_x": 635,
+        "scroll_width": 980
+      },
+      "occlusion_samples_clear": true,
+      "after_capture_same_layout": true,
+      "after_capture_ready": true,
+      "palette": {
+        "active_background": "rgb(54, 51, 95)",
+        "active_color": "rgb(227, 227, 240)",
+        "sidebar_background": "rgb(28, 28, 51)",
+        "theme": "dark",
+        "vars": {
+          "--acc": "#A99FFF",
+          "--bg": "#17172B",
+          "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+          "--focus": "#A99FFF",
+          "--ok": "#5CC99A",
+          "--s0": "#1C1C33"
+        }
+      },
+      "screenshot": {
+        "path": "evidence/002/p59/P59-settled-mobile.png",
+        "bytes": 43285,
+        "sha256": "4bcc61c02891f2ebea54c9b9c69e6f65a68920c8066da6f4005f85479ea3563c"
+      },
+      "screenshot_visual_reviewed": true,
+      "mask_color": "#FF00FF",
+      "unmasked_png_written": false
+    }
+  ],
+  "database_order_count": 0,
+  "runtime_error_boundary": {
+    "gateway_errors": [
+      "BOUNDED_GATEWAY_FAILURE"
+    ],
+    "gateway_error_diagnostics": [
+      {
+        "path": "/admin2/api/dash",
+        "operation": "response-write",
+        "exception_class": "UNCLASSIFIED",
+        "safe_reason": "UNCLASSIFIED"
+      }
+    ],
+    "native_fatal_requests": 0,
+    "browser_javascript_error_count": 0,
+    "source_after_run_files": 141,
+    "source_after_run_all_exact": true,
+    "cleanup_completed": true,
+    "postcondition_reason": "NATIVE_RUNTIME_ERROR"
+  },
+  "redundant_navigation": {
+    "confirmed_source_sequence": [
+      "Native staff_login back target is /admin2/?s=shop_orders.",
+      "staff_login waits for guarded native root, not all initial AJAX completion.",
+      "Frozen 002 appearance probe unconditionally POSTs W3C /url to the same native Orders target."
+    ],
+    "case_worker_pin": {
+      "archive": "runtime/revisions/002/qa748-input.zip",
+      "member": "case_worker.py",
+      "bytes": 21455,
+      "sha256": "184e7a80c25f03576bd559c427280b83c83aa0962c5190d56f64a41aa25a3dcf"
+    },
+    "timeline_basis": "CDP request_t/finished_t seconds recorded by the browser receipt; missing terminal keys mean no terminal observation in that receipt.",
+    "browser_timeline": [
+      {
+        "actor": "staff",
+        "path": "/admin2/",
+        "method": "GET",
+        "action": null,
+        "request_t": 95.195934,
+        "status": 200,
+        "mime_type": "text/html",
+        "response_t": 95.305501,
+        "cache_control": "no-store, private",
+        "finished_t": 95.304487
+      },
+      {
+        "actor": "staff",
+        "path": "/admin2/api/dash",
+        "method": "GET",
+        "action": null,
+        "request_t": 95.466731,
+        "status": 200,
+        "mime_type": "application/json",
+        "response_t": 95.699253,
+        "cache_control": "no-store",
+        "finished_t": 95.696335
+      },
+      {
+        "actor": "staff",
+        "path": "/admin2/api/dash",
+        "method": "GET",
+        "action": "badges",
+        "request_t": 95.468302
+      },
+      {
+        "actor": "staff",
+        "path": "/admin2/api/dash",
+        "method": "GET",
+        "action": null,
+        "request_t": 95.519816,
+        "status": 200,
+        "mime_type": "application/json",
+        "response_t": 95.749144,
+        "cache_control": "no-store",
+        "finished_t": 95.74851
+      },
+      {
+        "actor": "staff",
+        "path": "/admin2/api/dash-shop",
+        "method": "GET",
+        "action": "orders",
+        "request_t": 95.570728
+      },
+      {
+        "actor": "staff",
+        "path": "/admin2/api/sec",
+        "method": "GET",
+        "action": null,
+        "request_t": 95.577753
+      },
+      {
+        "actor": "staff",
+        "path": "/admin2/",
+        "method": "GET",
+        "action": null,
+        "request_t": 95.678185,
+        "status": 200,
+        "mime_type": "text/html",
+        "response_t": 95.786259,
+        "cache_control": "no-store, private",
+        "finished_t": 95.786232
+      }
+    ],
+    "confirmed": "Second native Orders navigation starts while first-document requests have no observed terminal or finish later.",
+    "inference": "The redundant navigation can interrupt first-document native replies and is a plausible contributor to the gateway response-write failure.",
+    "not_proven": "Exact TLS/SSL exception class, reason and request-to-navigation causal identity were not retained in 002; UNCLASSIFIED is not retrospectively relabeled."
+  },
+  "probe_correction_prepared": {
+    "probe": {
+      "path": "appearance/browser_probe.py",
+      "bytes": 27275,
+      "sha256": "d03efc0da722ef0b5c452b99be91ec6df41dacbb19d982fdb2344a8bb1d7fe24"
+    },
+    "status": "PREPARED_NOT_EXECUTED",
+    "change": "Reuse only exact origin, authenticated non-login native root, /admin2/, query ?s=shop_orders with no extra parameters, empty fragment; otherwise previous native GET. Record bounded navigation decision.",
+    "application_changed": false,
+    "CSS_JS_application_changed": false,
+    "readiness_settle_snapshot_JS_identical_to_002": true,
+    "mask_png_and_same_layout_AST_identical_to_002": true,
+    "readiness_checks_relaxed": false
+  },
+  "limits": [
+    "QA747003 historical mobile overlap is not retrospectively assigned a proven cause.",
+    "002 establishes actual transition completion, but not approved green theme or exact accepted visual reference.",
+    "The responsive viewport uses desktop Chrome/mouse, not a physical phone.",
+    "The scenario aggregate remains BLOCKED until the test gateway failure is resolved and narrowly rechecked; no error is ignored."
+  ],
+  "software_installations": 0,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0
+}

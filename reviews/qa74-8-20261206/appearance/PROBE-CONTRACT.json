@@ -1,0 +1,154 @@
+{
+  "schema": "viksale.qa748.appearance-source/v1",
+  "checked_at_utc": "2026-12-05T22:00:43.896241+00:00",
+  "checked_at_moscow": "2026-12-06T01:00:43.896241+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "baseline_candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "scope": "READ_ONLY_PINNED_LOCAL_SOURCES_AND_PREPARED_BROWSER_PROBE",
+  "runtime_executed": true,
+  "candidate_changed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "status": "PASS_SCOPED_RUNTIME_003",
+  "file": "browser_probe.py",
+  "bytes": 27275,
+  "sha256": "d03efc0da722ef0b5c452b99be91ec6df41dacbb19d982fdb2344a8bb1d7fe24",
+  "entrypoint": "run_probe(command, *, origin, output_dir, candidate_tree_sha256, viewport_setter=None, viewport_method=..., timeout_ms=15000)",
+  "driver_contract": "command(method, session-relative-path, payload) returns unpacked W3C value; existing owned authenticated session only.",
+  "native_get": "/admin2/?s=shop_orders",
+  "native_selectors": {
+    "active_menu": "a.vd-item[data-key=\"shop_orders\"][aria-current=\"page\"]",
+    "loaded_table": "#vdContent .vds-list .vd-tw > table.vd-table > tbody",
+    "row": "tr[tabindex=\"0\"]",
+    "empty_state": ".vds-empty",
+    "loading": "p.vd-mute with exact source loading message",
+    "error": ".vd-note--bad,.vd-note--info",
+    "sidebar": "#vdSide",
+    "content": "#vdContent"
+  },
+  "css_contract": {
+    "expected_paths": [
+      "/admin2/assets/vs-dash.min.css",
+      "/admin2/assets/vs-dash-acc.css",
+      "/admin2/assets/vs-dash-receipts.css",
+      "/admin2/assets/vs-dash-rates-expiry.css",
+      "/admin2/assets/vs-dash-anim.min.css",
+      "/admin2/assets/vs-dash-kit.min.css",
+      "/admin2/assets/vs-dash-vip.min.css",
+      "/admin2/assets/vs-dash-docs.min.css",
+      "/admin2/assets/vs-dash-shop.min.css",
+      "/admin2/assets/vs-dash-shopmoney.css",
+      "/css/vs-suggest.min.css",
+      "/css/vs-pick.min.css",
+      "/css/vs-catpick.min.css",
+      "/admin2/assets/vs-dash-dicts.min.css",
+      "/admin2/assets/vs-dash-business.min.css",
+      "/admin2/assets/vs-dash-suggest.min.css",
+      "/admin2/assets/vs-dash-citysuggest.min.css",
+      "/css/vs-travel.min.css"
+    ],
+    "all_18_required": true,
+    "readable_cssom_required": true,
+    "resource_responseEnd_positive_required": true,
+    "document_complete_required": true,
+    "fonts_loaded_required": true,
+    "byte_identity": "Verified by root runtime static-source receipts, not claimed by CSSOM."
+  },
+  "settling": {
+    "finite_animation_finished_promises": true,
+    "transitionend_cancel_events_observed": true,
+    "geometry_checked_each_animation_frame": true,
+    "consecutive_stable_frames": 4,
+    "geometry_epsilon_css_px": 0.25,
+    "deadline_ms": 15000,
+    "deadline_is_failure_bound_not_sleep": true,
+    "infinite_decorative_animations": "record and ignore if keyframes do not affect layout",
+    "infinite_layout_animations": "BLOCKED",
+    "reduced_motion": "observe existing state, do not force"
+  },
+  "viewports": [
+    {
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "viewport_receipt": "actual innerWidth/innerHeight required; ChromeDriver device metrics desktop responsive/mouse is not a physical phone",
+  "layout_checks": [
+    "closed menu flag",
+    "sidebar visible intersection",
+    "sidebar/content overlap",
+    "elementFromPoint samples",
+    "document horizontal overflow",
+    "native table internal horizontal scroll measured separately",
+    "same readiness/geometry immediately before and after screenshot"
+  ],
+  "privacy": {
+    "method": "W3C PNG in RAM; stdlib PNG decoding and opaque rectangles; only masked output written",
+    "contact_values_exported": false,
+    "raw_html_exported": false,
+    "unmasked_png_written": false,
+    "application_DOM_or_styles_changed": false,
+    "mask_color": "#FF00FF",
+    "masking_limit": "fail closed on unsupported PNG, viewport mismatch, oversized image or privacy scan bound"
+  },
+  "possible_pass": "settled native Orders CSS/layout/capture only",
+  "excluded_acceptance": [
+    "approved green theme",
+    "approved exact visual reference",
+    "full metric schema",
+    "physical phone",
+    "production installation"
+  ],
+  "candidate_changes": [],
+  "native_shop_api_aliases": [
+    "/api/v7/admin/dash-shop",
+    "/admin2/api/dash-shop"
+  ],
+  "native_shop_api_alias_condition": "Native _layout selects /admin2/api only when vsdFlag('iso',false); both require exact same origin.",
+  "native_orders_completed_resource_required": true,
+  "capture_stability_fields": [
+    "viewport",
+    "menu_open",
+    "sidebar transform",
+    "scroll",
+    "all element rects",
+    "document_overflow_x",
+    "table_scroll"
+  ],
+  "revision_updated_at_utc": "2026-12-05T22:32:37.463680+00:00",
+  "native_navigation": {
+    "reuse_current_document_only_if": [
+      "exact supplied origin",
+      "native [data-vd-root]:not([data-login]) present and no [data-login]",
+      "location.pathname equals /admin2/",
+      "location.search equals ?s=shop_orders exactly",
+      "empty location.hash"
+    ],
+    "otherwise": "Existing native same-origin GET /admin2/?s=shop_orders",
+    "receipt": "navigation decision, same-origin/guard boolean, exact-route boolean, whether native GET performed; no raw unknown query emitted",
+    "resource_timeline_cleared": false,
+    "all_existing_readiness_checks_preserved": true
+  },
+  "prior_runtime_002": {
+    "probe": {
+      "path": "runtime/revisions/002/appearance_probe.py",
+      "bytes": 26485,
+      "sha256": "336eb6bb80a18be93712e83c48d766ca6e22feba4c731846d06dc8b3ae120a0c"
+    },
+    "appearance_status": "PASS",
+    "scenario_status": "BLOCKED",
+    "receipt": "RUNTIME-002-DIAGNOSIS.json"
+  },
+  "runtime_003": {
+    "receipt": "RUNTIME-003-RESULT.json",
+    "executed_by": "root",
+    "probe_sha256": "d03efc0da722ef0b5c452b99be91ec6df41dacbb19d982fdb2344a8bb1d7fe24",
+    "appearance_status": "PASS",
+    "scenario_status": "PASS",
+    "green_reference_status": "BLOCKED"
+  }
+}

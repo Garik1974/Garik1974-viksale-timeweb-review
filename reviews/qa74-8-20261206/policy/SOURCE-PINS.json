@@ -1,0 +1,126 @@
+{
+  "schema": "viksale.qa748.policy-source-pins/v1",
+  "status": "PASS",
+  "baseline_report_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "baseline_candidate_commit": "d73ce56fdaad3289db40def536579aef23e077d8",
+  "baseline_candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "lineage": {
+    "qa65_outer": {
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0"
+    },
+    "qa65_full136_inner": {
+      "bytes": 1294689,
+      "sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7"
+    },
+    "qa65_assembly_member": {
+      "path": "review/p55-p59/QA65-P55-P59-NATIVE-PINNED-ASSEMBLY.json",
+      "bytes": 45482,
+      "sha256": "a00364426708771ae339fdc7fac535e6327981eaad6ea138ce27e299568dae03"
+    },
+    "qa33_zip": {
+      "bytes": 1455184,
+      "sha256": "d50084e1d29b1a1a85c1edb7f58bd418b5ac111801e25f0375470a23fdada221"
+    },
+    "qa33_contracts_member": {
+      "path": "evidence/contracts.json",
+      "bytes": 8605,
+      "sha256": "7c9cf3759838409cddace6c2ae2caca3164b3a91e7b684115d58fa73075e05f2"
+    },
+    "origin_repository": "Garik1974/COPY-VikSale",
+    "origin_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48"
+  },
+  "native_policy_sources": [
+    {
+      "path": "api/v7/admin-login.php",
+      "bytes": 17161,
+      "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02",
+      "source": "QA65_OUTER!extras/p55-source-136.zip",
+      "baseline_candidate_pin_matches": true
+    },
+    {
+      "path": "lib/dash/VsAdminGuard.php",
+      "bytes": 84770,
+      "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b",
+      "source": "QA65_OUTER!extras/p55-source-136.zip",
+      "baseline_candidate_pin_matches": true
+    },
+    {
+      "path": "lib/dash/VsDashAccess.php",
+      "bytes": 42969,
+      "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18",
+      "source": "QA65_OUTER!extras/p55-source-136.zip",
+      "baseline_candidate_pin_matches": true
+    }
+  ],
+  "old_scope_DDL": {
+    "member": "inputs/ddl/qa58/vs_dash_login_codes.sql",
+    "bytes": 585,
+    "sha256": "14d6c99ccc37062223ac9b9ccb4953cacd379e9984769df87f1590cd102e021c",
+    "scope_values": [
+      "admin",
+      "journal",
+      "accounting",
+      "login",
+      "confirm"
+    ],
+    "supports_device": false
+  },
+  "historically_read_origin_files": [
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "git_blob": "cc34305f54416b603d3b0113f5174ae1a52263cd",
+      "bytes": 15805,
+      "sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+      "evidence": "Reused exact published ORIGIN-SEARCH receipt, not a new origin read"
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/sec59_install.sql",
+      "git_blob": "2f638a9e82f254d9595b28c26c49f95544d850ed",
+      "bytes": 10044,
+      "sha256": "176cde7c43ae2de54ca39c2831b0de113a55458f7d90ba3dda326e96887598d7",
+      "evidence": "Reused exact published ORIGIN-SEARCH receipt, not a new origin read"
+    },
+    {
+      "path": "47_Регистрация — промокод друга и «Бизнес»/1_Файлы_для_сайта/sql/registration_18-10_sms_email_install.sql",
+      "git_blob": "50ee35ec2d30e00f1aed51a92999fee305936285",
+      "bytes": 4204,
+      "sha256": "c83e1c867de19c355dd5555db083f6227cd63e58ae2a26dc0704dc1e649132ca",
+      "evidence": "Reused exact published ORIGIN-SEARCH receipt, not a new origin read"
+    },
+    {
+      "path": "13_Управление профилем/1_Файлы_для_сайта/sql/profile_install.sql",
+      "git_blob": "28d5d07b8fa44499045ac8e9385eb443ce10cb79",
+      "bytes": 4686,
+      "sha256": "229cf74f61f8771dd2a45a81f9febed4e4906c9da96b7c404788003334c68754",
+      "evidence": "Reused exact published ORIGIN-SEARCH receipt, not a new origin read"
+    },
+    {
+      "path": "16_Безопасность/1_Файлы_для_сайта/sql/security_install.sql",
+      "git_blob": "518c5fd51aae4d7a5788921e306c053f7ef01d61",
+      "bytes": 4052,
+      "sha256": "192ea235cbc5c9e1197f59e4636704547796291b3fbcc36270e066c5e68d2a44",
+      "evidence": "Reused exact published ORIGIN-SEARCH receipt, not a new origin read"
+    }
+  ],
+  "unchanged_test_transport": {
+    "native_observer_sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482",
+    "mail_receiver_sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a",
+    "staff_login_code_caller_required": "vsdCodeSend",
+    "owner_device_sender_supported_by_current_binding": false
+  },
+  "coverage_receipts": [
+    {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/device/FINDINGS.json",
+      "sha256": "d474c89762ceb5d3da7727ec8f65cc3220e596deab6f9fc98cc82b40622423d0"
+    },
+    {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/device/ORIGIN-SEARCH.json",
+      "sha256": "39a5068c616baea6709b6eeed0a83f7308331756c9dbdc3bd210afc99219ba6f"
+    },
+    {
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2bf5173aaf7e85de7754b29c79cacfb7645771a2/reviews/qa74-7-20261205/independent/DEVICE-HOSTING-CROSS-REVIEW.json",
+      "sha256": "6b6999f67f4722ec64fa857aec525ac1f692d01c0a997ddf70c2f2b59bf4fc6c"
+    }
+  ]
+}

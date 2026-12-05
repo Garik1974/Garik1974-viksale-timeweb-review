@@ -1,0 +1,55 @@
+{
+  "schema": "viksale.qa748.appearance-source/v1",
+  "checked_at_utc": "2026-12-05T22:00:43.896241+00:00",
+  "checked_at_moscow": "2026-12-06T01:00:43.896241+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "baseline_candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "scope": "READ_ONLY_PINNED_LOCAL_SOURCES_AND_PREPARED_BROWSER_PROBE",
+  "runtime_executed": false,
+  "candidate_changed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "status": "PASS_STATIC_PREPARATION_ONLY",
+  "probe": {
+    "path": "browser_probe.py",
+    "bytes": 27275,
+    "sha256": "d03efc0da722ef0b5c452b99be91ec6df41dacbb19d982fdb2344a8bb1d7fe24"
+  },
+  "checks": [
+    {
+      "check": "Python AST parse",
+      "status": "PASS"
+    },
+    {
+      "check": "All three existing JS function bodies and the new inline initial-page guard parsed with existing Node via stdin",
+      "status": "PASS"
+    },
+    {
+      "check": "PNG masker on pinned QA747003 real Chrome desktop PNG with known hash; dimensions and selected opaque magenta pixels verified",
+      "status": "PASS",
+      "derived_image_persisted": false
+    },
+    {
+      "check": "SHARED_JS, SETTLE_JS and SNAPSHOT_JS are byte-identical to frozen 002; mask_png and _same_layout AST unchanged",
+      "status": "PASS"
+    }
+  ],
+  "browser_or_application_executed": false,
+  "limitations": [
+    "Current conditional-navigation revision was executed by root in 003 and passed its narrow scenario; source/green/reference/full metrics acceptance remains bounded separately. Frozen 002 retains its original BLOCKED status.",
+    "An initial Node check of temporary .js-check filenames failed on unsupported filename extension; stdin syntax checks then passed. No source was changed to suppress a syntax error."
+  ],
+  "review_corrections": [
+    "Require positive completed same-origin native Orders ResourceTiming in readiness.",
+    "Compare document_overflow_x and table_scroll as well as rectangles before/after capture and while settling.",
+    "After observed redundant 002 navigation, reuse an already exact native Orders document; preserve native completion and layout gates."
+  ],
+  "revision_validated_at_utc": "2026-12-05T22:32:37.463680+00:00",
+  "revision_validated_at_moscow": "2026-12-06T01:32:37.463680+03:00",
+  "runtime_review_003": {
+    "receipt": "RUNTIME-003-RESULT.json",
+    "executed_by": "root",
+    "current_probe_matches_executed_bundle": true,
+    "status": "PASS_SCOPED_RUNTIME"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "schema": "viksale.qa748.observed-resource-gaps/v1",
+  "reviewed_at_utc": "2026-12-05T22:32:37.463680+00:00",
+  "reviewed_at_moscow": "2026-12-06T01:32:37.463680+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "execution_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+  "result_commit": "31dcc4785823ee4faabbd157b32e829148c6b627",
+  "workflow_run_id": 47576743571,
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "primary": {
+    "path": "evidence/002/p59/QA748-SCENARIO.json",
+    "bytes": 163915,
+    "sha256": "ac65ff7212abc5d5b7e515ca645cd65631e3d73c179bb46dc3ed86b3f8f5a7ad"
+  },
+  "started_utc": "2026-12-05T22:26:00.654382+00:00",
+  "started_moscow": "2026-12-06T01:26:00.654382+03:00",
+  "finished_utc": "2026-12-05T22:26:12.521693+00:00",
+  "finished_moscow": "2026-12-06T01:26:12.521693+03:00",
+  "scenario_status": "BLOCKED",
+  "runtime_executed_by": "root-owned isolated existing-component runner",
+  "runtime_executed_by_this_reviewer": false,
+  "scope": "Bounded observed native requests in existing 002 receipts; not a new whole-source search.",
+  "observations": [
+    {
+      "case": "baseline-race",
+      "primary": {
+        "path": "evidence/002/baseline-race/QA748-SCENARIO.json",
+        "bytes": 116359,
+        "sha256": "8dc9088956227cbf799d4be4e2d54e9611ab9339947b41f97bc1418f642c23f6"
+      },
+      "resource_path": "/assets/auth-original/original-shell.css",
+      "http": 404,
+      "actors": [
+        "customer"
+      ]
+    },
+    {
+      "case": "baseline-race",
+      "primary": {
+        "path": "evidence/002/baseline-race/QA748-SCENARIO.json",
+        "bytes": 116359,
+        "sha256": "8dc9088956227cbf799d4be4e2d54e9611ab9339947b41f97bc1418f642c23f6"
+      },
+      "resource_path": "/assets/auth-original/theme-button.js",
+      "http": 404,
+      "actors": [
+        "customer"
+      ]
+    },
+    {
+      "case": "baseline-race",
+      "primary": {
+        "path": "evidence/002/baseline-race/QA748-SCENARIO.json",
+        "bytes": 116359,
+        "sha256": "8dc9088956227cbf799d4be4e2d54e9611ab9339947b41f97bc1418f642c23f6"
+      },
+      "resource_path": "/favicon.ico",
+      "http": 404,
+      "actors": [
+        "customer"
+      ]
+    },
+    {
+      "case": "baseline-race",
+      "primary": {
+        "path": "evidence/002/baseline-race/QA748-SCENARIO.json",
+        "bytes": 116359,
+        "sha256": "8dc9088956227cbf799d4be4e2d54e9611ab9339947b41f97bc1418f642c23f6"
+      },
+      "resource_path": "/assets/img/favicon/favicon.ico",
+      "http": 404,
+      "actors": [
+        "customer"
+      ]
+    },
+    {
+      "case": "candidate-race",
+      "primary": {
+        "path": "evidence/002/candidate-race/QA748-SCENARIO.json",
+        "bytes": 113433,
+        "sha256": "64d00c5eeb298c7a8524f2ffa534b9ae3ccb8c8b04abbfa3a89ef3ca0e99ba5c"
+      },
+      "resource_path": "/assets/auth-original/original-shell.css",
+      "http": 404,
+      "actors": [
+        "customer"
+      ]
+    },
+    {
+      "case": "candidate-race",
+      "primary": {
+        "path": "evidence/002/candidate-race/QA748-SCENARIO.json",
+        "bytes": 113433,
+        "sha256": "64d00c5eeb298c7a8524f2ffa534b9ae3ccb8c8b04abbfa3a89ef3ca0e99ba5c"
+      },
+      "resource_path": "/assets/auth-original/theme-button.js",
+      "http": 404,
+      "actors": [
+        "customer"
+      ]
+    },
+    {
+      "case": "candidate-race",
+      "primary": {
+        "path": "evidence/002/candidate-race/QA748-SCENARIO.json",
+        "bytes": 113433,
+        "sha256": "64d00c5eeb298c7a8524f2ffa534b9ae3ccb8c8b04abbfa3a89ef3ca0e99ba5c"
+      },
+      "resource_path": "/favicon.ico",
+      "http": 404,
+      "actors": [
+        "customer"
+      ]
+    },
+    {
+      "case": "candidate-race",
+      "primary": {
+        "path": "evidence/002/candidate-race/QA748-SCENARIO.json",
+        "bytes": 113433,
+        "sha256": "64d00c5eeb298c7a8524f2ffa534b9ae3ccb8c8b04abbfa3a89ef3ca0e99ba5c"
+      },
+      "resource_path": "/assets/img/favicon/favicon.ico",
+      "http": 404,
+      "actors": [
+        "customer"
+      ]
+    },
+    {
+      "case": "p59",
+      "primary": {
+        "path": "evidence/002/p59/QA748-SCENARIO.json",
+        "bytes": 163915,
+        "sha256": "ac65ff7212abc5d5b7e515ca645cd65631e3d73c179bb46dc3ed86b3f8f5a7ad"
+      },
+      "resource_path": "/favicon.ico",
+      "http": 404,
+      "actors": [
+        "staff"
+      ]
+    },
+    {
+      "case": "summary",
+      "primary": {
+        "path": "evidence/002/summary/QA748-SCENARIO.json",
+        "bytes": 143375,
+        "sha256": "d9a3c6b6ca166572889ec649b9ed9b0f38936784ecba3eb8ce5af392d4405102"
+      },
+      "resource_path": "/assets/img/favicon/favicon.ico",
+      "http": 404,
+      "actors": [
+        "customer",
+        "guest"
+      ]
+    },
+    {
+      "case": "summary",
+      "primary": {
+        "path": "evidence/002/summary/QA748-SCENARIO.json",
+        "bytes": 143375,
+        "sha256": "d9a3c6b6ca166572889ec649b9ed9b0f38936784ecba3eb8ce5af392d4405102"
+      },
+      "resource_path": "/assets/auth-original/original-shell.css",
+      "http": 404,
+      "actors": [
+        "customer"
+      ]
+    },
+    {
+      "case": "summary",
+      "primary": {
+        "path": "evidence/002/summary/QA748-SCENARIO.json",
+        "bytes": 143375,
+        "sha256": "d9a3c6b6ca166572889ec649b9ed9b0f38936784ecba3eb8ce5af392d4405102"
+      },
+      "resource_path": "/assets/auth-original/theme-button.js",
+      "http": 404,
+      "actors": [
+        "customer"
+      ]
+    },
+    {
+      "case": "summary",
+      "primary": {
+        "path": "evidence/002/summary/QA748-SCENARIO.json",
+        "bytes": 143375,
+        "sha256": "d9a3c6b6ca166572889ec649b9ed9b0f38936784ecba3eb8ce5af392d4405102"
+      },
+      "resource_path": "/favicon.ico",
+      "http": 404,
+      "actors": [
+        "customer",
+        "staff"
+      ]
+    }
+  ],
+  "interpretation": "Two known auth resources and two favicon routes returned 404 in named scenarios. No body/provenance for either favicon was newly established.",
+  "new_source_reads": 0,
+  "replacement_assets_added": false,
+  "source_or_reference_gaps_closed": 0
+}

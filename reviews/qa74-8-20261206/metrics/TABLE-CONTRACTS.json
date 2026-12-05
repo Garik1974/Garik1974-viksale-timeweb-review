@@ -1,0 +1,669 @@
+{
+  "schema": "viksale.qa748.metrics-source/v1",
+  "checked_at_utc": "2026-12-05T22:11:22.000Z",
+  "checked_at_moscow": "2026-12-06T01:11:22.000+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "environment": "READ_ONLY_APPROVED_SOURCE_LINEAGE_AND_LOCAL_BASELINE",
+  "candidate_changed": false,
+  "SQL_executed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "PASS_PARTIAL_NATIVE_DDL_DISCOVERY",
+  "rows": [
+    {
+      "table": "vs_dash_online",
+      "required_columns": [
+        "sh",
+        "is_user",
+        "last_seen"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+          "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+          "git_blob": "cc34305f54416b603d3b0113f5174ae1a52263cd",
+          "required_columns": [
+            {
+              "column": "sh",
+              "declared": true,
+              "source_declaration": "sh         BINARY(16)       NOT NULL,"
+            },
+            {
+              "column": "is_user",
+              "declared": true,
+              "source_declaration": "is_user    TINYINT(1)       NOT NULL DEFAULT 0,"
+            },
+            {
+              "column": "last_seen",
+              "declared": true,
+              "source_declaration": "last_seen  INT UNSIGNED     NOT NULL,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (sh), KEY ix_seen (last_seen)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "vs_dash_seen_day",
+      "required_columns": [
+        "day",
+        "user_id"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+          "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+          "git_blob": "cc34305f54416b603d3b0113f5174ae1a52263cd",
+          "required_columns": [
+            {
+              "column": "day",
+              "declared": true,
+              "source_declaration": "day      DATE             NOT NULL,"
+            },
+            {
+              "column": "user_id",
+              "declared": true,
+              "source_declaration": "user_id  BIGINT UNSIGNED  NOT NULL,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (day, user_id)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "vs_dash_ad_src",
+      "required_columns": [
+        "ad_id",
+        "user_id",
+        "net_h",
+        "created_at"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+          "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+          "git_blob": "cc34305f54416b603d3b0113f5174ae1a52263cd",
+          "required_columns": [
+            {
+              "column": "ad_id",
+              "declared": true,
+              "source_declaration": "ad_id      BIGINT UNSIGNED  NOT NULL,"
+            },
+            {
+              "column": "user_id",
+              "declared": true,
+              "source_declaration": "user_id    BIGINT UNSIGNED  NOT NULL,"
+            },
+            {
+              "column": "net_h",
+              "declared": true,
+              "source_declaration": "net_h      BINARY(8)        NOT NULL,"
+            },
+            {
+              "column": "created_at",
+              "declared": true,
+              "source_declaration": "created_at DATETIME         NOT NULL,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (ad_id), KEY ix_net (created_at, net_h), KEY ix_user (created_at, user_id)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "vs_dash_cache",
+      "required_columns": [
+        "k",
+        "v",
+        "at"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+          "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+          "git_blob": "cc34305f54416b603d3b0113f5174ae1a52263cd",
+          "required_columns": [
+            {
+              "column": "k",
+              "declared": true,
+              "source_declaration": "k           VARCHAR(64)  NOT NULL,"
+            },
+            {
+              "column": "v",
+              "declared": true,
+              "source_declaration": "v           MEDIUMTEXT   NOT NULL,"
+            },
+            {
+              "column": "at",
+              "declared": true,
+              "source_declaration": "at          INT UNSIGNED NOT NULL,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (k)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "vs_bots",
+      "required_columns": [
+        "title",
+        "package",
+        "enabled",
+        "fails_in_row"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "56_Управление ботами и нейросети/1_Файлы_для_сайта/sql/bots56_install.sql",
+          "source_sha256": "3b94e9eefeda823aa0bd3830aa319a14ad5e3d9852ad132b534b63b072dc0b19",
+          "git_blob": "327fd5fc08f4dce48941bd2512807fc1b3c8e3ed",
+          "required_columns": [
+            {
+              "column": "title",
+              "declared": true,
+              "source_declaration": "title           VARCHAR(80)  NOT NULL,"
+            },
+            {
+              "column": "package",
+              "declared": true,
+              "source_declaration": "package         VARCHAR(8)   NOT NULL DEFAULT '',"
+            },
+            {
+              "column": "enabled",
+              "declared": true,
+              "source_declaration": "enabled         TINYINT(1)   NOT NULL DEFAULT 1,"
+            },
+            {
+              "column": "fails_in_row",
+              "declared": true,
+              "source_declaration": "fails_in_row    SMALLINT UNSIGNED NOT NULL DEFAULT 0,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (id), UNIQUE KEY uq_code (code), KEY idx_next (enabled, next_run_at)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "vs_admin_notify",
+      "required_columns": [
+        "id",
+        "title",
+        "text",
+        "link",
+        "severity",
+        "roles_json"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/admin_notify_install.sql",
+          "source_sha256": "b6efbec9b953b621e8d17f6870086aa6ae65d58e5f6d1b1a24f3938f82cb06eb",
+          "git_blob": "d77d4d073d32f63a119a9abfc8d0eb4315358888",
+          "required_columns": [
+            {
+              "column": "id",
+              "declared": true,
+              "source_declaration": "id          BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,"
+            },
+            {
+              "column": "title",
+              "declared": true,
+              "source_declaration": "title       VARCHAR(160) NOT NULL,"
+            },
+            {
+              "column": "text",
+              "declared": true,
+              "source_declaration": "text        VARCHAR(300) NULL,"
+            },
+            {
+              "column": "link",
+              "declared": true,
+              "source_declaration": "link        VARCHAR(300) NOT NULL,"
+            },
+            {
+              "column": "severity",
+              "declared": true,
+              "source_declaration": "severity    ENUM('info','warn','bad') NOT NULL DEFAULT 'info',"
+            },
+            {
+              "column": "roles_json",
+              "declared": true,
+              "source_declaration": "roles_json  JSON NOT NULL,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (id), UNIQUE KEY uq_ref (ref), KEY idx_time (created_at)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "vs_admin_notify_read",
+      "required_columns": [
+        "notify_id",
+        "admin_id"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/admin_notify_install.sql",
+          "source_sha256": "b6efbec9b953b621e8d17f6870086aa6ae65d58e5f6d1b1a24f3938f82cb06eb",
+          "git_blob": "d77d4d073d32f63a119a9abfc8d0eb4315358888",
+          "required_columns": [
+            {
+              "column": "notify_id",
+              "declared": true,
+              "source_declaration": "notify_id   BIGINT UNSIGNED NOT NULL,"
+            },
+            {
+              "column": "admin_id",
+              "declared": true,
+              "source_declaration": "admin_id    INT UNSIGNED NOT NULL,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (notify_id, admin_id), KEY idx_admin (admin_id)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "vs_ad_native_campaigns",
+      "required_columns": [
+        "id",
+        "title",
+        "creative_id"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/native53_install.sql",
+          "source_sha256": "bc2123b5f3739a14914c7f27cb5361375e6362fc1eb260f2d55db0aebdc6afc0",
+          "git_blob": "f2053ef398f7736302ce407b27bd5d0995f6620d",
+          "required_columns": [
+            {
+              "column": "id",
+              "declared": true,
+              "source_declaration": "id              BIGINT UNSIGNED NOT NULL,"
+            },
+            {
+              "column": "title",
+              "declared": true,
+              "source_declaration": "title           VARCHAR(60) NOT NULL,"
+            },
+            {
+              "column": "creative_id",
+              "declared": true,
+              "source_declaration": "creative_id     BIGINT UNSIGNED NOT NULL,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (id), UNIQUE KEY uq_creative (creative_id), KEY idx_state (state), KEY idx_owner (owner_user_id), KEY idx_adv (advertiser_id)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "vs_ad_native_stat",
+      "required_columns": [
+        "campaign_id",
+        "bucket",
+        "clicks",
+        "shows"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/native53_install.sql",
+          "source_sha256": "bc2123b5f3739a14914c7f27cb5361375e6362fc1eb260f2d55db0aebdc6afc0",
+          "git_blob": "f2053ef398f7736302ce407b27bd5d0995f6620d",
+          "required_columns": [
+            {
+              "column": "campaign_id",
+              "declared": true,
+              "source_declaration": "campaign_id     BIGINT UNSIGNED NOT NULL,"
+            },
+            {
+              "column": "bucket",
+              "declared": true,
+              "source_declaration": "bucket          DATETIME NOT NULL,"
+            },
+            {
+              "column": "clicks",
+              "declared": true,
+              "source_declaration": "clicks          INT UNSIGNED NOT NULL DEFAULT 0,"
+            },
+            {
+              "column": "shows",
+              "declared": true,
+              "source_declaration": "shows           INT UNSIGNED NOT NULL DEFAULT 0,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (bucket, campaign_id, place_code, geo, device), KEY idx_led (ledgered, bucket), KEY idx_camp (campaign_id, bucket)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "ads_creatives",
+      "required_columns": [
+        "id",
+        "target_url"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/sql/ads41_install.sql",
+          "source_sha256": "edee3a5556736f0ab2408d779f12e605a447b377f563474450fb00874dc26df4",
+          "git_blob": "4f4385bc06f035c98ebabccfa549fb8ba10a0a74",
+          "required_columns": [
+            {
+              "column": "id",
+              "declared": true,
+              "source_declaration": "id                BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,"
+            },
+            {
+              "column": "target_url",
+              "declared": true,
+              "source_declaration": "target_url        VARCHAR(1000) NULL,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (id),",
+            "UNIQUE KEY uq_erid (erid),",
+            "KEY idx_adv (advertiser_id),",
+            "KEY idx_contract (contract_id)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        },
+        {
+          "path": "31_Бухгалтер (деньги, ВикКойны, отчёты)/1_Файлы_для_сайта/sql/accountant_install.sql",
+          "source_sha256": "8aba042fff5a48812632eeb305ddd8267a43777a79c3a7e6698e744f2a8273b4",
+          "git_blob": "807be3df69c8282b46475a992bc4f5211cd9a5e0",
+          "required_columns": [
+            {
+              "column": "id",
+              "declared": true,
+              "source_declaration": "id                BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,"
+            },
+            {
+              "column": "target_url",
+              "declared": true,
+              "source_declaration": "target_url        VARCHAR(1000) NULL,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (id),",
+            "UNIQUE KEY uq_erid (erid),",
+            "KEY idx_adv (advertiser_id),",
+            "KEY idx_contract (contract_id)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "vs_ad_campaigns",
+      "required_columns": [
+        "id",
+        "name"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/sql/ads41_install.sql",
+          "source_sha256": "edee3a5556736f0ab2408d779f12e605a447b377f563474450fb00874dc26df4",
+          "git_blob": "4f4385bc06f035c98ebabccfa549fb8ba10a0a74",
+          "required_columns": [
+            {
+              "column": "id",
+              "declared": true,
+              "source_declaration": "id              BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,"
+            },
+            {
+              "column": "name",
+              "declared": true,
+              "source_declaration": "name            VARCHAR(160) NOT NULL,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (id), KEY idx_adv (advertiser_id), KEY idx_status (status, date_to)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "vs_ad_creatives",
+      "required_columns": [
+        "id",
+        "campaign_id"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/sql/ads41_install.sql",
+          "source_sha256": "edee3a5556736f0ab2408d779f12e605a447b377f563474450fb00874dc26df4",
+          "git_blob": "4f4385bc06f035c98ebabccfa549fb8ba10a0a74",
+          "required_columns": [
+            {
+              "column": "id",
+              "declared": true,
+              "source_declaration": "id              BIGINT UNSIGNED NOT NULL,"
+            },
+            {
+              "column": "campaign_id",
+              "declared": true,
+              "source_declaration": "campaign_id     BIGINT UNSIGNED NULL,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (id), KEY idx_campaign (campaign_id)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "ad_impressions",
+      "required_columns": [
+        "creative_id",
+        "day",
+        "clicks",
+        "shows"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/sql/ads41_install.sql",
+          "source_sha256": "edee3a5556736f0ab2408d779f12e605a447b377f563474450fb00874dc26df4",
+          "git_blob": "4f4385bc06f035c98ebabccfa549fb8ba10a0a74",
+          "required_columns": [
+            {
+              "column": "creative_id",
+              "declared": true,
+              "source_declaration": "creative_id  BIGINT UNSIGNED NOT NULL,"
+            },
+            {
+              "column": "day",
+              "declared": true,
+              "source_declaration": "day          DATE NOT NULL,"
+            },
+            {
+              "column": "clicks",
+              "declared": true,
+              "source_declaration": "clicks       INT UNSIGNED NOT NULL DEFAULT 0,"
+            },
+            {
+              "column": "shows",
+              "declared": true,
+              "source_declaration": "shows        INT UNSIGNED NOT NULL DEFAULT 0,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (day, creative_id, slot_id),",
+            "KEY idx_creative_day (creative_id, day)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        },
+        {
+          "path": "31_Бухгалтер (деньги, ВикКойны, отчёты)/1_Файлы_для_сайта/sql/accountant_install.sql",
+          "source_sha256": "8aba042fff5a48812632eeb305ddd8267a43777a79c3a7e6698e744f2a8273b4",
+          "git_blob": "807be3df69c8282b46475a992bc4f5211cd9a5e0",
+          "required_columns": [
+            {
+              "column": "creative_id",
+              "declared": true,
+              "source_declaration": "creative_id  BIGINT UNSIGNED NOT NULL,"
+            },
+            {
+              "column": "day",
+              "declared": true,
+              "source_declaration": "day          DATE NOT NULL,"
+            },
+            {
+              "column": "clicks",
+              "declared": true,
+              "source_declaration": "clicks       INT UNSIGNED NOT NULL DEFAULT 0,"
+            },
+            {
+              "column": "shows",
+              "declared": true,
+              "source_declaration": "shows        INT UNSIGNED NOT NULL DEFAULT 0,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (day, creative_id, slot_id),",
+            "KEY idx_creative_day (creative_id, day)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    },
+    {
+      "table": "vsg_stat_day",
+      "required_columns": [
+        "day",
+        "section",
+        "sec",
+        "visitors"
+      ],
+      "status": "PASS_SOURCE_COLUMNS_FOUND",
+      "sources": [
+        {
+          "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+          "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+          "git_blob": "4379d2a0134d326322402c8481633e9c293ddc5d",
+          "required_columns": [
+            {
+              "column": "day",
+              "declared": true,
+              "source_declaration": "day      DATE        NOT NULL,"
+            },
+            {
+              "column": "section",
+              "declared": true,
+              "source_declaration": "section  VARCHAR(24) NOT NULL,"
+            },
+            {
+              "column": "sec",
+              "declared": true,
+              "source_declaration": "sec      BIGINT UNSIGNED NOT NULL DEFAULT 0,"
+            },
+            {
+              "column": "visitors",
+              "declared": true,
+              "source_declaration": "visitors INT UNSIGNED NOT NULL DEFAULT 0,"
+            }
+          ],
+          "compatible_required_columns": true,
+          "source_form": "NATIVE_CREATE_TABLE_DEFINITION",
+          "executed": false,
+          "key_declarations": [
+            "PRIMARY KEY (day, section)"
+          ],
+          "compatibility_scope": "Required reader column declarations and keys recorded; not a full executable module schema/runtime compatibility approval."
+        }
+      ]
+    }
+  ],
+  "missing_base_tables": [
+    "ads",
+    "vs_orders"
+  ],
+  "existing_fixture_table": "users",
+  "scope_limit": "Only Today metric SQL required columns assessed; native complete scripts contain other modules/settings and are not an executable fixture or approved migration bundle. No source body or table was generated to fill a gap."
+}

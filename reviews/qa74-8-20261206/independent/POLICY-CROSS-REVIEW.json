@@ -1,0 +1,226 @@
+{
+  "schema": "viksale.qa748.policy-cross-review/v1",
+  "status": "PASS_DOCUMENTARY_SCOPE_WITH_RUNTIME_BLOCKERS_PRESERVED",
+  "reviewer": "/root/panel",
+  "policy_author": "/root/device",
+  "checked_at_utc": "2026-12-05T22:05:53.816914+00:00",
+  "checked_at_moscow": "2026-12-06T01:05:53.816914+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "reviewed_files": [
+    {
+      "path": "policy/MISSING-INPUTS.json",
+      "bytes": 6736,
+      "sha256": "728cb90ed877ae78adddcfb08bcdf51b972e2d00a228da3fc52d5dd07bba6ada",
+      "git_blob": "04dd7229bb477b8589c3db0f28e92cd3662b0f48"
+    },
+    {
+      "path": "policy/RECEIPT-VERIFICATION.json",
+      "bytes": 5293,
+      "sha256": "11d7a2914cbf5a04e71b97da4cf0b7a888a52fb5a0c5fd1109dfdd91ecb44509",
+      "git_blob": "5e198a1a27443d063ed075e306bc938e3906da5c"
+    },
+    {
+      "path": "policy/REMOTE-READBACK.json",
+      "bytes": 3143,
+      "sha256": "7be869e00154e9ce47ad307b52cc0c42fb2c085ca7d6ca0ceafd61df5c27a2e0",
+      "git_blob": "892ed8bf433ca448ea424ad4684eee8c52891748"
+    },
+    {
+      "path": "policy/REPORT.md",
+      "bytes": 11539,
+      "sha256": "29c90a0ac44736fd2cf8983f6b40bed763b76d20cdca8e259d07bce4da5403b5",
+      "git_blob": "46d7c8fd7ec5c66b0111e530314e6ec8c79ed103"
+    },
+    {
+      "path": "policy/SHA256SUMS.txt",
+      "bytes": 515,
+      "sha256": "046be2ea0cb0e85ab430f40199cfb1dc4da6d3aaeadc45a9d6488471455a2bcf",
+      "git_blob": "6d0d2440cae00ec96207b6c6aee4e8c2d56b2703"
+    },
+    {
+      "path": "policy/SOURCE-PINS.json",
+      "bytes": 5620,
+      "sha256": "7d3f5fd300b73a52cc7b04556f1a6b1a04edd6b03ca75e3384d08d230cb8a60f",
+      "git_blob": "269a48696236ecb9b447eb35acdc142514acd300"
+    },
+    {
+      "path": "policy/build_policy_receipts.py",
+      "bytes": 23543,
+      "sha256": "a35633e0956602bfd60b4e38f233278e206326cf44fcd5aa18fca56d28da9444",
+      "git_blob": "868dab04a51662640e462301bb36d6b376dc5977"
+    }
+  ],
+  "baseline_comparisons": [
+    {
+      "path": "device/REPORT.md",
+      "bytes": 12835,
+      "sha256": "332fb994585f7e7279587af556cd1dedfeb77b0e846e5632cdd14e2632edc6d2",
+      "git_blob": "9b8d17016f8e1073554641045ca0d711438b1620",
+      "receipt_remote_local_agree": true,
+      "remote_read_by": "policy author; this reviewer recomputed local bytes and verified exact immutable path/pins"
+    },
+    {
+      "path": "device/FINDINGS.json",
+      "bytes": 7891,
+      "sha256": "d474c89762ceb5d3da7727ec8f65cc3220e596deab6f9fc98cc82b40622423d0",
+      "git_blob": "89651d09a950dbe501df21a321ee7478dec2038b",
+      "receipt_remote_local_agree": true,
+      "remote_read_by": "policy author; this reviewer recomputed local bytes and verified exact immutable path/pins"
+    },
+    {
+      "path": "device/ORIGIN-SEARCH.json",
+      "bytes": 25534,
+      "sha256": "39a5068c616baea6709b6eeed0a83f7308331756c9dbdc3bd210afc99219ba6f",
+      "git_blob": "34592773cbf5fe06ec0a2353059fa8362bd50bfb",
+      "receipt_remote_local_agree": true,
+      "remote_read_by": "policy author; this reviewer recomputed local bytes and verified exact immutable path/pins"
+    },
+    {
+      "path": "device/MAIL-PREFLIGHT-CONTRACT.json",
+      "bytes": 3509,
+      "sha256": "bdff81adbbb25d5606ed97887f65d232609c3c06abac2ce8a47b22776b2e0776",
+      "git_blob": "23578a6c042d1ec6a8fdbc9325e240e7bbecf22d",
+      "receipt_remote_local_agree": true,
+      "remote_read_by": "policy author; this reviewer recomputed local bytes and verified exact immutable path/pins"
+    },
+    {
+      "path": "independent/DEVICE-HOSTING-CROSS-REVIEW.json",
+      "bytes": 6600,
+      "sha256": "6b6999f67f4722ec64fa857aec525ac1f692d01c0a997ddf70c2f2b59bf4fc6c",
+      "git_blob": "dd8256cd66a4833d1397bf46f07abe03836298f5",
+      "receipt_remote_local_agree": true,
+      "remote_read_by": "policy author; this reviewer recomputed local bytes and verified exact immutable path/pins"
+    },
+    {
+      "path": "independent/DEVICE-HOSTING-ORIGIN-READBACK.json",
+      "bytes": 1532,
+      "sha256": "22d52ebcec84e45d63f7082c16cbdbceb175f668051c569d375a8cbc0c81a13f",
+      "git_blob": "4e803fb776891fd39ee181b5cd15aabfe14b561c",
+      "receipt_remote_local_agree": true,
+      "remote_read_by": "policy author; this reviewer recomputed local bytes and verified exact immutable path/pins"
+    },
+    {
+      "path": "candidate/CANDIDATE-PINS.json",
+      "bytes": 27079,
+      "sha256": "1d275d4fab0caa61742ad2eb7c135c1fc0eafedb06862769106a33328d2e21a5",
+      "git_blob": "560241ad8ac3e807b4d2ff889f5cfcf61f04d9bd",
+      "receipt_remote_local_agree": true,
+      "remote_read_by": "policy author; this reviewer recomputed local bytes and verified exact immutable path/pins"
+    },
+    {
+      "path": "evidence/003/QA747-EXECUTOR-RESULT.json",
+      "bytes": 170296,
+      "sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9",
+      "git_blob": "e3fb93ac6ff53bad94a1513fb82c1b3312ad375a",
+      "receipt_remote_local_agree": true,
+      "remote_read_by": "policy author; this reviewer recomputed local bytes and verified exact immutable path/pins"
+    }
+  ],
+  "native_policy_sources_rehashed": [
+    {
+      "path": "api/v7/admin-login.php",
+      "bytes": 17161,
+      "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02",
+      "git_blob": "0e1fc48111bd62c63113937ad2d4b63ca917d224",
+      "pin_match": true
+    },
+    {
+      "path": "lib/dash/VsAdminGuard.php",
+      "bytes": 84770,
+      "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b",
+      "git_blob": "5c4df532d747dd685624797f8defac6017c5ab4f",
+      "pin_match": true
+    },
+    {
+      "path": "lib/dash/VsDashAccess.php",
+      "bytes": 42969,
+      "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18",
+      "git_blob": "dae7c329d50462cb9879c1d15864dcfafdbe252f",
+      "pin_match": true
+    }
+  ],
+  "old_scope_DDL": {
+    "member": "inputs/ddl/qa58/vs_dash_login_codes.sql",
+    "bytes": 585,
+    "sha256": "14d6c99ccc37062223ac9b9ccb4953cacd379e9984769df87f1590cd102e021c",
+    "git_blob": "c041c9f9243be3b64529bdca083203e15040259a",
+    "scope_values": [
+      "admin",
+      "journal",
+      "accounting",
+      "login",
+      "confirm"
+    ],
+    "supports_device": false
+  },
+  "unchanged_transport_rehashed": [
+    {
+      "path": "environment/native-observer.php",
+      "bytes": 8860,
+      "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482",
+      "git_blob": "c181aebc620959d35b025117f5ec889cb5059244",
+      "pin_match": true
+    },
+    {
+      "path": "environment/mail_receiver.py",
+      "bytes": 5544,
+      "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a",
+      "git_blob": "f0170ce29e8e14653c31d015bbc570db14150673",
+      "pin_match": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "P01_PUBLISHED_RECEIPTS",
+      "status": "PASS",
+      "finding": "Eight baseline files exactly match source-author remote receipt and freshly recomputed local bytes/Git blobs; URLs pin QA747@2bf5173."
+    },
+    {
+      "id": "P02_NATIVE_DEVICE_FLOW",
+      "status": "PASS",
+      "finding": "Password/role/pass before device challenge; native device code stored before owner delivery; pending.dev chooses scope=device; successful owner code replaces own staff login OTP and native Finish records device."
+    },
+    {
+      "id": "P03_BOUNDED_ABSENCE",
+      "status": "PASS",
+      "finding": "Policy preserves prior 63-SQL/seven-directory coverage without an all-history absence claim or invented fresh complete search. Old five-value scope enum does not support device."
+    },
+    {
+      "id": "P04_SENDER_PURPOSE",
+      "status": "PASS",
+      "finding": "Original owner delivery uses a different caller chain than current vsdCodeSend-only staff binding; login alert is separately classified. No delivery/allowlist expansion claimed."
+    },
+    {
+      "id": "P05_POLICY_SCOPE",
+      "status": "PASS",
+      "finding": "Missing original policy/settings, migration, purpose-specific local receiver binding and native browser receipt remain BLOCKED. Historical synthetic fixture is not executable QA748 input."
+    },
+    {
+      "id": "P06_HISTORICAL_ORDER",
+      "status": "PASS",
+      "finding": "QA747003 unchanged source hash; explicit staff own-OTP success is not described as an original-device-policy success or new run."
+    },
+    {
+      "id": "P07_NO_INSTALL_OR_EXECUTION",
+      "status": "PASS",
+      "finding": "Documents and source identity review only; former WSL/apt runner is not assumed reusable. No policy/schema/roles/SQL/receiver edits, installs, application/browser run, Timeweb, external mail or payments performed by reviewer."
+    }
+  ],
+  "findings_requiring_correction": [],
+  "original_device_policy_acceptance": "BLOCKED",
+  "scope_exclusions": [
+    "This is not independent validation of my own QA747 historical cross-review; those two files are checked only as baseline identity receipts.",
+    "This is not review of my QA748 appearance or metrics work.",
+    "No fresh full 63-SQL search or owner-device browser execution.",
+    "Remote fetch of eight policy baseline files was done by the policy author; reviewer independently recomputed local hashes and source semantics, not duplicated the fetch."
+  ],
+  "actions": {
+    "read_only": true,
+    "changed_policy_files": 0,
+    "application_or_browser_runs": 0,
+    "installations": 0,
+    "Timeweb_requests": 0,
+    "messages_or_mail_sent": 0,
+    "payments": 0
+  }
+}

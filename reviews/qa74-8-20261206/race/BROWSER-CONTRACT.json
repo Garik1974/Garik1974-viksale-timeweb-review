@@ -1,0 +1,36 @@
+{
+  "schema": "viksale.qa748.native-fast-click-contract/v1",
+  "entry": "run_fast_navigation(command, origin=ORIGIN, product_id=32055)",
+  "command_contract": "command(method, session_relative_path, payload) returns unwrapped W3C value; endpoint examples /execute/sync,/actions",
+  "fresh_isolation": "Distinct fresh synthetic DB and new ordinarily authenticated Chrome context for baseline and candidate; no seeded sessions",
+  "same_inputs": "Only pinned native JS differs between pre/post; identical driver function/viewport/account/fixture/network policy",
+  "prerequisites": [
+    "Normal native customer OTP login through local receiver",
+    "Product SKU32055 rendered, own cart and orders initially empty",
+    "Both add and header cart controls visible and unobscured at1280x900"
+  ],
+  "action": "One W3C mouse pointer source with6 ticks: move0ms/down/up for native toCart, immediately move0ms/down/up for native cart-link; no pause or response checkpoint",
+  "timing_requirement": "Two trusted clicks; exactly1 post-click cart-set; exactly1 cart-count starting at/after that cart-set responseEnd; cartclick<count.responseEnd<=native toCart toast marker",
+  "observation": "MutationObserver records bounded native view kinds; own fixed endpoint ResourceTiming records; safe native script-error enums; no DOM text, inputs, contacts, tokens or request bodies",
+  "postconditions": [
+    "Native route /market/cart/ remains",
+    "No product DOM repaint after cart navigation, no native script error",
+    "Native data-co/order control present",
+    "Synthetic selectedSKU32055 quantity1 total1599",
+    "Root independently validates native quote HTTP200/public contract and fresh SQL cart state"
+  ],
+  "no_race_window": "BLOCKED_REQUIRED_NATIVE_RACE_WINDOW_NOT_OBSERVED, never claim regression success without measured overlap",
+  "prepost_acceptance": "Pre must reproduce native overwrite/error or exact measured stop; post must satisfy all conditions with same timing pattern",
+  "does_not_do": [
+    "No authentication injection",
+    "No direct API mutation",
+    "No network interception/fulfill",
+    "No injected .click",
+    "No waiting for native add completion before cart",
+    "No checkout/payments/mail delivery/Timeweb",
+    "No software installation"
+  ],
+  "protocol_reference": "https://www.w3.org/TR/2026/WD-webdriver2-20261126/#actions",
+  "protocol_reference_scope": "W3C pointer actions and executing script endpoints; external reference only, native behavior comes from pinned source",
+  "native_callback_marker": "Observe fixed VSL toast Товар в корзине after both clicks, emitted immediately before paintProd/guard; no source interception"
+}

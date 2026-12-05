@@ -1,0 +1,121 @@
+{
+  "schema": "viksale.qa748.metrics-source/v1",
+  "checked_at_utc": "2026-12-05T22:11:22.000Z",
+  "checked_at_moscow": "2026-12-06T01:11:22.000+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "environment": "READ_ONLY_APPROVED_SOURCE_LINEAGE_AND_LOCAL_BASELINE",
+  "candidate_changed": false,
+  "SQL_executed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "PASS_SOURCE_IDENTITY",
+  "source_lineage": [
+    {
+      "source": "QA74-5 shop/SOURCE-PINS.json@091b28cd09cf3536104310331c02996f45da9808",
+      "next": "QA65_OUTER",
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0"
+    },
+    {
+      "source": "QA65_OUTER",
+      "member": "review/p55-p59/QA65-P55-P59-NATIVE-PINNED-ASSEMBLY.json",
+      "bytes": 45482,
+      "sha256": "a00364426708771ae339fdc7fac535e6327981eaad6ea138ce27e299568dae03",
+      "next": "archives.QA33",
+      "next_sha256": "d50084e1d29b1a1a85c1edb7f58bd418b5ac111801e25f0375470a23fdada221"
+    },
+    {
+      "source": "QA33",
+      "member": "evidence/contracts.json",
+      "bytes": 8605,
+      "sha256": "7c9cf3759838409cddace6c2ae2caca3164b3a91e7b684115d58fa73075e05f2",
+      "next": "copy_source",
+      "next_value": "Garik1974/COPY-VikSale@00d76fdd0c078e675ad673cdfffe02339e819c48"
+    }
+  ],
+  "native_metric_consumers": [
+    {
+      "path": "lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "archive": "FULL136"
+    },
+    {
+      "path": "lib/dash/config59.php",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+      "archive": "FULL136"
+    },
+    {
+      "path": "bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "archive": "FULL136"
+    },
+    {
+      "path": "api/v7/lk-enter.php",
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260",
+      "archive": "FULL136"
+    }
+  ],
+  "native_entry_handler": {
+    "path": "api/v7/admin-dash.php",
+    "bytes": 29974,
+    "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0"
+  },
+  "new_origin_discovery": "REMOTE-SOURCE-READBACK.json",
+  "local_archive_search": [
+    {
+      "archive": "COMMERCE",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "pin_match": true,
+      "SQL_members_inspected": 28,
+      "CREATE_TABLE_matches": [
+        {
+          "path": "inputs/ddl/qa63-users.sql",
+          "matched_tables": [
+            "users"
+          ],
+          "bytes": 1021,
+          "sha256": "e0b7db5a86c8bcf24877588f3fc27be495afbda21ff92b5bec541e9fdfe85035"
+        }
+      ],
+      "scope": "Named .sql archive members; static discovery only."
+    },
+    {
+      "archive": "QA33",
+      "bytes": 1455184,
+      "sha256": "d50084e1d29b1a1a85c1edb7f58bd418b5ac111801e25f0375470a23fdada221",
+      "pin_match": true,
+      "SQL_members_inspected": 8,
+      "CREATE_TABLE_matches": [],
+      "scope": "Named .sql archive members; static discovery only."
+    },
+    {
+      "archive": "QA58",
+      "bytes": 139493,
+      "sha256": "485ff80c5f38f3be37cc902fd23bd1ed1997e3ac4be2a6b9dc0abb3e7e242277",
+      "pin_match": true,
+      "SQL_members_inspected": 19,
+      "CREATE_TABLE_matches": [],
+      "scope": "Named .sql archive members; static discovery only."
+    },
+    {
+      "archive": "QA55",
+      "bytes": 1590927,
+      "sha256": "339618dda564358c48d849219e30813d6e03b4bfbf176a0c44ef2cf49ff69725",
+      "pin_match": true,
+      "SQL_members_inspected": 0,
+      "CREATE_TABLE_matches": [],
+      "scope": "Named .sql archive members; static discovery only."
+    }
+  ],
+  "source_bytes_integrated": 0,
+  "raw_source_SQL_generated_or_republished": false
+}

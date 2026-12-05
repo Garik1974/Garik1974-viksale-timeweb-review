@@ -1,0 +1,50 @@
+{
+  "schema": "viksale.qa748.appearance-source/v1",
+  "checked_at_utc": "2026-12-05T22:00:43.896241+00:00",
+  "checked_at_moscow": "2026-12-06T01:00:43.896241+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "baseline_candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "scope": "READ_ONLY_PINNED_LOCAL_SOURCES_AND_PREPARED_BROWSER_PROBE",
+  "runtime_executed": false,
+  "candidate_changed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "status": "BLOCKED_SOURCE_INPUTS",
+  "items": [
+    {
+      "id": "P59_APPROVED_GREEN_THEME",
+      "required": "Exact approved original CSS/override path and SHA-256, with source lineage and dark/light token or visual approval.",
+      "known": "Pinned full136 primary palette is violet. No accepted green source identified in checked scope."
+    },
+    {
+      "id": "P55_P59_EXACT_VISUAL_REFERENCE",
+      "required": "Pinned accepted P55/P59 desktop/mobile reference images or immutable design revision with viewport/theme conditions.",
+      "known": "Current QA747 evidence is observation of candidate, not independently accepted reference."
+    },
+    {
+      "id": "AUTH_ORIGINAL_SHELL_CSS",
+      "path": "assets/auth-original/original-shell.css",
+      "required": "Original resource body and provenance/hash.",
+      "known": "Absent exact path/suffix in five checked archives; QA55 README already records gap; QA747 exact-origin404 is historical evidence."
+    },
+    {
+      "id": "AUTH_THEME_BUTTON_JS",
+      "path": "assets/auth-original/theme-button.js",
+      "required": "Original resource body and provenance/hash.",
+      "known": "Same bounded missing-source finding; no shim or replacement added."
+    },
+    {
+      "id": "OBSERVED_FAVICON_ROUTES",
+      "paths": [
+        "/favicon.ico",
+        "/assets/img/favicon/favicon.ico"
+      ],
+      "required": "Exact accepted favicon source body/route mapping and hash, or explicit accepted omission.",
+      "known": "HTTP404 observed in bounded QA748002 browser receipts; this is not a new all-history absence claim. No replacement generated or integrated.",
+      "receipt": "OBSERVED-RESOURCE-GAPS-002.json"
+    }
+  ],
+  "mobile_overlap": "QA748003 narrow scenario PASS: settled desktop and responsive mobile have zero sidebar/content overlap and zero document horizontal overflow; native empty Orders and 18 CSS loaded. Older QA747003 frame cause and exact QA748002 TLS exception remain unproven.",
+  "runtime_review_002": "RUNTIME-002-DIAGNOSIS.json",
+  "runtime_review_003": "RUNTIME-003-RESULT.json"
+}

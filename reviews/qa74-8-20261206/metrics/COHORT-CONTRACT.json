@@ -1,0 +1,137 @@
+{
+  "schema": "viksale.qa748.metrics-source/v1",
+  "checked_at_utc": "2026-12-05T22:11:22.000Z",
+  "checked_at_moscow": "2026-12-06T01:11:22.000+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "environment": "READ_ONLY_APPROVED_SOURCE_LINEAGE_AND_LOCAL_BASELINE",
+  "candidate_changed": false,
+  "SQL_executed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "PASS_MATCHING_COHORT_SOURCE_IDENTIFIED_RUNTIME_BLOCKED",
+  "consumer": {
+    "path": "lib/dash/VsDash.php",
+    "function": "vsdAverageTime",
+    "required_flags": [
+      "growth.stat",
+      "growth.stat_collect",
+      "growth.stat_time"
+    ],
+    "query": "SELECT sec, visitors FROM vsg_stat_day WHERE day = :day AND section = '_consented'",
+    "valid_denominator": "visitors >= 1",
+    "valid_numerator": "sec >= 0",
+    "absent_sample": "null with data_status=unavailable",
+    "valid_zero": "A real source cohort with visitors>=1 and sec=0 can yield numeric0; this is different from absent data."
+  },
+  "root_source_pins": [
+    {
+      "path": "lib/growth/Stat.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948",
+      "bytes": 36060,
+      "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+      "body_republished": false,
+      "consented_occurrences": 3
+    },
+    {
+      "path": "lib/growth/Core.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "020174acd982780b377117161533df22ad056c50",
+      "bytes": 21010,
+      "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+      "body_republished": false,
+      "consented_occurrences": 0
+    },
+    {
+      "path": "cron/growth-stat.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "9f4a9a4ff3b6a169f21b0959d0baa2798042504c",
+      "bytes": 2934,
+      "sha256": "ba612da2abf683586d232129e9cb1be75ade1caaa124fec5b418ac9ebf85b347",
+      "body_republished": false,
+      "consented_occurrences": 0
+    },
+    {
+      "path": "public/st.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "2062a9fbbf7368e61383b9be3ef9bdeae399f160",
+      "bytes": 8753,
+      "sha256": "e99629ea20f3f97eb49bdd376e93be1ea6525fe8da1611145713037057333b35",
+      "body_republished": false
+    },
+    {
+      "path": "assets/js/vs-stat.min.js",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "e3a7b17a85f9427e4fcec72646439cccaa875989",
+      "bytes": 2986,
+      "sha256": "924736ce6b1553a901ee264b4b535c54de66a7671c2b65fe3702bde617a69b99",
+      "body_republished": false
+    },
+    {
+      "path": "cron/_boot.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "455e517d7e00f832d7a9e55da00a622789543a3d",
+      "bytes": 1027,
+      "sha256": "3e5a40f106c2e2a0114e048c3299b6b7c73ef14f3e201530971c9a924eb1904f",
+      "body_republished": false
+    },
+    {
+      "path": "lib/growth/Social.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "384196582fbe96ada4851477aa0094474f7f6711",
+      "bytes": 24156,
+      "sha256": "bef8828114ae30341677946d8fea8f352583088ecdcf7c629af10ce2444cbf3c",
+      "body_republished": false
+    },
+    {
+      "path": "lib/growth/Yandex.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "4392a190ac9bc71dcdbfdf257d715d307451cdf8",
+      "bytes": 21218,
+      "sha256": "dea59a336141b818fa353d10865a00ce9f01dd96055e657ecb6d6a77cadd44e2",
+      "body_republished": false
+    }
+  ],
+  "rejected_packaged_variant": {
+    "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/lib/growth/Stat.php",
+    "repository": "Garik1974/COPY-VikSale",
+    "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "git_blob": "475933cc1ed0ccf71d129397c6500d298e2f8ecd",
+    "bytes": 28844,
+    "sha256": "eaa71cfdf3dbbac88a200b25efe40bb7db1f3cfe5867f53f6b0cb43ce60a0dc9",
+    "body_republished": false
+  },
+  "mismatch": "Packaged Stat.php does not contain _consented and aggregates _all. Exact-origin root Stat.php has VSG_STAT_COHORT_VERSION=1 and VSG_STAT_COHORT='_consented'; legacy spool events are not reclassified as the new cohort.",
+  "source_flow": [
+    "Native client /assets/js/vs-stat.min.js sends page/heartbeat fields and its consent c flag using server token.",
+    "Native public/st.php validates the request/token/fields, derives visitor hash only when c is present, and itself emits cv=1. Incoming browser cv is not trusted.",
+    "Root lib/growth/Stat.php uses one stat_time flag snapshot; consenting visitor population and seconds share the receipt Moscow day and versioned cohort.",
+    "Root aggregator uses transaction/locks, file hash replay markers and retires processed spool; flags/DB/spool binding remain necessary and were not executed here.",
+    "Native vsdAverageTime reads only the _consented day record and reports unavailable if flags off, SQL unavailable or no visitor population."
+  ],
+  "mandatory_loader_dependencies": "cron/_boot.php requires _lk_common plus Core/Social/Yandex/Stat. These exact root sources are pinned; optional bot registry/report integrations still depend on the target installation.",
+  "required_environment_receipt": [
+    "Effective feature flags without weakening source guards",
+    "VS_STAT_DIR outside webroot and VS_STAT_KEY purpose binding, values not exported",
+    "Exact native receiver route and client/template hook",
+    "Existing compatible DB factory/schema and owned source-compatible spool path",
+    "Closed synthetic event-only test; no cron installation or external provider calls"
+  ],
+  "current_candidate_integration": false,
+  "synthetic_SQL_or_cohort_values_invented": false,
+  "new_browser_or_collector_execution": false,
+  "source_scope_limit": "Matching named cohort producer/consumer contracts are established statically. Complete module integration, background scheduling, private settings and successful collected metrics remain unproved."
+}

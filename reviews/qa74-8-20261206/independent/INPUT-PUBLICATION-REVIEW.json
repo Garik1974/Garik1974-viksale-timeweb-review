@@ -1,0 +1,105 @@
+{
+  "schema": "viksale.qa748.input-publication-independent-review/v1",
+  "status": "PASS_EXACT_INPUTS_AND_EXECUTION_LINEAGE",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05 22:21:36 UTC",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "input_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "execution_commit": "abbae8a394e5214379e843270056e7b28ebdfcb7",
+  "execution_parent": [
+    "34fd008722d29e4439fcf76f853f04951302b502"
+  ],
+  "execution_changed_files": [
+    {
+      "path": "qa748-requests/qa748-regression-20261206-001.json",
+      "status": "added",
+      "git_blob": "772479ba33d33fe541e68cca06dc8aa9926485d1"
+    }
+  ],
+  "execution_created_at_utc": "2026-12-05T22:20:23Z",
+  "full_remote_bytes": [
+    {
+      "path": ".github/workflows/qa748-no-install.yml",
+      "bytes": 1207,
+      "sha256": "1e4afc850673931186f5ebb8bfda098b2458c37b73bde5148e0df3e4bd67e43f",
+      "git_blob": "f4e8d4b3438e36961a41e64a25a8988ec6028377",
+      "encoding": "utf-8",
+      "local_full_bytes_hash_match": true
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/dispatch.py",
+      "bytes": 7376,
+      "sha256": "e92f36ecb3e4e928ff814a8934d4a25e9615eae4c1245179ae41baaf29c0116f",
+      "git_blob": "8358894601175907e14ab9fcf84d0628da3883dc",
+      "encoding": "utf-8",
+      "local_full_bytes_hash_match": true
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/run_cases.py",
+      "bytes": 6886,
+      "sha256": "bab125f4e2026c29f3bae3df455ebfef4a53eb15af0b7d5ebcd96a60d7c92cab",
+      "git_blob": "03caccc863a6b3e566dba2749ae21a1139349412",
+      "encoding": "utf-8",
+      "local_full_bytes_hash_match": true
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-001/qa748-input.zip",
+      "bytes": 254684,
+      "sha256": "7d7d89bc56f42448f4f99307f44a641e5d3a67cf3876f1489a4f3d1f49037f4b",
+      "git_blob": "b000adbfcfc79568e534d0407b22b959b5e31013",
+      "encoding": "base64",
+      "local_full_bytes_hash_match": true
+    }
+  ],
+  "candidate_remote_bytes": [
+    {
+      "path": "candidates/qa74-8-20261206/CANDIDATE-PINS.json",
+      "bytes": 27798,
+      "sha256": "1b10df0cf61031d0d350b2a62bf33915c9f73ee71656148f5553dc24bf2ac404",
+      "git_blob": "e5e6d51d853fc84212c444cdabc434f1b017a9a1",
+      "local_full_bytes_hash_match": true
+    },
+    {
+      "path": "candidates/qa74-8-20261206/js/vs-shop.min.js",
+      "bytes": 138610,
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+      "git_blob": "d801884ebf3f9b57ba6a15d5d28afbb9879df4fb",
+      "local_full_bytes_hash_match": true
+    },
+    {
+      "path": "candidates/qa74-8-20261206/lib/VsPublicBrowse.php",
+      "bytes": 8187,
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4",
+      "git_blob": "206b7b45521d311751b4b70d80fe51a61917e9fa",
+      "local_full_bytes_hash_match": true
+    }
+  ],
+  "request": {
+    "version": 1,
+    "task": "regression",
+    "bundle_path": "uploads/qa748-regression-20261206-001/qa748-input.zip",
+    "bundle_sha256": "7d7d89bc56f42448f4f99307f44a641e5d3a67cf3876f1489a4f3d1f49037f4b",
+    "entry_sha256": "bab125f4e2026c29f3bae3df455ebfef4a53eb15af0b7d5ebcd96a60d7c92cab",
+    "input_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+    "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "baseline_report_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+    "max_retries": 0,
+    "scope": "Four isolated fresh synthetic DBs; no installs; no order placement; preserve QA747003; Timeweb HOLD",
+    "git_blob": "772479ba33d33fe541e68cca06dc8aa9926485d1",
+    "sha256": "35864ecf1db33196256668493b6a360268671614827379702d9b40104f09e2b0"
+  },
+  "hash_method": "SHA-256 over exact UTF8 bytes or decoded binary base64; pure byte SHA helper checked with abc vector and independently pinned ZIP hash",
+  "raw_source_bodies_or_base64_republished": false,
+  "independent_gate": "REGRESSION-PREEXECUTION-REVIEW.json",
+  "input_gate_scope": "Approved exact four-case no-install isolated regression only; runtime outcomes and cleanup require actual results.",
+  "Timeweb": "HOLD_UNCHANGED",
+  "actions": {
+    "read_only_GitHub": true,
+    "workflow_dispatch": 0,
+    "tests_started": 0,
+    "installations": 0
+  },
+  "independent_gate_before_execution_commit": true,
+  "independent_gate_sha256": "3eda67d940b4bb0ca3ecc4e6e750a939e4d09576b94f12746f8952218923f7da",
+  "checked_at_moscow": "2026-12-06T01:21:36+03:00"
+}

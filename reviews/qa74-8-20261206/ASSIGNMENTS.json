@@ -1,0 +1,88 @@
+{
+  "max_simultaneous_subagents": 3,
+  "root_owner": [
+    "runtime/",
+    "candidate/",
+    "reports",
+    "publication"
+  ],
+  "waves": [
+    {
+      "wave": 1,
+      "directions": [
+        {
+          "number": 1,
+          "owner": "quote",
+          "write_scope": [
+            "race/"
+          ]
+        },
+        {
+          "number": 3,
+          "owner": "panel",
+          "write_scope": [
+            "appearance/"
+          ]
+        },
+        {
+          "number": 5,
+          "owner": "device",
+          "write_scope": [
+            "policy/"
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "directions": [
+        {
+          "number": 2,
+          "owner": "quote",
+          "write_scope": [
+            "summary/"
+          ]
+        },
+        {
+          "number": 4,
+          "owner": "panel",
+          "write_scope": [
+            "metrics/"
+          ]
+        },
+        {
+          "number": 6,
+          "owner": "device",
+          "write_scope": [
+            "independent/"
+          ],
+          "own_policy_cross_reviewer": "panel"
+        }
+      ]
+    }
+  ],
+  "test_database_isolation": "Separate fresh datadir/database per test scenario with writes; baseline race and patched race never share DB/session. Only declared source pin comparison across environments.",
+  "file_ownership_exceptions": [
+    {
+      "owner": "panel",
+      "write_scope": [
+        "independent/POLICY-CROSS-REVIEW.json",
+        "independent/POLICY-CROSS-REVIEW.md"
+      ],
+      "reason": "Independent review of device-authored policy only; no overlap with device-owned runtime/source reviews."
+    }
+  ],
+  "integration_author": "root",
+  "candidate_file_authors": [
+    {
+      "owner": "quote",
+      "path": "js/vs-shop.min.js",
+      "direction": 1
+    },
+    {
+      "owner": "quote",
+      "path": "lib/VsPublicBrowse.php",
+      "direction": 2
+    }
+  ]
+}

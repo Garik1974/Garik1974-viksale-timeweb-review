@@ -1,0 +1,156 @@
+{
+  "schema": "viksale.qa748.checklist/v1",
+  "candidate_input_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "baseline_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "candidate_files": 140,
+  "modified_from_QA747": 2,
+  "unchanged_from_QA747": 138,
+  "six_directions": [
+    {
+      "id": 1,
+      "title": "Быстрая навигация П55",
+      "author": "quote",
+      "wave": 1,
+      "status": "PASS",
+      "scope": "Два настоящих быстрых клика, воспроизведение старого дефекта, новый callback сохраняет корзину; quote и SQL сверены.",
+      "evidence": [
+        "race/REPORT.md",
+        "race/RUNTIME-RESULT.json",
+        "evidence/002/candidate-race/QA748-SCENARIO.json"
+      ],
+      "candidate_files": [
+        "js/vs-shop.min.js"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Сводка П55 и доступ",
+      "author": "quote",
+      "wave": 2,
+      "status": "PASS",
+      "scope": "Штатный GET подключён к существующему handler; native UI, guest/customer/staff-only и неверный метод проверены.",
+      "evidence": [
+        "summary/REPORT.md",
+        "summary/RUNTIME-RESULT.json",
+        "evidence/002/summary/QA748-SCENARIO.json"
+      ],
+      "candidate_files": [
+        "lib/VsPublicBrowse.php"
+      ],
+      "open": [
+        "Явная private-директива заменяется общим writer; фактически no-store."
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Оформление и мобильный П59",
+      "author": "panel",
+      "wave": 1,
+      "status": "BLOCKED",
+      "scope": "Settled desktop/mobile PASS; готовое пустое Orders-состояние,18CSS,нулевое перекрытие. Принятый эталон/зелёная тема не установлены.",
+      "evidence": [
+        "appearance/REPORT.md",
+        "appearance/MISSING-INPUTS.json",
+        "evidence/003/p59/P59-SETTLED-APPEARANCE.json"
+      ],
+      "candidate_files": [],
+      "functional_mobile_status": "PASS",
+      "visual_acceptance": "BLOCKED"
+    },
+    {
+      "id": 4,
+      "title": "Источники показателей П59",
+      "author": "panel",
+      "wave": 2,
+      "status": "PASS",
+      "scope": "Сверены 11 контрактов,14 таблиц и совместимый consent collector. Native Today сохраняет 1 ok и10 unavailable.",
+      "evidence": [
+        "metrics/REPORT.md",
+        "metrics/TABLE-CONTRACTS.json",
+        "metrics/COHORT-CONTRACT.json",
+        "evidence/003/p59/QA748-SCENARIO.json"
+      ],
+      "candidate_files": [],
+      "complete_operational_metrics": "BLOCKED"
+    },
+    {
+      "id": 5,
+      "title": "Происхождение политики нового устройства",
+      "author": "device; cross-review panel",
+      "wave": 1,
+      "status": "PASS",
+      "scope": "Документальная сверка происхождения и четырёх недостающих входов. Политика, роли, SQL и доставка этой ветки не изменены.",
+      "evidence": [
+        "policy/REPORT.md",
+        "policy/MISSING-INPUTS.json",
+        "independent/POLICY-CROSS-REVIEW.json"
+      ],
+      "candidate_files": [],
+      "original_device_policy_runtime": "BLOCKED",
+      "policy_deployment": false
+    },
+    {
+      "id": 6,
+      "title": "Независимая сверка и публикация",
+      "author": "device; integration root",
+      "wave": 2,
+      "status": "PASS",
+      "scope": "Независимые входные/фактические сверки, короткая регрессия, матрица и публикация с новым pin. Полный допуск не заявлен.",
+      "evidence": [
+        "independent/FINAL-REVIEW.json",
+        "STEP-MATRIX.json",
+        "RUN-LEDGER.json",
+        "ARTIFACT-MANIFEST.json"
+      ],
+      "candidate_files": []
+    }
+  ],
+  "selected_regression": [
+    {
+      "sequence": "002",
+      "case": "baseline-race",
+      "status": "PASS",
+      "application_candidate": false,
+      "evidence": "evidence/002/baseline-race/QA748-SCENARIO.json"
+    },
+    {
+      "sequence": "002",
+      "case": "candidate-race",
+      "status": "PASS",
+      "application_candidate": true,
+      "evidence": "evidence/002/candidate-race/QA748-SCENARIO.json"
+    },
+    {
+      "sequence": "002",
+      "case": "summary",
+      "status": "PASS",
+      "application_candidate": true,
+      "evidence": "evidence/002/summary/QA748-SCENARIO.json"
+    },
+    {
+      "sequence": "003",
+      "case": "p59",
+      "status": "PASS",
+      "application_candidate": true,
+      "evidence": "evidence/003/p59/QA748-SCENARIO.json"
+    }
+  ],
+  "summary_no_store": "PASS",
+  "summary_explicit_private": "BLOCKED_NATIVE_HEADER_CONTRACT_GAP",
+  "historical_QA747_003_order": "PASS_PRESERVED_ON_ITS_ORIGINAL_CANDIDATE",
+  "full_order_on_QA748": "NOT_REPEATED_NOT_CLAIMED",
+  "fresh_database_instances_in_QA748_regression": 9,
+  "all_owned_cleanup_complete": true,
+  "target_gates_closed": 0,
+  "target_gates_required": 6,
+  "full_candidate_admission": "BLOCKED",
+  "Timeweb": "HOLD",
+  "software_installations": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "Timeweb_requests": 0,
+  "production_changes": false,
+  "domain_changes": false,
+  "access_policy_changes": false
+}

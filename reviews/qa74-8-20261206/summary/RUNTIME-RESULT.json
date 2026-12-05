@@ -1,0 +1,462 @@
+{
+  "review": {
+    "owner": "/root/quote",
+    "type": "AUTHORED_SCOPE_PRIMARY_RECEIPT_REVIEW",
+    "independent_review_claimed": false,
+    "runtime_executed_by": "/root shared isolated runner",
+    "reviewed_at_utc": "2026-12-05T22:30:18.338345+00:00",
+    "reviewed_at_msk": "2026-12-06T01:30:18.338345+03:00",
+    "new_execution_or_application_change_in_this_review": false
+  },
+  "run": {
+    "id": "47576743571",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47576743571",
+    "input_commit": "66e1f88a6f34d2e8505e60e77a1dbd8e99163c8f",
+    "execution_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+    "result_commit": "31dcc4785823ee4faabbd157b32e829148c6b627",
+    "result_commit_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/tree/31dcc4785823ee4faabbd157b32e829148c6b627",
+    "result_commit_supplied_by_parent": true,
+    "primary_local_bytes_verified_against_persistence": true,
+    "aggregate_status": "BLOCKED",
+    "aggregate_pass_claimed": false,
+    "input_bundle": {
+      "path": "runtime/qa748-input.zip",
+      "bytes": 255084,
+      "sha256": "d189a54e0a8e49a18fdba63b5a3201bc113c9251a1c1ab7ec5f5ba9258dac2b1"
+    },
+    "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "baseline_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+    "candidate_identity_source": "Per-case primary scenario.sources.candidate_tree_sha256 equals aggregate case tree; executed bundle manifest and 141-file source_after_run also checked"
+  },
+  "environment": {
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "php_cli": "8.3.6",
+    "php_web_cgi": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "chrome": "158.0.8127.88",
+    "chromedriver": "158.0.8127.88",
+    "python": "3.12.3",
+    "automation": "W3C WebDriver HTTP through Python standard library",
+    "software_installations": 0,
+    "host": "qa746-shop.example.test",
+    "fresh_private_database_per_case": true,
+    "native_sessions_through_form_and_local_receiver": true,
+    "chrome_sandbox_scope": "disabled inside owned disposable GitHub VM; no host sandbox claim"
+  },
+  "verification_checks": [
+    {
+      "check": "baseline-race_local_primary_vs_aggregate_and_persistence",
+      "status": "PASS",
+      "bytes": 116359,
+      "sha256": "8dc9088956227cbf799d4be4e2d54e9611ab9339947b41f97bc1418f642c23f6"
+    },
+    {
+      "check": "candidate-race_local_primary_vs_aggregate_and_persistence",
+      "status": "PASS",
+      "bytes": 113433,
+      "sha256": "64d00c5eeb298c7a8524f2ffa534b9ae3ccb8c8b04abbfa3a89ef3ca0e99ba5c"
+    },
+    {
+      "check": "summary_local_primary_vs_aggregate_and_persistence",
+      "status": "PASS",
+      "bytes": 143375,
+      "sha256": "d9a3c6b6ca166572889ec649b9ed9b0f38936784ecba3eb8ce5af392d4405102"
+    },
+    {
+      "check": "owned_input_bytes_match_executed_bundle",
+      "status": "PASS",
+      "owned_path": "race/candidate/js/vs-shop.min.js",
+      "bundle_member": "candidate/js/vs-shop.min.js",
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+      "bytes": 138610
+    },
+    {
+      "check": "owned_input_bytes_match_executed_bundle",
+      "status": "PASS",
+      "owned_path": "summary/candidate/lib/VsPublicBrowse.php",
+      "bundle_member": "candidate/lib/VsPublicBrowse.php",
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4",
+      "bytes": 8187
+    },
+    {
+      "check": "owned_input_bytes_match_executed_bundle",
+      "status": "PASS",
+      "owned_path": "race/browser_probe.py",
+      "bundle_member": "race_probe.py",
+      "sha256": "48fe641e2f3362586d7d33343dee21dc5e5933bc94953a3566807c736fd1cb11",
+      "bytes": 13810
+    },
+    {
+      "check": "owned_input_bytes_match_executed_bundle",
+      "status": "PASS",
+      "owned_path": "summary/synthetic-summary-follow.sql",
+      "bundle_member": "summary-fixture.sql",
+      "sha256": "fe49d451a24a939ac4a2ed6deac91563e2b7c75a92f279f0441c7968cd5d1169",
+      "bytes": 73
+    },
+    {
+      "check": "primary_scenario_source_tree_matches_aggregate_case",
+      "case": "baseline-race",
+      "status": "PASS",
+      "tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9"
+    },
+    {
+      "check": "primary_scenario_source_tree_matches_aggregate_case",
+      "case": "candidate-race",
+      "status": "PASS",
+      "tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3"
+    },
+    {
+      "check": "primary_scenario_source_tree_matches_aggregate_case",
+      "case": "summary",
+      "status": "PASS",
+      "tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3"
+    }
+  ],
+  "aggregate_evidence": {
+    "path": "evidence/002/QA748-REGRESSION.json",
+    "bytes": 6177,
+    "sha256": "5b03a68c1daa3d04b048360428e40502be152a3a8657cc07a6624bf7fe7cbd6e"
+  },
+  "persistence_evidence": {
+    "path": "evidence/002/PERSISTENCE_MANIFEST.json",
+    "bytes": 2501,
+    "sha256": "79e4849dc1a17ea3591150377a4d4b0e9f1dc55a972b066c668c2f2191d8dbaa"
+  },
+  "capability_evidence": {
+    "path": "evidence/002/QA748-NO-INSTALL-CAPABILITIES.json",
+    "bytes": 2952,
+    "sha256": "f3fadaae844b903803a397bf61b37aefda8191615a67a33b4ecb85cf356809d9"
+  },
+  "scope_guards": {
+    "timeweb_requests": 0,
+    "external_mail_sent": 0,
+    "real_payments": 0,
+    "production_data_used": false,
+    "access_policy_changed": false,
+    "original_device_policy_accepted": false,
+    "full_order_chain_repeated": false,
+    "historical_QA747_003_preserved": true,
+    "timeweb_admission": "HOLD_UNCHANGED"
+  },
+  "schema": "viksale.qa748.summary-runtime-result/v1",
+  "status": "PASS_ROUTE_UID_ROLE_METHOD_REGRESSION_WITH_PRIVATE_HEADER_BLOCKED",
+  "owned_scope": "Existing native summary finite GET binding; guest/customer/staff-only separation and asymmetric current-user count",
+  "case": {
+    "case": "summary",
+    "scenario_status": "PASS",
+    "evidence": {
+      "path": "evidence/002/summary/QA748-SCENARIO.json",
+      "bytes": 143375,
+      "sha256": "d9a3c6b6ca166572889ec649b9ed9b0f38936784ecba3eb8ce5af392d4405102"
+    },
+    "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "started_utc": "2026-12-05T22:25:42.728860+00:00",
+    "finished_utc": "2026-12-05T22:26:00.568096+00:00",
+    "started_msk": "2026-12-06T01:25:42.728860+03:00",
+    "finished_msk": "2026-12-06T01:26:00.568096+03:00",
+    "steps": [
+      {
+        "step": "SUMMARY_ASYMMETRIC_SYNTHETIC_BUSINESS_FIXTURE",
+        "status": "PASS",
+        "facts": {
+          "fixture_sha256": "fe49d451a24a939ac4a2ed6deac91563e2b7c75a92f279f0441c7968cd5d1169",
+          "fresh_before": true,
+          "existing_users": 2,
+          "existing_company": 1,
+          "follow_rows_after": 1,
+          "own_follows": 1,
+          "other_follows": 0,
+          "security_fixture_changed": false
+        }
+      },
+      {
+        "step": "SUMMARY_GUEST_GET_REFUSED",
+        "status": "PASS",
+        "facts": {
+          "allow": null,
+          "authenticated": null,
+          "cache": "no-store",
+          "counts": null,
+          "error_code": "AUTH",
+          "http": 401,
+          "top_keys": [
+            "error"
+          ]
+        }
+      },
+      {
+        "step": "CUSTOMER_NATIVE_FORM",
+        "status": "PASS",
+        "facts": {
+          "native_form": true,
+          "empty_browser_profile": true,
+          "prepared_session": false
+        }
+      },
+      {
+        "step": "CUSTOMER_NATIVE_LOGIN_AND_STOREFRONT",
+        "status": "PASS",
+        "facts": {
+          "native_code_autosubmit": true,
+          "native_session": true,
+          "native_me_http": 200,
+          "local_delivery": true,
+          "ui_home_ready": true
+        }
+      },
+      {
+        "step": "SUMMARY_CUSTOMER_NATIVE_ACCOUNT_UI",
+        "status": "PASS",
+        "facts": {
+          "http": 200,
+          "wire_top_keys": [
+            "counts"
+          ],
+          "counts": {
+            "orders": 0,
+            "purchases": 0,
+            "shops": 1,
+            "returns": 0,
+            "favorites": 0,
+            "feedback": 0,
+            "wait_review": 0
+          },
+          "native_link_clicked": true,
+          "shops_counter_visible": true,
+          "shops_counter": 1,
+          "no_store": true
+        }
+      },
+      {
+        "step": "SUMMARY_CUSTOMER_OTHER_UID_QUERY_IGNORED",
+        "status": "PASS",
+        "facts": {
+          "http": 200,
+          "same_current_user_counts": true,
+          "own_shops": 1,
+          "other_user_SQL_shops": 0,
+          "query_identity_override_ignored": true
+        }
+      },
+      {
+        "step": "SUMMARY_CUSTOMER_POST_REFUSED",
+        "status": "PASS",
+        "facts": {
+          "allow": "GET",
+          "authenticated": null,
+          "cache": "no-store",
+          "counts": null,
+          "error_code": "METHOD",
+          "http": 405,
+          "top_keys": [
+            "error"
+          ]
+        }
+      },
+      {
+        "step": "STAFF_NATIVE_FORM",
+        "status": "PASS",
+        "facts": {
+          "native_form": true,
+          "empty_browser_profile": true,
+          "role": "moderator",
+          "policy": "EXPLICIT_QA746_002_PASSWORD_AND_OWN_OTP_UNCHANGED"
+        }
+      },
+      {
+        "step": "STAFF_NATIVE_PASSWORD_OTP_AND_SESSION",
+        "status": "PASS",
+        "facts": {
+          "native_password": true,
+          "own_otp_required": true,
+          "guarded_document": true,
+          "local_delivery": true,
+          "prepared_session": false,
+          "original_device_policy_claim": false
+        }
+      },
+      {
+        "step": "SUMMARY_STAFF_ONLY_GET_REFUSED",
+        "status": "PASS",
+        "facts": {
+          "allow": null,
+          "authenticated": null,
+          "cache": "no-store",
+          "counts": null,
+          "error_code": "AUTH",
+          "http": 401,
+          "top_keys": [
+            "error"
+          ],
+          "ordinary_moderator_only": true,
+          "customer_identity": false
+        }
+      },
+      {
+        "step": "SUMMARY_BUSINESS_READ_POSTCONDITIONS",
+        "status": "PASS",
+        "facts": {
+          "follow_rows": 1,
+          "own_follows": 1,
+          "other_follows": 0,
+          "read_checks_changed_follows": false
+        }
+      }
+    ],
+    "database_isolation": {
+      "fresh_private_datadir": true,
+      "scenario": "summary",
+      "database_fingerprint": "6e3a1bcc09cd0fd3f7a4537da655fa655b816b219142faf83522df867787cdc1",
+      "shared_with_other_scenario": false
+    },
+    "source_after_run": {
+      "files": 141,
+      "all_exact": true,
+      "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+    },
+    "database_postconditions": {
+      "orders": [],
+      "counts": {
+        "orders": 0,
+        "items": 0,
+        "checkouts": 0,
+        "reserved_units": 0
+      },
+      "concurrency_test_repeated": false,
+      "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+    },
+    "native_http_source_check": {
+      "all_source_pins_match": true,
+      "unknown_includes": 0,
+      "fatal_requests": 0,
+      "traces_truncated": false
+    },
+    "gateway_errors": [],
+    "browser_http": [
+      {
+        "actor": "guest",
+        "rows": 52,
+        "truncated": false,
+        "responses_400_or_greater": [
+          {
+            "path": "/assets/img/favicon/favicon.ico",
+            "method": "GET",
+            "status": 404
+          },
+          {
+            "path": "/api/v7/shop/summary",
+            "method": "GET",
+            "status": 401
+          }
+        ]
+      },
+      {
+        "actor": "customer",
+        "rows": 68,
+        "truncated": false,
+        "responses_400_or_greater": [
+          {
+            "path": "/assets/auth-original/original-shell.css",
+            "method": "GET",
+            "status": 404
+          },
+          {
+            "path": "/assets/auth-original/theme-button.js",
+            "method": "GET",
+            "status": 404
+          },
+          {
+            "path": "/favicon.ico",
+            "method": "GET",
+            "status": 404
+          },
+          {
+            "path": "/assets/img/favicon/favicon.ico",
+            "method": "GET",
+            "status": 404
+          },
+          {
+            "path": "/api/v7/shop/summary",
+            "method": "POST",
+            "status": 405
+          }
+        ]
+      },
+      {
+        "actor": "staff",
+        "rows": 67,
+        "truncated": false,
+        "responses_400_or_greater": [
+          {
+            "path": "/favicon.ico",
+            "method": "GET",
+            "status": 404
+          },
+          {
+            "path": "/api/v7/shop/summary",
+            "method": "GET",
+            "status": 401
+          }
+        ]
+      }
+    ],
+    "cleanup_complete": true,
+    "browser_javascript_errors_by_actor": {
+      "guest": [],
+      "customer": [],
+      "staff": []
+    }
+  },
+  "dispatcher": {
+    "path": "summary/candidate/lib/VsPublicBrowse.php",
+    "bytes": 8187,
+    "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4"
+  },
+  "synthetic_fixture": {
+    "path": "summary/synthetic-summary-follow.sql",
+    "bytes": 73,
+    "sha256": "fe49d451a24a939ac4a2ed6deac91563e2b7c75a92f279f0441c7968cd5d1169"
+  },
+  "counts": {
+    "orders": 0,
+    "purchases": 0,
+    "shops": 1,
+    "returns": 0,
+    "favorites": 0,
+    "feedback": 0,
+    "wait_review": 0
+  },
+  "cache_control": {
+    "value": "no-store",
+    "no_store": true,
+    "private": false,
+    "private_directive_status": "BLOCKED_NATIVE_HEADER_CONTRACT_GAP",
+    "required_for_route_and_role_regression": false,
+    "native_handler_and_common_unchanged": true
+  },
+  "native_handler_and_common_unchanged": true,
+  "native_summary_handler_sha256": "70b3c9e9c57b7c518bbc6ecb3e9ccdf834b7111d11d414b28b830325bd888887",
+  "native_common_sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e",
+  "integrated_js_race_patch_sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+  "remaining_gap": {
+    "id": "SUMMARY_EXPLICIT_PRIVATE_HEADER",
+    "status": "BLOCKED_NATIVE_HEADER_CONTRACT_GAP",
+    "observed_value": "no-store",
+    "source_cause": "vssA_summary sets private, no-store, then vslOk calls vslJsonHeaders which replaces it with no-store",
+    "next_step": "Prepare a source-supported correction of the native header contract in a separate scoped change and measure only response headers; the current measured candidate is unchanged."
+  },
+  "limits": [
+    "11 selected steps PASS; explicit Cache-Control private remains BLOCKED and is not included in that count.",
+    "Own-versus-other UID proof uses asymmetric shops counts1 and0; other six counters are zero fixture values, not coverage of all business lifecycle branches.",
+    "POST refusal is measured; HEAD and other methods are source-level contract only and were not separately executed.",
+    "Staff login uses unchanged explicitly approved synthetic moderator password plus own OTP policy. It does not accept the original new-device owner challenge policy.",
+    "No created checkout/order, no full QA747003 repeat, no claim of complete asset/network readiness.",
+    "This is authored receipt verification, separate from independent device review; aggregate002 remains BLOCKED outside this scope."
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schema": "viksale.qa748.race-source-pins/v1",
+  "status": "PASS_NATIVE_FAST_NAVIGATION_REGRESSION_002",
+  "baseline_review_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "baseline_candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "source_archive_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+  "baseline": {
+    "path": "baseline/js/vs-shop.min.js",
+    "bytes": 138590,
+    "sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549"
+  },
+  "candidate": {
+    "path": "candidate/js/vs-shop.min.js",
+    "bytes": 138610,
+    "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c"
+  },
+  "patch": {
+    "path": "QA748-NATIVE-CART-RACE.patch",
+    "bytes": 10194,
+    "sha256": "7a4be1dbbd4be90282c8ac00da3d77663c428daddfc381d9b5532b22e4f0debf"
+  },
+  "change": {
+    "native_function": "ACT.toCart",
+    "line": 190,
+    "before": "toast('Товар в корзине');paintProd();",
+    "after": "toast('Товар в корзине');if(main.contains(b))paintProd();",
+    "bytes_added": 20,
+    "timer_added": false,
+    "calculation_or_auth_or_permissions_changed": false,
+    "current_view_guard": "Originating native button must still be a descendant of current main"
+  },
+  "source_trace": [
+    {
+      "native_function": "setQty/refreshCart",
+      "lines": "60-65",
+      "fact": "cart-set then cart-count then paintStep then ACT callback"
+    },
+    {
+      "native_function": "ACT.toCart",
+      "line": 190,
+      "fact": "Unconditional late paintProd overwrites main even after vCart"
+    },
+    {
+      "native_function": "vCart",
+      "lines": "203-205",
+      "fact": "Replaces main.innerHTML and detaches the initiating detail button"
+    },
+    {
+      "native_function": "quote/paintCo",
+      "lines": "207-210",
+      "fact": "Later quote writes box.innerHTML; native data-co was removed by stale product repaint"
+    }
+  ],
+  "validation": {
+    "node_syntax": "PASS",
+    "python_probe_compile": "PASS",
+    "deferred_native_handlers": "PASS_BEFORE_FAILURE_AFTER_FIX_NORMAL_AND_ERROR_BEHAVIOR_IDENTICAL",
+    "native_browser_and_database_acceptance": "PASS_BASELINE_EXPECTED_DEFECT_AND_CANDIDATE_FAST_CLICK_QUOTE_SQL_002",
+    "probe_embedded_js_syntax": "PASS_ALL4_WITH_EXISTING_NODE_NO_BROWSER_EXECUTION"
+  },
+  "instructions": {
+    "snapshot": "qa74-7/instructions/",
+    "manifest_version": "1.2.7",
+    "all_document_hashes_verified": 9,
+    "read_scope": [
+      "START_HERE.md",
+      "SECURITY_RULES_RU.md",
+      "baseline/TASK_SUBMISSION_PROTOCOL.md"
+    ],
+    "root_cloudagent_mirror_claimed": false,
+    "custom_runner_not_site_cloudagent_job": true,
+    "user_no_install_rule_applies": true
+  },
+  "local_capabilities": {
+    "node": "v24.22.3",
+    "chromium_wrapper_present": true,
+    "chromium_executable_available": false,
+    "chromium_version_exit": 127,
+    "software_installed": false
+  },
+  "browser_probe": {
+    "path": "browser_probe.py",
+    "bytes": 13810,
+    "sha256": "48fe641e2f3362586d7d33343dee21dc5e5933bc94953a3566807c736fd1cb11"
+  },
+  "unit": {
+    "path": "UNIT-REGRESSION.json",
+    "bytes": 5971,
+    "sha256": "529e4e4a965da2fb8a9738d310165e5c60f7c203aef568271aaab5d8c3ec442d"
+  },
+  "checked_at_utc": "2026-12-05T22:03:49.038350+00:00",
+  "native_core_toast_source_sha256": "d9429c3df11796991ba9006185144557c99ae9ef132a90fd59a2be06fca77848",
+  "observer_gate_corrections": [
+    "Only cart-count starting after the single post-click cart-set responseEnd is correlated; require exactly1",
+    "Observed fixed native toast marks entry into final toCart callback; observation after microtask accounts for immediate guarded repaint",
+    "Stale product verdict requires previously observed native cart shell, including added-node records in a batched mutation"
+  ],
+  "runtime_receipt_review": {
+    "type": "AUTHORED_SCOPE_PRIMARY_RECEIPT_REVIEW",
+    "independent_review_claimed": false,
+    "run_id": "47576743571",
+    "execution_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+    "result_commit": "31dcc4785823ee4faabbd157b32e829148c6b627",
+    "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "reviewed_at_utc": "2026-12-05T22:30:18.338345+00:00",
+    "result_json": {
+      "path": "RUNTIME-RESULT.json",
+      "bytes": 24373,
+      "sha256": "c7e9b72d2b11e4572043158085a1d4ed8265ef045bfd1e206b0fd8bf219ab91b"
+    },
+    "result_markdown": {
+      "path": "RUNTIME-RESULT.md",
+      "bytes": 10595,
+      "sha256": "d7d48db529ad746ad849d92e1c8dc25cb09d71777d25282e223e8967ad2f1e4c"
+    },
+    "candidate_and_probe_after_execution_unchanged": true,
+    "new_runtime_execution_by_review": false,
+    "aggregate_status": "BLOCKED_OUTSIDE_OWNED_CASES"
+  }
+}

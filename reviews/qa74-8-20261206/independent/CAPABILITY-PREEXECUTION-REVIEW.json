@@ -1,0 +1,141 @@
+{
+  "schema": "viksale.qa748.no-install-capability-preexecution-review/v1",
+  "status": "PASS",
+  "decision": "PASS_FOR_EXACT_READ_ONLY_CAPABILITY_STAGE_AFTER_REMOTE_INPUT_READBACK",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T21:57:50.486904+00:00",
+  "checked_at_moscow": "2026-12-06T00:57:50.486904+03:00",
+  "reviewed_inputs": [
+    {
+      "path": ".github/workflows/qa748-no-install.yml",
+      "bytes": 1207,
+      "sha256": "1e4afc850673931186f5ebb8bfda098b2458c37b73bde5148e0df3e4bd67e43f",
+      "git_blob": "f4e8d4b3438e36961a41e64a25a8988ec6028377"
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/dispatch.py",
+      "bytes": 5351,
+      "sha256": "fe1bb95a2046990d00d81f1af4ffb7995ce7ba5e9f7891b98140eaa76ce6e6d9",
+      "git_blob": "ce28b0b73c2e437608da5a8572ca3fb71e3ecca0"
+    }
+  ],
+  "request_scope": {
+    "trigger": "qa748-requests/**",
+    "task": "capabilities",
+    "version": 1,
+    "exactly_one_new_request": true,
+    "checkout_head_equals_GITHUB_SHA": true,
+    "regression_branch": "BLOCKED_UNPREPARED"
+  },
+  "findings": [
+    {
+      "id": "CAPABILITY_DIAGNOSTICS_LOST_ON_EXCEPTION",
+      "status": "FIXED_BEFORE_PUBLICATION",
+      "initial_problem": "The original capability function raised before assignment into report, losing paths, versions and PHP profile on a failed component measurement.",
+      "fix": "Bounded internal exception handling returns BLOCKED while preserving accumulated components, measured PHP profile, stage, fixed error category and runner image fields.",
+      "proof": "Pure AST simulations for missing extension and version timeout; no real component execution."
+    },
+    {
+      "id": "CLI_VS_WEB_AND_DRIVER_SCOPE",
+      "status": "PASS_EXPLICIT_LIMIT",
+      "finding": "Capability scope explicitly covers existing binaries/version checks plus PHP CLI profile only. web_cgi_profile_tested=false and chrome_driver_session_tested=false; no regression acceptance inferred."
+    }
+  ],
+  "mocked_cases": [
+    {
+      "case": "success",
+      "observed_status": "PASS",
+      "reason": null,
+      "stage": "COMPLETE",
+      "components_preserved": true,
+      "php_profile_preserved_when_available": true,
+      "real_filesystem_or_process_calls": 0
+    },
+    {
+      "case": "missing_php_cgi",
+      "observed_status": "BLOCKED",
+      "reason": "EXISTING_COMPONENT_MISSING",
+      "stage": null,
+      "components_preserved": true,
+      "php_profile_preserved_when_available": false,
+      "real_filesystem_or_process_calls": 0
+    },
+    {
+      "case": "version_timeout",
+      "observed_status": "BLOCKED",
+      "reason": "BOUNDED_COMPONENT_MEASUREMENT_FAILURE",
+      "stage": "VERSION_MYSQLD",
+      "components_preserved": true,
+      "php_profile_preserved_when_available": false,
+      "real_filesystem_or_process_calls": 0
+    },
+    {
+      "case": "missing_php_extension",
+      "observed_status": "BLOCKED",
+      "reason": "PHP_NATIVE_REQUIREMENTS",
+      "stage": "PHP_CLI_EXPLICIT_MODULES",
+      "components_preserved": true,
+      "php_profile_preserved_when_available": true,
+      "real_filesystem_or_process_calls": 0
+    },
+    {
+      "case": "invalid_php_json",
+      "observed_status": "BLOCKED",
+      "reason": "BOUNDED_COMPONENT_MEASUREMENT_FAILURE",
+      "stage": "PHP_CLI_EXPLICIT_MODULES",
+      "components_preserved": true,
+      "php_profile_preserved_when_available": false,
+      "real_filesystem_or_process_calls": 0
+    }
+  ],
+  "static_checks": {
+    "python_AST": "PASS",
+    "stdlib_only_imports": [
+      "__future__",
+      "datetime",
+      "hashlib",
+      "json",
+      "os",
+      "pathlib",
+      "re",
+      "shutil",
+      "subprocess",
+      "sys"
+    ],
+    "shell_false_argv_processes": true,
+    "child_environment_allowlisted": true,
+    "package_install_or_dependency_download_commands": 0,
+    "database_or_browser_session_start_commands": 0,
+    "application_auth_SQL_receiver_edits": 0,
+    "original_inbox_dispatcher_called": false
+  },
+  "existing_result_publisher": {
+    "path": "sandbox/publish_results.py",
+    "read_from_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+    "bytes": 9045,
+    "sha256": "c7e234a6e1c337bc5834ac3dd3925da6cc62135048d18cfe8ffe4567e34ebdee",
+    "git_blob": "86759eb554fcef99bd1e7e564ff45dd5bbf813cd",
+    "independently_read": true,
+    "review": "Python stdlib and git only; copies output to run-specific results branch. No package install. contents:write is used by this publisher, not forwarded through SAFE_ENV to capability commands."
+  },
+  "required_next_gates": [
+    "Independently read back exact workflow/dispatch pins before root creates a capabilities request.",
+    "Read measured component receipt; missing dependency remains BLOCKED with no automatic install.",
+    "Any regression runtime requires a separate review, effective web-CGI profile/mail preflight, compatible ChromeDriver session, exact candidate/policy/SQL pins and owned cleanup."
+  ],
+  "observed_runtime_capabilities": "NOT_YET_RUN",
+  "original_device_policy": "BLOCKED_UNCHANGED",
+  "Timeweb": "HOLD_UNCHANGED",
+  "reviewer_actions": {
+    "real_component_processes": 0,
+    "installations": 0,
+    "browser_sessions": 0,
+    "database_start_or_writes": 0,
+    "workflow_or_request_publication": 0,
+    "Actions_dispatch": 0,
+    "timeweb_requests": 0,
+    "mail": 0,
+    "payments": 0,
+    "application_runtime_files_modified": 0
+  }
+}

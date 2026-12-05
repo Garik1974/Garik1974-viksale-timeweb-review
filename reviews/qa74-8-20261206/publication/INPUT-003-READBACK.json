@@ -1,0 +1,66 @@
+{
+  "schema": "viksale.qa748.input-publication-readback/v1",
+  "sequence": "003",
+  "status": "PASS",
+  "input_commit": "e274ded50797a9d8ef6c1ef726608e35174512d6",
+  "checks": [
+    {
+      "path": "uploads/qa748-runtime-20261206/run_cases.py",
+      "full_bytes_exact": true,
+      "git_blob": "eb6a3934d174ebc855d10459df730190f5e92312",
+      "bytes": 7096,
+      "sha256": "39a64a59315828b8489438d2b57768f398663ab68e0ac740fc0f913da177423d"
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-003/RUNTIME-FREEZE.json",
+      "full_bytes_exact": true,
+      "git_blob": "c05f0b1475328a45fd70adc0db533116cf29abe9",
+      "bytes": 3335,
+      "sha256": "1bdab62872a9465e2bad718e1e718c055af3856580208baaf6b7af38f820000c"
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-003/INPUT-MANIFEST.json",
+      "full_bytes_exact": true,
+      "git_blob": "304dd614dc18171b1eb21ac21d4e8b2d1f6b3f7c",
+      "bytes": 5144,
+      "sha256": "dca01294102d400979fe837a58375a0d2424b6a5301aa185f20e5e4c8c5937cc"
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-003/REGRESSION-SCOPE.json",
+      "full_bytes_exact": true,
+      "git_blob": "86cc0ec9685c85d3ed89528a1f5c553244192d3d",
+      "bytes": 1557,
+      "sha256": "28c19c42deab9bcf230eefbec0cc964fa0e7856fc3cea61793d1cbd3d571f413"
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-003/REGRESSION-003-PREEXECUTION-REVIEW.json",
+      "full_bytes_exact": true,
+      "git_blob": "d3c5b7b5a2d31f1f2108f635eae908b18ae699a0",
+      "bytes": 5491,
+      "sha256": "13dcbd3f0844aa0cd1f8395814e43d2ec0cc1d4ee38d4f4225512b5af065f132"
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-003/qa748-input.zip",
+      "full_bytes_exact": true,
+      "git_blob": "54b1a9a6444f549dca34130b52c0a2e09a1e622e",
+      "bytes": 255602,
+      "sha256": "1dbe6958bae02c346c01fc55640a801005e927c509c93972162c328d0ed67255"
+    },
+    {
+      "path": ".github/workflows/qa748-no-install.yml",
+      "full_bytes_exact": true,
+      "git_blob": "f4e8d4b3438e36961a41e64a25a8988ec6028377",
+      "bytes": 1207,
+      "sha256": "1e4afc850673931186f5ebb8bfda098b2458c37b73bde5148e0df3e4bd67e43f"
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/dispatch.py",
+      "full_bytes_exact": true,
+      "git_blob": "8358894601175907e14ab9fcf84d0628da3883dc",
+      "bytes": 7376,
+      "sha256": "e92f36ecb3e4e928ff814a8934d4a25e9615eae4c1245179ae41baaf29c0116f"
+    }
+  ],
+  "Timeweb": "HOLD_UNCHANGED",
+  "request_dispatched": false
+}

@@ -1,0 +1,260 @@
+{
+  "schema": "viksale.qa748.appearance-source/v1",
+  "checked_at_utc": "2026-12-05T22:00:43.896241+00:00",
+  "checked_at_moscow": "2026-12-06T01:00:43.896241+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "baseline_candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "scope": "READ_ONLY_PINNED_LOCAL_SOURCES_AND_PREPARED_BROWSER_PROBE",
+  "runtime_executed": false,
+  "candidate_changed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "status": "PASS_SOURCE_IDENTITY",
+  "source_lineage": [
+    {
+      "source": "QA74-5 shop/SOURCE-PINS.json@091b28cd09cf3536104310331c02996f45da9808",
+      "next": "QA65_OUTER",
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0"
+    },
+    {
+      "source": "QA65_OUTER",
+      "member": "review/p55-p59/QA65-P55-P59-NATIVE-PINNED-ASSEMBLY.json",
+      "bytes": 45482,
+      "sha256": "a00364426708771ae339fdc7fac535e6327981eaad6ea138ce27e299568dae03",
+      "next": "archives.QA33",
+      "next_sha256": "d50084e1d29b1a1a85c1edb7f58bd418b5ac111801e25f0375470a23fdada221"
+    },
+    {
+      "source": "QA33",
+      "member": "evidence/contracts.json",
+      "bytes": 8605,
+      "sha256": "7c9cf3759838409cddace6c2ae2caca3164b3a91e7b684115d58fa73075e05f2",
+      "next": "copy_source",
+      "next_value": "Garik1974/COPY-VikSale@00d76fdd0c078e675ad673cdfffe02339e819c48"
+    }
+  ],
+  "full136_files": [
+    {
+      "path": "admin2/_layout.php",
+      "archive": "FULL136",
+      "bytes": 17293,
+      "sha256": "db2f089bbcd7d50dbf446c8104f5de2ab4c7e8596f203c046559b9449d25d697"
+    },
+    {
+      "path": "admin2/index.php",
+      "archive": "FULL136",
+      "bytes": 9579,
+      "sha256": "8e1259ecb899fa268e46ed30f546e54c3f47299b0e1310f983b0b7b5ca6d23e0"
+    },
+    {
+      "path": "admin2/assets/vs-dash.min.js",
+      "archive": "FULL136",
+      "bytes": 196083,
+      "sha256": "c9382ff4980ac7e5cd8d06a637bb8fe7a4c3411a8372da4cc7d6b79016961d23"
+    },
+    {
+      "path": "admin2/assets/vs-dash-shop.min.js",
+      "archive": "FULL136",
+      "bytes": 181199,
+      "sha256": "91c177b2b006911bb44f84f033089c169125897bad9d1abfb472d7884dcb4b4e"
+    },
+    {
+      "path": "lib/dash/menu59.json",
+      "archive": "FULL136",
+      "bytes": 77996,
+      "sha256": "9eb93cc917a513f6e408f9129137d07b7ed638c38d9f913be1d539c19ea5ca6d"
+    },
+    {
+      "path": "templates/auth-original-page.php",
+      "archive": "FULL136",
+      "bytes": 1817,
+      "sha256": "2dfb5262b915bea42133b7b9818efec89b67270eae902f8b2d39c0bf701dca75"
+    },
+    {
+      "path": "admin2/assets/vs-dash.min.css",
+      "archive": "FULL136",
+      "bytes": 37392,
+      "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a"
+    },
+    {
+      "path": "admin2/assets/vs-dash-acc.css",
+      "archive": "FULL136",
+      "bytes": 13459,
+      "sha256": "0128ad79acdba41dc6d49607e288ae5ffbe358779787b71317e7ccbf792dc8ad"
+    },
+    {
+      "path": "admin2/assets/vs-dash-receipts.css",
+      "archive": "FULL136",
+      "bytes": 3116,
+      "sha256": "d799b09a4a8d8a21c9d371dfa656b9374951da3edd323a8dd19618cf575dec5f"
+    },
+    {
+      "path": "admin2/assets/vs-dash-rates-expiry.css",
+      "archive": "FULL136",
+      "bytes": 59351,
+      "sha256": "8316c86bbbd22b1d57a463f5c24f45508941caed8fd89aa5566b66975813c8de"
+    },
+    {
+      "path": "admin2/assets/vs-dash-anim.min.css",
+      "archive": "FULL136",
+      "bytes": 5968,
+      "sha256": "601136ade17c8a51491da24ca577baa1ff2f83012ae4da19f315834ffb4e5851"
+    },
+    {
+      "path": "admin2/assets/vs-dash-kit.min.css",
+      "archive": "FULL136",
+      "bytes": 8052,
+      "sha256": "cf62efff58e881cd2875518870832eebf3cc915ca486ce44bde371329ac20130"
+    },
+    {
+      "path": "admin2/assets/vs-dash-vip.min.css",
+      "archive": "FULL136",
+      "bytes": 12815,
+      "sha256": "29ef9643e466b6d0b7daafea79bb67be9fa07355515f4a59339a97a2d47159fa"
+    },
+    {
+      "path": "admin2/assets/vs-dash-docs.min.css",
+      "archive": "FULL136",
+      "bytes": 11073,
+      "sha256": "41e3a6401da2ee22dfc2973a3efd47e97b17ae2fba1f8c28e8646e20ee341c9d"
+    },
+    {
+      "path": "admin2/assets/vs-dash-shop.min.css",
+      "archive": "FULL136",
+      "bytes": 18361,
+      "sha256": "bd1d33b8238cfe75c4155d2921a90fb10e4ff2dc9b8f085bb25da9a5bff3aa44"
+    },
+    {
+      "path": "admin2/assets/vs-dash-shopmoney.css",
+      "archive": "FULL136",
+      "bytes": 1490,
+      "sha256": "05474086c57aa311e48d83383ef81472d04efa0ba51ece41101853919eb0b839"
+    },
+    {
+      "path": "css/vs-suggest.min.css",
+      "archive": "FULL136",
+      "bytes": 11188,
+      "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df"
+    },
+    {
+      "path": "css/vs-pick.min.css",
+      "archive": "FULL136",
+      "bytes": 2647,
+      "sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae"
+    },
+    {
+      "path": "css/vs-catpick.min.css",
+      "archive": "FULL136",
+      "bytes": 7887,
+      "sha256": "3d9f423699aaec5dfc5eb131f3a45a3132df9b0422e6543bbc826d8ea659779a"
+    },
+    {
+      "path": "admin2/assets/vs-dash-dicts.min.css",
+      "archive": "FULL136",
+      "bytes": 5246,
+      "sha256": "1d069a182488576ab1270b9245b3fa2be99de0d0cd6549a72b5e78f4a57b22c7"
+    },
+    {
+      "path": "admin2/assets/vs-dash-business.min.css",
+      "archive": "FULL136",
+      "bytes": 11493,
+      "sha256": "acd786ccd9d11b305f6969603cced55b116e5de776418003b25fef1caea54d67"
+    },
+    {
+      "path": "admin2/assets/vs-dash-suggest.min.css",
+      "archive": "FULL136",
+      "bytes": 2333,
+      "sha256": "c443d365fabc8101e0522dbb7dbaf2892cbaf6218a2f3bb39f90cd6d3447337c"
+    },
+    {
+      "path": "admin2/assets/vs-dash-citysuggest.min.css",
+      "archive": "FULL136",
+      "bytes": 1690,
+      "sha256": "ed1be1ded8e5a58b2e899861e9e7708b65df176fa4e23d634e3becc066cf435f"
+    },
+    {
+      "path": "css/vs-travel.min.css",
+      "archive": "FULL136",
+      "bytes": 28787,
+      "sha256": "266ba802c437dedb6cac0c202833bd10fb68756fb28240e4da6fd136ba79a5f4"
+    }
+  ],
+  "baseline_artifacts": [
+    {
+      "path": "appearance/THEME-AND-VISUAL-REFERENCE.json",
+      "bytes": 3969,
+      "sha256": "f0b2348808967c2104b8c52cd351067f6dcc1bcfd06b0debf973f3fe94c6c618"
+    },
+    {
+      "path": "appearance/MISSING-INPUTS.json",
+      "bytes": 2242,
+      "sha256": "a900cc89b3f376c735ccbd98b6744e3417afdf36dfe2c71119f5cfff83de79cd"
+    },
+    {
+      "path": "appearance/SOURCE-PINS.json",
+      "bytes": 2149,
+      "sha256": "cf2a98a38a4250a2885ce842474b3fcafbe8c0c33d935dff2690ab2b3dd942cb"
+    },
+    {
+      "path": "appearance/RUNTIME-003-DIAGNOSIS.json",
+      "bytes": 16412,
+      "sha256": "4cd29afb4cd38595830ec22342e3d9bed69c7da68ee02c98171cf3ec52bfe8a2"
+    },
+    {
+      "path": "panel/SOURCE-PINS.json",
+      "bytes": 4593,
+      "sha256": "892da8118e5d6dbd879e109e4a1b3b2d45767f1b23a6f32420acf5b1e0307700"
+    },
+    {
+      "path": "evidence/003/QA747-EXECUTOR-RESULT.json",
+      "bytes": 170296,
+      "sha256": "e62e83a4f9a9f1b98934235c141b6c4a6e09bb9ed47745d49c1cc15eac1899b9"
+    }
+  ],
+  "browser_probe": {
+    "path": "browser_probe.py",
+    "bytes": 27275,
+    "sha256": "d03efc0da722ef0b5c452b99be91ec6df41dacbb19d982fdb2344a8bb1d7fe24"
+  },
+  "accepted_native_palette": {
+    "classification": "VIOLET_SOURCE_PALETTE_NOT_GREEN_APPROVAL",
+    "dark": {
+      "--acc": "#A99FFF",
+      "--focus": "#A99FFF",
+      "--bg": "#17172B",
+      "--s0": "#1C1C33",
+      "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+      "--ok": "#5CC99A"
+    },
+    "light": {
+      "--acc": "#5047C9",
+      "--focus": "#5047C9",
+      "--ok": "#1F9A6A"
+    }
+  },
+  "origin_theme_followup": "ORIGIN-THEME-READBACK.json",
+  "probe_updated_at_utc": "2026-12-05T22:32:37.463680+00:00",
+  "runtime_review_002": {
+    "receipt": "RUNTIME-002-DIAGNOSIS.json",
+    "executed_probe": {
+      "path": "runtime/revisions/002/appearance_probe.py",
+      "bytes": 26485,
+      "sha256": "336eb6bb80a18be93712e83c48d766ca6e22feba4c731846d06dc8b3ae120a0c"
+    },
+    "scoped_status": "PASS",
+    "case_status": "BLOCKED",
+    "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3"
+  },
+  "runtime_review_003": {
+    "receipt": "RUNTIME-003-RESULT.json",
+    "executed_probe": {
+      "path": "appearance/browser_probe.py",
+      "bytes": 27275,
+      "sha256": "d03efc0da722ef0b5c452b99be91ec6df41dacbb19d982fdb2344a8bb1d7fe24"
+    },
+    "scoped_status": "PASS",
+    "case_status": "PASS",
+    "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "own_source_discovery_changed": false
+  }
+}

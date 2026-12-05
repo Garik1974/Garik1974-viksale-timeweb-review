@@ -1,0 +1,86 @@
+{
+  "schema": "viksale.qa748.metrics-runtime-receipt/v1",
+  "reviewed_at_utc": "2026-12-05T22:39:29.844082+00:00",
+  "reviewed_at_moscow": "2026-12-06T01:39:29.844082+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "execution_commit": "0c88e0b929276375ef79cabc36ffdfdc88fce84e",
+  "result_commit": "4ebf5cf5a66b35fcd1b5b60aab60883a215a827b",
+  "workflow_run_id": 47577647072,
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "primary": {
+    "path": "evidence/003/p59/QA748-SCENARIO.json",
+    "bytes": 129506,
+    "sha256": "34e106576e00fc90c235ddf80c78631d5c24d39c0e40b7909850b1815aed98f1"
+  },
+  "started_utc": "2026-12-05T22:34:30.097388+00:00",
+  "started_moscow": "2026-12-06T01:34:30.097388+03:00",
+  "finished_utc": "2026-12-05T22:34:46.606665+00:00",
+  "finished_moscow": "2026-12-06T01:34:46.606665+03:00",
+  "scenario_status": "PASS",
+  "runtime_executed_by": "root-owned isolated existing-component runner",
+  "runtime_executed_by_this_reviewer": false,
+  "step_status": "PASS",
+  "full_metrics_status": "BLOCKED",
+  "step": {
+    "step": "P59_NATIVE_METRIC_UNAVAILABLE_SHORT_READ",
+    "status": "PASS",
+    "started_utc": "2026-12-05T22:34:44.339086+00:00",
+    "attempted": true,
+    "facts": {
+      "http": 200,
+      "native_menu_clicked": true,
+      "data_status": {
+        "reg_today": "ok",
+        "ads_today": "unavailable",
+        "ads_moder": "unavailable",
+        "orders_today": "unavailable",
+        "online": "unavailable",
+        "ads_by_hour": "unavailable",
+        "clicks": "unavailable",
+        "avg_time_sec": "unavailable",
+        "users_in_today": "unavailable",
+        "suspicious": "unavailable",
+        "problems": "unavailable"
+      },
+      "numeric_or_null_metrics": {
+        "reg_today": 2,
+        "ads_today": null,
+        "ads_moder": null,
+        "orders_today": null,
+        "users_in_today": null
+      },
+      "source_metrics_not_fabricated": true,
+      "orders_today_uses_paid_vs_orders_not_cod": true
+    },
+    "finished_utc": "2026-12-05T22:34:44.529311+00:00"
+  },
+  "available_count": 1,
+  "unavailable_count": 10,
+  "quality_gates": {
+    "steps_total": 4,
+    "steps_pass": 4,
+    "gateway_requests": 66,
+    "gateway_errors": [],
+    "gateway_error_diagnostics": [],
+    "native_fatal_requests": 0,
+    "browser_javascript_error_count": 0,
+    "webdriver_command_errors": [],
+    "source_after_run_files": 141,
+    "source_after_run_all_exact": true,
+    "cleanup_completed": true,
+    "database_order_count": 0
+  },
+  "schema_or_collector_integrated_for_this_check": false,
+  "native_metric_meaning_changed": false,
+  "same_application_candidate_as_002": true,
+  "same_process_database_as_003_appearance": true,
+  "database_isolated_from_002": true,
+  "prior_002_receipt_preserved": "RUNTIME-002-RECEIPT.json",
+  "limits": [
+    "Five scalar counters validated as numeric when ok and null when unavailable; no blanket claim about every compound field.",
+    "Ten native sources remain unavailable; full schema/producer/collector/consumer binding is not accepted.",
+    "No order created; accepted historical COD chain is not repeated or relabeled as paid vs_orders.",
+    "Staff uses explicit approved synthetic own-OTP policy; original device policy is not closed."
+  ],
+  "independent_source_review": "../independent/METRICS-SOURCE-REVIEW.json"
+}

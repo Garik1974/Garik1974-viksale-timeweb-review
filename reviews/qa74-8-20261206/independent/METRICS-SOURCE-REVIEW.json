@@ -1,0 +1,456 @@
+{
+  "schema": "viksale.qa748.metrics-independent-source-review/v1",
+  "status": "PASS_DOCUMENTARY_SOURCE_SCOPE_FULL_METRICS_BLOCKED",
+  "reviewer": "/root/device",
+  "author": "/root/panel",
+  "checked_at_utc": "2026-12-05 22:19:05 UTC",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "independently_refetched_files": [
+    {
+      "path": "lib/growth/Stat.php",
+      "bytes": 36060,
+      "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+      "git_blob": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948",
+      "encoding": "utf-8",
+      "pins_match": true
+    },
+    {
+      "path": "public/st.php",
+      "bytes": 8753,
+      "sha256": "e99629ea20f3f97eb49bdd376e93be1ea6525fe8da1611145713037057333b35",
+      "git_blob": "2062a9fbbf7368e61383b9be3ef9bdeae399f160",
+      "encoding": "utf-8",
+      "pins_match": true
+    },
+    {
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/lib/growth/Stat.php",
+      "bytes": 28844,
+      "sha256": "eaa71cfdf3dbbac88a200b25efe40bb7db1f3cfe5867f53f6b0cb43ce60a0dc9",
+      "git_blob": "475933cc1ed0ccf71d129397c6500d298e2f8ecd",
+      "encoding": "utf-8",
+      "pins_match": true
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "bytes": 15805,
+      "sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+      "git_blob": "cc34305f54416b603d3b0113f5174ae1a52263cd",
+      "encoding": "utf-8",
+      "pins_match": true
+    },
+    {
+      "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/native53_install.sql",
+      "bytes": 29282,
+      "sha256": "bc2123b5f3739a14914c7f27cb5361375e6362fc1eb260f2d55db0aebdc6afc0",
+      "git_blob": "f2053ef398f7736302ce407b27bd5d0995f6620d",
+      "pins_match": true
+    },
+    {
+      "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/admin_notify_install.sql",
+      "bytes": 3001,
+      "sha256": "b6efbec9b953b621e8d17f6870086aa6ae65d58e5f6d1b1a24f3938f82cb06eb",
+      "git_blob": "d77d4d073d32f63a119a9abfc8d0eb4315358888",
+      "pins_match": true
+    },
+    {
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "bytes": 13866,
+      "sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "git_blob": "4379d2a0134d326322402c8481633e9c293ddc5d",
+      "pins_match": true
+    },
+    {
+      "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/sql/ads41_install.sql",
+      "bytes": 40838,
+      "sha256": "edee3a5556736f0ab2408d779f12e605a447b377f563474450fb00874dc26df4",
+      "git_blob": "4f4385bc06f035c98ebabccfa549fb8ba10a0a74",
+      "pins_match": true
+    },
+    {
+      "path": "56_Управление ботами и нейросети/1_Файлы_для_сайта/sql/bots56_install.sql",
+      "bytes": 15856,
+      "sha256": "3b94e9eefeda823aa0bd3830aa319a14ad5e3d9852ad132b534b63b072dc0b19",
+      "git_blob": "327fd5fc08f4dce48941bd2512807fc1b3c8e3ed",
+      "pins_match": true
+    },
+    {
+      "path": "29_Форма подачи объявления/1_Файлы_для_сайта/sql/addad_install.sql",
+      "bytes": 4060,
+      "sha256": "8ed037d55566afff2c8181cd30f4f472941d0061b6c4b7d007e78839addccc6e",
+      "git_blob": "6559536272f4c81533117e4a42c929fca043e75d",
+      "pins_match": true
+    },
+    {
+      "path": "26_Касса ВикСейл (единая оплата)/1_Файлы_для_сайта/sql/pay26_v2_upgrade.sql",
+      "bytes": 1163,
+      "sha256": "df0e3af222632c2c044b9dfc3677b53b2a615f8396a652ea7e8ab3322be9e40b",
+      "git_blob": "55965e7c7096f5716921d4a37f80e7f253b0fc13",
+      "pins_match": true
+    },
+    {
+      "path": "60_Платёжные системы и защита денег/1_Файлы_для_сайта/sql/paysys60_install.sql",
+      "bytes": 14239,
+      "sha256": "3491fbbd23fbb4346285e815287c52956f4810bd3ca22d651b658d107e58f741",
+      "git_blob": "cb601d57b9d7a45d6361cd596c429f0b1320d784",
+      "pins_match": true
+    },
+    {
+      "path": "31_Бухгалтер (деньги, ВикКойны, отчёты)/1_Файлы_для_сайта/sql/accountant_install.sql",
+      "bytes": 16030,
+      "sha256": "8aba042fff5a48812632eeb305ddd8267a43777a79c3a7e6698e744f2a8273b4",
+      "git_blob": "807be3df69c8282b46475a992bc4f5211cd9a5e0",
+      "pins_match": true
+    }
+  ],
+  "remote_scope": {
+    "exact_files": 13,
+    "SQL_files": 10,
+    "stat_variants": 2,
+    "native_stat_ingress": 1,
+    "remaining_nine_author_readbacks": "Author receipts and contracts reviewed; not independently refetched here.",
+    "all_history_or_repository_search": false,
+    "raw_bodies_republished": false
+  },
+  "table_contracts": [
+    {
+      "table": "vs_dash_online",
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "sh",
+        "is_user",
+        "last_seen"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "vs_dash_seen_day",
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "day",
+        "user_id"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "vs_dash_ad_src",
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "ad_id",
+        "user_id",
+        "net_h",
+        "created_at"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "vs_dash_cache",
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "k",
+        "v",
+        "at"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "vs_bots",
+      "path": "56_Управление ботами и нейросети/1_Файлы_для_сайта/sql/bots56_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "title",
+        "package",
+        "enabled",
+        "fails_in_row"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "vs_admin_notify",
+      "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/admin_notify_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "id",
+        "title",
+        "text",
+        "link",
+        "severity",
+        "roles_json"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "vs_admin_notify_read",
+      "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/admin_notify_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "notify_id",
+        "admin_id"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "vs_ad_native_campaigns",
+      "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/native53_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "id",
+        "title",
+        "creative_id"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "vs_ad_native_stat",
+      "path": "53_Нативная реклама в лентах/1_Файлы_для_сайта/sql/native53_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "campaign_id",
+        "bucket",
+        "clicks",
+        "shows"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "ads_creatives",
+      "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/sql/ads41_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "id",
+        "target_url"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "ads_creatives",
+      "path": "31_Бухгалтер (деньги, ВикКойны, отчёты)/1_Файлы_для_сайта/sql/accountant_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "id",
+        "target_url"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "vs_ad_campaigns",
+      "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/sql/ads41_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "id",
+        "name"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "vs_ad_creatives",
+      "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/sql/ads41_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "id",
+        "campaign_id"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "ad_impressions",
+      "path": "41_Рекламный менеджер и робот ОРД/1_Файлы_для_сайта/sql/ads41_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "creative_id",
+        "day",
+        "clicks",
+        "shows"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "ad_impressions",
+      "path": "31_Бухгалтер (деньги, ВикКойны, отчёты)/1_Файлы_для_сайта/sql/accountant_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "creative_id",
+        "day",
+        "clicks",
+        "shows"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    },
+    {
+      "table": "vsg_stat_day",
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "create_definition_found": true,
+      "required_columns": [
+        "day",
+        "section",
+        "sec",
+        "visitors"
+      ],
+      "columns_exact": true,
+      "keys_exact": true,
+      "native_schema_executed": false
+    }
+  ],
+  "unique_tables": 14,
+  "bounded_missing_base_tables": [
+    {
+      "table": "ads",
+      "definition_found_in_ten_read_sql": false
+    },
+    {
+      "table": "vs_orders",
+      "definition_found_in_ten_read_sql": false
+    }
+  ],
+  "checks": [
+    {
+      "id": "M01_SOURCE_PINS",
+      "status": "PASS",
+      "finding": "Ten exact-origin SQL files and three Stat/ingress files independently refetched; UTF8 byte sizes, SHA-256 and Git blob IDs match author receipts."
+    },
+    {
+      "id": "M02_TABLE_DECLARATIONS",
+      "status": "PASS",
+      "finding": "All16 named CREATE definitions across14 unique tables contain the declared reader columns and key declarations. Source identification only; full install script/schema integration not approved or executed."
+    },
+    {
+      "id": "M03_BOUNDED_ABSENCE",
+      "status": "PASS",
+      "finding": "No CREATE ads or exact vs_orders in these ten SQL files. Four archive coverage is preserved as the author's pinned receipt; no claim that the tables are absent from all history."
+    },
+    {
+      "id": "M04_COHORT_SOURCE_DIFFERENCE",
+      "status": "PASS",
+      "finding": "Packaged Stat SHAeaa71c... lacks _consented; root Stata59ce9... requires cv=1, one stat_time snapshot, same receipt Moscow day for cohort visitor and seconds. Native public/st.php emits cv itself, and derives visitor hash only when request consent flag is present. This is static source compatibility, not consent/legal verification or runtime deployment."
+    },
+    {
+      "id": "M05_NATIVE_CONSUMER",
+      "status": "PASS",
+      "finding": "FULL136 VsDash.php independently rehashed SHAe54b5613... and reviewed: three feature flags, visitors>=1, sec>=0, unavailable/null if missing; separate paid vs_orders, cache per role/id, headless-excluding touch. No COD table substitution or fabricated healthy zeros."
+    },
+    {
+      "id": "M06_HISTORICAL_RECEIPT",
+      "status": "PASS",
+      "finding": "QA747001 Today reg_today2/ok and ten unavailable recorded separately from QA747003 order and QA748 pending runtime."
+    },
+    {
+      "id": "M07_SCOPE_AND_BLOCKERS",
+      "status": "PASS",
+      "finding": "Five missing-input categories retain full-metric BLOCKED. No metric schema/data/collector installation, import, native fixture change or source integration."
+    }
+  ],
+  "application_or_schema_changes": 0,
+  "installs": 0,
+  "application_browser_collector_runs": 0,
+  "SQL_executed": false,
+  "Timeweb_actions": 0,
+  "mail_or_payments": 0,
+  "full_metrics": "BLOCKED",
+  "Timeweb": "HOLD_UNCHANGED",
+  "independence_limit": "Policy direction was authored by this reviewer and is cross-reviewed separately by /root/panel; this review only covers /root/panel metrics.",
+  "native_consumer_pins_independently_rehashed": [
+    {
+      "path": "lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "archive": "FULL136"
+    },
+    {
+      "path": "lib/dash/config59.php",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+      "archive": "FULL136"
+    },
+    {
+      "path": "bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "archive": "FULL136"
+    },
+    {
+      "path": "api/v7/lk-enter.php",
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260",
+      "archive": "FULL136"
+    }
+  ],
+  "historical_receipt_primary_hash_and_step_exact": true,
+  "reviewed_documents": [
+    {
+      "path": "metrics/BASELINE-TODAY-RECEIPT.json",
+      "bytes": 2360,
+      "sha256": "f3671270c97d6f98ba92bd5fd2b48176c4094c65110de2b7e2a5e197aa43cdd8"
+    },
+    {
+      "path": "metrics/COHORT-CONTRACT.json",
+      "bytes": 6728,
+      "sha256": "bb548a745d62f48457e37505a860217e1db2da48dafc6ae242f8225c85f27263"
+    },
+    {
+      "path": "metrics/METRIC-MATRIX.json",
+      "bytes": 7389,
+      "sha256": "bf6e0f3585a105dec5bb23291ceb48f04cb3b96adc8d216a8f72dc42b09f10a6"
+    },
+    {
+      "path": "metrics/MISSING-INPUTS.json",
+      "bytes": 3082,
+      "sha256": "a1652eb06c53ffd96973c8aa5624e4f547ece7215683fe5cbc491900fada8bba"
+    },
+    {
+      "path": "metrics/REMOTE-SOURCE-READBACK.json",
+      "bytes": 12221,
+      "sha256": "a293db12b085b3628184e0e639964075feea793432acf12cb6a7aa8e19caa137"
+    },
+    {
+      "path": "metrics/REPORT.md",
+      "bytes": 10304,
+      "sha256": "e4ca7ffa3a5bfbebcec1496a1d826dfedc5f50a0776cd91fa9754e427e0db4c5"
+    },
+    {
+      "path": "metrics/SOURCE-PINS.json",
+      "bytes": 4160,
+      "sha256": "9ed90a3b2657bcdc359ddfc7c5c96b105e8771892ffb553a3bc771c69a1d2f0d"
+    },
+    {
+      "path": "metrics/TABLE-CONTRACTS.json",
+      "bytes": 25540,
+      "sha256": "46eff5e7d23851838069d7d7efad444b5e90df31aa1ea5855ed654eb128e2bfc"
+    }
+  ],
+  "checked_at_moscow": "2026-12-06T01:19:05+03:00"
+}

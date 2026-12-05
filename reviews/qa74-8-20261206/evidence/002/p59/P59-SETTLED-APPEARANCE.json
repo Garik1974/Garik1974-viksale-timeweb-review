@@ -1,0 +1,1752 @@
+{
+  "schema": "viksale.qa748.p59-settled-appearance/v1",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "started_at": {
+    "utc": "2026-12-05T22:26:08.951710+00:00",
+    "moscow": "2026-12-06T01:26:08.951710+03:00"
+  },
+  "scope": "NATIVE_ORDERS_LOADED_CSS_FINISHED_SETTLED_DESKTOP_RESPONSIVE_VIEWPORT",
+  "viewport_method": "EXISTING_CHROME_CDP_RESPONSIVE_VIEWPORT_VIA_W3C_DRIVER",
+  "physical_phone_test": false,
+  "application_mutated": false,
+  "theme_mutated": false,
+  "approved_green_theme_acceptance": "BLOCKED_SOURCE_OR_REFERENCE_NOT_PINNED",
+  "approved_visual_reference_acceptance": "BLOCKED_REFERENCE_NOT_PINNED",
+  "viewports": [
+    {
+      "label": "desktop",
+      "requested_viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "status": "PASS",
+      "settled": {
+        "animations": {
+          "cancelled_css_events": 0,
+          "cancelled_promises": 0,
+          "completed_css_events": 0,
+          "finished_promises": 0,
+          "finite_peak": 0,
+          "ignored_infinite_decorative": 1,
+          "infinite_layout": 0
+        },
+        "elapsed_ms": 211.6,
+        "frames": 12,
+        "last": {
+          "geometry": {
+            "document_overflow_x": 0,
+            "menu_open": false,
+            "occlusion_samples": [
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 296.08,
+                "y": 221.126
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 296.08,
+                "y": 420.876
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 296.08,
+                "y": 620.626
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 426.6,
+                "y": 221.126
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 426.6,
+                "y": 420.876
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 426.6,
+                "y": 620.626
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 778,
+                "y": 221.126
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 778,
+                "y": 420.876
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 778,
+                "y": 620.626
+              }
+            ],
+            "rects": {
+              "app": {
+                "bottom": 900,
+                "height": 900,
+                "left": 0,
+                "right": 1280,
+                "top": 0,
+                "width": 1280
+              },
+              "content": {
+                "bottom": 670.563,
+                "height": 499.375,
+                "left": 276,
+                "right": 1280,
+                "top": 171.188,
+                "width": 1004
+              },
+              "list": {
+                "bottom": 622.563,
+                "height": 378.25,
+                "left": 298,
+                "right": 1258,
+                "top": 244.313,
+                "width": 960
+              },
+              "main": {
+                "bottom": 900,
+                "height": 900,
+                "left": 276,
+                "right": 1280,
+                "top": 0,
+                "width": 1004
+              },
+              "root": {
+                "bottom": 900,
+                "height": 900,
+                "left": 0,
+                "right": 1280,
+                "top": 0,
+                "width": 1280
+              },
+              "scrim": {
+                "bottom": 0,
+                "height": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0,
+                "width": 0
+              },
+              "sidebar": {
+                "bottom": 900,
+                "height": 900,
+                "left": 0,
+                "right": 276,
+                "top": 0,
+                "width": 276
+              },
+              "table": {
+                "bottom": 606.563,
+                "height": 123.25,
+                "left": 299,
+                "right": 1279,
+                "top": 483.313,
+                "width": 980
+              },
+              "table_wrapper": {
+                "bottom": 622.563,
+                "height": 140.25,
+                "left": 298,
+                "right": 1258,
+                "top": 482.313,
+                "width": 960
+              },
+              "top": {
+                "bottom": 114.188,
+                "height": 114.188,
+                "left": 276,
+                "right": 1280,
+                "top": 0,
+                "width": 1004
+              }
+            },
+            "reduced_motion": false,
+            "scroll": {
+              "x": 0,
+              "y": 0
+            },
+            "sidebar": {
+              "content_overlap": {
+                "area": 0,
+                "height": 499.375,
+                "width": 0
+              },
+              "position": "sticky",
+              "transform": "none",
+              "transition_duration": "0s",
+              "transition_property": "all",
+              "visible_intersection": {
+                "area": 248400,
+                "height": 900,
+                "width": 276
+              }
+            },
+            "table_scroll": {
+              "client_width": 958,
+              "overflow_style": "auto",
+              "overflow_x": 22,
+              "scroll_width": 980
+            },
+            "viewport": {
+              "device_pixel_ratio": 1,
+              "height": 900,
+              "width": 1280
+            }
+          },
+          "readiness": {
+            "document_complete": true,
+            "fonts_ready": true,
+            "orders": {
+              "active_menu": true,
+              "completed_native_orders_resource_count": 1,
+              "empty_state": true,
+              "error_box_present": false,
+              "loader_present": false,
+              "native_api_attribute": true,
+              "native_api_path": "/admin2/api/dash-shop",
+              "ready": true,
+              "row_count": 0,
+              "table_present": true
+            },
+            "origin_matches": true,
+            "ready": true,
+            "stylesheets": {
+              "exact_membership": true,
+              "expected": 18,
+              "external_count": 0,
+              "items": [
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 333,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-acc.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 112,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-receipts.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 31,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-rates-expiry.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 413,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-anim.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 69,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-kit.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 84,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-vip.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 130,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-docs.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 142,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-shop.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 217,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-shopmoney.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 12,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/css/vs-suggest.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 77,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/css/vs-pick.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 25,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/css/vs-catpick.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 45,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-dicts.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 66,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-business.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 123,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-suggest.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 25,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 26,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/css/vs-travel.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 267,
+                  "sheet": true
+                }
+              ],
+              "matched": 18,
+              "ready": true,
+              "unexpected_count": 0
+            }
+          }
+        },
+        "reason": "NATIVE_LIST_CSS_FINISHED_ANIMATIONS_AND_STABLE_GEOMETRY",
+        "stable_frames": 4,
+        "status": "PASS",
+        "trace": [
+          {
+            "finite_active": 0,
+            "frame": 1,
+            "ms": 53.6,
+            "ready": false,
+            "sidebar_left": 0,
+            "sidebar_right": 276,
+            "sidebar_transform": "none"
+          },
+          {
+            "finite_active": 0,
+            "frame": 2,
+            "ms": 56.9,
+            "ready": false,
+            "sidebar_left": 0,
+            "sidebar_right": 276,
+            "sidebar_transform": "none"
+          },
+          {
+            "finite_active": 0,
+            "frame": 3,
+            "ms": 62.1,
+            "ready": false,
+            "sidebar_left": 0,
+            "sidebar_right": 276,
+            "sidebar_transform": "none"
+          },
+          {
+            "finite_active": 0,
+            "frame": 4,
+            "ms": 78,
+            "ready": false,
+            "sidebar_left": 0,
+            "sidebar_right": 276,
+            "sidebar_transform": "none"
+          },
+          {
+            "finite_active": 0,
+            "frame": 5,
+            "ms": 94.5,
+            "ready": false,
+            "sidebar_left": 0,
+            "sidebar_right": 276,
+            "sidebar_transform": "none"
+          },
+          {
+            "finite_active": 0,
+            "frame": 6,
+            "ms": 111.1,
+            "ready": false,
+            "sidebar_left": 0,
+            "sidebar_right": 276,
+            "sidebar_transform": "none"
+          },
+          {
+            "finite_active": 0,
+            "frame": 7,
+            "ms": 130.4,
+            "ready": true,
+            "sidebar_left": 0,
+            "sidebar_right": 276,
+            "sidebar_transform": "none"
+          },
+          {
+            "finite_active": 0,
+            "frame": 8,
+            "ms": 145.5,
+            "ready": true,
+            "sidebar_left": 0,
+            "sidebar_right": 276,
+            "sidebar_transform": "none"
+          }
+        ]
+      },
+      "snapshot": {
+        "geometry": {
+          "document_overflow_x": 0,
+          "menu_open": false,
+          "occlusion_samples": [
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 296.08,
+              "y": 221.126
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 296.08,
+              "y": 420.876
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 296.08,
+              "y": 620.626
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 426.6,
+              "y": 221.126
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 426.6,
+              "y": 420.876
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 426.6,
+              "y": 620.626
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 778,
+              "y": 221.126
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 778,
+              "y": 420.876
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 778,
+              "y": 620.626
+            }
+          ],
+          "rects": {
+            "app": {
+              "bottom": 900,
+              "height": 900,
+              "left": 0,
+              "right": 1280,
+              "top": 0,
+              "width": 1280
+            },
+            "content": {
+              "bottom": 670.563,
+              "height": 499.375,
+              "left": 276,
+              "right": 1280,
+              "top": 171.188,
+              "width": 1004
+            },
+            "list": {
+              "bottom": 622.563,
+              "height": 378.25,
+              "left": 298,
+              "right": 1258,
+              "top": 244.313,
+              "width": 960
+            },
+            "main": {
+              "bottom": 900,
+              "height": 900,
+              "left": 276,
+              "right": 1280,
+              "top": 0,
+              "width": 1004
+            },
+            "root": {
+              "bottom": 900,
+              "height": 900,
+              "left": 0,
+              "right": 1280,
+              "top": 0,
+              "width": 1280
+            },
+            "scrim": {
+              "bottom": 0,
+              "height": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "width": 0
+            },
+            "sidebar": {
+              "bottom": 900,
+              "height": 900,
+              "left": 0,
+              "right": 276,
+              "top": 0,
+              "width": 276
+            },
+            "table": {
+              "bottom": 606.563,
+              "height": 123.25,
+              "left": 299,
+              "right": 1279,
+              "top": 483.313,
+              "width": 980
+            },
+            "table_wrapper": {
+              "bottom": 622.563,
+              "height": 140.25,
+              "left": 298,
+              "right": 1258,
+              "top": 482.313,
+              "width": 960
+            },
+            "top": {
+              "bottom": 114.188,
+              "height": 114.188,
+              "left": 276,
+              "right": 1280,
+              "top": 0,
+              "width": 1004
+            }
+          },
+          "reduced_motion": false,
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "sidebar": {
+            "content_overlap": {
+              "area": 0,
+              "height": 499.375,
+              "width": 0
+            },
+            "position": "sticky",
+            "transform": "none",
+            "transition_duration": "0s",
+            "transition_property": "all",
+            "visible_intersection": {
+              "area": 248400,
+              "height": 900,
+              "width": 276
+            }
+          },
+          "table_scroll": {
+            "client_width": 958,
+            "overflow_style": "auto",
+            "overflow_x": 22,
+            "scroll_width": 980
+          },
+          "viewport": {
+            "device_pixel_ratio": 1,
+            "height": 900,
+            "width": 1280
+          }
+        },
+        "palette": {
+          "active_background": "rgb(54, 51, 95)",
+          "active_color": "rgb(227, 227, 240)",
+          "sidebar_background": "rgb(28, 28, 51)",
+          "theme": "dark",
+          "vars": {
+            "--acc": "#A99FFF",
+            "--bg": "#17172B",
+            "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+            "--focus": "#A99FFF",
+            "--ok": "#5CC99A",
+            "--s0": "#1C1C33"
+          }
+        },
+        "readiness": {
+          "document_complete": true,
+          "fonts_ready": true,
+          "orders": {
+            "active_menu": true,
+            "completed_native_orders_resource_count": 1,
+            "empty_state": true,
+            "error_box_present": false,
+            "loader_present": false,
+            "native_api_attribute": true,
+            "native_api_path": "/admin2/api/dash-shop",
+            "ready": true,
+            "row_count": 0,
+            "table_present": true
+          },
+          "origin_matches": true,
+          "ready": true,
+          "stylesheets": {
+            "exact_membership": true,
+            "expected": 18,
+            "external_count": 0,
+            "items": [
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 333,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-acc.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 112,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-receipts.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 31,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-rates-expiry.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 413,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-anim.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 69,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-kit.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 84,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-vip.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 130,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-docs.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 142,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-shop.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 217,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-shopmoney.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 12,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/css/vs-suggest.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 77,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/css/vs-pick.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 25,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/css/vs-catpick.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 45,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-dicts.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 66,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-business.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 123,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-suggest.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 25,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 26,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/css/vs-travel.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 267,
+                "sheet": true
+              }
+            ],
+            "matched": 18,
+            "ready": true,
+            "unexpected_count": 0
+          }
+        }
+      },
+      "after_capture_same_layout": true,
+      "after_capture_ready": true,
+      "screenshot": {
+        "file": "P59-settled-desktop.png",
+        "bytes": 77546,
+        "sha256": "3b00d37010b11109ac49135f6ee6057fa083e7ddd52729b450f88fffe6a3aaad",
+        "masked": true,
+        "mask_rectangles": 3,
+        "mask_color": "#FF00FF",
+        "unmasked_png_written": false
+      },
+      "reason": "SETTLED_CLOSED_SIDEBAR_NO_CONTENT_OVERLAP",
+      "captured_at": {
+        "utc": "2026-12-05T22:26:10.213157+00:00",
+        "moscow": "2026-12-06T01:26:10.213157+03:00"
+      }
+    },
+    {
+      "label": "mobile",
+      "requested_viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": "PASS",
+      "settled": {
+        "animations": {
+          "cancelled_css_events": 0,
+          "cancelled_promises": 0,
+          "completed_css_events": 1,
+          "finished_promises": 1,
+          "finite_peak": 1,
+          "ignored_infinite_decorative": 0,
+          "infinite_layout": 0
+        },
+        "elapsed_ms": 289.4,
+        "frames": 18,
+        "last": {
+          "geometry": {
+            "document_overflow_x": 0,
+            "menu_open": false,
+            "occlusion_samples": [
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 7.5,
+                "y": 254.388
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 7.5,
+                "y": 516.438
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 7.5,
+                "y": 778.488
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 56.25,
+                "y": 254.388
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 56.25,
+                "y": 516.438
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 56.25,
+                "y": 778.488
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 187.5,
+                "y": 254.388
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 187.5,
+                "y": 516.438
+              },
+              {
+                "scrim": false,
+                "sidebar": false,
+                "x": 187.5,
+                "y": 778.488
+              }
+            ],
+            "rects": {
+              "app": {
+                "bottom": 853.813,
+                "height": 853.813,
+                "left": 0,
+                "right": 375,
+                "top": 0,
+                "width": 375
+              },
+              "content": {
+                "bottom": 853.813,
+                "height": 664.938,
+                "left": 0,
+                "right": 375,
+                "top": 188.875,
+                "width": 375
+              },
+              "list": {
+                "bottom": 813.813,
+                "height": 458.25,
+                "left": 14,
+                "right": 361,
+                "top": 355.563,
+                "width": 347
+              },
+              "main": {
+                "bottom": 853.813,
+                "height": 853.813,
+                "left": 0,
+                "right": 375,
+                "top": 0,
+                "width": 375
+              },
+              "root": {
+                "bottom": 853.813,
+                "height": 853.813,
+                "left": 0,
+                "right": 375,
+                "top": 0,
+                "width": 375
+              },
+              "scrim": {
+                "bottom": 0,
+                "height": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0,
+                "width": 0
+              },
+              "sidebar": {
+                "bottom": 844,
+                "height": 844,
+                "left": -326.4,
+                "right": -6.4,
+                "top": 0,
+                "width": 320
+              },
+              "table": {
+                "bottom": 797.813,
+                "height": 123.25,
+                "left": 15,
+                "right": 995,
+                "top": 674.563,
+                "width": 980
+              },
+              "table_wrapper": {
+                "bottom": 813.813,
+                "height": 140.25,
+                "left": 14,
+                "right": 361,
+                "top": 673.563,
+                "width": 347
+              },
+              "top": {
+                "bottom": 131.875,
+                "height": 131.875,
+                "left": 0,
+                "right": 375,
+                "top": 0,
+                "width": 375
+              }
+            },
+            "reduced_motion": false,
+            "scroll": {
+              "x": 0,
+              "y": 0
+            },
+            "sidebar": {
+              "content_overlap": {
+                "area": 0,
+                "height": 655.125,
+                "width": 0
+              },
+              "position": "fixed",
+              "transform": "matrix(1, 0, 0, 1, -326.4, 0)",
+              "transition_duration": "0.22s",
+              "transition_property": "transform",
+              "visible_intersection": {
+                "area": 0,
+                "height": 844,
+                "width": 0
+              }
+            },
+            "table_scroll": {
+              "client_width": 345,
+              "overflow_style": "auto",
+              "overflow_x": 635,
+              "scroll_width": 980
+            },
+            "viewport": {
+              "device_pixel_ratio": 1,
+              "height": 844,
+              "width": 390
+            }
+          },
+          "readiness": {
+            "document_complete": true,
+            "fonts_ready": true,
+            "orders": {
+              "active_menu": true,
+              "completed_native_orders_resource_count": 1,
+              "empty_state": true,
+              "error_box_present": false,
+              "loader_present": false,
+              "native_api_attribute": true,
+              "native_api_path": "/admin2/api/dash-shop",
+              "ready": true,
+              "row_count": 0,
+              "table_present": true
+            },
+            "origin_matches": true,
+            "ready": true,
+            "stylesheets": {
+              "exact_membership": true,
+              "expected": 18,
+              "external_count": 0,
+              "items": [
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 333,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-acc.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 112,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-receipts.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 31,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-rates-expiry.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 413,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-anim.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 69,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-kit.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 84,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-vip.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 130,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-docs.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 142,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-shop.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 217,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-shopmoney.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 12,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/css/vs-suggest.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 77,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/css/vs-pick.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 25,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/css/vs-catpick.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 45,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-dicts.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 66,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-business.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 123,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-suggest.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 25,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 26,
+                  "sheet": true
+                },
+                {
+                  "disabled": false,
+                  "exception": null,
+                  "path": "/css/vs-travel.min.css",
+                  "readable": true,
+                  "resource_finished": true,
+                  "rules": 267,
+                  "sheet": true
+                }
+              ],
+              "matched": 18,
+              "ready": true,
+              "unexpected_count": 0
+            }
+          }
+        },
+        "reason": "NATIVE_LIST_CSS_FINISHED_ANIMATIONS_AND_STABLE_GEOMETRY",
+        "stable_frames": 4,
+        "status": "PASS",
+        "trace": [
+          {
+            "finite_active": 1,
+            "frame": 1,
+            "ms": 7.1,
+            "ready": true,
+            "sidebar_left": -40.14,
+            "sidebar_right": 279.86,
+            "sidebar_transform": "matrix(1, 0, 0, 1, -40.1404, 0)"
+          },
+          {
+            "finite_active": 1,
+            "frame": 2,
+            "ms": 22.8,
+            "ready": true,
+            "sidebar_left": -77.641,
+            "sidebar_right": 242.359,
+            "sidebar_transform": "matrix(1, 0, 0, 1, -77.6407, 0)"
+          },
+          {
+            "finite_active": 1,
+            "frame": 3,
+            "ms": 39.6,
+            "ready": true,
+            "sidebar_left": -113.178,
+            "sidebar_right": 206.822,
+            "sidebar_transform": "matrix(1, 0, 0, 1, -113.178, 0)"
+          },
+          {
+            "finite_active": 1,
+            "frame": 4,
+            "ms": 56.2,
+            "ready": true,
+            "sidebar_left": -146.667,
+            "sidebar_right": 173.333,
+            "sidebar_transform": "matrix(1, 0, 0, 1, -146.667, 0)"
+          },
+          {
+            "finite_active": 1,
+            "frame": 5,
+            "ms": 72.8,
+            "ready": true,
+            "sidebar_left": -177.882,
+            "sidebar_right": 142.118,
+            "sidebar_transform": "matrix(1, 0, 0, 1, -177.882, 0)"
+          },
+          {
+            "finite_active": 1,
+            "frame": 6,
+            "ms": 89.7,
+            "ready": true,
+            "sidebar_left": -207.092,
+            "sidebar_right": 112.908,
+            "sidebar_transform": "matrix(1, 0, 0, 1, -207.092, 0)"
+          },
+          {
+            "finite_active": 1,
+            "frame": 7,
+            "ms": 106.2,
+            "ready": true,
+            "sidebar_left": -233.784,
+            "sidebar_right": 86.216,
+            "sidebar_transform": "matrix(1, 0, 0, 1, -233.784, 0)"
+          },
+          {
+            "finite_active": 1,
+            "frame": 8,
+            "ms": 122.7,
+            "ready": true,
+            "sidebar_left": -258.057,
+            "sidebar_right": 61.943,
+            "sidebar_transform": "matrix(1, 0, 0, 1, -258.057, 0)"
+          },
+          {
+            "finite_active": 0,
+            "frame": 14,
+            "ms": 223,
+            "ready": true,
+            "sidebar_left": -326.4,
+            "sidebar_right": -6.4,
+            "sidebar_transform": "matrix(1, 0, 0, 1, -326.4, 0)"
+          }
+        ]
+      },
+      "snapshot": {
+        "geometry": {
+          "document_overflow_x": 0,
+          "menu_open": false,
+          "occlusion_samples": [
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 7.5,
+              "y": 254.388
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 7.5,
+              "y": 516.438
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 7.5,
+              "y": 778.488
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 56.25,
+              "y": 254.388
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 56.25,
+              "y": 516.438
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 56.25,
+              "y": 778.488
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 187.5,
+              "y": 254.388
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 187.5,
+              "y": 516.438
+            },
+            {
+              "scrim": false,
+              "sidebar": false,
+              "x": 187.5,
+              "y": 778.488
+            }
+          ],
+          "rects": {
+            "app": {
+              "bottom": 853.813,
+              "height": 853.813,
+              "left": 0,
+              "right": 375,
+              "top": 0,
+              "width": 375
+            },
+            "content": {
+              "bottom": 853.813,
+              "height": 664.938,
+              "left": 0,
+              "right": 375,
+              "top": 188.875,
+              "width": 375
+            },
+            "list": {
+              "bottom": 813.813,
+              "height": 458.25,
+              "left": 14,
+              "right": 361,
+              "top": 355.563,
+              "width": 347
+            },
+            "main": {
+              "bottom": 853.813,
+              "height": 853.813,
+              "left": 0,
+              "right": 375,
+              "top": 0,
+              "width": 375
+            },
+            "root": {
+              "bottom": 853.813,
+              "height": 853.813,
+              "left": 0,
+              "right": 375,
+              "top": 0,
+              "width": 375
+            },
+            "scrim": {
+              "bottom": 0,
+              "height": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "width": 0
+            },
+            "sidebar": {
+              "bottom": 844,
+              "height": 844,
+              "left": -326.4,
+              "right": -6.4,
+              "top": 0,
+              "width": 320
+            },
+            "table": {
+              "bottom": 797.813,
+              "height": 123.25,
+              "left": 15,
+              "right": 995,
+              "top": 674.563,
+              "width": 980
+            },
+            "table_wrapper": {
+              "bottom": 813.813,
+              "height": 140.25,
+              "left": 14,
+              "right": 361,
+              "top": 673.563,
+              "width": 347
+            },
+            "top": {
+              "bottom": 131.875,
+              "height": 131.875,
+              "left": 0,
+              "right": 375,
+              "top": 0,
+              "width": 375
+            }
+          },
+          "reduced_motion": false,
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "sidebar": {
+            "content_overlap": {
+              "area": 0,
+              "height": 655.125,
+              "width": 0
+            },
+            "position": "fixed",
+            "transform": "matrix(1, 0, 0, 1, -326.4, 0)",
+            "transition_duration": "0.22s",
+            "transition_property": "transform",
+            "visible_intersection": {
+              "area": 0,
+              "height": 844,
+              "width": 0
+            }
+          },
+          "table_scroll": {
+            "client_width": 345,
+            "overflow_style": "auto",
+            "overflow_x": 635,
+            "scroll_width": 980
+          },
+          "viewport": {
+            "device_pixel_ratio": 1,
+            "height": 844,
+            "width": 390
+          }
+        },
+        "palette": {
+          "active_background": "rgb(54, 51, 95)",
+          "active_color": "rgb(227, 227, 240)",
+          "sidebar_background": "rgb(28, 28, 51)",
+          "theme": "dark",
+          "vars": {
+            "--acc": "#A99FFF",
+            "--bg": "#17172B",
+            "--cta": "linear-gradient(135deg,#6C5CBC 0%,#5D4DB2 100%)",
+            "--focus": "#A99FFF",
+            "--ok": "#5CC99A",
+            "--s0": "#1C1C33"
+          }
+        },
+        "readiness": {
+          "document_complete": true,
+          "fonts_ready": true,
+          "orders": {
+            "active_menu": true,
+            "completed_native_orders_resource_count": 1,
+            "empty_state": true,
+            "error_box_present": false,
+            "loader_present": false,
+            "native_api_attribute": true,
+            "native_api_path": "/admin2/api/dash-shop",
+            "ready": true,
+            "row_count": 0,
+            "table_present": true
+          },
+          "origin_matches": true,
+          "ready": true,
+          "stylesheets": {
+            "exact_membership": true,
+            "expected": 18,
+            "external_count": 0,
+            "items": [
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 333,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-acc.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 112,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-receipts.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 31,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-rates-expiry.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 413,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-anim.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 69,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-kit.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 84,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-vip.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 130,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-docs.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 142,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-shop.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 217,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-shopmoney.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 12,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/css/vs-suggest.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 77,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/css/vs-pick.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 25,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/css/vs-catpick.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 45,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-dicts.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 66,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-business.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 123,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-suggest.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 25,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 26,
+                "sheet": true
+              },
+              {
+                "disabled": false,
+                "exception": null,
+                "path": "/css/vs-travel.min.css",
+                "readable": true,
+                "resource_finished": true,
+                "rules": 267,
+                "sheet": true
+              }
+            ],
+            "matched": 18,
+            "ready": true,
+            "unexpected_count": 0
+          }
+        }
+      },
+      "after_capture_same_layout": true,
+      "after_capture_ready": true,
+      "screenshot": {
+        "file": "P59-settled-mobile.png",
+        "bytes": 43285,
+        "sha256": "4bcc61c02891f2ebea54c9b9c69e6f65a68920c8066da6f4005f85479ea3563c",
+        "masked": true,
+        "mask_rectangles": 2,
+        "mask_color": "#FF00FF",
+        "unmasked_png_written": false
+      },
+      "reason": "SETTLED_CLOSED_SIDEBAR_NO_CONTENT_OVERLAP",
+      "captured_at": {
+        "utc": "2026-12-05T22:26:10.698568+00:00",
+        "moscow": "2026-12-06T01:26:10.698568+03:00"
+      }
+    }
+  ],
+  "status": "PASS",
+  "finished_at": {
+    "utc": "2026-12-05T22:26:10.698594+00:00",
+    "moscow": "2026-12-06T01:26:10.698594+03:00"
+  }
+}

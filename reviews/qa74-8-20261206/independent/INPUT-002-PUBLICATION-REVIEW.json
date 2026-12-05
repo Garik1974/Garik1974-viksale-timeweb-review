@@ -1,0 +1,83 @@
+{
+  "schema": "viksale.qa748.input002-publication-independent-review/v1",
+  "status": "PASS_EXACT_INPUTS_AND_EXECUTION_LINEAGE",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05 22:26:17 UTC",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "input_commit": "66e1f88a6f34d2e8505e60e77a1dbd8e99163c8f",
+  "execution_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+  "execution_parent": [
+    "66e1f88a6f34d2e8505e60e77a1dbd8e99163c8f"
+  ],
+  "execution_changed_files": [
+    {
+      "path": "qa748-requests/qa748-regression-20261206-002.json",
+      "status": "added",
+      "git_blob": "4bfc2e942229636eac2fbaaaf84e67d2fb1979d3"
+    }
+  ],
+  "execution_created_at_utc": "2026-12-05T22:24:44Z",
+  "full_remote_bytes": [
+    {
+      "path": ".github/workflows/qa748-no-install.yml",
+      "bytes": 1207,
+      "sha256": "1e4afc850673931186f5ebb8bfda098b2458c37b73bde5148e0df3e4bd67e43f",
+      "git_blob": "f4e8d4b3438e36961a41e64a25a8988ec6028377",
+      "local_full_bytes_hash_match": true
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/dispatch.py",
+      "bytes": 7376,
+      "sha256": "e92f36ecb3e4e928ff814a8934d4a25e9615eae4c1245179ae41baaf29c0116f",
+      "git_blob": "8358894601175907e14ab9fcf84d0628da3883dc",
+      "local_full_bytes_hash_match": true
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/run_cases.py",
+      "bytes": 6886,
+      "sha256": "bab125f4e2026c29f3bae3df455ebfef4a53eb15af0b7d5ebcd96a60d7c92cab",
+      "git_blob": "03caccc863a6b3e566dba2749ae21a1139349412",
+      "local_full_bytes_hash_match": true
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-002/qa748-input.zip",
+      "bytes": 255084,
+      "sha256": "d189a54e0a8e49a18fdba63b5a3201bc113c9251a1c1ab7ec5f5ba9258dac2b1",
+      "git_blob": "8c9d4da89ce7f08335efb7d82c1cc1fa005fc1f7",
+      "local_full_bytes_hash_match": true
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-002/REGRESSION-002-PREEXECUTION-REVIEW.json",
+      "bytes": 4099,
+      "sha256": "05af19b577515b5cda729b2985682fc6131e1924224ae38b0ef9c793f6b3f586",
+      "git_blob": "c88e772390d3b41d0dc6ec6b7b6cf99e96eb5f0d",
+      "local_full_bytes_hash_match": true
+    }
+  ],
+  "request": {
+    "version": 1,
+    "task": "regression",
+    "bundle_path": "uploads/qa748-regression-20261206-002/qa748-input.zip",
+    "bundle_sha256": "d189a54e0a8e49a18fdba63b5a3201bc113c9251a1c1ab7ec5f5ba9258dac2b1",
+    "entry_sha256": "bab125f4e2026c29f3bae3df455ebfef4a53eb15af0b7d5ebcd96a60d7c92cab",
+    "input_commit": "66e1f88a6f34d2e8505e60e77a1dbd8e99163c8f",
+    "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "baseline_report_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+    "max_retries": 0,
+    "scope": "Repeat only four QA748 native UI cases not reached in 001; proxy-only harness correction; unchanged candidate/auth/probes; no installs, full order, policy or Timeweb changes",
+    "prior_result_commit": "576cd93a7474a6eead44bfaa57a7c73bbf6ac096",
+    "sha256": "6fa1bf6f2a85b078169a86405f5e355479720f88fff60cd03e6a3024149a482e",
+    "git_blob": "4bfc2e942229636eac2fbaaaf84e67d2fb1979d3"
+  },
+  "no_native_candidate_change": true,
+  "prior001_evidence_preserved": true,
+  "actual_outcomes": "PENDING_RESULT",
+  "reviewer_actions": {
+    "read_only_GitHub": true,
+    "workflow_dispatch": 0,
+    "tests_started": 0,
+    "installations": 0
+  },
+  "independent_gate_before_execution_commit": true,
+  "checked_at_moscow": "2026-12-06T01:26:17+03:00"
+}

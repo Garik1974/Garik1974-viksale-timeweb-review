@@ -1,0 +1,144 @@
+{
+  "schema": "viksale.qa748.input-publication-readback/v1",
+  "status": "PASS",
+  "input_commit": "34fd008722d29e4439fcf76f853f04951302b502",
+  "input_tree": "7dac0af5366722431ce162c33e4697a1ee9d54d6",
+  "checked_at_utc": "2026-12-05 22:20:08 UTC",
+  "full_byte_readbacks": [
+    {
+      "path": ".github/workflows/qa748-no-install.yml",
+      "remote_git_blob": "f4e8d4b3438e36961a41e64a25a8988ec6028377",
+      "bytes": 1207,
+      "sha256": "1e4afc850673931186f5ebb8bfda098b2458c37b73bde5148e0df3e4bd67e43f",
+      "exact_full_remote_bytes": true
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/dispatch.py",
+      "remote_git_blob": "8358894601175907e14ab9fcf84d0628da3883dc",
+      "bytes": 7376,
+      "sha256": "e92f36ecb3e4e928ff814a8934d4a25e9615eae4c1245179ae41baaf29c0116f",
+      "exact_full_remote_bytes": true
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/run_cases.py",
+      "remote_git_blob": "03caccc863a6b3e566dba2749ae21a1139349412",
+      "bytes": 6886,
+      "sha256": "bab125f4e2026c29f3bae3df455ebfef4a53eb15af0b7d5ebcd96a60d7c92cab",
+      "exact_full_remote_bytes": true
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-001/qa748-input.zip",
+      "remote_git_blob": "b000adbfcfc79568e534d0407b22b959b5e31013",
+      "bytes": 254684,
+      "sha256": "7d7d89bc56f42448f4f99307f44a641e5d3a67cf3876f1489a4f3d1f49037f4b",
+      "exact_full_remote_bytes": true
+    }
+  ],
+  "all_17_tree_entries": [
+    {
+      "path": "uploads/qa748-runtime-20261206/dispatch.py",
+      "ok": true,
+      "sha": "8358894601175907e14ab9fcf84d0628da3883dc",
+      "bytes": 7376
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/run_cases.py",
+      "ok": true,
+      "sha": "03caccc863a6b3e566dba2749ae21a1139349412",
+      "bytes": 6886
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-001/RUNTIME-FREEZE.json",
+      "ok": true,
+      "sha": "200162c17fb918a6877691467256698e5ccb1136",
+      "bytes": 3335
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-001/REGRESSION-SCOPE.json",
+      "ok": true,
+      "sha": "0fcb8d3670e4bdeb9d3291dc23038133834458ac",
+      "bytes": 2093
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-001/INPUT-MANIFEST.json",
+      "ok": true,
+      "sha": "3dfcf00a4e7b6ad66accdd131a2769093056fe28",
+      "bytes": 5107
+    },
+    {
+      "path": "candidates/qa74-8-20261206/CANDIDATE-PINS.json",
+      "ok": true,
+      "sha": "e5e6d51d853fc84212c444cdabc434f1b017a9a1",
+      "bytes": 27798
+    },
+    {
+      "path": "candidates/qa74-8-20261206/QA748-DELTA.json",
+      "ok": true,
+      "sha": "42d5817cdfbc3d58a580363fe318baf5228961bd",
+      "bytes": 1341
+    },
+    {
+      "path": "candidates/qa74-8-20261206/admin2/assets/viksale-logo-text-293x88-light.png",
+      "ok": true,
+      "sha": "a32430df906b92c17c247c2527ed8d128cc6ad16",
+      "bytes": 21173
+    },
+    {
+      "path": "candidates/qa74-8-20261206/admin2/assets/viksale-logo-text-293x88.png",
+      "ok": true,
+      "sha": "5bd1b634001542c55cca6e59e7c8df4ffd654a08",
+      "bytes": 28332
+    },
+    {
+      "path": "candidates/qa74-8-20261206/api/v7/admin-dash.php",
+      "ok": true,
+      "sha": "afd7fc8bfa129eefa58179cf2c444f66a2e5813e",
+      "bytes": 29974
+    },
+    {
+      "path": "candidates/qa74-8-20261206/js/vs-shop.min.js",
+      "ok": true,
+      "sha": "d801884ebf3f9b57ba6a15d5d28afbb9879df4fb",
+      "bytes": 138610
+    },
+    {
+      "path": "candidates/qa74-8-20261206/lib/VsPublicBrowse.php",
+      "ok": true,
+      "sha": "206b7b45521d311751b4b70d80fe51a61917e9fa",
+      "bytes": 8187
+    },
+    {
+      "path": "candidates/qa74-8-20261206/lib/dash/VsDashLegacy.php",
+      "ok": true,
+      "sha": "e2faa836cc40ab965593ba8a354aabec5117215a",
+      "bytes": 5808
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-001/REGRESSION-PREEXECUTION-REVIEW.json",
+      "ok": true,
+      "sha": "bbd80aead88b92efb3ba32cb3c5734a543e0741d",
+      "bytes": 11784
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-001/REGRESSION-PREEXECUTION-REVIEW.md",
+      "ok": true,
+      "sha": "0f789c7efed79c94884396fa438292cf5b3010b9",
+      "bytes": 7560
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-001/REGRESSION-MECHANICAL-REVIEW.json",
+      "ok": true,
+      "sha": "2059d1e5761e22fe3e39a44bc46fde26674bcf6c",
+      "bytes": 5759
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-001/qa748-input.zip",
+      "ok": true,
+      "sha": "b000adbfcfc79568e534d0407b22b959b5e31013",
+      "bytes": 254684
+    }
+  ],
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "independent_gate_sha256": "3eda67d940b4bb0ca3ecc4e6e750a939e4d09576b94f12746f8952218923f7da",
+  "request_dispatched": false
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "viksale.qa748.input003-independent-publication-review/v1",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "input_commit": "e274ded50797a9d8ef6c1ef726608e35174512d6",
+  "execution_commit": "0c88e0b929276375ef79cabc36ffdfdc88fce84e",
+  "execution_date_utc": "2026-12-05T22:34:18Z",
+  "execution_parent_is_reviewed_input": true,
+  "only_execution_added_path": "qa748-requests/qa748-regression-20261206-003.json",
+  "preexecution_gate_time_utc": "2026-12-05T22:33:42.564685+00:00",
+  "gate_precedes_execution_commit": true,
+  "selected_cases": [
+    "p59"
+  ],
+  "remote_files": [
+    {
+      "path": ".github/workflows/qa748-no-install.yml",
+      "ref": "e274ded50797a9d8ef6c1ef726608e35174512d6",
+      "bytes": 1207,
+      "sha256": "1e4afc850673931186f5ebb8bfda098b2458c37b73bde5148e0df3e4bd67e43f",
+      "blob_sha": "f4e8d4b3438e36961a41e64a25a8988ec6028377"
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/dispatch.py",
+      "ref": "e274ded50797a9d8ef6c1ef726608e35174512d6",
+      "bytes": 7376,
+      "sha256": "e92f36ecb3e4e928ff814a8934d4a25e9615eae4c1245179ae41baaf29c0116f",
+      "blob_sha": "8358894601175907e14ab9fcf84d0628da3883dc"
+    },
+    {
+      "path": "uploads/qa748-runtime-20261206/run_cases.py",
+      "ref": "e274ded50797a9d8ef6c1ef726608e35174512d6",
+      "bytes": 7096,
+      "sha256": "39a64a59315828b8489438d2b57768f398663ab68e0ac740fc0f913da177423d",
+      "blob_sha": "eb6a3934d174ebc855d10459df730190f5e92312"
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-003/qa748-input.zip",
+      "ref": "e274ded50797a9d8ef6c1ef726608e35174512d6",
+      "bytes": 255602,
+      "sha256": "1dbe6958bae02c346c01fc55640a801005e927c509c93972162c328d0ed67255",
+      "blob_sha": "54b1a9a6444f549dca34130b52c0a2e09a1e622e"
+    },
+    {
+      "path": "uploads/qa748-regression-20261206-003/REGRESSION-003-PREEXECUTION-REVIEW.json",
+      "ref": "e274ded50797a9d8ef6c1ef726608e35174512d6",
+      "bytes": 5491,
+      "sha256": "13dcbd3f0844aa0cd1f8395814e43d2ec0cc1d4ee38d4f4225512b5af065f132",
+      "blob_sha": "d3c5b7b5a2d31f1f2108f635eae908b18ae699a0"
+    },
+    {
+      "path": "qa748-requests/qa748-regression-20261206-003.json",
+      "ref": "0c88e0b929276375ef79cabc36ffdfdc88fce84e",
+      "bytes": 887,
+      "sha256": "44da98b96c84bec1695acd95261a9dec7c688542e4b0ce12e699f4641d714525",
+      "blob_sha": "c992d976c6f69b6ca72417b0bca5f7af11e393d0"
+    }
+  ],
+  "scope": "Independent complete-byte readback of workflow, dispatch, coordinator, ZIP and gate plus request; compare original candidate/auth/SQL pins through SHA-pinned bundle manifest. No browser/application run by reviewer.",
+  "Timeweb": "HOLD_UNCHANGED",
+  "remote_vs_reviewed_local_pins_exact": true
+}

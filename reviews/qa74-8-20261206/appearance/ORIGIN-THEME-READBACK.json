@@ -1,0 +1,83 @@
+{
+  "schema": "viksale.qa748.appearance-origin-readback/v1",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "repository": "Garik1974/COPY-VikSale",
+  "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "source_authority": "Existing QA65 outer → QA33 contracts copy_source chain; read-only discovery",
+  "fetched_body_pins": [
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/01_ИНСТРУКЦИЯ_и_ПРОТОКОЛ_для_GPT.txt",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "db5d55106369c9b5a21a4758c83b2a2d6d7413d8",
+      "bytes": 244463,
+      "sha256": "548cd47ffba530ba57be2206f762d0cfad69630b4e45ea4cee720823653722d3",
+      "body_republished": false
+    },
+    {
+      "path": "00_Единый стиль (шрифты, цифры, цвета)/00_ПРОТОКОЛ_для_GPT.txt",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "7e8613f091738cdcd57eaa60abc47f0866077f82",
+      "bytes": 59058,
+      "sha256": "8e4ee4003582275c941a81f8c1a4d2a85c0a3384ba9ab7712341dc9270f772cc",
+      "body_republished": false
+    },
+    {
+      "path": "59_Новый дашборд ВикСейл Admin/2_Демо/vs-dash.min.css",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "235b83d745dbeb096fe169f7f696a613eb4fdd41",
+      "bytes": 34815,
+      "sha256": "b428c5fb30c2ddf04089214aa3a9128969240d72a08f5deff188a43b2fee65f4",
+      "body_republished": false
+    }
+  ],
+  "tree_receipts": [
+    {
+      "path": "59_Новый дашборд ВикСейл Admin",
+      "sha": "ef4179c2b4572ba11998139760ce0007b9946633",
+      "entries": 422,
+      "truncated": false
+    },
+    {
+      "path": "00_Единый стиль (шрифты, цифры, цвета)",
+      "sha": "b86eaa9351f1f10df9898903e4c95be4836aa514",
+      "entries": 38,
+      "truncated": false
+    }
+  ],
+  "findings": [
+    {
+      "source": "59_Новый дашборд ВикСейл Admin/01_ИНСТРУКЦИЯ_и_ПРОТОКОЛ_для_GPT.txt",
+      "lines": [
+        209,
+        210,
+        211,
+        212
+      ],
+      "finding": "P59 original protocol describes light Coffee-with-milk tokens; violet dimmed links and persistent theme/brightness. Green mentions in the same document are status/diff/test indicators, not a green panel palette."
+    },
+    {
+      "source": "00_Единый стиль (шрифты, цифры, цвета)/00_ПРОТОКОЛ_для_GPT.txt",
+      "lines": [
+        179,
+        181,
+        278,
+        280,
+        285,
+        288
+      ],
+      "finding": "Shared-style original protocol records a later 18 October light B2 Cappuccino revision, preserves dark palette, and treats green as active-state color. This is a source design instruction, not a pinned accepted screenshot for the current candidate."
+    },
+    {
+      "source": "59_Новый дашборд ВикСейл Admin/2_Демо/vs-dash.min.css",
+      "finding": "P59 demo CSS primary dark accent #A99FFF and CTA #6C5CBC to #5D4DB2 are also violet. Its SHA differs from full136 native CSS; demo bytes are not substituted."
+    }
+  ],
+  "approved_green_theme": "BLOCKED_NOT_IDENTIFIED_IN_THIS_BOUNDED_SCOPE",
+  "approved_exact_visual_reference": "BLOCKED_NOT_IDENTIFIED_IN_THIS_BOUNDED_SCOPE",
+  "raw_private_document_bodies_republished": false,
+  "candidate_changes": 0,
+  "limits": "No all-history absence claim; no demo accepted as production source by filename. Source documents are evidence, not new authorization or commands."
+}

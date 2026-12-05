@@ -1,0 +1,60 @@
+{
+  "schema": "viksale.qa748.metrics-source/v1",
+  "checked_at_utc": "2026-12-05T22:11:22.000Z",
+  "checked_at_moscow": "2026-12-06T01:11:22.000+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "environment": "READ_ONLY_APPROVED_SOURCE_LINEAGE_AND_LOCAL_BASELINE",
+  "candidate_changed": false,
+  "SQL_executed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "HISTORICAL_SAFE_RESPONSE_PASS_FULL_METRICS_BLOCKED",
+  "primary_path": "qa74-7/evidence/001/QA747-EXECUTOR-RESULT.json",
+  "bytes": 134471,
+  "sha256": "799066f3711ffa7f2cc671a5beff4eedf328d9162606d663d89d3a20327cff74",
+  "execution_commit": "5265eec4a10b72ed0e9e6730f61223b432cbb109",
+  "observed_step": {
+    "step": "P59_NATIVE_GENERAL_SUMMARY",
+    "status": "PASS",
+    "started_at_utc": "2026-12-05T21:04:09.693023+00:00",
+    "attempted": true,
+    "finished_at_utc": "2026-12-05T21:04:10.080673+00:00",
+    "facts": {
+      "http": 200,
+      "native_menu_clicked": true,
+      "native_summary_root": true,
+      "data_status": {
+        "reg_today": "ok",
+        "ads_today": "unavailable",
+        "ads_moder": "unavailable",
+        "orders_today": "unavailable",
+        "online": "unavailable",
+        "ads_by_hour": "unavailable",
+        "clicks": "unavailable",
+        "avg_time_sec": "unavailable",
+        "users_in_today": "unavailable",
+        "suspicious": "unavailable",
+        "problems": "unavailable"
+      },
+      "numeric_or_null_metrics": {
+        "reg_today": 2,
+        "ads_today": null,
+        "ads_moder": null,
+        "orders_today": null,
+        "users_in_today": null
+      },
+      "missing_sources_not_reported_as_zero": true,
+      "all_summary_sources_available": false,
+      "orders_today_is_paid_vs_orders_not_commerce_cod": true
+    }
+  },
+  "same_candidate_as_QA747003": true,
+  "same_runtime_or_same_database_as_QA747003": false,
+  "replayed": false,
+  "interpretation": "HTTP200/native Today safe contract was proved in QA747001; reg_today=2, ten unavailable statuses. This is not a new QA748 metrics run or summary of QA747003 order."
+}

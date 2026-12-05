@@ -1,0 +1,253 @@
+{
+  "schema": "viksale.qa748.metrics-source/v1",
+  "checked_at_utc": "2026-12-05T22:11:22.000Z",
+  "checked_at_moscow": "2026-12-06T01:11:22.000+03:00",
+  "baseline_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "candidate_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "environment": "READ_ONLY_APPROVED_SOURCE_LINEAGE_AND_LOCAL_BASELINE",
+  "candidate_changed": false,
+  "SQL_executed": false,
+  "software_installed": false,
+  "Timeweb_actions": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "status": "PASS_CONTRACT_MAP_RUNTIME_BLOCKED",
+  "rows": [
+    {
+      "metric": "reg_today",
+      "query_contract": "users(created_at)",
+      "source_discovery": "Existing accepted synthetic users schema",
+      "tables_to_check": [],
+      "behavior": [
+        "Count users in Moscow-day UTC bounds; native source auto-binds d0/d1."
+      ],
+      "QA747001_status": "ok",
+      "QA748_runtime_status": "PASS_OBSERVED_NATIVE_COUNTER",
+      "new_candidate_delta": false,
+      "QA748002_data_status": "ok",
+      "QA748003_data_status": "ok"
+    },
+    {
+      "metric": "ads_today",
+      "query_contract": "ads(created_at)",
+      "source_discovery": "Native base ads DDL not found in checked scope",
+      "tables_to_check": [
+        "ads"
+      ],
+      "behavior": [
+        "Original board/ad source contract, not commerce products or orders."
+      ],
+      "QA747001_status": "unavailable",
+      "QA748_runtime_status": "BLOCKED_NATIVE_SOURCE_UNAVAILABLE",
+      "new_candidate_delta": false,
+      "QA748002_data_status": "unavailable",
+      "QA748003_data_status": "unavailable"
+    },
+    {
+      "metric": "ads_moder",
+      "query_contract": "ads(status)",
+      "source_discovery": "Native base ads DDL not found in checked scope",
+      "tables_to_check": [
+        "ads"
+      ],
+      "behavior": [
+        "Count status=moderation using exact original schema."
+      ],
+      "QA747001_status": "unavailable",
+      "QA748_runtime_status": "BLOCKED_NATIVE_SOURCE_UNAVAILABLE",
+      "new_candidate_delta": false,
+      "QA748002_data_status": "unavailable",
+      "QA748003_data_status": "unavailable"
+    },
+    {
+      "metric": "orders_today",
+      "query_contract": "vs_orders(status,paid_at)",
+      "source_discovery": "Native base paid-order DDL not found in checked scope",
+      "tables_to_check": [
+        "vs_orders"
+      ],
+      "behavior": [
+        "Count status=paid inside Moscow-day bounds. COD vs_biz_orders is a different store and must not be substituted."
+      ],
+      "QA747001_status": "unavailable",
+      "QA748_runtime_status": "BLOCKED_NATIVE_SOURCE_UNAVAILABLE",
+      "new_candidate_delta": false,
+      "QA748002_data_status": "unavailable",
+      "QA748003_data_status": "unavailable"
+    },
+    {
+      "metric": "online",
+      "query_contract": "vs_dash_online(is_user,last_seen)",
+      "source_discovery": "Native dash59_install.sql found",
+      "tables_to_check": [
+        "vs_dash_online"
+      ],
+      "behavior": [
+        "Five-minute window; native vsdTouch writes session-HMAC data, once per60s/identity; bot/headless UA excluded. Empty created table alone does not prove a working collector."
+      ],
+      "QA747001_status": "unavailable",
+      "QA748_runtime_status": "BLOCKED_NATIVE_SOURCE_UNAVAILABLE",
+      "new_candidate_delta": false,
+      "QA748002_data_status": "unavailable",
+      "QA748003_data_status": "unavailable"
+    },
+    {
+      "metric": "ads_by_hour",
+      "query_contract": "ads(created_at)",
+      "source_discovery": "Native base ads DDL not found in checked scope",
+      "tables_to_check": [
+        "ads"
+      ],
+      "behavior": [
+        "Moscow HOUR via CONVERT_TZ UTC→+03:00; 24-bin series available only on successful SQL."
+      ],
+      "QA747001_status": "unavailable",
+      "QA748_runtime_status": "BLOCKED_NATIVE_SOURCE_UNAVAILABLE",
+      "new_candidate_delta": false,
+      "QA748002_data_status": "unavailable",
+      "QA748003_data_status": "unavailable"
+    },
+    {
+      "metric": "clicks",
+      "query_contract": "P53 native campaign/stat + P41 campaign/creative/impression tables",
+      "source_discovery": "Native P53 and P41 DDL found",
+      "tables_to_check": [
+        "vs_ad_native_campaigns",
+        "vs_ad_native_stat",
+        "ads_creatives",
+        "vs_ad_campaigns",
+        "vs_ad_creatives",
+        "ad_impressions"
+      ],
+      "behavior": [
+        "Both native/banner reads must succeed; native UTC buckets use Moscow-day bounds; native creatives excluded from banner branch; window total before top20. Empty DDL tables do not prove native event collection."
+      ],
+      "QA747001_status": "unavailable",
+      "QA748_runtime_status": "BLOCKED_NATIVE_SOURCE_UNAVAILABLE",
+      "new_candidate_delta": false,
+      "QA748002_data_status": "unavailable",
+      "QA748003_data_status": "unavailable"
+    },
+    {
+      "metric": "avg_time_sec",
+      "query_contract": "vsg_stat_day(day,section='_consented',sec,visitors)",
+      "source_discovery": "Native P57 DDL plus compatible root collector found",
+      "tables_to_check": [
+        "vsg_stat_day"
+      ],
+      "behavior": [
+        "Requires growth.stat, growth.stat_collect, growth.stat_time; visitors>=1 and seconds>=0; same consent cohort for numerator/denominator. Use exact root Stat.php/public/st.php, not older package Stat.php."
+      ],
+      "QA747001_status": "unavailable",
+      "QA748_runtime_status": "BLOCKED_NATIVE_SOURCE_UNAVAILABLE",
+      "new_candidate_delta": false,
+      "QA748002_data_status": "unavailable",
+      "QA748003_data_status": "unavailable"
+    },
+    {
+      "metric": "users_in_today",
+      "query_contract": "vs_dash_seen_day(day,user_id)",
+      "source_discovery": "Native dash59_install.sql found",
+      "tables_to_check": [
+        "vs_dash_seen_day"
+      ],
+      "behavior": [
+        "Pinned VSDASH_USERS_LOGIN is empty; native fallback counts seen-day for current Moscow day. Native vsdTouch hook writes user visits; headless UA excluded."
+      ],
+      "QA747001_status": "unavailable",
+      "QA748_runtime_status": "BLOCKED_NATIVE_SOURCE_UNAVAILABLE",
+      "new_candidate_delta": false,
+      "QA748002_data_status": "unavailable",
+      "QA748003_data_status": "unavailable"
+    },
+    {
+      "metric": "suspicious",
+      "query_contract": "vs_dash_ad_src(user_id,net_h,created_at); users(name) for labels",
+      "source_discovery": "Native dash59_install.sql found",
+      "tables_to_check": [
+        "vs_dash_ad_src"
+      ],
+      "behavior": [
+        "Both user/network queries must succeed; hook after native ad creation required. Full136 contains vsdAdSource definition but no caller observed."
+      ],
+      "QA747001_status": "unavailable",
+      "QA748_runtime_status": "BLOCKED_NATIVE_SOURCE_UNAVAILABLE",
+      "new_candidate_delta": false,
+      "QA748002_data_status": "unavailable",
+      "QA748003_data_status": "unavailable"
+    },
+    {
+      "metric": "problems",
+      "query_contract": "vs_bots + vs_admin_notify/read + suspicious sources",
+      "source_discovery": "Native P56, notification and P59 DDL found",
+      "tables_to_check": [
+        "vs_bots",
+        "vs_admin_notify",
+        "vs_admin_notify_read",
+        "vs_dash_ad_src"
+      ],
+      "behavior": [
+        "Combines bot failures, unread warning/bad notifications for native role, and suspicious networks; all three source reads must succeed. Native moderator notification role maps to moder."
+      ],
+      "QA747001_status": "unavailable",
+      "QA748_runtime_status": "BLOCKED_NATIVE_SOURCE_UNAVAILABLE",
+      "new_candidate_delta": false,
+      "QA748002_data_status": "unavailable",
+      "QA748003_data_status": "unavailable"
+    }
+  ],
+  "historical_data_status_keys": 11,
+  "historically_available": 1,
+  "historically_unavailable": 10,
+  "missing_not_zero": true,
+  "cache_contract": {
+    "table": "vs_dash_cache",
+    "source_found": true,
+    "ttl_seconds": 15,
+    "key": "today:v2:<native role>:<native admin id>",
+    "missing_table_behavior": "Recompute without cache; not itself a metric unavailable status."
+  },
+  "empty_schema_limit": "Source/DDL discovery and successful empty queries do not prove collected operational metrics. A future scoped synthetic receipt must measure native producers and consumers without external delivery/payment.",
+  "runtime_review_002": {
+    "receipt": "RUNTIME-002-RECEIPT.json",
+    "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "step_status": "PASS",
+    "scenario_status": "BLOCKED",
+    "full_metrics_status": "BLOCKED",
+    "data_status": {
+      "reg_today": "ok",
+      "ads_today": "unavailable",
+      "ads_moder": "unavailable",
+      "orders_today": "unavailable",
+      "online": "unavailable",
+      "ads_by_hour": "unavailable",
+      "clicks": "unavailable",
+      "avg_time_sec": "unavailable",
+      "users_in_today": "unavailable",
+      "suspicious": "unavailable",
+      "problems": "unavailable"
+    }
+  },
+  "runtime_review_003": {
+    "receipt": "RUNTIME-003-RECEIPT.json",
+    "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "step_status": "PASS",
+    "scenario_status": "PASS",
+    "full_metrics_status": "BLOCKED",
+    "data_status": {
+      "reg_today": "ok",
+      "ads_today": "unavailable",
+      "ads_moder": "unavailable",
+      "orders_today": "unavailable",
+      "online": "unavailable",
+      "ads_by_hour": "unavailable",
+      "clicks": "unavailable",
+      "avg_time_sec": "unavailable",
+      "users_in_today": "unavailable",
+      "suspicious": "unavailable",
+      "problems": "unavailable"
+    }
+  }
+}

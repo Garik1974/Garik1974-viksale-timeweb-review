@@ -1,0 +1,210 @@
+{
+  "schema": "viksale.qa748.native-race-deferred-unit/v1",
+  "status": "PASS_CONTROLLED_NATIVE_HANDLER_REGRESSION",
+  "at_utc": "2026-12-05T21:58:22.206Z",
+  "runtime": {
+    "node": "v24.22.3",
+    "platform": "linux",
+    "software_installed": false,
+    "packages_imported": [
+      "node:fs",
+      "node:vm",
+      "node:crypto",
+      "node:assert/strict"
+    ]
+  },
+  "baseline_sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+  "candidate_sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+  "scope": "Exact extracted native handlers, controlled deferred API promises, minimal DOM containment fixture",
+  "native_browser_click_acceptance": "NOT_EXECUTED_BY_THIS_UNIT",
+  "database_used": false,
+  "network_requests": 0,
+  "synthetic_quote_payload_computed_by_app": false,
+  "deterministic_interleaving": {
+    "before": {
+      "state": {
+        "view": "product",
+        "originalButtonPresent": false,
+        "cartContainer": false,
+        "orderControl": false,
+        "productPaints": 1,
+        "quotePaints": 0,
+        "toastCount": 1,
+        "askCount": 0
+      },
+      "errors": [
+        {
+          "name": "TypeError",
+          "category": "NULL_PROPERTY_SET"
+        }
+      ],
+      "events": [
+        "native:busy:true",
+        "POST:cart-set",
+        "native:main:cart",
+        "GET:cart",
+        "response:cart-set",
+        "native:busy:false",
+        "native:sync:cart",
+        "GET:cart-count",
+        "response:cart",
+        "POST:quote",
+        "response:cart-count",
+        "native:badges",
+        "native:toast",
+        "native:paintProd",
+        "native:main:product",
+        "response:quote"
+      ],
+      "extracted_sha256": [
+        "91e85a98c4f144de3b05f323f519230890e63a09717f2ddb0e7dfe608c851eb3",
+        "6fc6ae3c98d753893d8e9b1966e69cf4a291fec6ec01852315c8610f31797387",
+        "592abb8458b9c0d36b337d783f8631a9dd8f56db349362ce8f69421b22099fd2",
+        "e2bf20aaee682dde83ca0993f44c07cf9b9262458f02116f2cda0133dea579b4",
+        "d73c1cde204cc65361c78efb030544b3641b4e05675bcd442048e8589adea063",
+        "22a6b443bd84b2e468bc65fc22aa381183b51c452e155fc2bffdbf2a8b0a0803"
+      ]
+    },
+    "after": {
+      "state": {
+        "view": "cart",
+        "originalButtonPresent": false,
+        "cartContainer": true,
+        "orderControl": true,
+        "productPaints": 0,
+        "quotePaints": 1,
+        "toastCount": 1,
+        "askCount": 0
+      },
+      "errors": [],
+      "events": [
+        "native:busy:true",
+        "POST:cart-set",
+        "native:main:cart",
+        "GET:cart",
+        "response:cart-set",
+        "native:busy:false",
+        "native:sync:cart",
+        "GET:cart-count",
+        "response:cart",
+        "POST:quote",
+        "response:cart-count",
+        "native:badges",
+        "native:toast",
+        "response:quote",
+        "native:paintCo:cart"
+      ],
+      "extracted_sha256": [
+        "91e85a98c4f144de3b05f323f519230890e63a09717f2ddb0e7dfe608c851eb3",
+        "6fc6ae3c98d753893d8e9b1966e69cf4a291fec6ec01852315c8610f31797387",
+        "592abb8458b9c0d36b337d783f8631a9dd8f56db349362ce8f69421b22099fd2",
+        "e2bf20aaee682dde83ca0993f44c07cf9b9262458f02116f2cda0133dea579b4",
+        "d73c1cde204cc65361c78efb030544b3641b4e05675bcd442048e8589adea063",
+        "cc6f5728880025e5a8152e42d127e7f7a81806264b5e7bbcfe993c4cb2ed8103"
+      ]
+    }
+  },
+  "unchanged_product_view": {
+    "before": {
+      "state": {
+        "view": "product",
+        "originalButtonPresent": false,
+        "cartContainer": false,
+        "orderControl": false,
+        "productPaints": 1,
+        "quotePaints": 0,
+        "toastCount": 1,
+        "askCount": 0
+      },
+      "errors": [],
+      "events": [
+        "native:busy:true",
+        "POST:cart-set",
+        "response:cart-set",
+        "native:busy:false",
+        "native:sync:cart",
+        "GET:cart-count",
+        "response:cart-count",
+        "native:badges",
+        "native:toast",
+        "native:paintProd",
+        "native:main:product"
+      ]
+    },
+    "after": {
+      "state": {
+        "view": "product",
+        "originalButtonPresent": false,
+        "cartContainer": false,
+        "orderControl": false,
+        "productPaints": 1,
+        "quotePaints": 0,
+        "toastCount": 1,
+        "askCount": 0
+      },
+      "errors": [],
+      "events": [
+        "native:busy:true",
+        "POST:cart-set",
+        "response:cart-set",
+        "native:busy:false",
+        "native:sync:cart",
+        "GET:cart-count",
+        "response:cart-count",
+        "native:badges",
+        "native:toast",
+        "native:paintProd",
+        "native:main:product"
+      ]
+    },
+    "status": "PASS_BEHAVIOR_IDENTICAL"
+  },
+  "failed_cart_set": {
+    "before": {
+      "state": {
+        "view": "product",
+        "originalButtonPresent": true,
+        "cartContainer": false,
+        "orderControl": false,
+        "productPaints": 0,
+        "quotePaints": 0,
+        "toastCount": 0,
+        "askCount": 1
+      },
+      "errors": [],
+      "events": [
+        "native:busy:true",
+        "POST:cart-set",
+        "response:cart-set",
+        "native:busy:false",
+        "native:ask"
+      ]
+    },
+    "after": {
+      "state": {
+        "view": "product",
+        "originalButtonPresent": true,
+        "cartContainer": false,
+        "orderControl": false,
+        "productPaints": 0,
+        "quotePaints": 0,
+        "toastCount": 0,
+        "askCount": 1
+      },
+      "errors": [],
+      "events": [
+        "native:busy:true",
+        "POST:cart-set",
+        "response:cart-set",
+        "native:busy:false",
+        "native:ask"
+      ]
+    },
+    "status": "PASS_NATIVE_ERROR_BEHAVIOR_IDENTICAL"
+  },
+  "limits": [
+    "No full DOM or browser event dispatch",
+    "No database/auth/quote calculation acceptance",
+    "Real immediate clicks must still verify cart contents against a separate fresh synthetic database"
+  ]
+}

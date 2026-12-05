@@ -1,0 +1,274 @@
+{
+  "schema": "viksale.qa748.final-independent-review/v1",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "checked_at_utc": "2026-12-05T22:45:37.357619+00:00",
+  "checked_at_moscow": "2026-12-06T01:45:37.357619+03:00",
+  "scope": "Final content/evidence consistency and exact frozen candidate/input/runtime receipts; permission to publish unchanged reviewed artifacts is already user-authorized. This status is not full product or Timeweb admission.",
+  "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "baseline_tree_sha256": "8f5550de9cd5febf6294c4b96cbfdabafa361936d32aba55a2d37537951123b9",
+  "native_file_count": 140,
+  "modified_files": 2,
+  "unchanged_files": 138,
+  "selected_positive_steps": 21,
+  "baseline_negative_control_steps": 6,
+  "same_candidate_for_selected_positive_cases": true,
+  "same_DB_or_execution_claimed": false,
+  "actual_runs": [
+    {
+      "sequence": "001",
+      "status": "BLOCKED",
+      "cases": 4,
+      "steps": 4,
+      "aggregate_sha256": "64f6faa8c9aabc766e718cd0decf4a4e93efa3469bcfca3a8865fc254bb7ccb2"
+    },
+    {
+      "sequence": "002",
+      "status": "BLOCKED",
+      "cases": 4,
+      "steps": 27,
+      "aggregate_sha256": "5b03a68c1daa3d04b048360428e40502be152a3a8657cc07a6624bf7fe7cbd6e"
+    },
+    {
+      "sequence": "003",
+      "status": "PASS",
+      "cases": 1,
+      "steps": 4,
+      "aggregate_sha256": "e9230556ff3cd45064ffd3e0018fadd317d1c3f045dc4db9a1f8181dee503715"
+    }
+  ],
+  "all_recorded_steps_reconciled": 35,
+  "distinct_database_instances": 9,
+  "all_owned_cleanup_measured_completed": true,
+  "reviewed_root_files": [
+    {
+      "path": "QA74-8-REPORT.md",
+      "bytes": 26623,
+      "sha256": "291899b2df682a18d87d7e6c4a1e13fc103a81e93c117ec76fbf051f03a2e84d"
+    },
+    {
+      "path": "STEP-MATRIX.json",
+      "bytes": 45332,
+      "sha256": "b7005e33b1ee2b0c908434186e0d9dd2bf75aae3d3c3fa96c45f625484fe5f33"
+    },
+    {
+      "path": "DIRECTION-MATRIX.json",
+      "bytes": 3993,
+      "sha256": "6d5905f744ee8ac41300088eb81b273ac41caa95be04d5d3ca8a7fe2163671f8"
+    },
+    {
+      "path": "CHECKLIST-QA74-8.json",
+      "bytes": 5676,
+      "sha256": "946b081fe7756ea0e54eb7b02ab0c7405e4447b6e3feb799c6cc86a51c062858"
+    },
+    {
+      "path": "NEXT-STEPS.json",
+      "bytes": 3414,
+      "sha256": "bdba6aae102c14c5259e4347ec7c055d535409ce3eb3e05ea911d68c2eab60e5"
+    },
+    {
+      "path": "SOURCE-AND-INPUT-INDEX.json",
+      "bytes": 8424,
+      "sha256": "82f5de5befd086c3e54806af4ca0bbec942e4c2d8f6d3ec5b792969d69a60b69"
+    },
+    {
+      "path": "RUN-LEDGER.json",
+      "bytes": 7783,
+      "sha256": "6b5926e6eab1856d8ba5f68f44889e5d7e8b588a200bdd1d8abd5e9b6a3413b4"
+    },
+    {
+      "path": "ENVIRONMENT.json",
+      "bytes": 6259,
+      "sha256": "4e3a3c6d01b3e931f3027aa7035b019d64c4aec6102aa2ca5f2ee493f70cc8f4"
+    },
+    {
+      "path": "BUILD-JOURNAL-ENTRY.md",
+      "bytes": 2962,
+      "sha256": "1580a7ecfacc53dc3e44f32d36063fb4e094291fe8a221270d2ffa795c0bfb32"
+    },
+    {
+      "path": "publication/BUILD-JOURNAL-QA72.md",
+      "bytes": 63721,
+      "sha256": "a7fe861401753ae8c93102c4319d1e6bd05ca3655526d4c44430b0d59ae0c434"
+    },
+    {
+      "path": "publication/JOURNAL-APPEND-CHECK.json",
+      "bytes": 536,
+      "sha256": "0d2561d15e21163138a34d8c6c775a7a309404bd33a65a1877af28cadd8bcec6"
+    },
+    {
+      "path": "hosting/STATUS.json",
+      "bytes": 4804,
+      "sha256": "090cbb645c18a2df149c40dd1a611f9a45283e1bff9089647dfab44fa5ef2fee"
+    },
+    {
+      "path": "baseline/PRESERVED-QA747.json",
+      "bytes": 3402,
+      "sha256": "0bb7ab430a77df5c80ec217cad902c985dd0d713ffd5e978f1146516b175b6bb"
+    },
+    {
+      "path": "ASSIGNMENTS.json",
+      "bytes": 1905,
+      "sha256": "82ae6333f5938771ec906896f35ac11d764eb07d76ce9d9c51adab568d64491e"
+    }
+  ],
+  "reviewed_candidate_files": [
+    {
+      "path": "candidate/CANDIDATE-PINS.json",
+      "bytes": 27798,
+      "sha256": "1b10df0cf61031d0d350b2a62bf33915c9f73ee71656148f5553dc24bf2ac404"
+    },
+    {
+      "path": "candidate/QA748-DELTA.json",
+      "bytes": 1341,
+      "sha256": "7b2051973c57285d250fb4da8726af3b75d56a29d084a21b618edfba55ab1394"
+    },
+    {
+      "path": "candidate/js/vs-shop.min.js",
+      "bytes": 138610,
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c"
+    },
+    {
+      "path": "candidate/lib/VsPublicBrowse.php",
+      "bytes": 8187,
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4"
+    }
+  ],
+  "author_delivery_freezes": [
+    {
+      "path": "appearance/DELIVERY-FREEZE.json",
+      "bytes": 2604,
+      "sha256": "b674ff5ecf463d976cac0114d3ef33d0634b8697a4f6baf87227800c857909f8"
+    },
+    {
+      "path": "metrics/DELIVERY-FREEZE.json",
+      "bytes": 2243,
+      "sha256": "e871dc225f770065474703bcc4f6070420eb3474095c0f80ea5f2737c8393b06"
+    }
+  ],
+  "checks": [
+    {
+      "id": "F01_INPUT_AND_NATIVE_LINEAGE",
+      "status": "PASS",
+      "finding": "Preexecution, complete remote input readback, exact approved origin and each executed bundle are preserved; no installations or policy/access changes."
+    },
+    {
+      "id": "F02_CANDIDATE",
+      "status": "PASS",
+      "finding": "Native tree recomputed from140 rows; exactly2 file deltas vsQA747,138 exact; real payload hashes and unchanged synthetic WebP verified. CANDIDATE-PINS changes list is cumulative fromQA65; QA748-DELTA is the exact two-file difference fromQA747."
+    },
+    {
+      "id": "F03_MATRIX",
+      "status": "PASS",
+      "finding": "Every recorded step, status, reason, postcondition, SHA, candidate tree, database and cleanup field across9 scenario rows matches the corresponding primary.001 and002 failure results remain BLOCKED."
+    },
+    {
+      "id": "F04_POSITIVE_SCOPE",
+      "status": "PASS",
+      "finding": "21 selected positive steps on62e639 across candidate-race002/summary002/P59003, plus6 expected baseline defect-control steps on8f5550. No claim of one process, one DB or a new full order."
+    },
+    {
+      "id": "F05_RUNTIME_SAFETY",
+      "status": "PASS",
+      "finding": "9 distinct DB fingerprints, all order counters0, measured cleanup complete, no outbound forwarding/mail/payments/Timeweb. PHP-CGI and driver sessions measured separately from initial CLI-only capabilities."
+    },
+    {
+      "id": "F06_VISUAL_METRICS_POLICY",
+      "status": "PASS",
+      "finding": "Settled closed menu PASS with18CSS and exact masked PNGs; accepted green/reference/assets stillBLOCKED. Today1ok/10unavailable. Metrics provenance only; original device policy audit cross-reviewed bypanel and runtime stillBLOCKED."
+    },
+    {
+      "id": "F07_HISTORY_AND_HOSTING",
+      "status": "PASS",
+      "finding": "Immutable QA747003 order and nine baseline artifacts rehashed; historical candidate kept distinct. All6 original Timeweb gates remain open; no new target evidence claimed."
+    },
+    {
+      "id": "F08_JOURNAL_AND_LINKS",
+      "status": "PASS",
+      "finding": "Canonical journal original60757-byte prefix independently re-read from remote and preserved exactly; only reviewed2962-byte entry appended with2newlines. Report links resolve except the manifest to be built after this frozen review."
+    },
+    {
+      "id": "F09_REPORT_AND_CHECKLIST",
+      "status": "PASS",
+      "finding": "Root report, direction/checklist/source/run/environment matrices agree. Five scoped directionsPASS; full visual direction3BLOCKED. Full admissionBLOCKED/HOLD explicit."
+    }
+  ],
+  "supporting_independent_receipts": [
+    {
+      "path": "independent/CAPABILITY-RESULT-REVIEW.json",
+      "bytes": 6517,
+      "sha256": "0d87115d0e1eb275d1f128e1beb47b44c39b1cbd44bedb0fdc32054cdbccdbfc"
+    },
+    {
+      "path": "independent/INPUT-PUBLICATION-REVIEW.json",
+      "bytes": 4493,
+      "sha256": "09a395db6ce9fe2590f5587791247bb6375e8b6a9f708889d4d7d8c950864cd3"
+    },
+    {
+      "path": "independent/INPUT-002-PUBLICATION-REVIEW.json",
+      "bytes": 3542,
+      "sha256": "2f16a8a6cc3cc4e70619feaad415e22812266fffbf115fcd2776392f991a57d2"
+    },
+    {
+      "path": "independent/INPUT-003-PUBLICATION-REVIEW.json",
+      "bytes": 2736,
+      "sha256": "3fba6169c259a40751ee7fe46a222912d35e586be6995a79448c27b89746ca27"
+    },
+    {
+      "path": "independent/RESULT-001-REVIEW.json",
+      "bytes": 10270,
+      "sha256": "3cbe405faa2e422de89d1401bd92e2e96c7ee9a45e0237b2c5199ba6ff59a069"
+    },
+    {
+      "path": "independent/RESULT-002-REVIEW.json",
+      "bytes": 13646,
+      "sha256": "7ea11aee29f008026c7d3706f23988965fb6888c357b1bad89bbd671b7b91be2"
+    },
+    {
+      "path": "independent/RESULT-003-REVIEW.json",
+      "bytes": 8916,
+      "sha256": "2dff0a477a6f5418179d55c5c615b6b75715c122106e211e0cb3bc50c52dab3a"
+    },
+    {
+      "path": "independent/METRICS-SOURCE-REVIEW.json",
+      "bytes": 16408,
+      "sha256": "ae8a982951dff8821d0c60b1d8e18166d9c7121b6bbe9a08ecc28714cfa877a6"
+    },
+    {
+      "path": "independent/APPEARANCE-SOURCE-REVIEW.json",
+      "bytes": 3443,
+      "sha256": "e41222ecb9ddf83e244bce90b4bbf8834c53511aec853518791690dda0ef17a1"
+    },
+    {
+      "path": "independent/POLICY-CROSS-REVIEW.json",
+      "bytes": 9510,
+      "sha256": "90a715ad91840b0a5446b6342be5f71cb0d8d53a1690bfbf72bc756924dd607e"
+    },
+    {
+      "path": "independent/FINAL-JOURNAL-BASE-READBACK.json",
+      "bytes": 276,
+      "sha256": "c03d1d4b115260b28dfdcfd5e7cda12e1b0d17710fb2f2c5626f5623851d50ff"
+    }
+  ],
+  "full_visual_acceptance": "BLOCKED",
+  "complete_operational_metrics": "BLOCKED",
+  "default_device_policy": "BLOCKED",
+  "summary_explicit_private": "BLOCKED_NATIVE_HEADER_CONTRACT_GAP",
+  "Timeweb": "HOLD_UNCHANGED",
+  "full_candidate_admission": "BLOCKED",
+  "publication_stage": "Reviewed content frozen before final report publication; parent publisher generates an artifact manifest after this file exists and verifies published bytes. No final report commit is invented here.",
+  "publisher_remaining_checks": [
+    "Generate artifact manifest covering the reviewed final files, excluding only documented self-referential manifest/hash files.",
+    "Publish unchanged frozen artifacts and canonical append; re-read complete remote bytes and pins.",
+    "Provide actual final report commit and links."
+  ],
+  "findings_requiring_correction": [],
+  "reviewer_actions": {
+    "real_browser_application_or_database_runs": 0,
+    "installations": 0,
+    "Timeweb_requests": 0,
+    "external_mail_or_payments": 0,
+    "publication_or_dispatch": 0,
+    "runtime_or_candidate_edits": 0
+  }
+}

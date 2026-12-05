@@ -1,0 +1,106 @@
+{
+  "schema": "viksale.qa748.directions/v1",
+  "max_simultaneous_subagents": 3,
+  "rows": [
+    {
+      "id": 1,
+      "title": "Быстрая навигация П55",
+      "author": "quote",
+      "wave": 1,
+      "status": "PASS",
+      "scope": "Два настоящих быстрых клика, воспроизведение старого дефекта, новый callback сохраняет корзину; quote и SQL сверены.",
+      "evidence": [
+        "race/REPORT.md",
+        "race/RUNTIME-RESULT.json",
+        "evidence/002/candidate-race/QA748-SCENARIO.json"
+      ],
+      "candidate_files": [
+        "js/vs-shop.min.js"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Сводка П55 и доступ",
+      "author": "quote",
+      "wave": 2,
+      "status": "PASS",
+      "scope": "Штатный GET подключён к существующему handler; native UI, guest/customer/staff-only и неверный метод проверены.",
+      "evidence": [
+        "summary/REPORT.md",
+        "summary/RUNTIME-RESULT.json",
+        "evidence/002/summary/QA748-SCENARIO.json"
+      ],
+      "candidate_files": [
+        "lib/VsPublicBrowse.php"
+      ],
+      "open": [
+        "Явная private-директива заменяется общим writer; фактически no-store."
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Оформление и мобильный П59",
+      "author": "panel",
+      "wave": 1,
+      "status": "BLOCKED",
+      "scope": "Settled desktop/mobile PASS; готовое пустое Orders-состояние,18CSS,нулевое перекрытие. Принятый эталон/зелёная тема не установлены.",
+      "evidence": [
+        "appearance/REPORT.md",
+        "appearance/MISSING-INPUTS.json",
+        "evidence/003/p59/P59-SETTLED-APPEARANCE.json"
+      ],
+      "candidate_files": [],
+      "functional_mobile_status": "PASS",
+      "visual_acceptance": "BLOCKED"
+    },
+    {
+      "id": 4,
+      "title": "Источники показателей П59",
+      "author": "panel",
+      "wave": 2,
+      "status": "PASS",
+      "scope": "Сверены 11 контрактов,14 таблиц и совместимый consent collector. Native Today сохраняет 1 ok и10 unavailable.",
+      "evidence": [
+        "metrics/REPORT.md",
+        "metrics/TABLE-CONTRACTS.json",
+        "metrics/COHORT-CONTRACT.json",
+        "evidence/003/p59/QA748-SCENARIO.json"
+      ],
+      "candidate_files": [],
+      "complete_operational_metrics": "BLOCKED"
+    },
+    {
+      "id": 5,
+      "title": "Происхождение политики нового устройства",
+      "author": "device; cross-review panel",
+      "wave": 1,
+      "status": "PASS",
+      "scope": "Документальная сверка происхождения и четырёх недостающих входов. Политика, роли, SQL и доставка этой ветки не изменены.",
+      "evidence": [
+        "policy/REPORT.md",
+        "policy/MISSING-INPUTS.json",
+        "independent/POLICY-CROSS-REVIEW.json"
+      ],
+      "candidate_files": [],
+      "original_device_policy_runtime": "BLOCKED",
+      "policy_deployment": false
+    },
+    {
+      "id": 6,
+      "title": "Независимая сверка и публикация",
+      "author": "device; integration root",
+      "wave": 2,
+      "status": "PASS",
+      "scope": "Независимые входные/фактические сверки, короткая регрессия, матрица и публикация с новым pin. Полный допуск не заявлен.",
+      "evidence": [
+        "independent/FINAL-REVIEW.json",
+        "STEP-MATRIX.json",
+        "RUN-LEDGER.json",
+        "ARTIFACT-MANIFEST.json"
+      ],
+      "candidate_files": []
+    }
+  ],
+  "full_candidate_admission": "BLOCKED",
+  "Timeweb": "HOLD"
+}

@@ -1,0 +1,104 @@
+{
+  "schema": "viksale.qa748.summary-source-pins/v1",
+  "status": "PASS_SUMMARY_ROUTE_UID_ROLES_002_PRIVATE_HEADER_BLOCKED",
+  "baseline_review_commit": "2bf5173aaf7e85de7754b29c79cacfb7645771a2",
+  "baseline_dispatcher_sha256": "e31998e08d799a77be2d2a50d7c44435542455c0ab85c36b9cbba571e5ec9bdc",
+  "candidate_dispatcher": {
+    "bytes": 8187,
+    "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4"
+  },
+  "candidate_delta": "Only summary added to existing shopRead finite GET allowlist",
+  "native_files_unchanged": {
+    "js/vs-shop.min.js": {
+      "bytes": 138590,
+      "sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549"
+    },
+    "api/v7/shop.php": {
+      "bytes": 72158,
+      "sha256": "70b3c9e9c57b7c518bbc6ecb3e9ccdf834b7111d11d414b28b830325bd888887"
+    },
+    "api/v7/_lk_common.php": {
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e"
+    },
+    "api/v7/_shop_lib.php": {
+      "bytes": 57717,
+      "sha256": "f0c4d3192430e6eb7c372dc8eb26e9dafc606669685d03dba715cc3b4b257076"
+    }
+  },
+  "native_handler": "vssA_summary",
+  "wire_body": "{counts:{orders,purchases,shops,returns,favorites,wait_review,feedback}}",
+  "client_wrapper": "r.data.counts",
+  "counts_semantics": {
+    "orders": "Own checkout orders status not done/cancelled",
+    "purchases": "Own done order items",
+    "shops": "Own vs_shop_follows rows",
+    "returns": "Own vs_shop_returns excluding refunded/closed/cancelled",
+    "favorites": "count favoritesListingIds(uid) if native helper exists, else native0",
+    "feedback": "Same as wait_review",
+    "wait_review": "Own done order items lacking vs_shop_review_links"
+  },
+  "source_sql": {
+    "commerce_archive_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+    "inputs/ddl/qa33/local-synthetic-seed.sql": "65fa83e0b81c970e32dbd6b713b33120cdf56bc69d33ee9a5cf240d0a805c768",
+    "inputs/ddl/qa33/shop_install.sql": "f95cd731b4ae481f79ad229260f374aed3cc14fa93c425819486be534924f23d",
+    "inputs/ddl/qa72-synthetic.sql": "fff309c1dd7099686201c07232222369ef26db3b0053f30edb0cb11c63ff91a2",
+    "existing_ids": {
+      "customer_uid": 32002,
+      "other_uid": 32001,
+      "company_id": 32001,
+      "staff_admin_id": 32003
+    },
+    "company32010_used": false
+  },
+  "fixture": {
+    "bytes": 73,
+    "sha256": "fe49d451a24a939ac4a2ed6deac91563e2b7c75a92f279f0441c7968cd5d1169"
+  },
+  "fixture_scope": "Only own fresh synthetic summaryDB, after strict before checks; root applies",
+  "cache_contract_limit": {
+    "handler_declaration": "private, no-store",
+    "last_native_json_header_setter": "no-store",
+    "explicit_private_runtime": "BLOCKED_NATIVE_HEADER_CONTRACT_GAP_OBSERVED_002",
+    "no_handler_or_common_fix_applied": true,
+    "observed_value": "no-store",
+    "observed_no_store": true,
+    "observed_private": false
+  },
+  "method_contract": {
+    "GET": "existing native authenticated handler",
+    "POST": "405 Allow GET",
+    "HEAD": "405 Allow GET"
+  },
+  "auth_contract": {
+    "guest": "401 AUTH",
+    "normal_customer": "200 own counts",
+    "staff_only": "401 AUTH expected, customer login absent",
+    "query_other_uid": "ignored; vslUid fixed session scope"
+  },
+  "runtime_execution_claimed": true,
+  "runtime_receipt_review": {
+    "type": "AUTHORED_SCOPE_PRIMARY_RECEIPT_REVIEW",
+    "independent_review_claimed": false,
+    "run_id": "47576743571",
+    "execution_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+    "result_commit": "31dcc4785823ee4faabbd157b32e829148c6b627",
+    "candidate_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "reviewed_at_utc": "2026-12-05T22:30:18.338345+00:00",
+    "result_json": {
+      "path": "RUNTIME-RESULT.json",
+      "bytes": 15578,
+      "sha256": "e8fc7e2327774fda417fa74c4e855c5cdcec5218c56da56dcf7d8918e712ea78"
+    },
+    "result_markdown": {
+      "path": "RUNTIME-RESULT.md",
+      "bytes": 10173,
+      "sha256": "456cc8641f97686c46de2e43155598e665adc6036fa6d5fd237bf89fa2b8e555"
+    },
+    "candidate_and_probe_after_execution_unchanged": true,
+    "new_runtime_execution_by_review": false,
+    "aggregate_status": "BLOCKED_OUTSIDE_OWNED_CASES"
+  },
+  "runtime_execution_scope": "Executed by root; authored receipt review only by direction owner",
+  "native_files_unchanged_scope": "Unchanged by summary route patch; original JS entry documents caller provenance. Integrated candidate separately includes race guard SHA 1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c. Native summary handler/common remain unchanged."
+}

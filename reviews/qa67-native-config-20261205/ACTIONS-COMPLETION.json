@@ -1,0 +1,101 @@
+{
+  "schema": "viksale.qa67.actions-completion/v1",
+  "run_id": 47501672010,
+  "status": "completed",
+  "conclusion": "success",
+  "head_sha": "65e7722113bde6921ae515f23717b04fc47803e4",
+  "run_attempt": 1,
+  "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47501672010",
+  "created_at": "2026-12-05T08:56:55Z",
+  "updated_at": "2026-12-05T09:02:26Z",
+  "jobs": [
+    {
+      "id": 145616877521,
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Check out the exact submitted commit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Set up Python",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Install Playwright and verify Chrome",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Validate dispatch runtime",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Execute manifests submitted through inbox",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Add task report to GitHub Actions summary",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Publish durable results to a per-run branch",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Upload task reports, logs and generated files",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Set up Python",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Check out the exact submitted commit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 15924788805,
+      "name": "cloud-sandbox-task-results-47501672010",
+      "size_in_bytes": 341248,
+      "url": "https://api.github.com/repos/Garik1974/Garik1974-viksale-timeweb-review/actions/artifacts/15924788805",
+      "archive_download_url": "https://api.github.com/repos/Garik1974/Garik1974-viksale-timeweb-review/actions/artifacts/15924788805/zip",
+      "expired": false,
+      "created_at": "2026-12-05T09:02:20Z",
+      "expires_at": "2027-03-05T08:56:55Z",
+      "updated_at": "2026-12-05T09:02:20Z",
+      "digest": "sha256:d8575ebab79b77f4a519fac6a3a79d2b0671f4ad059dca6b656e32e06a9dfd22",
+      "workflow_run": {
+        "id": 47501672010,
+        "repository_id": 1483451534,
+        "head_repository_id": 1483451534,
+        "head_branch": "main",
+        "head_sha": "65e7722113bde6921ae515f23717b04fc47803e4"
+      }
+    }
+  ]
+}

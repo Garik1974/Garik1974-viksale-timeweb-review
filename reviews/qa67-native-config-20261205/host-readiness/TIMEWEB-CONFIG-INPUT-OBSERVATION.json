@@ -1,0 +1,79 @@
+{
+  "schema": "viksale.qa67.host-config-input-observation.v1",
+  "status": "COMPLETE_SOURCE_OBSERVATION",
+  "read_paths": [
+    "config/full-board.php",
+    "config/full-board.runtime.php"
+  ],
+  "application_or_config_executed": false,
+  "php_tokenizer_executed": true,
+  "sql_executed": false,
+  "http_executed": false,
+  "site_written": false,
+  "protected_config_db_accessed": false,
+  "configuration_values_exported": false,
+  "individual_secret_values_hashed": false,
+  "runtime_config_hashed": false,
+  "whole_loader_file_sha256_exported": true,
+  "whole_loader_pin_scope": "Explicitly authorized full-board.php byte pin; not an individual credential hash",
+  "effective_configuration_evaluated": false,
+  "mysql_account_existence_checked": false,
+  "transport_source_or_delivery_checked": false,
+  "files": {
+    "config/full-board.php": {
+      "status": "READ",
+      "bytes": 3913,
+      "parse": "PASS",
+      "matches_reviewed_qa64_redacted_shape": true,
+      "fixed_test_root_literal": true,
+      "contains_known_literal_keys": {
+        "security_writer": false,
+        "customer_security": false,
+        "mail": true,
+        "accounts": true
+      },
+      "application_includes_followed": false,
+      "whole_source_file_sha256": "5b4a0eb547507b022786eb814e104f41f5ce2d6c7454f021d8cfdfb4ffde3ecc"
+    },
+    "config/full-board.runtime.php": {
+      "status": "READ",
+      "bytes": 572,
+      "parse": true,
+      "pure_data_carrier": true,
+      "known_inputs": {
+        "database_accounts_security_writer": {
+          "present": false,
+          "is_object": false,
+          "username_password_grant_host_nonempty_strings": false,
+          "has_per_role_connection_fields": false,
+          "other_known_principal_inputs_available": false,
+          "username_alias_to_available_client_public_admin": null
+        },
+        "features_customer_security": {
+          "present": false,
+          "is_object": false,
+          "enabled_exact_true": false,
+          "device_actions_and_login_review_are_booleans": false
+        },
+        "mail": {
+          "present": false,
+          "is_object": false,
+          "enabled_exact_true": false,
+          "send_field_present": false,
+          "send_is_null": false,
+          "send_is_nonempty_string": false,
+          "callable_or_delivery_evaluated": false
+        }
+      },
+      "inputs_evaluated": true
+    }
+  },
+  "limits": [
+    "Only known selectors in full-board.runtime.php are classified; no discovery of other configs.",
+    "Absence in observed inputs does not establish absence of a MySQL accountor mail component.",
+    "Input presence does not prove that the real loader uses the input, that a role connects, or that mail sends.",
+    "The main loader includes are tokenized, never followed; example and travel configs are not accessed.",
+    "This result alone does not authorize applying a host configuration change."
+  ],
+  "anchors_and_files_unchanged": true
+}

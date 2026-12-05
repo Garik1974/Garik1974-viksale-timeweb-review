@@ -1,0 +1,109 @@
+{
+  "schema": "viksale.qa67.actual-result-review/v1",
+  "status": "PASS_ARTIFACT_REVIEW",
+  "review_scope": "Read-only artifact contents versus pinned manifests and reviewed scenario contracts; no application or test rerun.",
+  "task_id": "qa67-native-config-20261205-001",
+  "actions_run_id": 47501672010,
+  "actions_run_conclusion_source": "Root verified successful Actions run; this review independently compares local result artifacts.",
+  "workflow_commit": "65e7722113bde6921ae515f23717b04fc47803e4",
+  "actual_http_result": {
+    "path": "qa67/actions/tasks/qa67-native-config-20261205-001/artifacts/QA67-CONFIG-NATIVE-HTTP.json",
+    "bytes": 13477,
+    "sha256": "becbf2898874ebd749e36ac4a869c22c35753a44c62560055f1d972e884f5301"
+  },
+  "source_manifest_sha256": "ce89053ee565c8d64191677bb514cda8ccd3e62909d3882a1673fb73a39fc537",
+  "candidate_manifest_sha256": "b433d747ac3e9f928ffb1b8787182617ef8ee530f44b6e1bd97fffe7f81d3863",
+  "checks": {
+    "native_report_pass": true,
+    "workflow_commit_matches": true,
+    "bridge_and_package_pass": true,
+    "source_manifest_matches": true,
+    "candidate_manifest_matches": true,
+    "native_otp_all_three": true,
+    "owner_counts_and_refs": true,
+    "foreign_owner_parameters_isolated": true,
+    "A_after_B_C_stays_A": true,
+    "native_security_hook_executed": true,
+    "before_mail_off_no_challenge": true,
+    "guest_401_without_owner_data": true,
+    "rollback_denies_and_restores": true,
+    "postproof_closed": true,
+    "config_probes_all_match": true,
+    "two_fixtures_cleaned": true,
+    "ddl_pins_match": true,
+    "source_and_loopback_runtime_match": true,
+    "scope_and_privacy_preserved": true
+  },
+  "facts": {
+    "native_login_http": {
+      "A": [
+        200,
+        200,
+        200
+      ],
+      "B": [
+        200,
+        200,
+        200
+      ],
+      "C": [
+        200,
+        200,
+        200
+      ]
+    },
+    "counts_ads_total_ads_fix": {
+      "A": [
+        2,
+        1
+      ],
+      "B": [
+        3,
+        2
+      ],
+      "C": [
+        0,
+        0
+      ]
+    },
+    "guest_http": {
+      "get": 401,
+      "head": 401,
+      "foreign_id": 401
+    },
+    "rollback_http": {
+      "existing_session": 503,
+      "fresh_send": 503,
+      "same_session_after_reapply": 200
+    },
+    "postproof_http": {
+      "send": 200,
+      "check_under_before": 503,
+      "same_incomplete_session_after_restore": 401
+    },
+    "postproof_native_proof_consumed": true,
+    "postproof_security_session_rows_zero": true,
+    "postproof_successful_security_log_rows_zero": true,
+    "disposable_fixture_count": 2,
+    "cleanup": {
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true
+    },
+    "wsl_cleanup_ok": true,
+    "existing_synthetic_fixture_keys_unchanged": true,
+    "php_runtime": "8.3.6",
+    "mysql_runtime": "8.0.46-0ubuntu0.24.04.5",
+    "historical_timeweb_php_reference": "8.4.28",
+    "timeweb_php_refreshed_by_this_run": false,
+    "timeweb_requests": 0
+  },
+  "remaining_limits": [
+    "Passed isolated effective-config model only; actual host configuration was not read or replaced.",
+    "PHP 8.3.6 differs from historical Timeweb PHP 8.4.28; hosting authentication acceptance is outside this result.",
+    "Direct native front-controller CGI/TLS profile; hosting webserver routing was not replayed."
+  ],
+  "new_php_sql_http_executions_during_review": false,
+  "new_workflow_or_host_actions_during_review": false,
+  "blockers_within_reviewed_model": []
+}

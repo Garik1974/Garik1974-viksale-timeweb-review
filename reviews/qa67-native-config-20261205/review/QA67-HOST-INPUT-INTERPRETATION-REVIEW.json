@@ -1,0 +1,101 @@
+{
+  "schema": "viksale.qa67.host-input-interpretation-review/v1",
+  "status": "PASS_BOUNDED_INTERPRETATION",
+  "observed_source": {
+    "path": "qa67/host-readiness/TIMEWEB-CONFIG-INPUT-OBSERVATION.json",
+    "bytes": 2962,
+    "sha256": "f4fe80a69520e78296c10a38a31783af24895f8840cf3e659e83e279f80bf4c3"
+  },
+  "loader": {
+    "path": "config/full-board.php",
+    "bytes": 3913,
+    "whole_source_sha256": "5b4a0eb547507b022786eb814e104f41f5ce2d6c7454f021d8cfdfb4ffde3ecc",
+    "matches_prior_redacted_shape": true
+  },
+  "runtime_carrier": {
+    "path": "config/full-board.runtime.php",
+    "bytes": 572,
+    "pure_data_carrier": true,
+    "known_writer_input_present": false,
+    "known_customer_security_input_present": false,
+    "known_mail_input_present": false
+  },
+  "not_established": {
+    "effective_current_config": "UNKNOWN_NOT_EVALUATED",
+    "existing_mysql_account": "UNKNOWN_NOT_QUERIED",
+    "existing_principal_grants": "UNKNOWN_NOT_QUERIED",
+    "smtp_or_other_mail_component_exists": "UNKNOWN_NOT_INSPECTED",
+    "real_mail_transport_acceptance": "UNKNOWN_NOT_EXERCISED",
+    "live_database_isolation": "PARTIAL_FROM_PRIOR_EVIDENCE"
+  },
+  "principal_distinction": {
+    "native_logical_role_required": "database.accounts.security_writer",
+    "native_requires_distinct_sql_username": false,
+    "native_username_uniqueness_check_found": false,
+    "distinct_principal_in_QA67": "Chosen isolated least-privilege model; enforced by synthetic model guards, not by native database factory.",
+    "existing_account_reuse": "Technically possible if explicitly mapped and already suitable; this review does not select an account or establish its rights.",
+    "no_automatic_alias": "Do not infer that the current client/public mapping has the required security-table permissions.",
+    "source_evidence": [
+      {
+        "path": "qa67/inputs/narrow-http-app/private/customer-security/ClientSecurityLocal.php",
+        "lines": [
+          97,
+          119
+        ]
+      },
+      {
+        "path": "qa67/inputs/narrow-http-app/private/hosting/FullBoardEnvironment.php",
+        "lines": [
+          158,
+          223
+        ]
+      },
+      {
+        "path": "qa67/harness/bootstrap.py",
+        "lines": [
+          122,
+          151
+        ]
+      }
+    ]
+  },
+  "minimum_next_stage_prerequisites": [
+    {
+      "id": "EXISTING_WRITER_BINDING",
+      "requirement": "An explicitly identified existing private source for the intended security_writer credentials and target identity, plus established suitable existing rights. No new SQL principal or grant is implied."
+    },
+    {
+      "id": "SECURITY_SCHEMA",
+      "requirement": "Compatible vs_user_sessions and vs_login_log in the intended test data scope, with existing SELECT/INSERT/UPDATE on sessions and SELECT/INSERT on login log for the reused writer flow. These are source-derived operation needs, not a conclusion about current grants."
+    },
+    {
+      "id": "REAL_MAIL_BINDING",
+      "requirement": "A named existing transport/adaptor that creates the required Closure and accepts only real successful dispatch. Pure JSON strings, a true-returning stub and the QA63 loopback-only fixture are not a Timeweb transport."
+    },
+    {
+      "id": "UNCHANGED_IDENTITY",
+      "requirement": "Preserve customer key and all unrelated config, current client/public mapping, origins and target database; policy delta must be explicit, with optional device_actions/login_review remaining false for this narrow profile."
+    },
+    {
+      "id": "EXACT_HOST_TRANSFORMATION",
+      "requirement": "A reviewed host-local transformation guarded by current whole-loader SHA and structure; retain exact before bytes privately for rollback. Runtime credentials and keys remain on host."
+    },
+    {
+      "id": "HOST_WRITE_ACCEPTANCE",
+      "requirement": "Before native login or creating synthetic records on Timeweb, resolve current test-data scope/isolation and present the concrete operation. Native OTP/security login performs writes even for an existing account."
+    }
+  ],
+  "proposed_next_operation": {
+    "name": "Prepare a concrete adapter for existing writer and mail sources",
+    "current_scope": "Local source preparation and review only; await the in-progress QA67 workflow result.",
+    "allowed_if_future_inputs_resolved": "Use only named existing host-private sources; add the logical role, security policy and real mail Closure via an exact guarded loader delta with rollback.",
+    "not_a_deployable_patch_yet": "The two-file observation supplies the loader before pin but does not supply an existing writer binding or real mail transport locator.",
+    "on_missing_or_unsuitable_inputs": "Return a precise unmet prerequisite; do not guess an account, substitute credentials, create a principal, grant rights, migrate schema or disable native checks.",
+    "protected_config_db": "Excluded from all content, metadata, hash and execution operations."
+  },
+  "frozen_bundle_changed": false,
+  "new_host_commands": false,
+  "new_sql": false,
+  "new_http": false,
+  "reviewer_actions": "Local evidence/source reads and this supplemental report only."
+}

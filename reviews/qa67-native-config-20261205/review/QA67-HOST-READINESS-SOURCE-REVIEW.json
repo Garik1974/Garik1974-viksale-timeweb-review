@@ -1,0 +1,38 @@
+{
+  "schema": "viksale.qa67.host-readiness-source-review/v1",
+  "status": "PASS_SOURCE_REVIEW",
+  "source": {
+    "path": "qa67/host-readiness/observe_config_inputs.py",
+    "bytes": 18250,
+    "sha256": "a622c6a1975526786568f4ff88f3f69c18bb17051b776e9fdc22a1f79d8d9f1c"
+  },
+  "python_ast": "PASS",
+  "fixed_read_allowlist": [
+    "config/full-board.php",
+    "config/full-board.runtime.php"
+  ],
+  "maximum_bytes_per_file": 131072,
+  "reviewed_source_properties": [
+    "Fixed known test root; component-wise O_PATH directory anchors with no symlink following; only the two literal basenames can be read.",
+    "O_RDONLY/O_NOFOLLOW/O_NOATIME/O_NONBLOCK, regular-file, owner, single-link and size guards precede content reading; metadata and anchored identities are rechecked.",
+    "No config/db.php content or metadata, no recursive directory scan, no example/travel dependency following, no env/config discovery.",
+    "Application source is supplied privately on stdin to PHP -n token_get_all(TOKEN_PARSE); source include/require/eval are not executed.",
+    "Only a fixed pure JSON/base64 return pattern is decoded; its stdClass values are used only for the allowlisted boolean/null classifications.",
+    "Only fixed selectors, statuses, sizes, reviewed-shape equality and explicitly authorized full-board.php whole-file SHA can reach final output.",
+    "Runtime configuration and individual values are never hashed or exported; PHP stderr and internal redacted token skeleton are not exported.",
+    "The report explicitly denies effective readiness, MySQL account existence, permissions, mail source or delivery proof."
+  ],
+  "limits": [
+    "MISSING records absence when the runtime basename is opened, not continuous absence throughout the observation.",
+    "A present input is not proof of effective loader use or connection/transport readiness; unavailable pure-data classification stays null.",
+    "The authorized whole-loader byte pin is distinct from any future deployable configuration proposal.",
+    "This source review is not an observed host result."
+  ],
+  "blockers": [],
+  "host_accessed": false,
+  "php_executed_by_reviewer": false,
+  "sql_executed_by_reviewer": false,
+  "http_executed_by_reviewer": false,
+  "protected_config_db_accessed": false,
+  "reviewer_modified_probe": false
+}

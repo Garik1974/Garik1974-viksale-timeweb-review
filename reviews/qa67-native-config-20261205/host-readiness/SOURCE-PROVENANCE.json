@@ -1,0 +1,30 @@
+{
+  "schema": "viksale.qa67.host-readiness-source-provenance.v1",
+  "status": "SOURCE_PREPARED_NOT_EXECUTED",
+  "source": {
+    "path": "observe_config_inputs.py",
+    "bytes": 18250,
+    "sha256": "a622c6a1975526786568f4ff88f3f69c18bb17051b776e9fdc22a1f79d8d9f1c"
+  },
+  "prior_reviewed_reader_and_tokenizer": {
+    "path": "qa64/probes/config_shape_refine_readonly.py",
+    "sha256": "55167493a2d5054da3cd41368f34c55aef51c88b071bf55ffc46daf7daf82026"
+  },
+  "read_paths": [
+    "config/full-board.php",
+    "config/full-board.runtime.php"
+  ],
+  "max_total_source_bytes": 262144,
+  "whole_loader_pin_explicitly_authorized": true,
+  "runtime_config_or_individual_values_hashed": false,
+  "python_ast": "PASS",
+  "php_tokenizer_executed": false,
+  "host_executed": false,
+  "included_in_frozen_qa67_http_packet": false,
+  "source_review": "PASS",
+  "reviewer": "db_isolation_review",
+  "source_review_execution": "NONE",
+  "review_limits": [
+    "Runtime MISSING means absent at the read attempt, not continuously proven absent until observation end."
+  ]
+}

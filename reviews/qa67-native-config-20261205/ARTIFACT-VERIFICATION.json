@@ -1,0 +1,27 @@
+{
+  "schema": "viksale.qa67.artifact-verification/v1",
+  "status": "PASS",
+  "run_id": 47501672010,
+  "head_sha": "65e7722113bde6921ae515f23717b04fc47803e4",
+  "run_attempt": 1,
+  "outer_artifact_bytes": 341248,
+  "outer_artifact_sha256": "d8575ebab79b77f4a519fac6a3a79d2b0671f4ad059dca6b656e32e06a9dfd22",
+  "artifact_files_verified": 15,
+  "git_persisted_files": 15,
+  "artifact_only_files": 0,
+  "inner_package": "VikSale-QA67-Native-config-integration.zip",
+  "inner_package_bytes": 173405,
+  "inner_package_sha256": "58a74da427eb5d96e955e4653cf8dbe82d493aa2688d15f391ff81e4fdb385b4",
+  "inner_entries_verified": 65,
+  "input_bundle_exact_match": true,
+  "executed_entrypoint_matches_reviewed_lf_normalized": true,
+  "executed_bridge_exact_match": true,
+  "native_status": "PASS",
+  "both_fixture_cleanup": {
+    "processes_stopped": true,
+    "private_tree_removed": true,
+    "otp_ram_cleared": true
+  },
+  "wsl_cleanup_ok": true,
+  "host_deployable": false
+}

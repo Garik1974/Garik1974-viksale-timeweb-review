@@ -1,0 +1,182 @@
+{
+  "schema": "viksale.qa67.mail-source-locator.v1",
+  "status": "SOURCE_LOCATOR_FOUND_NATIVE_INTEGRATION_GAP",
+  "scope": "SOURCE_ONLY_SAVED_QA65_V2_AND_QA58",
+  "summary_ru": "Native-граница почты известна. Реализация SMTP найдена в отдельном legacy-компоненте, но её источник настроек и привязка к native mail.send в изученных исходниках отсутствуют. Готовность реальной отправки не подтверждена.",
+  "native": {
+    "source_refs": [
+      "native_environment",
+      "native_customer_mail"
+    ],
+    "config_locator": "config/full-board.php, относительно корня приложения; только ссылка из кода, содержимое не читалось",
+    "required_contract": "mail.enabled строго true и mail.send instanceof Closure; callback(kind,to,subject,body) должен возвратить строго true",
+    "call_chain": "ClientRuntime::vseMailSend -> vsFullBoardMail(customer_login) -> configured mail.send Closure",
+    "built_in_mail_sendmail_smtp_fallback": false,
+    "production_transport_implementation_found_in_native_safe_php": false,
+    "private_transport_config_locator_beyond_full_board_found": false
+  },
+  "legacy": {
+    "source_refs": [
+      "legacy_mail_qa65",
+      "legacy_mail_qa58",
+      "legacy_staff_caller",
+      "legacy_customer_caller"
+    ],
+    "same_mail_source_bytes_in_qa58_and_qa65_component": true,
+    "transport_code": "VsMailSystem.php: configured SMTP through available PHPMailer class, otherwise embedded SMTP client; mail() fallback is also present",
+    "declared_provider_locator": "$_SERVER[DOCUMENT_ROOT] . /lib/Integrations.php",
+    "declared_provider_functions": [
+      "vsIntegrationGet",
+      "vsIntegrationSecret"
+    ],
+    "integration_selector_name": "smtp_host",
+    "provider_source_found_in_scanned_safe_php": false,
+    "exact_native_public_lib_integrations_member_present": false,
+    "exact_component_lib_integrations_member_present": false,
+    "exact_native_public_lib_vsmailsystem_member_present": false,
+    "exact_component_lib_vsmailsystem_member_present": true,
+    "legacy_customer_calls": "vslpMail or sendMail; definitions not found in scanned safe PHP",
+    "unchanged_drop_in_native_adapter": false,
+    "reason_ru": "Сигнатуру можно адаптировать к Closure, но сохранённой привязки нет. Legacy-адаптер добавит собственный резервный mail(), которого нет у native-границы. Это различие поведения требует явного выбора и проверки транспорта; само условие instanceof Closure его технически не запрещает.",
+    "provider_required_for_any_delivery": false,
+    "fallback_control_flow": "vsMsSmtpCfg lines 29-30: missing integration provider -> null; vsMailSystem lines 87,104-106: no usable SMTP config -> PHP mail(); failed SMTP also falls through at lines 102-106.",
+    "fallback_calls_php_mail": true,
+    "direct_sendmail_process_invocation_in_adapter": false,
+    "php_mail_backend_observed": false,
+    "next_exact_source_locator": {
+      "relative_to_document_root": "lib/Integrations.php",
+      "basis": "literal source reference, VsMailSystem.php line 29",
+      "host_exists": null,
+      "host_sha256": null,
+      "configuration_paths_guessed": false
+    },
+    "native_to_legacy_signature_mapping": "Closure(kind,to,subject,body): bool -> vsMailSystem(to,subject,body,{kind:kind}): bool; signature mapping only, not an approved runtime bridge.",
+    "bridge_blockers": [
+      "Legacy provider source/side effects are not reviewed or resolved.",
+      "Native boundary itself has no fallback; the legacy wrapper would introduce its own PHP mail() fallback. This behavior needs explicit transport selection/review, not a claim that Closure validation technically rejects it.",
+      "Actual mail configuration, acceptance and delivery have not been observed."
+    ]
+  },
+  "remaining_gap": [
+    "Нет исходника объявленного legacy provider lib/Integrations.php и определений двух его функций в проверенном наборе.",
+    "Нет native production callback или подтверждённого отдельного приватного файла его настройки.",
+    "Наличие/отсутствие источников в архиве ничего не доказывает о текущем SMTP, аккаунте или почтовой доставке на Timeweb."
+  ],
+  "next_step_ru": "Для продолжения восстановить или установить наличие именно объявленного кода lib/Integrations.php в пределах отдельно выбранного чтения; не угадывать приватные имена конфигурации. Затем проверить совместимость его контракта с native Closure. Автоматически подключать legacy fallback или создавать реквизиты по этим данным нельзя.",
+  "sources": [
+    {
+      "id": "native_environment",
+      "archive": "qa65/VikSale-QA65-Site-candidate-v2.zip",
+      "member": "VikSale-QA65/site/private/hosting/FullBoardEnvironment.php",
+      "bytes": 14761,
+      "sha256": "d73d07869b9dfe0671e30539cd57d4f9832527f6be9ab185b90471d7767b2ed6",
+      "lines": [
+        26,
+        30,
+        32,
+        280,
+        282,
+        285,
+        288,
+        294
+      ]
+    },
+    {
+      "id": "native_customer_mail",
+      "archive": "qa65/VikSale-QA65-Site-candidate-v2.zip",
+      "member": "VikSale-QA65/site/public_html/lib/ClientRuntime.php",
+      "bytes": 15067,
+      "sha256": "d90402f9d828540c67d12dc2fffc3f1c76a2d43230d1c0b040d917deba042706",
+      "lines": [
+        58,
+        104,
+        107
+      ]
+    },
+    {
+      "id": "legacy_mail_qa65",
+      "archive": "qa65/VikSale-QA65-Site-candidate-v2.zip",
+      "member": "VikSale-QA65/components/p55-p59/source/lib/VsMailSystem.php",
+      "bytes": 9683,
+      "sha256": "6948d2822334ebddfb300a24d88a96c6040ec3268d41dadd5d21a1c6e90097f7",
+      "lines": [
+        26,
+        29,
+        31,
+        36,
+        57,
+        79,
+        87,
+        89,
+        100,
+        106,
+        110
+      ]
+    },
+    {
+      "id": "legacy_staff_caller",
+      "archive": "qa65/VikSale-QA65-Site-candidate-v2.zip",
+      "member": "VikSale-QA65/components/p55-p59/source/lib/dash/VsDashAccess.php",
+      "bytes": 42969,
+      "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18",
+      "lines": [
+        236,
+        238,
+        239,
+        240,
+        242
+      ]
+    },
+    {
+      "id": "legacy_customer_caller",
+      "archive": "qa65/VikSale-QA65-Site-candidate-v2.zip",
+      "member": "VikSale-QA65/components/p55-p59/source/api/v7/lk-enter-lib.php",
+      "bytes": 13416,
+      "sha256": "bb17b6dcd7ab38a98bdfd4e24096a56701c96c5a8c86246a36d5813a46a7c7cd",
+      "lines": [
+        25,
+        27,
+        32,
+        33,
+        35
+      ]
+    },
+    {
+      "id": "legacy_mail_qa58",
+      "archive": "qa65/p55-p59/source/VikSale-QA58-P55-P59.zip",
+      "member": "prerequisites/qa52-web/lib/VsMailSystem.php",
+      "bytes": 9683,
+      "sha256": "6948d2822334ebddfb300a24d88a96c6040ec3268d41dadd5d21a1c6e90097f7",
+      "lines": [
+        26,
+        29,
+        31,
+        36,
+        57,
+        79,
+        87,
+        89,
+        100,
+        106,
+        110
+      ]
+    }
+  ],
+  "search": {
+    "safe_php_members_qa65": 300,
+    "safe_php_members_qa58": 9,
+    "method": "Bounded PHP source search for exact mail/SMTP symbols plus dependent exact provider references; config/log/fixture/evidence/rollback directories excluded. No nested archive expansion or carrier decoding."
+  },
+  "operations": {
+    "application_php_executed": false,
+    "tests_executed": false,
+    "sql_executed": false,
+    "http_performed": false,
+    "host_accessed": false,
+    "configuration_files_read": false,
+    "configuration_carriers_decoded": false,
+    "credentials_generated_or_exported": false,
+    "git_mutated": false
+  },
+  "interpretation_ru": "Distinct principal — ограничение isolated QA67 модели. Этот поиск не устанавливает необходимость нового пользователя MySQL и не меняет frozen QA67 code/manifest."
+}

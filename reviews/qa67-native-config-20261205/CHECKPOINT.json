@@ -1,0 +1,76 @@
+{
+  "schema": "viksale.qa67.final-checkpoint/v1",
+  "stage": "QA67_COMPLETE_ISOLATED_INTEGRATION_HOST_PREREQUISITES_OPEN",
+  "task_id": "qa67-native-config-20261205-001",
+  "actions": {
+    "run_id": 47501672010,
+    "head_sha": "65e7722113bde6921ae515f23717b04fc47803e4",
+    "status": "completed",
+    "conclusion": "success",
+    "attempt": 1,
+    "task_exit_code": 0,
+    "task_duration_seconds": 283.925,
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47501672010"
+  },
+  "package": {
+    "name": "VikSale-QA67-Native-config-integration.zip",
+    "bytes": 173405,
+    "sha256": "58a74da427eb5d96e955e4653cf8dbe82d493aa2688d15f391ff81e4fdb385b4",
+    "host_deployable": false
+  },
+  "source_bundle_sha256": "ff1760373e1d280ba6b11e242294486b4af39b9dcd651c31024212579e09c854",
+  "host_source_observation": {
+    "status": "COMPLETE_SOURCE_OBSERVATION",
+    "loader_sha256": "5b4a0eb547507b022786eb814e104f41f5ce2d6c7454f021d8cfdfb4ffde3ecc",
+    "runtime_known_writer_input_present": false,
+    "runtime_known_customer_security_input_present": false,
+    "runtime_known_mail_input_present": false,
+    "effective_configuration_evaluated": false,
+    "live_sql_executed": false
+  },
+  "host_mail_metadata": {
+    "status": "COMPLETE_METADATA_OBSERVATION",
+    "files": [
+      {
+        "path": "public_html/lib/VsMailSystem.php",
+        "status": "ABSENT_AT_OBSERVATION"
+      },
+      {
+        "path": "public_html/lib/Integrations.php",
+        "status": "ABSENT_AT_OBSERVATION"
+      }
+    ],
+    "contents_read": false,
+    "delivery_tested": false
+  },
+  "previous_host_guest_acceptance": {
+    "run_id": 47499560479,
+    "get": 401,
+    "head": 401,
+    "new_deployment_by_qa67": false
+  },
+  "native_role_interpretation": {
+    "logical_security_writer_required": true,
+    "distinct_sql_username_required_by_native_factory": false,
+    "current_client_alias_assignment_approved": false,
+    "new_sql_user_mandatory": false
+  },
+  "remaining": {
+    "host_login_acceptance": "PENDING",
+    "existing_writer_rights": "NOT_CONFIRMED",
+    "production_mail_transport": "NOT_CONFIGURED_OR_CONFIRMED_BY_THIS_STAGE",
+    "existing_sender_address": "REQUESTED_FROM_OWNER",
+    "database_isolation": "PARTIAL_FROM_QA64",
+    "p55_p59_host_order_acceptance": "PENDING",
+    "host_patch": "NOT_YET_CONCRETE_PENDING_PRIVATE_INPUTS"
+  },
+  "boundaries": {
+    "timeweb_current_scope": "read_only_except_completed_QA66_operation",
+    "protected_config_db": "EXCLUDED_CONTENT_METADATA_HASH_EXECUTION",
+    "no_support_contact": true,
+    "no_new_keys_or_passwords_requested": true,
+    "no_live_business_records_migrations_or_grants": true,
+    "no_main_domain_or_external_payments": true
+  },
+  "next_step": "Identify suitable existing writer connection/rights and selected real mail transport; use owner sender choice; prepare exact host delta and rollback before any new host-write approval."
+}

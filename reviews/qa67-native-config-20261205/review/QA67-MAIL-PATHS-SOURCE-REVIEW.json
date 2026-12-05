@@ -1,0 +1,30 @@
+{
+  "schema": "viksale.qa67.mail-paths-source-review/v1",
+  "status": "PASS_SOURCE_REVIEW",
+  "source": {
+    "path": "qa67/host-readiness/observe_mail_paths.py",
+    "bytes": 3472,
+    "sha256": "c2447b7794bd4f9b710652e2fec28eafcd367d1a0da51182031d7dd7da988f25"
+  },
+  "python_ast": "PASS",
+  "fixed_metadata_paths": [
+    "public_html/lib/VsMailSystem.php",
+    "public_html/lib/Integrations.php"
+  ],
+  "reviewed_source_properties": [
+    "Component-wise O_PATH/O_DIRECTORY/O_NOFOLLOW anchors remain inside the fixed test root; test root, public_html and lib ownership are checked.",
+    "Exactly two literal basenames receive stat with follow_symlinks=false. There is no file open/read/hash, recursive scan or directory listing.",
+    "Missing parents, missing basenames and nonregular objects have distinct observation statuses; permission or changed-anchor failures remain BLOCKED.",
+    "Output is restricted to fixed paths/statuses, size, ownership boolean, link count, directory-stability flag and observation time.",
+    "Source-locator SHA is a supplied static provenance literal; the probe does not hash a host file.",
+    "No config/db.php content or metadata, PHP, SQL, HTTP, mail delivery, application execution or site mutation."
+  ],
+  "limits": [
+    "File metadata is a point-in-time observation; only directory anchor identities are rechecked.",
+    "A present file is not proof of byte identity, source compatibility, effective wiring or transport readiness. transport_ready remains NOT_TESTED."
+  ],
+  "blockers": [],
+  "host_accessed_by_reviewer": false,
+  "probe_executed_by_reviewer": false,
+  "reviewer_modified_probe": false
+}

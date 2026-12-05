@@ -1,0 +1,23 @@
+{
+  "schema": "viksale.qa67.host-mail-path-metadata/v1",
+  "status": "COMPLETE_METADATA_OBSERVATION",
+  "observed_at_utc": "2026-12-05T09:11:45.451867+00:00",
+  "source_locator_sha256": "6948d2822334ebddfb300a24d88a96c6040ec3268d41dadd5d21a1c6e90097f7",
+  "contents_read": false,
+  "files_hashed": false,
+  "files_written": false,
+  "php_sql_http_mail_executed": false,
+  "protected_config_db_accessed": false,
+  "transport_ready": "NOT_TESTED",
+  "files": [
+    {
+      "path": "public_html/lib/VsMailSystem.php",
+      "status": "ABSENT_AT_OBSERVATION"
+    },
+    {
+      "path": "public_html/lib/Integrations.php",
+      "status": "ABSENT_AT_OBSERVATION"
+    }
+  ],
+  "directory_anchors_unchanged": true
+}

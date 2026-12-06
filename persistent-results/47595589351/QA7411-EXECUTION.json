@@ -1,0 +1,115 @@
+{
+  "schema": "viksale.qa7411.execution/v1",
+  "status": "PASS",
+  "started_utc": "2026-12-06T01:56:09.492876+00:00",
+  "checkout_commit": "3bb98914ff8271b7efd2b5c6df382d1adfb23034",
+  "installations": 0,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "full_order_chain_repeated": false,
+  "historical_qa747_8_preserved": true,
+  "unproven_metrics": "UNAVAILABLE_UNLESS_ACT_RUNTIME_PROVES_TWO_IN_THIS_FIXTURE",
+  "cases": [
+    {
+      "status": "PASS",
+      "timed_out": false,
+      "return_code": 0,
+      "primary_file": "QA7411-ACT.json",
+      "primary_bytes": 472763,
+      "primary_sha256": "c9e46f857206c4e82fbd5f1ea8f0835a32769e4dbf2ca486864e2b2ca53be1c0",
+      "cleanup": {
+        "native": {
+          "attempted": true,
+          "processes_stopped": true,
+          "private_tree_removed": true,
+          "otp_ram_cleared": true
+        },
+        "browsers_closed": true,
+        "browser_details": [
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          },
+          {
+            "driver_stopped": true,
+            "owned_process_group_absent": true,
+            "completed": true
+          }
+        ],
+        "staging_removed": true,
+        "completed": true
+      },
+      "reason": null,
+      "step_statuses": {
+        "ACT_EXACT_NATIVE_SCHEMA_AND_ZERO_BASELINE": "PASS",
+        "CUSTOMER_NATIVE_FORM": "PASS",
+        "CUSTOMER_NATIVE_LOGIN_AND_STOREFRONT": "PASS",
+        "STAFF_NATIVE_FORM": "PASS",
+        "STAFF_NATIVE_PASSWORD_OTP_AND_SESSION": "PASS",
+        "ACT_PINNED_SOURCES_AND_NATIVE_BROWSER_INPUTS": "PASS",
+        "ACT_NATIVE_PUBLIC_EVENT_AND_SOURCE_ROWS": "PASS",
+        "ACT_NATIVE_P59_TODAY_REQUEST": "PASS",
+        "ACT_SQL_API_NATIVE_WIDGET_CONSISTENCY": "PASS",
+        "ACT_SAFE_NATIVE_METRIC_CAPTURE": "PASS",
+        "ACT_CHAIN_AND_ACCESS_FIXTURE_PRESERVED": "PASS",
+        "NATIVE_REQUESTS_SETTLED_BEFORE_TEARDOWN": "PASS"
+      },
+      "namespace_cleanup": {
+        "residual_processes_before_cleanup": 0,
+        "forced_kill_count": 0,
+        "remaining_processes": 0
+      },
+      "emergency_private_roots_removed": 0,
+      "emergency_private_roots_remaining": 0,
+      "case": "ACT-01",
+      "variant": "native-event-to-p59",
+      "path": "act"
+    }
+  ],
+  "network_namespace": {
+    "status": "PASS",
+    "different_from_dispatcher": true,
+    "interfaces": [
+      "lo"
+    ],
+    "loopback_up": true,
+    "non_loopback_interfaces": 0,
+    "default_routes": 0,
+    "routes_loopback_only": true,
+    "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+    "namespace_fingerprint": "8a9b47e21755ee19aea8e38032875bbeb176175b4388e27ab818cac54634e3ee",
+    "inherited_environment_keys": [
+      "LANG",
+      "LC_ALL",
+      "PATH",
+      "PYTHONDONTWRITEBYTECODE"
+    ]
+  },
+  "input_bundle": {
+    "bytes": 193364,
+    "sha256": "c62d15df2946817581a77565748d90e3437120a23bff70f533e674a4dfed8cf3",
+    "path": "uploads/qa7411-checks-20261206-002/qa7411-input.zip"
+  },
+  "selected_cases": [
+    {
+      "case": "ACT-01",
+      "variant": "native-event-to-p59"
+    }
+  ],
+  "favicon_selected": false,
+  "previous_metric_helper_variants_repeated": false,
+  "bundle_members_verified": 22,
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "input_members_after_run_exact": true,
+  "final_namespace_cleanup": {
+    "residual_processes_before_cleanup": 0,
+    "forced_kill_count": 0,
+    "remaining_processes": 0
+  },
+  "owned_package_removed": true,
+  "finished_utc": "2026-12-06T01:56:32.516098+00:00"
+}

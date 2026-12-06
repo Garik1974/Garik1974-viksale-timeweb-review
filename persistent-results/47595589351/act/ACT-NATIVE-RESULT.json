@@ -1,0 +1,3582 @@
+{
+  "schema": "viksale.qa7411.act.native-browser/v1",
+  "status": "PASS_NATIVE_ACT_TO_P59_SYNTHETIC_ONLY",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "started_at_utc": "2026-12-06T01:56:30.041025+00:00",
+  "steps": [
+    {
+      "step": "ACT_PINNED_SOURCES_AND_NATIVE_BROWSER_INPUTS",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T01:56:30.041048+00:00",
+      "facts": {
+        "separate_profiles": true,
+        "chain_source_pins": 9,
+        "browser_inputs": [
+          {
+            "actor": "customer",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "native_exclusion_match": false
+          },
+          {
+            "actor": "staff",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "native_exclusion_match": false
+          }
+        ],
+        "headed_process_and_no_override_attestation": "ROOT_ENVIRONMENT_RECEIPT_REQUIRED"
+      },
+      "finished_utc": "2026-12-06T01:56:30.059015+00:00"
+    },
+    {
+      "step": "ACT_NATIVE_PUBLIC_EVENT_AND_SOURCE_ROWS",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T01:56:30.059026+00:00",
+      "facts": {
+        "event": {
+          "trace_ordinal": 10,
+          "path": "/market/",
+          "status": 200,
+          "customer_authenticated": true,
+          "sapi": "cgi-fcgi",
+          "source_pins_match": true,
+          "required_includes": [
+            "index.php",
+            "bootstrap.php",
+            "lib/dash/VsDash.php",
+            "lib/dash/config59.php"
+          ]
+        },
+        "observed_authenticated_market_events": 1,
+        "extra_public_get_performed": false,
+        "sql": {
+          "server_unix": 1796522190,
+          "moscow_day": "2026-12-06",
+          "total": 3,
+          "guests": 2,
+          "users": 1,
+          "seen_today": 1,
+          "seen_customer": 1,
+          "seen_other": 0,
+          "all_online_rows": 3,
+          "all_seen_rows": 1
+        },
+        "session_rotation_guest_rows_preserved": true
+      },
+      "finished_utc": "2026-12-06T01:56:30.097568+00:00"
+    },
+    {
+      "step": "ACT_NATIVE_P59_TODAY_REQUEST",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T01:56:30.097587+00:00",
+      "facts": {
+        "request_id": "2851.116",
+        "path": "/admin2/api/dash",
+        "action": "today",
+        "method": "GET",
+        "http": 200,
+        "mime_type": "application/json",
+        "bytes": 1202,
+        "sha256": "a5c45ade63a700ad4f685c60ea0beee830f640a1c975af20290078d343c562cd",
+        "native_ui_request": true,
+        "projection": {
+          "online": {
+            "total": 3,
+            "guests": 2,
+            "users": 1
+          },
+          "users_in_today": 1,
+          "data_status": {
+            "online": "ok",
+            "users_in_today": "ok",
+            "reg_today": "ok",
+            "ads_today": "unavailable",
+            "ads_moder": "unavailable",
+            "orders_today": "unavailable",
+            "ads_by_hour": "unavailable",
+            "clicks": "unavailable",
+            "avg_time_sec": "unavailable",
+            "suspicious": "unavailable",
+            "problems": "unavailable"
+          },
+          "other_unavailable_count": 8,
+          "other_numeric_nulls_preserved": true
+        }
+      },
+      "finished_utc": "2026-12-06T01:56:30.376763+00:00"
+    },
+    {
+      "step": "ACT_SQL_API_NATIVE_WIDGET_CONSISTENCY",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T01:56:30.376779+00:00",
+      "facts": {
+        "sql_api_dom_equal": true,
+        "sql": {
+          "server_unix": 1796522190,
+          "moscow_day": "2026-12-06",
+          "total": 3,
+          "guests": 2,
+          "users": 1,
+          "seen_today": 1,
+          "seen_customer": 1,
+          "seen_other": 0,
+          "all_online_rows": 3,
+          "all_seen_rows": 1
+        },
+        "dom": {
+          "click": {
+            "count": 1,
+            "t": 810.0999999999985,
+            "trusted": true
+          },
+          "devicePixelRatio": 1,
+          "metric_scope_only": true,
+          "path": "/admin2/",
+          "root_role": "moderator",
+          "search": "",
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "label": "Гостей без регистрации",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "value": "2",
+              "numeric_value": 2
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "label": "Сейчас на сайте",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "value": "3",
+              "numeric_value": 3
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "label": "Зашли в кабинет",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "value": "1",
+              "numeric_value": 1
+            }
+          }
+        },
+        "other_eight_unavailable": [
+          "ads_today",
+          "ads_moder",
+          "orders_today",
+          "ads_by_hour",
+          "clicks",
+          "avg_time_sec",
+          "suspicious",
+          "problems"
+        ],
+        "application_wide_availability_promotion": false
+      },
+      "finished_utc": "2026-12-06T01:56:30.456139+00:00"
+    },
+    {
+      "step": "ACT_SAFE_NATIVE_METRIC_CAPTURE",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T01:56:30.456150+00:00",
+      "facts": {
+        "captures": [
+          {
+            "file": "ACT-P59-guests-before.png",
+            "bytes": 4978,
+            "sha256": "41f8db692f4e602ce5690c6d4c8396433658af22f3f22f045b42bee534fa14af",
+            "metric": "guests",
+            "phase": "before",
+            "native_clip_only": true,
+            "full_page_written": false,
+            "contains_only_validated_metric_tile": true,
+            "capture_beyond_viewport": false,
+            "diagnostic_only": false
+          },
+          {
+            "file": "ACT-P59-guests-after.png",
+            "bytes": 4978,
+            "sha256": "9af977300d2a3b4ebf77e6df988c1313074c365ea21208712bdd93d35ccb2d5d",
+            "metric": "guests",
+            "phase": "after",
+            "native_clip_only": true,
+            "full_page_written": false,
+            "contains_only_validated_metric_tile": true,
+            "capture_beyond_viewport": false,
+            "diagnostic_only": false
+          },
+          {
+            "file": "ACT-P59-online-before.png",
+            "bytes": 4477,
+            "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+            "metric": "online",
+            "phase": "before",
+            "native_clip_only": true,
+            "full_page_written": false,
+            "contains_only_validated_metric_tile": true,
+            "capture_beyond_viewport": false,
+            "diagnostic_only": false
+          },
+          {
+            "file": "ACT-P59-online-after.png",
+            "bytes": 4477,
+            "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+            "metric": "online",
+            "phase": "after",
+            "native_clip_only": true,
+            "full_page_written": false,
+            "contains_only_validated_metric_tile": true,
+            "capture_beyond_viewport": false,
+            "diagnostic_only": false
+          },
+          {
+            "file": "ACT-P59-users_in_today-before.png",
+            "bytes": 4676,
+            "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+            "metric": "users_in_today",
+            "phase": "before",
+            "native_clip_only": true,
+            "full_page_written": false,
+            "contains_only_validated_metric_tile": true,
+            "capture_beyond_viewport": false,
+            "diagnostic_only": false
+          },
+          {
+            "file": "ACT-P59-users_in_today-after.png",
+            "bytes": 4676,
+            "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+            "metric": "users_in_today",
+            "phase": "after",
+            "native_clip_only": true,
+            "full_page_written": false,
+            "contains_only_validated_metric_tile": true,
+            "capture_beyond_viewport": false,
+            "diagnostic_only": false
+          }
+        ],
+        "capture_diagnostics": [
+          {
+            "metric": "guests",
+            "phase": "before",
+            "status": "PASS",
+            "started_utc": "2026-12-06T01:56:30.456157+00:00",
+            "reference": {
+              "caption": "за последние 5 минут",
+              "label": "Гостей без регистрации",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "value": "2",
+              "numeric_value": 2
+            },
+            "geometry_tolerance_css_px": 0.25,
+            "capture_beyond_viewport": false,
+            "native_clip_inset_css_px": 2,
+            "raw_png_persisted": true,
+            "raw_png_withheld": false,
+            "image_validation_passed": true,
+            "precheck": {
+              "before": {
+                "document_complete": true,
+                "fonts_loaded": true,
+                "scope_ok": true,
+                "tiles": {
+                  "guests": {
+                    "caption": "за последние 5 минут",
+                    "contents_metric_only": true,
+                    "key": "guests",
+                    "label": "Гостей без регистрации",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 489.390625,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "2"
+                  },
+                  "online": {
+                    "caption": "гостей 2 · вошедших 1",
+                    "contents_metric_only": true,
+                    "key": "online",
+                    "label": "Сейчас на сайте",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.390625,
+                      "x": 298,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "3"
+                  },
+                  "users_in_today": {
+                    "caption": "зарегистрированные, сегодня",
+                    "contents_metric_only": true,
+                    "key": "users_in_today",
+                    "label": "Зашли в кабинет",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 872.1875,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "1"
+                  }
+                },
+                "viewport": {
+                  "client_height": 900,
+                  "client_width": 1265,
+                  "dpr": 1,
+                  "height": 900,
+                  "scroll_x": 0,
+                  "scroll_y": 0,
+                  "visual_height": 900,
+                  "visual_scale": 1,
+                  "visual_width": 1265,
+                  "visual_x": 0,
+                  "visual_y": 0,
+                  "width": 1280
+                }
+              },
+              "clip": {
+                "height": 132.796875,
+                "width": 175.40625,
+                "x": 491.390625,
+                "y": 298.1875
+              },
+              "privacy": {
+                "reasons": [],
+                "safe": true
+              },
+              "status": "PASS"
+            },
+            "before": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "reference_to_before_changes": [],
+            "pixel_dimensions": {
+              "width": 175,
+              "height": 133
+            },
+            "postcheck": {
+              "after": {
+                "document_complete": true,
+                "fonts_loaded": true,
+                "scope_ok": true,
+                "tiles": {
+                  "guests": {
+                    "caption": "за последние 5 минут",
+                    "contents_metric_only": true,
+                    "key": "guests",
+                    "label": "Гостей без регистрации",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 489.390625,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "2"
+                  },
+                  "online": {
+                    "caption": "гостей 2 · вошедших 1",
+                    "contents_metric_only": true,
+                    "key": "online",
+                    "label": "Сейчас на сайте",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.390625,
+                      "x": 298,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "3"
+                  },
+                  "users_in_today": {
+                    "caption": "зарегистрированные, сегодня",
+                    "contents_metric_only": true,
+                    "key": "users_in_today",
+                    "label": "Зашли в кабинет",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 872.1875,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "1"
+                  }
+                },
+                "viewport": {
+                  "client_height": 900,
+                  "client_width": 1265,
+                  "dpr": 1,
+                  "height": 900,
+                  "scroll_x": 0,
+                  "scroll_y": 0,
+                  "visual_height": 900,
+                  "visual_scale": 1,
+                  "visual_width": 1265,
+                  "visual_x": 0,
+                  "visual_y": 0,
+                  "width": 1280
+                }
+              },
+              "geometry_changed": false,
+              "mutation_count": 0,
+              "observations": 6,
+              "privacy": {
+                "reasons": [],
+                "safe": true
+              },
+              "status": "PASS",
+              "transient_changed_fields": [],
+              "viewport_changed": false
+            },
+            "after": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "before_to_after_changes": [],
+            "reference_to_after_changes": [],
+            "screenshot": {
+              "file": "ACT-P59-guests-before.png",
+              "bytes": 4978,
+              "sha256": "41f8db692f4e602ce5690c6d4c8396433658af22f3f22f045b42bee534fa14af",
+              "metric": "guests",
+              "phase": "before",
+              "native_clip_only": true,
+              "full_page_written": false,
+              "contains_only_validated_metric_tile": true,
+              "capture_beyond_viewport": false,
+              "diagnostic_only": false
+            },
+            "changed_fields": [],
+            "finished_utc": "2026-12-06T01:56:30.543555+00:00"
+          },
+          {
+            "metric": "guests",
+            "phase": "after",
+            "status": "PASS",
+            "started_utc": "2026-12-06T01:56:30.543572+00:00",
+            "reference": {
+              "caption": "за последние 5 минут",
+              "label": "Гостей без регистрации",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "value": "2",
+              "numeric_value": 2
+            },
+            "geometry_tolerance_css_px": 0.25,
+            "capture_beyond_viewport": false,
+            "native_clip_inset_css_px": 2,
+            "raw_png_persisted": true,
+            "raw_png_withheld": false,
+            "image_validation_passed": true,
+            "precheck": {
+              "before": {
+                "document_complete": true,
+                "fonts_loaded": true,
+                "scope_ok": true,
+                "tiles": {
+                  "guests": {
+                    "caption": "за последние 5 минут",
+                    "contents_metric_only": true,
+                    "key": "guests",
+                    "label": "Гостей без регистрации",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 489.390625,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "2"
+                  },
+                  "online": {
+                    "caption": "гостей 2 · вошедших 1",
+                    "contents_metric_only": true,
+                    "key": "online",
+                    "label": "Сейчас на сайте",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.390625,
+                      "x": 298,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "3"
+                  },
+                  "users_in_today": {
+                    "caption": "зарегистрированные, сегодня",
+                    "contents_metric_only": true,
+                    "key": "users_in_today",
+                    "label": "Зашли в кабинет",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 872.1875,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "1"
+                  }
+                },
+                "viewport": {
+                  "client_height": 900,
+                  "client_width": 1265,
+                  "dpr": 1,
+                  "height": 900,
+                  "scroll_x": 0,
+                  "scroll_y": 0,
+                  "visual_height": 900,
+                  "visual_scale": 1,
+                  "visual_width": 1265,
+                  "visual_x": 0,
+                  "visual_y": 0,
+                  "width": 1280
+                }
+              },
+              "clip": {
+                "height": 132.796875,
+                "width": 175.40625,
+                "x": 491.390625,
+                "y": 298.1875
+              },
+              "privacy": {
+                "reasons": [],
+                "safe": true
+              },
+              "status": "PASS"
+            },
+            "before": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "reference_to_before_changes": [],
+            "pixel_dimensions": {
+              "width": 175,
+              "height": 133
+            },
+            "postcheck": {
+              "after": {
+                "document_complete": true,
+                "fonts_loaded": true,
+                "scope_ok": true,
+                "tiles": {
+                  "guests": {
+                    "caption": "за последние 5 минут",
+                    "contents_metric_only": true,
+                    "key": "guests",
+                    "label": "Гостей без регистрации",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 489.390625,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "2"
+                  },
+                  "online": {
+                    "caption": "гостей 2 · вошедших 1",
+                    "contents_metric_only": true,
+                    "key": "online",
+                    "label": "Сейчас на сайте",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.390625,
+                      "x": 298,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "3"
+                  },
+                  "users_in_today": {
+                    "caption": "зарегистрированные, сегодня",
+                    "contents_metric_only": true,
+                    "key": "users_in_today",
+                    "label": "Зашли в кабинет",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 872.1875,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "1"
+                  }
+                },
+                "viewport": {
+                  "client_height": 900,
+                  "client_width": 1265,
+                  "dpr": 1,
+                  "height": 900,
+                  "scroll_x": 0,
+                  "scroll_y": 0,
+                  "visual_height": 900,
+                  "visual_scale": 1,
+                  "visual_width": 1265,
+                  "visual_x": 0,
+                  "visual_y": 0,
+                  "width": 1280
+                }
+              },
+              "geometry_changed": false,
+              "mutation_count": 0,
+              "observations": 4,
+              "privacy": {
+                "reasons": [],
+                "safe": true
+              },
+              "status": "PASS",
+              "transient_changed_fields": [],
+              "viewport_changed": false
+            },
+            "after": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "before_to_after_changes": [],
+            "reference_to_after_changes": [],
+            "screenshot": {
+              "file": "ACT-P59-guests-after.png",
+              "bytes": 4978,
+              "sha256": "9af977300d2a3b4ebf77e6df988c1313074c365ea21208712bdd93d35ccb2d5d",
+              "metric": "guests",
+              "phase": "after",
+              "native_clip_only": true,
+              "full_page_written": false,
+              "contains_only_validated_metric_tile": true,
+              "capture_beyond_viewport": false,
+              "diagnostic_only": false
+            },
+            "changed_fields": [],
+            "finished_utc": "2026-12-06T01:56:30.608702+00:00"
+          },
+          {
+            "metric": "online",
+            "phase": "before",
+            "status": "PASS",
+            "started_utc": "2026-12-06T01:56:30.608719+00:00",
+            "reference": {
+              "caption": "гостей 2 · вошедших 1",
+              "label": "Сейчас на сайте",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "value": "3",
+              "numeric_value": 3
+            },
+            "geometry_tolerance_css_px": 0.25,
+            "capture_beyond_viewport": false,
+            "native_clip_inset_css_px": 2,
+            "raw_png_persisted": true,
+            "raw_png_withheld": false,
+            "image_validation_passed": true,
+            "precheck": {
+              "before": {
+                "document_complete": true,
+                "fonts_loaded": true,
+                "scope_ok": true,
+                "tiles": {
+                  "guests": {
+                    "caption": "за последние 5 минут",
+                    "contents_metric_only": true,
+                    "key": "guests",
+                    "label": "Гостей без регистрации",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 489.390625,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "2"
+                  },
+                  "online": {
+                    "caption": "гостей 2 · вошедших 1",
+                    "contents_metric_only": true,
+                    "key": "online",
+                    "label": "Сейчас на сайте",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.390625,
+                      "x": 298,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "3"
+                  },
+                  "users_in_today": {
+                    "caption": "зарегистрированные, сегодня",
+                    "contents_metric_only": true,
+                    "key": "users_in_today",
+                    "label": "Зашли в кабинет",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 872.1875,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "1"
+                  }
+                },
+                "viewport": {
+                  "client_height": 900,
+                  "client_width": 1265,
+                  "dpr": 1,
+                  "height": 900,
+                  "scroll_x": 0,
+                  "scroll_y": 0,
+                  "visual_height": 900,
+                  "visual_scale": 1,
+                  "visual_width": 1265,
+                  "visual_x": 0,
+                  "visual_y": 0,
+                  "width": 1280
+                }
+              },
+              "clip": {
+                "height": 132.796875,
+                "width": 175.390625,
+                "x": 300,
+                "y": 298.1875
+              },
+              "privacy": {
+                "reasons": [],
+                "safe": true
+              },
+              "status": "PASS"
+            },
+            "before": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "reference_to_before_changes": [],
+            "pixel_dimensions": {
+              "width": 175,
+              "height": 133
+            },
+            "postcheck": {
+              "after": {
+                "document_complete": true,
+                "fonts_loaded": true,
+                "scope_ok": true,
+                "tiles": {
+                  "guests": {
+                    "caption": "за последние 5 минут",
+                    "contents_metric_only": true,
+                    "key": "guests",
+                    "label": "Гостей без регистрации",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 489.390625,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "2"
+                  },
+                  "online": {
+                    "caption": "гостей 2 · вошедших 1",
+                    "contents_metric_only": true,
+                    "key": "online",
+                    "label": "Сейчас на сайте",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.390625,
+                      "x": 298,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "3"
+                  },
+                  "users_in_today": {
+                    "caption": "зарегистрированные, сегодня",
+                    "contents_metric_only": true,
+                    "key": "users_in_today",
+                    "label": "Зашли в кабинет",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 872.1875,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "1"
+                  }
+                },
+                "viewport": {
+                  "client_height": 900,
+                  "client_width": 1265,
+                  "dpr": 1,
+                  "height": 900,
+                  "scroll_x": 0,
+                  "scroll_y": 0,
+                  "visual_height": 900,
+                  "visual_scale": 1,
+                  "visual_width": 1265,
+                  "visual_x": 0,
+                  "visual_y": 0,
+                  "width": 1280
+                }
+              },
+              "geometry_changed": false,
+              "mutation_count": 0,
+              "observations": 4,
+              "privacy": {
+                "reasons": [],
+                "safe": true
+              },
+              "status": "PASS",
+              "transient_changed_fields": [],
+              "viewport_changed": false
+            },
+            "after": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "before_to_after_changes": [],
+            "reference_to_after_changes": [],
+            "screenshot": {
+              "file": "ACT-P59-online-before.png",
+              "bytes": 4477,
+              "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+              "metric": "online",
+              "phase": "before",
+              "native_clip_only": true,
+              "full_page_written": false,
+              "contains_only_validated_metric_tile": true,
+              "capture_beyond_viewport": false,
+              "diagnostic_only": false
+            },
+            "changed_fields": [],
+            "finished_utc": "2026-12-06T01:56:30.656447+00:00"
+          },
+          {
+            "metric": "online",
+            "phase": "after",
+            "status": "PASS",
+            "started_utc": "2026-12-06T01:56:30.656461+00:00",
+            "reference": {
+              "caption": "гостей 2 · вошедших 1",
+              "label": "Сейчас на сайте",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "value": "3",
+              "numeric_value": 3
+            },
+            "geometry_tolerance_css_px": 0.25,
+            "capture_beyond_viewport": false,
+            "native_clip_inset_css_px": 2,
+            "raw_png_persisted": true,
+            "raw_png_withheld": false,
+            "image_validation_passed": true,
+            "precheck": {
+              "before": {
+                "document_complete": true,
+                "fonts_loaded": true,
+                "scope_ok": true,
+                "tiles": {
+                  "guests": {
+                    "caption": "за последние 5 минут",
+                    "contents_metric_only": true,
+                    "key": "guests",
+                    "label": "Гостей без регистрации",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 489.390625,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "2"
+                  },
+                  "online": {
+                    "caption": "гостей 2 · вошедших 1",
+                    "contents_metric_only": true,
+                    "key": "online",
+                    "label": "Сейчас на сайте",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.390625,
+                      "x": 298,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "3"
+                  },
+                  "users_in_today": {
+                    "caption": "зарегистрированные, сегодня",
+                    "contents_metric_only": true,
+                    "key": "users_in_today",
+                    "label": "Зашли в кабинет",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 872.1875,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "1"
+                  }
+                },
+                "viewport": {
+                  "client_height": 900,
+                  "client_width": 1265,
+                  "dpr": 1,
+                  "height": 900,
+                  "scroll_x": 0,
+                  "scroll_y": 0,
+                  "visual_height": 900,
+                  "visual_scale": 1,
+                  "visual_width": 1265,
+                  "visual_x": 0,
+                  "visual_y": 0,
+                  "width": 1280
+                }
+              },
+              "clip": {
+                "height": 132.796875,
+                "width": 175.390625,
+                "x": 300,
+                "y": 298.1875
+              },
+              "privacy": {
+                "reasons": [],
+                "safe": true
+              },
+              "status": "PASS"
+            },
+            "before": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "reference_to_before_changes": [],
+            "pixel_dimensions": {
+              "width": 175,
+              "height": 133
+            },
+            "postcheck": {
+              "after": {
+                "document_complete": true,
+                "fonts_loaded": true,
+                "scope_ok": true,
+                "tiles": {
+                  "guests": {
+                    "caption": "за последние 5 минут",
+                    "contents_metric_only": true,
+                    "key": "guests",
+                    "label": "Гостей без регистрации",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 489.390625,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "2"
+                  },
+                  "online": {
+                    "caption": "гостей 2 · вошедших 1",
+                    "contents_metric_only": true,
+                    "key": "online",
+                    "label": "Сейчас на сайте",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.390625,
+                      "x": 298,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "3"
+                  },
+                  "users_in_today": {
+                    "caption": "зарегистрированные, сегодня",
+                    "contents_metric_only": true,
+                    "key": "users_in_today",
+                    "label": "Зашли в кабинет",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 872.1875,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "1"
+                  }
+                },
+                "viewport": {
+                  "client_height": 900,
+                  "client_width": 1265,
+                  "dpr": 1,
+                  "height": 900,
+                  "scroll_x": 0,
+                  "scroll_y": 0,
+                  "visual_height": 900,
+                  "visual_scale": 1,
+                  "visual_width": 1265,
+                  "visual_x": 0,
+                  "visual_y": 0,
+                  "width": 1280
+                }
+              },
+              "geometry_changed": false,
+              "mutation_count": 0,
+              "observations": 5,
+              "privacy": {
+                "reasons": [],
+                "safe": true
+              },
+              "status": "PASS",
+              "transient_changed_fields": [],
+              "viewport_changed": false
+            },
+            "after": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "before_to_after_changes": [],
+            "reference_to_after_changes": [],
+            "screenshot": {
+              "file": "ACT-P59-online-after.png",
+              "bytes": 4477,
+              "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+              "metric": "online",
+              "phase": "after",
+              "native_clip_only": true,
+              "full_page_written": false,
+              "contains_only_validated_metric_tile": true,
+              "capture_beyond_viewport": false,
+              "diagnostic_only": false
+            },
+            "changed_fields": [],
+            "finished_utc": "2026-12-06T01:56:30.722868+00:00"
+          },
+          {
+            "metric": "users_in_today",
+            "phase": "before",
+            "status": "PASS",
+            "started_utc": "2026-12-06T01:56:30.722883+00:00",
+            "reference": {
+              "caption": "зарегистрированные, сегодня",
+              "label": "Зашли в кабинет",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "value": "1",
+              "numeric_value": 1
+            },
+            "geometry_tolerance_css_px": 0.25,
+            "capture_beyond_viewport": false,
+            "native_clip_inset_css_px": 2,
+            "raw_png_persisted": true,
+            "raw_png_withheld": false,
+            "image_validation_passed": true,
+            "precheck": {
+              "before": {
+                "document_complete": true,
+                "fonts_loaded": true,
+                "scope_ok": true,
+                "tiles": {
+                  "guests": {
+                    "caption": "за последние 5 минут",
+                    "contents_metric_only": true,
+                    "key": "guests",
+                    "label": "Гостей без регистрации",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 489.390625,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "2"
+                  },
+                  "online": {
+                    "caption": "гостей 2 · вошедших 1",
+                    "contents_metric_only": true,
+                    "key": "online",
+                    "label": "Сейчас на сайте",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.390625,
+                      "x": 298,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "3"
+                  },
+                  "users_in_today": {
+                    "caption": "зарегистрированные, сегодня",
+                    "contents_metric_only": true,
+                    "key": "users_in_today",
+                    "label": "Зашли в кабинет",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 872.1875,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "1"
+                  }
+                },
+                "viewport": {
+                  "client_height": 900,
+                  "client_width": 1265,
+                  "dpr": 1,
+                  "height": 900,
+                  "scroll_x": 0,
+                  "scroll_y": 0,
+                  "visual_height": 900,
+                  "visual_scale": 1,
+                  "visual_width": 1265,
+                  "visual_x": 0,
+                  "visual_y": 0,
+                  "width": 1280
+                }
+              },
+              "clip": {
+                "height": 132.796875,
+                "width": 175.40625,
+                "x": 874.1875,
+                "y": 298.1875
+              },
+              "privacy": {
+                "reasons": [],
+                "safe": true
+              },
+              "status": "PASS"
+            },
+            "before": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            },
+            "reference_to_before_changes": [],
+            "pixel_dimensions": {
+              "width": 175,
+              "height": 133
+            },
+            "postcheck": {
+              "after": {
+                "document_complete": true,
+                "fonts_loaded": true,
+                "scope_ok": true,
+                "tiles": {
+                  "guests": {
+                    "caption": "за последние 5 минут",
+                    "contents_metric_only": true,
+                    "key": "guests",
+                    "label": "Гостей без регистрации",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 489.390625,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "2"
+                  },
+                  "online": {
+                    "caption": "гостей 2 · вошедших 1",
+                    "contents_metric_only": true,
+                    "key": "online",
+                    "label": "Сейчас на сайте",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.390625,
+                      "x": 298,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "3"
+                  },
+                  "users_in_today": {
+                    "caption": "зарегистрированные, сегодня",
+                    "contents_metric_only": true,
+                    "key": "users_in_today",
+                    "label": "Зашли в кабинет",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 872.1875,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "1"
+                  }
+                },
+                "viewport": {
+                  "client_height": 900,
+                  "client_width": 1265,
+                  "dpr": 1,
+                  "height": 900,
+                  "scroll_x": 0,
+                  "scroll_y": 0,
+                  "visual_height": 900,
+                  "visual_scale": 1,
+                  "visual_width": 1265,
+                  "visual_x": 0,
+                  "visual_y": 0,
+                  "width": 1280
+                }
+              },
+              "geometry_changed": false,
+              "mutation_count": 0,
+              "observations": 5,
+              "privacy": {
+                "reasons": [],
+                "safe": true
+              },
+              "status": "PASS",
+              "transient_changed_fields": [],
+              "viewport_changed": false
+            },
+            "after": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            },
+            "before_to_after_changes": [],
+            "reference_to_after_changes": [],
+            "screenshot": {
+              "file": "ACT-P59-users_in_today-before.png",
+              "bytes": 4676,
+              "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+              "metric": "users_in_today",
+              "phase": "before",
+              "native_clip_only": true,
+              "full_page_written": false,
+              "contains_only_validated_metric_tile": true,
+              "capture_beyond_viewport": false,
+              "diagnostic_only": false
+            },
+            "changed_fields": [],
+            "finished_utc": "2026-12-06T01:56:30.790077+00:00"
+          },
+          {
+            "metric": "users_in_today",
+            "phase": "after",
+            "status": "PASS",
+            "started_utc": "2026-12-06T01:56:30.790091+00:00",
+            "reference": {
+              "caption": "зарегистрированные, сегодня",
+              "label": "Зашли в кабинет",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "value": "1",
+              "numeric_value": 1
+            },
+            "geometry_tolerance_css_px": 0.25,
+            "capture_beyond_viewport": false,
+            "native_clip_inset_css_px": 2,
+            "raw_png_persisted": true,
+            "raw_png_withheld": false,
+            "image_validation_passed": true,
+            "precheck": {
+              "before": {
+                "document_complete": true,
+                "fonts_loaded": true,
+                "scope_ok": true,
+                "tiles": {
+                  "guests": {
+                    "caption": "за последние 5 минут",
+                    "contents_metric_only": true,
+                    "key": "guests",
+                    "label": "Гостей без регистрации",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 489.390625,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "2"
+                  },
+                  "online": {
+                    "caption": "гостей 2 · вошедших 1",
+                    "contents_metric_only": true,
+                    "key": "online",
+                    "label": "Сейчас на сайте",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.390625,
+                      "x": 298,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "3"
+                  },
+                  "users_in_today": {
+                    "caption": "зарегистрированные, сегодня",
+                    "contents_metric_only": true,
+                    "key": "users_in_today",
+                    "label": "Зашли в кабинет",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 872.1875,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "1"
+                  }
+                },
+                "viewport": {
+                  "client_height": 900,
+                  "client_width": 1265,
+                  "dpr": 1,
+                  "height": 900,
+                  "scroll_x": 0,
+                  "scroll_y": 0,
+                  "visual_height": 900,
+                  "visual_scale": 1,
+                  "visual_width": 1265,
+                  "visual_x": 0,
+                  "visual_y": 0,
+                  "width": 1280
+                }
+              },
+              "clip": {
+                "height": 132.796875,
+                "width": 175.40625,
+                "x": 874.1875,
+                "y": 298.1875
+              },
+              "privacy": {
+                "reasons": [],
+                "safe": true
+              },
+              "status": "PASS"
+            },
+            "before": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            },
+            "reference_to_before_changes": [],
+            "pixel_dimensions": {
+              "width": 175,
+              "height": 133
+            },
+            "postcheck": {
+              "after": {
+                "document_complete": true,
+                "fonts_loaded": true,
+                "scope_ok": true,
+                "tiles": {
+                  "guests": {
+                    "caption": "за последние 5 минут",
+                    "contents_metric_only": true,
+                    "key": "guests",
+                    "label": "Гостей без регистрации",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 489.390625,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "2"
+                  },
+                  "online": {
+                    "caption": "гостей 2 · вошедших 1",
+                    "contents_metric_only": true,
+                    "key": "online",
+                    "label": "Сейчас на сайте",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.390625,
+                      "x": 298,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "3"
+                  },
+                  "users_in_today": {
+                    "caption": "зарегистрированные, сегодня",
+                    "contents_metric_only": true,
+                    "key": "users_in_today",
+                    "label": "Зашли в кабинет",
+                    "present": true,
+                    "rect": {
+                      "height": 136.796875,
+                      "width": 179.40625,
+                      "x": 872.1875,
+                      "y": 296.1875
+                    },
+                    "redacted_fields": [],
+                    "text_allowed": true,
+                    "value": "1"
+                  }
+                },
+                "viewport": {
+                  "client_height": 900,
+                  "client_width": 1265,
+                  "dpr": 1,
+                  "height": 900,
+                  "scroll_x": 0,
+                  "scroll_y": 0,
+                  "visual_height": 900,
+                  "visual_scale": 1,
+                  "visual_width": 1265,
+                  "visual_x": 0,
+                  "visual_y": 0,
+                  "width": 1280
+                }
+              },
+              "geometry_changed": false,
+              "mutation_count": 0,
+              "observations": 5,
+              "privacy": {
+                "reasons": [],
+                "safe": true
+              },
+              "status": "PASS",
+              "transient_changed_fields": [],
+              "viewport_changed": false
+            },
+            "after": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            },
+            "before_to_after_changes": [],
+            "reference_to_after_changes": [],
+            "screenshot": {
+              "file": "ACT-P59-users_in_today-after.png",
+              "bytes": 4676,
+              "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+              "metric": "users_in_today",
+              "phase": "after",
+              "native_clip_only": true,
+              "full_page_written": false,
+              "contains_only_validated_metric_tile": true,
+              "capture_beyond_viewport": false,
+              "diagnostic_only": false
+            },
+            "changed_fields": [],
+            "finished_utc": "2026-12-06T01:56:30.857358+00:00"
+          }
+        ],
+        "capture_beyond_viewport": false,
+        "geometry_tolerance_css_px": 0.25,
+        "visual_reference_acceptance_claimed": false
+      },
+      "finished_utc": "2026-12-06T01:56:30.857377+00:00"
+    },
+    {
+      "step": "ACT_CHAIN_AND_ACCESS_FIXTURE_PRESERVED",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T01:56:30.857381+00:00",
+      "facts": {
+        "chain_files_exact_after": 9,
+        "setup_mode": false,
+        "sec_dev_code": false,
+        "sec_sms": "off",
+        "role": "moderator",
+        "policy_changed": false,
+        "default_device_policy_claim": false,
+        "full_141_file_preservation": "ROOT_POSTCONDITION_REQUIRED"
+      },
+      "finished_utc": "2026-12-06T01:56:30.882085+00:00"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "ACT-P59-guests-before.png",
+      "bytes": 4978,
+      "sha256": "41f8db692f4e602ce5690c6d4c8396433658af22f3f22f045b42bee534fa14af",
+      "metric": "guests",
+      "phase": "before",
+      "native_clip_only": true,
+      "full_page_written": false,
+      "contains_only_validated_metric_tile": true,
+      "capture_beyond_viewport": false,
+      "diagnostic_only": false
+    },
+    {
+      "file": "ACT-P59-guests-after.png",
+      "bytes": 4978,
+      "sha256": "9af977300d2a3b4ebf77e6df988c1313074c365ea21208712bdd93d35ccb2d5d",
+      "metric": "guests",
+      "phase": "after",
+      "native_clip_only": true,
+      "full_page_written": false,
+      "contains_only_validated_metric_tile": true,
+      "capture_beyond_viewport": false,
+      "diagnostic_only": false
+    },
+    {
+      "file": "ACT-P59-online-before.png",
+      "bytes": 4477,
+      "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+      "metric": "online",
+      "phase": "before",
+      "native_clip_only": true,
+      "full_page_written": false,
+      "contains_only_validated_metric_tile": true,
+      "capture_beyond_viewport": false,
+      "diagnostic_only": false
+    },
+    {
+      "file": "ACT-P59-online-after.png",
+      "bytes": 4477,
+      "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+      "metric": "online",
+      "phase": "after",
+      "native_clip_only": true,
+      "full_page_written": false,
+      "contains_only_validated_metric_tile": true,
+      "capture_beyond_viewport": false,
+      "diagnostic_only": false
+    },
+    {
+      "file": "ACT-P59-users_in_today-before.png",
+      "bytes": 4676,
+      "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+      "metric": "users_in_today",
+      "phase": "before",
+      "native_clip_only": true,
+      "full_page_written": false,
+      "contains_only_validated_metric_tile": true,
+      "capture_beyond_viewport": false,
+      "diagnostic_only": false
+    },
+    {
+      "file": "ACT-P59-users_in_today-after.png",
+      "bytes": 4676,
+      "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+      "metric": "users_in_today",
+      "phase": "after",
+      "native_clip_only": true,
+      "full_page_written": false,
+      "contains_only_validated_metric_tile": true,
+      "capture_beyond_viewport": false,
+      "diagnostic_only": false
+    }
+  ],
+  "task_id": "QA74-12",
+  "scope": "NATIVE_PUBLIC_CUSTOMER_EVENT_TO_AUTHORIZED_P59_TODAY_WIDGETS",
+  "manual_source_write": false,
+  "session_injection": false,
+  "native_function_called_directly": false,
+  "probe_sql_writes": 0,
+  "probe_fetch_calls": 0,
+  "probe_ua_overrides": 0,
+  "fixed_sleeps": 0,
+  "application_cache_cleared": false,
+  "default_device_policy_claim": false,
+  "sql_before_today": {
+    "server_unix": 1796522190,
+    "moscow_day": "2026-12-06",
+    "total": 3,
+    "guests": 2,
+    "users": 1,
+    "seen_today": 1,
+    "seen_customer": 1,
+    "seen_other": 0,
+    "all_online_rows": 3,
+    "all_seen_rows": 1
+  },
+  "today_response": {
+    "request_id": "2851.116",
+    "path": "/admin2/api/dash",
+    "action": "today",
+    "method": "GET",
+    "http": 200,
+    "mime_type": "application/json",
+    "bytes": 1202,
+    "sha256": "a5c45ade63a700ad4f685c60ea0beee830f640a1c975af20290078d343c562cd",
+    "native_ui_request": true,
+    "projection": {
+      "online": {
+        "total": 3,
+        "guests": 2,
+        "users": 1
+      },
+      "users_in_today": 1,
+      "data_status": {
+        "online": "ok",
+        "users_in_today": "ok",
+        "reg_today": "ok",
+        "ads_today": "unavailable",
+        "ads_moder": "unavailable",
+        "orders_today": "unavailable",
+        "ads_by_hour": "unavailable",
+        "clicks": "unavailable",
+        "avg_time_sec": "unavailable",
+        "suspicious": "unavailable",
+        "problems": "unavailable"
+      },
+      "other_unavailable_count": 8,
+      "other_numeric_nulls_preserved": true
+    }
+  },
+  "capture_layout_readiness": {
+    "elapsed_ms": 37.60000000000582,
+    "failure_fields": [],
+    "first": {
+      "document_complete": true,
+      "fonts_loaded": true,
+      "scope_ok": true,
+      "tiles": {
+        "guests": {
+          "caption": "за последние 5 минут",
+          "contents_metric_only": true,
+          "key": "guests",
+          "label": "Гостей без регистрации",
+          "present": true,
+          "rect": {
+            "height": 136.796875,
+            "width": 179.40625,
+            "x": 489.390625,
+            "y": 296.1875
+          },
+          "redacted_fields": [],
+          "text_allowed": true,
+          "value": "2"
+        },
+        "online": {
+          "caption": "гостей 2 · вошедших 1",
+          "contents_metric_only": true,
+          "key": "online",
+          "label": "Сейчас на сайте",
+          "present": true,
+          "rect": {
+            "height": 136.796875,
+            "width": 179.390625,
+            "x": 298,
+            "y": 296.1875
+          },
+          "redacted_fields": [],
+          "text_allowed": true,
+          "value": "3"
+        },
+        "users_in_today": {
+          "caption": "зарегистрированные, сегодня",
+          "contents_metric_only": true,
+          "key": "users_in_today",
+          "label": "Зашли в кабинет",
+          "present": true,
+          "rect": {
+            "height": 136.796875,
+            "width": 179.40625,
+            "x": 872.1875,
+            "y": 296.1875
+          },
+          "redacted_fields": [],
+          "text_allowed": true,
+          "value": "1"
+        }
+      },
+      "viewport": {
+        "client_height": 900,
+        "client_width": 1265,
+        "dpr": 1,
+        "height": 900,
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "visual_height": 900,
+        "visual_scale": 1,
+        "visual_width": 1265,
+        "visual_x": 0,
+        "visual_y": 0,
+        "width": 1280
+      }
+    },
+    "fixed_sleep_used": false,
+    "geometry_transition_observations": 0,
+    "last": {
+      "document_complete": true,
+      "fonts_loaded": true,
+      "scope_ok": true,
+      "tiles": {
+        "guests": {
+          "caption": "за последние 5 минут",
+          "contents_metric_only": true,
+          "key": "guests",
+          "label": "Гостей без регистрации",
+          "present": true,
+          "rect": {
+            "height": 136.796875,
+            "width": 179.40625,
+            "x": 489.390625,
+            "y": 296.1875
+          },
+          "redacted_fields": [],
+          "text_allowed": true,
+          "value": "2"
+        },
+        "online": {
+          "caption": "гостей 2 · вошедших 1",
+          "contents_metric_only": true,
+          "key": "online",
+          "label": "Сейчас на сайте",
+          "present": true,
+          "rect": {
+            "height": 136.796875,
+            "width": 179.390625,
+            "x": 298,
+            "y": 296.1875
+          },
+          "redacted_fields": [],
+          "text_allowed": true,
+          "value": "3"
+        },
+        "users_in_today": {
+          "caption": "зарегистрированные, сегодня",
+          "contents_metric_only": true,
+          "key": "users_in_today",
+          "label": "Зашли в кабинет",
+          "present": true,
+          "rect": {
+            "height": 136.796875,
+            "width": 179.40625,
+            "x": 872.1875,
+            "y": 296.1875
+          },
+          "redacted_fields": [],
+          "text_allowed": true,
+          "value": "1"
+        }
+      },
+      "viewport": {
+        "client_height": 900,
+        "client_width": 1265,
+        "dpr": 1,
+        "height": 900,
+        "scroll_x": 0,
+        "scroll_y": 0,
+        "visual_height": 900,
+        "visual_scale": 1,
+        "visual_width": 1265,
+        "visual_x": 0,
+        "visual_y": 0,
+        "width": 1280
+      }
+    },
+    "observations": 3,
+    "observed_rect_extents": {
+      "guests": {
+        "height": {
+          "maximum": 136.796875,
+          "minimum": 136.796875
+        },
+        "width": {
+          "maximum": 179.40625,
+          "minimum": 179.40625
+        },
+        "x": {
+          "maximum": 489.390625,
+          "minimum": 489.390625
+        },
+        "y": {
+          "maximum": 296.1875,
+          "minimum": 296.1875
+        }
+      },
+      "online": {
+        "height": {
+          "maximum": 136.796875,
+          "minimum": 136.796875
+        },
+        "width": {
+          "maximum": 179.390625,
+          "minimum": 179.390625
+        },
+        "x": {
+          "maximum": 298,
+          "minimum": 298
+        },
+        "y": {
+          "maximum": 296.1875,
+          "minimum": 296.1875
+        }
+      },
+      "users_in_today": {
+        "height": {
+          "maximum": 136.796875,
+          "minimum": 136.796875
+        },
+        "width": {
+          "maximum": 179.40625,
+          "minimum": 179.40625
+        },
+        "x": {
+          "maximum": 872.1875,
+          "minimum": 872.1875
+        },
+        "y": {
+          "maximum": 296.1875,
+          "minimum": 296.1875
+        }
+      }
+    },
+    "reason": null,
+    "required_stable_frames": 3,
+    "stable_frames": 3,
+    "status": "PASS",
+    "tolerance_css_px": 0.25
+  },
+  "sql_after_today": {
+    "server_unix": 1796522190,
+    "moscow_day": "2026-12-06",
+    "total": 3,
+    "guests": 2,
+    "users": 1,
+    "seen_today": 1,
+    "seen_customer": 1,
+    "seen_other": 0,
+    "all_online_rows": 3,
+    "all_seen_rows": 1
+  },
+  "metric_dom": {
+    "click": {
+      "count": 1,
+      "t": 810.0999999999985,
+      "trusted": true
+    },
+    "devicePixelRatio": 1,
+    "metric_scope_only": true,
+    "path": "/admin2/",
+    "root_role": "moderator",
+    "search": "",
+    "tiles": {
+      "guests": {
+        "caption": "за последние 5 минут",
+        "label": "Гостей без регистрации",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 489.390625,
+          "y": 296.1875
+        },
+        "value": "2",
+        "numeric_value": 2
+      },
+      "online": {
+        "caption": "гостей 2 · вошедших 1",
+        "label": "Сейчас на сайте",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.390625,
+          "x": 298,
+          "y": 296.1875
+        },
+        "value": "3",
+        "numeric_value": 3
+      },
+      "users_in_today": {
+        "caption": "зарегистрированные, сегодня",
+        "label": "Зашли в кабинет",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 872.1875,
+          "y": 296.1875
+        },
+        "value": "1",
+        "numeric_value": 1
+      }
+    }
+  },
+  "capture_diagnostics": [
+    {
+      "metric": "guests",
+      "phase": "before",
+      "status": "PASS",
+      "started_utc": "2026-12-06T01:56:30.456157+00:00",
+      "reference": {
+        "caption": "за последние 5 минут",
+        "label": "Гостей без регистрации",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 489.390625,
+          "y": 296.1875
+        },
+        "value": "2",
+        "numeric_value": 2
+      },
+      "geometry_tolerance_css_px": 0.25,
+      "capture_beyond_viewport": false,
+      "native_clip_inset_css_px": 2,
+      "raw_png_persisted": true,
+      "raw_png_withheld": false,
+      "image_validation_passed": true,
+      "precheck": {
+        "before": {
+          "document_complete": true,
+          "fonts_loaded": true,
+          "scope_ok": true,
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            }
+          },
+          "viewport": {
+            "client_height": 900,
+            "client_width": 1265,
+            "dpr": 1,
+            "height": 900,
+            "scroll_x": 0,
+            "scroll_y": 0,
+            "visual_height": 900,
+            "visual_scale": 1,
+            "visual_width": 1265,
+            "visual_x": 0,
+            "visual_y": 0,
+            "width": 1280
+          }
+        },
+        "clip": {
+          "height": 132.796875,
+          "width": 175.40625,
+          "x": 491.390625,
+          "y": 298.1875
+        },
+        "privacy": {
+          "reasons": [],
+          "safe": true
+        },
+        "status": "PASS"
+      },
+      "before": {
+        "caption": "за последние 5 минут",
+        "contents_metric_only": true,
+        "key": "guests",
+        "label": "Гостей без регистрации",
+        "present": true,
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 489.390625,
+          "y": 296.1875
+        },
+        "redacted_fields": [],
+        "text_allowed": true,
+        "value": "2"
+      },
+      "reference_to_before_changes": [],
+      "pixel_dimensions": {
+        "width": 175,
+        "height": 133
+      },
+      "postcheck": {
+        "after": {
+          "document_complete": true,
+          "fonts_loaded": true,
+          "scope_ok": true,
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            }
+          },
+          "viewport": {
+            "client_height": 900,
+            "client_width": 1265,
+            "dpr": 1,
+            "height": 900,
+            "scroll_x": 0,
+            "scroll_y": 0,
+            "visual_height": 900,
+            "visual_scale": 1,
+            "visual_width": 1265,
+            "visual_x": 0,
+            "visual_y": 0,
+            "width": 1280
+          }
+        },
+        "geometry_changed": false,
+        "mutation_count": 0,
+        "observations": 6,
+        "privacy": {
+          "reasons": [],
+          "safe": true
+        },
+        "status": "PASS",
+        "transient_changed_fields": [],
+        "viewport_changed": false
+      },
+      "after": {
+        "caption": "за последние 5 минут",
+        "contents_metric_only": true,
+        "key": "guests",
+        "label": "Гостей без регистрации",
+        "present": true,
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 489.390625,
+          "y": 296.1875
+        },
+        "redacted_fields": [],
+        "text_allowed": true,
+        "value": "2"
+      },
+      "before_to_after_changes": [],
+      "reference_to_after_changes": [],
+      "screenshot": {
+        "file": "ACT-P59-guests-before.png",
+        "bytes": 4978,
+        "sha256": "41f8db692f4e602ce5690c6d4c8396433658af22f3f22f045b42bee534fa14af",
+        "metric": "guests",
+        "phase": "before",
+        "native_clip_only": true,
+        "full_page_written": false,
+        "contains_only_validated_metric_tile": true,
+        "capture_beyond_viewport": false,
+        "diagnostic_only": false
+      },
+      "changed_fields": [],
+      "finished_utc": "2026-12-06T01:56:30.543555+00:00"
+    },
+    {
+      "metric": "guests",
+      "phase": "after",
+      "status": "PASS",
+      "started_utc": "2026-12-06T01:56:30.543572+00:00",
+      "reference": {
+        "caption": "за последние 5 минут",
+        "label": "Гостей без регистрации",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 489.390625,
+          "y": 296.1875
+        },
+        "value": "2",
+        "numeric_value": 2
+      },
+      "geometry_tolerance_css_px": 0.25,
+      "capture_beyond_viewport": false,
+      "native_clip_inset_css_px": 2,
+      "raw_png_persisted": true,
+      "raw_png_withheld": false,
+      "image_validation_passed": true,
+      "precheck": {
+        "before": {
+          "document_complete": true,
+          "fonts_loaded": true,
+          "scope_ok": true,
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            }
+          },
+          "viewport": {
+            "client_height": 900,
+            "client_width": 1265,
+            "dpr": 1,
+            "height": 900,
+            "scroll_x": 0,
+            "scroll_y": 0,
+            "visual_height": 900,
+            "visual_scale": 1,
+            "visual_width": 1265,
+            "visual_x": 0,
+            "visual_y": 0,
+            "width": 1280
+          }
+        },
+        "clip": {
+          "height": 132.796875,
+          "width": 175.40625,
+          "x": 491.390625,
+          "y": 298.1875
+        },
+        "privacy": {
+          "reasons": [],
+          "safe": true
+        },
+        "status": "PASS"
+      },
+      "before": {
+        "caption": "за последние 5 минут",
+        "contents_metric_only": true,
+        "key": "guests",
+        "label": "Гостей без регистрации",
+        "present": true,
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 489.390625,
+          "y": 296.1875
+        },
+        "redacted_fields": [],
+        "text_allowed": true,
+        "value": "2"
+      },
+      "reference_to_before_changes": [],
+      "pixel_dimensions": {
+        "width": 175,
+        "height": 133
+      },
+      "postcheck": {
+        "after": {
+          "document_complete": true,
+          "fonts_loaded": true,
+          "scope_ok": true,
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            }
+          },
+          "viewport": {
+            "client_height": 900,
+            "client_width": 1265,
+            "dpr": 1,
+            "height": 900,
+            "scroll_x": 0,
+            "scroll_y": 0,
+            "visual_height": 900,
+            "visual_scale": 1,
+            "visual_width": 1265,
+            "visual_x": 0,
+            "visual_y": 0,
+            "width": 1280
+          }
+        },
+        "geometry_changed": false,
+        "mutation_count": 0,
+        "observations": 4,
+        "privacy": {
+          "reasons": [],
+          "safe": true
+        },
+        "status": "PASS",
+        "transient_changed_fields": [],
+        "viewport_changed": false
+      },
+      "after": {
+        "caption": "за последние 5 минут",
+        "contents_metric_only": true,
+        "key": "guests",
+        "label": "Гостей без регистрации",
+        "present": true,
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 489.390625,
+          "y": 296.1875
+        },
+        "redacted_fields": [],
+        "text_allowed": true,
+        "value": "2"
+      },
+      "before_to_after_changes": [],
+      "reference_to_after_changes": [],
+      "screenshot": {
+        "file": "ACT-P59-guests-after.png",
+        "bytes": 4978,
+        "sha256": "9af977300d2a3b4ebf77e6df988c1313074c365ea21208712bdd93d35ccb2d5d",
+        "metric": "guests",
+        "phase": "after",
+        "native_clip_only": true,
+        "full_page_written": false,
+        "contains_only_validated_metric_tile": true,
+        "capture_beyond_viewport": false,
+        "diagnostic_only": false
+      },
+      "changed_fields": [],
+      "finished_utc": "2026-12-06T01:56:30.608702+00:00"
+    },
+    {
+      "metric": "online",
+      "phase": "before",
+      "status": "PASS",
+      "started_utc": "2026-12-06T01:56:30.608719+00:00",
+      "reference": {
+        "caption": "гостей 2 · вошедших 1",
+        "label": "Сейчас на сайте",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.390625,
+          "x": 298,
+          "y": 296.1875
+        },
+        "value": "3",
+        "numeric_value": 3
+      },
+      "geometry_tolerance_css_px": 0.25,
+      "capture_beyond_viewport": false,
+      "native_clip_inset_css_px": 2,
+      "raw_png_persisted": true,
+      "raw_png_withheld": false,
+      "image_validation_passed": true,
+      "precheck": {
+        "before": {
+          "document_complete": true,
+          "fonts_loaded": true,
+          "scope_ok": true,
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            }
+          },
+          "viewport": {
+            "client_height": 900,
+            "client_width": 1265,
+            "dpr": 1,
+            "height": 900,
+            "scroll_x": 0,
+            "scroll_y": 0,
+            "visual_height": 900,
+            "visual_scale": 1,
+            "visual_width": 1265,
+            "visual_x": 0,
+            "visual_y": 0,
+            "width": 1280
+          }
+        },
+        "clip": {
+          "height": 132.796875,
+          "width": 175.390625,
+          "x": 300,
+          "y": 298.1875
+        },
+        "privacy": {
+          "reasons": [],
+          "safe": true
+        },
+        "status": "PASS"
+      },
+      "before": {
+        "caption": "гостей 2 · вошедших 1",
+        "contents_metric_only": true,
+        "key": "online",
+        "label": "Сейчас на сайте",
+        "present": true,
+        "rect": {
+          "height": 136.796875,
+          "width": 179.390625,
+          "x": 298,
+          "y": 296.1875
+        },
+        "redacted_fields": [],
+        "text_allowed": true,
+        "value": "3"
+      },
+      "reference_to_before_changes": [],
+      "pixel_dimensions": {
+        "width": 175,
+        "height": 133
+      },
+      "postcheck": {
+        "after": {
+          "document_complete": true,
+          "fonts_loaded": true,
+          "scope_ok": true,
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            }
+          },
+          "viewport": {
+            "client_height": 900,
+            "client_width": 1265,
+            "dpr": 1,
+            "height": 900,
+            "scroll_x": 0,
+            "scroll_y": 0,
+            "visual_height": 900,
+            "visual_scale": 1,
+            "visual_width": 1265,
+            "visual_x": 0,
+            "visual_y": 0,
+            "width": 1280
+          }
+        },
+        "geometry_changed": false,
+        "mutation_count": 0,
+        "observations": 4,
+        "privacy": {
+          "reasons": [],
+          "safe": true
+        },
+        "status": "PASS",
+        "transient_changed_fields": [],
+        "viewport_changed": false
+      },
+      "after": {
+        "caption": "гостей 2 · вошедших 1",
+        "contents_metric_only": true,
+        "key": "online",
+        "label": "Сейчас на сайте",
+        "present": true,
+        "rect": {
+          "height": 136.796875,
+          "width": 179.390625,
+          "x": 298,
+          "y": 296.1875
+        },
+        "redacted_fields": [],
+        "text_allowed": true,
+        "value": "3"
+      },
+      "before_to_after_changes": [],
+      "reference_to_after_changes": [],
+      "screenshot": {
+        "file": "ACT-P59-online-before.png",
+        "bytes": 4477,
+        "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+        "metric": "online",
+        "phase": "before",
+        "native_clip_only": true,
+        "full_page_written": false,
+        "contains_only_validated_metric_tile": true,
+        "capture_beyond_viewport": false,
+        "diagnostic_only": false
+      },
+      "changed_fields": [],
+      "finished_utc": "2026-12-06T01:56:30.656447+00:00"
+    },
+    {
+      "metric": "online",
+      "phase": "after",
+      "status": "PASS",
+      "started_utc": "2026-12-06T01:56:30.656461+00:00",
+      "reference": {
+        "caption": "гостей 2 · вошедших 1",
+        "label": "Сейчас на сайте",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.390625,
+          "x": 298,
+          "y": 296.1875
+        },
+        "value": "3",
+        "numeric_value": 3
+      },
+      "geometry_tolerance_css_px": 0.25,
+      "capture_beyond_viewport": false,
+      "native_clip_inset_css_px": 2,
+      "raw_png_persisted": true,
+      "raw_png_withheld": false,
+      "image_validation_passed": true,
+      "precheck": {
+        "before": {
+          "document_complete": true,
+          "fonts_loaded": true,
+          "scope_ok": true,
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            }
+          },
+          "viewport": {
+            "client_height": 900,
+            "client_width": 1265,
+            "dpr": 1,
+            "height": 900,
+            "scroll_x": 0,
+            "scroll_y": 0,
+            "visual_height": 900,
+            "visual_scale": 1,
+            "visual_width": 1265,
+            "visual_x": 0,
+            "visual_y": 0,
+            "width": 1280
+          }
+        },
+        "clip": {
+          "height": 132.796875,
+          "width": 175.390625,
+          "x": 300,
+          "y": 298.1875
+        },
+        "privacy": {
+          "reasons": [],
+          "safe": true
+        },
+        "status": "PASS"
+      },
+      "before": {
+        "caption": "гостей 2 · вошедших 1",
+        "contents_metric_only": true,
+        "key": "online",
+        "label": "Сейчас на сайте",
+        "present": true,
+        "rect": {
+          "height": 136.796875,
+          "width": 179.390625,
+          "x": 298,
+          "y": 296.1875
+        },
+        "redacted_fields": [],
+        "text_allowed": true,
+        "value": "3"
+      },
+      "reference_to_before_changes": [],
+      "pixel_dimensions": {
+        "width": 175,
+        "height": 133
+      },
+      "postcheck": {
+        "after": {
+          "document_complete": true,
+          "fonts_loaded": true,
+          "scope_ok": true,
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            }
+          },
+          "viewport": {
+            "client_height": 900,
+            "client_width": 1265,
+            "dpr": 1,
+            "height": 900,
+            "scroll_x": 0,
+            "scroll_y": 0,
+            "visual_height": 900,
+            "visual_scale": 1,
+            "visual_width": 1265,
+            "visual_x": 0,
+            "visual_y": 0,
+            "width": 1280
+          }
+        },
+        "geometry_changed": false,
+        "mutation_count": 0,
+        "observations": 5,
+        "privacy": {
+          "reasons": [],
+          "safe": true
+        },
+        "status": "PASS",
+        "transient_changed_fields": [],
+        "viewport_changed": false
+      },
+      "after": {
+        "caption": "гостей 2 · вошедших 1",
+        "contents_metric_only": true,
+        "key": "online",
+        "label": "Сейчас на сайте",
+        "present": true,
+        "rect": {
+          "height": 136.796875,
+          "width": 179.390625,
+          "x": 298,
+          "y": 296.1875
+        },
+        "redacted_fields": [],
+        "text_allowed": true,
+        "value": "3"
+      },
+      "before_to_after_changes": [],
+      "reference_to_after_changes": [],
+      "screenshot": {
+        "file": "ACT-P59-online-after.png",
+        "bytes": 4477,
+        "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+        "metric": "online",
+        "phase": "after",
+        "native_clip_only": true,
+        "full_page_written": false,
+        "contains_only_validated_metric_tile": true,
+        "capture_beyond_viewport": false,
+        "diagnostic_only": false
+      },
+      "changed_fields": [],
+      "finished_utc": "2026-12-06T01:56:30.722868+00:00"
+    },
+    {
+      "metric": "users_in_today",
+      "phase": "before",
+      "status": "PASS",
+      "started_utc": "2026-12-06T01:56:30.722883+00:00",
+      "reference": {
+        "caption": "зарегистрированные, сегодня",
+        "label": "Зашли в кабинет",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 872.1875,
+          "y": 296.1875
+        },
+        "value": "1",
+        "numeric_value": 1
+      },
+      "geometry_tolerance_css_px": 0.25,
+      "capture_beyond_viewport": false,
+      "native_clip_inset_css_px": 2,
+      "raw_png_persisted": true,
+      "raw_png_withheld": false,
+      "image_validation_passed": true,
+      "precheck": {
+        "before": {
+          "document_complete": true,
+          "fonts_loaded": true,
+          "scope_ok": true,
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            }
+          },
+          "viewport": {
+            "client_height": 900,
+            "client_width": 1265,
+            "dpr": 1,
+            "height": 900,
+            "scroll_x": 0,
+            "scroll_y": 0,
+            "visual_height": 900,
+            "visual_scale": 1,
+            "visual_width": 1265,
+            "visual_x": 0,
+            "visual_y": 0,
+            "width": 1280
+          }
+        },
+        "clip": {
+          "height": 132.796875,
+          "width": 175.40625,
+          "x": 874.1875,
+          "y": 298.1875
+        },
+        "privacy": {
+          "reasons": [],
+          "safe": true
+        },
+        "status": "PASS"
+      },
+      "before": {
+        "caption": "зарегистрированные, сегодня",
+        "contents_metric_only": true,
+        "key": "users_in_today",
+        "label": "Зашли в кабинет",
+        "present": true,
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 872.1875,
+          "y": 296.1875
+        },
+        "redacted_fields": [],
+        "text_allowed": true,
+        "value": "1"
+      },
+      "reference_to_before_changes": [],
+      "pixel_dimensions": {
+        "width": 175,
+        "height": 133
+      },
+      "postcheck": {
+        "after": {
+          "document_complete": true,
+          "fonts_loaded": true,
+          "scope_ok": true,
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            }
+          },
+          "viewport": {
+            "client_height": 900,
+            "client_width": 1265,
+            "dpr": 1,
+            "height": 900,
+            "scroll_x": 0,
+            "scroll_y": 0,
+            "visual_height": 900,
+            "visual_scale": 1,
+            "visual_width": 1265,
+            "visual_x": 0,
+            "visual_y": 0,
+            "width": 1280
+          }
+        },
+        "geometry_changed": false,
+        "mutation_count": 0,
+        "observations": 5,
+        "privacy": {
+          "reasons": [],
+          "safe": true
+        },
+        "status": "PASS",
+        "transient_changed_fields": [],
+        "viewport_changed": false
+      },
+      "after": {
+        "caption": "зарегистрированные, сегодня",
+        "contents_metric_only": true,
+        "key": "users_in_today",
+        "label": "Зашли в кабинет",
+        "present": true,
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 872.1875,
+          "y": 296.1875
+        },
+        "redacted_fields": [],
+        "text_allowed": true,
+        "value": "1"
+      },
+      "before_to_after_changes": [],
+      "reference_to_after_changes": [],
+      "screenshot": {
+        "file": "ACT-P59-users_in_today-before.png",
+        "bytes": 4676,
+        "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+        "metric": "users_in_today",
+        "phase": "before",
+        "native_clip_only": true,
+        "full_page_written": false,
+        "contains_only_validated_metric_tile": true,
+        "capture_beyond_viewport": false,
+        "diagnostic_only": false
+      },
+      "changed_fields": [],
+      "finished_utc": "2026-12-06T01:56:30.790077+00:00"
+    },
+    {
+      "metric": "users_in_today",
+      "phase": "after",
+      "status": "PASS",
+      "started_utc": "2026-12-06T01:56:30.790091+00:00",
+      "reference": {
+        "caption": "зарегистрированные, сегодня",
+        "label": "Зашли в кабинет",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 872.1875,
+          "y": 296.1875
+        },
+        "value": "1",
+        "numeric_value": 1
+      },
+      "geometry_tolerance_css_px": 0.25,
+      "capture_beyond_viewport": false,
+      "native_clip_inset_css_px": 2,
+      "raw_png_persisted": true,
+      "raw_png_withheld": false,
+      "image_validation_passed": true,
+      "precheck": {
+        "before": {
+          "document_complete": true,
+          "fonts_loaded": true,
+          "scope_ok": true,
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            }
+          },
+          "viewport": {
+            "client_height": 900,
+            "client_width": 1265,
+            "dpr": 1,
+            "height": 900,
+            "scroll_x": 0,
+            "scroll_y": 0,
+            "visual_height": 900,
+            "visual_scale": 1,
+            "visual_width": 1265,
+            "visual_x": 0,
+            "visual_y": 0,
+            "width": 1280
+          }
+        },
+        "clip": {
+          "height": 132.796875,
+          "width": 175.40625,
+          "x": 874.1875,
+          "y": 298.1875
+        },
+        "privacy": {
+          "reasons": [],
+          "safe": true
+        },
+        "status": "PASS"
+      },
+      "before": {
+        "caption": "зарегистрированные, сегодня",
+        "contents_metric_only": true,
+        "key": "users_in_today",
+        "label": "Зашли в кабинет",
+        "present": true,
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 872.1875,
+          "y": 296.1875
+        },
+        "redacted_fields": [],
+        "text_allowed": true,
+        "value": "1"
+      },
+      "reference_to_before_changes": [],
+      "pixel_dimensions": {
+        "width": 175,
+        "height": 133
+      },
+      "postcheck": {
+        "after": {
+          "document_complete": true,
+          "fonts_loaded": true,
+          "scope_ok": true,
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "contents_metric_only": true,
+              "key": "guests",
+              "label": "Гостей без регистрации",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "2"
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "contents_metric_only": true,
+              "key": "online",
+              "label": "Сейчас на сайте",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "3"
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "contents_metric_only": true,
+              "key": "users_in_today",
+              "label": "Зашли в кабинет",
+              "present": true,
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "redacted_fields": [],
+              "text_allowed": true,
+              "value": "1"
+            }
+          },
+          "viewport": {
+            "client_height": 900,
+            "client_width": 1265,
+            "dpr": 1,
+            "height": 900,
+            "scroll_x": 0,
+            "scroll_y": 0,
+            "visual_height": 900,
+            "visual_scale": 1,
+            "visual_width": 1265,
+            "visual_x": 0,
+            "visual_y": 0,
+            "width": 1280
+          }
+        },
+        "geometry_changed": false,
+        "mutation_count": 0,
+        "observations": 5,
+        "privacy": {
+          "reasons": [],
+          "safe": true
+        },
+        "status": "PASS",
+        "transient_changed_fields": [],
+        "viewport_changed": false
+      },
+      "after": {
+        "caption": "зарегистрированные, сегодня",
+        "contents_metric_only": true,
+        "key": "users_in_today",
+        "label": "Зашли в кабинет",
+        "present": true,
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 872.1875,
+          "y": 296.1875
+        },
+        "redacted_fields": [],
+        "text_allowed": true,
+        "value": "1"
+      },
+      "before_to_after_changes": [],
+      "reference_to_after_changes": [],
+      "screenshot": {
+        "file": "ACT-P59-users_in_today-after.png",
+        "bytes": 4676,
+        "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+        "metric": "users_in_today",
+        "phase": "after",
+        "native_clip_only": true,
+        "full_page_written": false,
+        "contains_only_validated_metric_tile": true,
+        "capture_beyond_viewport": false,
+        "diagnostic_only": false
+      },
+      "changed_fields": [],
+      "finished_utc": "2026-12-06T01:56:30.857358+00:00"
+    }
+  ],
+  "finished_at_utc": "2026-12-06T01:56:30.882104+00:00"
+}

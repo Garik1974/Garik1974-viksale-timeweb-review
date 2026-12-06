@@ -44,28 +44,32 @@ Native141 и extended149 заново восстановлены как карт
 
 Антивирусное условие не приписывается этим документам: оно прямо задано владельцем в текущем QA74-22. SHA/static search из QA68 и старые проверки архивов засчитаны только в собственном ограниченном смысле. Прочитанные семь execution-docs и два актуальных owner-docs не дают права изменять продукт, Timeweb или запускать посторонние операции.
 
-## Точный новый caller — ревизия для независимой проверки
+## Точный новый caller v3 — ревизия для независимой проверки
 
-Прочитан закрытый commit **f1ac3406b37cf6a62db35a4d62404acfeaa01642**. Его10 файлов перечислены ниже; все bytes/SHA256/Git blob проверены. Манифест CALLER-FILES.json содержит9 входов, сама опись NEW включает его десятым файлом. SHA256 CALLER-FILES: **fefe83938cde813f97df48fa8ce30d5b33d8fd4985b3df098ecc166fab86cd56**.
+Обновление 06.12.2026 13:05:53 МСК ограничено NEW10. BASE355, архивы и прежняя квитанция зачтены по неизменным байтам из 5cc12ab7d7e244d6dc4a094048c8963627a2429a; повторно не обрабатывались.
 
-**NEW-CALLER-SCAN-SCOPE.json SHA256: d9c47d88fc2bd5da87e26cbf34799b8aada12efe8ca67d38b86bab2400f51d19**. Эта ревизия ещё ожидает независимую проверку направления11; при изменении байтов требуется обновить NEW-опись. До её принятия и отдельного подтверждения нового антивирусного результата запуск BLOCKED.
+Прочитан закрытый commit **61346436d844a32c8375da3a960635206acd89de**. Его10 файлов перечислены ниже; все bytes/SHA256/Git blob проверены. Манифест CALLER-FILES.json содержит9 входов, сама опись NEW включает его десятым файлом. SHA256 CALLER-FILES: **78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e**.
+
+**NEW-CALLER-SCAN-SCOPE.json SHA256: b44b1d87f4062fd77d8bec4fd860b30eab3ab7fd738f8893f1ed00f5190b442b**. Эта ревизия ещё ожидает независимую проверку направления11; при изменении байтов требуется обновить NEW-опись. До её принятия и отдельного подтверждения нового антивирусного результата запуск BLOCKED.
 
 | Новый файл | Байты | SHA256 |
 |---|---:|---|
 | `bootstrap.py` | 10216 | `96198674c802c27511a1d4890ec247e61b4d051b593a63babd15e8a6082691ba` |
-| `caller.py` | 22594 | `6fa7fa2c365c05a7a15e674bf08266b090505bb670996636ed5558be7615748d` |
+| `caller.py` | 23235 | `9156eb49dd5b57ef65e9b8a7d1e0d9ac04162a001dc968453739e78d2495c532` |
 | `git-askpass.py` | 122 | `1a94ce34e17c603e0d09222be4ea402ddf53d3bd0e45b1771ef41acc0fbc2297` |
 | `workflow-template.yml` | 12802 | `b875470aa27ba37421daeb78f948e0122b2b9e1996cb8444ac513c57f4784f40` |
 | `REQUEST.json` | 801 | `8d0edcf188d19993e97ada720c4fe64513f251ca12060317dfc5978fd194fd87` |
 | `ACTIVATE-TEMPLATE.json` | 944 | `65baaa14474becac8dfa2d58c2817f98d47569d7a2cb38e0b359a35d89988fcd` |
-| `AV-RECEIPT-TEMPLATE.json` | 2230 | `bf029fa8bcc51ae1f79b847ceb15a4d632b19aadbcbe8c391c5a3117a3df64e3` |
-| `CALLER-CONTRACT.json` | 5203 | `8bbbcf2a5391d9b693a17ceff8cb1623889424dd6a4893d97e30a13a667be5cd` |
-| `README.md` | 7068 | `3a7a1b64cf2cf71d3b36af5c440cd32d4a8577f20ff43ec38df8d65712fdca21` |
-| `CALLER-FILES.json` | 3205 | `fefe83938cde813f97df48fa8ce30d5b33d8fd4985b3df098ecc166fab86cd56` |
+| `AV-RECEIPT-TEMPLATE.json` | 2591 | `ea9435479b65ffda9a9ca0d2edb8046c9b804b175b0d093777f1d7f953e0830d` |
+| `CALLER-CONTRACT.json` | 5554 | `1bb2669ad6e504bbb218ee01920204aa6720d88522a55266750b2b506a68dacb` |
+| `README.md` | 7292 | `e0e33ab06a1d266c904fe00eb5a7773622f3f565e6d47b39aac947d0e7ae869a` |
+| `CALLER-FILES.json` | 3205 | `78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e` |
 
 workflow-template.yml находится только под reviews и не запускается. Будущий `.github/workflows/qa7422-adsrc.yml` — один явно заданный alias тех же байтов/SHA, не дополнительный источник и не уже созданный workflow. В template0 remote uses/actions; embedded bootstrap byte-identical bootstrap.py, созданный пофиксированномуисточнику git-askpass byte-identical122B companion.
 
 Замечания INV-AV-01 иINV-AV-02 закрыты в этой ревизии: оба AV gates требуют точный integer0 для suspicious/skipped/errors; caller связывает NEW inventory с exact10file set (включая self-manifest), caller commit и manifest SHA, а также единственным alias.
+
+CLN-AV-01 закрыт в v3: фактический CLI требует реально использованный argv; GUI требует источник окна/отчёта и null/empty argv. Выдумывать CLI-команду для GUI запрещено. Обязательные нулевые счётчики, installed scanner, времена, primary_report и точный NEW10 scope сохранены. Изменились только caller.py, AV-RECEIPT-TEMPLATE.json, CALLER-CONTRACT.json, README.md и CALLER-FILES.json; bootstrap/workflow/askpass/REQUEST/ACTIVATE совпадают с v2.
 
 [NEW-CALLER-SCAN-SCOPE.json](NEW-CALLER-SCAN-SCOPE.json) · [NEW-CALLER-SHA256.txt](NEW-CALLER-SHA256.txt) · [Инструкция локального scan](ANTIVIRUS-SCAN-INSTRUCTIONS.md)
 

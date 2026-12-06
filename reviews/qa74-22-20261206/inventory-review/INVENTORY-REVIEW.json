@@ -2,8 +2,8 @@
   "schema": "qa7422.inventory-review/v1",
   "status": "PASS_STATIC_INVENTORY",
   "execution_decision": "BLOCKED_PENDING_NEW_CALLER_AV_AND_FINAL_REVIEW",
-  "reviewed_utc": "2026-12-06T09:57:50Z",
-  "reviewed_msk": "2026-12-06T12:57:50.000+03:00",
+  "reviewed_utc": "2026-12-06T10:05:53Z",
+  "reviewed_msk": "2026-12-06T13:05:53+03:00",
   "agent": "/root/qa22_inventory",
   "environment": "ordinary Chat; private GitHub connector; in-memory byte/hash/archive processing only",
   "repository": "Garik1974/Garik1974-viksale-timeweb-review",
@@ -21,8 +21,8 @@
   "base_entries": 355,
   "scanner_objects_reported": 649,
   "objects_not_equal_file_entries": true,
-  "new_caller_commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
-  "new_caller_manifest_sha256": "fefe83938cde813f97df48fa8ce30d5b33d8fd4985b3df098ecc166fab86cd56",
+  "new_caller_commit": "61346436d844a32c8375da3a960635206acd89de",
+  "new_caller_manifest_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
   "new_entries": 10,
   "total_fixed_entries": 365,
   "package_full_hash_readbacks": 65,
@@ -51,7 +51,13 @@
     "embedded_bootstrap_exact": true,
     "generated_askpass_exact": true,
     "remote_actions_count": 0,
-    "activation_disabled": true
+    "activation_disabled": true,
+    "exact10_source_readback": true,
+    "caller_manifest_self_included": true,
+    "workflow_alias_unchanged": true,
+    "scan_method_CLI_actual_argv": true,
+    "scan_method_GUI_source_and_null_or_empty_argv": true,
+    "strict_zero_and_exact_scope_preserved": true
   },
   "findings": [
     {
@@ -71,6 +77,15 @@
       "status": "RESOLVED_IN_V2",
       "resolved_commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
       "evidence": "caller.py validates schema/scope/repository/sourcecommit/manifest, exact10path-byte-SHA-Gitblob rows inclselfmanifest and one workflow deployment alias"
+    },
+    {
+      "id": "CLN-AV-01",
+      "origin": "direction11 cleanup review",
+      "initial_commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
+      "issue": "CLI command_argv was mandatory even for a factual GUI scan",
+      "status": "RESOLVED_IN_V3",
+      "resolved_commit": "61346436d844a32c8375da3a960635206acd89de",
+      "evidence": "caller.py lines169–179 distinguishes CLI actual argv and GUI factual source/null-or-empty argv; strict counters, installed scanner, exact inventory, primary report unchanged"
     }
   ],
   "instruction_source": {
@@ -122,5 +137,19 @@
   },
   "next_owner": "root integration, direction11 independent cleanup reviewer, then controlling Codex for exact new caller AV",
   "next_step": "Accept final immutable caller; scan only exact new10 and supply factual receipt; no rescan of unchangedBASE355; root alone may activate one attempt after gates.",
-  "Timeweb": "HOLD"
+  "Timeweb": "HOLD",
+  "followup": {
+    "previous_inventory_commit": "5cc12ab7d7e244d6dc4a094048c8963627a2429a",
+    "previous_caller_commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
+    "reason": "CLN-AV-01: preserve actual CLI or GUI scan method; no invented argv",
+    "base355_rechecked": false,
+    "changed_caller_files": [
+      "reviews/qa74-22-20261206/caller/caller.py",
+      "reviews/qa74-22-20261206/caller/AV-RECEIPT-TEMPLATE.json",
+      "reviews/qa74-22-20261206/caller/CALLER-CONTRACT.json",
+      "reviews/qa74-22-20261206/caller/README.md",
+      "reviews/qa74-22-20261206/caller/CALLER-FILES.json"
+    ]
+  },
+  "new_scope_sha256": "b44b1d87f4062fd77d8bec4fd860b30eab3ab7fd738f8893f1ed00f5190b442b"
 }

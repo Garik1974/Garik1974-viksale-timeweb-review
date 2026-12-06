@@ -1,0 +1,88 @@
+{
+  "schema": "qa7421.runtime-source-review/v1",
+  "status": "PASS",
+  "scope": "STATIC_SOURCE_CONTRACT_ONLY",
+  "manifest_review": "OPEN_NOT_YET_PROVIDED",
+  "reviewed_utc": "2026-12-06T08:23:32Z",
+  "reviewed_msk": "2026-12-06T11:23:32+03:00",
+  "source_count": 20,
+  "checks": [
+    {
+      "id": "CGI_SOURCE_BYTES_SHA",
+      "status": "PASS"
+    },
+    {
+      "id": "GATE_DERIVED_FROM_EXACT_PRIMARY",
+      "status": "PASS"
+    },
+    {
+      "id": "PROFILE_GATE_SAME_BYTES",
+      "status": "PASS"
+    },
+    {
+      "id": "IMAGE_BOTH_OBSERVATIONS_EQUAL",
+      "status": "PASS"
+    },
+    {
+      "id": "CGI_SAPI_PATCH_NO_INI",
+      "status": "PASS"
+    },
+    {
+      "id": "GD_EXACT",
+      "status": "PASS"
+    },
+    {
+      "id": "CGI_BINARY_EXACT",
+      "status": "PASS"
+    },
+    {
+      "id": "BASELINE_MODULES_EXACT",
+      "status": "PASS"
+    },
+    {
+      "id": "DISABLED_FUNCTIONS_HASH",
+      "status": "PASS"
+    },
+    {
+      "id": "PNG_GD_WEBP_SCOPE",
+      "status": "PASS"
+    },
+    {
+      "id": "UPLOAD_PROFILE",
+      "status": "PASS"
+    },
+    {
+      "id": "BROWSER_SOURCE_EXACT",
+      "status": "PASS"
+    },
+    {
+      "id": "BROWSER_VERSIONS",
+      "status": "PASS"
+    },
+    {
+      "id": "WEBDRIVER_PRESERVED",
+      "status": "PASS"
+    },
+    {
+      "id": "BROWSER_SHORT_PATHS",
+      "status": "PASS"
+    },
+    {
+      "id": "BROWSER_SIGNALS_PRESERVED",
+      "status": "PASS"
+    },
+    {
+      "id": "HISTORICAL_ISOLATION_CLEANUP",
+      "status": "PASS"
+    },
+    {
+      "id": "NO_FUTURE_RUN_CLAIM",
+      "status": "PASS"
+    }
+  ],
+  "runtime_executions": 0,
+  "sql_statements": 0,
+  "local_sandbox": false,
+  "public_repo": false,
+  "timeweb": "HOLD"
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "qa7422.owner-attested-base-antivirus/v1",
+  "status": "ACCEPTED_OWNER_ATTESTATION",
+  "received_recorded_utc": "2026-12-06 09:48:03 UTC",
+  "provenance": "User message in current QA74-22, attributed to controlling Codex; full local SHA256 list and raw antivirus log remain with controlling Codex. Root has not independently opened those local files.",
+  "source_repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "source_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "acceptance_sha256": "8d85a1cc2df530cf2628985e13a1822823fd7e5d24fd30f0d2920541feda38bd",
+  "scanner": {
+    "name": "Kaspersky",
+    "installed": true,
+    "signature_status_reported": "Valid",
+    "database_time_reported": "06.12.2026 08:55",
+    "engine_version_not_reported": true
+  },
+  "scan_window_msk": [
+    "2026-12-06T12:45:16+03:00",
+    "2026-12-06T12:45:20+03:00"
+  ],
+  "scope": {
+    "package_physical_files": 65,
+    "acceptance_files": 1,
+    "archive_members": {
+      "commerce_zip": 83,
+      "qa65_zip": 70,
+      "p55_source_136_zip": 136
+    },
+    "archive_members_total": 289,
+    "individual_files_total": 355,
+    "package_manifest_entries_matched": 61
+  },
+  "result": {
+    "processed_objects_including_archive_processing": 649,
+    "OK": 649,
+    "detections": 0,
+    "suspicions": 0,
+    "skipped": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "objects_are_not_individual_file_count": true
+  },
+  "export_correction_reported": {
+    "texts_with_line_endings_changed": 2,
+    "replaced_with_raw_git_blobs": true,
+    "rechecked_before_scan": true,
+    "names_not_reported": true
+  },
+  "local_script_executions": 0,
+  "coverage_excludes": [
+    "New QA74-22 caller",
+    "New workflow template and companion executable inputs",
+    "Actual new runner state",
+    "Runtime test outcome"
+  ],
+  "base_gate": "CLOSED_FOR_EXACT_UNCHANGED_BYTES",
+  "new_caller_gate": "SEPARATE_EXACT_FILE_SCAN_REQUIRED",
+  "authorization_to_start_now": false,
+  "Timeweb": "HOLD"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "qa7422.owner-authorization/v1",
+  "source": "User QA74-22 and subsequent twelve-direction/antivirus clarifications",
+  "owner": "Игорь Владимирович",
+  "explicit_phrase": "Разрешаю ADSRC",
+  "permission_accepted": true,
+  "permission_needs_reasking": false,
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "visibility_required": "private",
+  "branch": "qa74-22-adsrc-20261206-001",
+  "case": "ADSRC-01",
+  "variant": "native-publication-to-p59",
+  "attempts": 1,
+  "multipart": 1,
+  "draft": 1,
+  "publish": 1,
+  "retries": 0,
+  "sole_executor": "/root",
+  "gates": {
+    "base_antivirus": "ACCEPTED_OWNER_ATTESTATION",
+    "new_caller_antivirus": "PENDING",
+    "independent_static_reviews": "IN_PROGRESS",
+    "actual_preflight": "NOT_OBSERVED"
+  },
+  "not_authorized": [
+    "Repeat accepted CGI/browser diagnostics",
+    "ACT",
+    "GROWTH",
+    "Timeweb writes",
+    "Live databases",
+    "Main site/settings",
+    "Payments",
+    "External notifications",
+    "Installations",
+    "Dependency/component downloads",
+    "Product changes",
+    "Manifest/disabled QA21 request Git changes"
+  ],
+  "execution_started": false,
+  "run_id": null,
+  "attempt_reserved": false,
+  "Timeweb": "HOLD"
+}

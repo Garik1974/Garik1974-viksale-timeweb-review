@@ -1,0 +1,86 @@
+{
+  "schema": "qa7422.owner-attested-new-caller-antivirus/v1",
+  "status": "ACCEPTED_OWNER_ATTESTATION",
+  "received_recorded_utc": "2026-12-06 10:23:03 UTC",
+  "provenance": "User supplied the controlling Codex receipt in this conversation and explicitly instructed preservation and continuation after all gates.",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "scope": "NEW_CALLER_FILES_ONLY",
+  "caller_source_commit": "61346436d844a32c8375da3a960635206acd89de",
+  "caller_files_manifest_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+  "inventory_commit": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+  "inventory_path": "reviews/qa74-22-20261206/inventory-review/NEW-CALLER-SCAN-SCOPE.json",
+  "inventory_sha256": "b44b1d87f4062fd77d8bec4fd860b30eab3ab7fd738f8893f1ed00f5190b442b",
+  "scanner": {
+    "name": "Kaspersky CLI",
+    "version": "21.27.6.532",
+    "installed": true,
+    "signature": "Valid Kaspersky signature (reported)",
+    "definitions": "2026-12-06 08:55 MSK (reported)"
+  },
+  "scan": {
+    "started_utc": "2026-12-06T10:20:10Z",
+    "finished_utc": "2026-12-06T10:20:12Z",
+    "started_msk": "2026-12-06T13:20:10+03:00",
+    "finished_msk": "2026-12-06T13:20:12+03:00",
+    "method": "CLI",
+    "completed": true,
+    "processed": 10,
+    "ok": 10,
+    "exit_code": 0,
+    "threats": 0,
+    "suspicious": 0,
+    "skipped": 0,
+    "errors": 0,
+    "mask_exclusions": 0,
+    "command_argv": [
+      "avp.com",
+      "SCAN",
+      "<каталог caller-61346436>",
+      "/i0",
+      "/fa",
+      "/RA:<qa74-22-caller-61346436-scan.txt>"
+    ],
+    "argv_provenance": "Actual argv supplied by controlling Codex via owner; local absolute paths shortened for transmission by source, not reconstructed by root."
+  },
+  "before_scan": {
+    "file_count": 10,
+    "git_blobs_exact": true,
+    "bytes_exact": true,
+    "sha256_exact": true,
+    "workflow_exact": true,
+    "embedded_bootstrap_exact": true
+  },
+  "after_scan": {
+    "hashes_rechecked": true,
+    "all_exact": true
+  },
+  "raw_evidence": {
+    "held_by": "controlling Codex in private local environment",
+    "journal_reported_sha256": "1e51ce8b761e6aa4f279c31188f4d9603fc78d3139651ca58fa072d17acfc3ba",
+    "local_sha_list_reported_sha256": "643410a9cf1de3bfd373d22444f61a0e7f2a432fae86ebcf0649c97c08907c17",
+    "raw_files_independently_read_by_root": false,
+    "these_hashes_independently_recomputed_by_root": false
+  },
+  "root_independent_scope_check": {
+    "commit": "61346436d844a32c8375da3a960635206acd89de",
+    "sha": "b44b1d87f4062fd77d8bec4fd860b30eab3ab7fd738f8893f1ed00f5190b442b",
+    "count": 10,
+    "unique": 10,
+    "all_matching": true,
+    "alias": [
+      {
+        "source": "reviews/qa74-22-20261206/caller/workflow-template.yml",
+        "target": ".github/workflows/qa7422-adsrc.yml",
+        "sha256": "b875470aa27ba37421daeb78f948e0122b2b9e1996cb8444ac513c57f4784f40",
+        "bytes": 12802
+      }
+    ]
+  },
+  "local_caller_execution": false,
+  "local_workflow_execution": false,
+  "base_scan_repeated": false,
+  "user_authorization": "Continue QA74-22 if all prescribed gates and absence of prior attempt are confirmed; exactly one isolated functional ADSRC with one multipart/draft/publication; stop BLOCKED on mismatch, unknown launch outcome or incomplete receipt.",
+  "Timeweb": "HOLD",
+  "ACT": "OUT_OF_SCOPE",
+  "GROWTH": "OUT_OF_SCOPE"
+}

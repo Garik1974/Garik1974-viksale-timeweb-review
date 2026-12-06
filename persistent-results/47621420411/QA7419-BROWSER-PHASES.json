@@ -1,0 +1,134 @@
+{
+  "schema": "viksale.qa7419.browser-phase-checkpoint/v1",
+  "checkout_commit": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "observed_utc": "2026-12-06T07:09:25.941429+00:00",
+  "active_phase": "WEBDRIVER_DELETE_SESSION",
+  "last_failed_phase": null,
+  "primary_failure_phase": null,
+  "browser_session_attempts": 1,
+  "phases": [
+    {
+      "phase": "CHROMEDRIVER_SPAWN",
+      "started_utc": "2026-12-06T07:09:22.792562+00:00",
+      "status": "PASS",
+      "observation": "Constructor entered; PID/readiness independently confirmed below",
+      "process_created": true,
+      "finished_utc": "2026-12-06T07:09:22.811260+00:00",
+      "duration_ms": 18.698
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T07:09:22.811279+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T07:09:22.812326+00:00",
+      "duration_ms": 0.735
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T07:09:22.852812+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T07:09:22.853748+00:00",
+      "duration_ms": 0.466
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T07:09:22.894192+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "ready": true,
+      "finished_utc": "2026-12-06T07:09:22.895655+00:00",
+      "duration_ms": 1.053
+    },
+    {
+      "phase": "WEBDRIVER_NEW_SESSION",
+      "started_utc": "2026-12-06T07:09:22.896446+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.456871+00:00",
+      "duration_ms": 1560.227
+    },
+    {
+      "phase": "CDP_Network_enable",
+      "started_utc": "2026-12-06T07:09:24.457357+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.570096+00:00",
+      "duration_ms": 112.26
+    },
+    {
+      "phase": "CDP_Network_setCacheDisabled",
+      "started_utc": "2026-12-06T07:09:24.573697+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.588560+00:00",
+      "duration_ms": 12.702
+    },
+    {
+      "phase": "CDP_Network_setBypassServiceWorker",
+      "started_utc": "2026-12-06T07:09:24.591501+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.606052+00:00",
+      "duration_ms": 12.685
+    },
+    {
+      "phase": "CDP_Page_addScriptToEvaluateOnNewDocument",
+      "started_utc": "2026-12-06T07:09:24.606582+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.616490+00:00",
+      "duration_ms": 7.101
+    },
+    {
+      "phase": "CDP_Emulation_setDeviceMetricsOverride",
+      "started_utc": "2026-12-06T07:09:24.617056+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.823964+00:00",
+      "duration_ms": 206.411
+    },
+    {
+      "phase": "OWN_EMPTY_PAGE_NAVIGATION",
+      "started_utc": "2026-12-06T07:09:24.826191+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.929784+00:00",
+      "duration_ms": 103.26
+    },
+    {
+      "phase": "OWN_EMPTY_PAGE_DOM",
+      "started_utc": "2026-12-06T07:09:24.930553+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.959108+00:00",
+      "duration_ms": 24.413
+    },
+    {
+      "phase": "WEBDRIVER_DELETE_SESSION",
+      "started_utc": "2026-12-06T07:09:25.094739+00:00",
+      "method": "DELETE",
+      "transport_timeout_seconds": 3,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:25.193745+00:00",
+      "duration_ms": 98.253
+    }
+  ]
+}

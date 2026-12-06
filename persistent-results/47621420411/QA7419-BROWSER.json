@@ -1,0 +1,881 @@
+{
+  "schema": "viksale.qa7419.browser-diagnostic/v1",
+  "status": "PASS",
+  "started_utc": "2026-12-06T07:09:22.544200+00:00",
+  "checkout_commit": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "reference_run_id": 47619294827,
+  "reference_execution_commit": "6e2dc311522e8305cd711ef172ac9b3177df3975",
+  "reference_result_commit": "c53c182875c8bd8c999e2400a143ebfd22b81919",
+  "environment": "EXISTING_UBUNTU_NATIVE_HEADED_CHROME_XVFB_LOOPBACK_NAMESPACE",
+  "baseline_webdriver_sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+  "browser_session_attempts": 1,
+  "application_requests": 0,
+  "sql_statements": 0,
+  "ACT_01_repeated": false,
+  "ADSRC_01_repeated": false,
+  "GROWTH_01_executed": false,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "installations": 0,
+  "phases": [
+    {
+      "phase": "CHROMEDRIVER_SPAWN",
+      "started_utc": "2026-12-06T07:09:22.792562+00:00",
+      "status": "PASS",
+      "observation": "Constructor entered; PID/readiness independently confirmed below",
+      "process_created": true,
+      "finished_utc": "2026-12-06T07:09:22.811260+00:00",
+      "duration_ms": 18.698
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T07:09:22.811279+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T07:09:22.812326+00:00",
+      "duration_ms": 0.735
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T07:09:22.852812+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T07:09:22.853748+00:00",
+      "duration_ms": 0.466
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T07:09:22.894192+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "ready": true,
+      "finished_utc": "2026-12-06T07:09:22.895655+00:00",
+      "duration_ms": 1.053
+    },
+    {
+      "phase": "WEBDRIVER_NEW_SESSION",
+      "started_utc": "2026-12-06T07:09:22.896446+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.456871+00:00",
+      "duration_ms": 1560.227
+    },
+    {
+      "phase": "CDP_Network_enable",
+      "started_utc": "2026-12-06T07:09:24.457357+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.570096+00:00",
+      "duration_ms": 112.26
+    },
+    {
+      "phase": "CDP_Network_setCacheDisabled",
+      "started_utc": "2026-12-06T07:09:24.573697+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.588560+00:00",
+      "duration_ms": 12.702
+    },
+    {
+      "phase": "CDP_Network_setBypassServiceWorker",
+      "started_utc": "2026-12-06T07:09:24.591501+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.606052+00:00",
+      "duration_ms": 12.685
+    },
+    {
+      "phase": "CDP_Page_addScriptToEvaluateOnNewDocument",
+      "started_utc": "2026-12-06T07:09:24.606582+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.616490+00:00",
+      "duration_ms": 7.101
+    },
+    {
+      "phase": "CDP_Emulation_setDeviceMetricsOverride",
+      "started_utc": "2026-12-06T07:09:24.617056+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.823964+00:00",
+      "duration_ms": 206.411
+    },
+    {
+      "phase": "OWN_EMPTY_PAGE_NAVIGATION",
+      "started_utc": "2026-12-06T07:09:24.826191+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.929784+00:00",
+      "duration_ms": 103.26
+    },
+    {
+      "phase": "OWN_EMPTY_PAGE_DOM",
+      "started_utc": "2026-12-06T07:09:24.930553+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.959108+00:00",
+      "duration_ms": 24.413
+    },
+    {
+      "phase": "WEBDRIVER_DELETE_SESSION",
+      "started_utc": "2026-12-06T07:09:25.094739+00:00",
+      "method": "DELETE",
+      "transport_timeout_seconds": 3,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:25.193745+00:00",
+      "duration_ms": 98.253
+    }
+  ],
+  "active_phase": "WEBDRIVER_DELETE_SESSION",
+  "intentional_diagnostic_changes": [
+    "Instrument raw WebDriver command boundaries; original implementation bytes unchanged",
+    "Exec adapter enables ALL ChromeDriver log only in owned temporary directory",
+    "Use own empty TLS loopback page instead of product CGI; no database or application is loaded"
+  ],
+  "path_shape_preserved_from_qa7417": false,
+  "only_functional_delta_from_qa7418": "SHORT_OWNED_RUNTIME_TMPDIR_PROFILE_PATHS_WITH_MATCHING_GUARDS",
+  "owned_root": {
+    "uid": 0,
+    "gid": 0,
+    "mode": "0700",
+    "no_symlink_in_owned_chain": true,
+    "canonical": true,
+    "checked_owned_components": 2,
+    "path_bytes": 19
+  },
+  "input_hashes": {
+    "diagnostic.py": "c35c3a7934d53ad299b7bd9af2bbf68e6f910ef5231bd0a039d8d874d40782b0",
+    "driver_launch.py": "0865130563455acaa953f3979640bf547ab9f03daca84e0e4dcf4a4da14d8b36",
+    "webdriver.py": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d"
+  },
+  "xauthority": {
+    "owned": true,
+    "uid": 0,
+    "mode": "0600",
+    "under_runtime_root": true,
+    "parent_chain": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0700",
+      "no_symlink_in_owned_chain": true,
+      "canonical": true,
+      "checked_owned_components": 3,
+      "path_bytes": 35
+    },
+    "display_number": 99
+  },
+  "path_observations": {
+    "owned_root_shape": "/tmp/q19-<8>/r",
+    "runtime_shape": "<owned-root>/w-<8>",
+    "browser_shape": "<runtime>/b",
+    "browser_tmpdir_equals_private": true,
+    "runtime_bytes": 30,
+    "browser_tmpdir_bytes": 32,
+    "profile_bytes": 40,
+    "path_length_failure_claimed_without_log": false,
+    "runtime_ownership": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0700",
+      "no_symlink_in_owned_chain": true,
+      "canonical": true,
+      "checked_owned_components": 3,
+      "path_bytes": 30
+    },
+    "fresh_browser_directory_before_constructor": true,
+    "maximum_browser_tmpdir_bytes": 32,
+    "maximum_profile_bytes": 40,
+    "browser_ownership_before_session": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0700",
+      "no_symlink_in_owned_chain": true,
+      "canonical": true,
+      "checked_owned_components": 4,
+      "path_bytes": 32
+    },
+    "profile_ownership_after_session": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0700",
+      "no_symlink_in_owned_chain": true,
+      "canonical": true,
+      "checked_owned_components": 5,
+      "path_bytes": 40
+    }
+  },
+  "own_page": {
+    "bytes": 103,
+    "sha256": "ce8268c2aec98c1884ff350b2e2890e5df32ea8c8bbe166947ed3b0dc2c72f24",
+    "body_empty": true,
+    "external_resources": 0,
+    "network_listener": "IPV4_LOOPBACK_ONLY",
+    "tls_exception": "ONLY_OWN_CERTIFICATE_SPKI"
+  },
+  "negotiated_versions": {
+    "browser": "158.0.8127.88",
+    "driver": "158.0.8127.88",
+    "automation": "W3C WebDriver HTTP through Python standard library",
+    "headed": true,
+    "user_agent_override": false,
+    "webdriver_signal_hidden": false,
+    "responsive_emulation": true,
+    "physical_phone": false,
+    "chrome_sandbox": "disabled inside disposable owned GitHub VM; no host sandbox claim"
+  },
+  "initialization_command_errors": [],
+  "own_page_dom": {
+    "status": "PASS",
+    "expected": {
+      "title": "QA7418_EMPTY",
+      "bodyChildren": 0,
+      "bodyTextLength": 0,
+      "host": "qa746-shop.example.test",
+      "path": "/__qa7418_blank.html",
+      "webdriver": true,
+      "chromeUA": true,
+      "headlessUA": false
+    },
+    "observed": {
+      "bodyChildren": 0,
+      "bodyTextLength": 0,
+      "chromeUA": true,
+      "headlessUA": false,
+      "host": "qa746-shop.example.test",
+      "path": "/__qa7418_blank.html",
+      "title": "QA7418_EMPTY",
+      "webdriver": true
+    }
+  },
+  "own_page_http_counts": {
+    "empty_page": 1,
+    "favicon_empty": 0,
+    "rejected": 0
+  },
+  "last_completed_functional_phase": "OWN_EMPTY_PAGE_DOM",
+  "safe_driver_log": {
+    "present": true,
+    "bytes": 222300,
+    "scanned_bytes": 222300,
+    "scan_truncated": false,
+    "scanned_sha256": "49b8d1b766af04c581851f378ce62a872039b806a65c3e0e1f5ecbb5e1904972",
+    "events": [
+      {
+        "line": 3,
+        "labels": [
+          "DRIVER_STARTED"
+        ],
+        "driver_epoch_seconds": 1796540962.855
+      },
+      {
+        "line": 4,
+        "labels": [
+          "INIT_SESSION_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540962.897
+      },
+      {
+        "line": 88,
+        "labels": [
+          "CHROME_LAUNCH_RECORDED"
+        ],
+        "driver_epoch_seconds": 1796540962.898
+      },
+      {
+        "line": 89,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540962.899
+      },
+      {
+        "line": 105,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.307
+      },
+      {
+        "line": 112,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.307
+      },
+      {
+        "line": 126,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.359
+      },
+      {
+        "line": 150,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.359
+      },
+      {
+        "line": 164,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.398
+      },
+      {
+        "line": 188,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.398
+      },
+      {
+        "line": 213,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.413
+      },
+      {
+        "line": 216,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.413
+      },
+      {
+        "line": 234,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.42
+      },
+      {
+        "line": 236,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.421
+      },
+      {
+        "line": 239,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.421
+      },
+      {
+        "line": 242,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.422
+      },
+      {
+        "line": 244,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.423
+      },
+      {
+        "line": 246,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.423
+      },
+      {
+        "line": 251,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.423
+      },
+      {
+        "line": 253,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.438
+      },
+      {
+        "line": 255,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.438
+      },
+      {
+        "line": 258,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.444
+      },
+      {
+        "line": 263,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.445
+      },
+      {
+        "line": 265,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.445
+      },
+      {
+        "line": 267,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.445
+      },
+      {
+        "line": 269,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.447
+      },
+      {
+        "line": 333,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.453
+      },
+      {
+        "line": 335,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.453
+      },
+      {
+        "line": 337,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.453
+      },
+      {
+        "line": 339,
+        "labels": [
+          "INIT_SESSION_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.454
+      },
+      {
+        "line": 378,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.459
+      },
+      {
+        "line": 387,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.472
+      },
+      {
+        "line": 394,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.472
+      },
+      {
+        "line": 832,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.508
+      },
+      {
+        "line": 841,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.508
+      },
+      {
+        "line": 1598,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.525
+      },
+      {
+        "line": 1613,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.525
+      },
+      {
+        "line": 1616,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.525
+      },
+      {
+        "line": 1789,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.534
+      },
+      {
+        "line": 1791,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.535
+      },
+      {
+        "line": 1798,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.536
+      },
+      {
+        "line": 2242,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.556
+      },
+      {
+        "line": 2303,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.556
+      },
+      {
+        "line": 2962,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.57
+      },
+      {
+        "line": 3075,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.578
+      },
+      {
+        "line": 3102,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.582
+      },
+      {
+        "line": 3110,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.582
+      },
+      {
+        "line": 3119,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.582
+      },
+      {
+        "line": 3122,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.582
+      },
+      {
+        "line": 3131,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.585
+      },
+      {
+        "line": 3982,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.6
+      },
+      {
+        "line": 4107,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.603
+      },
+      {
+        "line": 4115,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.603
+      },
+      {
+        "line": 4130,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.604
+      },
+      {
+        "line": 4133,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.604
+      },
+      {
+        "line": 4136,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.606
+      },
+      {
+        "line": 4153,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.61
+      },
+      {
+        "line": 4156,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.611
+      },
+      {
+        "line": 4164,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.611
+      },
+      {
+        "line": 4167,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.613
+      },
+      {
+        "line": 4171,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.613
+      },
+      {
+        "line": 4174,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.616
+      },
+      {
+        "line": 4195,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.618
+      },
+      {
+        "line": 4198,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.62
+      },
+      {
+        "line": 4206,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.62
+      },
+      {
+        "line": 4258,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.651
+      },
+      {
+        "line": 4261,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.651
+      },
+      {
+        "line": 4504,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.801
+      },
+      {
+        "line": 4702,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.813
+      },
+      {
+        "line": 4874,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.823
+      },
+      {
+        "line": 4921,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.828
+      },
+      {
+        "line": 4991,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.836
+      },
+      {
+        "line": 5000,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.836
+      },
+      {
+        "line": 5007,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.838
+      },
+      {
+        "line": 5014,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.838
+      },
+      {
+        "line": 5299,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.873
+      },
+      {
+        "line": 5305,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.873
+      },
+      {
+        "line": 5362,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.92
+      },
+      {
+        "line": 5371,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796540964.923
+      },
+      {
+        "line": 5380,
+        "labels": [
+          "DEVTOOLS_RESPONSE"
+        ],
+        "driver_epoch_seconds": 1796540964.925
+      }
+    ],
+    "event_bound": 80,
+    "raw_log_exported": false,
+    "unclassified_error_line_numbers": [],
+    "projection": "ALLOWLISTED_EVENT_LABELS_ONLY_NO_MESSAGE_TEXT_OR_COMMAND_PAYLOADS"
+  },
+  "chromedriver_exit_code": -15,
+  "proxy": {
+    "allowed_target": "qa746-shop.example.test:443",
+    "accepted": 2,
+    "denied_other_connections": 4,
+    "forwarded_nonloopback": 0
+  },
+  "webdriver_command_errors": [],
+  "cleanup": {
+    "browser_close_completed": true,
+    "tls_server_stopped": true,
+    "owned_runtime_removed": true,
+    "browser_details": {
+      "driver_stopped": true,
+      "owned_process_group_absent": true,
+      "completed": true
+    },
+    "runtime_scope_rechecked_before_removal": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0700",
+      "no_symlink_in_owned_chain": true,
+      "canonical": true,
+      "checked_owned_components": 3,
+      "path_bytes": 30
+    },
+    "fd_safe_rmtree": true,
+    "owned_descendants_before_removal": 206,
+    "owned_descendants_after_removal": 0,
+    "raw_log_tls_key_browser_profile_removed": true,
+    "status": "PASS"
+  },
+  "finished_utc": "2026-12-06T07:09:25.941375+00:00",
+  "started_msk": "2026-12-06T10:09:22.544200+03:00",
+  "finished_msk": "2026-12-06T10:09:25.941375+03:00",
+  "duration_ms": 3397.218
+}

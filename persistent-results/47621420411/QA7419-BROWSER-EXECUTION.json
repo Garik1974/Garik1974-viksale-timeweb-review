@@ -1,0 +1,129 @@
+{
+  "schema": "viksale.qa7419.browser-execution/v1",
+  "status": "PASS",
+  "started_utc": "2026-12-06T07:09:22.327000+00:00",
+  "checkout_commit": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "reference_run_id": 47619294827,
+  "reference_summary_commit": "bd6051c75488d3ebeac6e4f2aa791387661ce0ba",
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "installations": 0,
+  "product_code_loaded": false,
+  "sql_statements": 0,
+  "selected_diagnostics": [
+    "BROWSER-EMPTY-PAGE-01"
+  ],
+  "browser_worker_launches": 1,
+  "namespace": {
+    "status": "PASS",
+    "different_from_dispatcher": true,
+    "interfaces": [
+      "lo"
+    ],
+    "external_routes": 0,
+    "inherited_environment_keys": [
+      "LANG",
+      "LC_ALL",
+      "PATH",
+      "PYTHONDONTWRITEBYTECODE"
+    ]
+  },
+  "versions": {
+    "chrome": "Google Chrome 158.0.8127.88",
+    "chromedriver": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})",
+    "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+    "python": "Python 3.12.3"
+  },
+  "owned_root": {
+    "uid": 0,
+    "gid": 0,
+    "mode": "0700",
+    "no_symlink_in_owned_chain": true,
+    "canonical": true,
+    "checked_owned_components": 1,
+    "path_bytes": 17
+  },
+  "runtime_root": {
+    "uid": 0,
+    "gid": 0,
+    "mode": "0700",
+    "no_symlink_in_owned_chain": true,
+    "canonical": true,
+    "checked_owned_components": 2,
+    "path_bytes": 19
+  },
+  "package_root": {
+    "uid": 0,
+    "gid": 0,
+    "mode": "0700",
+    "no_symlink_in_owned_chain": true,
+    "canonical": true,
+    "checked_owned_components": 2,
+    "path_bytes": 25
+  },
+  "input_hashes": {
+    "diagnostic.py": "c35c3a7934d53ad299b7bd9af2bbf68e6f910ef5231bd0a039d8d874d40782b0",
+    "driver_launch.py": "0865130563455acaa953f3979640bf547ab9f03daca84e0e4dcf4a4da14d8b36",
+    "webdriver.py": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d"
+  },
+  "worker_environment": "ENV_I_PLUS_OWNED_TMPDIR_XVFB_DISPLAY_XAUTHORITY",
+  "worker_exit_code": 0,
+  "worker_timed_out": false,
+  "primary": {
+    "path": "QA7419-BROWSER.json",
+    "bytes": 22018,
+    "sha256": "5fc20f34e5fb39e7d0af9d50fdee6dc1d55d89bd95df5b8890d62e806ee7f3a8"
+  },
+  "diagnostic_outcome": "PASS",
+  "xvfb_endpoints_after_exit": {
+    "lock_absent": true,
+    "socket_absent": true,
+    "only_owned_display_checked": true
+  },
+  "failure_phase": null,
+  "reason": null,
+  "status_exit_consistent": true,
+  "inputs_after_run_exact": true,
+  "namespace_cleanup": {
+    "residual_processes_before_cleanup": 0,
+    "forced_kill_count": 0,
+    "remaining_processes": 0
+  },
+  "owned_scope_rechecked_before_removal": {
+    "uid": 0,
+    "gid": 0,
+    "mode": "0700",
+    "no_symlink_in_owned_chain": true,
+    "canonical": true,
+    "checked_owned_components": 1,
+    "path_bytes": 17
+  },
+  "runtime_scope_rechecked_before_outer_removal": {
+    "uid": 0,
+    "gid": 0,
+    "mode": "0700",
+    "no_symlink_in_owned_chain": true,
+    "canonical": true,
+    "checked_owned_components": 2,
+    "path_bytes": 19
+  },
+  "runtime_paths_before_outer_cleanup": 0,
+  "owned_package_and_runtime_removed": true,
+  "raw_logs_private_keys_profiles_exported": false,
+  "cleanup_status": "PASS",
+  "finished_utc": "2026-12-06T07:09:26.015255+00:00",
+  "started_msk": "2026-12-06T10:09:22.327000+03:00",
+  "finished_msk": "2026-12-06T10:09:26.015255+03:00",
+  "duration_ms": 3688.295,
+  "output_audit": {
+    "status": "PASS",
+    "files": [
+      "QA7419-BROWSER-EXECUTION.json",
+      "QA7419-BROWSER-PHASES.json",
+      "QA7419-BROWSER.json"
+    ],
+    "file_owner_returned_to_output_directory_owner": true,
+    "output_directory_owner_changed": false
+  }
+}

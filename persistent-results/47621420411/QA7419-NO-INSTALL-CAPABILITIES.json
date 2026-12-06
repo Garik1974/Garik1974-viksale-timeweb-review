@@ -1,0 +1,126 @@
+{
+  "schema": "viksale.qa7419.no-install-dispatch/v1",
+  "status": "PASS",
+  "started_utc": "2026-12-06T07:09:21.776940+00:00",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "installations": 0,
+  "database_statements": 0,
+  "product_code_loaded": false,
+  "timeweb_requests": 0,
+  "external_notifications": 0,
+  "payments": 0,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "browser_diagnostic_invocations": 1,
+  "ACT_01_repeated": false,
+  "ADSRC_01_repeated": false,
+  "GROWTH_01_executed": false,
+  "checkout_commit": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31",
+  "request": "qa7419-requests/qa7419-browser-20261206-001.json",
+  "input_hashes": {
+    "dispatch.py": "222fbe7aac0eea11e98eb00a73c1de1cb50b9db2445f61af04b7cd5a24249486",
+    "diagnostic.py": "c35c3a7934d53ad299b7bd9af2bbf68e6f910ef5231bd0a039d8d874d40782b0",
+    "driver_launch.py": "0865130563455acaa953f3979640bf547ab9f03daca84e0e4dcf4a4da14d8b36",
+    "webdriver.py": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d"
+  },
+  "capabilities": {
+    "status": "PASS",
+    "scope": "READ_ONLY_INSTALLED_BROWSER_COMPONENTS",
+    "components": {
+      "chrome": {
+        "path": "/usr/bin/google-chrome",
+        "exists": true,
+        "version": "Google Chrome 158.0.8127.88"
+      },
+      "chromedriver": {
+        "path": "/usr/bin/chromedriver",
+        "exists": true,
+        "version": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})"
+      },
+      "python": {
+        "path": "/usr/bin/python3",
+        "exists": true,
+        "version": "Python 3.12.3"
+      },
+      "openssl": {
+        "path": "/usr/bin/openssl",
+        "exists": true,
+        "version": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)"
+      },
+      "unshare": {
+        "path": "/usr/bin/unshare",
+        "exists": true
+      },
+      "ip": {
+        "path": "/usr/sbin/ip",
+        "exists": true
+      },
+      "xvfb-run": {
+        "path": "/usr/bin/xvfb-run",
+        "exists": true
+      },
+      "Xvfb": {
+        "path": "/usr/bin/Xvfb",
+        "exists": true
+      },
+      "xauth": {
+        "path": "/usr/bin/xauth",
+        "exists": true
+      },
+      "sudo": {
+        "path": "/usr/bin/sudo",
+        "exists": true
+      }
+    },
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "previous_run": 47619294827,
+    "installations": 0,
+    "downloads": 0,
+    "browser_launched": false,
+    "pinned_version_matches": {
+      "chrome": true,
+      "chromedriver": true,
+      "openssl": true,
+      "python": true
+    },
+    "pinned_image_matches": {
+      "ImageOS": true,
+      "ImageVersion": true,
+      "RUNNER_OS": true,
+      "RUNNER_ARCH": true
+    }
+  },
+  "coordinator_timed_out": false,
+  "coordinator_exit_code": 0,
+  "output_audit": {
+    "status": "PASS",
+    "files": [
+      {
+        "path": "QA7419-BROWSER-EXECUTION.json",
+        "bytes": 3833,
+        "sha256": "baa1a495138f33bd291d82bc52974230859bbe17a092ba5f3f0136077b497f81"
+      },
+      {
+        "path": "QA7419-BROWSER-PHASES.json",
+        "bytes": 4379,
+        "sha256": "b76d8330c7a44b362a4daea6eb3b035b8d4199586c0478f93930c6b586808263"
+      },
+      {
+        "path": "QA7419-BROWSER.json",
+        "bytes": 22018,
+        "sha256": "5fc20f34e5fb39e7d0af9d50fdee6dc1d55d89bd95df5b8890d62e806ee7f3a8"
+      }
+    ],
+    "raw_logs_exported": false
+  },
+  "primary": {
+    "path": "QA7419-BROWSER-EXECUTION.json",
+    "sha256": "baa1a495138f33bd291d82bc52974230859bbe17a092ba5f3f0136077b497f81",
+    "bytes": 3833
+  },
+  "finished_utc": "2026-12-06T07:09:26.027578+00:00"
+}

@@ -1,0 +1,273 @@
+{
+  "schema": "qa7422.publish-review/v1",
+  "status": "PASS",
+  "scope": "STATIC_NATIVE_DRAFT_PUBLICATION_CONTRACT",
+  "direction": 8,
+  "reviewer": "/root/qa22_publish",
+  "started_utc": "2026-12-06T10:07:32Z",
+  "reviewed_utc": "2026-12-06T10:11:28Z",
+  "reviewed_msk": "2026-12-06T13:11:28.000+03:00",
+  "environment": "PRIVATE_GITHUB_CONNECTOR_AND_IN_MEMORY_SOURCE_HASH_REVIEW",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "private_verified": true,
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "accepted_package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "acceptance_sha256": "8d85a1cc2df530cf2628985e13a1822823fd7e5d24fd30f0d2920541feda38bd",
+  "caller_commit": "61346436d844a32c8375da3a960635206acd89de",
+  "caller_files_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+  "input_count": 25,
+  "full_input_hash_checks": true,
+  "original_eight_fresh_read_exact": true,
+  "hash_method": "pure JavaScript UTF8 SHA256/SHA1/Git blob, abc/empty known vectors; no repository source execution",
+  "checks": [
+    {
+      "id": "PUB-01",
+      "status": "PASS",
+      "title": "Exact source closure",
+      "evidence": [
+        "MANIFEST.json",
+        "baseline/SOURCE-MAP.json",
+        "COPY@00d76fdd"
+      ],
+      "detail": "25 full input byte bodies hashed; all applicable SHA256/size/Git blob pins match. Eight native original additions independently fetched from COPY and matched to accepted package. Candidate141/extended149 assembly credited to unchanged manifest; no archive re-execution."
+    },
+    {
+      "id": "PUB-02",
+      "status": "PASS",
+      "title": "One native mutation per route",
+      "evidence": [
+        "overlay/qa20/browser_probe.py:_http/run_adsrc_probe/_native_trace"
+      ],
+      "detail": "Exactly photo,draft,publish in that order. Each attempted POST is recorded before browser.async_js; existing same-path POST blocks another invocation. Final browser and CGI trace requires exactly3 HTTP200 mutation records. No retry loop."
+    },
+    {
+      "id": "PUB-03",
+      "status": "PASS",
+      "title": "P/D/A remain distinct identities",
+      "evidence": [
+        "browser_probe.py:draft_request/publish_request/_correlation",
+        "photo_support.py:correlate"
+      ],
+      "detail": "P from photo response; D from draft response; A from publish response. Each is positive safe integer. Numerical equality D=A (and any equal numeric P) is not prohibited; relations use table-qualified identities rather than guessed IDs."
+    },
+    {
+      "id": "PUB-04",
+      "status": "PASS",
+      "title": "Owned draft and photo",
+      "evidence": [
+        "VsListingForm.php:vsfDraftSave/vsfPhotoList/vsfPhotoRows"
+      ],
+      "detail": "Active user locked, draft owner/kind checked, unbound photo belongs to same user, real canonical WebP file exists. New draft has listing_id NULL and actual P with rotation0. Existing draft/edit revision branches are not selected."
+    },
+    {
+      "id": "PUB-05",
+      "status": "PASS",
+      "title": "Native publication guards preserved",
+      "evidence": [
+        "lk-addad.php:POST gates",
+        "VsListingPublish.php:vspPublish",
+        "lk-addad-legacy-lib.php:vsAddClean"
+      ],
+      "detail": "Native session, same-origin HTTPS, CSRF, verified email, category eligibility, validation, chat contact, owned photos, consent and location gates retained. No requested listing_id/edit revision is sent; one new moderation insert is selected."
+    },
+    {
+      "id": "PUB-06",
+      "status": "PASS",
+      "title": "Atomic business writes and conditional ownership",
+      "evidence": [
+        "VsListingForm.php:vsfAtomic",
+        "VsListingPublish.php:vspPublish"
+      ],
+      "detail": "BEGIN/COMMIT and rollback on Throwable. Within transaction: consent, ads A, ext A, conditional photo P listing NULL→A, location/dictionary fields and draft D listing NULL→A; affected-row checks detect conflicts. Post-commit attribution is not included in this transaction."
+    },
+    {
+      "id": "PUB-07",
+      "status": "PASS",
+      "title": "Published state and legal contract",
+      "evidence": [
+        "VsListingPublish.php",
+        "CURRENT-SCENARIO-CONTRACT.json",
+        "schema_runtime.py"
+      ],
+      "detail": "New response status moderation, edited false, no duplicate key, after_approval, legal2026-10-10. ads hidden1, published_at/expires_at NULL; ext seller_kind own, standard/free, first_published_at NULL. Fixture tariff30 stays dormant until moderation approval; approval is not tested."
+    },
+    {
+      "id": "PUB-08",
+      "status": "PASS",
+      "title": "Existing native source registration only",
+      "evidence": [
+        "lk-addad.php:publish block",
+        "VsDash.php:vsdAdSource"
+      ],
+      "detail": "After vspPublish returns committed A, only nonduplicate/nonedited positive A under dash.enabled calls existing vsdAdSource(A,uid). Native INSERT IGNORE uses source network HMAC8B. No new writer, event injection or probe INSERT."
+    },
+    {
+      "id": "PUB-09",
+      "status": "PASS",
+      "title": "Exact cross-table correlation and event counts",
+      "evidence": [
+        "browser_probe.py:_counts/_correlation/correlate/after_check",
+        "photo_support.py:correlate"
+      ],
+      "detail": "Zero baseline; photo does not create draft/ad/source/consent. Draft creates one D only. Publication requires all six event counters1, one photo with same SHA/file/P now linked A, and joins ads/source/draft/ext by actual A and D. Time bounds ad_created≤source_created within request window and stable Moscow day."
+    },
+    {
+      "id": "PUB-10",
+      "status": "PASS",
+      "title": "Failure does not imply retry or rollback after commit",
+      "evidence": [
+        "VsListingForm.php:vsfAtomic",
+        "lk-addad.php:source hook catch",
+        "VsDash.php:source catch",
+        "browser_probe.py:step/except"
+      ],
+      "detail": "Transactional failure rolls back only transaction writes; earlier P/D may remain for own teardown. Hook failure can leave successful publication but source0 because native catch preserves HTTP success; completed SQL mismatch becomes FAIL. HTTP/transport/precondition uncertainty is BLOCKED. No second publish or synthetic event repair."
+    },
+    {
+      "id": "PUB-11",
+      "status": "PASS",
+      "title": "Selected location and no external side effect branch",
+      "evidence": [
+        "VsListingRuntime.php:vsLocKey",
+        "lk-location.php:vsLocBindCity/vslLocStore",
+        "DRAFT_DATA"
+      ],
+      "detail": "Owned synthetic goods city741502/area; null coordinates/no saved address. City binding locks active geo/legacy/country row inside publication transaction; location UPDATE includes id and user_id. Empty geocoder key and no video/delivery/payment payload select no external branch."
+    },
+    {
+      "id": "PUB-12",
+      "status": "PASS",
+      "title": "Static-only review and unchanged request evidence",
+      "evidence": [
+        "QA21 ACCEPTANCE.json",
+        "QA21 FUTURE-REQUEST.json",
+        "QA22 caller/REQUEST.json"
+      ],
+      "detail": "QA21 independent STATIC_PACKAGE_ONLY acceptance and disabled original request preserved. New scoped request allows one ADSRC only and is not a trigger. No runtime, SQL, browser, local source execution, AV or ref mutation by this reviewer."
+    }
+  ],
+  "identity_contract": {
+    "P": "native photo response id",
+    "D": "native draft response id",
+    "A": "native publication response id",
+    "same_numeric_values_allowed": true,
+    "publication_actor": 32002,
+    "p59_staff_viewer": 32003,
+    "relations": [
+      "ads.id=A",
+      "vs_addad_photos.id=P AND user_id=32002 AND listing_id=A",
+      "vs_addad_drafts.id=D AND user_id=32002 AND listing_id=A",
+      "vs_listing_ext.listing_id=A AND user_id=32002",
+      "vs_dash_ad_src.ad_id=A AND user_id=32002"
+    ],
+    "id_values_observed": false
+  },
+  "expected_sequence": [
+    {
+      "phase": "ZERO",
+      "photos": 0,
+      "ads": 0,
+      "drafts": 0,
+      "ext": 0,
+      "source": 0,
+      "publication_consents": 0
+    },
+    {
+      "phase": "PHOTO",
+      "photos": 1,
+      "photo_listing_id": null,
+      "ads": 0,
+      "drafts": 0,
+      "ext": 0,
+      "source": 0,
+      "publication_consents": 0
+    },
+    {
+      "phase": "DRAFT",
+      "photos": 1,
+      "photo_listing_id": null,
+      "ads": 0,
+      "drafts": 1,
+      "draft_listing_id": null,
+      "ext": 0,
+      "source": 0,
+      "publication_consents": 0
+    },
+    {
+      "phase": "PUBLISH",
+      "photos": 1,
+      "photo_listing_id": "A",
+      "ads": 1,
+      "drafts": 1,
+      "draft_listing_id": "A",
+      "ext": 1,
+      "source": 1,
+      "publication_consents": 1
+    }
+  ],
+  "expected_publication": {
+    "status": "moderation",
+    "hidden": 1,
+    "edited": false,
+    "duplicate_present": false,
+    "term_starts": "after_approval",
+    "consent_version": "2026-10-10",
+    "published_at": null,
+    "expires_at": null,
+    "first_published_at": null,
+    "category_id": 741302,
+    "city_id": 741502,
+    "location_visibility": "area",
+    "location_service": "none",
+    "source_hash_bytes": 8,
+    "source_today": 1
+  },
+  "native_transaction_boundary": {
+    "rollback_on_exception": true,
+    "earlier_photo_and_draft_are_separate_committed_requests": true,
+    "source_hook_after_commit": true,
+    "source_failure_rolls_back_ad": false,
+    "source_failure_can_preserve_HTTP200": true,
+    "source_missing_SQL_semantic_status": "FAIL",
+    "transport_or_precondition_status": "BLOCKED",
+    "automatic_retry_count": 0
+  },
+  "descriptive_correction": {
+    "field": "CURRENT-SCENARIO-CONTRACT.limits.native_draft_max_photos",
+    "stored_description": 10,
+    "native_draft_structural_parser_max": 100,
+    "native_publication_limit": "vsAddMaxPhotos; selected unchanged path falls back to10",
+    "selected_photo_count": 1,
+    "blocking_for_selected_case": false,
+    "accepted_metadata_edited": false
+  },
+  "scope_limits": [
+    "One authenticated browser API publication; full publication form UI, photo HTTP GET and moderation approval are not accepted by this case.",
+    "P59 aggregate API/DOM do not expose A directly; attribution A is proved in SQL then related to unique isolated source groups. Detailed API/DOM review belongs to direction10.",
+    "No actual P,D,A, SQL row, native HTTP, PNG conversion, screenshot or cleanup outcome is observed in this static review.",
+    "Eight COPY originals read independently; 141/149 whole-tree archive construction is credited from unchanged accepted manifest and direction2, not recomputed by this reviewer.",
+    "Caller REQUEST/CALLER-FILES read; full caller control-plane/safety review remains directions4/5/11."
+  ],
+  "unresolved_static_findings": [],
+  "runtime_status": "NOT_OBSERVED",
+  "execution_admission": "BLOCKED_NEW_CALLER_AV_REQUIRED",
+  "BASE_AV": "ACCEPTED_OWNER_ATTESTATION_BY_ROOT_UNCHANGED355",
+  "raw_antivirus_log_read": false,
+  "execution_count": 0,
+  "SQL_executions": 0,
+  "CGI_executions": 0,
+  "browser_executions": 0,
+  "local_filesystem_used": false,
+  "refs_updated": 0,
+  "external_messages_sent": 0,
+  "installations": 0,
+  "write_scope": "reviews/qa74-22-20261206/publish-review/",
+  "Timeweb": "HOLD",
+  "next_owner": "Root integrator; controlling Codex for NEW caller AV",
+  "next_step": "Complete remaining independent directions and exact NEW caller antivirus receipt, then root alone may consider one authorized attempt; any failed gate stops without retry or event substitution."
+}

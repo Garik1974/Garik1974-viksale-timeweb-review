@@ -1,0 +1,225 @@
+{
+  "schema": "qa7421.current-adsrc-scenario/v1",
+  "status": "STATIC_NOT_EXECUTED",
+  "candidate": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "supersedes_descriptive_examples_only": [
+    {
+      "path": "baseline/schema/FIXTURE-INPUTS.json",
+      "bytes": 2409,
+      "sha256": "7a8adf93595dbcf788fcdd14cb6afd93166bb35a3162dc002ceb12dcb41cd5c1",
+      "fields": [
+        "publication_input.photos",
+        "publication_input.cond",
+        "no_optional_media_or_save_address",
+        "illustrative draft title/description"
+      ]
+    },
+    {
+      "path": "baseline/SOURCE-MAP.json",
+      "bytes": 7803,
+      "sha256": "db43ebc2b672bc26a30c98d3fdaf07a45cef73223110264668b64e8d9496c2c9",
+      "fields": [
+        "selected_branch.photos",
+        "excluded_optional_routes mentioning media upload"
+      ]
+    }
+  ],
+  "historical_bytes_unchanged": true,
+  "source_map_native_eight_still_authoritative": true,
+  "active_schema_contract": "overlay/qa20/schema/SCHEMA-CONTRACT.json",
+  "active_scenario": "overlay/qa20/browser_probe.py",
+  "active_worker": "runtime/adsrc_worker.py",
+  "synthetic_identities": {
+    "seller": {
+      "id": 32002,
+      "role": "user",
+      "account_type": "private",
+      "status": "active",
+      "email_verified": true
+    },
+    "staff": {
+      "id": 32003,
+      "role": "moderator",
+      "active": true,
+      "password_otp_native": true
+    }
+  },
+  "zero_initial": {
+    "ads": 0,
+    "vs_addad_drafts": 0,
+    "vs_listing_ext": 0,
+    "vs_dash_ad_src": 0,
+    "publication_consents": 0,
+    "source_today": 0,
+    "vs_addad_photos": 0,
+    "owned_media_files": 0,
+    "local_deliveries": 0,
+    "seeded_sessions": 0
+  },
+  "draft": {
+    "category_id": 741302,
+    "title": "QA7417 Синтетический товар",
+    "description": "QA7417 Синтетическое объявление для единственной изолированной проверки.",
+    "price": 100,
+    "cond": "used",
+    "contact": "chat",
+    "photos": [
+      {
+        "id": "ACTUAL_NATIVE_PHOTO_RESPONSE_P",
+        "rot": 0
+      }
+    ],
+    "consent": true,
+    "location": {
+      "mode": "goods",
+      "city": "QA7415 Тестоград",
+      "address": "ул. Тестовая, 1",
+      "visibility": "area"
+    }
+  },
+  "mutations": [
+    {
+      "method": "POST",
+      "path": "/api/v7/lk/addad/photo",
+      "count": 1,
+      "body": "fixtures/qa7419-photo-multipart.bin",
+      "multipart_bytes": 263,
+      "png_bytes": 99
+    },
+    {
+      "method": "POST",
+      "path": "/api/v7/lk/addad/draft",
+      "count": 1,
+      "body": "draft using actual P"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v7/lk/addad/publish",
+      "count": 1,
+      "body": {
+        "draft_id": "ACTUAL_NATIVE_DRAFT_RESPONSE_D"
+      }
+    }
+  ],
+  "retries": 0,
+  "identities": {
+    "P": "photo.id",
+    "D": "draft.id",
+    "A": "publish.id",
+    "D_must_numerically_differ_from_A": false,
+    "joins": [
+      "ads.id=A",
+      "vs_addad_photos.listing_id=A",
+      "vs_addad_drafts.listing_id=A",
+      "vs_listing_ext.listing_id=A",
+      "vs_dash_ad_src.ad_id=A"
+    ]
+  },
+  "publication": {
+    "status": "moderation",
+    "hidden": 1,
+    "edited": false,
+    "duplicate_present": false,
+    "url": "/account/ads/",
+    "term_starts": "after_approval",
+    "consent_version": "2026-10-10",
+    "published_at": null,
+    "expires_at": null,
+    "first_published_at": null
+  },
+  "p59": {
+    "today_reads": 1,
+    "api": "/admin2/api/dash?action=today",
+    "sus_min": {
+      "row_absent": true,
+      "native_boolean_false_to_integer": 0,
+      "assume_five": false
+    },
+    "SQL": {
+      "source_rows": 1,
+      "source_today": 1,
+      "source_uid": 32002,
+      "source_ad_id": "A",
+      "source_hash_bytes": 32
+    },
+    "API": {
+      "sus_uid": [
+        {
+          "kind": "uid",
+          "uid": 32002,
+          "n": 1,
+          "name": "Покупатель Т."
+        }
+      ],
+      "sus_ip": [
+        {
+          "kind": "net",
+          "net": "actual first four lowercase hex plus ellipsis",
+          "n": 1,
+          "accounts": 1
+        }
+      ],
+      "suspicious_status": "ok"
+    },
+    "DOM": {
+      "card": "Много объявлений с одной сети или одного аккаунта",
+      "rows": 2,
+      "each_count": "1 объявл."
+    },
+    "captures": {
+      "count": 2,
+      "tile": "source-card",
+      "before_after_equal": true,
+      "labels_values_captions_exact": true,
+      "geometry_strict_difference_less_than_css_px": 0.25,
+      "existing_QA20_tolerance_unchanged": true,
+      "clip_inset_css_px": 2,
+      "actual_changed_field_required_on_failure": true
+    },
+    "not_asserted_as_accepted": [
+      "ads_today",
+      "ads_moder",
+      "photo UI HTTP GET",
+      "full publication form",
+      "moderation approval"
+    ]
+  },
+  "limits": {
+    "png_bytes": 99,
+    "multipart_bytes": 263,
+    "gateway_body_bytes": 65536,
+    "php_upload_bytes": 2097152,
+    "php_post_bytes": 8388608,
+    "php_max_file_uploads": 20,
+    "native_image_bytes": 10485760,
+    "native_max_side": 6000,
+    "native_max_pixels": 24000000,
+    "native_photos_per_hour": 60,
+    "native_max_unbound_photos": 100,
+    "native_draft_max_photos": 10,
+    "changed": false
+  },
+  "proof_scope": "native authenticated browser API publication, SQL/API/DOM P59; no forged event or handler",
+  "expected_policy_unchanged": [
+    "native session",
+    "CSRF",
+    "Origin",
+    "photo ownership",
+    "publication consent",
+    "moderation",
+    "role",
+    "sus_min absence",
+    "external delivery flags false"
+  ],
+  "cleanup": [
+    "native DB process and complete owned datadir",
+    "receiver and local gateway",
+    "both browser process groups",
+    "short browser profiles",
+    "owned CGI temp/upload/media/input",
+    "private keys/sessions/credentials/logs",
+    "temporary source copy"
+  ],
+  "Timeweb": "HOLD"
+}

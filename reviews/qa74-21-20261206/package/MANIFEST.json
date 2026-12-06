@@ -1,0 +1,1017 @@
+{
+  "schema": "viksale.qa7421.private-adsrc-package/v1",
+  "status": "PREPARED_FOR_INDEPENDENT_ACCEPTANCE_NOT_EXECUTED",
+  "prepared_utc": "2026-12-06T08:30:00Z",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "base_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_files": 141,
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "additional_unchanged_originals": 8,
+  "extended_native_files": 149,
+  "extended_tree_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9",
+  "product_bytes_changed": 0,
+  "selected_cases": [
+    {
+      "case": "ADSRC-01",
+      "variant": "native-publication-to-p59"
+    }
+  ],
+  "execution_enabled": false,
+  "automatic_trigger": false,
+  "workflow_files": [],
+  "request_location": "FUTURE-REQUEST.json",
+  "request_directory_is_trigger": false,
+  "automatic_publisher": false,
+  "publication_target": "PRIVATE_REPOSITORY_ONLY_AFTER_FUTURE_RUN_REVIEW",
+  "runtime": {
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "image_values_must_come_from_actual_environment": true,
+    "python": "3.12.3",
+    "php_cgi": {
+      "path": "/usr/bin/php-cgi8.3",
+      "version": "8.3.6",
+      "sapi": "cgi-fcgi",
+      "sha256": "01ab71dd9167c05d9dd7ae807f5be944bc8627592d712956b4d2be61d25844a7",
+      "host_ini": false
+    },
+    "gd": {
+      "path": "/usr/lib/php/20230831/gd.so",
+      "version": "2.3.3",
+      "sha256": "914b602acbdf73b123f86f6e30abb1c8815c56651efd8c9c1a13a93d1e82b050"
+    },
+    "chrome": {
+      "path": "/usr/bin/google-chrome",
+      "version": "158.0.8127.88",
+      "historical_binary_sha256": null,
+      "historical_hash_status": "NOT_MEASURED_BY_ACCEPTED_DIAGNOSTIC"
+    },
+    "chromedriver": {
+      "path": "/usr/bin/chromedriver",
+      "version": "158.0.8127.88",
+      "historical_binary_sha256": null
+    },
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "openssl": "3.0.13 30 Jan 2024",
+    "php_root": "/tmp/qa743-shop-qa7417-owned-<8>/runtime",
+    "input_root": "/tmp/qa743-shop-qa7417-owned-<8>/package",
+    "browser_outer": "/tmp/q21-<8>",
+    "browser_private": "/tmp/q21-<8>/r/w-<8>/b",
+    "browser_profile": "/tmp/q21-<8>/r/w-<8>/b/profile",
+    "browser_tmpdir_max_bytes": 32,
+    "browser_profile_max_bytes": 40,
+    "root_mode": "0700",
+    "file_mode": "0600",
+    "runtime_uid": 0,
+    "runtime_gid": 0,
+    "diagnostic_CGI_uid": 1001,
+    "same_physical_VM_claim": false,
+    "headful": true,
+    "webdriver_signal_hidden": false,
+    "user_agent_override": false,
+    "webdriver_sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+    "webdriver_timeout_seconds": 50,
+    "chrome_flags_unchanged": true,
+    "network_namespace": "fresh empty loopback only; verified before and after; no external interface or route",
+    "browser_transport": "unchanged fixed CONNECT proxy only to own loopback TLS gateway",
+    "XAUTHORITY": "owned 0600 under PHP runtime; never under short profile root",
+    "CGI_profile": "preflight/CGI-PROFILE.json",
+    "CGI_gate": "preflight/CGI-GATE.json",
+    "timeouts": {
+      "CGI": 22,
+      "worker": 480,
+      "coordinator": 720
+    },
+    "no_install": true,
+    "no_dependency_download": true,
+    "no_external_delivery": true
+  },
+  "accepted_diagnostics": {
+    "browser_run_id": 47621420411,
+    "browser_primary_private_commit": "278f19f41588522ce85da10ac56d43cb6b7b3c88",
+    "browser_primary_private_path": "persistent-results/47621420411/QA7419-BROWSER.json",
+    "browser_primary_sha256": "5fc20f34e5fb39e7d0af9d50fdee6dc1d55d89bd95df5b8890d62e806ee7f3a8",
+    "browser_repeated": false,
+    "cgi_run_id": 47625804628,
+    "cgi_primary_private_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+    "cgi_primary_private_path": "reviews/qa74-20-20261206/integration/primary/CGI-CAPABILITY.json",
+    "cgi_primary_sha256": "e006217acdcc34afb97b3c4881354134648e6a59fd80a514a327677ff659533b",
+    "cgi_gate_sha256": "ab553aa2d07b76fec112ec381d80fd6dfacd5d44fa0a48e322d573829944d31d",
+    "cgi_profile_sha256": "b2bc7681d4a80f5de4cd130792f13ddb331c849c06a248b2abc34ba11066e7a7",
+    "cgi_repeated": false,
+    "scope": "accepted capabilities, not full ADSRC acceptance"
+  },
+  "ownership": {
+    "package_author": "/root/qa21_integrator",
+    "root_publish_only": true,
+    "other_agents_may_edit_package": false
+  },
+  "package_files": [
+    {
+      "path": "baseline/adsrc_worker.py",
+      "bytes": 22041,
+      "sha256": "0ddaea39cbf7094f82c115372fcfeb818c47befb38b1e78cc4f87613d2b043d4",
+      "git_blob": "a17d206e553a0b594e3bb137a0cf550ab036efa4",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#adsrc_worker.py"
+    },
+    {
+      "path": "baseline/browser_probe.py",
+      "bytes": 58104,
+      "sha256": "248928722ce98683caf925ca5d7ae9bf6e14e1db80a18b445178b18b44db22ce",
+      "git_blob": "813dba3889b1ad06a440a81f308beb1717a50d73",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#browser_probe.py"
+    },
+    {
+      "path": "baseline/candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+      "bytes": 21173,
+      "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+      "git_blob": "a32430df906b92c17c247c2527ed8d128cc6ad16",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#candidate/admin2/assets/viksale-logo-text-293x88-light.png"
+    },
+    {
+      "path": "baseline/candidate/admin2/assets/viksale-logo-text-293x88.png",
+      "bytes": 28332,
+      "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+      "git_blob": "5bd1b634001542c55cca6e59e7c8df4ffd654a08",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#candidate/admin2/assets/viksale-logo-text-293x88.png"
+    },
+    {
+      "path": "baseline/candidate/api/v7/admin-dash.php",
+      "bytes": 29974,
+      "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0",
+      "git_blob": "afd7fc8bfa129eefa58179cf2c444f66a2e5813e",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#candidate/api/v7/admin-dash.php"
+    },
+    {
+      "path": "baseline/candidate/assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+      "git_blob": "7de9cb3ff98de76a6ff374386a2e977e66898b6e",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#candidate/assets/img/favicon/favicon.ico"
+    },
+    {
+      "path": "baseline/candidate/CANDIDATE-PINS.json",
+      "bytes": 29863,
+      "sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45",
+      "git_blob": "e3ed430f7ddf88c97885e241458121f0ace09805",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#candidate/CANDIDATE-PINS.json"
+    },
+    {
+      "path": "baseline/candidate/js/vs-shop.min.js",
+      "bytes": 138610,
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+      "git_blob": "d801884ebf3f9b57ba6a15d5d28afbb9879df4fb",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#candidate/js/vs-shop.min.js"
+    },
+    {
+      "path": "baseline/candidate/lib/dash/VsDashLegacy.php",
+      "bytes": 5808,
+      "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61",
+      "git_blob": "e2faa836cc40ab965593ba8a354aabec5117215a",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#candidate/lib/dash/VsDashLegacy.php"
+    },
+    {
+      "path": "baseline/candidate/lib/VsPublicBrowse.php",
+      "bytes": 8187,
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4",
+      "git_blob": "206b7b45521d311751b4b70d80fe51a61917e9fa",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#candidate/lib/VsPublicBrowse.php"
+    },
+    {
+      "path": "baseline/environment/baseline_shop_runtime.py",
+      "bytes": 12344,
+      "sha256": "f930388d9413cc9180b733900fd90f285400b4856a9732874582ced9ada78561",
+      "git_blob": "9d1abd3a2b9b4928ca270fe4f86e0d89a54e53e7",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#environment/baseline_shop_runtime.py"
+    },
+    {
+      "path": "baseline/environment/customer-auth-ddl.sql",
+      "bytes": 4319,
+      "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2",
+      "git_blob": "90986cfce6b15d297add6ca92e7010df1827e0a6",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#environment/customer-auth-ddl.sql"
+    },
+    {
+      "path": "baseline/environment/FULL-SOURCE-PINS.json",
+      "bytes": 23768,
+      "sha256": "5558bdbf697ff398159cdd987e814ca85a250524434c69f3ce7aa5cd62166417",
+      "git_blob": "0b3063ba9a0bf966899d46f0f68069ad5c294110",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#environment/FULL-SOURCE-PINS.json"
+    },
+    {
+      "path": "baseline/environment/linux_flow.py",
+      "bytes": 37547,
+      "sha256": "b9aa933a0ca8e579f30163cc8a177f7b33cc7e83b9229d865c0bb0c6393d85ac",
+      "git_blob": "5c8751bdb647331d1384f3983ee11fb5c0008235",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#environment/linux_flow.py"
+    },
+    {
+      "path": "baseline/environment/mail_preflight.php",
+      "bytes": 2493,
+      "sha256": "1be839cd66885cba6fd566fb25740f58544726ae10634afe43ee81871f345980",
+      "git_blob": "9d5159b55c0ad5fa2be2df48e691844f2169ee2b",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#environment/mail_preflight.php"
+    },
+    {
+      "path": "baseline/environment/mail_receiver.py",
+      "bytes": 5544,
+      "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a",
+      "git_blob": "f0170ce29e8e14653c31d015bbc570db14150673",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#environment/mail_receiver.py"
+    },
+    {
+      "path": "baseline/environment/native-observer.php",
+      "bytes": 8860,
+      "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482",
+      "git_blob": "c181aebc620959d35b025117f5ec889cb5059244",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#environment/native-observer.php"
+    },
+    {
+      "path": "baseline/environment/synthetic-fixture-supplement.sql",
+      "bytes": 1774,
+      "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b",
+      "git_blob": "0f2f46adbd4f26aab9795697d0f4d8e96775cc88",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#environment/synthetic-fixture-supplement.sql"
+    },
+    {
+      "path": "baseline/fixture/uploads/biz/p/qa32-sample.webp",
+      "bytes": 448,
+      "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+      "git_blob": "32640f1b88edc628b9c6dd3c2a803aa1264f9991",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#fixture/uploads/biz/p/qa32-sample.webp"
+    },
+    {
+      "path": "baseline/MANIFEST.json",
+      "bytes": 9933,
+      "sha256": "9e21b5d441495ff23e7f797abab50241e29636946fb115bb4a42bf0eca4d626c",
+      "git_blob": "9c1dca5c4976c293703ef8a729db79e818744ca1",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#MANIFEST.json"
+    },
+    {
+      "path": "baseline/qa748_case_helpers.py",
+      "bytes": 21455,
+      "sha256": "184e7a80c25f03576bd559c427280b83c83aa0962c5190d56f64a41aa25a3dcf",
+      "git_blob": "cf231c153c1eb120def242a40c6d27336553d270",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#qa748_case_helpers.py"
+    },
+    {
+      "path": "baseline/reference/publication-consent.2026-10-10.txt",
+      "bytes": 7288,
+      "sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25",
+      "git_blob": "9bb054bf3115cdf1fb30f48b95bc0572530c8934",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#reference/publication-consent.2026-10-10.txt"
+    },
+    {
+      "path": "baseline/schema/00-users-account-type.sql",
+      "bytes": 287,
+      "sha256": "05eb97dc960bf119420367ac18739dd9109f8e71257997be07f8117391148cf6",
+      "git_blob": "06e4320684fc5fdb36c9d8b005f764487f322d0e",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#schema/00-users-account-type.sql"
+    },
+    {
+      "path": "baseline/schema/01-ads-historical.sql",
+      "bytes": 2599,
+      "sha256": "14b6fea66d000ab91dca4d00df905873853d72fa0ec1f4e7da7548a152ef6aed",
+      "git_blob": "e06ac42eac84e92a23162d170599d76fb4fba3ba",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#schema/01-ads-historical.sql"
+    },
+    {
+      "path": "baseline/schema/02-lookups-test-fixture.sql",
+      "bytes": 1385,
+      "sha256": "e50dc99e4d426d024f70154ec18e85dd60a0d150b3ab209eb857a01146fa2444",
+      "git_blob": "5b6b1c05f26da8f7c14b581763053026e8ffbc23",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#schema/02-lookups-test-fixture.sql"
+    },
+    {
+      "path": "baseline/schema/03-native-publication-tables.sql",
+      "bytes": 3075,
+      "sha256": "58d98dffcb83b206d6368528e4749df02e895cdd352a4c4c1f5c8e50daed73e2",
+      "git_blob": "5500f01f16f0e5653304fbd508e2b85dba7ed8be",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#schema/03-native-publication-tables.sql"
+    },
+    {
+      "path": "baseline/schema/04-legal-editions.sql",
+      "bytes": 2050,
+      "sha256": "1a6b6805e41f63038ccabc46452b385a772bb4854128a95a0313d06709ccbb78",
+      "git_blob": "387603ae9c98fc3348963b7b9fee9379f9b2cf05",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#schema/04-legal-editions.sql"
+    },
+    {
+      "path": "baseline/schema/05-synthetic-inputs.sql",
+      "bytes": 815,
+      "sha256": "52ad51d920a0581fe133c696579b4a16740c5bd90e63cba53662c78d07453437",
+      "git_blob": "6b2f72bdbca847b7de46a18f087487b846f45a5f",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#schema/05-synthetic-inputs.sql"
+    },
+    {
+      "path": "baseline/schema/FIXTURE-INPUTS.json",
+      "bytes": 2409,
+      "sha256": "7a8adf93595dbcf788fcdd14cb6afd93166bb35a3162dc002ceb12dcb41cd5c1",
+      "git_blob": "950ce46d66ecd04dc78deb9c00dc3d19dcac1daa",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#schema/FIXTURE-INPUTS.json"
+    },
+    {
+      "path": "baseline/schema/INPUT-PRIVACY-CONTRACT.json",
+      "bytes": 2274,
+      "sha256": "cd81dc530e4ba382ad457f0078d8045c9b000fd50cd9e9f6cc1b453a7fe2c7ae",
+      "git_blob": "976c53054b5b12ede5761e32424f49fe342ea204",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#schema/INPUT-PRIVACY-CONTRACT.json"
+    },
+    {
+      "path": "baseline/schema/schema_runtime.py",
+      "bytes": 23750,
+      "sha256": "3e2f79bbc3ac31f083aabf95f63bacd608bbc5da1c3a3794be77cf1ada148546",
+      "git_blob": "22e1311b5aa15ca3c176cfb3081fe2f691ff2ebd",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#schema/schema_runtime.py"
+    },
+    {
+      "path": "baseline/schema/SCHEMA-CONTRACT.json",
+      "bytes": 41034,
+      "sha256": "1924d77e3ac375a20227d5771c55170dd63ae04ef0954ae039d90fff0de4fa38",
+      "git_blob": "d9aac57d90b5fe82a1c106d5f8f815e122a598f0",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#schema/SCHEMA-CONTRACT.json"
+    },
+    {
+      "path": "baseline/SOURCE-MAP.json",
+      "bytes": 7803,
+      "sha256": "db43ebc2b672bc26a30c98d3fdaf07a45cef73223110264668b64e8d9496c2c9",
+      "git_blob": "ff00cf3d39632832448aa2a697fb5f59e9e3781d",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#SOURCE-MAP.json"
+    },
+    {
+      "path": "baseline/sources/api/v7/addad_schemas.json",
+      "bytes": 17441,
+      "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914",
+      "git_blob": "6a20bf23d31403bb6b9c081b5b0bd0ee957d09ec",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#sources/api/v7/addad_schemas.json"
+    },
+    {
+      "path": "baseline/sources/api/v7/lk-addad-legacy-lib.php",
+      "bytes": 52677,
+      "sha256": "1c00ac4a236f1e2ed357a86c0f767688b4cf064457d8f903d9c1782c245887f1",
+      "git_blob": "c4c8f919e38385508b51c11593b32c1ffe486d4d",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#sources/api/v7/lk-addad-legacy-lib.php"
+    },
+    {
+      "path": "baseline/sources/api/v7/lk-addad.php",
+      "bytes": 6429,
+      "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223",
+      "git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#sources/api/v7/lk-addad.php"
+    },
+    {
+      "path": "baseline/sources/api/v7/lk-location.php",
+      "bytes": 33851,
+      "sha256": "10c9cf9ddbf8da82c52663c7b701357d2fadbfa3db160adc392cd6e2f0c0b58f",
+      "git_blob": "c32c8148e86f7aaf7ece5cb23b1c252956b68b76",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#sources/api/v7/lk-location.php"
+    },
+    {
+      "path": "baseline/sources/lib/listings/VsListingForm.php",
+      "bytes": 30637,
+      "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366",
+      "git_blob": "e97c071d51e304a3f53f30f4f3be066854256435",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#sources/lib/listings/VsListingForm.php"
+    },
+    {
+      "path": "baseline/sources/lib/listings/VsListingPublish.php",
+      "bytes": 15508,
+      "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c",
+      "git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#sources/lib/listings/VsListingPublish.php"
+    },
+    {
+      "path": "baseline/sources/lib/listings/VsListingRuntime.php",
+      "bytes": 2494,
+      "sha256": "f342b9e86bddbfbb1f70d940df084f478deeee69642872e17a5e611a6ab8b326",
+      "git_blob": "a2a8ede60061837f8a4ad770ce9cf515efc3c41e",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#sources/lib/listings/VsListingRuntime.php"
+    },
+    {
+      "path": "baseline/sources/lib/VsCitySuggest.php",
+      "bytes": 41212,
+      "sha256": "b1deabfcaa005d637e1b41cb434ca29c5e54e63a43e69ec940de100e389d75b7",
+      "git_blob": "42f144c34446bbe0cb2bd58d86815eb1cda6201b",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#sources/lib/VsCitySuggest.php"
+    },
+    {
+      "path": "baseline/webdriver.py",
+      "bytes": 18998,
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+      "git_blob": "2735eab0835e72bf88a350ca0d93e77867d96f1a",
+      "role": "immutable_qa7417_input",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip#webdriver.py"
+    },
+    {
+      "path": "coordinator.py",
+      "bytes": 22241,
+      "sha256": "ea497ebbf7a3d1ce6c93d3a81be0eeb85fe6873ac4d2d882733d874edeffe2d8",
+      "git_blob": "043001c38998f75d39d33ca0318a54461260667a",
+      "role": "qa7421_test_harness_only",
+      "author": "qa21_integrator"
+    },
+    {
+      "path": "CURRENT-SCENARIO-CONTRACT.json",
+      "bytes": 6018,
+      "sha256": "e882f6863172653564dc07d2af9eb2dd11b897ff39374a1c0bf6dae1b4f6c1a5",
+      "git_blob": "8b8441088a688bf0d548b2380fd9bfad66e61efe",
+      "role": "qa7421_test_harness_only",
+      "author": "qa21_integrator"
+    },
+    {
+      "path": "entry.py",
+      "bytes": 13664,
+      "sha256": "7a495d35e26fca7077f7d816207a15f0fb7625dfac9b497c179386bebe67e623",
+      "git_blob": "f338593bd5029f88d320f0178042e17c97a29ef6",
+      "role": "qa7421_test_harness_only",
+      "author": "qa21_integrator"
+    },
+    {
+      "path": "inputs/commerce.zip",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "git_blob": "2f26695f1bcd5b1843369055b03ee66ad90622a3",
+      "role": "immutable_pinned_private_source_archive",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa743-shop-http-20261205-002/qa73-commerce-concurrency-input-002.zip"
+    },
+    {
+      "path": "inputs/qa65.zip",
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "git_blob": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+      "role": "immutable_pinned_private_source_archive",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip"
+    },
+    {
+      "path": "overlay/qa20/adsrc_worker.py",
+      "bytes": 23362,
+      "sha256": "ba0efb2a15bcb41de2284fc62a48c7af121a824ff829f473118ebd0c96e03414",
+      "git_blob": "f09e0efc3bc6ca2c451b00e6f3a6d504e5eab225",
+      "role": "immutable_qa7420_photo_delta",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "reviews/qa74-20-20261206/adsrc/overlay/adsrc_worker.py"
+    },
+    {
+      "path": "overlay/qa20/browser_probe.py",
+      "bytes": 61746,
+      "sha256": "e90c4af913005ef961baaf4118fdd718bcf829fec413877d35ab09b794aa1540",
+      "git_blob": "98a8eef1e6868b7edb0d181fa2104955311dfcf4",
+      "role": "immutable_qa7420_photo_delta",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "reviews/qa74-20-20261206/adsrc/overlay/browser_probe.py"
+    },
+    {
+      "path": "overlay/qa20/fixtures/qa7419-photo-multipart.bin",
+      "bytes": 263,
+      "sha256": "2f8dd57c231cea8c46fa61bb624c55ded856fe76ed25b692e9bb83ae96f5bc87",
+      "git_blob": "a9d1dc8a5811d1b7bcfadd965394ffbb31c6a373",
+      "role": "immutable_qa7420_photo_delta",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "reviews/qa74-20-20261206/adsrc/overlay/fixtures/qa7419-photo-multipart.bin"
+    },
+    {
+      "path": "overlay/qa20/fixtures/qa7419-photo.png",
+      "bytes": 99,
+      "sha256": "9759a7561b89b9c64c10c419338887baaad02e3742ca14b4ee2427c6b7d4638f",
+      "git_blob": "bf3bd93daa3042cd1922db5309f8c47e575544d2",
+      "role": "immutable_qa7420_photo_delta",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "reviews/qa74-20-20261206/adsrc/overlay/fixtures/qa7419-photo.png"
+    },
+    {
+      "path": "overlay/qa20/photo_support.py",
+      "bytes": 14150,
+      "sha256": "89cd4e3bce2b82c8af0ed53a3a4d92c6795aa1f75718830474d3d87b6c372e33",
+      "git_blob": "86890b6f813fcbe8a448fa3a4b692b4fcdc377a9",
+      "role": "immutable_qa7420_photo_delta",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "reviews/qa74-20-20261206/adsrc/overlay/photo_support.py"
+    },
+    {
+      "path": "overlay/qa20/schema/06-native-photo-table.sql",
+      "bytes": 943,
+      "sha256": "586664d5946c29521f4eff44d5289500bcb6f5f678498e0a2ad5b32740e62860",
+      "git_blob": "86db02d71eacac9e265fefe8aa210bff4d625d63",
+      "role": "immutable_qa7420_photo_delta",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "reviews/qa74-20-20261206/adsrc/overlay/schema/06-native-photo-table.sql"
+    },
+    {
+      "path": "overlay/qa20/schema/schema_runtime.py",
+      "bytes": 24018,
+      "sha256": "7f94c8e45b53dbba65b1994c208cc02439d54b87cc3ea670d3caa6430c7adfb8",
+      "git_blob": "8c7d8eee4fc11ce36eaf352b83b72a32bcfcfa07",
+      "role": "immutable_qa7420_photo_delta",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "reviews/qa74-20-20261206/adsrc/overlay/schema/schema_runtime.py"
+    },
+    {
+      "path": "overlay/qa20/schema/SCHEMA-CONTRACT.json",
+      "bytes": 44603,
+      "sha256": "3ac136a501875cfacdebb1c06a4b6778625f53bde3302da07220e7be86cad7f3",
+      "git_blob": "43f4911029aebb23f8bf8b0358fb4ea95944ab4e",
+      "role": "immutable_qa7420_photo_delta",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "reviews/qa74-20-20261206/adsrc/overlay/schema/SCHEMA-CONTRACT.json"
+    },
+    {
+      "path": "preflight/CGI-GATE.json",
+      "bytes": 2444,
+      "sha256": "ab553aa2d07b76fec112ec381d80fd6dfacd5d44fa0a48e322d573829944d31d",
+      "git_blob": "d735621cef303ebcf21d72f597ee2dbbca9580c3",
+      "role": "accepted_capability_proof",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "reviews/qa74-20-20261206/integration/CGI-GATE.json"
+    },
+    {
+      "path": "preflight/CGI-PROFILE.json",
+      "bytes": 1737,
+      "sha256": "b2bc7681d4a80f5de4cd130792f13ddb331c849c06a248b2abc34ba11066e7a7",
+      "git_blob": "9e8d4d07d271167346c5c02822c45fa71b957f62",
+      "role": "accepted_capability_proof",
+      "source_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "source_path": "reviews/qa74-20-20261206/cgi/CGI-PROFILE.json"
+    },
+    {
+      "path": "runtime/adsrc_worker.py",
+      "bytes": 23761,
+      "sha256": "33e55a2c785393748369281b0aee0b119004f8fadcda7e756fcc05e1cd95ce76",
+      "git_blob": "410476c85fa36778071789d39cecbcbbaacd087f",
+      "role": "qa7421_test_harness_only",
+      "author": "qa21_integrator"
+    },
+    {
+      "path": "runtime/short_browser_paths.py",
+      "bytes": 4984,
+      "sha256": "64ab32300793c60acd756a52ee36787fb2dcac7516f402b5acf4c1d143bb1495",
+      "git_blob": "b0725b6db84702d650b429067a6b94110a74a821",
+      "role": "qa7421_test_harness_only",
+      "author": "qa21_integrator"
+    }
+  ],
+  "runtime_files": [
+    {
+      "path": "adsrc_worker.py",
+      "source": "runtime/adsrc_worker.py",
+      "bytes": 23761,
+      "sha256": "33e55a2c785393748369281b0aee0b119004f8fadcda7e756fcc05e1cd95ce76"
+    },
+    {
+      "path": "browser_probe.py",
+      "source": "overlay/qa20/browser_probe.py",
+      "bytes": 61746,
+      "sha256": "e90c4af913005ef961baaf4118fdd718bcf829fec413877d35ab09b794aa1540"
+    },
+    {
+      "path": "candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+      "source": "baseline/candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+      "bytes": 21173,
+      "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7"
+    },
+    {
+      "path": "candidate/admin2/assets/viksale-logo-text-293x88.png",
+      "source": "baseline/candidate/admin2/assets/viksale-logo-text-293x88.png",
+      "bytes": 28332,
+      "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e"
+    },
+    {
+      "path": "candidate/api/v7/admin-dash.php",
+      "source": "baseline/candidate/api/v7/admin-dash.php",
+      "bytes": 29974,
+      "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0"
+    },
+    {
+      "path": "candidate/assets/img/favicon/favicon.ico",
+      "source": "baseline/candidate/assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684"
+    },
+    {
+      "path": "candidate/CANDIDATE-PINS.json",
+      "source": "baseline/candidate/CANDIDATE-PINS.json",
+      "bytes": 29863,
+      "sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45"
+    },
+    {
+      "path": "candidate/js/vs-shop.min.js",
+      "source": "baseline/candidate/js/vs-shop.min.js",
+      "bytes": 138610,
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c"
+    },
+    {
+      "path": "candidate/lib/dash/VsDashLegacy.php",
+      "source": "baseline/candidate/lib/dash/VsDashLegacy.php",
+      "bytes": 5808,
+      "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61"
+    },
+    {
+      "path": "candidate/lib/VsPublicBrowse.php",
+      "source": "baseline/candidate/lib/VsPublicBrowse.php",
+      "bytes": 8187,
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4"
+    },
+    {
+      "path": "CURRENT-SCENARIO-CONTRACT.json",
+      "source": "CURRENT-SCENARIO-CONTRACT.json",
+      "bytes": 6018,
+      "sha256": "e882f6863172653564dc07d2af9eb2dd11b897ff39374a1c0bf6dae1b4f6c1a5"
+    },
+    {
+      "path": "environment/baseline_shop_runtime.py",
+      "source": "baseline/environment/baseline_shop_runtime.py",
+      "bytes": 12344,
+      "sha256": "f930388d9413cc9180b733900fd90f285400b4856a9732874582ced9ada78561"
+    },
+    {
+      "path": "environment/customer-auth-ddl.sql",
+      "source": "baseline/environment/customer-auth-ddl.sql",
+      "bytes": 4319,
+      "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2"
+    },
+    {
+      "path": "environment/FULL-SOURCE-PINS.json",
+      "source": "baseline/environment/FULL-SOURCE-PINS.json",
+      "bytes": 23768,
+      "sha256": "5558bdbf697ff398159cdd987e814ca85a250524434c69f3ce7aa5cd62166417"
+    },
+    {
+      "path": "environment/linux_flow.py",
+      "source": "baseline/environment/linux_flow.py",
+      "bytes": 37547,
+      "sha256": "b9aa933a0ca8e579f30163cc8a177f7b33cc7e83b9229d865c0bb0c6393d85ac"
+    },
+    {
+      "path": "environment/mail_preflight.php",
+      "source": "baseline/environment/mail_preflight.php",
+      "bytes": 2493,
+      "sha256": "1be839cd66885cba6fd566fb25740f58544726ae10634afe43ee81871f345980"
+    },
+    {
+      "path": "environment/mail_receiver.py",
+      "source": "baseline/environment/mail_receiver.py",
+      "bytes": 5544,
+      "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a"
+    },
+    {
+      "path": "environment/native-observer.php",
+      "source": "baseline/environment/native-observer.php",
+      "bytes": 8860,
+      "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482"
+    },
+    {
+      "path": "environment/synthetic-fixture-supplement.sql",
+      "source": "baseline/environment/synthetic-fixture-supplement.sql",
+      "bytes": 1774,
+      "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b"
+    },
+    {
+      "path": "fixture/uploads/biz/p/qa32-sample.webp",
+      "source": "baseline/fixture/uploads/biz/p/qa32-sample.webp",
+      "bytes": 448,
+      "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3"
+    },
+    {
+      "path": "fixtures/qa7419-photo-multipart.bin",
+      "source": "overlay/qa20/fixtures/qa7419-photo-multipart.bin",
+      "bytes": 263,
+      "sha256": "2f8dd57c231cea8c46fa61bb624c55ded856fe76ed25b692e9bb83ae96f5bc87"
+    },
+    {
+      "path": "fixtures/qa7419-photo.png",
+      "source": "overlay/qa20/fixtures/qa7419-photo.png",
+      "bytes": 99,
+      "sha256": "9759a7561b89b9c64c10c419338887baaad02e3742ca14b4ee2427c6b7d4638f"
+    },
+    {
+      "path": "photo_support.py",
+      "source": "overlay/qa20/photo_support.py",
+      "bytes": 14150,
+      "sha256": "89cd4e3bce2b82c8af0ed53a3a4d92c6795aa1f75718830474d3d87b6c372e33"
+    },
+    {
+      "path": "preflight/CGI-GATE.json",
+      "source": "preflight/CGI-GATE.json",
+      "bytes": 2444,
+      "sha256": "ab553aa2d07b76fec112ec381d80fd6dfacd5d44fa0a48e322d573829944d31d"
+    },
+    {
+      "path": "preflight/CGI-PROFILE.json",
+      "source": "preflight/CGI-PROFILE.json",
+      "bytes": 1737,
+      "sha256": "b2bc7681d4a80f5de4cd130792f13ddb331c849c06a248b2abc34ba11066e7a7"
+    },
+    {
+      "path": "qa748_case_helpers.py",
+      "source": "baseline/qa748_case_helpers.py",
+      "bytes": 21455,
+      "sha256": "184e7a80c25f03576bd559c427280b83c83aa0962c5190d56f64a41aa25a3dcf"
+    },
+    {
+      "path": "reference/publication-consent.2026-10-10.txt",
+      "source": "baseline/reference/publication-consent.2026-10-10.txt",
+      "bytes": 7288,
+      "sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25"
+    },
+    {
+      "path": "schema/00-users-account-type.sql",
+      "source": "baseline/schema/00-users-account-type.sql",
+      "bytes": 287,
+      "sha256": "05eb97dc960bf119420367ac18739dd9109f8e71257997be07f8117391148cf6"
+    },
+    {
+      "path": "schema/01-ads-historical.sql",
+      "source": "baseline/schema/01-ads-historical.sql",
+      "bytes": 2599,
+      "sha256": "14b6fea66d000ab91dca4d00df905873853d72fa0ec1f4e7da7548a152ef6aed"
+    },
+    {
+      "path": "schema/02-lookups-test-fixture.sql",
+      "source": "baseline/schema/02-lookups-test-fixture.sql",
+      "bytes": 1385,
+      "sha256": "e50dc99e4d426d024f70154ec18e85dd60a0d150b3ab209eb857a01146fa2444"
+    },
+    {
+      "path": "schema/03-native-publication-tables.sql",
+      "source": "baseline/schema/03-native-publication-tables.sql",
+      "bytes": 3075,
+      "sha256": "58d98dffcb83b206d6368528e4749df02e895cdd352a4c4c1f5c8e50daed73e2"
+    },
+    {
+      "path": "schema/04-legal-editions.sql",
+      "source": "baseline/schema/04-legal-editions.sql",
+      "bytes": 2050,
+      "sha256": "1a6b6805e41f63038ccabc46452b385a772bb4854128a95a0313d06709ccbb78"
+    },
+    {
+      "path": "schema/05-synthetic-inputs.sql",
+      "source": "baseline/schema/05-synthetic-inputs.sql",
+      "bytes": 815,
+      "sha256": "52ad51d920a0581fe133c696579b4a16740c5bd90e63cba53662c78d07453437"
+    },
+    {
+      "path": "schema/06-native-photo-table.sql",
+      "source": "overlay/qa20/schema/06-native-photo-table.sql",
+      "bytes": 943,
+      "sha256": "586664d5946c29521f4eff44d5289500bcb6f5f678498e0a2ad5b32740e62860"
+    },
+    {
+      "path": "schema/FIXTURE-INPUTS.json",
+      "source": "baseline/schema/FIXTURE-INPUTS.json",
+      "bytes": 2409,
+      "sha256": "7a8adf93595dbcf788fcdd14cb6afd93166bb35a3162dc002ceb12dcb41cd5c1"
+    },
+    {
+      "path": "schema/INPUT-PRIVACY-CONTRACT.json",
+      "source": "baseline/schema/INPUT-PRIVACY-CONTRACT.json",
+      "bytes": 2274,
+      "sha256": "cd81dc530e4ba382ad457f0078d8045c9b000fd50cd9e9f6cc1b453a7fe2c7ae"
+    },
+    {
+      "path": "schema/schema_runtime.py",
+      "source": "overlay/qa20/schema/schema_runtime.py",
+      "bytes": 24018,
+      "sha256": "7f94c8e45b53dbba65b1994c208cc02439d54b87cc3ea670d3caa6430c7adfb8"
+    },
+    {
+      "path": "schema/SCHEMA-CONTRACT.json",
+      "source": "overlay/qa20/schema/SCHEMA-CONTRACT.json",
+      "bytes": 44603,
+      "sha256": "3ac136a501875cfacdebb1c06a4b6778625f53bde3302da07220e7be86cad7f3"
+    },
+    {
+      "path": "short_browser_paths.py",
+      "source": "runtime/short_browser_paths.py",
+      "bytes": 4984,
+      "sha256": "64ab32300793c60acd756a52ee36787fb2dcac7516f402b5acf4c1d143bb1495"
+    },
+    {
+      "path": "SOURCE-MAP.json",
+      "source": "baseline/SOURCE-MAP.json",
+      "bytes": 7803,
+      "sha256": "db43ebc2b672bc26a30c98d3fdaf07a45cef73223110264668b64e8d9496c2c9"
+    },
+    {
+      "path": "sources/api/v7/addad_schemas.json",
+      "source": "baseline/sources/api/v7/addad_schemas.json",
+      "bytes": 17441,
+      "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914"
+    },
+    {
+      "path": "sources/api/v7/lk-addad-legacy-lib.php",
+      "source": "baseline/sources/api/v7/lk-addad-legacy-lib.php",
+      "bytes": 52677,
+      "sha256": "1c00ac4a236f1e2ed357a86c0f767688b4cf064457d8f903d9c1782c245887f1"
+    },
+    {
+      "path": "sources/api/v7/lk-addad.php",
+      "source": "baseline/sources/api/v7/lk-addad.php",
+      "bytes": 6429,
+      "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223"
+    },
+    {
+      "path": "sources/api/v7/lk-location.php",
+      "source": "baseline/sources/api/v7/lk-location.php",
+      "bytes": 33851,
+      "sha256": "10c9cf9ddbf8da82c52663c7b701357d2fadbfa3db160adc392cd6e2f0c0b58f"
+    },
+    {
+      "path": "sources/lib/listings/VsListingForm.php",
+      "source": "baseline/sources/lib/listings/VsListingForm.php",
+      "bytes": 30637,
+      "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366"
+    },
+    {
+      "path": "sources/lib/listings/VsListingPublish.php",
+      "source": "baseline/sources/lib/listings/VsListingPublish.php",
+      "bytes": 15508,
+      "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c"
+    },
+    {
+      "path": "sources/lib/listings/VsListingRuntime.php",
+      "source": "baseline/sources/lib/listings/VsListingRuntime.php",
+      "bytes": 2494,
+      "sha256": "f342b9e86bddbfbb1f70d940df084f478deeee69642872e17a5e611a6ab8b326"
+    },
+    {
+      "path": "sources/lib/VsCitySuggest.php",
+      "source": "baseline/sources/lib/VsCitySuggest.php",
+      "bytes": 41212,
+      "sha256": "b1deabfcaa005d637e1b41cb434ca29c5e54e63a43e69ec940de100e389d75b7"
+    },
+    {
+      "path": "webdriver.py",
+      "source": "baseline/webdriver.py",
+      "bytes": 18998,
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d"
+    }
+  ],
+  "runtime_required_paths": [
+    "CURRENT-SCENARIO-CONTRACT.json",
+    "SOURCE-MAP.json",
+    "adsrc_worker.py",
+    "browser_probe.py",
+    "candidate/CANDIDATE-PINS.json",
+    "candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+    "candidate/admin2/assets/viksale-logo-text-293x88.png",
+    "candidate/api/v7/admin-dash.php",
+    "candidate/assets/img/favicon/favicon.ico",
+    "candidate/js/vs-shop.min.js",
+    "candidate/lib/VsPublicBrowse.php",
+    "candidate/lib/dash/VsDashLegacy.php",
+    "environment/FULL-SOURCE-PINS.json",
+    "environment/baseline_shop_runtime.py",
+    "environment/customer-auth-ddl.sql",
+    "environment/linux_flow.py",
+    "environment/mail_preflight.php",
+    "environment/mail_receiver.py",
+    "environment/native-observer.php",
+    "environment/synthetic-fixture-supplement.sql",
+    "fixture/uploads/biz/p/qa32-sample.webp",
+    "fixtures/qa7419-photo-multipart.bin",
+    "fixtures/qa7419-photo.png",
+    "photo_support.py",
+    "preflight/CGI-GATE.json",
+    "preflight/CGI-PROFILE.json",
+    "qa748_case_helpers.py",
+    "reference/publication-consent.2026-10-10.txt",
+    "schema/00-users-account-type.sql",
+    "schema/01-ads-historical.sql",
+    "schema/02-lookups-test-fixture.sql",
+    "schema/03-native-publication-tables.sql",
+    "schema/04-legal-editions.sql",
+    "schema/05-synthetic-inputs.sql",
+    "schema/06-native-photo-table.sql",
+    "schema/FIXTURE-INPUTS.json",
+    "schema/INPUT-PRIVACY-CONTRACT.json",
+    "schema/SCHEMA-CONTRACT.json",
+    "schema/schema_runtime.py",
+    "short_browser_paths.py",
+    "sources/api/v7/addad_schemas.json",
+    "sources/api/v7/lk-addad-legacy-lib.php",
+    "sources/api/v7/lk-addad.php",
+    "sources/api/v7/lk-location.php",
+    "sources/lib/VsCitySuggest.php",
+    "sources/lib/listings/VsListingForm.php",
+    "sources/lib/listings/VsListingPublish.php",
+    "sources/lib/listings/VsListingRuntime.php",
+    "webdriver.py"
+  ],
+  "mutations_future": {
+    "native_photo_POST": 1,
+    "native_draft_POST": 1,
+    "native_publish_POST": 1,
+    "retry_count": 0,
+    "source_event_inserted_by_fixture": false,
+    "additional_metric_handler": false
+  },
+  "current_scenario_contract": "CURRENT-SCENARIO-CONTRACT.json",
+  "historical_QA17_scenario_descriptions_are_not_current_payload": true,
+  "ACT_repeated": false,
+  "GROWTH_executed": false,
+  "Timeweb": "HOLD",
+  "stage_prohibition": "No Python/PHP/SQL/browser/runtime invoked during QA74-21; no workflow or active request provided.",
+  "syntax_validation": {
+    "new_python_parser_executed": false,
+    "reason": "QA74-21 forbids local sandbox and execution; independent source review only",
+    "prior_QA20_overlay_AST_status": "PASS_STATIC_ONLY historical; not re-executed"
+  },
+  "future_activation_requires": [
+    "owner authorizes one ADSRC run in private isolated environment",
+    "independent review accepts this exact manifest/package code hashes",
+    "new explicit caller/context; no queue/public repository",
+    "set only future request authorization fields and pin accepted commits; preserve manifest bytes",
+    "actual installed image/binary/module/version matches, otherwise BLOCKED without replacement",
+    "fresh own output directory and first attempt; no retries"
+  ]
+}

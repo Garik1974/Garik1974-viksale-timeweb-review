@@ -1,0 +1,54 @@
+{
+  "mode": "QA21 static private package and reports only",
+  "repo": "Garik1974/Garik1974-viksale-timeweb-review",
+  "base": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+  "instruction_pins": [
+    {
+      "path": "CHATGPT_INSTRUCTIONS.md",
+      "git_blob": "225aab8bec8d205f186af02f1e6f21dbd52eb8ab",
+      "sha256": "3b7d3933621aff666b7baef85cb50fbe88d192a49b931447238538bb3e557474",
+      "bytes": 7083,
+      "exact_git_blob": true
+    },
+    {
+      "path": "AI_START_RU.md",
+      "git_blob": "d656fbcad91701fe6b42f37022229796eaef0118",
+      "sha256": "2d1d85a9a45f9c823afe7141909cdbdd3750d2348f8b6409afb744e26d834144",
+      "bytes": 23833,
+      "exact_git_blob": true
+    },
+    {
+      "path": "docs/TASK_SUBMISSION_PROTOCOL.md",
+      "git_blob": "3f4124d043c60a3ead7913158bf4ebd0d0b3c872",
+      "sha256": "feb306e40938c42606a1c26c7848ea0a53997b96363209e982d60f22e01f933e",
+      "bytes": 15928,
+      "exact_git_blob": true
+    },
+    {
+      "path": "START_HERE_RU.md",
+      "git_blob": "b1b17c842c1200df9208bad319fa0435bd8b2801",
+      "sha256": "cdc7a2e80b77ff91a0f03c08101fa0394b537e126d0f96d763afee24c5cd76c4",
+      "bytes": 4729,
+      "exact_git_blob": true
+    }
+  ],
+  "user_scope_overrides": {
+    "no_local_sandbox": true,
+    "no_public_repo": true,
+    "no_deepseek_queue": true,
+    "no_run": true
+  },
+  "new_files_prefix": "reviews/qa74-21-20261206/",
+  "prohibited_write_prefixes": [
+    "inbox/",
+    "controls/",
+    "qa7417-requests/",
+    "qa7419-requests/",
+    ".github/workflows/",
+    "sandbox/",
+    "site-handler/"
+  ],
+  "workflow_count": 18,
+  "workflow_writes": 0,
+  "run_results_preserved": true
+}

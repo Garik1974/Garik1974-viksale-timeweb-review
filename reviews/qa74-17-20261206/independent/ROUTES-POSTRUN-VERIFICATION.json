@@ -1,0 +1,311 @@
+{
+  "schema": "viksale.qa7417.routes-postrun-verification/v1",
+  "checked_utc": "2026-12-06T05:32:54Z",
+  "status": "VERIFIED_BLOCKED_BEFORE_NATIVE_SCENARIO",
+  "independent_readback_status": "PASS_REPORTS_AND_FROZEN_SOURCE_MAP_CONSISTENT",
+  "run": {
+    "id": 47613284132,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "failure",
+    "event": "push",
+    "workflow_id": 442684915,
+    "job_id": 145967622080,
+    "execution_commit": "bd2965e9009e79192bbe2863d47a20a228ecf404",
+    "created_at": "2026-12-06T05:29:03Z",
+    "run_started_at": "2026-12-06T05:29:03Z",
+    "updated_at": "2026-12-06T05:30:27Z",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47613284132",
+    "results_commit": "2d391a367e331149f18fb9677e4abf989e967465",
+    "results_branch": "sandbox-results/run-47613284132-attempt-1"
+  },
+  "request": {
+    "path": "qa7417-requests/qa7417-adsrc-20261206-001.json",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/bd2965e9009e79192bbe2863d47a20a228ecf404/qa7417-requests/qa7417-adsrc-20261206-001.json",
+    "key": "request",
+    "bytes": 617,
+    "sha256": "6a9d972b91a6791997dfae641bb85f636168fe1b05d52fe724841969ecc6b3da",
+    "git_blob": "86681a9e5217bcdaafc57f493154d185985af4b9",
+    "preparation_commit": "deb57e9d3f1506446f93e24454520a903b705f45",
+    "maximum_attempts": 1,
+    "automatic_retries": false,
+    "bundle_sha256": "2f8f816257efc366235a4d33e62401f6b7a6f6ae402c76af7ab39ec30eb9bf82"
+  },
+  "execution": {
+    "status": "BLOCKED",
+    "case_status": "BLOCKED",
+    "return_code": 2,
+    "coordinator_timed_out": false,
+    "worker_error_type": "TimeoutError",
+    "worker_reason": "BOUNDED_SCENARIO_FAILURE",
+    "runtime_phase": "RUNTIME_READY_FOR_FIXTURE",
+    "started_utc": "2026-12-06T05:29:21.716556+00:00",
+    "finished_utc": "2026-12-06T05:30:20.735295+00:00",
+    "published_at_utc": "2026-12-06T05:30:21.183737+00:00"
+  },
+  "confirmed_first_blocker": {
+    "scope": "CUSTOMER_BROWSER_CONSTRUCTOR",
+    "actor": "customer",
+    "error_type": "TimeoutError",
+    "safe_label": "BOUNDED_SCENARIO_FAILURE",
+    "initialization_cleanup_confirmed": true,
+    "usable_browser_identity_receipt_present": false,
+    "exact_webdriver_command": "UNKNOWN_NOT_RECORDED",
+    "root_cause": "UNKNOWN_NOT_IN_PRIMARY_EVIDENCE",
+    "source_context": "Unchanged webdriver.py Browser.__init__ performs driver session and CDP initialization; raw defaults to50s. Primary cannot distinguish which command timed out.",
+    "no_application_request_before_failure": true
+  },
+  "environment": {
+    "configured": "Existing Ubuntu24 GitHub Actions / kernel loopback-only namespace / PHP CLI and web CGI / fresh private MySQL / headed Chrome attempted",
+    "component_and_image_pins_status": "PASS",
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "php_cli": "8.3.6",
+    "php_web_cgi": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "chrome_component": "158.0.8127.88",
+    "chromedriver_component": "158.0.8127.88",
+    "python": "3.12.3",
+    "browser_session_success_claim": false,
+    "network_namespace": {
+      "status": "PASS",
+      "different_from_dispatcher": true,
+      "interfaces": [
+        "lo"
+      ],
+      "loopback_up": true,
+      "non_loopback_interfaces": 0,
+      "default_routes": 0,
+      "routes_loopback_only": true,
+      "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+      "namespace_fingerprint": "7c868170fb6b03ce6257125492538200ad8ae6cfd345f11fc655b846911883dd",
+      "inherited_environment_keys": [
+        "LANG",
+        "LC_ALL",
+        "PATH",
+        "PYTHONDONTWRITEBYTECODE"
+      ]
+    }
+  },
+  "preconditions": {
+    "schema_complete_preflight": "PASS",
+    "schema_final": "PASS",
+    "private_cache_binding": {
+      "status": "PASS",
+      "variable": "VS_CACHE_DIR",
+      "owned_private_directory": true,
+      "canonical_within_owned_root": true,
+      "initial_city_cache_files": 0,
+      "native_postcommit_flush_scope": "OWNED_PRIVATE_VS_CITY_ONLY",
+      "private_config_and_process_environment_bound": true,
+      "application_source_changed": false,
+      "private_values_exported": false
+    },
+    "mail_preflight": "PASS",
+    "event_rows_preseeded": false,
+    "event_counts_before": {
+      "ads": 0,
+      "vs_addad_drafts": 0,
+      "vs_listing_ext": 0,
+      "vs_dash_ad_src": 0
+    },
+    "publication_consent_rows_before": 0,
+    "original_static_legal_reference_used": true,
+    "production_business_rows_used": false
+  },
+  "actual_route_observations": {
+    "application_gateway_requests": 0,
+    "application_gateway_rows": [],
+    "internal_cgi_preflight_requests": 1,
+    "internal_cgi_preflight_path": "/__qa746_preflight.php",
+    "customer_authenticated": false,
+    "staff_authenticated": false,
+    "customer_native_deliveries": 0,
+    "staff_native_deliveries": 0,
+    "schema_native_GET_count": 0,
+    "draft_POST_count": 0,
+    "publish_POST_count": 0,
+    "P59_Today_request_count": 0,
+    "existing_vsdAdSource_call_executed": "NOT_REACHED",
+    "SQL_source_group_comparison": "NOT_MEASURED",
+    "API_DOM_equality": "NOT_MEASURED",
+    "capture": "NOT_REACHED"
+  },
+  "source_integrity": {
+    "source_attachment": {
+      "status": "PASS",
+      "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "base_candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "base_candidate_files": 141,
+      "base_candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+      "base_candidate_bytes_changed": 0,
+      "base_141_all_exact": true,
+      "extended_native_files": 149,
+      "extended_native_tree_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9",
+      "additional_originals": [
+        {
+          "path": "public_html/lib/listings/VsListingRuntime.php",
+          "bytes": 2494,
+          "sha256": "f342b9e86bddbfbb1f70d940df084f478deeee69642872e17a5e611a6ab8b326"
+        },
+        {
+          "path": "public_html/api/v7/lk-addad.php",
+          "bytes": 6429,
+          "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223"
+        },
+        {
+          "path": "public_html/lib/listings/VsListingForm.php",
+          "bytes": 30637,
+          "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366"
+        },
+        {
+          "path": "public_html/lib/listings/VsListingPublish.php",
+          "bytes": 15508,
+          "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c"
+        },
+        {
+          "path": "public_html/api/v7/lk-addad-legacy-lib.php",
+          "bytes": 52677,
+          "sha256": "1c00ac4a236f1e2ed357a86c0f767688b4cf064457d8f903d9c1782c245887f1"
+        },
+        {
+          "path": "public_html/api/v7/lk-location.php",
+          "bytes": 33851,
+          "sha256": "10c9cf9ddbf8da82c52663c7b701357d2fadbfa3db160adc392cd6e2f0c0b58f"
+        },
+        {
+          "path": "public_html/lib/VsCitySuggest.php",
+          "bytes": 41212,
+          "sha256": "b1deabfcaa005d637e1b41cb434ca29c5e54e63a43e69ec940de100e389d75b7"
+        },
+        {
+          "path": "public_html/api/v7/addad_schemas.json",
+          "bytes": 17441,
+          "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914"
+        }
+      ],
+      "additional_originals_count": 8,
+      "synthetic_media_count": 1,
+      "runtime_files_including_synthetic_media": 150,
+      "source_map_sha256": "db43ebc2b672bc26a30c98d3fdaf07a45cef73223110264668b64e8d9496c2c9",
+      "native_event_hook_already_exists": true,
+      "new_hook_added": false,
+      "application_commit_created": false
+    },
+    "source_after_run": {
+      "files": 150,
+      "all_exact": true,
+      "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+    },
+    "extended_source_after": {
+      "base_141_all_exact": true,
+      "additional_eight_all_exact": true,
+      "extended_native_files": 149,
+      "extended_native_tree_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9",
+      "unchanged_synthetic_media_files": 1,
+      "observed_runtime_files": 150
+    },
+    "independent_comparison_to_local_frozen_SOURCE_MAP": "PASS",
+    "input_members_after_run_exact": true,
+    "product_changes_made_by_reviewer": 0
+  },
+  "artifact_readback": [
+    {
+      "path": "QA7417-EXECUTION.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/QA7417-EXECUTION.json",
+      "key": "primary",
+      "bytes": 3549,
+      "sha256": "4bf69e9c8c2fe5c68ede1904bd423a81c31f2fd0dd143c54cbce25cc3cc64c20",
+      "git_blob": "753b6586aa58dacac478a9676ed5594661d32a5d"
+    },
+    {
+      "path": "adsrc/QA7417-ADSRC.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/adsrc/QA7417-ADSRC.json",
+      "key": "worker",
+      "bytes": 33746,
+      "sha256": "17373e700611c9662de49a4ba09e53c6dcc9c1d5362f65d0d2a28d9b11ffaba3",
+      "git_blob": "19c069048ff66faa0f89214df176625cf5e8b8ab"
+    },
+    {
+      "path": "QA7417-NO-INSTALL-CAPABILITIES.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/QA7417-NO-INSTALL-CAPABILITIES.json",
+      "key": "capabilities",
+      "bytes": 3785,
+      "sha256": "7d726bc8fda1c21eb90e5faf77fc520a7dbd39154fe82974fa3db784c6001adb",
+      "git_blob": "8faae0b2147941f47bc345487c959bde676797e5"
+    },
+    {
+      "path": "PERSISTENCE_MANIFEST.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/PERSISTENCE_MANIFEST.json",
+      "key": "persistence",
+      "bytes": 1472,
+      "sha256": "aa3fec844f42b811a9aa3511ec7ca3168e1145e960d3b77904a4c983098062dc",
+      "git_blob": "a72cdf647a1137257f02cf7f570ae8cbfe5d5f6d"
+    }
+  ],
+  "readback_hash_check": {
+    "sha256_and_git_blob_independently_recomputed": true,
+    "primary_sha256_matches_persistence_and_capabilities": true,
+    "worker_sha256_matches_primary_and_persistence": true
+  },
+  "absent_artifacts": {
+    "native_probe_result": "ADSRC-NATIVE-RESULT.json NOT_CREATED_BECAUSE_PROBE_NOT_ENTERED",
+    "PNG_count": 0,
+    "adsrc_directory_exact_files": [
+      "QA7417-ADSRC.json"
+    ]
+  },
+  "output_audit": {
+    "status": "PASS",
+    "files": [
+      {
+        "path": "QA7417-ADSRC.json",
+        "bytes": 33746,
+        "sha256": "17373e700611c9662de49a4ba09e53c6dcc9c1d5362f65d0d2a28d9b11ffaba3"
+      }
+    ],
+    "excluded_files": 0,
+    "raw_outputs_published": false,
+    "unknown_outputs_removed_before_publisher": true
+  },
+  "cleanup": {
+    "worker": {
+      "native": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      },
+      "browsers_closed": true,
+      "browser_details": [],
+      "staging_removed": true,
+      "completed": true
+    },
+    "namespace": {
+      "residual_processes_before_cleanup": 0,
+      "forced_kill_count": 0,
+      "remaining_processes": 0
+    },
+    "owned_package_removed": true
+  },
+  "preserved": {
+    "ACT_01": "NOT_REPEATED",
+    "GROWTH_01": "NOT_EXECUTED",
+    "Timeweb": "HOLD_UNCHANGED",
+    "Timeweb_requests": 0,
+    "installations": 0,
+    "external_mail_sent": 0,
+    "real_payments": 0,
+    "new_run_or_retry_by_reviewer": false,
+    "application_or_SQL_or_runtime_executed_by_reviewer": false,
+    "source_or_harness_code_changed_by_reviewer": false
+  },
+  "remaining_input": {
+    "first": "Exact failing Browser initialization operation and bounded underlying cause are not present in preserved primary receipts.",
+    "next_step_scope": "Read existing saved diagnostics only. A second run, code change or re-execution was not performed and is not authorized by this verification task."
+  }
+}

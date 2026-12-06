@@ -1,0 +1,333 @@
+{
+  "schema": {
+    "assembly_contract_sha256": "1924d77e3ac375a20227d5771c55170dd63ae04ef0954ae039d90fff0de4fa38",
+    "preflight": {
+      "status": "PASS",
+      "fresh_baseline": true,
+      "application_requests_before_prepare": 0,
+      "new_tables_preexisted": false,
+      "publication_consent_rows_before": 0,
+      "owner_scope_verified": true,
+      "source_ddl_files": 27
+    },
+    "event_counts_before": {
+      "ads": 0,
+      "vs_addad_drafts": 0,
+      "vs_listing_ext": 0,
+      "vs_dash_ad_src": 0
+    },
+    "publication_consent_rows_before": 0,
+    "final": {
+      "status": "PASS",
+      "verified_utc": "2026-12-06T05:30:19.280160+00:00",
+      "contract_sha256": "1924d77e3ac375a20227d5771c55170dd63ae04ef0954ae039d90fff0de4fa38",
+      "expected_metadata_comparison": {
+        "status": "PASS",
+        "column_records_compared": 89,
+        "index_records_compared": 33,
+        "expected_contract": "COLUMN_TYPE_NULLABLE_DEFAULT_EXTRA_AND_COMPLETE_INDEX_LIST"
+      },
+      "schema_and_policy_fingerprints": {
+        "columns": "1a1d9743b84ec9625667f47098df58f300aec27fb82b0d1a09ab51abaa64458d",
+        "indexes": "2096b836b302de302bb568bd0cbbf842370e3cfb1afdd6d8215e4d50b51d168f",
+        "legal_triggers": "77cc5be763d4fbc8ae8d1affc0d7bd2861ce0c9fe32917a548e2b6b8fb14dd65",
+        "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+        "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+        "feature_policy": "16ac748dcea75ba32351173d79db33f93d30da8f68726561f8bc5b36eb987e8e"
+      },
+      "new_tables": [
+        "ads",
+        "categories",
+        "cities",
+        "geo_cities",
+        "geo_countries",
+        "vs_addad_drafts",
+        "vs_listing_ext",
+        "vs_dash_ad_src"
+      ],
+      "fixture_lookup_and_legal_contract": "PASS",
+      "native_role_and_auth_policy_preserved": true,
+      "cache_table_present": false,
+      "cache_behavior": "NATIVE_UNCACHED_FALLBACK",
+      "sus_min_feature_row_present": false,
+      "today_effective_min_source_expected": 0,
+      "today_effective_min_measured_by_schema_helper": false,
+      "problems_explicit_min_source": 6,
+      "new_act_tables": 0,
+      "growth_executed": false,
+      "production_schema_claim": false
+    },
+    "native_publication_SQL_compatibility_measured": false,
+    "all_source_event_counts_after_measured": false,
+    "explanation": "Only schema/static-input metadata and policy were measured; no native publication or source-hook path ran. Do not promote setup PASS to ADSRC PASS."
+  },
+  "reviewer": "act_chain",
+  "checked_at_utc": "2026-12-06T05:33:52.608103+00:00",
+  "review_status": "PASS_VERIFICATION_OF_BLOCKED_OUTCOME",
+  "scenario_status": "BLOCKED",
+  "run": {
+    "id": 47613284132,
+    "name": "QA74-17 isolated ADSRC without installations",
+    "head_sha": "bd2965e9009e79192bbe2863d47a20a228ecf404",
+    "run_number": 1,
+    "run_attempt": 1,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "failure",
+    "workflow_id": 442684915,
+    "created_at": "2026-12-06T05:29:03Z",
+    "updated_at": "2026-12-06T05:30:27Z",
+    "run_started_at": "2026-12-06T05:29:03Z",
+    "html_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47613284132"
+  },
+  "execution_commit": "bd2965e9009e79192bbe2863d47a20a228ecf404",
+  "preparation_commit": "deb57e9d3f1506446f93e24454520a903b705f45",
+  "result_commit": "2d391a367e331149f18fb9677e4abf989e967465",
+  "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/QA7417-EXECUTION.json",
+  "worker_primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/adsrc/QA7417-ADSRC.json",
+  "one_run_only": {
+    "same_execution_commit_runs": 1,
+    "run_number": 1,
+    "attempt": 1,
+    "new_request_files": 1,
+    "repeat_performed": false
+  },
+  "times": {
+    "actions_started_utc": "2026-12-06T05:29:03Z",
+    "coordinator_started_utc": "2026-12-06T05:29:21.716556+00:00",
+    "worker_started_utc": "2026-12-06T05:29:22.153811+00:00",
+    "worker_finished_utc": "2026-12-06T05:30:20.702474+00:00",
+    "coordinator_finished_utc": "2026-12-06T05:30:20.735295+00:00",
+    "actions_updated_completed_utc": "2026-12-06T05:30:27Z",
+    "actions_window_moscow": "2026-12-06 08:29:03–08:30:27 MSK"
+  },
+  "first_observed_stop": {
+    "recorded_reason": "BOUNDED_SCENARIO_FAILURE",
+    "error_type": "TimeoutError",
+    "recorded_runtime_phase": "RUNTIME_READY_FOR_FIXTURE",
+    "location": "Initial customer Browser.__init__; constructor did not return",
+    "customer_constructor_cleanup_confirmed": true,
+    "gateway_application_requests": 0,
+    "completed_native_logins": 0,
+    "precise_webdriver_command": "NOT_RECORDED",
+    "root_cause": "NOT_ESTABLISHED",
+    "source_boundary": "Unchanged webdriver.py Browser.__init__ performs new-session and CDP initialization through raw(timeout=50); constructor catches failure, closes owned browser resources and rethrows. Driver logs OFF to /dev/null. No claim that Chrome itself never started.",
+    "native_submission_attempts": 0,
+    "draft_posts": 0,
+    "publication_posts": 0,
+    "Today_requests": 0
+  },
+  "confirmed_passes": {
+    "component_version_image_pin_gate": true,
+    "network_namespace_loopback_only": {
+      "status": "PASS",
+      "different_from_dispatcher": true,
+      "interfaces": [
+        "lo"
+      ],
+      "loopback_up": true,
+      "non_loopback_interfaces": 0,
+      "default_routes": 0,
+      "routes_loopback_only": true,
+      "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+      "namespace_fingerprint": "7c868170fb6b03ce6257125492538200ad8ae6cfd345f11fc655b846911883dd",
+      "inherited_environment_keys": [
+        "LANG",
+        "LC_ALL",
+        "PATH",
+        "PYTHONDONTWRITEBYTECODE"
+      ]
+    },
+    "fresh_schema_assembly": true,
+    "schema_column_records": 89,
+    "schema_index_records": 33,
+    "schema_and_policy_before_after_exact": true,
+    "mail_CGI_preflight": "PASS",
+    "application_routes_exercised": false,
+    "source_runtime_files": 150,
+    "base_native_files": 141,
+    "original_additions": 8,
+    "synthetic_media": 1,
+    "all_source_bytes_exact": true,
+    "input_bundle_members_exact": 41,
+    "closed_receiver_deliveries": {
+      "auth_code": 0,
+      "login_code": 0
+    },
+    "role_and_auth_policy_unchanged": true,
+    "output_allowlist": "PASS",
+    "no_private_output_exclusions_needed": true
+  },
+  "environment": {
+    "prior_reference_run": 47595589351,
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "python": "3.12.3",
+    "component_versions": {
+      "php_cli": "PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)",
+      "php_cgi": "PHP 8.3.6 (cgi-fcgi) (built: Nov 18 2026 23:42:07)",
+      "mysql": "/usr/bin/mysql  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))",
+      "mysqld": "/usr/sbin/mysqld  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))",
+      "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+      "chrome": "Google Chrome 158.0.8127.88",
+      "chromedriver": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})"
+    },
+    "browser_session_version_receipt_available": false,
+    "PHP_CLI_CGI_preflight_version": "8.3.6",
+    "MySQL": "8.0.46-0ubuntu0.24.04.5",
+    "installations": 0,
+    "downloads": 0
+  },
+  "source": {
+    "candidate": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+    "base_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "upstream": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "extended_tree_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9",
+    "source_after_run": {
+      "files": 150,
+      "all_exact": true,
+      "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+    },
+    "input_bundle": {
+      "bytes": 294134,
+      "sha256": "2f8f816257efc366235a4d33e62401f6b7a6f6ae402c76af7ab39ec30eb9bf82",
+      "path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip"
+    },
+    "all_input_members_after_exact": true
+  },
+  "privacy": {
+    "canonical_reference_in_private_input": true,
+    "original_static_legal_reference_used": true,
+    "reference_sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25",
+    "reference_body_exported": false,
+    "production_business_rows_used": false,
+    "external_mail_sent": 0,
+    "real_payments": 0,
+    "Timeweb_requests": 0
+  },
+  "cleanup": {
+    "worker": {
+      "native": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      },
+      "browsers_closed": true,
+      "browser_details": [],
+      "staging_removed": true,
+      "completed": true
+    },
+    "failed_customer_constructor": [
+      {
+        "actor": "customer",
+        "cleanup_confirmed": true
+      }
+    ],
+    "case_namespace": {
+      "residual_processes_before_cleanup": 0,
+      "forced_kill_count": 0,
+      "remaining_processes": 0
+    },
+    "final_namespace": {
+      "residual_processes_before_cleanup": 0,
+      "forced_kill_count": 0,
+      "remaining_processes": 0
+    },
+    "owned_package_removed": true,
+    "owned_temp_paths_remaining_before_emergency": 0,
+    "emergency_roots_removed": 0,
+    "all_confirmed": true
+  },
+  "unreached_evidence": {
+    "native_result_JSON": false,
+    "SQL_API_DOM_equality": false,
+    "source_hook_registration": false,
+    "native_P59_card": false,
+    "screenshots": 0,
+    "paired_PNG_visual_review": "NOT_APPLICABLE_NO_PNG_CREATED"
+  },
+  "persistence": {
+    "status": "published",
+    "file_count": 5,
+    "bytes": 41198,
+    "verified_files": [
+      {
+        "path": "QA7417-EXECUTION.json",
+        "size_bytes": 3549,
+        "sha256": "4bf69e9c8c2fe5c68ede1904bd423a81c31f2fd0dd143c54cbce25cc3cc64c20",
+        "git_blob": "753b6586aa58dacac478a9676ed5594661d32a5d",
+        "exact": true
+      },
+      {
+        "path": "QA7417-NO-INSTALL-CAPABILITIES.json",
+        "size_bytes": 3785,
+        "sha256": "7d726bc8fda1c21eb90e5faf77fc520a7dbd39154fe82974fa3db784c6001adb",
+        "git_blob": "8faae0b2147941f47bc345487c959bde676797e5",
+        "exact": true
+      },
+      {
+        "path": "adsrc/QA7417-ADSRC.json",
+        "size_bytes": 33746,
+        "sha256": "17373e700611c9662de49a4ba09e53c6dcc9c1d5362f65d0d2a28d9b11ffaba3",
+        "git_blob": "19c069048ff66faa0f89214df176625cf5e8b8ab",
+        "exact": true
+      },
+      {
+        "path": "summary.json",
+        "size_bytes": 78,
+        "sha256": "9c072b4deef547bf9fd2c47321142a7a9c9eec4cac20c6cfc0163981d33266fe",
+        "git_blob": "3d34b1e53f2b21cd9f988b1e5c87a14c4986a7cf",
+        "exact": true
+      },
+      {
+        "path": "summary.md",
+        "size_bytes": 40,
+        "sha256": "4395ad0b10b4baffed1d908cd9900c9bcc0a6bd43295238c147309943508cd48",
+        "git_blob": "8e4da3db387e58a86ecbf0434e0650951d73d4ef",
+        "exact": true
+      }
+    ],
+    "artifact_only_count": 0,
+    "excluded_sensitive_count": 0,
+    "run_state": {
+      "run_id": "47613284132",
+      "run_attempt": 1,
+      "execution_status": "blocked",
+      "execute_step_outcome": "failure",
+      "status_source": "summary.json",
+      "summary_available": true,
+      "dispatch_report_available": false,
+      "source_commit": "bd2965e9009e79192bbe2863d47a20a228ecf404"
+    },
+    "artifact_metadata": {
+      "total_count": 1,
+      "artifacts": [
+        {
+          "id": 15972565549,
+          "name": "cloud-sandbox-task-results-47613284132",
+          "size_in_bytes": 12970,
+          "expired": false,
+          "digest": "sha256:954280dbdc22fad348cb605481bf3325c6e4c64f6b143b82700f9638c6215fcd",
+          "created_at": "2026-12-06T05:30:23Z",
+          "expires_at": "2027-03-06T05:29:03Z"
+        }
+      ]
+    }
+  },
+  "historical_outcomes_preserved": {
+    "QA7411_ACT_BLOCKED_result_commit": "32b96349b3347dbe5dbddfa05fefaa7f9a1af3ce",
+    "QA7412_ACT_PASS_result_commit": "c3749d27758bce7a4e99c730b710dc6ee28d2b73",
+    "ACT_repeated": false,
+    "GROWTH_executed": false,
+    "Timeweb": "HOLD"
+  },
+  "minimal_next_input": "Phase-specific bounded WebDriver-constructor diagnostic receipt is missing: new-session versus subsequent CDP command, elapsed time and owned process status, without session/cookie/body/profile export. No new runtime or retry was performed or authorized by this one-attempt task. Original guards and native scenario assertions must remain unchanged.",
+  "reviewer_new_app_or_SQL_runs": 0,
+  "reviewer_github_mutations": 0,
+  "reviewer_Timeweb_requests": 0
+}

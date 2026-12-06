@@ -1,0 +1,381 @@
+{
+  "schema": "viksale.qa7417.independent-remote-preparation-verification/v1",
+  "reviewer": "act_chain",
+  "checked_at_utc": "2026-12-06T05:27:58.524979+00:00",
+  "decision": "GO_SINGLE_ADSRC_REQUEST_FROM_EXACT_PREPARATION_COMMIT",
+  "preparation_commit": "deb57e9d3f1506446f93e24454520a903b705f45",
+  "parent": "faa78a3097c5f0344766952befcdf0f6eee362c1",
+  "preparation_time_utc": "2026-12-06T05:26:33Z",
+  "tree": "abe0d8671ac700e3d9af2d235375d659d4c3b865",
+  "changed_paths": 33,
+  "added": 33,
+  "modified": 0,
+  "deleted": 0,
+  "renamed": 0,
+  "requests_created": 0,
+  "local_frozen_review_unchanged_sha256": "da35c3f76926c5a5435a134dd1a4936c64f93f92b73954dd561a5f11ef521856",
+  "bundle": {
+    "bytes": 294134,
+    "sha256": "2f8f816257efc366235a4d33e62401f6b7a6f6ae402c76af7ab39ec30eb9bf82",
+    "git_blob": "42be6b2d572a8b52f5bc61015872e12cd9201602",
+    "fresh_remote_base64_decoded_bytes_equal_local": true
+  },
+  "fresh_remote_core_utf8_bytes_exact": [
+    "workflow",
+    "dispatcher",
+    "coordinator"
+  ],
+  "published_files": [
+    {
+      "path": ".github/workflows/qa7417-no-install.yml",
+      "bytes": 1235,
+      "sha256": "53abab9d05883105bf1c3d8e83e4d1b929d50b8d97df79ee9c79d891227ffc6c",
+      "git_blob": "c29b503db387437c587ca40dc6cbeaef68608bb3",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/GROWTH-READONLY.json",
+      "bytes": 6338,
+      "sha256": "308167c647a6f0fe89f0ef1203426ca45c6940004882e9f82866aeedf507d56b",
+      "git_blob": "e12d77eaeb9d9ce2146d280072ff4be4725d0686",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/harness/HARNESS-CHANGES.json",
+      "bytes": 6194,
+      "sha256": "3b840af06455f9b686a06fd8897110a1d9b9f9837ebedaee592567ae34eb089d",
+      "git_blob": "8b1307db3bfd01581da36f9ac6020f81f17a31c2",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/harness/SOURCE-MAP.json",
+      "bytes": 7803,
+      "sha256": "db43ebc2b672bc26a30c98d3fdaf07a45cef73223110264668b64e8d9496c2c9",
+      "git_blob": "ff00cf3d39632832448aa2a697fb5f59e9e3781d",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/harness/STATIC-REVIEW.json",
+      "bytes": 2883,
+      "sha256": "fee40c2782a7fbae580b42a2fabe78046ca55d6aa01143126d0db18eac76da1f",
+      "git_blob": "3f02cdada1021908b777302da140e81251411874",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/harness/adsrc_worker.py",
+      "bytes": 22041,
+      "sha256": "0ddaea39cbf7094f82c115372fcfeb818c47befb38b1e78cc4f87613d2b043d4",
+      "git_blob": "a17d206e553a0b594e3bb137a0cf550ab036efa4",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/harness/browser_probe.py",
+      "bytes": 58104,
+      "sha256": "248928722ce98683caf925ca5d7ae9bf6e14e1db80a18b445178b18b44db22ce",
+      "git_blob": "813dba3889b1ad06a440a81f308beb1717a50d73",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/harness/environment/baseline_shop_runtime.py",
+      "bytes": 12344,
+      "sha256": "f930388d9413cc9180b733900fd90f285400b4856a9732874582ced9ada78561",
+      "git_blob": "9d1abd3a2b9b4928ca270fe4f86e0d89a54e53e7",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/independent/FINAL-PREEXECUTION-REVIEW.json",
+      "bytes": 19975,
+      "sha256": "da35c3f76926c5a5435a134dd1a4936c64f93f92b73954dd561a5f11ef521856",
+      "git_blob": "5a5da6ff2645901e7cb6d26167a55ec5709732ef",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/independent/SOURCE-READBACK-VERIFICATION.json",
+      "bytes": 3747,
+      "sha256": "618c014fc1490409f60d9b081a9a5686fc95ef71c08a4304ec472666d56f1843",
+      "git_blob": "9f4a1333cdfb8b1b01b4595b2b6271818b8cacef",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/preparation/EXECUTION-PLAN.json",
+      "bytes": 6217,
+      "sha256": "181df37755ab0805f3c449f519491f7d03c1ab29dd2e56b60a877eed2a31930d",
+      "git_blob": "7502121f47e700b158e39056958f42257136f119",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/preparation/FILE-OWNERSHIP.json",
+      "bytes": 462,
+      "sha256": "fc9313f831c9749889ab6f0bc78b0c1d6136405ecc6532698e7196e1e5a2ba60",
+      "git_blob": "f6fd1b497a330b96b4470d4f26a2d4782fc233cf",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/preparation/FROZEN-PACKAGE.json",
+      "bytes": 10227,
+      "sha256": "683e3261a492d4eda773880712f0ccff4063545864f36db7aba5d45d605d0b1d",
+      "git_blob": "4f72259158da07d2fb76a50378ebaf816d223c2d",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/preparation/LOCAL-CAPABILITY.json",
+      "bytes": 794,
+      "sha256": "6e59af442f44ac6ffaa7a6ebe17a27652b574a2f3a41a859c668ae1dcd836051",
+      "git_blob": "ac24de146ea1d5994fb5e2e9130dce688ae7b115",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/preparation/PRIOR-ENVIRONMENT.json",
+      "bytes": 3044,
+      "sha256": "8b18bab2eb167f1c6a6f86ff1323e97bf74d178c386fa20cbee00b1e7ed88790",
+      "git_blob": "b4716f450dbf8d2f9a65f646c579caf4658ccfa1",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/preparation/RUN-DECISION.json",
+      "bytes": 1420,
+      "sha256": "326b18b989b6a770921a66d6c162a3ed78bb200e98501110fd88accb851f752b",
+      "git_blob": "4f76b8b722247647e6770fa785bb5c63e0da4da5",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/00-users-account-type.sql",
+      "bytes": 287,
+      "sha256": "05eb97dc960bf119420367ac18739dd9109f8e71257997be07f8117391148cf6",
+      "git_blob": "06e4320684fc5fdb36c9d8b005f764487f322d0e",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/01-ads-historical.sql",
+      "bytes": 2599,
+      "sha256": "14b6fea66d000ab91dca4d00df905873853d72fa0ec1f4e7da7548a152ef6aed",
+      "git_blob": "e06ac42eac84e92a23162d170599d76fb4fba3ba",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/02-lookups-test-fixture.sql",
+      "bytes": 1385,
+      "sha256": "e50dc99e4d426d024f70154ec18e85dd60a0d150b3ab209eb857a01146fa2444",
+      "git_blob": "5b6b1c05f26da8f7c14b581763053026e8ffbc23",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/03-native-publication-tables.sql",
+      "bytes": 3075,
+      "sha256": "58d98dffcb83b206d6368528e4749df02e895cdd352a4c4c1f5c8e50daed73e2",
+      "git_blob": "5500f01f16f0e5653304fbd508e2b85dba7ed8be",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/04-legal-editions.sql",
+      "bytes": 2050,
+      "sha256": "1a6b6805e41f63038ccabc46452b385a772bb4854128a95a0313d06709ccbb78",
+      "git_blob": "387603ae9c98fc3348963b7b9fee9379f9b2cf05",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/05-synthetic-inputs.sql",
+      "bytes": 815,
+      "sha256": "52ad51d920a0581fe133c696579b4a16740c5bd90e63cba53662c78d07453437",
+      "git_blob": "6b2f72bdbca847b7de46a18f087487b846f45a5f",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/FIXTURE-INPUTS.json",
+      "bytes": 2409,
+      "sha256": "7a8adf93595dbcf788fcdd14cb6afd93166bb35a3162dc002ceb12dcb41cd5c1",
+      "git_blob": "950ce46d66ecd04dc78deb9c00dc3d19dcac1daa",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/INPUT-PRIVACY-CONTRACT.json",
+      "bytes": 2274,
+      "sha256": "cd81dc530e4ba382ad457f0078d8045c9b000fd50cd9e9f6cc1b453a7fe2c7ae",
+      "git_blob": "976c53054b5b12ede5761e32424f49fe342ea204",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/MANIFEST.json",
+      "bytes": 4355,
+      "sha256": "c20a58f8f342f0e20dc34afbce25296f461501984a1a0703dd91f8c3c718aba8",
+      "git_blob": "59ffa34e2f6a012c48facb4d435b4b3b7211abee",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/README.md",
+      "bytes": 17690,
+      "sha256": "ddaccf05c101fac11254db52ad6fcdd6aa02445f268f7331be2ab01f7f50c8c9",
+      "git_blob": "699409b2518bd71dce814c530624b45ff4df6f32",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/SCHEMA-CONTRACT.json",
+      "bytes": 41034,
+      "sha256": "1924d77e3ac375a20227d5771c55170dd63ae04ef0954ae039d90fff0de4fa38",
+      "git_blob": "d9aac57d90b5fe82a1c106d5f8f815e122a598f0",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/STATIC-VERIFICATION.json",
+      "bytes": 2789,
+      "sha256": "0e66a4cae176f5948cf43c8893df6bce2c3a40f366623649bff6b1a13cffb6e2",
+      "git_blob": "7c24f9072f9cae9f07fd123df242cb3a4136eb09",
+      "readback_exact": true
+    },
+    {
+      "path": "reviews/qa74-17-20261206/schema/schema_runtime.py",
+      "bytes": 23750,
+      "sha256": "3e2f79bbc3ac31f083aabf95f63bacd608bbc5da1c3a3794be77cf1ada148546",
+      "git_blob": "22e1311b5aa15ca3c176cfb3081fe2f691ff2ebd",
+      "readback_exact": true
+    },
+    {
+      "path": "uploads/qa7417-checks-20261206-001/MANIFEST.json",
+      "bytes": 9933,
+      "sha256": "9e21b5d441495ff23e7f797abab50241e29636946fb115bb4a42bf0eca4d626c",
+      "git_blob": "9c1dca5c4976c293703ef8a729db79e818744ca1",
+      "readback_exact": true
+    },
+    {
+      "path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip",
+      "bytes": 294134,
+      "sha256": "2f8f816257efc366235a4d33e62401f6b7a6f6ae402c76af7ab39ec30eb9bf82",
+      "git_blob": "42be6b2d572a8b52f5bc61015872e12cd9201602",
+      "readback_exact": true
+    },
+    {
+      "path": "uploads/qa7417-runtime-20261206-001/dispatch.py",
+      "bytes": 10065,
+      "sha256": "1af040ed6be509bd0e68f5dff971ef8539d603adb6bb13ab76df8d088681d95b",
+      "git_blob": "b3f58595d98527290ff14b6efbc1294168c06b10",
+      "readback_exact": true
+    },
+    {
+      "path": "uploads/qa7417-runtime-20261206-001/run_cases.py",
+      "bytes": 16834,
+      "sha256": "e7a09b7213c09642b7f973b53ced9f45cc1b8540d56e7e340a77341ff3ff68b0",
+      "git_blob": "8ab6b22ed2dd7101ba85788e41edb4479beb2374",
+      "readback_exact": true
+    }
+  ],
+  "existing_workflows": [
+    {
+      "path": ".github/workflows/cloud-sandbox-control.yml",
+      "old_sha": "384a33be55ca4f1a1ff1478442eefb8f8d9d5149",
+      "new_sha": "384a33be55ca4f1a1ff1478442eefb8f8d9d5149",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-dispatch.yml",
+      "old_sha": "553f924250ec5aed4ac7eb832ab678e30c4c7526",
+      "new_sha": "553f924250ec5aed4ac7eb832ab678e30c4c7526",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-dynamic-worker.yml",
+      "old_sha": "b140216f86606b716dc39130d247bdfb2097a87f",
+      "new_sha": "b140216f86606b716dc39130d247bdfb2097a87f",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-functional-worker.yml",
+      "old_sha": "ce768df0cc0b7ddd9e07d70c28d395f03f57668c",
+      "new_sha": "ce768df0cc0b7ddd9e07d70c28d395f03f57668c",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-queue-api.yml",
+      "old_sha": "6bc110014825cc5a8a63d18c301a160e4e34b390",
+      "new_sha": "6bc110014825cc5a8a63d18c301a160e4e34b390",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-setup-check.yml",
+      "old_sha": "b4a0f5957293ed5e85183be02f781696d26cccd9",
+      "new_sha": "b4a0f5957293ed5e85183be02f781696d26cccd9",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/python-chrome-automation-test.yml",
+      "old_sha": "ae068e772b1fd2034acfaecd3ac136dc873b8f66",
+      "new_sha": "ae068e772b1fd2034acfaecd3ac136dc873b8f66",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/qa7410-no-install.yml",
+      "old_sha": "70b1a10f2104a149674b1b46939e4c5732091a3d",
+      "new_sha": "70b1a10f2104a149674b1b46939e4c5732091a3d",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/qa7411-no-install.yml",
+      "old_sha": "a0432c19474580484a67877a4bfa5506da61e7aa",
+      "new_sha": "a0432c19474580484a67877a4bfa5506da61e7aa",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/qa748-no-install.yml",
+      "old_sha": "f4e8d4b3438e36961a41e64a25a8988ec6028377",
+      "new_sha": "f4e8d4b3438e36961a41e64a25a8988ec6028377",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/runner-smoke-test.yml",
+      "old_sha": "9802a41669e25f60c59368e17e662b037543d5ad",
+      "new_sha": "9802a41669e25f60c59368e17e662b037543d5ad",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-filesystem-matrix.yml",
+      "old_sha": "d786d66e69ca90fb93242ccdd1f4a71b20bd845d",
+      "new_sha": "d786d66e69ca90fb93242ccdd1f4a71b20bd845d",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-filesystem-test.yml",
+      "old_sha": "346766d3935d91b9eeb53ce425a6b30db59a7bbf",
+      "new_sha": "346766d3935d91b9eeb53ce425a6b30db59a7bbf",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-isolation-test.yml",
+      "old_sha": "6732e9f07a56eef06c7d7838f40edeed2eef56db",
+      "new_sha": "6732e9f07a56eef06c7d7838f40edeed2eef56db",
+      "exact": true
+    },
+    {
+      "path": ".github/workflows/windows-job-object-isolation-test.yml",
+      "old_sha": "bf9a0aa50bee7a098243298519dc34b9bbf1b037",
+      "new_sha": "bf9a0aa50bee7a098243298519dc34b9bbf1b037",
+      "exact": true
+    }
+  ],
+  "workflow_collision": {
+    "existing_workflows_byte_identity_by_git_blob": 15,
+    "new_workflows": 1,
+    "total_workflows": 16,
+    "preparation_changed_paths_matching_any_push_filter": 0,
+    "single_request_matching_old_push_filters": 0,
+    "single_request_matching_new_push_filter": 1,
+    "new_workflow_manual_or_workflow_run_triggers": 0
+  },
+  "publisher": {
+    "path": "sandbox/publish_results.py",
+    "git_blob": "86759eb554fcef99bd1e7e564ff45dd5bbf813cd",
+    "unchanged": true
+  },
+  "allowed_trigger": {
+    "only_added_path": "qa7417-requests/qa7417-adsrc-20261206-001.json",
+    "parent_required": "deb57e9d3f1506446f93e24454520a903b705f45",
+    "entry_sha256": "e7a09b7213c09642b7f973b53ced9f45cc1b8540d56e7e340a77341ff3ff68b0",
+    "bundle_sha256": "2f8f816257efc366235a4d33e62401f6b7a6f6ae402c76af7ab39ec30eb9bf82",
+    "event": "push",
+    "attempt": 1,
+    "maximum_runs": 1,
+    "automatic_retries": 0
+  },
+  "outcome": "No runtime PASS claimed; unique execution/result/cleanup verification still required",
+  "reviewer_application_or_SQL_executions": 0,
+  "reviewer_github_mutations": 0,
+  "Timeweb": "HOLD"
+}

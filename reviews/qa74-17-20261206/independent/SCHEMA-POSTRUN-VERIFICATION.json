@@ -1,0 +1,508 @@
+{
+  "schema": {
+    "initial_status": "PASS",
+    "initial_checked_utc": "2026-12-06T05:29:27.716669+00:00",
+    "final_status": "PASS",
+    "final_checked_utc": "2026-12-06T05:30:19.280160+00:00",
+    "contract_sha256": "1924d77e3ac375a20227d5771c55170dd63ae04ef0954ae039d90fff0de4fa38",
+    "new_tables": [
+      "ads",
+      "categories",
+      "cities",
+      "geo_cities",
+      "geo_countries",
+      "vs_addad_drafts",
+      "vs_listing_ext",
+      "vs_dash_ad_src"
+    ],
+    "expected_metadata_comparison": {
+      "status": "PASS",
+      "column_records_compared": 89,
+      "index_records_compared": 33,
+      "expected_contract": "COLUMN_TYPE_NULLABLE_DEFAULT_EXTRA_AND_COMPLETE_INDEX_LIST"
+    },
+    "sql_ledger": [
+      {
+        "path": "00-users-account-type.sql",
+        "bytes": 287,
+        "sha256": "05eb97dc960bf119420367ac18739dd9109f8e71257997be07f8117391148cf6"
+      },
+      {
+        "path": "01-ads-historical.sql",
+        "bytes": 2599,
+        "sha256": "14b6fea66d000ab91dca4d00df905873853d72fa0ec1f4e7da7548a152ef6aed"
+      },
+      {
+        "path": "02-lookups-test-fixture.sql",
+        "bytes": 1385,
+        "sha256": "e50dc99e4d426d024f70154ec18e85dd60a0d150b3ab209eb857a01146fa2444"
+      },
+      {
+        "path": "03-native-publication-tables.sql",
+        "bytes": 3075,
+        "sha256": "58d98dffcb83b206d6368528e4749df02e895cdd352a4c4c1f5c8e50daed73e2"
+      },
+      {
+        "path": "04-legal-editions.sql",
+        "bytes": 2050,
+        "sha256": "1a6b6805e41f63038ccabc46452b385a772bb4854128a95a0313d06709ccbb78"
+      },
+      {
+        "path": "05-synthetic-inputs.sql",
+        "bytes": 815,
+        "sha256": "52ad51d920a0581fe133c696579b4a16740c5bd90e63cba53662c78d07453437"
+      }
+    ],
+    "baseline_source_ddl_files": 27,
+    "baseline_auth_create_tables": 5,
+    "initial_event_counts": {
+      "ads": 0,
+      "vs_addad_drafts": 0,
+      "vs_listing_ext": 0,
+      "vs_dash_ad_src": 0
+    },
+    "publication_consent_rows_before": 0,
+    "schema_and_policy_fingerprints_before": {
+      "columns": "1a1d9743b84ec9625667f47098df58f300aec27fb82b0d1a09ab51abaa64458d",
+      "indexes": "2096b836b302de302bb568bd0cbbf842370e3cfb1afdd6d8215e4d50b51d168f",
+      "legal_triggers": "77cc5be763d4fbc8ae8d1affc0d7bd2861ce0c9fe32917a548e2b6b8fb14dd65",
+      "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+      "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+      "feature_policy": "16ac748dcea75ba32351173d79db33f93d30da8f68726561f8bc5b36eb987e8e"
+    },
+    "schema_and_policy_fingerprints_after": {
+      "columns": "1a1d9743b84ec9625667f47098df58f300aec27fb82b0d1a09ab51abaa64458d",
+      "indexes": "2096b836b302de302bb568bd0cbbf842370e3cfb1afdd6d8215e4d50b51d168f",
+      "legal_triggers": "77cc5be763d4fbc8ae8d1affc0d7bd2861ce0c9fe32917a548e2b6b8fb14dd65",
+      "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+      "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+      "feature_policy": "16ac748dcea75ba32351173d79db33f93d30da8f68726561f8bc5b36eb987e8e"
+    },
+    "fingerprint_delta_count": 0,
+    "lookup_and_legal_contract": "PASS",
+    "table_inventory": {
+      "full_runtime_table_inventory_persisted": false,
+      "full_runtime_table_total_claimed": null,
+      "static_create_inventory_only": {
+        "baseline": 65,
+        "adsrc_additions": 8,
+        "total": 73
+      },
+      "note": "27 DDL files are not 27 tables. The earlier parent value23 was corrected and is not an acceptance gate."
+    },
+    "cache": {
+      "table_present": false,
+      "behavior": "NATIVE_UNCACHED_FALLBACK",
+      "ttl_runtime_claim": false,
+      "flush_or_wait_used": false
+    },
+    "threshold": {
+      "feature_row_present": false,
+      "source_expected_today_min": 0,
+      "native_today_executed": false,
+      "actual_effective_min_runtime_measured": false,
+      "unchanged_function_default": 5,
+      "problems_explicit_source_min": 6
+    },
+    "new_act_tables": 0,
+    "growth_operations": 0,
+    "production_schema_claim": false
+  },
+  "status": "BLOCKED",
+  "evidence_integrity_status": "PASS",
+  "schema_fixture_receipt_status": "PASS",
+  "adsrc_end_to_end_status": "BLOCKED_NOT_REACHED",
+  "review_method": "Read-only comparison of immutable GitHub artifacts, input Git blob identity, local frozen package bytes and published receipts. No SQL, application or browser execution during review.",
+  "reviewer_scope": {
+    "schema_input_author": true,
+    "run_executor": false,
+    "frozen_files_changed_after_run": false,
+    "only_new_report": "schema/POSTRUN-VERIFICATION.json"
+  },
+  "run": {
+    "id": 47613284132,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "failure",
+    "workflow_id": 442684915,
+    "job_id": 145967622080,
+    "created_utc": "2026-12-06T05:29:03Z",
+    "started_utc": "2026-12-06T05:29:03Z",
+    "updated_utc": "2026-12-06T05:30:27Z",
+    "execution_started_utc": "2026-12-06T05:29:21.716556+00:00",
+    "execution_finished_utc": "2026-12-06T05:30:20.735295+00:00",
+    "checkout_commit": "bd2965e9009e79192bbe2863d47a20a228ecf404",
+    "preparation_commit": "deb57e9d3f1506446f93e24454520a903b705f45",
+    "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+    "result_commit": "2d391a367e331149f18fb9677e4abf989e967465",
+    "result_branch": "sandbox-results/run-47613284132-attempt-1",
+    "published_utc": "2026-12-06T05:30:21.183737+00:00",
+    "run_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47613284132"
+  },
+  "primary_sources": {
+    "execution": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/QA7417-EXECUTION.json",
+    "native_case": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/adsrc/QA7417-ADSRC.json",
+    "capabilities": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/QA7417-NO-INSTALL-CAPABILITIES.json",
+    "persistence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/PERSISTENCE_MANIFEST.json"
+  },
+  "artifact_integrity": {
+    "persisted_files": [
+      {
+        "path": "QA7417-EXECUTION.json",
+        "bytes": 3549,
+        "sha256": "4bf69e9c8c2fe5c68ede1904bd423a81c31f2fd0dd143c54cbce25cc3cc64c20",
+        "git_blob": "753b6586aa58dacac478a9676ed5594661d32a5d",
+        "match": true
+      },
+      {
+        "path": "QA7417-NO-INSTALL-CAPABILITIES.json",
+        "bytes": 3785,
+        "sha256": "7d726bc8fda1c21eb90e5faf77fc520a7dbd39154fe82974fa3db784c6001adb",
+        "git_blob": "8faae0b2147941f47bc345487c959bde676797e5",
+        "match": true
+      },
+      {
+        "path": "adsrc/QA7417-ADSRC.json",
+        "bytes": 33746,
+        "sha256": "17373e700611c9662de49a4ba09e53c6dcc9c1d5362f65d0d2a28d9b11ffaba3",
+        "git_blob": "19c069048ff66faa0f89214df176625cf5e8b8ab",
+        "match": true
+      },
+      {
+        "path": "summary.json",
+        "bytes": 78,
+        "sha256": "9c072b4deef547bf9fd2c47321142a7a9c9eec4cac20c6cfc0163981d33266fe",
+        "git_blob": "3d34b1e53f2b21cd9f988b1e5c87a14c4986a7cf",
+        "match": true
+      },
+      {
+        "path": "summary.md",
+        "bytes": 40,
+        "sha256": "4395ad0b10b4baffed1d908cd9900c9bcc0a6bd43295238c147309943508cd48",
+        "git_blob": "8e4da3db387e58a86ecbf0434e0650951d73d4ef",
+        "match": true
+      }
+    ],
+    "input_bundle": {
+      "bytes": 294134,
+      "sha256": "2f8f816257efc366235a4d33e62401f6b7a6f6ae402c76af7ab39ec30eb9bf82",
+      "git_blob": "42be6b2d572a8b52f5bc61015872e12cd9201602",
+      "remote_blob_and_local_bytes_match": true,
+      "zip_members": 42,
+      "manifest_keys": [
+        "schema",
+        "selected_cases",
+        "candidate_commit",
+        "candidate_tree_sha256",
+        "source_repository",
+        "source_revision",
+        "extended_native_tree_sha256",
+        "application_files_modified",
+        "original_native_additions",
+        "canonical_reference_in_private_input",
+        "canonical_reference_classification",
+        "production_business_rows_used",
+        "source_event_seeded",
+        "native_metric_hook_added",
+        "ACT_executed",
+        "GROWTH_executed",
+        "Timeweb",
+        "runtime_owner_root",
+        "input_owner_root",
+        "files"
+      ]
+    },
+    "schema_package_members": [
+      {
+        "path": "schema/00-users-account-type.sql",
+        "sha256": "05eb97dc960bf119420367ac18739dd9109f8e71257997be07f8117391148cf6",
+        "bytes": 287,
+        "frozen_match": true
+      },
+      {
+        "path": "schema/01-ads-historical.sql",
+        "sha256": "14b6fea66d000ab91dca4d00df905873853d72fa0ec1f4e7da7548a152ef6aed",
+        "bytes": 2599,
+        "frozen_match": true
+      },
+      {
+        "path": "schema/02-lookups-test-fixture.sql",
+        "sha256": "e50dc99e4d426d024f70154ec18e85dd60a0d150b3ab209eb857a01146fa2444",
+        "bytes": 1385,
+        "frozen_match": true
+      },
+      {
+        "path": "schema/03-native-publication-tables.sql",
+        "sha256": "58d98dffcb83b206d6368528e4749df02e895cdd352a4c4c1f5c8e50daed73e2",
+        "bytes": 3075,
+        "frozen_match": true
+      },
+      {
+        "path": "schema/04-legal-editions.sql",
+        "sha256": "1a6b6805e41f63038ccabc46452b385a772bb4854128a95a0313d06709ccbb78",
+        "bytes": 2050,
+        "frozen_match": true
+      },
+      {
+        "path": "schema/05-synthetic-inputs.sql",
+        "sha256": "52ad51d920a0581fe133c696579b4a16740c5bd90e63cba53662c78d07453437",
+        "bytes": 815,
+        "frozen_match": true
+      },
+      {
+        "path": "schema/SCHEMA-CONTRACT.json",
+        "sha256": "1924d77e3ac375a20227d5771c55170dd63ae04ef0954ae039d90fff0de4fa38",
+        "bytes": 41034,
+        "frozen_match": true
+      },
+      {
+        "path": "schema/FIXTURE-INPUTS.json",
+        "sha256": "7a8adf93595dbcf788fcdd14cb6afd93166bb35a3162dc002ceb12dcb41cd5c1",
+        "bytes": 2409,
+        "frozen_match": true
+      },
+      {
+        "path": "schema/INPUT-PRIVACY-CONTRACT.json",
+        "sha256": "cd81dc530e4ba382ad457f0078d8045c9b000fd50cd9e9f6cc1b453a7fe2c7ae",
+        "bytes": 2274,
+        "frozen_match": true
+      },
+      {
+        "path": "schema/schema_runtime.py",
+        "sha256": "3e2f79bbc3ac31f083aabf95f63bacd608bbc5da1c3a3794be77cf1ada148546",
+        "bytes": 23750,
+        "frozen_match": true
+      }
+    ],
+    "legal_reference": {
+      "bytes": 7288,
+      "sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25",
+      "present_once": true
+    },
+    "source_readback_excluded": true
+  },
+  "cross_checks": {
+    "all_manifest_members_verified": 41,
+    "zip_members_including_manifest": 42,
+    "payload_manifest_sha256": "9e21b5d441495ff23e7f797abab50241e29636946fb115bb4a42bf0eca4d626c",
+    "schema_sql_ledger_matches": true,
+    "baseline27_ddl_ledger_matches": true,
+    "schema_fingerprints_before_after_equal": true,
+    "worker_policy_fingerprints_before_after_equal": true,
+    "full_legal_body_hex_base64_not_in_persisted_outputs": true,
+    "native_probe_file_present": false,
+    "png_artifacts": 0
+  },
+  "stage_matrix": [
+    {
+      "stage": "Pinned candidate141 + eight original sources",
+      "status": "PASS",
+      "evidence": "source_attachment and extended_source_after"
+    },
+    {
+      "stage": "Installed-component inventory and CLI capabilities",
+      "status": "PASS",
+      "evidence": "capabilities.status=PASS; no-install report overall BLOCKED reflects the case"
+    },
+    {
+      "stage": "Owned fresh MySQL / schema and fixture preparation",
+      "status": "PASS",
+      "evidence": "adsrc_schema,89column/33index compare,zero events"
+    },
+    {
+      "stage": "Closed PHP-CGI mail preflight and private cache binding",
+      "status": "PASS",
+      "evidence": "mail_preflight.status=PASS; private_cache_binding.status=PASS"
+    },
+    {
+      "stage": "Customer headed browser/session initialization",
+      "status": "BLOCKED",
+      "evidence": "browser_initialization_failures customer; TimeoutError; cleanup_confirmed true"
+    },
+    {
+      "stage": "Native customer or staff login",
+      "status": "NOT_REACHED",
+      "evidence": "completed_native_logins false/false; delivered auth/login codes0/0"
+    },
+    {
+      "stage": "Native draft and publish",
+      "status": "NOT_REACHED",
+      "evidence": "gateway requests0; no native-probe result"
+    },
+    {
+      "stage": "Native ad source event and ownership/time/HMAC correlation",
+      "status": "NOT_REACHED",
+      "evidence": "only pre-event SQL zero baseline exists"
+    },
+    {
+      "stage": "Suspicious UID/net SQL=API=DOM and native crops",
+      "status": "NOT_REACHED",
+      "evidence": "no Today request/API/DOM/native-probe receipt; no PNG"
+    },
+    {
+      "stage": "Final schema/policy/source preservation and cleanup",
+      "status": "PASS",
+      "evidence": "schema_final,policy_preservation,extended_source_after,cleanup and namespace receipts"
+    }
+  ],
+  "stop": {
+    "primary_reason": "BOUNDED_SCENARIO_FAILURE",
+    "error_type": "TimeoutError",
+    "reported_phase": "SYNTHETIC_PRINCIPAL_AND_PRIVATE_CONFIG",
+    "runtime_phase": "RUNTIME_READY_FOR_FIXTURE",
+    "location_from_observed_failure": "CUSTOMER_BROWSER_INITIALIZATION",
+    "browser_initialization_failures": [
+      {
+        "actor": "customer",
+        "cleanup_confirmed": true
+      }
+    ],
+    "business_failure_claim": false,
+    "root_cause": "NOT_ESTABLISHED_BY_SAVED_SANITIZED_ARTIFACTS",
+    "scope_note": "TimeoutError and failed customer browser initialization are confirmed. The exact blocking operation or Chrome/driver cause is not exported."
+  },
+  "source_preservation": {
+    "base_candidate_changed_files": 0,
+    "base_141_all_exact": true,
+    "additional_eight_all_exact": true,
+    "extended_native_files": 149,
+    "extended_native_tree_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9",
+    "synthetic_media_files": 1
+  },
+  "policy_preservation": {
+    "status": "PASS",
+    "before": {
+      "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+      "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+      "feature_policy": "5688f58422c9943b6b8becaec54a02674b7ef504c258d83163c77e8689e0b28e"
+    },
+    "after": {
+      "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+      "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+      "feature_policy": "5688f58422c9943b6b8becaec54a02674b7ef504c258d83163c77e8689e0b28e"
+    },
+    "exact_QA748_auth_fixture_reused": true,
+    "staff_role": "moderator",
+    "original_owner_device_claim": false
+  },
+  "policy_hash_coverage_note": "The worker hashes all feature.% rows; schema helper hashes its fixed auth/feature allowlist. Equalities are checked within each before/after scope; these two different feature hashes are not compared to each other.",
+  "privacy": {
+    "legal_reference": {
+      "type": "ORIGINAL_STATIC_LEGAL_REFERENCE",
+      "version": "2026-10-10",
+      "bytes": 7288,
+      "sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25",
+      "memory_only_statement_sha256": "c09e636a9bb9cf6f4d6250d71023693db780eac832db902a7a5c649984982240",
+      "body_exported": false,
+      "body_copied_to_webroot": false,
+      "fictional_source_constant_claim": false
+    },
+    "source_classification": {
+      "classification": "ORIGINAL_STATIC_LEGAL_REFERENCE",
+      "synthetic": false,
+      "repackaged_input": true,
+      "runtime_webroot_included": false,
+      "result_body_exported": false,
+      "reference_sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25"
+    },
+    "legacy_flag_scope": "Inherited false describes the141 source assembly only; one original static legal reference is a separate declared input",
+    "full_legal_body_hex_base64_not_found_in_saved_outputs": true,
+    "source_readback_not_packaged": true,
+    "raw_outputs_published": false,
+    "png_artifacts": 0,
+    "credentials_tokens_otps_or_raw_logs_exported_claim": false,
+    "all_source_constants_fictional_claim": false
+  },
+  "native_observations": {
+    "native_http_requests": 1,
+    "native_http_paths": [
+      {
+        "path": "/__qa746_preflight.php",
+        "status": 200,
+        "customer_authenticated": false,
+        "staff_authenticated": false
+      }
+    ],
+    "application_gateway_requests": 0,
+    "browser_receipts_count": 0,
+    "successful_native_logins": {
+      "auth_code": false,
+      "login_code": false
+    },
+    "native_auth_deliveries": {
+      "auth_code": 0,
+      "login_code": 0
+    },
+    "native_draft_requests_observed": 0,
+    "native_publish_requests_observed": 0,
+    "native_probe_result_persisted": false,
+    "final_ads_event_counts": "NOT_PERSISTED; do not infer a final SQL count from unrelated commerce postconditions",
+    "unrelated_commerce_postconditions": {
+      "orders": [],
+      "counts": {
+        "orders": 0,
+        "items": 0,
+        "checkouts": 0,
+        "reserved_units": 0
+      },
+      "concurrency_test_repeated": false,
+      "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+    },
+    "scope_note": "Native API submission and scenario_count fields in the primary describe intended scenario configuration, not completed authentication/publication."
+  },
+  "cleanup": {
+    "case": {
+      "native": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      },
+      "browsers_closed": true,
+      "browser_details": [],
+      "staging_removed": true,
+      "completed": true
+    },
+    "failed_browser_initialization_cleanup_confirmed": true,
+    "namespace": {
+      "residual_processes_before_cleanup": 0,
+      "forced_kill_count": 0,
+      "remaining_processes": 0
+    },
+    "owned_paths_remaining_before_cleanup": 0,
+    "emergency_private_roots_removed": 0,
+    "emergency_private_roots_remaining": 0,
+    "final_namespace": {
+      "residual_processes_before_cleanup": 0,
+      "forced_kill_count": 0,
+      "remaining_processes": 0
+    },
+    "owned_package_removed": true
+  },
+  "acceptance_scope": {
+    "required": "Only native suspicious UID/net groups SQL=API=DOM for ADSRC; no new ACT or other Today metric assertions",
+    "expected_if_reached": {
+      "uid_groups": 1,
+      "net_groups": 1,
+      "events_per_group": 1
+    },
+    "actual_comparison": "NOT_REACHED",
+    "ads_today_ads_moder_hour_array": "Observation only; not asserted and no actual observation obtained",
+    "schema_pass_is_not_adsrc_pass": true
+  },
+  "next_open_input": {
+    "name": "Successful legitimate native headed browser/session bootstrap in the same approved isolated context",
+    "diagnostic_gap": "Saved result lacks the precise browser/session creation substage and sanitized underlying timeout diagnostic",
+    "action_taken_after_run": "Read-only verification only; no repair, retry or second execution"
+  },
+  "preservation": {
+    "ACT_repeated": false,
+    "GROWTH_executed": false,
+    "old_results_changed": false,
+    "timeweb_requests": 0,
+    "installations": 0,
+    "external_mail_sent": 0,
+    "Timeweb": "HOLD"
+  },
+  "reviewed_utc": "2026-12-06T05:36:44.088210+00:00"
+}

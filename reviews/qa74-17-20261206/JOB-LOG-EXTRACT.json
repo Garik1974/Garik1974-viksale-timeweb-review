@@ -1,0 +1,28 @@
+{
+  "schema": "viksale.qa7417.bounded-job-log-extract/v1",
+  "run_id": 47613284132,
+  "job_id": 145967622080,
+  "execution_commit": "bd2965e9009e79192bbe2863d47a20a228ecf404",
+  "source_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47613284132/job/145967622080",
+  "selection": "OS/image, invocation, terminal status/exit, private publication/artifact confirmation only",
+  "raw_job_log_republished": false,
+  "lines": [
+    "2026-12-06T05:29:08.2444137Z ##[group]Operating System",
+    "2026-12-06T05:29:08.2444577Z Ubuntu",
+    "2026-12-06T05:29:08.2446462Z Image: ubuntu-24.04",
+    "2026-12-06T05:29:08.2446849Z Version: 20261129.29.1",
+    "2026-12-06T05:29:08.2447750Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md",
+    "2026-12-06T05:29:08.2448985Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29",
+    "2026-12-06T05:29:09.9407825Z Complete job name: QA74-17 one native ADSRC scenario",
+    "2026-12-06T05:29:15.0943805Z ##[group]Run python3 uploads/qa7417-runtime-20261206-001/dispatch.py",
+    "2026-12-06T05:29:15.0944302Z python3 uploads/qa7417-runtime-20261206-001/dispatch.py",
+    "2026-12-06T05:30:20.7445053Z {\"status\": \"BLOCKED\", \"installations\": 0}",
+    "2026-12-06T05:30:20.7512717Z ##[error]Process completed with exit code 2.",
+    "2026-12-06T05:30:22.4539907Z PERSISTENT_RESULTS_BRANCH=sandbox-results/run-47613284132-attempt-1",
+    "2026-12-06T05:30:22.4541069Z PERSISTENT_RESULTS_PATH=persistent-results/47613284132/",
+    "2026-12-06T05:30:23.0585232Z Uploading artifact: cloud-sandbox-task-results-47613284132.zip",
+    "2026-12-06T05:30:24.1590468Z Artifact cloud-sandbox-task-results-47613284132 successfully finalized. Artifact ID 15972565549",
+    "2026-12-06T05:30:24.1591554Z Artifact cloud-sandbox-task-results-47613284132 has been successfully uploaded! Final size is 12970 bytes. Artifact ID is 15972565549",
+    "2026-12-06T05:30:24.1594050Z Artifact download URL: https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47613284132/artifacts/15972565549"
+  ]
+}

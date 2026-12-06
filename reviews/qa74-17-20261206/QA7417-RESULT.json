@@ -1,0 +1,234 @@
+{
+  "schema": "viksale.qa7417.result/v1",
+  "status": "BLOCKED",
+  "ADSRC_01": "OPEN_BLOCKED_BEFORE_NATIVE_SCENARIO",
+  "root_verification": "PASS_VERIFICATION_OF_BLOCKED_OUTCOME",
+  "verified_at_utc": "2026-12-06T05:36:43.841584+00:00",
+  "run_id": 47613284132,
+  "run_attempt": 1,
+  "workflow_id": 442684915,
+  "job_id": 145967622080,
+  "actions_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47613284132",
+  "preparation_commit": "deb57e9d3f1506446f93e24454520a903b705f45",
+  "execution_commit": "bd2965e9009e79192bbe2863d47a20a228ecf404",
+  "result_commit": "2d391a367e331149f18fb9677e4abf989e967465",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_repository": "Garik1974/COPY-VikSale",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "base_141_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "extended_149_tree_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9",
+  "package": {
+    "bytes": 294134,
+    "sha256": "2f8f816257efc366235a4d33e62401f6b7a6f6ae402c76af7ab39ec30eb9bf82",
+    "path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip"
+  },
+  "coordinator_started_utc": "2026-12-06T05:29:21.716556+00:00",
+  "coordinator_finished_utc": "2026-12-06T05:30:20.735295+00:00",
+  "coordinator_duration_seconds": 59.018739,
+  "environment": {
+    "kind": "EXISTING_UBUNTU_NATIVE_CGI_HEADED_CHROME_XVFB_LOOPBACK_NAMESPACE",
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "python": "3.12.3",
+    "component_versions": {
+      "php_cli": "PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)",
+      "php_cgi": "PHP 8.3.6 (cgi-fcgi) (built: Nov 18 2026 23:42:07)",
+      "mysql": "/usr/bin/mysql  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))",
+      "mysqld": "/usr/sbin/mysqld  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))",
+      "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+      "chrome": "Google Chrome 158.0.8127.88",
+      "chromedriver": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})"
+    },
+    "all_pinned_components_and_image_match_prior_run": true,
+    "prior_reference_run": 47595589351,
+    "browser_session_version_receipt_available": false
+  },
+  "first_stop": {
+    "reason": "BOUNDED_SCENARIO_FAILURE",
+    "error_type": "TimeoutError",
+    "operation_scope": "customer Browser constructor before its return and before native customer login",
+    "exact_webdriver_command": "UNKNOWN_NOT_RECORDED",
+    "underlying_timeout_cause": "UNKNOWN_NOT_RECORDED",
+    "whole_case_timeout": false,
+    "exit_code": 2,
+    "evidence": {
+      "browser_initialization_failures": [
+        {
+          "actor": "customer",
+          "cleanup_confirmed": true
+        }
+      ],
+      "browser_receipts": [],
+      "application_gateway_requests": 0,
+      "native_cgi_trace_paths": [
+        "/__qa746_preflight.php"
+      ]
+    },
+    "source_analysis": "The unchanged webdriver.py raw HTTP operations use timeout50; POST/session or subsequent CDP setup can raise TimeoutError. The receipt does not identify which; driver logging is OFF and directed to /dev/null."
+  },
+  "confirmed": {
+    "fresh_fixture_assembly": "PASS",
+    "new_tables": [
+      "ads",
+      "categories",
+      "cities",
+      "geo_cities",
+      "geo_countries",
+      "vs_addad_drafts",
+      "vs_listing_ext",
+      "vs_dash_ad_src"
+    ],
+    "column_metadata_records": 89,
+    "index_metadata_records": 33,
+    "schema_fingerprints_before_after_exact": true,
+    "roles_and_feature_policy_before_after_exact": true,
+    "source_files_after_exact": 150,
+    "input_payload_files_after_exact": 41,
+    "web_CGI_closed_mail_preflight": "PASS",
+    "network": {
+      "status": "PASS",
+      "different_from_dispatcher": true,
+      "interfaces": [
+        "lo"
+      ],
+      "loopback_up": true,
+      "non_loopback_interfaces": 0,
+      "default_routes": 0,
+      "routes_loopback_only": true,
+      "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+      "namespace_fingerprint": "7c868170fb6b03ce6257125492538200ad8ae6cfd345f11fc655b846911883dd",
+      "inherited_environment_keys": [
+        "LANG",
+        "LC_ALL",
+        "PATH",
+        "PYTHONDONTWRITEBYTECODE"
+      ]
+    },
+    "source_event_rows_preseeded": false,
+    "initial_event_counts": {
+      "ads": 0,
+      "vs_addad_drafts": 0,
+      "vs_listing_ext": 0,
+      "vs_dash_ad_src": 0
+    },
+    "initial_publication_consents": 0,
+    "sus_min_row": "ABSENT",
+    "today_effective_minimum_from_unchanged_source": 0,
+    "today_effective_minimum_runtime_measured": false,
+    "problems_threshold_from_unchanged_source": 6
+  },
+  "not_reached": {
+    "customer_login": true,
+    "staff_login": true,
+    "native_schema_GET": true,
+    "native_draft_POST": true,
+    "native_publish_POST": true,
+    "native_vsdAdSource": true,
+    "native_Today_API": true,
+    "SQL_API_DOM_comparison": true,
+    "native_screenshots": true
+  },
+  "actual_application_requests": {
+    "native_schema_GET": 0,
+    "draft_POST": 0,
+    "publish_POST": 0,
+    "Today_GET": 0,
+    "total_gateway_requests": 0
+  },
+  "evidence_limits": {
+    "source_rows_after_stop_independently_counted": false,
+    "full_native_route_schema_compatibility_proved": false,
+    "production_schema_compatibility_proved": false,
+    "actual_browser_session_created": "UNKNOWN",
+    "all_source_constants_fictional_claim": false,
+    "canonical_reference_type": "ORIGINAL_STATIC_LEGAL_REFERENCE",
+    "canonical_reference_used": true,
+    "canonical_reference_body_exported_to_results": false,
+    "production_business_rows_used": false,
+    "standalone_QA7415_chat_report_recovered": false
+  },
+  "persistence": {
+    "primary_files_verified": 5,
+    "primary_bytes_verified": 41198,
+    "files": [
+      {
+        "path": "QA7417-EXECUTION.json",
+        "size_bytes": 3549,
+        "sha256": "4bf69e9c8c2fe5c68ede1904bd423a81c31f2fd0dd143c54cbce25cc3cc64c20",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/QA7417-EXECUTION.json"
+      },
+      {
+        "path": "QA7417-NO-INSTALL-CAPABILITIES.json",
+        "size_bytes": 3785,
+        "sha256": "7d726bc8fda1c21eb90e5faf77fc520a7dbd39154fe82974fa3db784c6001adb",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/QA7417-NO-INSTALL-CAPABILITIES.json"
+      },
+      {
+        "path": "adsrc/QA7417-ADSRC.json",
+        "size_bytes": 33746,
+        "sha256": "17373e700611c9662de49a4ba09e53c6dcc9c1d5362f65d0d2a28d9b11ffaba3",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/adsrc/QA7417-ADSRC.json"
+      },
+      {
+        "path": "summary.json",
+        "size_bytes": 78,
+        "sha256": "9c072b4deef547bf9fd2c47321142a7a9c9eec4cac20c6cfc0163981d33266fe",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/summary.json"
+      },
+      {
+        "path": "summary.md",
+        "size_bytes": 40,
+        "sha256": "4395ad0b10b4baffed1d908cd9900c9bcc0a6bd43295238c147309943508cd48",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/summary.md"
+      }
+    ],
+    "manifest_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/PERSISTENCE_MANIFEST.json",
+    "output_audit": {
+      "status": "PASS",
+      "files": [
+        {
+          "path": "QA7417-ADSRC.json",
+          "bytes": 33746,
+          "sha256": "17373e700611c9662de49a4ba09e53c6dcc9c1d5362f65d0d2a28d9b11ffaba3"
+        }
+      ],
+      "excluded_files": 0,
+      "raw_outputs_published": false,
+      "unknown_outputs_removed_before_publisher": true
+    },
+    "native_probe_result_created": false,
+    "PNG_created": 0,
+    "artifact_id": 15972565549,
+    "artifact_bytes": 12970,
+    "artifact_digest_sha256": "954280dbdc22fad348cb605481bf3325c6e4c64f6b143b82700f9638c6215fcd"
+  },
+  "cleanup_receipt": "QA7417-CLEANUP-RECEIPT.json",
+  "next_minimal_input": {
+    "scope": "Test harness diagnostics only",
+    "required": "A safe phase receipt for Browser init: POST/session versus exact CDP operation, elapsed time, allowed process/exit status. Existing artifacts cannot recover the missing command.",
+    "new_product_source_required_by_this_result": false,
+    "installation_required_by_this_result": false,
+    "next_runtime_attempt_performed": false,
+    "no_auth_filter_or_guard_change": true
+  },
+  "preserved": {
+    "old_QA7411_ACT_BLOCKED_result_commit": "32b96349b3347dbe5dbddfa05fefaa7f9a1af3ce",
+    "accepted_QA7412_ACT_PASS_result_commit": "c3749d27758bce7a4e99c730b710dc6ee28d2b73",
+    "ACT_repeated": false,
+    "GROWTH_01": "OPEN_BLOCKED_READ_ONLY",
+    "GROWTH_executed": false,
+    "GROWTH_input_report": "GROWTH-READONLY.json",
+    "Timeweb": "HOLD",
+    "Timeweb_requests": 0,
+    "external_delivery": 0,
+    "payments": 0,
+    "installations": 0,
+    "product_source_edits": 0,
+    "live_database_changes": 0,
+    "main_domain_changes": 0
+  }
+}

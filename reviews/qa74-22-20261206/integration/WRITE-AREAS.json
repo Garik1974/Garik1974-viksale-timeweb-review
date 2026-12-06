@@ -16,16 +16,16 @@
     [
       3,
       5,
-      6
+      11
     ],
     [
+      6,
       7,
-      8,
-      9
+      8
     ],
     [
+      9,
       10,
-      11,
       12
     ]
   ],
@@ -40,67 +40,76 @@
       "n": 2,
       "agent": "/root/qa22_inventory",
       "prefix": "reviews/qa74-22-20261206/inventory-review/",
-      "status": "RUNNING"
+      "status": "COMPLETED_V3"
     },
     {
       "n": 3,
       "agent": "/root/qa22_runtime",
       "prefix": "reviews/qa74-22-20261206/runtime-review/",
-      "status": "RUNNING"
+      "status": "COMPLETED"
     },
     {
       "n": 4,
       "agent": "/root/qa22_caller",
       "prefix": "reviews/qa74-22-20261206/caller/",
-      "status": "RUNNING"
+      "status": "COMPLETED_V3",
+      "additional_prefix": "reviews/qa74-22-20261206/caller-review/"
     },
     {
       "n": 5,
       "agent": "/root/qa22_isolation",
       "prefix": "reviews/qa74-22-20261206/isolation-review/",
-      "status": "PLANNED"
+      "status": "COMPLETED"
     },
     {
       "n": 6,
       "agent": "/root/qa22_auth",
       "prefix": "reviews/qa74-22-20261206/auth-review/",
-      "status": "PLANNED"
+      "status": "COMPLETED"
     },
     {
       "n": 7,
       "agent": "/root/qa22_photo",
       "prefix": "reviews/qa74-22-20261206/photo-review/",
-      "status": "PLANNED"
+      "status": "COMPLETED"
     },
     {
       "n": 8,
       "agent": "/root/qa22_publish",
       "prefix": "reviews/qa74-22-20261206/publish-review/",
-      "status": "PLANNED"
+      "status": "COMPLETED"
     },
     {
       "n": 9,
       "agent": "/root/qa22_sql",
       "prefix": "reviews/qa74-22-20261206/sql-review/",
-      "status": "PLANNED"
+      "status": "COMPLETED"
     },
     {
       "n": 10,
       "agent": "/root/qa22_p59",
       "prefix": "reviews/qa74-22-20261206/p59-review/",
-      "status": "PLANNED"
+      "status": "COMPLETED"
     },
     {
       "n": 11,
       "agent": "/root/qa22_cleanup",
       "prefix": "reviews/qa74-22-20261206/cleanup-review/",
-      "status": "PLANNED"
+      "status": "COMPLETED_V3"
     },
     {
       "n": 12,
       "agent": "/root/qa22_outcome",
       "prefix": "reviews/qa74-22-20261206/outcome-review/",
-      "status": "PLANNED"
+      "status": "COMPLETED"
     }
+  ],
+  "actual_subagents_started": 12,
+  "max_observed_concurrent_subagents": 3,
+  "scheduling": "Four groups of three directions; starts at free slots; same assigned authors handled narrow follow-ups.",
+  "root_write_areas": [
+    "reviews/qa74-22-20261206/integration/",
+    "reviews/qa74-22-20261206/QA7422-RESULT.md",
+    "reviews/qa74-22-20261206/QA7422-RESULT.json"
   ]
 }

@@ -1,0 +1,175 @@
+{
+  "schema": "qa7422.outcome-input-pins/v1",
+  "reviewed_utc": "2026-12-06T10:20:50Z",
+  "hash_method": "Pure JavaScript UTF8/SHA256/SHA1/Gitblob in memory; known empty/abc vectors verified; no project source execution",
+  "full_inputs": [
+    {
+      "key": "manifest",
+      "path": "reviews/qa74-21-20261206/package/MANIFEST.json",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "bytes": 47059,
+      "sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+      "git_blob": "3e15413961decc753de78fae3dfe14f015f21fd7",
+      "blob_exact": true
+    },
+    {
+      "key": "entry",
+      "path": "reviews/qa74-21-20261206/package/entry.py",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "bytes": 18797,
+      "sha256": "269c06123ac9e329b77e46ec3fffd89e23299c20a576dd987f00600f05151322",
+      "git_blob": "10d4cd8f3c44b16b185151b01fca83b477eee138",
+      "blob_exact": true,
+      "manifest_pin_exact": true
+    },
+    {
+      "key": "coordinator",
+      "path": "reviews/qa74-21-20261206/package/coordinator.py",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "bytes": 32432,
+      "sha256": "d9ee78cc2bc4eb96f31b0884a622b25992bbb889b2413375233477331b194731",
+      "git_blob": "0bd92a43983df72d74fd229f3034aa71cb7cd29b",
+      "blob_exact": true,
+      "manifest_pin_exact": true
+    },
+    {
+      "key": "worker",
+      "path": "reviews/qa74-21-20261206/package/runtime/adsrc_worker.py",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "bytes": 23923,
+      "sha256": "d99db2508ce4ce00729faff72abe45a007c052d96d600bb3ec17c3a000579900",
+      "git_blob": "5cf2e8efc68213e28f7f7307791f6b859f7a92d1",
+      "blob_exact": true,
+      "manifest_pin_exact": true
+    },
+    {
+      "key": "caller",
+      "path": "reviews/qa74-22-20261206/caller/caller.py",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 23235,
+      "sha256": "9156eb49dd5b57ef65e9b8a7d1e0d9ac04162a001dc968453739e78d2495c532",
+      "git_blob": "aaf60f06831dc38495a6f0a59dc2ca46dab1d1ba",
+      "blob_exact": true,
+      "caller_pin_exact": true
+    },
+    {
+      "key": "bootstrap",
+      "path": "reviews/qa74-22-20261206/caller/bootstrap.py",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 10216,
+      "sha256": "96198674c802c27511a1d4890ec247e61b4d051b593a63babd15e8a6082691ba",
+      "git_blob": "487e6c6199967916ec56027b67adeafacf0a6662",
+      "blob_exact": true,
+      "caller_pin_exact": true
+    },
+    {
+      "key": "caller_files",
+      "path": "reviews/qa74-22-20261206/caller/CALLER-FILES.json",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 3205,
+      "sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+      "git_blob": "0d768d27a4820ab4e22ade495efa3e622a222559",
+      "blob_exact": true
+    },
+    {
+      "key": "cleanup",
+      "path": "reviews/qa74-22-20261206/cleanup-review/CLEANUP-REVIEW.json",
+      "revision": "2c5a71b23c844155a12208e67b416c16b3a12699",
+      "bytes": 18485,
+      "sha256": "6c4c3f964603db0d56a5d3f4ff7b3aef9e081801915ba2ab66c01d8f96a237ac",
+      "git_blob": "85c4207b8cceca2ae6a9e04b98e43cb4f5f1f037",
+      "blob_exact": true
+    },
+    {
+      "key": "publish",
+      "path": "reviews/qa74-22-20261206/publish-review/PUBLISH-REVIEW.json",
+      "revision": "57a9d45d3ce59b6b07652d74e0f491ba818213e8",
+      "bytes": 11947,
+      "sha256": "afef864510967587668205bc8f58d73d91cb4df84ca5b1ea096f4cf3abb869b4",
+      "git_blob": "bcb9e5afa636804ce64122c3829bc2286ea4262a",
+      "blob_exact": true
+    },
+    {
+      "key": "probe",
+      "path": "reviews/qa74-21-20261206/package/overlay/qa20/browser_probe.py",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "bytes": 61746,
+      "sha256": "e90c4af913005ef961baaf4118fdd718bcf829fec413877d35ab09b794aa1540",
+      "git_blob": "98a8eef1e6868b7edb0d181fa2104955311dfcf4",
+      "blob_exact": true,
+      "manifest_pin_exact": true
+    },
+    {
+      "key": "contract",
+      "path": "reviews/qa74-21-20261206/package/CURRENT-SCENARIO-CONTRACT.json",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "bytes": 6041,
+      "sha256": "5d25e89384826d3f26f46480c8ee9cae6df845dc38e9b41107d78ac93771d61f",
+      "git_blob": "2e441c8389a6fa1fb660661afa002eba9c14431f",
+      "blob_exact": true,
+      "manifest_pin_exact": true
+    },
+    {
+      "key": "root_acceptance",
+      "path": "reviews/qa74-22-20261206/integration/CALLER-ACCEPTANCE.json",
+      "revision": "14cf5cd68a089c8549b7f910657e59e7a58b45a0",
+      "bytes": 2567,
+      "sha256": "e9c95b06d367f494a2164f4b8a54bca5c8dd44cbff5acb076bfc53680e4ca75a",
+      "git_blob": "014f5c881d2f74ee6f5bd37c3d48a4aa83a1cc16",
+      "blob_exact": true
+    },
+    {
+      "key": "inventory",
+      "path": "reviews/qa74-22-20261206/inventory-review/NEW-CALLER-SCAN-SCOPE.json",
+      "revision": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+      "bytes": 5464,
+      "sha256": "b44b1d87f4062fd77d8bec4fd860b30eab3ab7fd738f8893f1ed00f5190b442b",
+      "git_blob": "a6645b54c73af499141fd22a761997f7c50fe2a4",
+      "blob_exact": true
+    },
+    {
+      "key": "base_av",
+      "path": "reviews/qa74-22-20261206/integration/BASE-AV-RECEIPT.json",
+      "revision": "4fe77e04e70485a42046287a1dfdb3788082a235",
+      "bytes": 2211,
+      "sha256": "f01b8d9b6a1a2676c00c626ec61ac13f293ed1b87954e21514bc5fe4613bd3c5",
+      "git_blob": "b508225fdc1e1e1ba5b2f0c188a14751e9635dd0",
+      "blob_exact": true
+    },
+    {
+      "key": "workflow",
+      "path": "reviews/qa74-22-20261206/caller/workflow-template.yml",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 12802,
+      "sha256": "b875470aa27ba37421daeb78f948e0122b2b9e1996cb8444ac513c57f4784f40",
+      "git_blob": "209fa3925e62e9e0b460cc79d9e72908d2a6bb8e",
+      "blob_exact": true,
+      "caller_pin_exact": true
+    },
+    {
+      "key": "sql_review",
+      "path": "reviews/qa74-22-20261206/sql-review/SQL-REVIEW.json",
+      "revision": "a8aadcc8ba7f22957a62d89c50134a210b535013",
+      "bytes": 13728,
+      "sha256": "1030ea16d016ca42b10b36ac9636ccc017f685384647c6f0e109d5eaf8f15e26",
+      "git_blob": "43527f351fa843d6ba42ee1e43cba00a88e21451",
+      "blob_exact": true
+    },
+    {
+      "key": "p59_review",
+      "path": "reviews/qa74-22-20261206/p59-review/P59-REVIEW.json",
+      "revision": "76ecf1abbd055bb90670ea333b58cf8554e24e58",
+      "bytes": 11365,
+      "sha256": "90cf4edd01593970b4b527c2a07bf3c3cc3e3d3b61c9d54888dabb3b37df92b3",
+      "git_blob": "66a9c8626c6427782344c9c76b0c85ca6a758015",
+      "blob_exact": true
+    }
+  ],
+  "credited_reviews": {
+    "cleanup": "2c5a71b23c844155a12208e67b416c16b3a12699",
+    "publish": "57a9d45d3ce59b6b07652d74e0f491ba818213e8",
+    "SQL": "a8aadcc8ba7f22957a62d89c50134a210b535013",
+    "P59": "76ecf1abbd055bb90670ea333b58cf8554e24e58"
+  },
+  "unread_scope": "No archive member re-expansion, installed runtime, raw local antivirus log or future execution observed."
+}

@@ -1,0 +1,277 @@
+{
+  "schema": "qa7422.outcome-review/v1",
+  "status": "PASS",
+  "scope": "STATIC_OUTCOME_AND_EVIDENCE_CHECKLIST_ONLY",
+  "direction": 12,
+  "reviewer": "/root/qa22_outcome",
+  "started_utc": "2026-12-06T10:13:33Z",
+  "reviewed_utc": "2026-12-06T10:20:50Z",
+  "reviewed_msk": "2026-12-06T13:20:50.000+03:00",
+  "environment": "PRIVATE_GITHUB_CONNECTOR_AND_IN_MEMORY_STATIC_SOURCE_HASH_REVIEW",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_private": true,
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "caller_commit": "61346436d844a32c8375da3a960635206acd89de",
+  "caller_files_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+  "root_static_acceptance_commit": "14cf5cd68a089c8549b7f910657e59e7a58b45a0",
+  "root_static_acceptance_sha256": "e9c95b06d367f494a2164f4b8a54bca5c8dd44cbff5acb076bfc53680e4ca75a",
+  "input_full_bodies": 17,
+  "all_input_blobs_exact": true,
+  "source_execution": false,
+  "workflow": {
+    "embedded_exact": true,
+    "remote_uses": 0,
+    "contains_workflow_dispatch": false,
+    "run_attempt_guard": true,
+    "timeout_minutes": 30
+  },
+  "checks": [
+    {
+      "id": "OUT-01",
+      "status": "PASS",
+      "title": "Exact immutable chain",
+      "detail": "17 full inputs SHA256/Gitblob/size checked; package/archive closure credited to direction2."
+    },
+    {
+      "id": "OUT-02",
+      "status": "PASS",
+      "title": "Distinct run/source identities",
+      "detail": "Activation checkout/head SHA differs from candidate/package/caller source and claim/result/receipt commits; factual UTC/MSK required."
+    },
+    {
+      "id": "OUT-03",
+      "status": "PASS",
+      "title": "One attempt",
+      "detail": "run_attempt1, branch history1 during execution, atomic create-only claim, one entry/multipart/draft/publish, no retry even after early job failure."
+    },
+    {
+      "id": "OUT-04",
+      "status": "PASS",
+      "title": "AV and actual environment",
+      "detail": "BASE355 owner attestation accepted; NEW10 missing. Actual runner image/binaries/ownership/network remain future gates."
+    },
+    {
+      "id": "OUT-05",
+      "status": "PASS",
+      "title": "Semantic success",
+      "detail": "Native P/D/A, source=A, zero→one SQL, API/DOM groups and exact snapshots; no manual source or weakened conditions."
+    },
+    {
+      "id": "OUT-06",
+      "status": "PASS",
+      "title": "FAIL mapping",
+      "detail": "BusinessMismatch is measured semantic FAIL; HTTP200 alone cannot prove postcommit source write."
+    },
+    {
+      "id": "OUT-07",
+      "status": "PASS",
+      "title": "BLOCKED mapping",
+      "detail": "RuntimeError/precondition/native-request-count/capture/receipt errors, timeout/identity/cleanup or publisher failure give BLOCKED; exact raising site governs classification and can override inner PASS/FAIL."
+    },
+    {
+      "id": "OUT-08",
+      "status": "PASS",
+      "title": "Cross-layer exits",
+      "detail": "worker/coordinator/entry/caller/bootstrap map PASS0, FAIL1, BLOCKED2; parent checks child exit consistency."
+    },
+    {
+      "id": "OUT-09",
+      "status": "PASS",
+      "title": "Cleanup chain",
+      "detail": "Worker/native/photo/browser/short paths + coordinator netns/Xvfb/roots + entry group reap + caller request restore + bootstrap owned checkout removal."
+    },
+    {
+      "id": "OUT-10",
+      "status": "PASS",
+      "title": "Primary artifacts",
+      "detail": "Six JSON layers and two safe before/after PNG for PASS, separate claim, primary hashes and actual GitHub run metadata."
+    },
+    {
+      "id": "OUT-11",
+      "status": "PASS",
+      "title": "Failure evidence",
+      "detail": "Before receipt/publisher success some files may be absent; preserve bounded actual Actions log, exact phase and missing evidence, BLOCKED without replay."
+    },
+    {
+      "id": "OUT-12",
+      "status": "PASS",
+      "title": "Responsible next action",
+      "detail": "Controlling Codex scans exact NEW10; root validates and alone activates once. No renewed permission or unchanged-base rescan; Timeweb HOLD."
+    }
+  ],
+  "result_precedence": {
+    "PASS": "Measured native chain, strict capture and all final privacy/policy/source/network/resource and outer publication/cleanup proofs pass. All layer exits0.",
+    "FAIL": "Measured BusinessMismatch with trustworthy observation and cleanup, exits1 through outer layers.",
+    "BLOCKED": "Missing/gated/uncertain environment; RuntimeError at request/transport/count/day precondition, capture/receipt; timeout/cleanup/publication failure. Later blockers can override inner PASS or FAIL. Exit2."
+  },
+  "exact_example_reasons": {
+    "semantic_FAIL": [
+      "ADSRC_EXACT_NATIVE_ONE_EVENT_COUNTS",
+      "ADSRC_SQL_API_DOM_SEMANTIC_EQUALITY",
+      "ADSRC_SOURCE_GROUPS_CHANGED",
+      "ADSRC_FINAL_PHOTO_RELATION_CHANGED"
+    ],
+    "blocked": [
+      "ADSRC_NATIVE_HTTP_ACTION_FAILED",
+      "ADSRC_SINGLE_NATIVE_TODAY_RESPONSE",
+      "ADSRC_EXACT_ONE_NATIVE_TODAY_REQUEST",
+      "ADSRC_MOSCOW_DAY_CHANGED",
+      "ADSRC_CAPTURE_LAYOUT_NOT_STABLE",
+      "ADSRC_METRIC_CHANGED_DURING_LAYOUT_READINESS",
+      "ADSRC_NATIVE_CARD_CAPTURE_NOT_PASS",
+      "WORKER_STATUS_EXIT_MISMATCH_OR_TIMEOUT",
+      "OUTPUT_SANITIZATION_GATE",
+      "OWNED_CLEANUP_NOT_CLEAN",
+      "RUNTIME_CLEANUP_UNCONFIRMED",
+      "REQUEST_RESTORE_UNCONFIRMED",
+      "RESULT_REF_READBACK",
+      "BRANCH_MOVED_BEFORE_BOOTSTRAP_RECEIPT"
+    ]
+  },
+  "artifact_prefix": "reviews/qa74-22-20261206/",
+  "artifacts": [
+    {
+      "path": "execution/ATTEMPT-CLAIM.json",
+      "proof": "Actual run_id, attempt1, checkout_commit, claimed_utc, consumed_even_if_blocked; create-only claim",
+      "required_for_PASS": true
+    },
+    {
+      "path": "execution/run-<GITHUB_RUN_ID>-attempt-1/QA7422-BOOTSTRAP.json",
+      "proof": "Final outer status/exit, published_commit, owned_checkout_removed=true and private Git readback",
+      "required_for_PASS": true
+    },
+    {
+      "path": "execution/run-<GITHUB_RUN_ID>-attempt-1/QA7422-CALLER.json",
+      "proof": "Pins/AV, entry_calls1, claim, exact request restoration, runtime cleanup, lower primary SHA/bytes",
+      "required_for_PASS": true
+    },
+    {
+      "path": "execution/run-<GITHUB_RUN_ID>-attempt-1/QA7421-ENTRY.json",
+      "proof": "Actual versions/image, head/request/manifest, primary/exit, child_reaped/group empty/namespace cleanup",
+      "required_for_PASS": true
+    },
+    {
+      "path": "execution/run-<GITHUB_RUN_ID>-attempt-1/QA7421-EXECUTION.json",
+      "proof": "One ADSRC case, immutable source pins, loopback topology, output audit, Xvfb/netns/owned-root cleanup",
+      "required_for_PASS": true
+    },
+    {
+      "path": "execution/run-<GITHUB_RUN_ID>-attempt-1/adsrc/QA7417-ADSRC.json",
+      "proof": "Phases, native logins, browser/CGI, roles/schema/source/postconditions, native/photo/short-path/browser cleanup",
+      "required_for_PASS": true
+    },
+    {
+      "path": "execution/run-<GITHUB_RUN_ID>-attempt-1/adsrc/ADSRC-NATIVE-RESULT.json",
+      "proof": "P/D/A, SQL zero/before/after/final, native call chain, API groups, DOM, strict snapshots and changed fields",
+      "required_for_PASS": true
+    },
+    {
+      "path": "execution/run-<GITHUB_RUN_ID>-attempt-1/adsrc/ADSRC-source-card-before.png",
+      "proof": "Safe masked-card clip, actual dimensions/SHA, privacy guard and exact semantics/geometry",
+      "required_for_PASS": true
+    },
+    {
+      "path": "execution/run-<GITHUB_RUN_ID>-attempt-1/adsrc/ADSRC-source-card-after.png",
+      "proof": "Same checks with unchanged label/value/caption and strict <0.25px difference",
+      "required_for_PASS": true
+    },
+    {
+      "path": "execution/run-<GITHUB_RUN_ID>-attempt-1/adsrc/ADSRC-source-card-readiness-before.png",
+      "proof": "Optional safe diagnostic on readiness failure; may be withheld by privacy/image guard with reason; no repeated scenario.",
+      "required_for_PASS": false
+    },
+    {
+      "path": "execution/run-<GITHUB_RUN_ID>-attempt-1/adsrc/ADSRC-source-card-readiness-after.png",
+      "proof": "Optional safe diagnostic on readiness failure; may be withheld by privacy/image guard with reason; no repeated scenario.",
+      "required_for_PASS": false
+    }
+  ],
+  "identity_checklist": [
+    "GitHub id/run_attempt1/head_sha/branch/event/timestamps/conclusion",
+    "Activation checkout SHA across claim/caller/entry/coordinator; candidate SHA remains separate",
+    "Caller613464…/manifest78ef…, package7e81…/manifestdf9…, acceptance306853…",
+    "Claim parent=checkout; result parent=claim; private ref readback",
+    "qa7421-adsrc-qa7422-001 is internal request ID, not GitHub run ID",
+    "QA7417/QA7421 filenames/task IDs retained by immutable code; QA7422 envelopes bind current actual run"
+  ],
+  "publication_evidence_boundary": [
+    "Caller JSON is serialized before result publication; published_commit belongs to safe caller stdout and bootstrap receipt.",
+    "Bootstrap JSON is serialized before its own receipt commit; final commit comes from API/readback and safe final stdout.",
+    "Early bootstrap error or failed result/receipt publication can leave no primary Git receipt; preserve bounded actual Actions log privately, report missing evidence BLOCKED.",
+    "No environment created by this review: actual cleanup NOT_APPLICABLE, not runtime PASS."
+  ],
+  "scope_limits": [
+    "Authenticated native browser API submission is covered, not full publication-form UI, moderation approval, other P59 cards, image HTTP GET or default owner-device challenge.",
+    "API/DOM do not display A; exact SQL joins plus unique source in zero-baseline synthetic DB bind groups to A.",
+    "Source hook is after publication transaction commit; caught hook failure does not roll back ad. HTTP200 alone insufficient.",
+    "Native Moscow-day lower-bound predicate and strict same-day/request-window checks retained; no new upper-bound filter.",
+    "Native auto-refresh retained; second Today GET can cause strict-count BLOCKED, no timer changes or retry.",
+    "Network namespace plus owned paths is not PID/mount namespace/chroot; accepted webdriver killpg versus resource_guard/coordinator pidfd distinguished."
+  ],
+  "admission": {
+    "owner_authorization": "ALREADY_SUPPLIED_ONE_ATTEMPT",
+    "base_AV": "ACCEPTED_OWNER_ATTESTATION_EXACT355",
+    "raw_base_AV_log_independently_read": false,
+    "new_caller_AV": "MISSING",
+    "current_status": "BLOCKED_NEW_CALLER_AV_REQUIRED",
+    "actual_runtime": "NOT_OBSERVED",
+    "run_id": null,
+    "attempts_used": 0,
+    "cleanup": "NOT_APPLICABLE_NO_RUNTIME_CREATED"
+  },
+  "next_actions": [
+    {
+      "when": "NOW",
+      "owner": "Controlling Codex / owner",
+      "action": "Scan only exact final NEW10 using installed antivirus; truthful CLI/GUI method, times/full scope/clean result pinned to inventory72fe…/b44b…; no repeated permission or base rescan."
+    },
+    {
+      "when": "CLEAN_NEW_AV_AND_ALL_GATES",
+      "owner": "Root integrator",
+      "action": "Recheck private ref/no prior branch run/claim, exact source and acceptance; activate exact workflow only on isolated branch and execute one case. Actual environment mismatch stops without substitution or retry."
+    },
+    {
+      "when": "PASS",
+      "owner": "Root integrator",
+      "action": "Read all primary proofs/hashes and private ref plus outer cleanup receipt; record ADSRC PASS only. Keep Timeweb HOLD, ACT/GROWTH outside."
+    },
+    {
+      "when": "FAIL",
+      "owner": "Root integrator",
+      "action": "Preserve measured mismatch, P/D/A, safe before/after and cleanup; no corrective source INSERT or second publication. A changed candidate/experiment requires separate task."
+    },
+    {
+      "when": "BLOCKED",
+      "owner": "Root integrator; owner/host only for exact inaccessible input",
+      "action": "Record final phase/reason/exit and absent proofs. Verify only own-resource cleanup where authorized/safe; preserve uncertainty. No repeated run/reset/broader environment."
+    }
+  ],
+  "no_run_observation": {
+    "observed_utc": "2026-12-06 10:16:12 UTC",
+    "main_sha": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+    "branch": "qa74-22-adsrc-20261206-001",
+    "branch_sha": "14cf5cd68a089c8549b7f910657e59e7a58b45a0",
+    "branch_actions": 0,
+    "actual_run_id": null
+  },
+  "team_count_source": {
+    "direction_count": 12,
+    "subagents_started": 12,
+    "max_concurrent_subagents": 3,
+    "source": "Root assignment/completion messages; earlier checkpoint11 is historical, not final count"
+  },
+  "unresolved_static_findings": [],
+  "write_scope": "reviews/qa74-22-20261206/outcome-review/",
+  "refs_updated": 0,
+  "new_workflows": 0,
+  "installations": 0,
+  "SQL_executed": 0,
+  "browser_or_CGI_executed": 0,
+  "Timeweb": "HOLD",
+  "classification_caution": "Classify by exact raising site and preserved reason: ADSRC_MOSCOW_DAY_CHANGED uses _need and is BLOCKED; ADSRC_FINAL_NATIVE_ONE_EVENT_COUNT uses _business and is FAIL, including its final-day predicate, unless a later cleanup/receipt condition raises the outer status to BLOCKED."
+}

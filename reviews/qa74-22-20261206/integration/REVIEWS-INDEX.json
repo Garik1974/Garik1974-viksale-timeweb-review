@@ -1,0 +1,751 @@
+{
+  "schema": "qa7422.reviews-index/v1",
+  "assembled_utc": "2026-12-06 10:25:09 UTC",
+  "actual_subagents": 12,
+  "max_concurrent_subagents": 3,
+  "executor": "/root",
+  "waves": [
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      3,
+      5,
+      11
+    ],
+    [
+      6,
+      7,
+      8
+    ],
+    [
+      9,
+      10,
+      12
+    ]
+  ],
+  "reviews": [
+    {
+      "direction": 1,
+      "title": "Цепочка версий и отсутствие дубля",
+      "agent": "qa22_pins",
+      "commit": "b772c67a2b1b31beb53e4ac4777bc386bbd2fe04",
+      "path": "reviews/qa74-22-20261206/pins-review/PINS-REVIEW.json",
+      "sha256": "7042df6c1512164489aa27482248411e1b5c9575de33a1bf0a30a8f1e441e269",
+      "bytes": 3320,
+      "source_status": "PASS",
+      "reviewed_msk": "2026-12-06T12:37:09+03:00"
+    },
+    {
+      "direction": 2,
+      "title": "Исполняемые входы и антивирусная опись",
+      "agent": "qa22_inventory",
+      "commit": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+      "path": "reviews/qa74-22-20261206/inventory-review/INVENTORY-REVIEW.json",
+      "sha256": "72ab2c153651b8ace3ccc350b91162118672c71512934f4071dccdd46653d09a",
+      "bytes": 6949,
+      "source_status": "PASS_STATIC_INVENTORY",
+      "reviewed_msk": "2026-12-06T13:05:53+03:00",
+      "readback_msk": "2026-12-06T13:06:39+03:00"
+    },
+    {
+      "direction": 3,
+      "title": "Образ, CGI/GD и браузер",
+      "agent": "qa22_runtime",
+      "commit": "e2ee31a3ffdd8e23bfd2a2eb96c6a1c85bbf041a",
+      "path": "reviews/qa74-22-20261206/runtime-review/RUNTIME-REVIEW.json",
+      "sha256": "25775d732bb3e2ea714cd9e8ae25b7a2a7b2b2dff4024eed4dc9bfe60ab917a6",
+      "bytes": 11401,
+      "source_status": "PASS_STATIC_COMPATIBILITY",
+      "reviewed_msk": "2026-12-06T12:43:21+03:00"
+    },
+    {
+      "direction": 4,
+      "title": "Закрытый caller и однократность",
+      "agent": "qa22_caller",
+      "commit": "61346436d844a32c8375da3a960635206acd89de",
+      "path": "reviews/qa74-22-20261206/caller-review/CALLER-REVIEW.json",
+      "sha256": "c2b9256b8bdfdcd098aabc027b85ce640a1563fc9abd93001f4680622330a565",
+      "bytes": 7852,
+      "source_status": "PREPARED_FOR_INDEPENDENT_REVIEW",
+      "reviewed_msk": "2026-12-06T13:02:36+03:00",
+      "readback_msk": "2026-12-06T13:03:54+03:00"
+    },
+    {
+      "direction": 5,
+      "title": "Изоляция сети, БД и файлов",
+      "agent": "qa22_isolation",
+      "commit": "eddb998e6749d1eb277800b9ac2dac6ce7e8fb5b",
+      "path": "reviews/qa74-22-20261206/isolation-review/ISOLATION-REVIEW.json",
+      "sha256": "b4d26abe1c68f8d0e94af8a745163b265b62b30950ed8b65bf86aeb5c7a785eb",
+      "bytes": 15997,
+      "source_status": "PASS",
+      "reviewed_msk": "2026-12-06T12:57:07+03:00",
+      "readback_msk": "2026-12-06T12:57:39+03:00"
+    },
+    {
+      "direction": 6,
+      "title": "Роли, вход, CSRF и сессии",
+      "agent": "qa22_auth",
+      "commit": "fbaed70e3d56e993e3a01f703b3dde987e246593",
+      "path": "reviews/qa74-22-20261206/auth-review/AUTH-REVIEW.json",
+      "sha256": "4802c2553292d511c0dd8d8f3e04329598a7697041753be69df554c74c495160",
+      "bytes": 10751,
+      "source_status": "PASS",
+      "reviewed_msk": "2026-12-06 13:05:27 MSK",
+      "readback_msk": "2026-12-06T13:06:05+03:00"
+    },
+    {
+      "direction": 7,
+      "title": "Multipart, PNG/WebP и photo.id",
+      "agent": "qa22_photo",
+      "commit": "3b01198e5cc350f15cefdda5190bee963dc35075",
+      "path": "reviews/qa74-22-20261206/photo-review/PHOTO-REVIEW.json",
+      "sha256": "194d6e204ca0ff34f86f765c9bb9ef2b6bc5fd4189e4296760b85fc0a3a1f8ec",
+      "bytes": 13388,
+      "source_status": "PASS",
+      "reviewed_msk": "2026-12-06T13:06:07+03:00",
+      "readback_msk": "2026-12-06T13:07:59+03:00"
+    },
+    {
+      "direction": 8,
+      "title": "Draft → publish и связи по A",
+      "agent": "qa22_publish",
+      "commit": "57a9d45d3ce59b6b07652d74e0f491ba818213e8",
+      "path": "reviews/qa74-22-20261206/publish-review/PUBLISH-REVIEW.json",
+      "sha256": "afef864510967587668205bc8f58d73d91cb4df84ca5b1ea096f4cf3abb869b4",
+      "bytes": 11947,
+      "source_status": "PASS",
+      "reviewed_msk": "2026-12-06T13:11:28.000+03:00",
+      "readback_msk": "2026-12-06T13:12:10+03:00"
+    },
+    {
+      "direction": 9,
+      "title": "Штатный источник и SQL",
+      "agent": "qa22_sql",
+      "commit": "a8aadcc8ba7f22957a62d89c50134a210b535013",
+      "path": "reviews/qa74-22-20261206/sql-review/SQL-REVIEW.json",
+      "sha256": "1030ea16d016ca42b10b36ac9636ccc017f685384647c6f0e109d5eaf8f15e26",
+      "bytes": 13728,
+      "source_status": "PASS",
+      "reviewed_msk": "2026-12-06T13:14:53.000+03:00",
+      "readback_msk": "2026-12-06T13:15:08+03:00"
+    },
+    {
+      "direction": 10,
+      "title": "API и видимая карточка П59",
+      "agent": "qa22_p59",
+      "commit": "76ecf1abbd055bb90670ea333b58cf8554e24e58",
+      "path": "reviews/qa74-22-20261206/p59-review/P59-REVIEW.json",
+      "sha256": "90cf4edd01593970b4b527c2a07bf3c3cc3e3d3b61c9d54888dabb3b37df92b3",
+      "bytes": 11365,
+      "source_status": "PASS",
+      "reviewed_msk": "2026-12-06T13:13:21+03:00",
+      "readback_msk": "2026-12-06T13:15:42+03:00"
+    },
+    {
+      "direction": 11,
+      "title": "Остановка и собственная очистка",
+      "agent": "qa22_cleanup",
+      "commit": "2c5a71b23c844155a12208e67b416c16b3a12699",
+      "path": "reviews/qa74-22-20261206/cleanup-review/CLEANUP-REVIEW.json",
+      "sha256": "6c4c3f964603db0d56a5d3f4ff7b3aef9e081801915ba2ab66c01d8f96a237ac",
+      "bytes": 18485,
+      "source_status": "PASS",
+      "reviewed_msk": "2026-12-06 13:07:34 МСК",
+      "readback_msk": "2026-12-06T13:08:37+03:00"
+    },
+    {
+      "direction": 12,
+      "title": "Критерии итогов и первичные файлы",
+      "agent": "qa22_outcome",
+      "commit": "bb91e4fe980fddb076395d843b3cf3148a4f140a",
+      "path": "reviews/qa74-22-20261206/outcome-review/OUTCOME-REVIEW.json",
+      "sha256": "f72ce9dd43058af4af2dc671f26d9bc7c42cef7ba805ec4f0dcdaeccc50de95a",
+      "bytes": 13483,
+      "source_status": "PASS",
+      "reviewed_msk": "2026-12-06T13:20:50.000+03:00",
+      "readback_msk": "2026-12-06T13:21:46+03:00"
+    }
+  ],
+  "root_readback_all_reports": true,
+  "caller_files": [
+    {
+      "name": "bootstrap.py",
+      "path": "reviews/qa74-22-20261206/caller/bootstrap.py",
+      "bytes": 10216,
+      "sha256": "96198674c802c27511a1d4890ec247e61b4d051b593a63babd15e8a6082691ba",
+      "git_blob": "487e6c6199967916ec56027b67adeafacf0a6662",
+      "blob_exact": true,
+      "unchanged_v2": true
+    },
+    {
+      "name": "caller.py",
+      "path": "reviews/qa74-22-20261206/caller/caller.py",
+      "bytes": 23235,
+      "sha256": "9156eb49dd5b57ef65e9b8a7d1e0d9ac04162a001dc968453739e78d2495c532",
+      "git_blob": "aaf60f06831dc38495a6f0a59dc2ca46dab1d1ba",
+      "blob_exact": true,
+      "unchanged_v2": false
+    },
+    {
+      "name": "git-askpass.py",
+      "path": "reviews/qa74-22-20261206/caller/git-askpass.py",
+      "bytes": 122,
+      "sha256": "1a94ce34e17c603e0d09222be4ea402ddf53d3bd0e45b1771ef41acc0fbc2297",
+      "git_blob": "902d2b9b33e94f5d181f67bcbb5f523fe69eed86",
+      "blob_exact": true,
+      "unchanged_v2": true
+    },
+    {
+      "name": "workflow-template.yml",
+      "path": "reviews/qa74-22-20261206/caller/workflow-template.yml",
+      "bytes": 12802,
+      "sha256": "b875470aa27ba37421daeb78f948e0122b2b9e1996cb8444ac513c57f4784f40",
+      "git_blob": "209fa3925e62e9e0b460cc79d9e72908d2a6bb8e",
+      "blob_exact": true,
+      "unchanged_v2": true
+    },
+    {
+      "name": "REQUEST.json",
+      "path": "reviews/qa74-22-20261206/caller/REQUEST.json",
+      "bytes": 801,
+      "sha256": "8d0edcf188d19993e97ada720c4fe64513f251ca12060317dfc5978fd194fd87",
+      "git_blob": "f3d8dd88d7520828dca6b8159f4b1b6e47b96fa2",
+      "blob_exact": true,
+      "unchanged_v2": true
+    },
+    {
+      "name": "ACTIVATE-TEMPLATE.json",
+      "path": "reviews/qa74-22-20261206/caller/ACTIVATE-TEMPLATE.json",
+      "bytes": 944,
+      "sha256": "65baaa14474becac8dfa2d58c2817f98d47569d7a2cb38e0b359a35d89988fcd",
+      "git_blob": "9bbbdcdd07cb01e85b10a9d41d9e2f471faca151",
+      "blob_exact": true,
+      "unchanged_v2": true
+    },
+    {
+      "name": "AV-RECEIPT-TEMPLATE.json",
+      "path": "reviews/qa74-22-20261206/caller/AV-RECEIPT-TEMPLATE.json",
+      "bytes": 2591,
+      "sha256": "ea9435479b65ffda9a9ca0d2edb8046c9b804b175b0d093777f1d7f953e0830d",
+      "git_blob": "dfc30909d50c7c509e2ffa88c10464bd151b9883",
+      "blob_exact": true,
+      "unchanged_v2": false
+    },
+    {
+      "name": "CALLER-CONTRACT.json",
+      "path": "reviews/qa74-22-20261206/caller/CALLER-CONTRACT.json",
+      "bytes": 5554,
+      "sha256": "1bb2669ad6e504bbb218ee01920204aa6720d88522a55266750b2b506a68dacb",
+      "git_blob": "ae1683d1c212613da3fa6061854111c5fb26eb82",
+      "blob_exact": true,
+      "unchanged_v2": false
+    },
+    {
+      "name": "README.md",
+      "path": "reviews/qa74-22-20261206/caller/README.md",
+      "bytes": 7292,
+      "sha256": "e0e33ab06a1d266c904fe00eb5a7773622f3f565e6d47b39aac947d0e7ae869a",
+      "git_blob": "ae6197fd1f51ae5e3b5aaec476829f899c12b643",
+      "blob_exact": true,
+      "unchanged_v2": false
+    },
+    {
+      "name": "CALLER-FILES.json",
+      "path": "reviews/qa74-22-20261206/caller/CALLER-FILES.json",
+      "bytes": 3205,
+      "sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+      "git_blob": "0d768d27a4820ab4e22ade495efa3e622a222559",
+      "blob_exact": true,
+      "unchanged_v2": false
+    }
+  ],
+  "report_files": [
+    {
+      "direction": 1,
+      "path": "reviews/qa74-22-20261206/pins-review/PINS-REVIEW.md",
+      "commit": "b772c67a2b1b31beb53e4ac4777bc386bbd2fe04",
+      "git_blob": "8ea4bf0cd9ec360682cc36f2d9ba29d73a027dce",
+      "bytes": 9287,
+      "sha256": "bb43d39a9b9afc9b05d1fa13cd43d6de1d487d40e9e19efb1329c18515d0113f",
+      "blob_exact": true
+    },
+    {
+      "direction": 1,
+      "path": "reviews/qa74-22-20261206/pins-review/PINS-REVIEW.json",
+      "commit": "b772c67a2b1b31beb53e4ac4777bc386bbd2fe04",
+      "git_blob": "f40bfa83a703749a615a46332496175ab8bec97c",
+      "bytes": 3320,
+      "sha256": "7042df6c1512164489aa27482248411e1b5c9575de33a1bf0a30a8f1e441e269",
+      "blob_exact": true
+    },
+    {
+      "direction": 1,
+      "path": "reviews/qa74-22-20261206/pins-review/INPUT-PINS.json",
+      "commit": "b772c67a2b1b31beb53e4ac4777bc386bbd2fe04",
+      "git_blob": "0bcc1a1094784bd1e922fa17a03aa6afe9092cc6",
+      "bytes": 28522,
+      "sha256": "8eb3cd4433095f39a18d9ca571d3b3105a536965dc04aa5f79ee4946667a1186",
+      "blob_exact": true
+    },
+    {
+      "direction": 1,
+      "path": "reviews/qa74-22-20261206/pins-review/DUPLICATE-BASELINE.json",
+      "commit": "b772c67a2b1b31beb53e4ac4777bc386bbd2fe04",
+      "git_blob": "22dd6f155a0aafdd9bec46a8126bff65aea7c907",
+      "bytes": 47425,
+      "sha256": "aee08cb34f5792d3456de02d6504d707856db8f32dd920c2e7e5a39dc8db0b71",
+      "blob_exact": true
+    },
+    {
+      "direction": 1,
+      "path": "reviews/qa74-22-20261206/pins-review/CHECKSUMS.json",
+      "commit": "b772c67a2b1b31beb53e4ac4777bc386bbd2fe04",
+      "git_blob": "4770ee2a3837d0499772c199df7f70343ca7bda5",
+      "bytes": 1115,
+      "sha256": "cbdf6aaf6e4266edb6e14c2772464b5336ab3b111ef0fcf3ad436f0c2d9d2581",
+      "blob_exact": true
+    },
+    {
+      "direction": 3,
+      "path": "reviews/qa74-22-20261206/runtime-review/RUNTIME-REVIEW.md",
+      "commit": "e2ee31a3ffdd8e23bfd2a2eb96c6a1c85bbf041a",
+      "git_blob": "ad2549c94c63142ab0d21b87dd1316e10a5f898a",
+      "bytes": 12115,
+      "sha256": "6c0920629b3652c0680f2c408a241fef49827a1a4697cf0b6b6f5c17d1fa8019",
+      "blob_exact": true
+    },
+    {
+      "direction": 3,
+      "path": "reviews/qa74-22-20261206/runtime-review/RUNTIME-REVIEW.json",
+      "commit": "e2ee31a3ffdd8e23bfd2a2eb96c6a1c85bbf041a",
+      "git_blob": "90f87366e052a7a944948b30461536fe640c7bd2",
+      "bytes": 11401,
+      "sha256": "25775d732bb3e2ea714cd9e8ae25b7a2a7b2b2dff4024eed4dc9bfe60ab917a6",
+      "blob_exact": true
+    },
+    {
+      "direction": 3,
+      "path": "reviews/qa74-22-20261206/runtime-review/EXPECTED-PREFLIGHT.json",
+      "commit": "e2ee31a3ffdd8e23bfd2a2eb96c6a1c85bbf041a",
+      "git_blob": "288553923c073bb99bb44a3f33129d5330afe97b",
+      "bytes": 9291,
+      "sha256": "6b8483ac74326614887ed1a05887b0aaedaf198469ca36b2ea40cceff9c54c91",
+      "blob_exact": true
+    },
+    {
+      "direction": 3,
+      "path": "reviews/qa74-22-20261206/runtime-review/INPUT-PINS.json",
+      "commit": "e2ee31a3ffdd8e23bfd2a2eb96c6a1c85bbf041a",
+      "git_blob": "07509ab15f7dcfe827b9f8cc95ea9765a0a66b3c",
+      "bytes": 10272,
+      "sha256": "e3231a3c8bdc1a34e210df863f3d37b65ce7e84457aed9cac82fdc27b1ab6cb3",
+      "blob_exact": true
+    },
+    {
+      "direction": 3,
+      "path": "reviews/qa74-22-20261206/runtime-review/CHECKSUMS.json",
+      "commit": "e2ee31a3ffdd8e23bfd2a2eb96c6a1c85bbf041a",
+      "git_blob": "30c39eee115987db456df939220b6448cfc6087f",
+      "bytes": 1113,
+      "sha256": "f6fbe39c0255284891fb4c2760218e08000e338272505a280cdf2298ffb964e6",
+      "blob_exact": true
+    },
+    {
+      "ref": "eddb998e6749d1eb277800b9ac2dac6ce7e8fb5b",
+      "path": "reviews/qa74-22-20261206/isolation-review/ISOLATION-REVIEW.md",
+      "bytes": 11332,
+      "sha256": "b5b171b877dcc6287010af4da8ace0644b7b15c3f80d6adb767b1a8c5e7e0235",
+      "git_blob": "1be428136c3c075c128a280433f1725a1e47d766",
+      "blob_exact": true
+    },
+    {
+      "ref": "eddb998e6749d1eb277800b9ac2dac6ce7e8fb5b",
+      "path": "reviews/qa74-22-20261206/isolation-review/ISOLATION-REVIEW.json",
+      "bytes": 15997,
+      "sha256": "b4d26abe1c68f8d0e94af8a745163b265b62b30950ed8b65bf86aeb5c7a785eb",
+      "git_blob": "a9813e3334803ce4720ebb1126eee3759b67b13a",
+      "blob_exact": true
+    },
+    {
+      "ref": "eddb998e6749d1eb277800b9ac2dac6ce7e8fb5b",
+      "path": "reviews/qa74-22-20261206/isolation-review/INPUT-PINS.json",
+      "bytes": 9278,
+      "sha256": "d11d5c51580b91d5fd32d5704f158573433d3e1966bb58369150f5a7c2fe048b",
+      "git_blob": "9754d19b42544bfc801bbf942dc575022a651c7c",
+      "blob_exact": true
+    },
+    {
+      "ref": "eddb998e6749d1eb277800b9ac2dac6ce7e8fb5b",
+      "path": "reviews/qa74-22-20261206/isolation-review/CHECKSUMS.json",
+      "bytes": 871,
+      "sha256": "67509d95650763ec1ee3e2fdccabd02d91cf93ff6dda1724478c9071141037d9",
+      "git_blob": "4131b20e76e27e419ee334d023708401694e4808",
+      "blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/inventory-review/ASSEMBLED-WEBROOT.json",
+      "bytes": 44815,
+      "sha256": "beb7efda87616bcf7eb0b3573edbc455e7195b38afd2477d1ff7ab359ea5b582",
+      "git_blob": "8f8223646907d094d140c4c9015ed639ce0c6f95",
+      "exact": true,
+      "ref": "5cc12ab7d7e244d6dc4a094048c8963627a2429a"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/inventory-review/BASE-OWNER-AV-RECEIPT.json",
+      "bytes": 1432,
+      "sha256": "8e6e05f10f1fad9198d12df9a27a66cd8a138b60894312d813c49c9d937472dd",
+      "git_blob": "a66b0fe43bfd9f9ad3ab3b63444a38845e4340a3",
+      "exact": true,
+      "ref": "5cc12ab7d7e244d6dc4a094048c8963627a2429a"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/inventory-review/BASE-SCAN-SCOPE.json",
+      "bytes": 356226,
+      "sha256": "c8cf8f2c0446459a6fb8ededc91aeb4f31ec01cf6f529ca2cded98e2b7aa30f2",
+      "git_blob": "4ccd9f55cab4ca114d77419848c611abb5fe2387",
+      "exact": true,
+      "ref": "5cc12ab7d7e244d6dc4a094048c8963627a2429a"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/inventory-review/BASE-SHA256.txt",
+      "bytes": 48998,
+      "sha256": "914785cfe6a4de4db1966fa1f065152444c2b401a7525d9b180536e557501795",
+      "git_blob": "80387675789b8b8a32c0b29da79237df61f31744",
+      "exact": true,
+      "ref": "5cc12ab7d7e244d6dc4a094048c8963627a2429a"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/inventory-review/RUNTIME-CODE-SCOPE.json",
+      "bytes": 22814,
+      "sha256": "3def452c01b38f97893c820a670a87a0e45110d9fb10ae01c453c0bb753041ca",
+      "git_blob": "aea54e494074a55f5c977e624a83cf6d9a5fa844",
+      "exact": true,
+      "ref": "5cc12ab7d7e244d6dc4a094048c8963627a2429a"
+    },
+    {
+      "ref": "61346436d844a32c8375da3a960635206acd89de",
+      "path": "reviews/qa74-22-20261206/caller-review/CALLER-REVIEW.md",
+      "bytes": 10645,
+      "sha256": "3ad5fbccdfb8599f95747009d3a551c9ae0acb5e8c16f496a85955618fe08f20",
+      "git_blob": "116aca8c28909a91149560bc8db21247ea4479bf",
+      "blob_exact": true
+    },
+    {
+      "ref": "61346436d844a32c8375da3a960635206acd89de",
+      "path": "reviews/qa74-22-20261206/caller-review/CALLER-REVIEW.json",
+      "bytes": 7852,
+      "sha256": "c2b9256b8bdfdcd098aabc027b85ce640a1563fc9abd93001f4680622330a565",
+      "git_blob": "8b5096169fb3e6b246c19b1b79821213e25ffb50",
+      "blob_exact": true
+    },
+    {
+      "ref": "61346436d844a32c8375da3a960635206acd89de",
+      "path": "reviews/qa74-22-20261206/caller-review/INPUT-PINS.json",
+      "bytes": 13733,
+      "sha256": "cb3fa8ff464a9801e6abdc9144fa8c6c7ec1c245168f7b56a686a7257bd00865",
+      "git_blob": "04c1a66391f784bb8c6a869611817fe7c447f160",
+      "blob_exact": true
+    },
+    {
+      "ref": "61346436d844a32c8375da3a960635206acd89de",
+      "path": "reviews/qa74-22-20261206/caller-review/CHECKSUMS.json",
+      "bytes": 828,
+      "sha256": "f7926e6e456a4e0c93248fff00e8c146d85151422d022d94f8c15f8ed4525966",
+      "git_blob": "56a068ad69ebdece184c871ac2af34292797d1a1",
+      "blob_exact": true
+    },
+    {
+      "ref": "fbaed70e3d56e993e3a01f703b3dde987e246593",
+      "path": "reviews/qa74-22-20261206/auth-review/AUTH-REVIEW.md",
+      "bytes": 10498,
+      "sha256": "802370790cc5e442df54fb057837227245b6ee779a0371b0d53ecda93b3b23f9",
+      "git_blob": "a86a78f712bb142266f99791b1d250f23eab48e2",
+      "blob_exact": true
+    },
+    {
+      "ref": "fbaed70e3d56e993e3a01f703b3dde987e246593",
+      "path": "reviews/qa74-22-20261206/auth-review/AUTH-REVIEW.json",
+      "bytes": 10751,
+      "sha256": "4802c2553292d511c0dd8d8f3e04329598a7697041753be69df554c74c495160",
+      "git_blob": "ee873704e9077c8daccb20d68df3154732120a54",
+      "blob_exact": true
+    },
+    {
+      "ref": "fbaed70e3d56e993e3a01f703b3dde987e246593",
+      "path": "reviews/qa74-22-20261206/auth-review/INPUT-PINS.json",
+      "bytes": 19243,
+      "sha256": "bb1eed12219b3d1318ec5b4d5e32c3b55653ceead32ff929e21a0f0f9151a39b",
+      "git_blob": "44e048306aefc59b12c196268556f09954ec416a",
+      "blob_exact": true
+    },
+    {
+      "ref": "fbaed70e3d56e993e3a01f703b3dde987e246593",
+      "path": "reviews/qa74-22-20261206/auth-review/CHECKSUMS.json",
+      "bytes": 867,
+      "sha256": "fd5fb63610b0a54c02154e977991641f6de1a87c869f7d160d9dfca828f66442",
+      "git_blob": "ea23f1083221cb71600e1f02252287ec2e07e095",
+      "blob_exact": true
+    },
+    {
+      "ref": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+      "path": "reviews/qa74-22-20261206/inventory-review/ANTIVIRUS-SCAN-INSTRUCTIONS.md",
+      "bytes": 7013,
+      "sha256": "a7452c770d9c21deba8dec44de7a9cadc38265696a21c730ffa09704a2fbf0b8",
+      "git_blob": "a0b40b90f58a33918f2f25d60455129236768bd2",
+      "blob_exact": true
+    },
+    {
+      "ref": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+      "path": "reviews/qa74-22-20261206/inventory-review/CHECKSUMS.json",
+      "bytes": 3304,
+      "sha256": "420419c252cf07a2f18683fe92a2cb4d8050894a9eabde81e3d91806b92c4741",
+      "git_blob": "f5cfa47ac5ffaada04e0ffc4765373213b3c59be",
+      "blob_exact": true
+    },
+    {
+      "ref": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+      "path": "reviews/qa74-22-20261206/inventory-review/INPUT-PINS.json",
+      "bytes": 40860,
+      "sha256": "fd44dc30442114800f824e3a281d2a6531e329ed1b59793923d7217b7617a3a1",
+      "git_blob": "85e4e7dc32c4ae61779d991d2b73eabb1c215cbd",
+      "blob_exact": true
+    },
+    {
+      "ref": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+      "path": "reviews/qa74-22-20261206/inventory-review/INVENTORY-REVIEW.json",
+      "bytes": 6949,
+      "sha256": "72ab2c153651b8ace3ccc350b91162118672c71512934f4071dccdd46653d09a",
+      "git_blob": "5ba9f9298db7a06ca52fbc318df845bcc5186c91",
+      "blob_exact": true
+    },
+    {
+      "ref": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+      "path": "reviews/qa74-22-20261206/inventory-review/INVENTORY-REVIEW.md",
+      "bytes": 13505,
+      "sha256": "233d6e66111a117c054030d966c7917f3f8ff3752f7d9e96528bb039f3fc8457",
+      "git_blob": "4e961cfb6b8d0a4c3fc5055a3baefd3b5e901994",
+      "blob_exact": true
+    },
+    {
+      "ref": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+      "path": "reviews/qa74-22-20261206/inventory-review/NEW-CALLER-SCAN-SCOPE.json",
+      "bytes": 5464,
+      "sha256": "b44b1d87f4062fd77d8bec4fd860b30eab3ab7fd738f8893f1ed00f5190b442b",
+      "git_blob": "a6645b54c73af499141fd22a761997f7c50fe2a4",
+      "blob_exact": true
+    },
+    {
+      "ref": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+      "path": "reviews/qa74-22-20261206/inventory-review/NEW-CALLER-SHA256.txt",
+      "bytes": 1150,
+      "sha256": "13d7b31eed741dd3d22f2af9fb2cc6ddf4796b9c58a74b7e4b1e01f89b7ed9a2",
+      "git_blob": "6cc9147167260945e1eda39900e68bd883c3b6b2",
+      "blob_exact": true
+    },
+    {
+      "ref": "3b01198e5cc350f15cefdda5190bee963dc35075",
+      "path": "reviews/qa74-22-20261206/photo-review/PHOTO-REVIEW.md",
+      "bytes": 9426,
+      "sha256": "f32a92764bda13b07777415686b0fb198609158d50a471890f13d34fe5dc5ce1",
+      "git_blob": "a248de8c426304424b4ab404704212f34c2b51a8",
+      "blob_exact": true
+    },
+    {
+      "ref": "3b01198e5cc350f15cefdda5190bee963dc35075",
+      "path": "reviews/qa74-22-20261206/photo-review/PHOTO-REVIEW.json",
+      "bytes": 13388,
+      "sha256": "194d6e204ca0ff34f86f765c9bb9ef2b6bc5fd4189e4296760b85fc0a3a1f8ec",
+      "git_blob": "1983f02051a2cceb6cfaa8ccd02ab77a81a551e2",
+      "blob_exact": true
+    },
+    {
+      "ref": "3b01198e5cc350f15cefdda5190bee963dc35075",
+      "path": "reviews/qa74-22-20261206/photo-review/INPUT-PINS.json",
+      "bytes": 17502,
+      "sha256": "1e9062f826fbcb5d4f4e0aeb004885fe1de47b22753d473e7876eecc9d52f2e9",
+      "git_blob": "eecd1a4b79fc8fe7a6d98561763fe601c77ea3a6",
+      "blob_exact": true
+    },
+    {
+      "ref": "3b01198e5cc350f15cefdda5190bee963dc35075",
+      "path": "reviews/qa74-22-20261206/photo-review/CHECKSUMS.json",
+      "bytes": 822,
+      "sha256": "269ecfa860d81625ec3551ac20cd904c4e5fa3329d8f17ce8d336e6b6989b52b",
+      "git_blob": "e82e833c4949bfa5ffd4ce4c42c43c236a291666",
+      "blob_exact": true
+    },
+    {
+      "ref": "2c5a71b23c844155a12208e67b416c16b3a12699",
+      "path": "reviews/qa74-22-20261206/cleanup-review/CLEANUP-REVIEW.md",
+      "bytes": 4976,
+      "sha256": "1fa074ccbdf06007a5c8bca1f4fc2468b73fc4c60f79ab4d24d3343af47fd382",
+      "git_blob": "1eacaec63505f006b3dd9452b7b90075f3668466",
+      "blob_exact": true
+    },
+    {
+      "ref": "2c5a71b23c844155a12208e67b416c16b3a12699",
+      "path": "reviews/qa74-22-20261206/cleanup-review/CLEANUP-REVIEW.json",
+      "bytes": 18485,
+      "sha256": "6c4c3f964603db0d56a5d3f4ff7b3aef9e081801915ba2ab66c01d8f96a237ac",
+      "git_blob": "85c4207b8cceca2ae6a9e04b98e43cb4f5f1f037",
+      "blob_exact": true
+    },
+    {
+      "ref": "2c5a71b23c844155a12208e67b416c16b3a12699",
+      "path": "reviews/qa74-22-20261206/cleanup-review/INPUT-PINS.json",
+      "bytes": 17590,
+      "sha256": "423c25914b1f8fbfb0ff49d1cbcb77c0cb4d8fc13864d525b29e273b0e69a3bb",
+      "git_blob": "4ce1c992f73faf631c6c1990aa201c19162b6d21",
+      "blob_exact": true
+    },
+    {
+      "ref": "2c5a71b23c844155a12208e67b416c16b3a12699",
+      "path": "reviews/qa74-22-20261206/cleanup-review/V3-DIFF-REVIEW.json",
+      "bytes": 6650,
+      "sha256": "4e1f09a3678cc88ab2c7d98c095144fe9ddf16994bc319f71eafb5211418fb91",
+      "git_blob": "5709ede1a793a516f5205eead83115e624f758f9",
+      "blob_exact": true
+    },
+    {
+      "ref": "2c5a71b23c844155a12208e67b416c16b3a12699",
+      "path": "reviews/qa74-22-20261206/cleanup-review/CHECKSUMS.json",
+      "bytes": 1090,
+      "sha256": "3f4790e93da5e3f0881f83adb7fb6991ebf51eaece251032c477b95bea5b147b",
+      "git_blob": "4d005110b0a5409217cc9e506646ca08cb146aa5",
+      "blob_exact": true
+    },
+    {
+      "ref": "57a9d45d3ce59b6b07652d74e0f491ba818213e8",
+      "path": "reviews/qa74-22-20261206/publish-review/PUBLISH-REVIEW.md",
+      "bytes": 9329,
+      "sha256": "ae9b6415d232eeeeaec75b60396db010f0ba2898e98fd510c029d724c2c70cb2",
+      "git_blob": "496d622a9d1421db6250100df3e8a9ee955ef6bb",
+      "blob_exact": true
+    },
+    {
+      "ref": "57a9d45d3ce59b6b07652d74e0f491ba818213e8",
+      "path": "reviews/qa74-22-20261206/publish-review/PUBLISH-REVIEW.json",
+      "bytes": 11947,
+      "sha256": "afef864510967587668205bc8f58d73d91cb4df84ca5b1ea096f4cf3abb869b4",
+      "git_blob": "bcb9e5afa636804ce64122c3829bc2286ea4262a",
+      "blob_exact": true
+    },
+    {
+      "ref": "57a9d45d3ce59b6b07652d74e0f491ba818213e8",
+      "path": "reviews/qa74-22-20261206/publish-review/INPUT-PINS.json",
+      "bytes": 15251,
+      "sha256": "5c8c6f97f9a50fd12570224955894f5e6fc433835ff8faa870ece21fa94a8fe9",
+      "git_blob": "8362b63993693c093aa368b8c82978eedfd2fadd",
+      "blob_exact": true
+    },
+    {
+      "ref": "57a9d45d3ce59b6b07652d74e0f491ba818213e8",
+      "path": "reviews/qa74-22-20261206/publish-review/CHECKSUMS.json",
+      "bytes": 851,
+      "sha256": "00b9a6a0ff0d2b089f3b0c36c101b9a83d01e653738d0b10a81c8ad288524945",
+      "git_blob": "dba561b8f787822ff571b323fca85c4649a6137d",
+      "blob_exact": true
+    },
+    {
+      "ref": "a8aadcc8ba7f22957a62d89c50134a210b535013",
+      "path": "reviews/qa74-22-20261206/sql-review/SQL-REVIEW.md",
+      "bytes": 7594,
+      "sha256": "1b7b33d50953e4c4a5f9dffd965bc6330e64bb41842972108e6addff8582d4bf",
+      "git_blob": "c244ae16bf982c0d50c9afe5e6d6ea90ee1c4b85",
+      "blob_exact": true
+    },
+    {
+      "ref": "a8aadcc8ba7f22957a62d89c50134a210b535013",
+      "path": "reviews/qa74-22-20261206/sql-review/SQL-REVIEW.json",
+      "bytes": 13728,
+      "sha256": "1030ea16d016ca42b10b36ac9636ccc017f685384647c6f0e109d5eaf8f15e26",
+      "git_blob": "43527f351fa843d6ba42ee1e43cba00a88e21451",
+      "blob_exact": true
+    },
+    {
+      "ref": "a8aadcc8ba7f22957a62d89c50134a210b535013",
+      "path": "reviews/qa74-22-20261206/sql-review/INPUT-PINS.json",
+      "bytes": 12696,
+      "sha256": "efe88af2eb44009aa9d229786d6968684a43071eb4ed20b9a01134d6d9c20e40",
+      "git_blob": "89e985f857022c8783868c95c39efd9d407c8fb9",
+      "blob_exact": true
+    },
+    {
+      "ref": "a8aadcc8ba7f22957a62d89c50134a210b535013",
+      "path": "reviews/qa74-22-20261206/sql-review/CHECKSUMS.json",
+      "bytes": 835,
+      "sha256": "0326e8931f124e8ac7878690df7e5de8d1a924f89a0ed932a8c215b9246d43f4",
+      "git_blob": "89795b0e0d1214872996d6203bdc4b3ef3271503",
+      "blob_exact": true
+    },
+    {
+      "ref": "76ecf1abbd055bb90670ea333b58cf8554e24e58",
+      "path": "reviews/qa74-22-20261206/p59-review/P59-REVIEW.md",
+      "bytes": 10362,
+      "sha256": "ab0f24df7e82757781575957af7dcc1c3aaf95175fa809e980745a3a3a09c632",
+      "git_blob": "a952b506f4fc7e5129c69e3cb6eb55651c280b78",
+      "blob_exact": true
+    },
+    {
+      "ref": "76ecf1abbd055bb90670ea333b58cf8554e24e58",
+      "path": "reviews/qa74-22-20261206/p59-review/P59-REVIEW.json",
+      "bytes": 11365,
+      "sha256": "90cf4edd01593970b4b527c2a07bf3c3cc3e3d3b61c9d54888dabb3b37df92b3",
+      "git_blob": "66a9c8626c6427782344c9c76b0c85ca6a758015",
+      "blob_exact": true
+    },
+    {
+      "ref": "76ecf1abbd055bb90670ea333b58cf8554e24e58",
+      "path": "reviews/qa74-22-20261206/p59-review/INPUT-PINS.json",
+      "bytes": 9878,
+      "sha256": "ad6a8ca95dbb6c385be5b04654d36c735301e1d2c81c644b24c242154bd712d2",
+      "git_blob": "a7c54a2a462abf18ec17ee601ab803fb48bd2d1b",
+      "blob_exact": true
+    },
+    {
+      "ref": "76ecf1abbd055bb90670ea333b58cf8554e24e58",
+      "path": "reviews/qa74-22-20261206/p59-review/CHECKSUMS.json",
+      "bytes": 828,
+      "sha256": "70a7cff5ef6e926aa8e5b8a91947efc281dad31775d3d7f3c756992e8469f695",
+      "git_blob": "7c156dcb4275932264db90bf583b13a1eeccd4dc",
+      "blob_exact": true
+    },
+    {
+      "ref": "bb91e4fe980fddb076395d843b3cf3148a4f140a",
+      "path": "reviews/qa74-22-20261206/outcome-review/OUTCOME-REVIEW.md",
+      "bytes": 10215,
+      "sha256": "33d718824decb4fb238761ada477b9d572369194a12a61147234670dcfd1665d",
+      "git_blob": "72bfebc83d02adc85eb3f647ce9da046c1c03803",
+      "blob_exact": true
+    },
+    {
+      "ref": "bb91e4fe980fddb076395d843b3cf3148a4f140a",
+      "path": "reviews/qa74-22-20261206/outcome-review/OUTCOME-REVIEW.json",
+      "bytes": 13483,
+      "sha256": "f72ce9dd43058af4af2dc671f26d9bc7c42cef7ba805ec4f0dcdaeccc50de95a",
+      "git_blob": "e24bd898ee7b25491d7fdb54d1e58adf9b9fff99",
+      "blob_exact": true
+    },
+    {
+      "ref": "bb91e4fe980fddb076395d843b3cf3148a4f140a",
+      "path": "reviews/qa74-22-20261206/outcome-review/INPUT-PINS.json",
+      "bytes": 7089,
+      "sha256": "2cd4068f451224717b61e2c837f4e78302ec787e5594c326208a009cf2a14e3a",
+      "git_blob": "5f34aa99ca52056ff72ca7e87b1ec346556f8f19",
+      "blob_exact": true
+    },
+    {
+      "ref": "bb91e4fe980fddb076395d843b3cf3148a4f140a",
+      "path": "reviews/qa74-22-20261206/outcome-review/CHECKSUMS.json",
+      "bytes": 852,
+      "sha256": "b67edd6d9b6277efbfc88cdb40fd48c41533341a3b28f61a16a35e1286e2cc8e",
+      "git_blob": "f33a3a06d7c9ae85a709f746d053ec3fb2f4ed42",
+      "blob_exact": true
+    }
+  ],
+  "Timeweb": "HOLD"
+}

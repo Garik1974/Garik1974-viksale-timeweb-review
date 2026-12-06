@@ -1,0 +1,279 @@
+{
+  "schema": "qa7422.p59-review/v1",
+  "status": "PASS",
+  "scope": "STATIC_SQL_API_DOM_CONTRACT_ONLY",
+  "direction": 10,
+  "reviewer": "/root/qa22_p59",
+  "review_started_utc": "2026-12-06T10:09:20Z",
+  "reviewed_utc": "2026-12-06T10:13:21Z",
+  "reviewed_msk": "2026-12-06T13:13:21+03:00",
+  "environment": "PRIVATE_GITHUB_CONNECTOR_AND_IN_MEMORY_STATIC_REVIEW",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_private": true,
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "accepted_package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "caller_commit": "61346436d844a32c8375da3a960635206acd89de",
+  "caller_files_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+  "full_bodies_hashed": 18,
+  "all_pins_match": true,
+  "checks": [
+    {
+      "id": "P59-01",
+      "title": "Exact source chain",
+      "status": "PASS",
+      "detail": "18 full source/evidence bodies have matching SHA256, size and Git blob; package pins, probe-native pins and final caller pins agree."
+    },
+    {
+      "id": "P59-02",
+      "title": "Zero baseline and time window",
+      "status": "PASS",
+      "detail": "No initial ads/drafts/ext/source/publication-consent rows; one native publication leaves exactly one each. Moscow d0 is converted to UTC; same-day and server-time window guards retain native >=d0 semantics without adding d1."
+    },
+    {
+      "id": "P59-03",
+      "title": "Source linked by actual A",
+      "status": "PASS",
+      "detail": "Native lk-addad invokes existing vsdAdSource(published.id,uid) after commit, only for new nonduplicate/unedited publish. SELECT joins ads/source/draft/ext on A, draft on actual D; photo relation checked separately. No hook injection or source INSERT by probe."
+    },
+    {
+      "id": "P59-04",
+      "title": "Native sus_min semantics",
+      "status": "PASS",
+      "detail": "bootstrap feature() returns bool and missing row gives false; vsdFlag null-coalescing preserves false; cast to int is0. Source query uses HAVING n>=0. No flag changes and no assumed numeric5."
+    },
+    {
+      "id": "P59-05",
+      "title": "Native one Today request",
+      "status": "PASS",
+      "detail": "Newly authenticated moderator, real trusted menu click, native role/API/response readiness, no prior today request, exactly one successful JSON GET and one total GET at final boundary."
+    },
+    {
+      "id": "P59-06",
+      "title": "Exact SQL to API groups",
+      "status": "PASS",
+      "detail": "Exactly uid32002/n1/nameПокупатель Т. and one network prefix group/n1/accounts1; data_status.suspicious='ok'. Exact array/dictionary equality, no ad_id field invented."
+    },
+    {
+      "id": "P59-07",
+      "title": "Exact API to visible DOM",
+      "status": "PASS",
+      "detail": "One named source-card, two ordered rows, native title, labels, masked captions and1 объявл. each; path/admin2/ and moderator role. DOM values compared, never replaced."
+    },
+    {
+      "id": "P59-08",
+      "title": "Unweakened layout readiness",
+      "status": "PASS",
+      "detail": "Three stable frames within8s, document/fonts ready, no geometry animations, exact semantic fields, strict geometry difference<0.25CSSpx; no fixed sleep or tolerance increase."
+    },
+    {
+      "id": "P59-09",
+      "title": "Strict snapshot and privacy evidence",
+      "status": "PASS",
+      "detail": "Before/after record key,label,value,caption,x/y/width/height and precise changed fields; reference comparison plus MutationObserver transient fields. Clip inset2px stays in native card and viewport, PNG envelope/dimensions checked. Unsafe images withheld; safe diagnostics never promote failure."
+    },
+    {
+      "id": "P59-10",
+      "title": "Native cache fallback",
+      "status": "PASS",
+      "detail": "Schema preflight/verify explicitly require vs_dash_cache,vs_dash_online,vs_dash_seen_day absent through information_schema. Native vsdCache catches absent table and computes; probe does not clear cache."
+    },
+    {
+      "id": "P59-11",
+      "title": "Final immutability and counts",
+      "status": "PASS",
+      "detail": "Source groups and A/D/photo correlation re-read and equal; exactly one photo/draft/publish POST and one Today GET; one row counts unchanged. Native source hashes verified before and after by worker."
+    },
+    {
+      "id": "P59-12",
+      "title": "Bounded primary artifacts and outcomes",
+      "status": "PASS",
+      "detail": "Native result/worker/coordinator/caller allowlists retain sanitized JSON and only four possible source-card PNG names. API response body retained as hash/size/projected groups, not raw content. Semantic mismatch=FAIL; unsafe/unavailable capture or infrastructure=BLOCKED; runtime PASS requires outer cleanup."
+    }
+  ],
+  "expected": {
+    "initial": {
+      "ads": 0,
+      "drafts": 0,
+      "ext": 0,
+      "source_rows": 0,
+      "publication_consents": 0,
+      "source_today": 0,
+      "photos": 0
+    },
+    "after_publication": {
+      "ads": 1,
+      "drafts": 1,
+      "ext": 1,
+      "source_rows": 1,
+      "publication_consents": 1,
+      "source_today": 1,
+      "photos": 1,
+      "user_id": 32002,
+      "source_ad_id": "ACTUAL_A",
+      "draft_id": "ACTUAL_D",
+      "photo_id": "ACTUAL_P",
+      "net_h_octets": 8,
+      "status": "moderation",
+      "hidden": 1,
+      "D_must_differ_numerically_from_A": false
+    },
+    "api": {
+      "method": "GET",
+      "path": "/admin2/api/dash",
+      "action": "today",
+      "calls": 1,
+      "status": 200,
+      "data_status_suspicious": "ok",
+      "sus_uid": [
+        {
+          "kind": "uid",
+          "uid": 32002,
+          "n": 1,
+          "name": "Покупатель Т."
+        }
+      ],
+      "sus_ip": [
+        {
+          "kind": "net",
+          "net": "ACTUAL_FIRST_FOUR_LOWER_HEX_PLUS_ELLIPSIS",
+          "n": 1,
+          "accounts": 1
+        }
+      ],
+      "ad_id_exposed": false
+    },
+    "dom": {
+      "path": "/admin2/",
+      "role": "moderator",
+      "card_key": "source-card",
+      "title": "Много объявлений с одной сети или одного аккаунта",
+      "rows": [
+        {
+          "label": "один аккаунт",
+          "caption": "ID 32002 · Покупатель Т.",
+          "value": "1 объявл."
+        },
+        {
+          "label": "одна сеть",
+          "caption": "Сеть <actual four hex>… · аккаунтов: 1",
+          "value": "1 объявл."
+        }
+      ],
+      "ad_id_exposed": false
+    },
+    "binding": "A is proven in SQL. API/DOM are aggregates without A; the only source row on the verified zero baseline connects those aggregates to A.",
+    "captures": {
+      "normal_names": [
+        "ADSRC-source-card-before.png",
+        "ADSRC-source-card-after.png"
+      ],
+      "readiness_failure_optional_names": [
+        "ADSRC-source-card-readiness-before.png",
+        "ADSRC-source-card-readiness-after.png"
+      ],
+      "geometry_strict_less_than_css_px": 0.25,
+      "inset_css_px": 2,
+      "safe_images_only": true,
+      "before_after_exact_fields": [
+        "label",
+        "value",
+        "caption"
+      ],
+      "position_and_size_fields": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "actual_images_observed": false
+    }
+  },
+  "prior_credit": {
+    "acceptance": "STATIC_PACKAGE_ONLY PASS",
+    "same_exact_package_inputs": true,
+    "prior_safety_report_sha256": "c4ffd22efdcb9b55aa3fff1df92103de9cf081c1bcb3a765a2427bcc773af797",
+    "archive_member_reextraction": false,
+    "archive_full_closure": "credited independent inventory direction2; direct native UI and bootstrap originals were read here",
+    "CGI_47625804628_repeated": false,
+    "browser_47621420411_repeated": false,
+    "ACT_repeated": false
+  },
+  "native_source_origins": [
+    {
+      "logical_path": "lib/dash/VsDash.php",
+      "physical_path": "reviews/qa74-10-20261206/metrics/src/lib/dash/VsDash.php",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "meaning": "accepted candidate metrics source; exact probe pin, not falsely attributed to untouched COPY file"
+    },
+    {
+      "logical_path": "lib/dash/config59.php",
+      "physical_path": "reviews/qa74-10-20261206/metrics/src/lib/dash/config59.php",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "meaning": "accepted candidate adapter; exact probe pin"
+    },
+    {
+      "logical_path": "admin2/assets/vs-dash.min.js",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "meaning": "full direct original read; exact runtime probe pin"
+    }
+  ],
+  "unresolved_static_findings": [],
+  "execution_edges": [
+    {
+      "id": "P59-EDGE-POLL",
+      "status": "OPEN_RUNTIME_BOUNDARY",
+      "detail": "Native Today auto-refresh remains enabled; root interval derives data-refresh/default20s clamped15–30s. If a second normal poll occurs before final boundary, exact one-GET gate blocks. No timer suppression or condition relaxation is authorized."
+    },
+    {
+      "id": "P59-EDGE-CAPTURE",
+      "status": "OPEN_RUNTIME_BOUNDARY",
+      "detail": "Actual layout/PNG stability not observed. Semantic changes, geometry/viewport/privacy failures retain exact reasons; safe diagnostics only. Existing strict conditions remain."
+    },
+    {
+      "id": "P59-EDGE-TIME",
+      "status": "OPEN_RUNTIME_BOUNDARY",
+      "detail": "Native suspicious queries use created_at>=d0 without d1. Same-day and source/ad timestamp guards are the selected fixture boundary; general future-dated/midnight scenarios are not accepted here."
+    }
+  ],
+  "not_claimed": [
+    "ad_id in API/DOM",
+    "ads_today or ads_moder acceptance",
+    "full P59 screen",
+    "full publication form UI",
+    "photo HTTP GET UI",
+    "moderation approval",
+    "default owner/device challenge",
+    "current runner versions",
+    "actual cleanup",
+    "new ADSRC runtime PASS"
+  ],
+  "current_execution": {
+    "attempts": 0,
+    "run_id": null,
+    "environment_created": false,
+    "SQL_executed": false,
+    "browser_or_CGI_executed": false,
+    "code_executed": false,
+    "source_AV_executed": false,
+    "actual_runtime": "NOT_OBSERVED",
+    "actual_cleanup": "NOT_APPLICABLE"
+  },
+  "antivirus": {
+    "base": "ACCEPTED_OWNER_ATTESTATION_BY_ROOT",
+    "new_caller": "PENDING",
+    "raw_log_read_by_this_reviewer": false
+  },
+  "execution_admission": "BLOCKED_NEW_CALLER_AV_REQUIRED_AND_ROOT_REMAINING_GATES",
+  "execution_authorized_by_this_review": false,
+  "write_scope": "reviews/qa74-22-20261206/p59-review/",
+  "refs_updated": 0,
+  "package_or_product_edited": false,
+  "Timeweb": "HOLD",
+  "next_owner": "Root integrator after controlling Codex new caller scan",
+  "next_step": "Complete remaining pinned reviews and exact new caller antivirus receipt; root alone may run the single already-authorized case. Judge actual A/SQL/API/DOM and cleanup from primary results; no repeat on another failure."
+}

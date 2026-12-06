@@ -1,0 +1,42 @@
+{
+  "schema": "qa7422.static-contract-notes/v1",
+  "checked_utc": "2026-12-06 10:25:09 UTC",
+  "notes": [
+    {
+      "id": "AUTH_COOKIE_PATH",
+      "detail": "Native staff cookie Path=/; dedicated name/session directory. Historical Path=/admin2 comment is not runtime contract. No code change.",
+      "source": "qa22_auth"
+    },
+    {
+      "id": "AUTH_FIXTURE_POLICY",
+      "detail": "Accepted synthetic fixture sec_dev_code=0; report cannot credit default device challenge acceptance. Staff32003 read-only P59 viewer after native OTP; seller32002 is sole publisher.",
+      "source": "qa22_auth"
+    },
+    {
+      "id": "PHOTO_DRAFT_COUNT",
+      "detail": "Draft parser accepts up to100 structurally; configured publication max10 remains native. Selected scenario uses one PNG/photo; accepted immutable metadata unchanged.",
+      "source": "qa22_photo"
+    },
+    {
+      "id": "NATIVE_SOURCE_AFTER_COMMIT",
+      "detail": "vsdAdSource executes after native publication transaction commit and catches its error; HTTP200 alone cannot prove ADSRC. Strict SQL assertion catches a missing source as FAIL without retry or insertion.",
+      "source": "qa22_publish"
+    },
+    {
+      "id": "P59_IDLESS_AGGREGATES",
+      "detail": "API/DOM source card has no ad_id; association with A comes from exact SQL join and zero-to-one unique source state. The original filter and strict snapshot equality remain.",
+      "source": "qa22_p59"
+    },
+    {
+      "id": "P59_POLLING",
+      "detail": "Native periodic refresh remains enabled. If a second today GET occurs before final strict request-count assertion, result can be BLOCKED; do not disable the timer or relax accepted checks.",
+      "source": "qa22_p59"
+    },
+    {
+      "id": "DATE_FILTER_BOUNDARY",
+      "detail": "Native source aggregation uses a lower bound at Moscow day start without upper d1; worker separately checks unchanged Moscow day and before<=ad.created<=source.created<=after. No filter change.",
+      "source": "qa22_sql"
+    }
+  ],
+  "scope": "Clarifications from immutable source; no product/package/filter changes."
+}

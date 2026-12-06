@@ -1,0 +1,340 @@
+{
+  "schema": "qa7422.sql-source-review/v1",
+  "status": "PASS",
+  "scope": "STATIC_SQL_EVENT_CONTRACT_ONLY",
+  "direction": 9,
+  "reviewer": "/root/qa22_sql",
+  "reviewed_utc": "2026-12-06T10:14:53Z",
+  "reviewed_msk": "2026-12-06T13:14:53.000+03:00",
+  "started_utc": "2026-12-06T10:08:57Z",
+  "environment": "PRIVATE_GITHUB_CONNECTOR_AND_IN_MEMORY_SOURCE_REVIEW",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_private": true,
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "caller_commit": "61346436d844a32c8375da3a960635206acd89de",
+  "caller_files_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+  "inputs": {
+    "file_count": 32,
+    "pins_sha256": "efe88af2eb44009aa9d229786d6968684a43071eb4ed20b9a01134d6d9c20e40",
+    "full_bytes_and_api_blob_exact": true,
+    "archive_inspection_credited_to": "direction2@72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+    "no_archive_repeat": true
+  },
+  "checks": [
+    {
+      "id": "SQL-01",
+      "status": "PASS",
+      "title": "Exact source closure",
+      "detail": "32 full-body inputs; manifest, active worker/probe/schema, native writer and bootstrap SHA256/Gitblob/size checked; archive origin credited explicitly."
+    },
+    {
+      "id": "SQL-02",
+      "status": "PASS",
+      "title": "Own fresh DB and SELECT-only observer",
+      "detail": "Fresh qa746_<14hex> schema and own datadir, own loopback CRUD user. Probe _select requires SELECT and forbids semicolon; event writes belong to native route only."
+    },
+    {
+      "id": "SQL-03",
+      "status": "PASS",
+      "title": "No event seeds",
+      "detail": "Preparation verifies absent new tables, creates exact7DDL inputs, inserts only lookups/term/legal inputs; five event tables and publication consent zero before native requests."
+    },
+    {
+      "id": "SQL-04",
+      "status": "PASS",
+      "title": "One photo and one draft",
+      "detail": "Photo changes only own unbound photo count0→1. One D owned by32002; draft photos=[P,rot0], source/ads/ext/consent stay0."
+    },
+    {
+      "id": "SQL-05",
+      "status": "PASS",
+      "title": "Native atomic publication",
+      "detail": "vsfAtomic begin/commit/rollback surrounds ad, ext, consent, photo binding and draft linkage. New ad remains moderation/hidden1 without publication term."
+    },
+    {
+      "id": "SQL-06",
+      "status": "PASS",
+      "title": "Existing postcommit source hook",
+      "detail": "lk-addad.php calls vsdAdSource(A,uid) after successful vspPublish return, only nonduplicate/nonedit and feature dash.enabled; INSERT IGNORE into source PK(ad_id). No duplicated hook or synthetic source seed."
+    },
+    {
+      "id": "SQL-07",
+      "status": "PASS",
+      "title": "Exact ID/source cardinality",
+      "detail": "All six event counts1; source.ad_id=A/uid32002/net_h8B, draftD/ext/photoP all linkA. D and A are semantic identifiers, numerical equality allowed."
+    },
+    {
+      "id": "SQL-08",
+      "status": "PASS",
+      "title": "Threshold unchanged",
+      "detail": "feature() returns bool; absent feature.dash.sus_min gives false; ?? does not replace false with5; cast to int gives0. No setting or filter changes."
+    },
+    {
+      "id": "SQL-09",
+      "status": "PASS",
+      "title": "Time and native lower-bound predicate",
+      "detail": "MySQL default-time-zone +00:00, ad gmdate UTC, source UTC_TIMESTAMP. SQL and native source groups start at Moscow d0 without d1. Same-day and before<=ad<=source<=after checks remain."
+    },
+    {
+      "id": "SQL-10",
+      "status": "PASS",
+      "title": "SQL-to-aggregate boundary",
+      "detail": "Source row has exactA. API/DOM have grouped user/network counters, not an ad ID; zero baseline plus one source row and stable final correlation bind aggregates toA."
+    },
+    {
+      "id": "SQL-11",
+      "status": "PASS",
+      "title": "Final immutability and no replay",
+      "detail": "After P59 capture, counts/groups/38-field row/photo receipt must remain equal; one today GET and exactly photo,draft,publish POSTs status200 in order. No retry or corrective write."
+    },
+    {
+      "id": "SQL-12",
+      "status": "PASS",
+      "title": "Honest result and privacy",
+      "detail": "SQL failures/unknown preconditions BLOCKED; measured business mismatches FAIL. Full hash, salt, rawIP, tokens and real data are not exported. Future actual result/cleanup NOT_OBSERVED."
+    }
+  ],
+  "query_templates": [
+    {
+      "id": "COUNTS",
+      "source": "overlay/qa20/browser_probe.py:_counts",
+      "reads": [
+        "ads",
+        "vs_addad_drafts",
+        "vs_listing_ext",
+        "vs_dash_ad_src",
+        "vs_consents(publication)"
+      ],
+      "shape": "8columns: server_unix,moscow_day,ads,drafts,ext,source_rows,publication_consents,source_today",
+      "predicate": "source_today created_at >= CONVERT_TZ(DATE(CONVERT_TZ(UTC_TIMESTAMP(),'+00:00','+03:00')),'+03:00','+00:00')",
+      "exact_semantics": "lower bound only, matching native suspicious-source queries; no d1 assertion"
+    },
+    {
+      "id": "UID_GROUP",
+      "source": "overlay/qa20/browser_probe.py:_groups",
+      "query": "SELECT user_id,COUNT(*) n FROM vs_dash_ad_src WHERE created_at>=<Moscow d0 in UTC> GROUP BY user_id HAVING n>=0 ORDER BY n DESC LIMIT 5",
+      "expected": [
+        "32002",
+        "1"
+      ]
+    },
+    {
+      "id": "NETWORK_GROUP",
+      "source": "overlay/qa20/browser_probe.py:_groups",
+      "query": "SELECT LOWER(LEFT(HEX(net_h),4)),COUNT(*) n,COUNT(DISTINCT user_id),MIN(OCTET_LENGTH(net_h)) FROM vs_dash_ad_src WHERE created_at>=<Moscow d0 in UTC> GROUP BY net_h HAVING n>=0 ORDER BY n DESC LIMIT 5",
+      "expected": [
+        "actual4lowercasehex",
+        "1",
+        "1",
+        "8"
+      ],
+      "export": "native4hex plus ellipsis only; full net_h not exported"
+    },
+    {
+      "id": "DRAFT_OWNERSHIP",
+      "source": "overlay/qa20/browser_probe.py:run_adsrc_probe.draft_request",
+      "query": "SELECT id,user_id,listing_id IS NULL,kind,JSON_VALID(data),JSON_UNQUOTE(JSON_EXTRACT(data,'$.category_id')) FROM vs_addad_drafts WHERE id=<D>",
+      "expected": [
+        "D",
+        "32002",
+        "1",
+        "draft",
+        "1",
+        "741302"
+      ]
+    },
+    {
+      "id": "DRAFT_PHOTO",
+      "source": "overlay/qa20/browser_probe.py:run_adsrc_probe.draft_request",
+      "query": "SELECT JSON_LENGTH(JSON_EXTRACT(data,'$.photos')),JSON_UNQUOTE(JSON_EXTRACT(data,'$.photos[0].id')),JSON_UNQUOTE(JSON_EXTRACT(data,'$.photos[0].rot')) FROM vs_addad_drafts WHERE id=<D>",
+      "expected": [
+        "1",
+        "P",
+        "0"
+      ]
+    },
+    {
+      "id": "PUBLISHED_CORRELATION",
+      "source": "overlay/qa20/browser_probe.py:_correlation",
+      "join": "ads a JOIN vs_dash_ad_src s ON s.ad_id=a.id JOIN vs_addad_drafts d ON d.listing_id=a.id JOIN vs_listing_ext e ON e.listing_id=a.id WHERE a.id=<A> AND d.id=<D>",
+      "cardinality": 1,
+      "columns": 38,
+      "expected": "A/32002/category741302/city741502/loc_city741502/moderation/hidden1; publication/expiry/social/unpublish nullable fields; s.ad_id=A,uid32002,net_h8B; D submitted,edited=false; ext A/32002/own/standard/free/no first publication; native area/none/no precise coordinates or saved address/empty zones; one current legal consent2026-10-10; exact seller fixture"
+    },
+    {
+      "id": "PHOTO_CORRELATION",
+      "source": "overlay/qa20/photo_support.py:correlate",
+      "query": "SELECT id,user_id,file,COALESCE(CAST(listing_id AS CHAR),'NULL'),position,rotation FROM vs_addad_photos WHERE id=<P>",
+      "expected_before": [
+        "P",
+        "32002",
+        "native generated WebP filename",
+        "NULL",
+        "0",
+        "0"
+      ],
+      "expected_after": [
+        "P",
+        "32002",
+        "same filename",
+        "A",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": "SCHEMA_POLICY",
+      "source": "overlay/qa20/schema/schema_runtime.py:verify",
+      "checks": "Exact columns/types/nullability/default/extra, complete indexes, InnoDB, absent undeclared FK/CHECK, exact lookups/roles/legal edition/threshold absence; schema/policy digests stable after scenario",
+      "absent_tables": [
+        "vs_dash_cache",
+        "vs_dash_online",
+        "vs_dash_seen_day"
+      ],
+      "explicit_absence_assertion": "SELECT COUNT(*) FROM information_schema.TABLES WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME IN (absent_unselected_tables) ==0"
+    }
+  ],
+  "expected_states": [
+    {
+      "stage": "ZERO",
+      "ads": 0,
+      "drafts": 0,
+      "ext": 0,
+      "source_rows": 0,
+      "publication_consents": 0,
+      "source_today": 0,
+      "photos": 0
+    },
+    {
+      "stage": "AFTER_PHOTO",
+      "ads": 0,
+      "drafts": 0,
+      "ext": 0,
+      "source_rows": 0,
+      "publication_consents": 0,
+      "source_today": 0,
+      "photos": 1,
+      "photo_listing_id": null
+    },
+    {
+      "stage": "AFTER_DRAFT",
+      "ads": 0,
+      "drafts": 1,
+      "ext": 0,
+      "source_rows": 0,
+      "publication_consents": 0,
+      "source_today": 0,
+      "photos": 1,
+      "draft_id": "D",
+      "draft_listing_id": null,
+      "photo_listing_id": null,
+      "draft_photo": "P"
+    },
+    {
+      "stage": "AFTER_PUBLISH_AND_FINAL",
+      "ads": 1,
+      "drafts": 1,
+      "ext": 1,
+      "source_rows": 1,
+      "publication_consents": 1,
+      "source_today": 1,
+      "photos": 1,
+      "ad_id": "A",
+      "source_ad_id": "A",
+      "draft_id": "D",
+      "photo_id": "P",
+      "all_listing_links": "A",
+      "state": "moderation",
+      "hidden": 1,
+      "published_at": null,
+      "expires_at": null,
+      "first_published_at": null,
+      "duplicate_present": false,
+      "edited": false
+    }
+  ],
+  "source_write": {
+    "file": "api/v7/lk-addad.php",
+    "handler": "vsdAdSource",
+    "statement": "INSERT IGNORE INTO vs_dash_ad_src (ad_id, user_id, net_h, created_at) VALUES (?, ?, ?, UTC_TIMESTAMP())",
+    "values": [
+      "actual publish.id A",
+      "authenticated user32002",
+      "native truncated8B HMAC of network"
+    ],
+    "timing": "after vspPublish transaction commit",
+    "within_publication_transaction": false,
+    "errors_caught_by_native": true,
+    "missing_event_expected_outcome": "FAIL on completed native operation count/correlation; no retry or backfill"
+  },
+  "time_contract": {
+    "db_timezone": "+00:00",
+    "source_timestamp": "UTC_TIMESTAMP()",
+    "ad_timestamp": "gmdate UTC",
+    "reporting_day": "Europe/Moscow",
+    "predicate": "created_at >= d0",
+    "upper_bound_d1": false,
+    "postpublish_guard": "ADSRC_MOSCOW_DAY_CHANGED => BLOCKED at main correlate",
+    "final_day_change": "business guard ADSRC_FINAL_NATIVE_ONE_EVENT_COUNT => FAIL if crossed later",
+    "timestamp_window": "before_publication.server_unix <= ad.created <= source.created <= after.server_unix",
+    "future_date_rows_tested": false
+  },
+  "limits": [
+    "Static readiness is not a new successful SQL/API/DOM run.",
+    "Source logging is postcommit and best-effort; ad commit and source row are not an atomic joint transaction.",
+    "Native suspicious-source predicate has no d1 upper bound; no change or broad date-range acceptance is claimed.",
+    "API/DOM do not expose publication A; the binding is proven through isolated zero-to-one source state and exact SQL joins.",
+    "SQL correlation checks38 selected fields, not independent equality of title/description/price; those are synthetic draft payload fields passed to native INSERT.",
+    "HTTP trace confirms native included-source hashes and three native requests; no injected direct function-call instrumentation is claimed.",
+    "Canonical full DDL for synthetic categories/cities/geo tables is not claimed; accepted isolated assumptions remain explicit.",
+    "No actual schema, runtime IDs, source row, generated HMAC, WebP or cleanup observed in this review."
+  ],
+  "unresolved_static_findings": [],
+  "nonblocking_findings": [
+    {
+      "id": "SQL-TIME-01",
+      "status": "DOCUMENTED",
+      "detail": "Native and oracle use Moscow lower bound only; preserved exactly."
+    },
+    {
+      "id": "SQL-ATOMIC-01",
+      "status": "DOCUMENTED",
+      "detail": "Source INSERT is after main transaction and may fail independently; strict count/join asserts catch it."
+    },
+    {
+      "id": "SQL-COVERAGE-01",
+      "status": "DOCUMENTED",
+      "detail": "38-field correlation does not constitute a full content/moderation/UI acceptance."
+    }
+  ],
+  "antivirus": {
+    "base": "ACCEPTED_OWNER_ATTESTATION_BY_ROOT",
+    "new_caller": "PENDING",
+    "reviewer_scanned_files": false
+  },
+  "runtime": {
+    "status": "NOT_OBSERVED",
+    "SQL_executed": 0,
+    "ADSRC_executed": 0,
+    "actual_ids": null,
+    "actual_cleanup": "NOT_APPLICABLE"
+  },
+  "branch_actions_observation": {
+    "branch": "qa74-22-adsrc-20261206-001",
+    "count": 0,
+    "checked_utc": "2026-12-06T10:12:46Z"
+  },
+  "write_scope": "reviews/qa74-22-20261206/sql-review/",
+  "refs_updated": 0,
+  "new_workflows": 0,
+  "new_runs": 0,
+  "Timeweb": "HOLD",
+  "execution_admission": "BLOCKED_NEW_CALLER_AV_REQUIRED",
+  "next_owner": "Root integrator, after controlling Codex new caller scan and all other gates",
+  "next_step": "Use only the one authorized native case; retain exact missing-event/transport/schema/time/cleanup log reason, never seed source or replay."
+}

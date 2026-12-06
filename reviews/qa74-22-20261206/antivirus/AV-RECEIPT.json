@@ -1,0 +1,75 @@
+{
+  "schema": "qa7422.antivirus-receipt/v1",
+  "status": "CLEAN",
+  "scope": "FIXED_EXECUTABLE_SOURCE_AND_ARCHIVE_MEMBERS",
+  "coverage_mode": "UNION_OF_UNCHANGED_BASE_AND_NEW_CALLER",
+  "package_manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "caller_files_manifest_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+  "base_scan": {
+    "status": "CLEAN",
+    "package_manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+    "acceptance_sha256": "8d85a1cc2df530cf2628985e13a1822823fd7e5d24fd30f0d2920541feda38bd",
+    "evidence": {
+      "commit": "4fe77e04e70485a42046287a1dfdb3788082a235",
+      "path": "reviews/qa74-22-20261206/integration/BASE-AV-RECEIPT.json",
+      "sha256": "f01b8d9b6a1a2676c00c626ec61ac13f293ed1b87954e21514bc5fe4613bd3c5"
+    },
+    "note": "Already normalized and pinned owner BASE355 receipt; unchanged bytes credited, no repeated scan.",
+    "provenance": "ACCEPTED_OWNER_ATTESTATION"
+  },
+  "scanner": {
+    "name": "Kaspersky CLI",
+    "version": "21.27.6.532",
+    "installed": true,
+    "signature": "Valid Kaspersky signature (reported)",
+    "definitions": "2026-12-06 08:55 MSK (reported)"
+  },
+  "scan": {
+    "started_utc": "2026-12-06T10:20:10Z",
+    "finished_utc": "2026-12-06T10:20:12Z",
+    "started_msk": "2026-12-06T13:20:10+03:00",
+    "finished_msk": "2026-12-06T13:20:12+03:00",
+    "method": "CLI",
+    "completed": true,
+    "processed": 10,
+    "ok": 10,
+    "exit_code": 0,
+    "threats": 0,
+    "suspicious": 0,
+    "skipped": 0,
+    "errors": 0,
+    "mask_exclusions": 0,
+    "command_argv": [
+      "avp.com",
+      "SCAN",
+      "<каталог caller-61346436>",
+      "/i0",
+      "/fa",
+      "/RA:<qa74-22-caller-61346436-scan.txt>"
+    ],
+    "argv_provenance": "Actual argv supplied by controlling Codex via owner; local absolute paths shortened for transmission by source, not reconstructed by root.",
+    "scope": "NEW_CALLER_FILES_ONLY",
+    "source": "Owner-supplied controlling Codex installed Kaspersky CLI receipt; local paths shortened by source"
+  },
+  "inventory": {
+    "commit": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+    "path": "reviews/qa74-22-20261206/inventory-review/NEW-CALLER-SCAN-SCOPE.json",
+    "sha256": "b44b1d87f4062fd77d8bec4fd860b30eab3ab7fd738f8893f1ed00f5190b442b"
+  },
+  "primary_report": {
+    "commit": "7c1e7f6d23766e9dd9f60c149a6b6146257aaef8",
+    "path": "reviews/qa74-22-20261206/antivirus/NEW-CALLER-OWNER-RECEIPT.json",
+    "sha256": "798d5028c6957073028165703ddd0c77ff0cb836095c54ba5fd6d85ac48487ce"
+  },
+  "all_inventory_files_scanned": true,
+  "exclusions": [],
+  "uncovered_active_executable_sources": [],
+  "installed_runtime_binaries_scanned": false,
+  "generated_code_scope": "Fixed embedded PHP/JS and fixed git-askpass source included by parent pins. Legacy CGI start_site wrappers inactive. Runtime synthetic config/SQL does not imply a broad binary antivirus claim.",
+  "template_only": false,
+  "inventory_scope": "NEW_CALLER_FILES_ONLY",
+  "all_inventory_files_scanned_definition": "All files in the exact NEW caller inventory; unchanged base is covered separately by base_scan.",
+  "verification_provenance": "ACCEPTED_OWNER_ATTESTATION_WITH_INDEPENDENT_SOURCE_HASH_COMPARISON",
+  "raw_local_AV_log_independently_read": false,
+  "source_scripts_executed_by_root": 0
+}

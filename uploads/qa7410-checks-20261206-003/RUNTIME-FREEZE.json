@@ -1,0 +1,45 @@
+{
+  "schema": "viksale.qa7410.runtime-freeze/v1",
+  "revision": "003",
+  "status": "PREPARED_AWAITING_INDEPENDENT_PREEXECUTION_GATE",
+  "executed": false,
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "files": [
+    {
+      "path": "dispatch.py",
+      "bytes": 7966,
+      "sha256": "b402b03723f8d33ad35a1d572bbc2b1bbdde5024c5369e28ab891e31725a3bde"
+    },
+    {
+      "path": "run_cases.py",
+      "bytes": 12725,
+      "sha256": "5315a4c353e229e0e5d5bf60a5b5055c0a8d52fdf232689897c0cd50417c75b5"
+    },
+    {
+      "path": "qa7410-no-install.yml",
+      "bytes": 1217,
+      "sha256": "8fe0329c66cf7d5e0abd6fe6df8092b0e2596993ce1336bdece0ea98e2cbdea5"
+    },
+    {
+      "path": "INPUT-MANIFEST.json",
+      "bytes": 8278,
+      "sha256": "b7bd3ab7e28ebab23b5cb84ef028c60eb71a7322f6e831f65619a86165970e4e"
+    },
+    {
+      "path": "qa7410-input.zip",
+      "bytes": 265997,
+      "sha256": "3588fd64a797047518d810501a3a5b17d4f6febf30c8c8fec7425ea7017e50f0"
+    }
+  ],
+  "deadline_budget": {
+    "selected_worker_deadline_seconds": 240,
+    "timeout_grace_seconds_max": 40,
+    "namespace_cleanup_seconds_max": 18,
+    "dispatcher_seconds": 3300,
+    "workflow_seconds": 3600,
+    "reason": "Same bounded outer ceiling; only one guest worker selected. Ten successful metrics are not repeated."
+  },
+  "scope": "FAVICON_ONLY",
+  "historical_001_unchanged": true,
+  "historical_002_unchanged": true
+}

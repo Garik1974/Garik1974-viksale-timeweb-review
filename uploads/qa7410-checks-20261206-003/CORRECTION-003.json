@@ -1,0 +1,73 @@
+{
+  "schema": "viksale.qa7410.correction/v1",
+  "revision": "003",
+  "status": "PREPARED_AWAITING_INDEPENDENT_GATE",
+  "case_selection": "FAVICON_ONLY",
+  "previous_run_id": 47584919679,
+  "previous_result_commit": "33ae86094b0963130ad6c9b41b54427319a9fbd2",
+  "previous_execution_commit": "e4ef7956334e3a1088e5fdaef0b5965110d17233",
+  "actual_002": {
+    "aggregate": "BLOCKED_PRESERVED",
+    "favicon_target_steps": "4PASS",
+    "native_me_tree_home": "allcompleted200",
+    "native_php_fatals": 0,
+    "gateway_errors": 0,
+    "cleanup": "PASS",
+    "only_false_condition": "images_complete",
+    "individual_pending_image_data_recorded": false,
+    "cause_of_specific_pending_images": "UNKNOWN_NOT_RETROSPECTIVELY_CLASSIFIED"
+  },
+  "correction_scope": [
+    "Remove only blanket all-DOM-images complete from favicon teardown acceptance; retained as diagnostic",
+    "Require actual native feed grid with no skeleton, rather than a class also used by skeleton",
+    "After unchanged favicon collector has returned, use unchanged Browser.drain for actual later request-start/terminal evidence",
+    "Require zero actually observed unfinished requests after the probe; missing earlier events remain UNKNOWN",
+    "Read-only bounded image audit loading/complete/naturalWidth/source-presence/safe same-origin pathname/ResourceTiming; no raw src/query/external URL",
+    "All me/tree/home completed-resource and terminal gateway200 checks, PHP0, gateway errors0, mail/user/policy/source/cleanup gates retained"
+  ],
+  "metrics_repeated": false,
+  "candidate_delta_from_001": 0,
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "native_gateway_webdriver_probe_metric_payload_changed": false,
+  "extra_application_requests": 0,
+  "DOM_mutations": 0,
+  "new_bundle": {
+    "version": 1,
+    "task": "execution",
+    "entry_sha256": "5315a4c353e229e0e5d5bf60a5b5055c0a8d52fdf232689897c0cd50417c75b5",
+    "bundle_path": "uploads/qa7410-checks-20261206-003/qa7410-input.zip",
+    "bundle_sha256": "3588fd64a797047518d810501a3a5b17d4f6febf30c8c8fec7425ea7017e50f0"
+  },
+  "syntax_validation": {
+    "python_AST_files": 9,
+    "status": "PASS",
+    "embedded_JS_compile_only": "PASS"
+  },
+  "new_files": [
+    {
+      "path": "dispatch.py",
+      "bytes": 7966,
+      "sha256": "b402b03723f8d33ad35a1d572bbc2b1bbdde5024c5369e28ab891e31725a3bde"
+    },
+    {
+      "path": "run_cases.py",
+      "bytes": 12725,
+      "sha256": "5315a4c353e229e0e5d5bf60a5b5055c0a8d52fdf232689897c0cd50417c75b5"
+    },
+    {
+      "path": "qa7410-no-install.yml",
+      "bytes": 1217,
+      "sha256": "8fe0329c66cf7d5e0abd6fe6df8092b0e2596993ce1336bdece0ea98e2cbdea5"
+    },
+    {
+      "path": "INPUT-MANIFEST.json",
+      "bytes": 8278,
+      "sha256": "b7bd3ab7e28ebab23b5cb84ef028c60eb71a7322f6e831f65619a86165970e4e"
+    },
+    {
+      "path": "qa7410-input.zip",
+      "bytes": 265997,
+      "sha256": "3588fd64a797047518d810501a3a5b17d4f6febf30c8c8fec7425ea7017e50f0"
+    }
+  ]
+}

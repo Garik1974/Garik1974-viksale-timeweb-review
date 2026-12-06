@@ -1,0 +1,132 @@
+{
+  "schema": "viksale.qa7410.independent-preexecution/v1",
+  "revision": "002",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "review_completed_at_utc": "2026-12-05T23:54:20.874937+00:00",
+  "review_completed_at_moscow": "2026-12-06T02:54:20.874937+03:00",
+  "gate_communicated_to_root_before_dispatch": true,
+  "scope": "Delta from reviewed/executed001: one guest favicon repetition with observed native boot completion before browser teardown; zero metric cases.",
+  "remaining_preexecution_blockers": [],
+  "candidate_runtime_result": "PENDING_002",
+  "original_001_status": "BLOCKED_PRESERVED",
+  "reviewed_frozen_inputs": [
+    {
+      "path": "runtime/dispatch.py",
+      "bytes": 7966,
+      "sha256": "76d8058119ca57d1bcde6b58a391ce61064e5cc297ab70b3c69de3fd3ca212f5"
+    },
+    {
+      "path": "runtime/run_cases.py",
+      "bytes": 12725,
+      "sha256": "5315a4c353e229e0e5d5bf60a5b5055c0a8d52fdf232689897c0cd50417c75b5"
+    },
+    {
+      "path": "runtime/qa7410-no-install.yml",
+      "bytes": 1217,
+      "sha256": "3e7bd95cdd0a44f8fd66689ed94b2f19d65e4ca086ad03e2e1961c52ef590e98"
+    },
+    {
+      "path": "runtime/INPUT-MANIFEST.json",
+      "bytes": 8264,
+      "sha256": "b674bf279037f1f3e61a7c39a7b6bd8de32370a226fb32034647f4c9cc4472a5"
+    },
+    {
+      "path": "runtime/qa7410-input.zip",
+      "bytes": 265168,
+      "sha256": "6e1a6348f9131efbbc3be46d5caeb3b31be3022c2c76f14dadbb2165f19aebf5"
+    },
+    {
+      "path": "runtime/RUNTIME-FREEZE.json",
+      "bytes": 1418,
+      "sha256": "32e7df9e4a8fdc27ac2a3cdbe8f5f56b51396a6d5b0fdd3011e62aa7490a2071"
+    },
+    {
+      "path": "runtime/REQUEST-002.json",
+      "bytes": 287,
+      "sha256": "1ce6b6601285886b6d7c57f553fd1a4419a6793b59f31151d3166d2ffe2af2bc"
+    },
+    {
+      "path": "runtime/CORRECTION-002.json",
+      "bytes": 3041,
+      "sha256": "1b030652de05c6114ac68bf5ae422de27262b21f43811b4c6a90cfec4eee841d"
+    },
+    {
+      "path": "runtime/package/favicon_worker.py",
+      "bytes": 14391,
+      "sha256": "96b3563f5c48e3e355a9f73e095960c53680d6d4e07c3b0be8f48f8f3a541e84"
+    }
+  ],
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "candidate_delta_from_001": 0,
+  "archive": {
+    "payload_files": 43,
+    "changed_payload_files": [
+      "favicon_worker.py"
+    ],
+    "changed_other_entries": [
+      "MANIFEST.json"
+    ],
+    "all_payload_hashes_and_disk_bytes_exact": true,
+    "python_AST_parse": "PASS"
+  },
+  "checks": [
+    {
+      "id": "DELTA_AND_SELECTION",
+      "status": "PASS",
+      "facts": [
+        "Manifest permits either prior exact10 metric variants or empty list. Frozen002 selects empty list.",
+        "Metrics PHP lint/worker loop is skipped for empty selection; favicon remains selected.",
+        "Dispatcher/workflow change only fixed entry/dispatch paths to revision002; trigger and no-install/namespace policy unchanged."
+      ]
+    },
+    {
+      "id": "OBSERVE_NATIVE_BEFORE_CLOSE",
+      "status": "PASS",
+      "facts": [
+        "Same native page and unchanged automatic favicon probe run before the new observation.",
+        "No explicit HTTP fetch, navigation, DOM mutation, synthetic native response or application patch added.",
+        "Observe native /api/v7/shop/me, /tree, /home ResourceTiming completion plus gateway final GET200 rows, original home DOM, images/fonts and zero PHP processes.",
+        "Gateway final rows are appended after response-write in unchanged linux_flow.py; process_lock/http_lock/php_processes attributes exist.",
+        "All error assertions remain; failure to observe completion causes BLOCKED. Browser close start/finish timestamps added."
+      ]
+    },
+    {
+      "id": "SAFETY_AND_CLEANUP",
+      "status": "PASS",
+      "facts": [
+        "Namespace, fresh guest fixture, native SQL, account/device policy exclusion, local mail preflight and source checks unchanged.",
+        "Candidate, source inputs, metric sources/fixtures/helper, favicon probe, WebDriver and gateway bytes all exact001.",
+        "Worker deadline240seconds and original outer dispatch/workflow deadlines unchanged; cleanup proof still required."
+      ]
+    },
+    {
+      "id": "RETAIN_HISTORY",
+      "status": "PASS",
+      "facts": [
+        "Original001 input/result commits and local revision snapshot unchanged.",
+        "Metrics10variants88stepsPASS001 are retained and not repeated.",
+        "Original001 aggregateBLOCKED and favicon4stepsPASS remain separate facts."
+      ]
+    }
+  ],
+  "limitations": [
+    "25 seconds is the polling deadline, not a hard kill of an individual W3C command; the existing bounded command timeout and worker240seconds remain the outer limits.",
+    "The additional DOM/transport observation is teardown readiness only, not a new full storefront or visual acceptance.",
+    "001 timing/source support an inference about browser teardown cutting off native /me; exact cause is not promoted to a measured browser-close timestamp for001."
+  ],
+  "request": {
+    "version": 1,
+    "task": "execution",
+    "entry_sha256": "5315a4c353e229e0e5d5bf60a5b5055c0a8d52fdf232689897c0cd50417c75b5",
+    "bundle_path": "uploads/qa7410-checks-20261206-002/qa7410-input.zip",
+    "bundle_sha256": "6e1a6348f9131efbbc3be46d5caeb3b31be3022c2c76f14dadbb2165f19aebf5"
+  },
+  "actions_by_reviewer": {
+    "application_or_runtime_executions": 0,
+    "remote_dispatches": 0,
+    "installs": 0,
+    "timeweb_actions": 0,
+    "external_delivery": 0
+  }
+}

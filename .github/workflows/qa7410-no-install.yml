@@ -22,7 +22,7 @@ jobs:
         id: execute_tasks
         env:
           QA7410_EVENT_BEFORE: ${{ github.event.before }}
-        run: python3 uploads/qa7410-runtime-20261206-002/dispatch.py
+        run: python3 uploads/qa7410-runtime-20261206-003/dispatch.py
       - name: Publish only sanitized results on a separate branch
         if: always()
         env:

@@ -1,0 +1,23 @@
+{
+  "schema": "qa7422.activation/v1",
+  "execution_authorized": false,
+  "owner_authorization": "Разрешаю ADSRC",
+  "branch": "qa74-22-adsrc-20261206-001",
+  "caller_source_commit": null,
+  "caller_files_sha256": null,
+  "caller_acceptance_commit": null,
+  "caller_acceptance_path": "reviews/qa74-22-20261206/integration/CALLER-ACCEPTANCE.json",
+  "caller_acceptance_sha256": null,
+  "antivirus_receipt_commit": null,
+  "antivirus_receipt_path": "reviews/qa74-22-20261206/antivirus/AV-RECEIPT.json",
+  "antivirus_receipt_sha256": null,
+  "antivirus_inventory": {
+    "commit": null,
+    "path": null,
+    "sha256": null
+  },
+  "request_id": "qa7421-adsrc-qa7422-001",
+  "one_attempt": true,
+  "template_only": true,
+  "note": "The user already authorized one ADSRC. This inert activation gate remains false until the independent caller and antivirus evidence are complete. Never publish this template under activation/ACTIVATE.json."
+}

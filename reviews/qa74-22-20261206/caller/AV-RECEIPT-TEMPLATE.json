@@ -1,0 +1,59 @@
+{
+  "schema": "qa7422.antivirus-receipt/v1",
+  "status": "MISSING_NEW_CALLER_SCAN",
+  "scope": "FIXED_EXECUTABLE_SOURCE_AND_ARCHIVE_MEMBERS",
+  "coverage_mode": "UNION_OF_UNCHANGED_BASE_AND_NEW_CALLER",
+  "package_manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "caller_files_manifest_sha256": null,
+  "base_scan": {
+    "status": "CLEAN",
+    "package_manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+    "acceptance_sha256": "8d85a1cc2df530cf2628985e13a1822823fd7e5d24fd30f0d2920541feda38bd",
+    "evidence": {
+      "commit": "4fe77e04e70485a42046287a1dfdb3788082a235",
+      "path": "reviews/qa74-22-20261206/integration/BASE-AV-RECEIPT.json",
+      "sha256": "f01b8d9b6a1a2676c00c626ec61ac13f293ed1b87954e21514bc5fe4613bd3c5"
+    },
+    "note": "Root must normalize the already supplied owner evidence into an immutable private JSON. Do not rescan unchanged base solely for this caller.",
+    "provenance": "ACCEPTED_OWNER_ATTESTATION"
+  },
+  "scanner": {
+    "name": null,
+    "version": null,
+    "definitions": null,
+    "installed": null,
+    "version_optional_if_not_reported": true
+  },
+  "scan": {
+    "scope": "NEW_CALLER_FILES_ONLY",
+    "started_utc": null,
+    "finished_utc": null,
+    "command_argv": null,
+    "exit_code": null,
+    "threats": null,
+    "completed": false,
+    "suspicious": null,
+    "skipped": null,
+    "errors": null
+  },
+  "inventory": {
+    "commit": null,
+    "path": null,
+    "sha256": null
+  },
+  "primary_report": {
+    "commit": null,
+    "path": null,
+    "sha256": null
+  },
+  "all_inventory_files_scanned": false,
+  "exclusions": [],
+  "uncovered_active_executable_sources": [
+    "NEW_CALLER_FILES_PENDING_SCAN"
+  ],
+  "installed_runtime_binaries_scanned": false,
+  "generated_code_scope": "Fixed embedded PHP/JS and fixed git-askpass source included by parent pins. Legacy CGI start_site wrappers inactive. Runtime synthetic config/SQL does not imply a broad binary antivirus claim.",
+  "template_only": true,
+  "inventory_scope": "NEW_CALLER_FILES_ONLY",
+  "all_inventory_files_scanned_definition": "All files in the exact NEW caller inventory; unchanged base is covered separately by base_scan."
+}

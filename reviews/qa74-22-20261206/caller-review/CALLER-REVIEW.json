@@ -1,0 +1,172 @@
+{
+  "schema": "qa7422.caller-author-review/v1",
+  "status": "PREPARED_FOR_INDEPENDENT_REVIEW",
+  "execution_status": "BLOCKED_NEW_CALLER_AV_REQUIRED",
+  "checked_utc": "2026-12-06T09:55:00Z",
+  "checked_msk": "2026-12-06T12:55:00+03:00",
+  "author": "/root/qa22_caller",
+  "environment": "ordinary Chat; private GitHub connector and in-memory source/hash processing only",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "private": true,
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "observed_main": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "observed_execution_branch": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "execution_branch": "qa74-22-adsrc-20261206-001",
+  "source_package": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "independent_package_acceptance": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "package_manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "source_freeze_initial": "98a54b335cf89a9021e346ac62f7a8094d43496e",
+  "current_source_revision": "containing commit; 10 caller files listed by exact hashes",
+  "caller_files_sha256": "fefe83938cde813f97df48fa8ce30d5b33d8fd4985b3df098ecc166fab86cd56",
+  "files": [
+    {
+      "path": "reviews/qa74-22-20261206/caller/bootstrap.py",
+      "role": "workflow_embedded_control_plane",
+      "bytes": 10216,
+      "sha256": "96198674c802c27511a1d4890ec247e61b4d051b593a63babd15e8a6082691ba",
+      "git_blob": "487e6c6199967916ec56027b67adeafacf0a6662"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/caller.py",
+      "role": "single_entry_control_plane",
+      "bytes": 22594,
+      "sha256": "6fa7fa2c365c05a7a15e674bf08266b090505bb670996636ed5558be7615748d",
+      "git_blob": "2d98ee703b0930820cdf4f1a3b8f12f659e822b0"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/git-askpass.py",
+      "role": "fixed_generated_checkout_auth_helper_no_stored_token",
+      "bytes": 122,
+      "sha256": "1a94ce34e17c603e0d09222be4ea402ddf53d3bd0e45b1771ef41acc0fbc2297",
+      "git_blob": "902d2b9b33e94f5d181f67bcbb5f523fe69eed86"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/workflow-template.yml",
+      "role": "inert_workflow_template",
+      "bytes": 12802,
+      "sha256": "b875470aa27ba37421daeb78f948e0122b2b9e1996cb8444ac513c57f4784f40",
+      "git_blob": "209fa3925e62e9e0b460cc79d9e72908d2a6bb8e"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/REQUEST.json",
+      "role": "new_authorized_scenario_request_inert",
+      "bytes": 801,
+      "sha256": "8d0edcf188d19993e97ada720c4fe64513f251ca12060317dfc5978fd194fd87",
+      "git_blob": "f3d8dd88d7520828dca6b8159f4b1b6e47b96fa2"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/ACTIVATE-TEMPLATE.json",
+      "role": "disabled_activation_evidence_template",
+      "bytes": 944,
+      "sha256": "65baaa14474becac8dfa2d58c2817f98d47569d7a2cb38e0b359a35d89988fcd",
+      "git_blob": "9bbbdcdd07cb01e85b10a9d41d9e2f471faca151"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/AV-RECEIPT-TEMPLATE.json",
+      "role": "unfilled_scan_receipt_template",
+      "bytes": 2230,
+      "sha256": "bf029fa8bcc51ae1f79b847ceb15a4d632b19aadbcbe8c391c5a3117a3df64e3",
+      "git_blob": "83f6e88ae20edb92387ef7de0bc857d569a4cd45"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/CALLER-CONTRACT.json",
+      "role": "scope_and_guards",
+      "bytes": 5203,
+      "sha256": "8bbbcf2a5391d9b693a17ceff8cb1623889424dd6a4893d97e30a13a667be5cd",
+      "git_blob": "1b83a57b94afcee231004fea471e784db3f57cfc"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/README.md",
+      "role": "instructions",
+      "bytes": 7068,
+      "sha256": "3a7a1b64cf2cf71d3b36af5c440cd32d4a8577f20ff43ec38df8d65712fdca21",
+      "git_blob": "82226d987c3780684da498c3efced3b2f5ebe7f0"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/CALLER-FILES.json",
+      "role": "non-self-referential_manifest",
+      "bytes": 3205,
+      "sha256": "fefe83938cde813f97df48fa8ce30d5b33d8fd4985b3df098ecc166fab86cd56",
+      "git_blob": "abc7597a1893e23aecb01b4f31906ad6ba0238b7"
+    }
+  ],
+  "prior_check_credit": {
+    "QA21": "accepted product/runtime/browser/CGI/input guards unchanged; no diagnostic replay",
+    "BASE_AV": "accepted owner attestation, exact unchanged355inputs; no rescan required"
+  },
+  "fixes": [
+    {
+      "id": "INV-AV-01",
+      "status": "FIXED_IN_CURRENT_SOURCE",
+      "description": "Both preliminary bootstrap and final caller gates require exact integer zero threats/suspicious/skipped/errors, completed scan and installed scanner. Engine version is recorded if available; missing unrequested version is not a new gate."
+    },
+    {
+      "id": "CALLER-SHA-FORMAT",
+      "status": "FIXED_IN_CURRENT_SOURCE",
+      "description": "Validate caller source commit SHA format before git show, preserving immutable-object-only scope."
+    },
+    {
+      "id": "INV-AV-02",
+      "status": "FIXED_IN_CURRENT_SOURCE",
+      "description": "NEW scan scope contents are compared to exactly9 caller pins plus CALLER-FILES itself: repository/source commit/package+caller manifest, unique paths, bytes, SHA256, Git blob and exact workflow deployment alias; a merely true all-files flag is insufficient."
+    }
+  ],
+  "source_design": {
+    "private_branch_only": true,
+    "root_only_executor": true,
+    "automatic_repeat": false,
+    "remote_actions": 0,
+    "new_installs": 0,
+    "trigger_current": "NONE",
+    "trigger_future": "exact branch-specific push on ACTIVATE.json after gates; no manual-dispatch/main registration",
+    "one_attempt": "run_attempt1 + branch-history exactly current run + atomic create-only same-branch persistent claim; never reset claim",
+    "request_copy": "only own runtime checkout; original disabled Git request preserved/restored",
+    "source_pin": "CALLER-FILES + immutable caller acceptance + combined BASE/NEW antivirus provenance",
+    "secret_boundary": "GitHub token stays outer control-plane; child entry env allowlisted and token-free",
+    "network_boundary": "private GitHub checkout/evidence outside; accepted scenario unshare fresh loopback only",
+    "cleanup": "accepted inner cleanup, own request restore, publish sanitized primary, exact control-root identity+fd-safe removal, separate cleanup receipt"
+  },
+  "antivirus": {
+    "base_status": "ACCEPTED_OWNER_ATTESTATION",
+    "new_caller_status": "MISSING",
+    "new_scope": "10 exact caller files; no forced base355 rescan",
+    "raw_base_log_opened": false,
+    "raw_new_log_exists": false,
+    "scan_executed_by_agent": false
+  },
+  "independent_reviews": {
+    "isolation": "reviewer reports no blocking isolation delta on initial98a54b; final exact-SHA review still required",
+    "runtime": "pending final source readback by assigned reviewer",
+    "cleanup": "pending assigned direction11"
+  },
+  "actions": {
+    "private_total": 57,
+    "active": 0,
+    "new_QA22_runs": 0,
+    "initial_freeze_push_runs": 0
+  },
+  "preservation": {
+    "existing2086blobs": true,
+    "QA21_manifest_unchanged": true,
+    "QA21_Git_request_disabled_unchanged": true,
+    "workflow_files_changed": 0
+  },
+  "calls": {
+    "runtime": 0,
+    "SQL": 0,
+    "browser": 0,
+    "CGI": 0,
+    "Python_parser": 0,
+    "antivirus": 0,
+    "local_sandbox": 0,
+    "exec_command": 0,
+    "public_repository": 0,
+    "DeepSeek": 0,
+    "Timeweb": 0,
+    "external_messages": 0,
+    "refs_updated_by_author": 0
+  },
+  "next_owner": "root + independent directions5/11 + controlling Codex for exact final NEW scan",
+  "next_step": "Accept final review fixes, freeze exact caller manifest, send only final NEW inventory to local installed antivirus; no activation until clean evidence.",
+  "Timeweb": "HOLD"
+}

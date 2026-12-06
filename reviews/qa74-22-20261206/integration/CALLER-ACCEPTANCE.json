@@ -1,0 +1,60 @@
+{
+  "schema": "qa7422.caller-acceptance/v1",
+  "status": "PASS",
+  "scope": "STATIC_CALLER_ONLY",
+  "reviewer": "root_integrator_with_independent_directions_2_5_11",
+  "reviewed_utc": "2026-12-06 10:12:06 UTC",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_visibility": "private",
+  "branch": "qa74-22-adsrc-20261206-001",
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "accepted_package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "package_acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "package_manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "caller_source_commit": "61346436d844a32c8375da3a960635206acd89de",
+  "caller_files_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+  "inventory": {
+    "commit": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+    "path": "reviews/qa74-22-20261206/inventory-review/NEW-CALLER-SCAN-SCOPE.json",
+    "sha256": "b44b1d87f4062fd77d8bec4fd860b30eab3ab7fd738f8893f1ed00f5190b442b"
+  },
+  "independent_reviews": [
+    {
+      "direction": 2,
+      "commit": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+      "status": "PASS_STATIC_EXACT_NEW10"
+    },
+    {
+      "direction": 5,
+      "commit": "eddb998e6749d1eb277800b9ac2dac6ce7e8fb5b",
+      "reviewed_caller": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
+      "credit": "Isolation, child environment, execution and cleanup blocks unchanged in v3, verified by root and direction11."
+    },
+    {
+      "direction": 11,
+      "commit": "2c5a71b23c844155a12208e67b416c16b3a12699",
+      "status": "PASS_STATIC_FINAL_V3",
+      "diff_path": "reviews/qa74-22-20261206/cleanup-review/V3-DIFF-REVIEW.json",
+      "diff_sha256": "4e1f09a3678cc88ab2c7d98c095144fe9ddf16994bc319f71eafb5211418fb91"
+    }
+  ],
+  "resolved_findings": [
+    "INV-AV-01",
+    "INV-AV-02",
+    "CLN-AV-01"
+  ],
+  "unresolved_caller_findings": [],
+  "raw_files_read_and_hashed": 10,
+  "manifest_rows_verified": 9,
+  "workflow_activation": "ABSENT_INERT_TEMPLATE_ONLY",
+  "source_scripts_executed": 0,
+  "actual_runner": "NOT_OBSERVED",
+  "actual_cleanup": "NOT_APPLICABLE_NO_RUNTIME_CREATED",
+  "base_AV": "ACCEPTED_OWNER_ATTESTATION_EXACT_UNCHANGED355",
+  "new_caller_AV": "MISSING",
+  "execution_authorized": false,
+  "owner_execution_authorization_already_supplied": true,
+  "execution_admission": "BLOCKED_NEW_CALLER_AV_REQUIRED_AND_PENDING_FINAL_12_DIRECTION_INTEGRATION",
+  "Timeweb": "HOLD"
+}

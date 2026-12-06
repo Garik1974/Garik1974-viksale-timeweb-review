@@ -1,0 +1,141 @@
+{
+  "schema": "qa7422.credited-workflow-review/v1",
+  "checked_utc": "2026-12-06T09:44:27Z",
+  "source_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "source_path": "reviews/qa74-21-20261206/integration/WORKFLOW-NO-TRIGGER-REVIEW.json",
+  "source_sha256": "288c24f89b464957360fc1eb8d80ebf18bc13f4ed55b24d1c54dfe01db63278d",
+  "files": [
+    {
+      "path": ".github/workflows/cloud-sandbox-control.yml",
+      "git_blob": "384a33be55ca4f1a1ff1478442eefb8f8d9d5149",
+      "triggers": "on:\n  push:\n    branches:\n      - main\n    paths:\n      - \"controls/**\"\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-dispatch.yml",
+      "git_blob": "553f924250ec5aed4ac7eb832ab678e30c4c7526",
+      "triggers": "on:\n  push:\n    branches:\n      - main\n    paths:\n      - \"inbox/**\"\n  workflow_dispatch:\n    inputs:\n      manifest_path:\n        description: JSON manifest path inside inbox/\n        type: string\n        required: true\n        default: \"inbox/example-task.json\"\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-dynamic-worker.yml",
+      "git_blob": "b140216f86606b716dc39130d247bdfb2097a87f",
+      "triggers": "on:\n  workflow_dispatch:\n    inputs:\n      parallel_workers:\n        description: Number of simultaneous dynamic task processes\n        type: choice\n        options:\n          - \"16\"\n          - \"24\"\n          - \"32\"\n        default: \"32\"\n        required: true\n      task_timeout_seconds:\n        description: Maximum execution time for each task\n        type: choice\n        options:\n          - \"120\"\n          - \"180\"\n          - \"300\"\n        default: \"180\"\n        required: true\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-functional-worker.yml",
+      "git_blob": "ce768df0cc0b7ddd9e07d70c28d395f03f57668c",
+      "triggers": "on:\n  workflow_dispatch:\n    inputs:\n      parallel_workers:\n        description: Number of simultaneous task processes\n        type: choice\n        options:\n          - \"4\"\n          - \"8\"\n          - \"12\"\n          - \"16\"\n        default: \"16\"\n        required: true\n      task_timeout_seconds:\n        description: Maximum execution time for each task\n        type: choice\n        options:\n          - \"60\"\n          - \"120\"\n          - \"180\"\n          - \"300\"\n        default: \"180\"\n        required: true\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-queue-api.yml",
+      "git_blob": "6bc110014825cc5a8a63d18c301a160e4e34b390",
+      "triggers": "on:\n  workflow_dispatch:\n    inputs:\n      parallel_workers:\n        description: Number of concurrent queue workers\n        type: choice\n        options:\n          - \"16\"\n          - \"32\"\n          - \"48\"\n        default: \"32\"\n        required: true\n      task_timeout_seconds:\n        description: Per-task execution timeout\n        type: choice\n        options:\n          - \"120\"\n          - \"180\"\n          - \"300\"\n        default: \"180\"\n        required: true\n      max_wait_seconds:\n        description: Maximum time to wait for the queue to finish\n        type: choice\n        options:\n          - \"180\"\n          - \"300\"\n          - \"600\"\n        default: \"300\"\n        required: true\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-setup-check.yml",
+      "git_blob": "b4a0f5957293ed5e85183be02f781696d26cccd9",
+      "triggers": "on:\n  push:\n    branches:\n      - main\n    paths:\n      - \".github/workflows/cloud-sandbox-setup-check.yml\"\n      - \".github/workflows/cloud-sandbox-dispatch.yml\"\n      - \".github/workflows/cloud-sandbox-control.yml\"\n      - \"sandbox/**\"\n      - \"site-handler/**\"\n      - \"docs/TEMPLATE_SETUP_RU.md\"\n      - \"README.md\"\n  workflow_dispatch:\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/python-chrome-automation-test.yml",
+      "git_blob": "ae068e772b1fd2034acfaecd3ac136dc873b8f66",
+      "triggers": "on:\n  workflow_dispatch:\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/qa7410-no-install.yml",
+      "git_blob": "70b1a10f2104a149674b1b46939e4c5732091a3d",
+      "triggers": "on:\n  push:\n    branches: [main]\n    paths: ['qa7410-requests/**']\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/qa7411-no-install.yml",
+      "git_blob": "a0432c19474580484a67877a4bfa5506da61e7aa",
+      "triggers": "on:\n  push:\n    branches: [main]\n    paths: ['qa7411-requests/**']\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/qa7417-no-install.yml",
+      "git_blob": "c29b503db387437c587ca40dc6cbeaef68608bb3",
+      "triggers": "on:\n  push:\n    branches: [main]\n    paths: ['qa7417-requests/**']\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/qa7418-browser-no-install.yml",
+      "git_blob": "4573b21fdde855077fcd866afdc2c39a61699a53",
+      "triggers": "on:\n  push:\n    branches: [main]\n    paths: ['qa7418-requests/**']\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/qa7419-browser-no-install.yml",
+      "git_blob": "a9fbfd469e47218a228982d1a1e88263a1f37db8",
+      "triggers": "on:\n  push:\n    branches: [main]\n    paths: ['qa7419-requests/**']\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/qa748-no-install.yml",
+      "git_blob": "f4e8d4b3438e36961a41e64a25a8988ec6028377",
+      "triggers": "on:\n  push:\n    branches: [main]\n    paths: ['qa748-requests/**']\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/runner-smoke-test.yml",
+      "git_blob": "9802a41669e25f60c59368e17e662b037543d5ad",
+      "triggers": "on:\n  workflow_dispatch:\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-filesystem-matrix.yml",
+      "git_blob": "d786d66e69ca90fb93242ccdd1f4a71b20bd845d",
+      "triggers": "on:\n  workflow_dispatch:\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-filesystem-test.yml",
+      "git_blob": "346766d3935d91b9eeb53ce425a6b30db59a7bbf",
+      "triggers": "on:\n  workflow_dispatch:\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-isolation-test.yml",
+      "git_blob": "6732e9f07a56eef06c7d7838f40edeed2eef56db",
+      "triggers": "on:\n  workflow_dispatch:\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    },
+    {
+      "path": ".github/workflows/windows-job-object-isolation-test.yml",
+      "git_blob": "bf9a0aa50bee7a098243298519dc34b9bbf1b037",
+      "triggers": "on:\n  workflow_dispatch:\n",
+      "review_prefix_matches_push": false,
+      "unchanged_at_QA22_base": true
+    }
+  ],
+  "new_preparation_prefix": "reviews/qa74-22-20261206/",
+  "publication_branch": "qa74-22-adsrc-20261206-001",
+  "workflow_files_to_write": 0,
+  "activation_files_to_write": 0,
+  "workflow_dispatches": 0,
+  "credit_scope": "Exact unchanged Git blobs and existing trigger definitions only; not antivirus or new runtime acceptance."
+}

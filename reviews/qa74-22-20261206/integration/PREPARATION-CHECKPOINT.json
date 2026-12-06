@@ -1,0 +1,270 @@
+{
+  "schema": "qa7422.preparation-checkpoint/v1",
+  "status": "PREPARED_FOR_NEW_CALLER_ANTIVIRUS",
+  "prepared_utc": "2026-12-06 10:12:06 UTC",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "branch": "qa74-22-adsrc-20261206-001",
+  "case": "ADSRC-01",
+  "variant": "native-publication-to-p59",
+  "authorization": "One attempt already authorized; no repeated permission requested.",
+  "sole_executor": "/root",
+  "caller_writer": "/root/qa22_caller",
+  "assignments": {
+    "schema": "qa7422.assignment-plan/v1",
+    "started_utc": "2026-12-06T09:33:59Z",
+    "max_concurrent_subagents": 3,
+    "total_requested": 12,
+    "sole_executor": "/root",
+    "sole_caller_writer": "/root/qa22_caller",
+    "publication_branch": "qa74-22-adsrc-20261206-001",
+    "base": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+    "waves": [
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        3,
+        5,
+        11
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        12
+      ]
+    ],
+    "directions": [
+      {
+        "n": 1,
+        "agent": "/root/qa22_pins",
+        "prefix": "reviews/qa74-22-20261206/pins-review/",
+        "status": "COMPLETED"
+      },
+      {
+        "n": 2,
+        "agent": "/root/qa22_inventory",
+        "prefix": "reviews/qa74-22-20261206/inventory-review/",
+        "status": "COMPLETED_V3"
+      },
+      {
+        "n": 3,
+        "agent": "/root/qa22_runtime",
+        "prefix": "reviews/qa74-22-20261206/runtime-review/",
+        "status": "COMPLETED"
+      },
+      {
+        "n": 4,
+        "agent": "/root/qa22_caller",
+        "prefix": "reviews/qa74-22-20261206/caller/",
+        "status": "COMPLETED_V3"
+      },
+      {
+        "n": 5,
+        "agent": "/root/qa22_isolation",
+        "prefix": "reviews/qa74-22-20261206/isolation-review/",
+        "status": "COMPLETED"
+      },
+      {
+        "n": 6,
+        "agent": "/root/qa22_auth",
+        "prefix": "reviews/qa74-22-20261206/auth-review/",
+        "status": "COMPLETED"
+      },
+      {
+        "n": 7,
+        "agent": "/root/qa22_photo",
+        "prefix": "reviews/qa74-22-20261206/photo-review/",
+        "status": "COMPLETED"
+      },
+      {
+        "n": 8,
+        "agent": "/root/qa22_publish",
+        "prefix": "reviews/qa74-22-20261206/publish-review/",
+        "status": "RUNNING"
+      },
+      {
+        "n": 9,
+        "agent": "/root/qa22_sql",
+        "prefix": "reviews/qa74-22-20261206/sql-review/",
+        "status": "RUNNING"
+      },
+      {
+        "n": 10,
+        "agent": "/root/qa22_p59",
+        "prefix": "reviews/qa74-22-20261206/p59-review/",
+        "status": "RUNNING"
+      },
+      {
+        "n": 11,
+        "agent": "/root/qa22_cleanup",
+        "prefix": "reviews/qa74-22-20261206/cleanup-review/",
+        "status": "COMPLETED_V3"
+      },
+      {
+        "n": 12,
+        "agent": "/root/qa22_outcome",
+        "prefix": "reviews/qa74-22-20261206/outcome-review/",
+        "status": "PLANNED"
+      }
+    ]
+  },
+  "completed_reviews": [
+    {
+      "n": 1,
+      "agent": "qa22_pins",
+      "commit": "b772c67a2b1b31beb53e4ac4777bc386bbd2fe04",
+      "tree": "1eb39ea3f0a7f83c56a0cce5825c102d909268eb",
+      "status": "PASS_STATIC_PINS_AND_DUPLICATE_BASELINE",
+      "time_msk": "2026-12-06T12:37:09+03:00"
+    },
+    {
+      "n": 3,
+      "agent": "qa22_runtime",
+      "commit": "e2ee31a3ffdd8e23bfd2a2eb96c6a1c85bbf041a",
+      "tree": "815a12227be6308f41f6ff09586cfaa74d0847f4",
+      "status": "PASS_STATIC_COMPATIBILITY",
+      "time_msk": "2026-12-06T12:45:24+03:00",
+      "review_msk": "2026-12-06T12:43:21+03:00"
+    },
+    {
+      "n": 4,
+      "agent": "qa22_caller",
+      "commit": "61346436d844a32c8375da3a960635206acd89de",
+      "tree": "e253df1dde247a6de7cde8dcbe6ed6bdfad7c6d6",
+      "review_msk": "2026-12-06T13:03:31+03:00",
+      "readback_msk": "2026-12-06T13:03:54+03:00",
+      "previous_commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642"
+    },
+    {
+      "n": 5,
+      "agent": "qa22_isolation",
+      "commit": "eddb998e6749d1eb277800b9ac2dac6ce7e8fb5b",
+      "tree": "f3dac3805b8c8407d433bc1e9c09baa5f42388d7",
+      "review_msk": "2026-12-06T12:57:07+03:00",
+      "readback_msk": "2026-12-06T12:57:39+03:00"
+    },
+    {
+      "n": 2,
+      "agent": "qa22_inventory",
+      "commit": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+      "tree": "0c891edc11d914f0bf026c772fc4638382a32e65",
+      "review_msk": "2026-12-06T13:05:53+03:00",
+      "readback_msk": "2026-12-06T13:06:39+03:00",
+      "completion_evidence": "artifact_message_and_root_full_readback; turn interrupted after acceptance to free slot",
+      "previous_commit": "5cc12ab7d7e244d6dc4a094048c8963627a2429a",
+      "final_review_time_note": "Original inventory review time retained; final v3 readback 13:06:39 MSK separately recorded."
+    },
+    {
+      "n": 11,
+      "agent": "qa22_cleanup",
+      "commit": "2c5a71b23c844155a12208e67b416c16b3a12699",
+      "tree": "45496a52e8b770205cf781968c604911fd48fb87",
+      "review_msk": "2026-12-06T13:07:34+03:00",
+      "readback_msk": "2026-12-06T13:08:37+03:00",
+      "status": "PASS_STATIC_FINAL_V3",
+      "previous_commit": "d9cbb4a008c709d5783f31d0edfb55b1194136c4"
+    },
+    {
+      "n": 6,
+      "agent": "qa22_auth",
+      "commit": "fbaed70e3d56e993e3a01f703b3dde987e246593",
+      "tree": "e32f95bb6dce80ecb238e14770b38569505d369a",
+      "review_msk": "2026-12-06T13:05:27+03:00",
+      "readback_msk": "2026-12-06T13:06:05+03:00"
+    },
+    {
+      "n": 7,
+      "agent": "qa22_photo",
+      "commit": "3b01198e5cc350f15cefdda5190bee963dc35075",
+      "tree": "b5e6aaad1d04f761d03f84d89b0dce14abd280f4",
+      "review_msk": "2026-12-06T13:06:07+03:00",
+      "readback_msk": "2026-12-06T13:07:59+03:00"
+    }
+  ],
+  "pending_static_directions": [
+    8,
+    9,
+    10,
+    12
+  ],
+  "actual_subagents_started": 11,
+  "max_concurrent_subagents": 3,
+  "source_scripts_executed": 0,
+  "scenario_attempts": 0,
+  "run_id": null,
+  "claim_created": false,
+  "activation_written": false,
+  "active_new_workflow": false,
+  "base_AV": {
+    "schema": "qa7422.owner-attested-base-antivirus/v1",
+    "status": "ACCEPTED_OWNER_ATTESTATION",
+    "received_recorded_utc": "2026-12-06 09:48:03 UTC",
+    "provenance": "User message in current QA74-22, attributed to controlling Codex; full local SHA256 list and raw antivirus log remain with controlling Codex. Root has not independently opened those local files.",
+    "source_repository": "Garik1974/Garik1974-viksale-timeweb-review",
+    "source_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+    "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+    "acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+    "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+    "acceptance_sha256": "8d85a1cc2df530cf2628985e13a1822823fd7e5d24fd30f0d2920541feda38bd",
+    "scanner": {
+      "name": "Kaspersky",
+      "installed": true,
+      "signature_status_reported": "Valid",
+      "database_time_reported": "06.12.2026 08:55",
+      "engine_version_not_reported": true
+    },
+    "scan_window_msk": [
+      "2026-12-06T12:45:16+03:00",
+      "2026-12-06T12:45:20+03:00"
+    ],
+    "scope": {
+      "package_physical_files": 65,
+      "acceptance_files": 1,
+      "archive_members": {
+        "commerce_zip": 83,
+        "qa65_zip": 70,
+        "p55_source_136_zip": 136
+      },
+      "archive_members_total": 289,
+      "individual_files_total": 355,
+      "package_manifest_entries_matched": 61
+    },
+    "result": {
+      "processed_objects_including_archive_processing": 649,
+      "OK": 649,
+      "detections": 0,
+      "suspicions": 0,
+      "skipped": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "objects_are_not_individual_file_count": true
+    },
+    "export_correction_reported": {
+      "texts_with_line_endings_changed": 2,
+      "replaced_with_raw_git_blobs": true,
+      "rechecked_before_scan": true,
+      "names_not_reported": true
+    },
+    "local_script_executions": 0,
+    "coverage_excludes": [
+      "New QA74-22 caller",
+      "New workflow template and companion executable inputs",
+      "Actual new runner state",
+      "Runtime test outcome"
+    ],
+    "base_gate": "CLOSED_FOR_EXACT_UNCHANGED_BYTES",
+    "new_caller_gate": "SEPARATE_EXACT_FILE_SCAN_REQUIRED",
+    "authorization_to_start_now": false,
+    "Timeweb": "HOLD"
+  },
+  "new_caller_AV": "MISSING",
+  "original_sources_unchanged": true,
+  "Timeweb": "HOLD"
+}

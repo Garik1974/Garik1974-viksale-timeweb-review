@@ -1,0 +1,826 @@
+{
+  "schema": "qa7422.pins-review-inputs/v1",
+  "reviewed_utc": "2026-12-06T09:37:09Z",
+  "reviewed_msk": "2026-12-06T12:37:09+03:00",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "method": "Private GitHub full-body reads; manual UTF-8 bytes + pure in-memory SHA256/SHA1 Git blob. Known abc SHA256/SHA1 and empty blob vectors checked. No filesystem/interpreter/product execution.",
+  "full_body_pins": [
+    {
+      "key": "manifest",
+      "path": "reviews/qa74-21-20261206/package/MANIFEST.json",
+      "revision": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+      "git_blob": "3e15413961decc753de78fae3dfe14f015f21fd7",
+      "computed_git_blob": "3e15413961decc753de78fae3dfe14f015f21fd7",
+      "bytes": 47059,
+      "sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+      "blob_exact": true
+    },
+    {
+      "key": "acceptance",
+      "path": "reviews/qa74-21-20261206/safety-review/ACCEPTANCE.json",
+      "revision": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+      "git_blob": "e173b7cf145f9ce815d80a65129cbfba02c02cd5",
+      "computed_git_blob": "e173b7cf145f9ce815d80a65129cbfba02c02cd5",
+      "bytes": 336,
+      "sha256": "8d85a1cc2df530cf2628985e13a1822823fd7e5d24fd30f0d2920541feda38bd",
+      "blob_exact": true
+    },
+    {
+      "key": "request",
+      "path": "reviews/qa74-21-20261206/package/FUTURE-REQUEST.json",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "git_blob": "630f541ad9225bd88dc30d01bbc16a1594b2c8fa",
+      "computed_git_blob": "630f541ad9225bd88dc30d01bbc16a1594b2c8fa",
+      "bytes": 724,
+      "sha256": "7ab7887b6ab2c4da5be5220459c744976f7f40906ec6542c20d30adb4ba63065",
+      "blob_exact": true
+    },
+    {
+      "key": "source_map",
+      "path": "reviews/qa74-21-20261206/package/baseline/SOURCE-MAP.json",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "git_blob": "ff00cf3d39632832448aa2a697fb5f59e9e3781d",
+      "computed_git_blob": "ff00cf3d39632832448aa2a697fb5f59e9e3781d",
+      "bytes": 7803,
+      "sha256": "db43ebc2b672bc26a30c98d3fdaf07a45cef73223110264668b64e8d9496c2c9",
+      "blob_exact": true
+    },
+    {
+      "key": "candidate_pins",
+      "path": "reviews/qa74-21-20261206/package/baseline/candidate/CANDIDATE-PINS.json",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "git_blob": "e3ed430f7ddf88c97885e241458121f0ace09805",
+      "computed_git_blob": "e3ed430f7ddf88c97885e241458121f0ace09805",
+      "bytes": 29863,
+      "sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45",
+      "blob_exact": true
+    },
+    {
+      "key": "instructions",
+      "path": "CHATGPT_INSTRUCTIONS.md",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "git_blob": "225aab8bec8d205f186af02f1e6f21dbd52eb8ab",
+      "computed_git_blob": "225aab8bec8d205f186af02f1e6f21dbd52eb8ab",
+      "bytes": 7083,
+      "sha256": "3b7d3933621aff666b7baef85cb50fbe88d192a49b931447238538bb3e557474",
+      "blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/lib/listings/VsListingRuntime.php",
+      "upstream_path": "lib/listings/VsListingRuntime.php",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "a2a8ede60061837f8a4ad770ce9cf515efc3c41e",
+      "computed_git_blob": "a2a8ede60061837f8a4ad770ce9cf515efc3c41e",
+      "bytes": 2494,
+      "sha256": "f342b9e86bddbfbb1f70d940df084f478deeee69642872e17a5e611a6ab8b326",
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/api/v7/lk-addad.php",
+      "upstream_path": "api/v7/lk-addad.php",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "computed_git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "bytes": 6429,
+      "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223",
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/lib/listings/VsListingForm.php",
+      "upstream_path": "lib/listings/VsListingForm.php",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "e97c071d51e304a3f53f30f4f3be066854256435",
+      "computed_git_blob": "e97c071d51e304a3f53f30f4f3be066854256435",
+      "bytes": 30637,
+      "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366",
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/lib/listings/VsListingPublish.php",
+      "upstream_path": "lib/listings/VsListingPublish.php",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "computed_git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "bytes": 15508,
+      "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c",
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/api/v7/lk-addad-legacy-lib.php",
+      "upstream_path": "api/v7/lk-addad-legacy-lib.php",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "c4c8f919e38385508b51c11593b32c1ffe486d4d",
+      "computed_git_blob": "c4c8f919e38385508b51c11593b32c1ffe486d4d",
+      "bytes": 52677,
+      "sha256": "1c00ac4a236f1e2ed357a86c0f767688b4cf064457d8f903d9c1782c245887f1",
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/api/v7/lk-location.php",
+      "upstream_path": "api/v7/lk-location.php",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "c32c8148e86f7aaf7ece5cb23b1c252956b68b76",
+      "computed_git_blob": "c32c8148e86f7aaf7ece5cb23b1c252956b68b76",
+      "bytes": 33851,
+      "sha256": "10c9cf9ddbf8da82c52663c7b701357d2fadbfa3db160adc392cd6e2f0c0b58f",
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/lib/VsCitySuggest.php",
+      "upstream_path": "lib/VsCitySuggest.php",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "42f144c34446bbe0cb2bd58d86815eb1cda6201b",
+      "computed_git_blob": "42f144c34446bbe0cb2bd58d86815eb1cda6201b",
+      "bytes": 41212,
+      "sha256": "b1deabfcaa005d637e1b41cb434ca29c5e54e63a43e69ec940de100e389d75b7",
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/api/v7/addad_schemas.json",
+      "upstream_path": "api/v7/addad_schemas.json",
+      "revision": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "git_blob": "6a20bf23d31403bb6b9c081b5b0bd0ee957d09ec",
+      "computed_git_blob": "6a20bf23d31403bb6b9c081b5b0bd0ee957d09ec",
+      "bytes": 17441,
+      "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914",
+      "exact": true
+    }
+  ],
+  "git_commit_objects": [
+    {
+      "sha": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+      "tree": "9faa0a482cfd37e28c363031158ba7457af313c4",
+      "parents": [
+        "529fb291db956c50b9224a376fd049ed77b1b5e1",
+        "7e81ebe21901c57f88ad105d83c39564930d59bd",
+        "306853ce38cafbdbe42bf1355637f7e191c701b5",
+        "abb19456a007ec9cc0005fb13d3262c6baf60dc3",
+        "d40ca0b1e7792538efc6f4f7d6ced72a88ff7831",
+        "01340fe70f50e9442a217c306686e7e276e458ad",
+        "f8a1444971a27a474e8741a2fa724b24fe35ec21",
+        "d417271ca73587d0c995477e6a3125a71e7a8452",
+        "aecde52541f2e8f8279ca7ea52f29569010dac2d",
+        "21c6fec17f30e1304872997b37b4da9e662180fd",
+        "f2abefdc699747a91da7db33d3359691cbfae042",
+        "561a736e7215ff8098cf1d0908103b050c57b691",
+        "fb67162c6c852cdadcadafe8e5b892c70d15b2c4",
+        "cc67e322b78956a5d904ccfcf8635bed27be1e24"
+      ]
+    },
+    {
+      "sha": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+      "tree": "f51291ce934232344fcbf6a245582b047f8da34b",
+      "parents": [
+        "529fb291db956c50b9224a376fd049ed77b1b5e1"
+      ]
+    },
+    {
+      "sha": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+      "tree": "98009c1780f2747833bb42bdf4c620fa38c65398",
+      "parents": [
+        "529fb291db956c50b9224a376fd049ed77b1b5e1"
+      ]
+    },
+    {
+      "sha": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "tree": "f62b86a5987884c20285f6e8599df7690f0ca667",
+      "parents": [
+        "c29b64f74c22d48e76c36bba3b5cb381f42616b5"
+      ]
+    }
+  ],
+  "package_tree_pins": [
+    {
+      "path": "baseline/MANIFEST.json",
+      "expected_git_blob": "9c1dca5c4976c293703ef8a729db79e818744ca1",
+      "expected_bytes": 9933,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/SOURCE-MAP.json",
+      "expected_git_blob": "ff00cf3d39632832448aa2a697fb5f59e9e3781d",
+      "expected_bytes": 7803,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/adsrc_worker.py",
+      "expected_git_blob": "a17d206e553a0b594e3bb137a0cf550ab036efa4",
+      "expected_bytes": 22041,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/browser_probe.py",
+      "expected_git_blob": "813dba3889b1ad06a440a81f308beb1717a50d73",
+      "expected_bytes": 58104,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/CANDIDATE-PINS.json",
+      "expected_git_blob": "e3ed430f7ddf88c97885e241458121f0ace09805",
+      "expected_bytes": 29863,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+      "expected_git_blob": "a32430df906b92c17c247c2527ed8d128cc6ad16",
+      "expected_bytes": 21173,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/admin2/assets/viksale-logo-text-293x88.png",
+      "expected_git_blob": "5bd1b634001542c55cca6e59e7c8df4ffd654a08",
+      "expected_bytes": 28332,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/api/v7/admin-dash.php",
+      "expected_git_blob": "afd7fc8bfa129eefa58179cf2c444f66a2e5813e",
+      "expected_bytes": 29974,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/assets/img/favicon/favicon.ico",
+      "expected_git_blob": "7de9cb3ff98de76a6ff374386a2e977e66898b6e",
+      "expected_bytes": 7522,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/js/vs-shop.min.js",
+      "expected_git_blob": "d801884ebf3f9b57ba6a15d5d28afbb9879df4fb",
+      "expected_bytes": 138610,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/lib/VsPublicBrowse.php",
+      "expected_git_blob": "206b7b45521d311751b4b70d80fe51a61917e9fa",
+      "expected_bytes": 8187,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/lib/dash/VsDashLegacy.php",
+      "expected_git_blob": "e2faa836cc40ab965593ba8a354aabec5117215a",
+      "expected_bytes": 5808,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/FULL-SOURCE-PINS.json",
+      "expected_git_blob": "0b3063ba9a0bf966899d46f0f68069ad5c294110",
+      "expected_bytes": 23768,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/baseline_shop_runtime.py",
+      "expected_git_blob": "9d1abd3a2b9b4928ca270fe4f86e0d89a54e53e7",
+      "expected_bytes": 12344,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/customer-auth-ddl.sql",
+      "expected_git_blob": "90986cfce6b15d297add6ca92e7010df1827e0a6",
+      "expected_bytes": 4319,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/linux_flow.py",
+      "expected_git_blob": "5c8751bdb647331d1384f3983ee11fb5c0008235",
+      "expected_bytes": 37547,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/mail_preflight.php",
+      "expected_git_blob": "9d5159b55c0ad5fa2be2df48e691844f2169ee2b",
+      "expected_bytes": 2493,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/mail_receiver.py",
+      "expected_git_blob": "f0170ce29e8e14653c31d015bbc570db14150673",
+      "expected_bytes": 5544,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/native-observer.php",
+      "expected_git_blob": "c181aebc620959d35b025117f5ec889cb5059244",
+      "expected_bytes": 8860,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/synthetic-fixture-supplement.sql",
+      "expected_git_blob": "0f2f46adbd4f26aab9795697d0f4d8e96775cc88",
+      "expected_bytes": 1774,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/fixture/uploads/biz/p/qa32-sample.webp",
+      "expected_git_blob": "32640f1b88edc628b9c6dd3c2a803aa1264f9991",
+      "expected_bytes": 448,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/qa748_case_helpers.py",
+      "expected_git_blob": "cf231c153c1eb120def242a40c6d27336553d270",
+      "expected_bytes": 21455,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/reference/publication-consent.2026-10-10.txt",
+      "expected_git_blob": "9bb054bf3115cdf1fb30f48b95bc0572530c8934",
+      "expected_bytes": 7288,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/00-users-account-type.sql",
+      "expected_git_blob": "06e4320684fc5fdb36c9d8b005f764487f322d0e",
+      "expected_bytes": 287,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/01-ads-historical.sql",
+      "expected_git_blob": "e06ac42eac84e92a23162d170599d76fb4fba3ba",
+      "expected_bytes": 2599,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/02-lookups-test-fixture.sql",
+      "expected_git_blob": "5b6b1c05f26da8f7c14b581763053026e8ffbc23",
+      "expected_bytes": 1385,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/03-native-publication-tables.sql",
+      "expected_git_blob": "5500f01f16f0e5653304fbd508e2b85dba7ed8be",
+      "expected_bytes": 3075,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/04-legal-editions.sql",
+      "expected_git_blob": "387603ae9c98fc3348963b7b9fee9379f9b2cf05",
+      "expected_bytes": 2050,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/05-synthetic-inputs.sql",
+      "expected_git_blob": "6b2f72bdbca847b7de46a18f087487b846f45a5f",
+      "expected_bytes": 815,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/FIXTURE-INPUTS.json",
+      "expected_git_blob": "950ce46d66ecd04dc78deb9c00dc3d19dcac1daa",
+      "expected_bytes": 2409,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/INPUT-PRIVACY-CONTRACT.json",
+      "expected_git_blob": "976c53054b5b12ede5761e32424f49fe342ea204",
+      "expected_bytes": 2274,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/SCHEMA-CONTRACT.json",
+      "expected_git_blob": "d9aac57d90b5fe82a1c106d5f8f815e122a598f0",
+      "expected_bytes": 41034,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/schema_runtime.py",
+      "expected_git_blob": "22e1311b5aa15ca3c176cfb3081fe2f691ff2ebd",
+      "expected_bytes": 23750,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/api/v7/addad_schemas.json",
+      "expected_git_blob": "6a20bf23d31403bb6b9c081b5b0bd0ee957d09ec",
+      "expected_bytes": 17441,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/api/v7/lk-addad-legacy-lib.php",
+      "expected_git_blob": "c4c8f919e38385508b51c11593b32c1ffe486d4d",
+      "expected_bytes": 52677,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/api/v7/lk-addad.php",
+      "expected_git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "expected_bytes": 6429,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/api/v7/lk-location.php",
+      "expected_git_blob": "c32c8148e86f7aaf7ece5cb23b1c252956b68b76",
+      "expected_bytes": 33851,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/lib/VsCitySuggest.php",
+      "expected_git_blob": "42f144c34446bbe0cb2bd58d86815eb1cda6201b",
+      "expected_bytes": 41212,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/lib/listings/VsListingForm.php",
+      "expected_git_blob": "e97c071d51e304a3f53f30f4f3be066854256435",
+      "expected_bytes": 30637,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/lib/listings/VsListingPublish.php",
+      "expected_git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "expected_bytes": 15508,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/lib/listings/VsListingRuntime.php",
+      "expected_git_blob": "a2a8ede60061837f8a4ad770ce9cf515efc3c41e",
+      "expected_bytes": 2494,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/webdriver.py",
+      "expected_git_blob": "2735eab0835e72bf88a350ca0d93e77867d96f1a",
+      "expected_bytes": 18998,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/adsrc_worker.py",
+      "expected_git_blob": "f09e0efc3bc6ca2c451b00e6f3a6d504e5eab225",
+      "expected_bytes": 23362,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/browser_probe.py",
+      "expected_git_blob": "98a8eef1e6868b7edb0d181fa2104955311dfcf4",
+      "expected_bytes": 61746,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/fixtures/qa7419-photo-multipart.bin",
+      "expected_git_blob": "a9d1dc8a5811d1b7bcfadd965394ffbb31c6a373",
+      "expected_bytes": 263,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/fixtures/qa7419-photo.png",
+      "expected_git_blob": "bf3bd93daa3042cd1922db5309f8c47e575544d2",
+      "expected_bytes": 99,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/photo_support.py",
+      "expected_git_blob": "86890b6f813fcbe8a448fa3a4b692b4fcdc377a9",
+      "expected_bytes": 14150,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/schema/06-native-photo-table.sql",
+      "expected_git_blob": "86db02d71eacac9e265fefe8aa210bff4d625d63",
+      "expected_bytes": 943,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/schema/SCHEMA-CONTRACT.json",
+      "expected_git_blob": "43f4911029aebb23f8bf8b0358fb4ea95944ab4e",
+      "expected_bytes": 44603,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/schema/schema_runtime.py",
+      "expected_git_blob": "8c7d8eee4fc11ce36eaf352b83b72a32bcfcfa07",
+      "expected_bytes": 24018,
+      "tree_exact": true
+    },
+    {
+      "path": "preflight/CGI-GATE.json",
+      "expected_git_blob": "d735621cef303ebcf21d72f597ee2dbbca9580c3",
+      "expected_bytes": 2444,
+      "tree_exact": true
+    },
+    {
+      "path": "preflight/CGI-PROFILE.json",
+      "expected_git_blob": "9e8d4d07d271167346c5c02822c45fa71b957f62",
+      "expected_bytes": 1737,
+      "tree_exact": true
+    },
+    {
+      "path": "inputs/commerce.zip",
+      "expected_git_blob": "2f26695f1bcd5b1843369055b03ee66ad90622a3",
+      "expected_bytes": 1362514,
+      "tree_exact": true
+    },
+    {
+      "path": "inputs/qa65.zip",
+      "expected_git_blob": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+      "expected_bytes": 2849929,
+      "tree_exact": true
+    },
+    {
+      "path": "runtime/adsrc_worker.py",
+      "expected_git_blob": "5cf2e8efc68213e28f7f7307791f6b859f7a92d1",
+      "expected_bytes": 23923,
+      "tree_exact": true
+    },
+    {
+      "path": "runtime/short_browser_paths.py",
+      "expected_git_blob": "b0725b6db84702d650b429067a6b94110a74a821",
+      "expected_bytes": 4984,
+      "tree_exact": true
+    },
+    {
+      "path": "coordinator.py",
+      "expected_git_blob": "0bd92a43983df72d74fd229f3034aa71cb7cd29b",
+      "expected_bytes": 32432,
+      "tree_exact": true
+    },
+    {
+      "path": "entry.py",
+      "expected_git_blob": "10d4cd8f3c44b16b185151b01fca83b477eee138",
+      "expected_bytes": 18797,
+      "tree_exact": true
+    },
+    {
+      "path": "CURRENT-SCENARIO-CONTRACT.json",
+      "expected_git_blob": "2e441c8389a6fa1fb660661afa002eba9c14431f",
+      "expected_bytes": 6041,
+      "tree_exact": true
+    },
+    {
+      "path": "runtime/resource_guard.py",
+      "expected_git_blob": "4722f15ad3c31099f883192bcba6bea0e2f31c37",
+      "expected_bytes": 10422,
+      "tree_exact": true
+    },
+    {
+      "path": "source-inspection/runtime/native_runtime.py",
+      "expected_git_blob": "9d63c338103f1853730a80526f906aaa35d191cc",
+      "expected_bytes": 23917,
+      "tree_exact": true
+    }
+  ],
+  "runtime_mapping": [
+    {
+      "path": "SOURCE-MAP.json",
+      "source": "baseline/SOURCE-MAP.json",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/CANDIDATE-PINS.json",
+      "source": "baseline/candidate/CANDIDATE-PINS.json",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+      "source": "baseline/candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/admin2/assets/viksale-logo-text-293x88.png",
+      "source": "baseline/candidate/admin2/assets/viksale-logo-text-293x88.png",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/api/v7/admin-dash.php",
+      "source": "baseline/candidate/api/v7/admin-dash.php",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/assets/img/favicon/favicon.ico",
+      "source": "baseline/candidate/assets/img/favicon/favicon.ico",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/js/vs-shop.min.js",
+      "source": "baseline/candidate/js/vs-shop.min.js",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/lib/VsPublicBrowse.php",
+      "source": "baseline/candidate/lib/VsPublicBrowse.php",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/lib/dash/VsDashLegacy.php",
+      "source": "baseline/candidate/lib/dash/VsDashLegacy.php",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/FULL-SOURCE-PINS.json",
+      "source": "baseline/environment/FULL-SOURCE-PINS.json",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/baseline_shop_runtime.py",
+      "source": "baseline/environment/baseline_shop_runtime.py",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/customer-auth-ddl.sql",
+      "source": "baseline/environment/customer-auth-ddl.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/linux_flow.py",
+      "source": "baseline/environment/linux_flow.py",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/mail_preflight.php",
+      "source": "baseline/environment/mail_preflight.php",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/mail_receiver.py",
+      "source": "baseline/environment/mail_receiver.py",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/native-observer.php",
+      "source": "baseline/environment/native-observer.php",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/synthetic-fixture-supplement.sql",
+      "source": "baseline/environment/synthetic-fixture-supplement.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "fixture/uploads/biz/p/qa32-sample.webp",
+      "source": "baseline/fixture/uploads/biz/p/qa32-sample.webp",
+      "pin_exact": true
+    },
+    {
+      "path": "qa748_case_helpers.py",
+      "source": "baseline/qa748_case_helpers.py",
+      "pin_exact": true
+    },
+    {
+      "path": "reference/publication-consent.2026-10-10.txt",
+      "source": "baseline/reference/publication-consent.2026-10-10.txt",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/00-users-account-type.sql",
+      "source": "baseline/schema/00-users-account-type.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/01-ads-historical.sql",
+      "source": "baseline/schema/01-ads-historical.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/02-lookups-test-fixture.sql",
+      "source": "baseline/schema/02-lookups-test-fixture.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/03-native-publication-tables.sql",
+      "source": "baseline/schema/03-native-publication-tables.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/04-legal-editions.sql",
+      "source": "baseline/schema/04-legal-editions.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/05-synthetic-inputs.sql",
+      "source": "baseline/schema/05-synthetic-inputs.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/FIXTURE-INPUTS.json",
+      "source": "baseline/schema/FIXTURE-INPUTS.json",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/INPUT-PRIVACY-CONTRACT.json",
+      "source": "baseline/schema/INPUT-PRIVACY-CONTRACT.json",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/api/v7/addad_schemas.json",
+      "source": "baseline/sources/api/v7/addad_schemas.json",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/api/v7/lk-addad-legacy-lib.php",
+      "source": "baseline/sources/api/v7/lk-addad-legacy-lib.php",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/api/v7/lk-addad.php",
+      "source": "baseline/sources/api/v7/lk-addad.php",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/api/v7/lk-location.php",
+      "source": "baseline/sources/api/v7/lk-location.php",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/lib/VsCitySuggest.php",
+      "source": "baseline/sources/lib/VsCitySuggest.php",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/lib/listings/VsListingForm.php",
+      "source": "baseline/sources/lib/listings/VsListingForm.php",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/lib/listings/VsListingPublish.php",
+      "source": "baseline/sources/lib/listings/VsListingPublish.php",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/lib/listings/VsListingRuntime.php",
+      "source": "baseline/sources/lib/listings/VsListingRuntime.php",
+      "pin_exact": true
+    },
+    {
+      "path": "webdriver.py",
+      "source": "baseline/webdriver.py",
+      "pin_exact": true
+    },
+    {
+      "path": "browser_probe.py",
+      "source": "overlay/qa20/browser_probe.py",
+      "pin_exact": true
+    },
+    {
+      "path": "fixtures/qa7419-photo-multipart.bin",
+      "source": "overlay/qa20/fixtures/qa7419-photo-multipart.bin",
+      "pin_exact": true
+    },
+    {
+      "path": "fixtures/qa7419-photo.png",
+      "source": "overlay/qa20/fixtures/qa7419-photo.png",
+      "pin_exact": true
+    },
+    {
+      "path": "photo_support.py",
+      "source": "overlay/qa20/photo_support.py",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/06-native-photo-table.sql",
+      "source": "overlay/qa20/schema/06-native-photo-table.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/SCHEMA-CONTRACT.json",
+      "source": "overlay/qa20/schema/SCHEMA-CONTRACT.json",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/schema_runtime.py",
+      "source": "overlay/qa20/schema/schema_runtime.py",
+      "pin_exact": true
+    },
+    {
+      "path": "preflight/CGI-GATE.json",
+      "source": "preflight/CGI-GATE.json",
+      "pin_exact": true
+    },
+    {
+      "path": "preflight/CGI-PROFILE.json",
+      "source": "preflight/CGI-PROFILE.json",
+      "pin_exact": true
+    },
+    {
+      "path": "adsrc_worker.py",
+      "source": "runtime/adsrc_worker.py",
+      "pin_exact": true
+    },
+    {
+      "path": "short_browser_paths.py",
+      "source": "runtime/short_browser_paths.py",
+      "pin_exact": true
+    },
+    {
+      "path": "CURRENT-SCENARIO-CONTRACT.json",
+      "source": "CURRENT-SCENARIO-CONTRACT.json",
+      "pin_exact": true
+    },
+    {
+      "path": "resource_guard.py",
+      "source": "runtime/resource_guard.py",
+      "pin_exact": true
+    }
+  ],
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "source_scope": "Eight immutable archived copies freshly rehashed against SOURCE-MAP and accepted private manifest; public upstream was not contacted.",
+  "source_candidate_unchanged": true,
+  "all14_full_body_hashes_exact": true,
+  "package65_entries": true
+}

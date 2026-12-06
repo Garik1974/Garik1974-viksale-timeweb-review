@@ -1,0 +1,368 @@
+{
+  "schema": "qa7422.photo-review/v1",
+  "status": "PASS",
+  "scope": "STATIC_PHOTO_CONTRACT_ONLY",
+  "direction": 7,
+  "reviewer": "/root/qa22_photo",
+  "started_utc": "2026-12-06T10:03:05Z",
+  "checked_utc": "2026-12-06T10:06:07Z",
+  "checked_msk": "2026-12-06T13:06:07+03:00",
+  "environment": "ordinary Chat; private GitHub connector; in-memory raw-byte review and hashing",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_private": true,
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "accepted_package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "input_count": 28,
+  "all_input_bytes_exact": true,
+  "caller_request_reviewed": {
+    "commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
+    "path": "reviews/qa74-22-20261206/caller/REQUEST.json",
+    "sha256": "8d0edcf188d19993e97ada720c4fe64513f251ca12060317dfc5978fd194fd87",
+    "caller_code_review_outside_this_direction": true
+  },
+  "checks": [
+    {
+      "id": "PHOTO-01",
+      "status": "PASS",
+      "title": "Immutable sources and bytes",
+      "detail": "Full raw reads with independent SHA256/Git blob/size verification; accepted manifest and independent acceptance match pinned revisions; native common source matches original FULL-SOURCE-PINS."
+    },
+    {
+      "id": "PHOTO-02",
+      "status": "PASS",
+      "title": "Native schema closure",
+      "detail": "Historical CREATE supplies5columns plus PRIMARY/idx_user/idx_orphan; native publication migration adds position/rotation defaults0 and idx_listing_position. Synthetic DDL exact7columns/PRIMARY+3secondary indexes; no FK/CHECK/file unique; no photo rows seeded."
+    },
+    {
+      "id": "PHOTO-03",
+      "status": "PASS",
+      "title": "Synthetic PNG and one multipart",
+      "detail": "99byte PNG32x32 RGB8 with IHDR/IDAT/IEND only and CRC matches;263byte multipart has one photo disposition and exact99byte PNG body, correct CRLF/boundary/end marker."
+    },
+    {
+      "id": "PHOTO-04",
+      "status": "PASS",
+      "title": "Layered limits preserved",
+      "detail": "99byte image/263byte body below CGI2MiB/8MiB, max20, gateway65536; native10MiB, side6000,pixels24M,addad rate60/3600, unboundcount<100. No limit raised."
+    },
+    {
+      "id": "PHOTO-05",
+      "status": "PASS",
+      "title": "Same session and native CSRF",
+      "detail": "Browser fetch uses same-origin credentials, native CSRF meta/window token and exact multipart Content-Type; native dispatcher checks user,method,httpsOrigin,CSRF before $_FILES['photo']; no emulated is_uploaded_file."
+    },
+    {
+      "id": "PHOTO-06",
+      "status": "PASS",
+      "title": "Owned upload/temp/media and CGI gate",
+      "detail": "Read/hash-only gate precedes runtime/SQL; actual bind after schema setup but before HTTP. Original CGI/security flags preserved, only existing pinned GD added with owned f/u/t paths; no installs or repeated diagnostic."
+    },
+    {
+      "id": "PHOTO-07",
+      "status": "PASS",
+      "title": "Native file and row",
+      "detail": "vsfPhotoUpload uses canonical nonsymlink owned media, own .stage-* and native vslImage; atomically inserts user32002,file,listingNULL,UTCcreated. P derived solely from native JSON response, not seeded."
+    },
+    {
+      "id": "PHOTO-08",
+      "status": "PASS",
+      "title": "P/D/A correlation",
+      "detail": "Draft uses actual P and rot0; native rows require same user and unbound/current listing. P remains unbound through D; publication creates A and links photo/draft/ext/source using A. Numeric D=A is allowed; P is not substituted with A or D."
+    },
+    {
+      "id": "PHOTO-09",
+      "status": "PASS",
+      "title": "WebP output proof planned",
+      "detail": "correlate validates native URL, one owned regular WebP, RIFF/chunk/dimensions32x32, file SHA/size unchanged across upload→publish→final, upload and stage residue0. No HTTP image GET, WebP decoder test, watermark or pHash acceptance claim."
+    },
+    {
+      "id": "PHOTO-10",
+      "status": "PASS",
+      "title": "Exactly one observed mutation each",
+      "detail": "_http records attempt before invocation, rejects previous same-path POST and requires exactly one observed200 request; final gateway audit requires photo,draft,publish exactly in order,3total. No retry or direct source insertion."
+    },
+    {
+      "id": "PHOTO-11",
+      "status": "PASS",
+      "title": "Cleanup and evidence boundary",
+      "detail": "Native shutdown/finally stage cleanup is separate from owned runtime teardown; receipt requires f/u/t/media/private absent after runtime close. No runtime was allocated by this review."
+    },
+    {
+      "id": "PHOTO-12",
+      "status": "PASS",
+      "title": "Accepted diagnostics credited precisely",
+      "detail": "Historical CGI47625804628 exact receipt passed PNG decode+resample+WebP82 encode/header readback, not WebP decode or HTTP multipart/fullADSRC. Actual next runner/file permissions/output remain future gates."
+    }
+  ],
+  "binary_facts": {
+    "png": {
+      "bytes": 99,
+      "sha256": "9759a7561b89b9c64c10c419338887baaad02e3742ca14b4ee2427c6b7d4638f",
+      "signature": "PNG",
+      "width": 32,
+      "height": 32,
+      "bit_depth": 8,
+      "color_type": 2,
+      "chunks": [
+        {
+          "tag": "IHDR",
+          "length": 13,
+          "crc32_match": true
+        },
+        {
+          "tag": "IDAT",
+          "length": 42,
+          "crc32_match": true
+        },
+        {
+          "tag": "IEND",
+          "length": 0,
+          "crc32_match": true
+        }
+      ],
+      "metadata_chunks": 0
+    },
+    "multipart": {
+      "bytes": 263,
+      "sha256": "2f8dd57c231cea8c46fa61bb624c55ded856fe76ed25b692e9bb83ae96f5bc87",
+      "part_header": "------qa7419-photo-00000001\r\nContent-Disposition: form-data; name=\"photo\"; filename=\"qa7419-photo.png\"\r\nContent-Type: image/png\r\n\r\n",
+      "part_body_bytes": 99,
+      "part_is_exact_png": true,
+      "terminal": "\r\n------qa7419-photo-00000001--\r\n",
+      "part_dispositions": 1
+    }
+  },
+  "schema_contract": {
+    "table": "vs_addad_photos",
+    "columns": {
+      "id": {
+        "type": "bigint unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      "user_id": {
+        "type": "bigint unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "file": {
+        "type": "varchar(64)",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "listing_id": {
+        "type": "bigint unsigned",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "created_at": {
+        "type": "datetime",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "position": {
+        "type": "smallint unsigned",
+        "nullable": "NO",
+        "default": "0",
+        "extra": ""
+      },
+      "rotation": {
+        "type": "smallint unsigned",
+        "nullable": "NO",
+        "default": "0",
+        "extra": ""
+      }
+    },
+    "indexes": [
+      {
+        "name": "PRIMARY",
+        "columns": [
+          "id"
+        ],
+        "unique": true
+      },
+      {
+        "name": "idx_user",
+        "columns": [
+          "user_id",
+          "listing_id"
+        ],
+        "unique": false
+      },
+      {
+        "name": "idx_orphan",
+        "columns": [
+          "listing_id",
+          "created_at"
+        ],
+        "unique": false
+      },
+      {
+        "name": "idx_listing_position",
+        "columns": [
+          "listing_id",
+          "position",
+          "id"
+        ],
+        "unique": false
+      }
+    ],
+    "engine": "InnoDB",
+    "charset": "utf8mb4",
+    "collation": "utf8mb4_unicode_ci",
+    "created_at_default": null,
+    "created_at_writer": "native gmdate('Y-m-d H:i:s')",
+    "new_FK": 0,
+    "new_CHECK": 0,
+    "filename_unique": false,
+    "initial_photo_rows": 0,
+    "full_native_migration_executed": false
+  },
+  "limits": {
+    "png": 99,
+    "multipart": 263,
+    "gateway_body": 65536,
+    "php_upload": 2097152,
+    "php_post": 8388608,
+    "php_max_file_uploads": 20,
+    "native_image_bytes": 10485760,
+    "native_max_side": 6000,
+    "native_max_pixels": 24000000,
+    "native_addad_photo_rate": {
+      "count": 60,
+      "seconds": 3600
+    },
+    "native_unbound_strictly_less_than": 100,
+    "draft_photo_list_structural_max": 100,
+    "configured_publication_photo_limit": 10,
+    "selected_scenario_photos": 1,
+    "GD_fallback_resize_longest_side": 1600,
+    "GD_fallback_quality": 82,
+    "limits_changed": false,
+    "upper_limit_negative_tests_executed": false
+  },
+  "identities": {
+    "P": "native photo.id",
+    "D": "native draft.id",
+    "A": "native publish.id",
+    "numeric_D_A_inequality_required": false,
+    "user_id": 32002,
+    "after_upload": {
+      "photo_count": 1,
+      "listing_id": null,
+      "position": 0,
+      "rotation": 0,
+      "ads": 0,
+      "drafts": 0,
+      "source_rows": 0
+    },
+    "after_draft": {
+      "photo_count": 1,
+      "listing_id": null,
+      "drafts": 1,
+      "draft_photos": [
+        {
+          "id": "P",
+          "rot": 0
+        }
+      ],
+      "ads": 0,
+      "source_rows": 0
+    },
+    "after_publish": {
+      "photo_count": 1,
+      "listing_id": "A",
+      "draft_listing_id": "A",
+      "ads_id": "A",
+      "source_ad_id": "A",
+      "position": 0,
+      "rotation": 0,
+      "photo_bytes_sha_unchanged": true
+    }
+  },
+  "owned_paths": {
+    "root": "/tmp/qa743-shop-qa7417-owned-<8>/runtime",
+    "input": "<runtime.private_dir>/f",
+    "upload": "<runtime.private_dir>/u",
+    "temp": "<runtime.private_dir>/t",
+    "media": "<app_root>/public_html/uploads/ads/new",
+    "native_stage": "<media>/.stage-<32hex>",
+    "final": "<media>/<32hex>.webp",
+    "directories_mode": "0700 private roots; native stage0755 under owned0700 ancestry",
+    "input_mode": "0600",
+    "symlink_owners_identity_checks": true,
+    "actual_paths_not_allocated": true
+  },
+  "historical_CGI": {
+    "run_id": "47625804628",
+    "commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+    "path": "reviews/qa74-20-20261206/integration/primary/CGI-CAPABILITY.json",
+    "sha256": "e006217acdcc34afb97b3c4881354134648e6a59fd80a514a327677ff659533b",
+    "started_utc": "2026-12-06T08:02:36.074088+00:00",
+    "finished_utc": "2026-12-06T08:02:36.671641+00:00",
+    "time_msk": "2026-12-06 11:02:36",
+    "status": "PASS",
+    "image": "ubuntu24/20261129.29.1",
+    "PHP": "8.3.6 cgi-fcgi",
+    "GD": "2.3.3",
+    "png_decoded": true,
+    "webp_encoded_readback": true,
+    "webp_decoded": false,
+    "full_native_upload_proven": false,
+    "rerun": false
+  },
+  "findings": [
+    {
+      "id": "PHOTO-DESCRIPTION-01",
+      "severity": "DOCUMENTATION_ONLY_NO_SINGLE_PHOTO_BLOCKER",
+      "status": "CLARIFIED_IN_THIS_REVIEW_WITHOUT_CHANGING_ACCEPTED_BYTES",
+      "finding": "CURRENT-SCENARIO-CONTRACT labels native_draft_max_photos=10; vsfDraftSave→vsfPhotoList structurally permits up to100. Native config shows10, publication validates vsAddClean→vsAddMaxPhotos, whose selected default is10.",
+      "impact": "One selected photo satisfies both. No permission, filter, product, manifest or schema change required."
+    },
+    {
+      "id": "PHOTO-HISTORY-01",
+      "status": "CREDITED_RESOLVED",
+      "finding": "QA21 prior F-PHOTO-01 stale QA17 photo-free examples are superseded by hash-pinned CURRENT-SCENARIO-CONTRACT and active one-photo probe; historical files remain unchanged."
+    }
+  ],
+  "scope_limits": [
+    "Expected GD quality82 refers to the native fallback branch in unchanged _lk_common; no fresh broad absence scan of optional vslPhotoPipeline adapter was claimed.",
+    "No upper-limit/hostile-file test, photo image GET, full submission-form UI, watermark/pHash, rotation decode or moderation approval acceptance is claimed.",
+    "Future produced WebP SHA/bytes/path/IDs and actual cleanup are not yet observed; no fixed future ID or output SHA invented.",
+    "This direction independently verifies photo contract; final caller source acceptance and NEW antivirus gate belong to root/other reviewers."
+  ],
+  "execution": {
+    "count": 0,
+    "SQL": 0,
+    "CGI": 0,
+    "browser": 0,
+    "ADSRC": 0,
+    "run_id": null,
+    "cleanup": "NOT_APPLICABLE_NO_ENVIRONMENT_CREATED",
+    "status": "NOT_EXECUTED"
+  },
+  "antivirus": {
+    "base": "ACCEPTED_OWNER_ATTESTATION_355_FILES",
+    "raw_local_log_opened": false,
+    "new_caller": "PENDING_SEPARATE_EXACT_FILE_SCAN"
+  },
+  "writes": {
+    "allowed_prefix": "reviews/qa74-22-20261206/photo-review/",
+    "refs_updated": 0,
+    "product_changed": false,
+    "accepted_package_changed": false
+  },
+  "admission": "BLOCKED_NEW_CALLER_AV_REQUIRED_AND_REMAINING_ROOT_GATES",
+  "next_owner": "Root integrator; controlling Codex for NEW caller AV",
+  "next_step": "Complete final caller review/scan and remaining static directions; root alone may activate one attempt. On future runtime mismatch preserve BLOCKED and stop without substitution/retry.",
+  "Timeweb": "HOLD"
+}

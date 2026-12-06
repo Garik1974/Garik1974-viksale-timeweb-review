@@ -1,0 +1,113 @@
+{
+  "schema": "viksale.qa7417.execution/v1",
+  "status": "BLOCKED",
+  "started_utc": "2026-12-06T05:29:21.716556+00:00",
+  "checkout_commit": "bd2965e9009e79192bbe2863d47a20a228ecf404",
+  "installations": 0,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "full_order_chain_repeated": false,
+  "historical_qa747_8_preserved": true,
+  "unproven_metrics": "UNAVAILABLE_EXCEPT_EXPLICIT_ADSRC_PROOF",
+  "ACT_01_repeated": false,
+  "GROWTH_01_executed": false,
+  "selected_cases": [
+    {
+      "case": "ADSRC-01",
+      "variant": "native-publication-to-p59"
+    }
+  ],
+  "canonical_reference_in_private_input": true,
+  "original_static_legal_reference_used": true,
+  "production_business_rows_used": false,
+  "cases": [
+    {
+      "status": "BLOCKED",
+      "timed_out": false,
+      "return_code": 2,
+      "primary_file": "QA7417-ADSRC.json",
+      "primary_bytes": 33746,
+      "primary_sha256": "17373e700611c9662de49a4ba09e53c6dcc9c1d5362f65d0d2a28d9b11ffaba3",
+      "cleanup": {
+        "native": {
+          "attempted": true,
+          "processes_stopped": true,
+          "private_tree_removed": true,
+          "otp_ram_cleared": true
+        },
+        "browsers_closed": true,
+        "browser_details": [],
+        "staging_removed": true,
+        "completed": true
+      },
+      "reason": "BOUNDED_SCENARIO_FAILURE",
+      "step_statuses": {
+        "ADSRC_SCHEMA_FIXTURE_AND_COMPLETE_PREFLIGHT": "PASS"
+      },
+      "status_exit_consistent": true,
+      "namespace_cleanup": {
+        "residual_processes_before_cleanup": 0,
+        "forced_kill_count": 0,
+        "remaining_processes": 0
+      },
+      "owned_temporary_paths_remaining_before_cleanup": 0,
+      "emergency_private_roots_removed": 0,
+      "emergency_private_roots_remaining": 0,
+      "case": "ADSRC-01",
+      "variant": "native-publication-to-p59",
+      "path": "adsrc"
+    }
+  ],
+  "network_namespace": {
+    "status": "PASS",
+    "different_from_dispatcher": true,
+    "interfaces": [
+      "lo"
+    ],
+    "loopback_up": true,
+    "non_loopback_interfaces": 0,
+    "default_routes": 0,
+    "routes_loopback_only": true,
+    "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+    "namespace_fingerprint": "7c868170fb6b03ce6257125492538200ad8ae6cfd345f11fc655b846911883dd",
+    "inherited_environment_keys": [
+      "LANG",
+      "LC_ALL",
+      "PATH",
+      "PYTHONDONTWRITEBYTECODE"
+    ]
+  },
+  "input_bundle": {
+    "bytes": 294134,
+    "sha256": "2f8f816257efc366235a4d33e62401f6b7a6f6ae402c76af7ab39ec30eb9bf82",
+    "path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip"
+  },
+  "favicon_selected": false,
+  "previous_metric_helper_variants_repeated": false,
+  "bundle_members_verified": 41,
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "input_members_after_run_exact": true,
+  "final_namespace_cleanup": {
+    "residual_processes_before_cleanup": 0,
+    "forced_kill_count": 0,
+    "remaining_processes": 0
+  },
+  "output_audit": {
+    "status": "PASS",
+    "files": [
+      {
+        "path": "QA7417-ADSRC.json",
+        "bytes": 33746,
+        "sha256": "17373e700611c9662de49a4ba09e53c6dcc9c1d5362f65d0d2a28d9b11ffaba3"
+      }
+    ],
+    "excluded_files": 0,
+    "raw_outputs_published": false,
+    "unknown_outputs_removed_before_publisher": true
+  },
+  "owned_package_removed": true,
+  "finished_utc": "2026-12-06T05:30:20.735295+00:00"
+}

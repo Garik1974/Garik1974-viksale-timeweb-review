@@ -1,0 +1,235 @@
+{
+  "schema": "viksale.qa7418.browser-diagnostic/v1",
+  "status": "BLOCKED",
+  "started_utc": "2026-12-06T06:43:16.424126+00:00",
+  "checkout_commit": "6e2dc311522e8305cd711ef172ac9b3177df3975",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "reference_run_id": 47613284132,
+  "reference_execution_commit": "bd2965e9009e79192bbe2863d47a20a228ecf404",
+  "reference_result_commit": "2d391a367e331149f18fb9677e4abf989e967465",
+  "environment": "EXISTING_UBUNTU_NATIVE_HEADED_CHROME_XVFB_LOOPBACK_NAMESPACE",
+  "baseline_webdriver_sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+  "browser_session_attempts": 1,
+  "application_requests": 0,
+  "sql_statements": 0,
+  "ACT_01_repeated": false,
+  "ADSRC_01_repeated": false,
+  "GROWTH_01_executed": false,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "installations": 0,
+  "phases": [
+    {
+      "phase": "CHROMEDRIVER_SPAWN",
+      "started_utc": "2026-12-06T06:43:16.623004+00:00",
+      "status": "PASS",
+      "observation": "Constructor entered; PID/readiness independently confirmed below",
+      "process_created": true,
+      "finished_utc": "2026-12-06T06:43:16.636227+00:00",
+      "duration_ms": 13.223
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.636236+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:43:16.636938+00:00",
+      "duration_ms": 0.534
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.677304+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:43:16.677694+00:00",
+      "duration_ms": 0.231
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.718007+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:43:16.718362+00:00",
+      "duration_ms": 0.166
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.758670+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:43:16.758998+00:00",
+      "duration_ms": 0.147
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.799279+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:43:16.799632+00:00",
+      "duration_ms": 0.174
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.840065+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:43:16.840402+00:00",
+      "duration_ms": 0.149
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.880709+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "ready": true,
+      "finished_utc": "2026-12-06T06:43:16.881961+00:00",
+      "duration_ms": 1.086
+    },
+    {
+      "phase": "WEBDRIVER_NEW_SESSION",
+      "started_utc": "2026-12-06T06:43:16.882147+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "TimeoutError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:44:06.931730+00:00",
+      "duration_ms": 50049.439
+    }
+  ],
+  "active_phase": "WEBDRIVER_NEW_SESSION",
+  "intentional_diagnostic_changes": [
+    "Instrument raw WebDriver command boundaries; original implementation bytes unchanged",
+    "Exec adapter enables ALL ChromeDriver log only in owned temporary directory",
+    "Use own empty TLS loopback page instead of product CGI; no database or application is loaded"
+  ],
+  "path_shape_preserved_from_qa7417": true,
+  "input_hashes": {
+    "diagnostic.py": "c559efa13c3ed8624030b9b6774c504b40164a3588d684cd6fbc1f19edee5ebe",
+    "driver_launch.py": "cc44b8722b67dd71494718d1fdba78e654b374b21bf13ffe4e064004040f6cf1",
+    "webdriver.py": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d"
+  },
+  "xauthority": {
+    "owned": true,
+    "mode": "0600",
+    "under_runtime_root": true,
+    "display_number": 99
+  },
+  "path_observations": {
+    "owned_root_shape": "/tmp/qa743-shop-qa7417-owned-<8>/runtime",
+    "runtime_shape": "<owned-root>/qa7417-runtime-<8>",
+    "browser_shape": "<runtime>/browser-customer",
+    "browser_tmpdir_equals_private": true,
+    "runtime_bytes": 69,
+    "browser_tmpdir_bytes": 86,
+    "profile_bytes": 94,
+    "path_length_failure_claimed_without_log": false
+  },
+  "own_page": {
+    "bytes": 103,
+    "sha256": "ce8268c2aec98c1884ff350b2e2890e5df32ea8c8bbe166947ed3b0dc2c72f24",
+    "body_empty": true,
+    "external_resources": 0,
+    "network_listener": "IPV4_LOOPBACK_ONLY",
+    "tls_exception": "ONLY_OWN_CERTIFICATE_SPKI"
+  },
+  "last_failed_phase": "WEBDRIVER_NEW_SESSION",
+  "primary_failure_phase": "WEBDRIVER_NEW_SESSION",
+  "safe_driver_log": {
+    "present": true,
+    "bytes": 5270,
+    "scanned_bytes": 5270,
+    "scan_truncated": false,
+    "scanned_sha256": "59e620084f429b09ea3c0747969499e3ecfbf99f1f1b4e32c3b66a93e4c2492d",
+    "events": [
+      {
+        "line": 3,
+        "labels": [
+          "DRIVER_STARTED"
+        ],
+        "driver_epoch_seconds": 1796539396.877
+      },
+      {
+        "line": 4,
+        "labels": [
+          "INIT_SESSION_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796539396.883
+      },
+      {
+        "line": 88,
+        "labels": [
+          "CHROME_LAUNCH_RECORDED"
+        ],
+        "driver_epoch_seconds": 1796539396.883
+      },
+      {
+        "line": 89,
+        "labels": [
+          "DEVTOOLS_COMMAND"
+        ],
+        "driver_epoch_seconds": 1796539396.883
+      },
+      {
+        "line": 91,
+        "labels": [
+          "UNIX_DOMAIN_SOCKET_PATH_TOO_LONG"
+        ],
+        "driver_epoch_seconds": null
+      }
+    ],
+    "event_bound": 80,
+    "raw_log_exported": false,
+    "unclassified_error_line_numbers": [],
+    "projection": "ALLOWLISTED_EVENT_LABELS_ONLY_NO_MESSAGE_TEXT_OR_COMMAND_PAYLOADS"
+  },
+  "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+  "error_type": "TimeoutError",
+  "failure_phase": "WEBDRIVER_NEW_SESSION",
+  "constructor_cleanup_confirmed": true,
+  "chromedriver_exit_code": -15,
+  "proxy": {
+    "allowed_target": "qa746-shop.example.test:443",
+    "accepted": 0,
+    "denied_other_connections": 0,
+    "forwarded_nonloopback": 0
+  },
+  "webdriver_command_errors": [],
+  "cleanup": {
+    "browser_close_completed": true,
+    "tls_server_stopped": true,
+    "owned_runtime_removed": true,
+    "browser_details": {
+      "driver_stopped": true,
+      "owned_process_group_absent": true,
+      "completed": true
+    },
+    "owned_descendants_before_removal": 26,
+    "owned_descendants_after_removal": 0,
+    "raw_log_tls_key_browser_profile_removed": true,
+    "status": "PASS"
+  },
+  "finished_utc": "2026-12-06T06:44:07.681401+00:00",
+  "started_msk": "2026-12-06T09:43:16.424126+03:00",
+  "finished_msk": "2026-12-06T09:44:07.681401+03:00",
+  "duration_ms": 51257.308
+}

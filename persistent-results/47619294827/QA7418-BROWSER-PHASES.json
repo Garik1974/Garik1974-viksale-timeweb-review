@@ -1,0 +1,108 @@
+{
+  "schema": "viksale.qa7418.browser-phase-checkpoint/v1",
+  "checkout_commit": "6e2dc311522e8305cd711ef172ac9b3177df3975",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "observed_utc": "2026-12-06T06:44:07.681441+00:00",
+  "active_phase": "WEBDRIVER_NEW_SESSION",
+  "last_failed_phase": "WEBDRIVER_NEW_SESSION",
+  "primary_failure_phase": "WEBDRIVER_NEW_SESSION",
+  "browser_session_attempts": 1,
+  "phases": [
+    {
+      "phase": "CHROMEDRIVER_SPAWN",
+      "started_utc": "2026-12-06T06:43:16.623004+00:00",
+      "status": "PASS",
+      "observation": "Constructor entered; PID/readiness independently confirmed below",
+      "process_created": true,
+      "finished_utc": "2026-12-06T06:43:16.636227+00:00",
+      "duration_ms": 13.223
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.636236+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:43:16.636938+00:00",
+      "duration_ms": 0.534
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.677304+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:43:16.677694+00:00",
+      "duration_ms": 0.231
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.718007+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:43:16.718362+00:00",
+      "duration_ms": 0.166
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.758670+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:43:16.758998+00:00",
+      "duration_ms": 0.147
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.799279+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:43:16.799632+00:00",
+      "duration_ms": 0.174
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.840065+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:43:16.840402+00:00",
+      "duration_ms": 0.149
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T06:43:16.880709+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "ready": true,
+      "finished_utc": "2026-12-06T06:43:16.881961+00:00",
+      "duration_ms": 1.086
+    },
+    {
+      "phase": "WEBDRIVER_NEW_SESSION",
+      "started_utc": "2026-12-06T06:43:16.882147+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "TimeoutError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T06:44:06.931730+00:00",
+      "duration_ms": 50049.439
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "viksale.qa7418.browser-execution/v1",
+  "status": "BLOCKED",
+  "started_utc": "2026-12-06T06:43:15.651346+00:00",
+  "checkout_commit": "6e2dc311522e8305cd711ef172ac9b3177df3975",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "reference_run_id": 47613284132,
+  "reference_summary_commit": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "installations": 0,
+  "product_code_loaded": false,
+  "sql_statements": 0,
+  "selected_diagnostics": [
+    "BROWSER-EMPTY-PAGE-01"
+  ],
+  "browser_worker_launches": 1,
+  "namespace": {
+    "status": "PASS",
+    "different_from_dispatcher": true,
+    "interfaces": [
+      "lo"
+    ],
+    "external_routes": 0,
+    "inherited_environment_keys": [
+      "LANG",
+      "LC_ALL",
+      "PATH",
+      "PYTHONDONTWRITEBYTECODE"
+    ]
+  },
+  "versions": {
+    "chrome": "Google Chrome 158.0.8127.88",
+    "chromedriver": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})",
+    "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+    "python": "Python 3.12.3"
+  },
+  "input_hashes": {
+    "diagnostic.py": "c559efa13c3ed8624030b9b6774c504b40164a3588d684cd6fbc1f19edee5ebe",
+    "driver_launch.py": "cc44b8722b67dd71494718d1fdba78e654b374b21bf13ffe4e064004040f6cf1",
+    "webdriver.py": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d"
+  },
+  "worker_environment": "ENV_I_PLUS_OWNED_TMPDIR_XVFB_DISPLAY_XAUTHORITY",
+  "worker_exit_code": 2,
+  "worker_timed_out": false,
+  "primary": {
+    "path": "QA7418-BROWSER.json",
+    "bytes": 7837,
+    "sha256": "0e792f4d1fb75c83b79e21e6854b425a8365911a3e13f921980661e9cd89f684"
+  },
+  "diagnostic_outcome": "BLOCKED",
+  "xvfb_endpoints_after_exit": {
+    "lock_absent": true,
+    "socket_absent": true,
+    "only_owned_display_checked": true
+  },
+  "failure_phase": "WEBDRIVER_NEW_SESSION",
+  "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+  "status_exit_consistent": true,
+  "inputs_after_run_exact": true,
+  "namespace_cleanup": {
+    "residual_processes_before_cleanup": 0,
+    "forced_kill_count": 0,
+    "remaining_processes": 0
+  },
+  "runtime_paths_before_outer_cleanup": 0,
+  "owned_package_and_runtime_removed": true,
+  "raw_logs_private_keys_profiles_exported": false,
+  "cleanup_status": "PASS",
+  "finished_utc": "2026-12-06T06:44:07.738945+00:00",
+  "started_msk": "2026-12-06T09:43:15.651346+03:00",
+  "finished_msk": "2026-12-06T09:44:07.738945+03:00",
+  "duration_ms": 52087.629,
+  "output_audit": {
+    "status": "PASS",
+    "files": [
+      "QA7418-BROWSER-EXECUTION.json",
+      "QA7418-BROWSER-PHASES.json",
+      "QA7418-BROWSER.json"
+    ],
+    "file_owner_returned_to_output_directory_owner": true,
+    "output_directory_owner_changed": false
+  }
+}

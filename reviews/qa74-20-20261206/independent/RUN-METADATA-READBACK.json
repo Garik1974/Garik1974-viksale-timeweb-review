@@ -1,0 +1,63 @@
+{
+  "id": 47625804628,
+  "head_sha": "9a8a2f2bf466e6d69a3ceac5c8a57ea279f1fff6",
+  "head_branch": "main",
+  "status": "completed",
+  "conclusion": "success",
+  "event": "push",
+  "run_attempt": 1,
+  "created_at": "2026-12-06T08:02:24Z",
+  "run_started_at": "2026-12-06T08:02:24Z",
+  "updated_at": "2026-12-06T08:02:38Z",
+  "html_url": "https://github.com/Garik1974/github-actions-sandbox/actions/runs/47625804628",
+  "workflow_id": 442788453,
+  "path": ".github/workflows/cgi-capability-no-install.yml",
+  "repository": {
+    "full_name": "Garik1974/github-actions-sandbox",
+    "private": false
+  },
+  "matching_execution_commit_runs": [
+    {
+      "id": 47625804628,
+      "status": "completed",
+      "conclusion": "success",
+      "workflow_id": 442788453
+    }
+  ],
+  "jobs": [
+    {
+      "id": 146006861020,
+      "run_id": 47625804628,
+      "status": "completed",
+      "conclusion": "success",
+      "name": "One installed CGI synthetic image capability check",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Check out the exact reviewed request revision",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Verify installed environment and perform one isolated CGI check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Check out the exact reviewed request revision",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}

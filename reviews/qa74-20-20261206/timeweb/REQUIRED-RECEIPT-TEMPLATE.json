@@ -1,0 +1,92 @@
+{
+  "schema": "qa7420.required-tw01-receipt-template.v1",
+  "status": "REQUIRED_EVIDENCE_NOT_OBSERVED",
+  "source": "Existing site-specific service metadata or dated hoster operator response; no new endpoint/app/SQL/request initiated in this review",
+  "targets": [
+    {
+      "exact_vhost": "viksale-review-cc131013.tw1.ru",
+      "receipt_id": null,
+      "observed_at_utc": null,
+      "observed_at_msk": null,
+      "source_id": null,
+      "source_coverage": null,
+      "effective_full_php_version": "UNKNOWN",
+      "effective_sapi": "UNKNOWN",
+      "extensions": {
+        "PDO": "UNKNOWN",
+        "pdo_mysql": "UNKNOWN",
+        "mbstring": "UNKNOWN",
+        "ctype": "UNKNOWN",
+        "json": "UNKNOWN",
+        "session": "UNKNOWN",
+        "hash": "UNKNOWN",
+        "openssl": "UNKNOWN",
+        "filter": "UNKNOWN",
+        "fileinfo": "UNKNOWN",
+        "gd": "UNKNOWN"
+      },
+      "features": {
+        "gd_webp": "UNKNOWN"
+      },
+      "actual_webroot_alias": "UNKNOWN",
+      "entrypoint_source_revision_or_manifest": "UNKNOWN",
+      "worker_alias": "UNKNOWN",
+      "pool_alias_or_reasoned_NA": "UNKNOWN",
+      "os_execution_identity_alias": "UNKNOWN",
+      "runtime_root_identity_link": "UNKNOWN",
+      "native_loader_role_principal_test_schema_link": "UNKNOWN",
+      "isolation_scope": {
+        "filesystem": "UNKNOWN",
+        "process": "UNKNOWN",
+        "database": "UNKNOWN",
+        "mail_egress": "UNKNOWN"
+      },
+      "settings_unchanged_since_previous_observation": "UNKNOWN",
+      "unavailable_fields_require_reason_and_owner": true
+    },
+    {
+      "exact_vhost": "viksale-shop-review-cc131013.tw1.ru",
+      "receipt_id": null,
+      "observed_at_utc": null,
+      "observed_at_msk": null,
+      "source_id": null,
+      "source_coverage": null,
+      "effective_full_php_version": "UNKNOWN",
+      "effective_sapi": "UNKNOWN",
+      "extensions": {
+        "PDO": "UNKNOWN",
+        "pdo_mysql": "UNKNOWN",
+        "mbstring": "UNKNOWN",
+        "ctype": "UNKNOWN",
+        "json": "UNKNOWN",
+        "session": "UNKNOWN",
+        "hash": "UNKNOWN",
+        "openssl": "UNKNOWN",
+        "filter": "UNKNOWN",
+        "fileinfo": "UNKNOWN",
+        "iconv": "UNKNOWN",
+        "sodium": "UNKNOWN"
+      },
+      "features": {
+        "sodium_crypto_secretbox": "UNKNOWN"
+      },
+      "actual_webroot_alias": "UNKNOWN",
+      "entrypoint_source_revision_or_manifest": "UNKNOWN",
+      "worker_alias": "UNKNOWN",
+      "pool_alias_or_reasoned_NA": "UNKNOWN",
+      "os_execution_identity_alias": "UNKNOWN",
+      "runtime_root_identity_link": "UNKNOWN",
+      "native_loader_role_principal_test_schema_link": "UNKNOWN",
+      "isolation_scope": {
+        "filesystem": "UNKNOWN",
+        "process": "UNKNOWN",
+        "database": "UNKNOWN",
+        "mail_egress": "UNKNOWN"
+      },
+      "settings_unchanged_since_previous_observation": "UNKNOWN",
+      "unavailable_fields_require_reason_and_owner": true
+    }
+  ],
+  "privacy": "Use stable opaquealiases/equality andnonsensitive sourcehashes; no rawconfig/phpinfo/env/DSNs/keys/cookies/usernames/businessrows.",
+  "submission_sent": false
+}

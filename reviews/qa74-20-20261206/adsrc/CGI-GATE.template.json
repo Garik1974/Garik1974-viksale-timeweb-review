@@ -1,0 +1,51 @@
+{
+  "schema": "qa7420.adsrc.cgi-gate/v1",
+  "status": "BLOCKED_TEMPLATE_ONLY",
+  "source_receipt_verified": false,
+  "source_receipt_url": null,
+  "source_receipt_sha256": null,
+  "profile_sha256": "b2bc7681d4a80f5de4cd130792f13ddb331c849c06a248b2abc34ba11066e7a7",
+  "binary": "/usr/bin/php-cgi8.3",
+  "php": "8.3.6",
+  "sapi": "cgi-fcgi",
+  "image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "host_ini_loaded": false,
+  "base_extensions": [
+    "pdo",
+    "mysqlnd",
+    "pdo_mysql",
+    "mbstring",
+    "ctype",
+    "fileinfo",
+    "iconv"
+  ],
+  "binary_sha256": null,
+  "gd_module": "/usr/lib/php/20230831/gd.so",
+  "gd_module_sha256": null,
+  "baseline_module_sha256": {
+    "pdo": null,
+    "mysqlnd": null,
+    "pdo_mysql": null,
+    "mbstring": null,
+    "ctype": null,
+    "fileinfo": null,
+    "iconv": null
+  },
+  "disable_functions_sha256": "9edae805c23c1c0974a483fb79d3ce336f146bd1e7732b5a2ac5212810cb9b02",
+  "png_decoded": null,
+  "webp_encoded_readback": null,
+  "file_uploads": null,
+  "enable_post_data_reading": null,
+  "max_file_uploads": null,
+  "upload_max_bytes": null,
+  "post_max_bytes": null,
+  "capability_cleanup_complete": null,
+  "capability_network_isolated": null,
+  "cgi_timeout_seconds": 22,
+  "instructions": "NOT AN EXECUTION INPUT. Root must derive all measured values from the accepted primary capability receipt; no guessed PASS. Put validated JSON as preflight/CGI-GATE.json, entire-byte SHA256 pinned by future private coordinator; copy exact shared CGI-PROFILE.json alongside."
+}

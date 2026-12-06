@@ -1,0 +1,52 @@
+{
+  "schema": "qa7420.adsrc-photo-delta-result/v1",
+  "status": "OPEN",
+  "static_preparation": "PASS",
+  "runtime_status": "NOT_EXECUTED",
+  "environment": "CHAT_SCRATCH_READ_PINNED_SOURCES_AND_STATIC_PREPARATION_ONLY",
+  "verified_utc": "2026-12-06T07:55:54.089216+00:00",
+  "verified_msk": "2026-12-06T10:55:54.089216+03:00",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "copy_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "accepted_browser_run": "47621420411",
+  "browser_diagnostic_repeated": false,
+  "overlay_file_count": 8,
+  "product_files_changed": 0,
+  "candidate141_byte_exact": true,
+  "additional8_byte_and_gitblob_exact": true,
+  "future_requests": {
+    "photo": 1,
+    "draft": 1,
+    "publish": 1,
+    "automatic_retries": 0,
+    "image_get": 0
+  },
+  "current_executions": {
+    "SQL": 0,
+    "CGI": 0,
+    "browser": 0,
+    "product": 0,
+    "ACT": 0,
+    "GROWTH": 0,
+    "ADSRC": 0
+  },
+  "requirements_before_future_run": [
+    "Actual accepted same-installed-CGI/image/profile capability receipt and derived complete pinned gate",
+    "Accepted short browser TMPDIR/profile transplanted into future ADSRC ownership/cleanup contract without renaming PHP root blindly",
+    "Complete private package/coordinator/request manifest with gate/profile/module pins and unchanged image metadata; independent review",
+    "Fresh isolated schema and runtime/source/role/security/ownership/no-external-transport preflight"
+  ],
+  "next_owner": "root integrator",
+  "next_action": "Pin actual CGI receipt or exact BLOCKED; integrate already accepted short browser paths and complete private package manifest; no ADSRC execution in QA74-20",
+  "timeweb_admission": "HOLD",
+  "growth_status": "OPEN",
+  "files": [
+    "ADSRC-PHOTO-DELTA.md",
+    "ADSRC-PHOTO-DELTA.patch",
+    "OVERLAY-MANIFEST.json",
+    "SOURCE-PINS.json",
+    "STATIC-CHECKS.json",
+    "CGI-GATE.template.json",
+    "CANDIDATE-LOCAL-VERIFICATION.json"
+  ]
+}

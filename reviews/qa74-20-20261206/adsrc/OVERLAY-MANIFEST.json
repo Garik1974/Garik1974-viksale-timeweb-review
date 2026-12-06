@@ -1,0 +1,75 @@
+{
+  "schema": "qa7420.adsrc-photo-overlay/v1",
+  "status": "PREPARED_NOT_EXECUTED",
+  "files": [
+    {
+      "path": "adsrc_worker.py",
+      "action": "replace-test-harness",
+      "bytes": 23362,
+      "sha256": "ba0efb2a15bcb41de2284fc62a48c7af121a824ff829f473118ebd0c96e03414",
+      "before_sha256": "0ddaea39cbf7094f82c115372fcfeb818c47befb38b1e78cc4f87613d2b043d4"
+    },
+    {
+      "path": "browser_probe.py",
+      "action": "replace-test-harness",
+      "bytes": 61746,
+      "sha256": "e90c4af913005ef961baaf4118fdd718bcf829fec413877d35ab09b794aa1540",
+      "before_sha256": "248928722ce98683caf925ca5d7ae9bf6e14e1db80a18b445178b18b44db22ce"
+    },
+    {
+      "path": "fixtures/qa7419-photo-multipart.bin",
+      "action": "add-test-harness-or-synthetic-fixture",
+      "bytes": 263,
+      "sha256": "2f8dd57c231cea8c46fa61bb624c55ded856fe76ed25b692e9bb83ae96f5bc87",
+      "before_sha256": null
+    },
+    {
+      "path": "fixtures/qa7419-photo.png",
+      "action": "add-test-harness-or-synthetic-fixture",
+      "bytes": 99,
+      "sha256": "9759a7561b89b9c64c10c419338887baaad02e3742ca14b4ee2427c6b7d4638f",
+      "before_sha256": null
+    },
+    {
+      "path": "photo_support.py",
+      "action": "add-test-harness-or-synthetic-fixture",
+      "bytes": 14150,
+      "sha256": "89cd4e3bce2b82c8af0ed53a3a4d92c6795aa1f75718830474d3d87b6c372e33",
+      "before_sha256": null
+    },
+    {
+      "path": "schema/06-native-photo-table.sql",
+      "action": "add-test-harness-or-synthetic-fixture",
+      "bytes": 943,
+      "sha256": "586664d5946c29521f4eff44d5289500bcb6f5f678498e0a2ad5b32740e62860",
+      "before_sha256": null
+    },
+    {
+      "path": "schema/SCHEMA-CONTRACT.json",
+      "action": "replace-test-harness",
+      "bytes": 44603,
+      "sha256": "3ac136a501875cfacdebb1c06a4b6778625f53bde3302da07220e7be86cad7f3",
+      "before_sha256": "1924d77e3ac375a20227d5771c55170dd63ae04ef0954ae039d90fff0de4fa38"
+    },
+    {
+      "path": "schema/schema_runtime.py",
+      "action": "replace-test-harness",
+      "bytes": 24018,
+      "sha256": "7f94c8e45b53dbba65b1994c208cc02439d54b87cc3ea670d3caa6430c7adfb8",
+      "before_sha256": "3e2f79bbc3ac31f083aabf95f63bacd608bbc5da1c3a3794be77cf1ada148546"
+    }
+  ],
+  "product_files_changed": 0,
+  "profile_receipt_gate": "REQUIRED_NOT_SUPPLIED",
+  "short_browser_path_binding": "REQUIRED_SEPARATE_INTEGRATION_NOT_IN_THIS_PHOTO_DELTA",
+  "source_gate_contract": "preflight/CGI-GATE.json,sha256 passed by approved coordinator; preflight/CGI-PROFILE.json; private dirs0700/files0600",
+  "future_runtime_image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "future_coordinator_must_pass_these_existing_image_metadata_values_without_substitution": true,
+  "verified_utc": "2026-12-06T07:55:54.089216+00:00",
+  "verified_msk": "2026-12-06T10:55:54.089216+03:00"
+}

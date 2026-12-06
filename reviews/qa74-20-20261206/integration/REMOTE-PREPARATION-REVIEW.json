@@ -1,0 +1,71 @@
+{
+  "schema": "qa7420.remote-preparation-review.v1",
+  "observed_utc": "2026-12-06 08:01:56 UTC",
+  "status": "PASS",
+  "repository": "Garik1974/github-actions-sandbox",
+  "preparation_commit": "64d1db747be08c4cfaed66b2b669e37ece5881c3",
+  "metadata": {
+    "sha": "64d1db747be08c4cfaed66b2b669e37ece5881c3",
+    "tree": "7f245674e2556e88112a2beb1010cb7a36fb6fd6",
+    "date": "2026-12-06T08:01:19Z",
+    "parents": [
+      "cd4529c4a8ce17d80bff3f41c1c5028c2d4cb163"
+    ],
+    "files": [
+      {
+        "path": ".github/workflows/cgi-capability-no-install.yml",
+        "status": "added",
+        "sha": "b2c35128f5e773d54b377bb775d0102ea3f40703"
+      },
+      {
+        "path": "synthetic/cgi-capability-20261206-001/CGI-PROFILE.json",
+        "status": "added",
+        "sha": "9e8d4d07d271167346c5c02822c45fa71b957f62"
+      },
+      {
+        "path": "synthetic/cgi-capability-20261206-001/dispatch.py",
+        "status": "added",
+        "sha": "924e98814e854e91cd098ebacdb5f1b04bc6b56c"
+      },
+      {
+        "path": "synthetic/cgi-capability-20261206-001/photo-capabilities.php",
+        "status": "added",
+        "sha": "bd7cbe6e53e5fe6c070a3658d64019e61ba6a0c2"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "synthetic/cgi-capability-20261206-001/dispatch.py",
+      "bytes": 28259,
+      "sha256": "630815fe9f2ba5e1a02788732bc73192da5d3bf1970a95030dad03dc453b2f0c",
+      "git_blob": "924e98814e854e91cd098ebacdb5f1b04bc6b56c",
+      "bytes_and_blob_exact": true
+    },
+    {
+      "path": "synthetic/cgi-capability-20261206-001/photo-capabilities.php",
+      "bytes": 7577,
+      "sha256": "372c8e0c2a806c241e20ee13c240bc454799b322559f6e4a4dc0b340ae7f3272",
+      "git_blob": "bd7cbe6e53e5fe6c070a3658d64019e61ba6a0c2",
+      "bytes_and_blob_exact": true
+    },
+    {
+      "path": "synthetic/cgi-capability-20261206-001/CGI-PROFILE.json",
+      "bytes": 1737,
+      "sha256": "b2bc7681d4a80f5de4cd130792f13ddb331c849c06a248b2abc34ba11066e7a7",
+      "git_blob": "9e8d4d07d271167346c5c02822c45fa71b957f62",
+      "bytes_and_blob_exact": true
+    },
+    {
+      "path": ".github/workflows/cgi-capability-no-install.yml",
+      "bytes": 759,
+      "sha256": "2e7a3d5f6dde3f097eedcfc78f57718e49954ec371afb941afed8b84928548b7",
+      "git_blob": "b2c35128f5e773d54b377bb775d0102ea3f40703",
+      "bytes_and_blob_exact": true
+    }
+  ],
+  "preparation_runs": 0,
+  "public_only_generic_synthetic": true,
+  "private_material_uploaded": false,
+  "independent_review_sha256": "79a6a1bc09be9dc6299d9e72ce1ef6acdef06f4ae2d61139296227701fb41f11"
+}

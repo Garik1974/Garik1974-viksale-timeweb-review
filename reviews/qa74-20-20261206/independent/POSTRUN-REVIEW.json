@@ -1,0 +1,177 @@
+{
+  "schema": "qa7420.independent-postrun-review.v1",
+  "status": "PASS",
+  "checked_utc": "2026-12-06T08:07:07.793167+00:00",
+  "checked_msk": "2026-12-06T11:07:07.793167+03:00",
+  "review_environment": "CHAT_GITHUB_CONNECTOR_READ_ONLY_AND_LOCAL_DATA_VALIDATION_NO_NEW_RUNTIME",
+  "runtime_environment": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "run_id": 47625804628,
+  "attempt": 1,
+  "job_id": 146006861020,
+  "execution_commit": "9a8a2f2bf466e6d69a3ceac5c8a57ea279f1fff6",
+  "preparation_commit": "64d1db747be08c4cfaed66b2b669e37ece5881c3",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "observed_started_msk": "2026-12-06T11:02:36.074088+03:00",
+  "observed_finished_msk": "2026-12-06T11:02:36.671641+03:00",
+  "source_log_url": "https://github.com/Garik1974/github-actions-sandbox/actions/runs/47625804628/job/146006861020",
+  "primary": {
+    "path": "CGI-CAPABILITY-READBACK.json",
+    "bytes": 11719,
+    "sha256": "e006217acdcc34afb97b3c4881354134648e6a59fd80a514a327677ff659533b",
+    "log_chunks": 4,
+    "root_copy_byte_exact": true
+  },
+  "gate": {
+    "path": "../integration/CGI-GATE.json",
+    "bytes": 2444,
+    "sha256": "ab553aa2d07b76fec112ec381d80fd6dfacd5d44fa0a48e322d573829944d31d",
+    "every_field_checked": true,
+    "status": "PASS",
+    "scope": "CAPABILITY_ONLY_NOT_ADSRC_ACCEPTANCE"
+  },
+  "checks": [
+    {
+      "name": "INDEPENDENT_PRIMARY_EXACT_BYTES_AND_SHA",
+      "status": "PASS"
+    },
+    {
+      "name": "ONE_COMPLETED_SUCCESS_ATTEMPT_JOB",
+      "status": "PASS"
+    },
+    {
+      "name": "REQUEST_ADDED_LAST_ONLY",
+      "status": "PASS"
+    },
+    {
+      "name": "REMOTE_FOUR_FILES_AND_THREE_REQUEST_PINS",
+      "status": "PASS"
+    },
+    {
+      "name": "ACTUAL_CGI_ONCE_NO_RETRY",
+      "status": "PASS"
+    },
+    {
+      "name": "PASS_AND_EXIT_CODES",
+      "status": "PASS"
+    },
+    {
+      "name": "IMAGE_PHP_SAPI_AND_NO_INI",
+      "status": "PASS"
+    },
+    {
+      "name": "EXISTING_COMPONENTS_GD_FUNCTIONS_PNG_WEBP",
+      "status": "PASS"
+    },
+    {
+      "name": "CANONICAL_EXACT_CGI_PROFILE",
+      "status": "PASS"
+    },
+    {
+      "name": "SYNTHETIC_PNG_TO_WEBP_READBACK",
+      "status": "PASS"
+    },
+    {
+      "name": "EFFECTIVE_UPLOAD_PROFILE_AND_SIZE_FIT",
+      "status": "PASS"
+    },
+    {
+      "name": "NETWORK_BOUNDARY_BEFORE_AFTER",
+      "status": "PASS"
+    },
+    {
+      "name": "OWNED_PRIVILEGE_DROP_AND_PROCESS_GROUP",
+      "status": "PASS"
+    },
+    {
+      "name": "ACTUAL_CLEANUP_COMPLETE",
+      "status": "PASS"
+    },
+    {
+      "name": "CLEAN_LOGS_AND_UNCHANGED_INPUTS",
+      "status": "PASS"
+    },
+    {
+      "name": "NO_PRODUCT_SQL_BROWSER_INSTALL_DELIVERY",
+      "status": "PASS"
+    },
+    {
+      "name": "DERIVED_GATE_ALL_FIELDS_MATCH_PRIMARY",
+      "status": "PASS"
+    }
+  ],
+  "observed": {
+    "cgi_elapsed_ms": 15.557,
+    "cgi_exit_code": 0,
+    "worker_exit_code": 0,
+    "php": "8.3.6",
+    "sapi": "cgi-fcgi",
+    "gd_version": "2.3.3",
+    "cgi_sha256": "01ab71dd9167c05d9dd7ae807f5be944bc8627592d712956b4d2be61d25844a7",
+    "gd_sha256": "914b602acbdf73b123f86f6e30abb1c8815c56651efd8c9c1a13a93d1e82b050",
+    "image": {
+      "png_width": 32,
+      "png_height": 32,
+      "png_bytes": 99,
+      "png_sha256": "9759a7561b89b9c64c10c419338887baaad02e3742ca14b4ee2427c6b7d4638f",
+      "webp_width": 32,
+      "webp_height": 32,
+      "webp_mime": "image/webp",
+      "webp_bytes": 76,
+      "webp_sha256": "ad8a1a54a41ee8f1b87659db8e3c362ffe94170e07be24c19a5fec4f982a7513",
+      "quality": 82,
+      "metadata_source": "SYNTHETIC_SOLID_RGB_NO_METADATA",
+      "gd_decode_resample_encode": true,
+      "webp_encoded_readback": true,
+      "webp_decoded": false
+    },
+    "upload_max_bytes": 2097152,
+    "post_max_bytes": 8388608,
+    "max_file_uploads": 20,
+    "network_before": {
+      "interfaces": [
+        "lo"
+      ],
+      "ipv4_route_count": 0,
+      "ipv6_nonloopback_route_count": 0,
+      "outside_route_available": false
+    },
+    "network_after": {
+      "interfaces": [
+        "lo"
+      ],
+      "ipv4_route_count": 0,
+      "ipv6_nonloopback_route_count": 0,
+      "outside_route_available": false
+    },
+    "filesystem_descendants_removed": 7,
+    "remaining_process_group_members": [],
+    "runtime_root_removed": true,
+    "raw_log_exported": false
+  },
+  "limits_qualification": {
+    "CGI_upload_max_measured_bytes": 2097152,
+    "CGI_post_max_measured_bytes": 8388608,
+    "CGI_max_uploads_measured": 20,
+    "gateway_body_bound_from_unchanged_source_bytes": 65536,
+    "native_image_bound_from_pinned_source_bytes": 10485760,
+    "tested_PNG_bytes": 99,
+    "future_multipart_bytes": 263,
+    "limits_increased": false,
+    "large_upload_boundary_tested": false,
+    "full_native_upload_executed": false
+  },
+  "acceptance_scope": "Installed CGI GD PNG decoding/resample/WebP encoding+header/file readback on synthetic input. No separate WebP decoding, product upload, SQL, publication, source event, P59 or browser execution.",
+  "ADSRC_status": "OPEN",
+  "accepted_browser_pass_unchanged": 47621420411,
+  "new_runtime_started_by_reviewer": 0,
+  "remaining_next_step": "Root integrator may freeze verified gate with private photo overlay; separately integrate already accepted short browser subtree and full manifest before a future authorized single ADSRC scenario. No additional CGI or browser diagnostic required by this receipt.",
+  "historical_binary_sha_known": false,
+  "same_physical_VM_claim": false,
+  "timeweb_admission": "HOLD"
+}

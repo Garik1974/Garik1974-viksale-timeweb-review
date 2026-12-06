@@ -1,0 +1,165 @@
+{
+  "schema": "viksale.qa7420.result/v1",
+  "status": "PASS",
+  "status_scope": "Requested QA7420 capability/proposal/read-only evidence work completed; not full ADSRC or release acceptance",
+  "compiled_utc": "2026-12-06T08:11:23.978285+00:00",
+  "private_repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "private_base": "7e290b2a4426c75c84298ade1751eb96f7497c6b",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "accepted_browser": {
+    "run_id": 47621420411,
+    "status": "PASS",
+    "repeated": false
+  },
+  "accepted_ACT_repeated": false,
+  "prior_QA17_and_QA18_BLOCKED_preserved": true,
+  "directions": [
+    {
+      "id": 1,
+      "name": "CGI GD PNG WebP capability",
+      "status": "PASS",
+      "environment": {
+        "ImageOS": "ubuntu24",
+        "ImageVersion": "20261129.29.1",
+        "RUNNER_OS": "Linux",
+        "RUNNER_ARCH": "X64"
+      },
+      "started_msk": "2026-12-06T11:02:36.074088+03:00",
+      "finished_msk": "2026-12-06T11:02:36.671641+03:00",
+      "execution_commit": "9a8a2f2bf466e6d69a3ceac5c8a57ea279f1fff6",
+      "preparation_commit": "64d1db747be08c4cfaed66b2b669e37ece5881c3",
+      "run_id": 47625804628,
+      "attempt": 1,
+      "job_id": 146006861020,
+      "primary": "integration/primary/CGI-CAPABILITY.json",
+      "primary_bytes": 11719,
+      "primary_sha256": "e006217acdcc34afb97b3c4881354134648e6a59fd80a514a327677ff659533b",
+      "gate": "integration/CGI-GATE.json",
+      "gate_sha256": "ab553aa2d07b76fec112ec381d80fd6dfacd5d44fa0a48e322d573829944d31d",
+      "next_owner": "root integrator",
+      "next_action": "Freeze measured gate and common profile in future complete private ADSRC bundle; no capability rerun needed"
+    },
+    {
+      "id": 2,
+      "name": "ADSRC photo harness delta",
+      "status": "OPEN",
+      "static_status": "PASS",
+      "environment": "CHAT_SCRATCH_READ_PINNED_SOURCES_AND_STATIC_PREPARATION_ONLY",
+      "observed_msk": "2026-12-06T10:55:54.089216+03:00",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "artifact": "adsrc/ADSRC-PHOTO-DELTA.md",
+      "overlay_files": 8,
+      "full_ADSRC_run_executed": false,
+      "next_owner": "root integrator",
+      "next_action": "Integrate accepted short browser subtree, actual CGI gate/profile and full private coordinator/manifest; independent review before a future authorized scenario"
+    },
+    {
+      "id": 3,
+      "name": "Independent scope/hash/cleanup review",
+      "status": "PASS",
+      "environment": "CHAT_GITHUB_CONNECTOR_READ_ONLY_AND_LOCAL_DATA_VALIDATION_NO_NEW_RUNTIME",
+      "observed_msk": "2026-12-06T11:07:07.793167+03:00",
+      "execution_commit": "9a8a2f2bf466e6d69a3ceac5c8a57ea279f1fff6",
+      "artifact": "independent/POSTRUN-REVIEW.md",
+      "static_artifact": "independent/INDEPENDENT-REVIEW.md",
+      "postrun_checks": 17,
+      "candidate_files_exact": 141,
+      "original_files_exact": 8,
+      "next_owner": "independent reviewer",
+      "next_action": "Review final future ADSRC bundle after integrator assembly; no new run in QA20"
+    },
+    {
+      "id": 4,
+      "name": "GROWTH consent policy",
+      "status": "OPEN",
+      "chain_status": "BLOCKED",
+      "source_review": "PASS",
+      "environment": "CHAT_GITHUB_PINNED_SOURCE_READ_ONLY",
+      "observed_msk": "2026-12-06T11:04:03.073384+03:00",
+      "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "artifact": "growth/GROWTH-POLICY.md",
+      "new_GROWTH_or_aggregator_runs": 0,
+      "next_owner": "product owner",
+      "next_action": "Choose A native c0 collection with accurate UI wording or B no load/new analytics with real stop/lifecycle; then pin guest consent store/bridge for separate candidate"
+    },
+    {
+      "id": 5,
+      "name": "TW01 receipt freshness and coverage",
+      "status": "BLOCKED",
+      "source_review": "PASS",
+      "environment": "CHAT_GITHUB_SAVED_TIMEWEB_RECEIPTS_READ_ONLY",
+      "reviewed_msk": "2026-12-06T11:02:16+03:00",
+      "primary_revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "current_checked_revision": "7e290b2a4426c75c84298ade1751eb96f7497c6b",
+      "board_last_observation_msk": "2026-12-05T22:37:38.748+03:00",
+      "shop_last_observation_msk": "2026-12-05T22:38:14.483+03:00",
+      "artifact": "timeweb/TW01-FRESHNESS.md",
+      "required_receipt_template": "timeweb/REQUIRED-RECEIPT-TEMPLATE.json",
+      "new_live_observations": 0,
+      "next_owner": "owner and hoster",
+      "next_action": "Provide separate dated same-worker effective runtime/root/identity/isolation evidence for each exact test vhost; owner confirms Shop assignment"
+    }
+  ],
+  "subagents": [
+    {
+      "wave": 1,
+      "name": "qa20_cgi",
+      "write_scope": "qa74-20/cgi/",
+      "returned": "Frozen generic capability harness; root single execution after independent review"
+    },
+    {
+      "wave": 1,
+      "name": "qa20_adsrc",
+      "write_scope": "qa74-20/adsrc/",
+      "returned": "Eight-file photo overlay, pins, patch and future conditions"
+    },
+    {
+      "wave": 1,
+      "name": "qa20_verify",
+      "write_scope": "qa74-20/verify/",
+      "returned": "Static input/delta checks and independent postrun/gate verification"
+    },
+    {
+      "wave": 2,
+      "name": "qa20_growth",
+      "write_scope": "qa74-20/growth/",
+      "returned": "A/B policy, real UI/counter comparison, owner question and off criteria"
+    },
+    {
+      "wave": 2,
+      "name": "qa20_timeweb",
+      "write_scope": "qa74-20/timeweb/",
+      "returned": "Separate target freshness/coverage and missing evidence"
+    }
+  ],
+  "maximum_concurrent_subagents": 3,
+  "runtime_counts": {
+    "CGI_capability_runs": 1,
+    "CGI_invocations": 1,
+    "browser_diagnostics": 0,
+    "ACT": 0,
+    "ADSRC": 0,
+    "GROWTH": 0,
+    "SQL": 0,
+    "product_loaded": false,
+    "installs": 0,
+    "dependency_downloads": 0,
+    "Timeweb_calls": 0,
+    "external_notifications_or_payments": 0
+  },
+  "public_payload": {
+    "repository": "Garik1974/github-actions-sandbox",
+    "files_added": 5,
+    "generic_only": true,
+    "private_product_material_or_secret_uploaded": false
+  },
+  "Timeweb": {
+    "admission": "HOLD",
+    "TW01_TW06": "BLOCKED",
+    "closed": 0,
+    "required": 6
+  },
+  "compiled_msk": "2026-12-06T11:11:23.978285+03:00"
+}

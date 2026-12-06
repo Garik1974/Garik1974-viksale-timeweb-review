@@ -1,0 +1,62 @@
+{
+  "schema": "qa7420.cgi-static-review/v1",
+  "observed_utc": "2026-12-06T07:54:21.905215+00:00",
+  "observed_msk": "2026-12-06T10:54:21.905215+03:00",
+  "status": "PASS_STATIC_ONLY",
+  "checks": {
+    "python_ast_parsed": true,
+    "python_imports_stdlib_only": true,
+    "profile_json_parsed": true,
+    "png_sha_bytes_crc_zlib_verified": true,
+    "fixture_chunks": [
+      "IHDR",
+      "IDAT",
+      "IEND"
+    ],
+    "php_no_product_sql_session_includes": true,
+    "four_public_files_no_private_product_names_or_revisions": true,
+    "workflow_one_job_no_matrix": true,
+    "workflow_read_only_token_no_persistent_credentials": true,
+    "request_added_last_exactpath_no_retry_attempt1": true,
+    "profile_disable_functions_equals_frozen_baseline": true,
+    "network_view_process_namespace_scoped": true,
+    "owned_group_leader_read_failure_cleanup_guard": true,
+    "outer_root_not_deleted_with_unverified_live_group": true,
+    "valid_measurement_preserved_before_independent_acceptance_gates": true
+  },
+  "cgi_executions": 0,
+  "browser_executions": 0,
+  "SQL_statements": 0,
+  "dependencies_installed": 0,
+  "php_lint_executed": false,
+  "target_runtime_inspected_live": false,
+  "remaining_gate": "Independent reviewer and root owner-instruction/remote-preparation verification; one actual CGI receipt if installed components exist",
+  "public_files": [
+    {
+      "path": "dispatch.py",
+      "bytes": 28259,
+      "sha256": "630815fe9f2ba5e1a02788732bc73192da5d3bf1970a95030dad03dc453b2f0c",
+      "git_blob": "924e98814e854e91cd098ebacdb5f1b04bc6b56c"
+    },
+    {
+      "path": "photo-capabilities.php",
+      "bytes": 7577,
+      "sha256": "372c8e0c2a806c241e20ee13c240bc454799b322559f6e4a4dc0b340ae7f3272",
+      "git_blob": "bd7cbe6e53e5fe6c070a3658d64019e61ba6a0c2"
+    },
+    {
+      "path": "CGI-PROFILE.json",
+      "bytes": 1737,
+      "sha256": "b2bc7681d4a80f5de4cd130792f13ddb331c849c06a248b2abc34ba11066e7a7",
+      "git_blob": "9e8d4d07d271167346c5c02822c45fa71b957f62"
+    },
+    {
+      "path": "workflow.yml",
+      "bytes": 759,
+      "sha256": "2e7a3d5f6dde3f097eedcfc78f57718e49954ec371afb941afed8b84928548b7",
+      "git_blob": "b2c35128f5e773d54b377bb775d0102ea3f40703"
+    }
+  ],
+  "updated_utc": "2026-12-06T07:59:21.925278+00:00",
+  "updated_msk": "2026-12-06T10:59:21.925278+03:00"
+}

@@ -1,0 +1,187 @@
+{
+  "schema": "qa7420.adsrc-input-pins/v1",
+  "verified_utc": "2026-12-06T07:52:57.429768+00:00",
+  "verified_msk": "2026-12-06T10:52:57.429768+03:00",
+  "candidate": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "copy_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "base_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "extended_tree_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9",
+  "harness_inputs": [
+    {
+      "path": "adsrc_worker.py",
+      "source": "QA74-17 frozen package",
+      "bytes": 22041,
+      "sha256": "0ddaea39cbf7094f82c115372fcfeb818c47befb38b1e78cc4f87613d2b043d4"
+    },
+    {
+      "path": "browser_probe.py",
+      "source": "QA74-17 frozen package",
+      "bytes": 58104,
+      "sha256": "248928722ce98683caf925ca5d7ae9bf6e14e1db80a18b445178b18b44db22ce"
+    },
+    {
+      "path": "schema/schema_runtime.py",
+      "source": "QA74-17 frozen package",
+      "bytes": 23750,
+      "sha256": "3e2f79bbc3ac31f083aabf95f63bacd608bbc5da1c3a3794be77cf1ada148546"
+    },
+    {
+      "path": "schema/SCHEMA-CONTRACT.json",
+      "source": "QA74-17 frozen package",
+      "bytes": 41034,
+      "sha256": "1924d77e3ac375a20227d5771c55170dd63ae04ef0954ae039d90fff0de4fa38"
+    },
+    {
+      "path": "SOURCE-MAP.json",
+      "source": "QA74-17 frozen package",
+      "bytes": 7803,
+      "sha256": "db43ebc2b672bc26a30c98d3fdaf07a45cef73223110264668b64e8d9496c2c9"
+    },
+    {
+      "path": "MANIFEST.json",
+      "source": "QA74-17 frozen package",
+      "bytes": 9933,
+      "sha256": "9e21b5d441495ff23e7f797abab50241e29636946fb115bb4a42bf0eca4d626c"
+    },
+    {
+      "path": "environment/linux_flow.py",
+      "source": "QA74-17 frozen package",
+      "bytes": 37547,
+      "sha256": "b9aa933a0ca8e579f30163cc8a177f7b33cc7e83b9229d865c0bb0c6393d85ac"
+    },
+    {
+      "path": "environment/native-observer.php",
+      "source": "QA74-17 frozen package",
+      "bytes": 8860,
+      "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482"
+    },
+    {
+      "path": "environment/baseline_shop_runtime.py",
+      "source": "QA74-17 frozen package",
+      "bytes": 12344,
+      "sha256": "f930388d9413cc9180b733900fd90f285400b4856a9732874582ced9ada78561"
+    },
+    {
+      "path": "webdriver.py",
+      "source": "QA74-17 frozen package",
+      "bytes": 18998,
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d"
+    }
+  ],
+  "native8": [
+    {
+      "path": "lib/listings/VsListingRuntime.php",
+      "git_blob": "a2a8ede60061837f8a4ad770ce9cf515efc3c41e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingRuntime.php",
+      "bytes": 2494,
+      "sha256": "f342b9e86bddbfbb1f70d940df084f478deeee69642872e17a5e611a6ab8b326",
+      "runtime_destination": "public_html/lib/listings/VsListingRuntime.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Bootstrap conditional tariff/location helpers before native handler",
+      "verified_exact": true
+    },
+    {
+      "path": "api/v7/lk-addad.php",
+      "git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-addad.php",
+      "bytes": 6429,
+      "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223",
+      "runtime_destination": "public_html/api/v7/lk-addad.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Native dispatcher, Origin/CSRF/owner gates, existing postcommit vsdAdSource call at93",
+      "verified_exact": true
+    },
+    {
+      "path": "lib/listings/VsListingForm.php",
+      "git_blob": "e97c071d51e304a3f53f30f4f3be066854256435",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingForm.php",
+      "bytes": 30637,
+      "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366",
+      "runtime_destination": "public_html/lib/listings/VsListingForm.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Owned draft transaction, category and profile/schema reads",
+      "verified_exact": true
+    },
+    {
+      "path": "lib/listings/VsListingPublish.php",
+      "git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingPublish.php",
+      "bytes": 15508,
+      "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c",
+      "runtime_destination": "public_html/lib/listings/VsListingPublish.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Owned draft publication transaction, consent, moderation and location",
+      "verified_exact": true
+    },
+    {
+      "path": "api/v7/lk-addad-legacy-lib.php",
+      "git_blob": "c4c8f919e38385508b51c11593b32c1ffe486d4d",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-addad-legacy-lib.php",
+      "bytes": 52677,
+      "sha256": "1c00ac4a236f1e2ed357a86c0f767688b4cf064457d8f903d9c1782c245887f1",
+      "runtime_destination": "public_html/api/v7/lk-addad-legacy-lib.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Existing vsAddClean goods validation; LIB_ONLY",
+      "verified_exact": true
+    },
+    {
+      "path": "api/v7/lk-location.php",
+      "git_blob": "c32c8148e86f7aaf7ece5cb23b1c252956b68b76",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-location.php",
+      "bytes": 33851,
+      "sha256": "10c9cf9ddbf8da82c52663c7b701357d2fadbfa3db160adc392cd6e2f0c0b58f",
+      "runtime_destination": "public_html/api/v7/lk-location.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Native goods location normalization and owned ads update; LIB_ONLY",
+      "verified_exact": true
+    },
+    {
+      "path": "lib/VsCitySuggest.php",
+      "git_blob": "42f144c34446bbe0cb2bd58d86815eb1cda6201b",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/VsCitySuggest.php",
+      "bytes": 41212,
+      "sha256": "b1deabfcaa005d637e1b41cb434ca29c5e54e63a43e69ec940de100e389d75b7",
+      "runtime_destination": "public_html/lib/VsCitySuggest.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Mandatory load and postcommit private-cache flush; no suggestion network path",
+      "verified_exact": true
+    },
+    {
+      "path": "api/v7/addad_schemas.json",
+      "git_blob": "6a20bf23d31403bb6b9c081b5b0bd0ee957d09ec",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/addad_schemas.json",
+      "bytes": 17441,
+      "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914",
+      "runtime_destination": "public_html/api/v7/addad_schemas.json",
+      "candidate_presence": "ABSENT",
+      "reason": "Exact native goods schema with zero extra dictionary fields",
+      "verified_exact": true
+    }
+  ],
+  "historical_photo": [
+    {
+      "path": "29_Форма подачи объявления/1_Файлы_для_сайта/sql/addad_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/29_%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%87%D0%B8%20%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/addad_install.sql",
+      "git_blob": "6559536272f4c81533117e4a42c929fca043e75d",
+      "sha256": "8ed037d55566afff2c8181cd30f4f472941d0061b6c4b7d007e78839addccc6e",
+      "bytes": 4060,
+      "remote_pinned_read_repeated_qa7419": true,
+      "local_blob_matches_remote": true,
+      "qa7420_local_bytes_verified": true
+    },
+    {
+      "path": "lib/listings/VsListingPublicationMigration.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingPublicationMigration.php",
+      "git_blob": "717fec1196fdcf98f1363278b344e44d0ef5c714",
+      "sha256": "c6f3834ba5b9b6d26b5a1cb93f517b6be8a137b4f480960b269fcf5055ab731d",
+      "bytes": 5647,
+      "remote_pinned_read_repeated_qa7419": true,
+      "local_blob_matches_remote": true,
+      "qa7420_local_bytes_verified": true
+    }
+  ]
+}

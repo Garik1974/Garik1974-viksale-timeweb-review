@@ -1,0 +1,92 @@
+{
+  "schema": "viksale.qa7420.owner-instruction-review/v1",
+  "checked_utc": "2026-12-06 07:49:46 UTC",
+  "status": "PASS_APPLICABLE_READ_ONLY_GATES",
+  "mode": "Standalone synthetic GitHub Actions diagnostic, not Windows Cloud Agent/Site Handler/Cloud Sandbox installation",
+  "user_authorization": "QA74-20 explicitly authorizes one isolated existing CGI/GD/PNG/WebP check and private summary; public sandbox may carry synthetic inputs only",
+  "repositories": {
+    "private": {
+      "name": "Garik1974/Garik1974-viksale-timeweb-review",
+      "visibility": "private",
+      "base": "7e290b2a4426c75c84298ade1751eb96f7497c6b"
+    },
+    "public": {
+      "name": "Garik1974/github-actions-sandbox",
+      "visibility": "public",
+      "base": "cd4529c4a8ce17d80bff3f41c1c5028c2d4cb163",
+      "description": "Public sandbox for synthetic GitHub Actions checks.",
+      "readme_blob": "232ad2c9ad7eac91c62615250602571f12d9a076",
+      "existing_workflow_blob": "b36e10b5bb93da0ce9f08b335e1f4170cd43d4e2",
+      "existing_smoke_run": 47622644145
+    }
+  },
+  "sources": [
+    {
+      "repo": "Garik1974/Garik1974-viksale-timeweb-review",
+      "ref": "7e290b2a4426c75c84298ade1751eb96f7497c6b",
+      "path": "CHATGPT_INSTRUCTIONS.md",
+      "blob": "225aab8bec8d205f186af02f1e6f21dbd52eb8ab"
+    },
+    {
+      "repo": "dbnz1978-netizen/cloud-sandbox-app",
+      "ref": "4b1a8de227e5c833debc79666fb4e8e75ea74f8c",
+      "path": "AI_START_RU.md",
+      "blob": "d656fbcad91701fe6b42f37022229796eaef0118"
+    },
+    {
+      "repo": "dbnz1978-netizen/cloud-sandbox-app",
+      "ref": "4b1a8de227e5c833debc79666fb4e8e75ea74f8c",
+      "path": "docs/TASK_SUBMISSION_PROTOCOL.md",
+      "blob": "3f4124d043c60a3ead7913158bf4ebd0d0b3c872"
+    },
+    {
+      "repo": "Garik1974/chatgpt-cloud-agent",
+      "ref": "a64d698c48e1dc1ba41a7cf867ebd5212edc9234",
+      "path": "bootstrap/package/CHATGPT_INSTRUCTIONS/manifest.json",
+      "blob": "e696e7aa6942b0fbb9622c652b8f704c8035b34b",
+      "version": "1.2.7"
+    },
+    {
+      "repo": "Garik1974/chatgpt-cloud-agent",
+      "ref": "a64d698c48e1dc1ba41a7cf867ebd5212edc9234",
+      "path": "bootstrap/package/CHATGPT_INSTRUCTIONS/START_HERE.md",
+      "blob": "641b7959d80a029b543500cb034b52b5f6a1a590"
+    },
+    {
+      "repo": "Garik1974/chatgpt-cloud-agent",
+      "ref": "a64d698c48e1dc1ba41a7cf867ebd5212edc9234",
+      "path": "bootstrap/package/CHATGPT_INSTRUCTIONS/SECURITY_RULES_RU.md",
+      "bytes": 18919,
+      "sha256": "771f48df0b6971aa6f8d3f71613c30155825dc9a686772079985fbb4301185ca",
+      "manifest_exact": true
+    },
+    {
+      "repo": "Garik1974/chatgpt-cloud-agent",
+      "ref": "a64d698c48e1dc1ba41a7cf867ebd5212edc9234",
+      "path": "bootstrap/package/CHATGPT_INSTRUCTIONS/SANDBOX_CAPABILITIES_RU.md",
+      "bytes": 24994,
+      "sha256": "3a554b325c840c3a8c6258c9db5d7026d0ed1b2d226131ad2d4916e40de4881f",
+      "manifest_exact": true
+    }
+  ],
+  "applicable_controls": [
+    "Read selected target metadata/current scripts before a job",
+    "Inspect filesystem/process/network commands; private repository does not make code safe",
+    "Check already installed libraries and effective runtime, not assumed capabilities",
+    "No secrets/config/real data in Git/stdout/results",
+    "Unique inputs pinned and read back; request is final separate commit",
+    "Exactly one run/attempt; no retries per QA74-20",
+    "Own canonical temporary resources and bounded processes; cleanup receipt",
+    "Read completed run and actual primary evidence; status based on outcome"
+  ],
+  "scope_limits": [
+    "No Cloud Agent queue/Site Handler invocation, installation, update, DB or browser action",
+    "Windows stream/inbox rules do not govern standalone existing GitHub Actions synthetic job",
+    "Public payload generic only; private VikSale manifests/sources/reports stay in closed review repository",
+    "Generic Cloud Sandbox Private/site-binding installation instructions are not an instruction to install into the public synthetic repository",
+    "Existing ubuntu-slim smoke does not prove CGI availability; selected ubuntu24/image20261129.29.1 must be attested by new job",
+    "Prior physical runner is ephemeral; matching image/path/version/profile is required, not a claim of same VM or historic binary hash"
+  ],
+  "runtime_gate": "PASS: independent final script review, public4file readback, exactsingle request pretrigger readback, actual pinnedimage/profile verified by run47625804628",
+  "timeweb_admission": "HOLD"
+}

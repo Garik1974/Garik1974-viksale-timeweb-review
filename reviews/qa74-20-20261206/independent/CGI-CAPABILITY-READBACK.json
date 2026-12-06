@@ -1,0 +1,381 @@
+{
+  "schema": "synthetic.cgi-photo-capability-execution/v1",
+  "status": "PASS",
+  "started_utc": "2026-12-06T08:02:36.074088+00:00",
+  "phase": "COMPLETE",
+  "isolated_diagnostic_invocations": 1,
+  "installations": 0,
+  "downloads": 0,
+  "database_statements": 0,
+  "product_loaded": false,
+  "browser_started": false,
+  "automatic_retries": 0,
+  "maximum_attempts": 1,
+  "checkout_commit": "9a8a2f2bf466e6d69a3ceac5c8a57ea279f1fff6",
+  "preparation_commit": "64d1db747be08c4cfaed66b2b669e37ece5881c3",
+  "request_path": "requests/cgi-capability-20261206-001.json",
+  "input_hashes": {
+    "dispatch.py": "630815fe9f2ba5e1a02788732bc73192da5d3bf1970a95030dad03dc453b2f0c",
+    "photo-capabilities.php": "372c8e0c2a806c241e20ee13c240bc454799b322559f6e4a4dc0b340ae7f3272",
+    "CGI-PROFILE.json": "b2bc7681d4a80f5de4cd130792f13ddb331c849c06a248b2abc34ba11066e7a7"
+  },
+  "run_id": "47625804628",
+  "image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "image_matches": true,
+  "process_group_start": {
+    "pgid": 2226,
+    "earliest_created_start_ticks": 4391,
+    "leader_identity_captured": true,
+    "leader_start_ticks": 4393,
+    "members": [
+      {
+        "pid": 2226,
+        "ppid": 2223,
+        "pgid": 2226,
+        "session": 2226,
+        "start_ticks": 4393,
+        "uid": 0
+      }
+    ]
+  },
+  "outer_timeout": false,
+  "elapsed_ms": 579.664,
+  "worker_exit_code": 0,
+  "worker_stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw_exported": false
+  },
+  "primary": {
+    "schema": "synthetic.cgi-photo-capability/v1",
+    "status": "PASS",
+    "started_utc": "2026-12-06T08:02:36.114469+00:00",
+    "phase": "COMPLETE",
+    "cgi_invocations": 1,
+    "installations": 0,
+    "downloads": 0,
+    "database_statements": 0,
+    "product_loaded": false,
+    "browser_started": false,
+    "external_delivery": false,
+    "worker_process": {
+      "pid": 2227,
+      "pgid": 2226,
+      "session": 2226
+    },
+    "network_before": {
+      "interfaces": [
+        "lo"
+      ],
+      "ipv4_route_count": 0,
+      "ipv6_nonloopback_route_count": 0,
+      "outside_route_available": false
+    },
+    "runtime": {
+      "path": "/tmp/gd-1m9ac29h",
+      "path_bytes": 16,
+      "identity": {
+        "uid": 1001,
+        "gid": 1001,
+        "mode": "0o700",
+        "dev": 64512,
+        "ino": 1597580
+      },
+      "cgi_uid": 1001,
+      "cgi_gid": 1001,
+      "supplementary_groups": [],
+      "fresh_network_namespace": true
+    },
+    "profile_sha256": "b2bc7681d4a80f5de4cd130792f13ddb331c849c06a248b2abc34ba11066e7a7",
+    "probe_sha256": "372c8e0c2a806c241e20ee13c240bc454799b322559f6e4a4dc0b340ae7f3272",
+    "components": {
+      "cgi": {
+        "path": "/usr/bin/php-cgi8.3",
+        "bytes": 5709920,
+        "sha256": "01ab71dd9167c05d9dd7ae807f5be944bc8627592d712956b4d2be61d25844a7",
+        "uid": 0,
+        "mode": "0o755",
+        "canonical": true,
+        "symlink_components": 0,
+        "elf": "ELF64_LE_X86_64"
+      },
+      "pdo": {
+        "path": "/usr/lib/php/20230831/pdo.so",
+        "bytes": 129288,
+        "sha256": "9eee4b51bff4be81a5f4d3badbcdf31ef598523d8d7a134732ee2290e225e72d",
+        "uid": 0,
+        "mode": "0o644",
+        "canonical": true,
+        "symlink_components": 0,
+        "elf": "ELF64_LE_X86_64"
+      },
+      "mysqlnd": {
+        "path": "/usr/lib/php/20230831/mysqlnd.so",
+        "bytes": 231248,
+        "sha256": "b8e17a572b230d6c69fd2c8908f23070b42d7f25c61981faace255f8dcc1aab6",
+        "uid": 0,
+        "mode": "0o644",
+        "canonical": true,
+        "symlink_components": 0,
+        "elf": "ELF64_LE_X86_64"
+      },
+      "pdo_mysql": {
+        "path": "/usr/lib/php/20230831/pdo_mysql.so",
+        "bytes": 35080,
+        "sha256": "293c611384d48b9e23b94fcd10bd7ca15c8bee289a8a0a08d6eacf19b3969b31",
+        "uid": 0,
+        "mode": "0o644",
+        "canonical": true,
+        "symlink_components": 0,
+        "elf": "ELF64_LE_X86_64"
+      },
+      "mbstring": {
+        "path": "/usr/lib/php/20230831/mbstring.so",
+        "bytes": 1217408,
+        "sha256": "1fe211ca27da139f40265233b1a5cce6d9810a963a106570be9f998733b4150d",
+        "uid": 0,
+        "mode": "0o644",
+        "canonical": true,
+        "symlink_components": 0,
+        "elf": "ELF64_LE_X86_64"
+      },
+      "ctype": {
+        "path": "/usr/lib/php/20230831/ctype.so",
+        "bytes": 14600,
+        "sha256": "9cb283b0c817911f204b5fda6e34f1c45cc97f829f6f4c1e055f2829f0d0bf31",
+        "uid": 0,
+        "mode": "0o644",
+        "canonical": true,
+        "symlink_components": 0,
+        "elf": "ELF64_LE_X86_64"
+      },
+      "fileinfo": {
+        "path": "/usr/lib/php/20230831/fileinfo.so",
+        "bytes": 8091968,
+        "sha256": "4cf7b5fd86cbd56029cc3fc1566f246184e2f5e5c31b47035ad57a9843b50327",
+        "uid": 0,
+        "mode": "0o644",
+        "canonical": true,
+        "symlink_components": 0,
+        "elf": "ELF64_LE_X86_64"
+      },
+      "iconv": {
+        "path": "/usr/lib/php/20230831/iconv.so",
+        "bytes": 55560,
+        "sha256": "1c73adca86cb052d1ced1a2c037cbbd311d482c754bfe139aef14b711f6ae634",
+        "uid": 0,
+        "mode": "0o644",
+        "canonical": true,
+        "symlink_components": 0,
+        "elf": "ELF64_LE_X86_64"
+      },
+      "gd": {
+        "path": "/usr/lib/php/20230831/gd.so",
+        "bytes": 112904,
+        "sha256": "914b602acbdf73b123f86f6e30abb1c8815c56651efd8c9c1a13a93d1e82b050",
+        "uid": 0,
+        "mode": "0o644",
+        "canonical": true,
+        "symlink_components": 0,
+        "elf": "ELF64_LE_X86_64"
+      }
+    },
+    "fixture": {
+      "bytes": 99,
+      "sha256": "9759a7561b89b9c64c10c419338887baaad02e3742ca14b4ee2427c6b7d4638f",
+      "relative_path": "f/synthetic.png",
+      "outside_webroot": true
+    },
+    "canonical_argv": [
+      "/usr/bin/php-cgi8.3",
+      "-n",
+      "-d",
+      "extension=pdo",
+      "-d",
+      "extension=mysqlnd",
+      "-d",
+      "extension=pdo_mysql",
+      "-d",
+      "extension=mbstring",
+      "-d",
+      "extension=ctype",
+      "-d",
+      "extension=fileinfo",
+      "-d",
+      "extension=iconv",
+      "-d",
+      "extension=/usr/lib/php/20230831/gd.so",
+      "-d",
+      "display_errors=0",
+      "-d",
+      "log_errors=1",
+      "-d",
+      "error_log=__OWNED_ROOT__/probe.log",
+      "-d",
+      "allow_url_fopen=0",
+      "-d",
+      "allow_url_include=0",
+      "-d",
+      "sendmail_path=/bin/false",
+      "-d",
+      "disable_functions=mail,mb_send_mail,fsockopen,pfsockopen,stream_socket_client,stream_socket_server,stream_socket_accept,socket_create,socket_create_listen,socket_connect,socket_send,socket_sendto,socket_sendmsg,curl_exec,curl_multi_exec,exec,passthru,shell_exec,system,popen,proc_open,pcntl_exec,dl",
+      "-d",
+      "open_basedir=__OWNED_ROOT__",
+      "-d",
+      "sys_temp_dir=__OWNED_ROOT__/t",
+      "-d",
+      "upload_tmp_dir=__OWNED_ROOT__/u",
+      "-d",
+      "cgi.force_redirect=0",
+      "-f",
+      "__OWNED_ROOT__/probe/photo-capabilities.php"
+    ],
+    "canonical_argv_sha256": "5e72c3a5e99b84abf696a66a0001b297ce126ac0f4926b9f0afb7243f3d36763",
+    "cgi_started_utc": "2026-12-06T08:02:36.621869+00:00",
+    "cgi_process": {
+      "pid": 2228,
+      "pgid": 2226,
+      "session": 2226
+    },
+    "cgi_elapsed_ms": 15.557,
+    "cgi_finished_utc": "2026-12-06T08:02:36.637456+00:00",
+    "cgi_exit_code": 0,
+    "cgi_stdout_bytes": 1950,
+    "cgi_stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_exported": false
+    },
+    "php_log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_exported": false
+    },
+    "capabilities": {
+      "schema": "synthetic.cgi-photo-capabilities/v1",
+      "status": "PASS",
+      "sapi": "cgi-fcgi",
+      "php": "8.3.6",
+      "host_ini_loaded": false,
+      "host_ini_scanned": false,
+      "phase": "COMPLETE",
+      "extensions": {
+        "pdo": true,
+        "mysqlnd": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "fileinfo": true,
+        "iconv": true,
+        "gd": true
+      },
+      "functions": {
+        "getimagesize": true,
+        "imagecreatefrompng": true,
+        "imagecreatetruecolor": true,
+        "imagealphablending": true,
+        "imagesavealpha": true,
+        "imagecopyresampled": true,
+        "imagewebp": true,
+        "imagedestroy": true,
+        "gd_info": true,
+        "imagetypes": true
+      },
+      "gd_version": "2.3.3",
+      "png_support": true,
+      "webp_support": true,
+      "imagetypes_png": true,
+      "imagetypes_webp": true,
+      "extension_dir": "/usr/lib/php/20230831",
+      "security": {
+        "allow_url_fopen": "0",
+        "allow_url_include": "0",
+        "sendmail_path": "/bin/false",
+        "disable_functions": "mail,mb_send_mail,fsockopen,pfsockopen,stream_socket_client,stream_socket_server,stream_socket_accept,socket_create,socket_create_listen,socket_connect,socket_send,socket_sendto,socket_sendmsg,curl_exec,curl_multi_exec,exec,passthru,shell_exec,system,popen,proc_open,pcntl_exec,dl",
+        "open_basedir_is_owned_root": true
+      },
+      "uploads": {
+        "file_uploads": true,
+        "enable_post_data_reading": true,
+        "upload_max_filesize": "2M",
+        "post_max_size": "8M",
+        "max_file_uploads": 20,
+        "upload_max_bytes": 2097152,
+        "post_max_bytes": 8388608,
+        "upload_tmp_matches": true,
+        "sys_temp_matches": true,
+        "root_private": true,
+        "upload_tmp_private": true,
+        "sys_temp_private": true,
+        "fixture_dir_private": true,
+        "upload_tmp_writable": true
+      },
+      "image": {
+        "png_width": 32,
+        "png_height": 32,
+        "png_bytes": 99,
+        "png_sha256": "9759a7561b89b9c64c10c419338887baaad02e3742ca14b4ee2427c6b7d4638f",
+        "webp_width": 32,
+        "webp_height": 32,
+        "webp_mime": "image/webp",
+        "webp_bytes": 76,
+        "webp_sha256": "ad8a1a54a41ee8f1b87659db8e3c362ffe94170e07be24c19a5fec4f982a7513",
+        "quality": 82,
+        "metadata_source": "SYNTHETIC_SOLID_RGB_NO_METADATA",
+        "gd_decode_resample_encode": true,
+        "webp_encoded_readback": true,
+        "webp_decoded": false
+      }
+    },
+    "network_after": {
+      "interfaces": [
+        "lo"
+      ],
+      "ipv4_route_count": 0,
+      "ipv6_nonloopback_route_count": 0,
+      "outside_route_available": false
+    },
+    "system_components_unchanged": true,
+    "cleanup": {
+      "status": "PASS",
+      "filesystem_descendants_removed": 7,
+      "root_removed": true,
+      "before_identity": {
+        "uid": 1001,
+        "gid": 1001,
+        "mode": "0o700",
+        "dev": 64512,
+        "ino": 1597580
+      },
+      "symlinks_seen": 0,
+      "cgi_process_reaped": true
+    },
+    "finished_utc": "2026-12-06T08:02:36.655070+00:00",
+    "started_msk": "2026-12-06T11:02:36.114469+03:00",
+    "finished_msk": "2026-12-06T11:02:36.655070+03:00"
+  },
+  "process_group_cleanup": {
+    "status": "PASS",
+    "pgid": 2226,
+    "earliest_created_start_ticks": 4391,
+    "live_members_before": [],
+    "signals": [],
+    "live_members_after": [],
+    "wrapper_reaped": true,
+    "command_lines_exported": false
+  },
+  "outer_cleanup": {
+    "status": "PASS",
+    "worker_removed_root": true,
+    "root_absent": true
+  },
+  "inputs_unchanged": true,
+  "finished_utc": "2026-12-06T08:02:36.671641+00:00",
+  "started_msk": "2026-12-06T11:02:36.074088+03:00",
+  "finished_msk": "2026-12-06T11:02:36.671641+03:00"
+}

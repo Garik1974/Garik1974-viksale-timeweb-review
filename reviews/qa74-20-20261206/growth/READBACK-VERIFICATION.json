@@ -1,0 +1,29 @@
+{
+  "schema": "qa7420.growth-readback-verification/v1",
+  "observed_utc": "2026-12-06T08:04:03.073384+00:00",
+  "observed_msk": "2026-12-06T11:04:03.073384+03:00",
+  "status": "PASS_SOURCE_REVIEW_ONLY",
+  "full_source_bytes_sha256_gitblob_exact": 12,
+  "prior_reports_full_bytes_exact": 3,
+  "root_path_404": 1,
+  "requirements_checked": [
+    "UI load promise and instant withdrawal wording",
+    "native false/global/cookie fallback",
+    "settings successful producer and separate withdraw gap",
+    "c0 spool device hash versus empty visitor hash",
+    "zero consented coverage row versus no contribution",
+    "no tracker lifecycle stop/reset",
+    "native webdriver and receiver filters remain unchanged"
+  ],
+  "new_source_search_claim": "No broader absence claim beyond QA19 scope",
+  "runtime_executed": false,
+  "product_changes": false,
+  "public_publication": false,
+  "publication_files": [
+    "GROWTH-POLICY.md",
+    "GROWTH-POLICY.json",
+    "SOURCE-PINS.json",
+    "READBACK-VERIFICATION.json"
+  ],
+  "raw_working_readbacks_excluded": true
+}

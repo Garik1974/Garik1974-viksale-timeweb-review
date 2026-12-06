@@ -1,0 +1,169 @@
+{
+  "schema": "qa7420.growth-policy-review/v1",
+  "status": "OPEN",
+  "source_review": "PASS",
+  "GROWTH_01": "BLOCKED",
+  "environment": "CHAT_PINNED_GITHUB_SOURCE_READ_ONLY_NO_RUNTIME",
+  "observed_utc": "2026-12-06T08:04:03.073384+00:00",
+  "observed_msk": "2026-12-06T11:04:03.073384+03:00",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "copy_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "reference_QA19_summary": "7e290b2a4426c75c84298ade1751eb96f7497c6b",
+  "source_files_reverified": 12,
+  "prior_scope_reports_reverified": 3,
+  "root_path_404_reverified": 1,
+  "policy_selected": null,
+  "owner_question": "Какой единый режим принимаем до согласия и сразу после отзыва: A — оставлять штатные pv/tm с c=0, честно описав этот сбор в UI, или B — не загружать счётчик и прекращать новые аналитические запросы и хранение, как обещает текущий UI? В обоих вариантах разрешение по умолчанию false; для B нужно отдельно принять управление остановкой уже запущенного счётчика.",
+  "policies": {
+    "A": {
+      "name": "Preserve native c0 traffic",
+      "before_consent": "Loaded tracker sends pv/tm with c0; no consented visitor hash and no tracker vs_st_m access",
+      "withdrawal": "False changes the next send to c0 but does not stop timers, HTTP, accumulation or erase old storage",
+      "UI_fit": "Conflicts with the current no-load promise and needs owner-approved wording that accurately explains retained collection",
+      "required_change": "Real consent source/bridge, all withdrawal paths, storage invalidation and time segmentation; do not silently change current UI"
+    },
+    "B": {
+      "name": "No analytics load/requests/storage while disabled",
+      "before_consent": "Do not load/execute tracker or issue analytics requests before confirmed grant",
+      "withdrawal": "Needs actual lifecycle stop before new analytics requests; zero new requests, not a c0 request",
+      "UI_fit": "Matches the stated no-load and immediate-disable intent",
+      "required_change": "Real consent source/bridge plus explicit approved lifecycle integration/change in a separate candidate; unchanged tracker alone cannot stop"
+    }
+  },
+  "criteria": [
+    {
+      "id": "C01",
+      "scope": "both",
+      "requirement": "Before any tracker read, an explicit boolean false dominates absent/unknown/error/stale browser state and permissive vs_cc fallback. No new grant before a successful native save/read.",
+      "status": "PROPOSED_BRIDGE_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "C02",
+      "scope": "both",
+      "requirement": "Keep native authenticated actor, own user id, CSRF, rates, transaction, append-only consent journal and document semantics; both Settings and My Consents withdrawals feed the same accepted state.",
+      "status": "NATIVE_SERVER_RULES_PRESERVED_BRIDGE_MISSING"
+    },
+    {
+      "id": "C03",
+      "scope": "both",
+      "requirement": "Specify local disable boundary at confirmed UI withdrawal separately from successful server ACK. Proposed fail-closed local disable starts with intent and remains false on API error; a server withdrawal is not called saved until native success/journal evidence.",
+      "status": "PROPOSAL_REQUIRES_INTEGRATION"
+    },
+    {
+      "id": "C04",
+      "scope": "both",
+      "requirement": "Remove only analytics key vs_st_m; invalidate the analytics permission in the approved consent store, including stale copies/scope. Do not blanket-delete vs_cc or security/auth/CSRF cookies without its exact native format/path/domain contract.",
+      "status": "CONSENT_STORE_CONTRACT_MISSING"
+    },
+    {
+      "id": "C05",
+      "scope": "both",
+      "requirement": "Same withdrawal outcome in all real screens/tabs and after account change, focus return and reload; stale true cannot reactivate it. An in-flight request initiated before the chosen boundary is recorded separately, never claimed unsent retrospectively.",
+      "status": "LIFECYCLE_SYNC_CONTRACT_MISSING"
+    },
+    {
+      "id": "A01",
+      "scope": "A",
+      "requirement": "After disable, native outgoing events use c=0, receiver-owned cv=1, empty vh; no new localStorage.vs_st_m read/write by tracker. c0 events may still contain page/ref/UTM, per-page id and a daily salted device hash in spool.",
+      "status": "NATIVE_MODE_PLUS_BRIDGE_REQUIRED"
+    },
+    {
+      "id": "A02",
+      "scope": "A",
+      "requirement": "No increase of consented pv/sec/visitors for c0. A zero _consented coverage row may exist; previous consented history remains. _all can still increase.",
+      "status": "CONFIRMED_AGGREGATOR_SEMANTICS_NOT_EXECUTED"
+    },
+    {
+      "id": "A03",
+      "scope": "A",
+      "requirement": "On false→true keep old document false through pagehide and start a fresh confirmed-true document; do not relabel old acc/since time c1. A plain script reinsertion is not a reset.",
+      "status": "PROPOSED_DOCUMENT_SEGMENTATION"
+    },
+    {
+      "id": "B01",
+      "scope": "B",
+      "requirement": "Before consent, zero tracker script load/execution, analytics HTTP and analytics storage access; service state for the choice remains separately defined.",
+      "status": "LOADER_GATING_MISSING"
+    },
+    {
+      "id": "B02",
+      "scope": "B",
+      "requirement": "At local withdrawal boundary, stop producing/enqueuing analytics events and requests, cancel tracker timers/listeners and discard remaining time. Zero new /st requests including visibilitychange/pagehide/heartbeat after that boundary.",
+      "status": "EXACT_TRACKER_HAS_NO_STOP_API_APPROVED_PRODUCT_LIFECYCLE_CHANGE_NEEDED"
+    },
+    {
+      "id": "B03",
+      "scope": "B",
+      "requirement": "Setting false, removing a script tag or only reloading is insufficient: old pagehide/heartbeat can still send c0. Do not implement suppression by test-only fetch/beacon/UA/webdriver patches.",
+      "status": "CONFIRMED_LIMITATION"
+    },
+    {
+      "id": "B04",
+      "scope": "B",
+      "requirement": "After a real new successful grant, a fresh lifecycle segment counts only post-consent time; unchanged receiver filters, genuine browser path and actual spool→cron→SQL/API/DOM evidence are required.",
+      "status": "FUTURE_SEPARATE_CANDIDATE_ONLY"
+    }
+  ],
+  "exact_native_findings": {
+    "settings_UI_quote": "Без согласия он не загружается.",
+    "consents_UI_quote": "Аналитика и рекламные cookie выключатся сразу.",
+    "settings_success_hook": "vsCookieConsentSet(bool) if defined, then document vs:cookie-consent; only after r.ok",
+    "my_consents_success_hook": "No analytics hook/event/global update in the packaged JS; server records withdrawn",
+    "false_mode": "c0 still sends pv/tm, preserves internal acc/since; no automatic removal of vs_st_m",
+    "receiver_c0": "vh empty, cv1 generated by receiver, daily salted ip hash and permitted event fields may be appended",
+    "cohort": "c0 adds no consented pv/sec/visitors; a zero coverage row can be materialized",
+    "automation": "Native tracker returns for navigator.webdriver; receiver bot/headless filters unchanged"
+  },
+  "open_inputs": [
+    {
+      "input": "Owner decision A/B and matching UI promise",
+      "owner": "product owner",
+      "action": "Answer the short policy question before approving a new integration candidate"
+    },
+    {
+      "input": "Guest consent source and complete consent-store contract",
+      "owner": "product owner/integrator",
+      "action": "Provide pinned native source, or explicitly approve a new implementation; exact key, path/domain, initial read and account transition rules"
+    },
+    {
+      "input": "Bridge across Settings and My Consents plus all tabs/lifecycle",
+      "owner": "integrator",
+      "action": "Prepare separately approved candidate after policy choice; preserve native auth/CSRF/journal/filters"
+    },
+    {
+      "input": "Genuine compatible browser path",
+      "owner": "integrator and owner",
+      "action": "Establish a native usable path without hiding automation signals or direct event substitution"
+    },
+    {
+      "input": "Full selected GROWTH manifest/spool/cron/schema and P59 proof",
+      "owner": "integrator",
+      "action": "Keep existing QA19 inputs open; no aggregator or end-to-end rerun now"
+    }
+  ],
+  "scope_limits": [
+    "Absence of guest UI/bridge is confined to the pinned QA19 search scope and exact candidate scan, not all possible repository archives",
+    "This review reverified 12 source bodies and 3 prior scope reports; it did not rescan all141 product bodies",
+    "No legal adequacy determination or consent-policy implementation was made",
+    "No native event, consent payload, webdriver signal, UA, token or receiver provenance was forged"
+  ],
+  "runtime_counts": {
+    "CGI": 0,
+    "SQL": 0,
+    "browser": 0,
+    "GROWTH": 0,
+    "aggregator": 0,
+    "ACT": 0,
+    "ADSRC": 0
+  },
+  "writes": {
+    "product": 0,
+    "GitHub": 0,
+    "Timeweb": 0,
+    "outside_messages": 0,
+    "report_directory_only": "/workspace/scratch/a84e34a90eeb/qa74-20/growth"
+  },
+  "next_owner": "Product owner first, then integrator",
+  "next_action": "Choose A/B; pin real consent source and lifecycle contract in a separate candidate before any future GROWTH scenario",
+  "timeweb_admission": "HOLD"
+}

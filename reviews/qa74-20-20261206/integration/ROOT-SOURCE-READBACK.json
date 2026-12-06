@@ -1,0 +1,62 @@
+{
+  "schema": "qa7420.root-primary-source-readback/v1",
+  "checked_utc": "2026-12-06 08:12:24 UTC",
+  "status": "PASS",
+  "sources": [
+    {
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "api/v7/lk-addad.php",
+      "git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-addad.php"
+    },
+    {
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/listings/VsListingPublish.php",
+      "git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingPublish.php"
+    },
+    {
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/growth/Stat.php",
+      "git_blob": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Stat.php"
+    },
+    {
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "js/vs-lk-settings.min.js",
+      "git_blob": "71853ed0d7b51f0a2d2965181c2dd64b97b72c02",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-lk-settings.min.js"
+    },
+    {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "path": "reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+      "git_blob": "cfb1fd621c5888cd85f5629bc75e861698bbe817",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json"
+    },
+    {
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "path": "reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json",
+      "git_blob": "5a60590f6e71315d1f1f462b7eb20ffac0619c7c",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json"
+    }
+  ],
+  "additional_native_tracker": {
+    "path": "assets/js/vs-stat.min.js",
+    "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "git_blob": "e3a7b17a85f9427e4fcec72646439cccaa875989"
+  },
+  "additional_receiver": {
+    "path": "public/st.php",
+    "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "git_blob": "2062a9fbbf7368e61383b9be3ef9bdeae399f160"
+  },
+  "native_source_hook": "api/v7/lk-addad.php calls vsdAdSource(published.id,uid) after vspPublish, guarded notduplicate/notedited/dash.enabled; no duplicate handler added",
+  "schema_or_product_executed": false,
+  "Timeweb_calls": 0
+}

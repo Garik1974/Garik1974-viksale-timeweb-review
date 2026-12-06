@@ -1,0 +1,46 @@
+{
+  "schema": "viksale.qa7420.file-ownership/v1",
+  "owners": [
+    {
+      "agent": "qa20_cgi",
+      "path": "qa74-20/cgi/",
+      "scope": "generic public-capable CGI probe/workflow/request only",
+      "state": "COMPLETE"
+    },
+    {
+      "agent": "qa20_adsrc",
+      "path": "qa74-20/adsrc/",
+      "scope": "private future harness overlay and static reports",
+      "state": "COMPLETE"
+    },
+    {
+      "agent": "qa20_verify",
+      "path": "qa74-20/verify/",
+      "scope": "independent reports only",
+      "state": "COMPLETE"
+    },
+    {
+      "agent": "qa20_growth",
+      "path": "qa74-20/growth/",
+      "scope": "read-only source review and reports",
+      "state": "COMPLETE"
+    },
+    {
+      "agent": "qa20_timeweb",
+      "path": "qa74-20/timeweb/",
+      "scope": "read-only receipt review and reports",
+      "state": "COMPLETE"
+    },
+    {
+      "agent": "root",
+      "path": "qa74-20/integration/",
+      "scope": "integration, instruction/pin review, primary readback, publication and single trigger",
+      "state": "PUBLISHING_VERIFIED_RESULT"
+    }
+  ],
+  "shared_write_areas": false,
+  "maximum_subagents": 3,
+  "historical_inputs_modified": false,
+  "completed_subagents": 5,
+  "waves": 2
+}

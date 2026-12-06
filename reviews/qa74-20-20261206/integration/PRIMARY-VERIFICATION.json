@@ -1,0 +1,81 @@
+{
+  "schema": "qa7420.root-primary-verification.v1",
+  "checked_utc": "2026-12-06 08:07:52 UTC",
+  "status": "PASS",
+  "run": {
+    "id": 47625804628,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "9a8a2f2bf466e6d69a3ceac5c8a57ea279f1fff6",
+    "path": ".github/workflows/cgi-capability-no-install.yml",
+    "workflow_id": 442788453,
+    "created_at": "2026-12-06T08:02:24Z",
+    "run_started_at": "2026-12-06T08:02:24Z",
+    "updated_at": "2026-12-06T08:02:38Z",
+    "html_url": "https://github.com/Garik1974/github-actions-sandbox/actions/runs/47625804628"
+  },
+  "primary": {
+    "path": "primary/CGI-CAPABILITY.json",
+    "bytes": 11719,
+    "sha256": "e006217acdcc34afb97b3c4881354134648e6a59fd80a514a327677ff659533b",
+    "base64_chunks": 4,
+    "source": "Completed GitHub Actions job146006861020 log"
+  },
+  "verified": {
+    "one_run_attempt": true,
+    "one_job": true,
+    "one_isolated_diagnostic": true,
+    "one_CGI": true,
+    "all_three_statuses_PASS": true,
+    "input_hashes_equal_prepared": true,
+    "image_exact": true,
+    "PHP83_CGI": true,
+    "host_ini_disabled": true,
+    "all_extensions_and_functions": true,
+    "PNG99_to_WebP76_32x32": true,
+    "WebP_encode_readback_only": true,
+    "system_components_unchanged": true,
+    "CGI_exit0": true,
+    "worker_exit0": true,
+    "timeout_absent": true,
+    "stderr_and_php_log_empty": true,
+    "network_before_after_no_external_route": true,
+    "owned_root_removed": true,
+    "CGI_reaped": true,
+    "process_group_empty_and_wrapper_reaped": true,
+    "input_bytes_unchanged": true,
+    "no_install_SQL_product_browser": true
+  },
+  "elapsed": {
+    "coordinator_msk_start": "2026-12-06T11:02:36.074088+03:00",
+    "coordinator_msk_finish": "2026-12-06T11:02:36.671641+03:00",
+    "worker_elapsed_ms": 579.664,
+    "CGI_elapsed_ms": 15.557
+  },
+  "effective_limits": {
+    "upload_max_bytes": 2097152,
+    "post_max_bytes": 8388608,
+    "max_file_uploads": 20,
+    "preserved_future_gateway_body_max": 65536,
+    "selected_PNG_bytes": 99,
+    "selected_multipart_bytes": 263,
+    "native_source_image_limit_bytes": 10485760,
+    "upper_limit_acceptance_tested": false,
+    "limits_raised": false
+  },
+  "derived_gate": {
+    "path": "CGI-GATE.json",
+    "bytes": 2444,
+    "sha256": "ab553aa2d07b76fec112ec381d80fd6dfacd5d44fa0a48e322d573829944d31d",
+    "purpose": "CAPABILITY_ONLY_NOT_ADSRC_ACCEPTANCE"
+  },
+  "scope": {
+    "browser_PASS47621420411_repeated": false,
+    "ACT_repeated": false,
+    "ADSRC_executed": false,
+    "GROWTH_executed": false,
+    "Timeweb_calls": 0,
+    "Timeweb_admission": "HOLD"
+  }
+}

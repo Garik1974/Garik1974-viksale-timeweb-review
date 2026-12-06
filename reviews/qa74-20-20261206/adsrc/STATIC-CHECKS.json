@@ -1,0 +1,66 @@
+{
+  "status": "PASS_STATIC_ONLY",
+  "observed_utc": "2026-12-06T07:55:54.089216+00:00",
+  "python_ast_parse": [
+    "photo_support.py",
+    "browser_probe.py",
+    "adsrc_worker.py",
+    "schema/schema_runtime.py"
+  ],
+  "http_action_js_vm_parse": "PASS; syntax only, no JS evaluation or browser",
+  "candidate141_exact": true,
+  "native8_exact": true,
+  "png_crc_and_zlib": true,
+  "png_bytes": 99,
+  "multipart_bytes": 263,
+  "fixture_sha256": [
+    "9759a7561b89b9c64c10c419338887baaad02e3742ca14b4ee2427c6b7d4638f",
+    "2f8dd57c231cea8c46fa61bb624c55ded856fe76ed25b692e9bb83ae96f5bc87"
+  ],
+  "strict_p59_and_capture_functions_unchanged": [
+    "_groups",
+    "_today",
+    "_safe_api_groups",
+    "_capture_one",
+    "_capture_readiness_failure"
+  ],
+  "unchanged_environment_linux_flow_sha256": "b9aa933a0ca8e579f30163cc8a177f7b33cc7e83b9229d865c0bb0c6393d85ac",
+  "gateway_static_allowlist_changed": false,
+  "body_limit_65536_unchanged": true,
+  "sql_executions": 0,
+  "cgi_executions": 0,
+  "browser_executions": 0,
+  "product_executions": 0,
+  "application_edits": 0,
+  "timeweb_writes": 0,
+  "observed_msk": "2026-12-06T10:55:54.089216+03:00",
+  "all_capture_and_sql_group_constants_unchanged": [
+    "CANDIDATE_COMMIT",
+    "CANDIDATE_TREE",
+    "API",
+    "UID",
+    "CATEGORY",
+    "CITY",
+    "MASKED_NAME",
+    "CARD_TITLE",
+    "TILES",
+    "PINS",
+    "PUBLICATION_INCLUDES",
+    "DRAFT_DATA",
+    "CLICK_OBSERVER",
+    "TODAY_READY",
+    "DOM_SOURCE_CARD",
+    "CAPTURE_TOLERANCE",
+    "CAPTURE_INSET",
+    "CAPTURE_READ_HELPERS",
+    "LAYOUT_READY",
+    "CAPTURE_BEGIN",
+    "CAPTURE_END"
+  ],
+  "independent_review_corrections": [
+    "WebP readback not decode claim",
+    "canonical private bounded gate/profile/input reads before content",
+    "photo semantic mismatches FAIL via BusinessMismatch; unsafe infrastructure BLOCKED",
+    "capability gate before runtime/database inside bounded report try"
+  ]
+}

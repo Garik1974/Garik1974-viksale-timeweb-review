@@ -1,0 +1,746 @@
+--- a/adsrc_worker.py
++++ b/adsrc_worker.py
+@@ -25,6 +25,7 @@
+ from qa748_case_helpers import customer_login, staff_login, step, safe_report, label
+ from browser_probe import run_adsrc_probe, BusinessMismatch
+ from schema.schema_runtime import prepare as prepare_schema, verify as verify_schema
++from photo_support import bind as bind_photo, cleanup_receipt as photo_cleanup, validate_gate as validate_photo_gate
+ 
+ CANDIDATE = '869d56919c50f5c4c6a6ab443ed977cff8d6d767'
+ BASE_TREE = 'b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71'
+@@ -203,6 +204,8 @@
+     parser = argparse.ArgumentParser()
+     for key in ('commerce', 'qa65', 'out'):
+         parser.add_argument('--' + key, type=Path, required=True)
++    parser.add_argument('--photo-cgi-gate', type=Path, required=True)
++    parser.add_argument('--photo-cgi-gate-sha256', required=True)
+     for key in ('chrome', 'chromedriver', 'commit'):
+         parser.add_argument('--' + key, required=True)
+     args = parser.parse_args()
+@@ -228,6 +231,14 @@
+     browsers = []
+     policy_before = None
+     try:
++        report['photo_prelaunch_phase'] = 'CAPABILITY_GATE_BEFORE_RUNTIME_AND_SQL'
++        gate, profile = validate_photo_gate(PACKAGE, args.photo_cgi_gate, args.photo_cgi_gate_sha256)
++        report['photo_prelaunch_gate'] = {'status': 'PASS', 'gate_sha256': args.photo_cgi_gate_sha256,
++            'source_receipt_sha256': gate['source_receipt_sha256'], 'profile_sha256': gate['profile_sha256'],
++            'binary_sha256': gate['binary_sha256'], 'gd_module_sha256': gate['gd_module_sha256'],
++            'baseline_module_sha256': gate['baseline_module_sha256'], 'image': gate['image'],
++            'runtime_or_sql_allocated_before_gate': False}
++        report['photo_prelaunch_phase'] = 'GATE_ACCEPTED'
+         need(re.fullmatch(r':[0-9]+(?:\.0)?', os.environ.get('DISPLAY', '')) is not None,
+              'EXISTING_XVFB_DISPLAY_REQUIRED')
+         xauthority = Path(os.environ.get('XAUTHORITY', '/nonexistent'))
+@@ -271,6 +282,8 @@
+             'database_fingerprint': sha(database.encode()), 'shared_with_other_scenario': False,
+             'root_wrapper_namespace_receipt_required': True}
+         runtime.setup_mail()
++        report['photo_environment'] = bind_photo(runtime, root, PACKAGE, args.photo_cgi_gate,
++                                                  args.photo_cgi_gate_sha256)
+         report['mail_preflight'] = runtime.preflight()
+         need(all(x == 0 for x in runtime.receiver.accepted.values()), 'PREBROWSER_LOCAL_DELIVERY_ZERO')
+         runtime.start_gateway()
+@@ -365,6 +378,10 @@
+                 runtime.close()
+             except Exception:
+                 report['status'] = 'BLOCKED'
++        if runtime:
++            report['photo_cleanup'] = photo_cleanup(runtime)
++            if report['photo_cleanup']['status'] == 'BLOCKED':
++                report['status'] = 'BLOCKED'
+         if stage:
+             shutil.rmtree(stage, ignore_errors=True)
+         clean = all(b.cleanup_ok for b in browsers) and all(
+--- a/browser_probe.py
++++ b/browser_probe.py
+@@ -13,6 +13,8 @@
+ import math
+ from pathlib import Path
+ import re
++
++from photo_support import multipart as photo_multipart, correlate as photo_correlate
+ 
+ CANDIDATE_COMMIT = '869d56919c50f5c4c6a6ab443ed977cff8d6d767'
+ CANDIDATE_TREE = 'b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71'
+@@ -176,18 +178,24 @@
+             'moderation_approval': False, 'draft_state': 'submitted', 'edited': False,
+             'category_id': CATEGORY, 'city_id': CITY, 'legal_version': '2026-10-10',
+             'publication_consents': 1, 'owned_ext': True, 'native_location_contract': True,
+-            'precise_or_saved_location_used': False, 'photos_used': False}
++            'precise_or_saved_location_used': False, 'photos_used': True}
+ 
+ 
+ HTTP_ACTION = r"""
+ const path=arguments[0],payload=arguments[1],done=arguments[arguments.length-1];
+-const allowed=['/api/v7/lk/addad/schema?category_id=741302','/api/v7/lk/addad/draft','/api/v7/lk/addad/publish'];
++const allowed=['/api/v7/lk/addad/schema?category_id=741302','/api/v7/lk/addad/photo','/api/v7/lk/addad/draft','/api/v7/lk/addad/publish'];
+ if(!allowed.includes(path)||location.protocol!=='https:'){done({http:0,reason:'LOCAL_NATIVE_ROUTE_SCOPE'});return;}
+ const options={method:payload===null?'GET':'POST',credentials:'same-origin',headers:{Accept:'application/json'}};
+ if(payload!==null){
+  const token=document.querySelector('meta[name="csrf-token"]')?.content||window.VS_CSRF||'';
+  if(!/^[a-f0-9]{64}$/.test(token)){done({http:0,reason:'NATIVE_CSRF_NOT_AVAILABLE'});return;}
+- options.headers['Content-Type']='application/json';options.headers['X-CSRF-Token']=token;options.body=JSON.stringify(payload);
++ options.headers['X-CSRF-Token']=token;
++ if(path.endsWith('/photo')){
++  if(payload?.bytes!==263||payload?.sha256!=='2f8dd57c231cea8c46fa61bb624c55ded856fe76ed25b692e9bb83ae96f5bc87'||payload?.content_type!=='multipart/form-data; boundary=----qa7419-photo-00000001'){done({http:0,reason:'PHOTO_MULTIPART_PIN'});return;}
++  const body=Uint8Array.from(atob(payload.base64),c=>c.charCodeAt(0));
++  if(body.byteLength!==263){done({http:0,reason:'PHOTO_MULTIPART_LENGTH'});return;}
++  options.headers['Content-Type']=payload.content_type;options.body=new Blob([body],{type:payload.content_type});
++ }else{options.headers['Content-Type']='application/json';options.body=JSON.stringify(payload);}
+ }
+ fetch(path,options).then(async response=>{
+  const mime=response.headers.get('content-type')||'';let value=null;
+@@ -196,6 +204,7 @@
+  if(!value||typeof value!=='object'||Array.isArray(value)){result.reason='NATIVE_JSON_SHAPE';done(result);return;}
+  if(value.error){const reason=value.error.code;result.reason=typeof reason==='string'&&/^[A-Z0-9_]{1,60}$/.test(reason)?reason:'NATIVE_ERROR';done(result);return;}
+  if(path.includes('/schema?'))result.schema={category_id:value.category?.id,kind:value.category?.kind,fields_count:Array.isArray(value.fields)?value.fields.length:null,location:value.blocks?.location};
++ else if(path.endsWith('/photo'))result.photo={id:value.id,url:typeof value.url==='string'&&/^\/uploads\/ads\/new\/[a-f0-9]{32}\.webp$/.test(value.url)?value.url:null};
+  else if(path.endsWith('/draft'))result.draft={id:value.id,saved_at_present:typeof value.saved_at==='string',revision_present:typeof value.draft_revision==='string'&&/^[a-f0-9]{64}$/.test(value.draft_revision)};
+  else result.published={id:value.id,status:typeof value.status==='string'&&/^[a-z_]{1,24}$/.test(value.status)?value.status:null,duplicate:value.duplicate===true,duplicate_present:Object.prototype.hasOwnProperty.call(value,'duplicate'),edited:value.edited,url:value.url==='/account/ads/'?value.url:null,term_starts:value.term_starts==='after_approval'?value.term_starts:null,consent_version:value.consent_version==='2026-10-10'?value.consent_version:null};
+  done(result);
+@@ -205,6 +214,9 @@
+ 
+ def _http(browser, path, payload, result):
+     browser.drain()
++    if payload is not None:
++        _need(not any(r.get('path') == path and r.get('method') == 'POST'
++                      for r in result.get('native_requests', [])), 'ADSRC_MUTATION_ALREADY_ATTEMPTED')
+     before = set(browser.net)
+     request = {'path': path, 'method': 'GET' if payload is None else 'POST',
+                'attempted': True, 'started_utc': _now(), 'retry_count': 0}
+@@ -231,7 +243,7 @@
+     for ordinal, line in enumerate(raw.splitlines()):
+         row = json.loads(line)
+         if row.get('event') != 'HTTP_FINISH' or row.get('path') not in (
+-                '/api/v7/lk/addad/draft', '/api/v7/lk/addad/publish'):
++                '/api/v7/lk/addad/photo', '/api/v7/lk/addad/draft', '/api/v7/lk/addad/publish'):
+             continue
+         included = row.get('included_source_paths', [])
+         required = PUBLICATION_INCLUDES if row['path'].endswith('/publish') else PUBLICATION_INCLUDES[:-2]
+@@ -243,8 +255,8 @@
+                       'sapi': row['sapi'], 'php': row['php'], 'customer_authenticated': True,
+                       'source_pins_match': True, 'unknown_includes': 0,
+                       'included_source_paths': included, 'required_includes': list(required)})
+-    _need(len(found) == 2 and [x['path'] for x in found] == [
+-          '/api/v7/lk/addad/draft', '/api/v7/lk/addad/publish'], 'ADSRC_EXACT_TWO_NATIVE_MUTATION_REQUESTS')
++    _need(len(found) == 3 and [x['path'] for x in found] == [
++          '/api/v7/lk/addad/photo', '/api/v7/lk/addad/draft', '/api/v7/lk/addad/publish'], 'ADSRC_EXACT_THREE_NATIVE_MUTATION_REQUESTS')
+     return found
+ 
+ 
+@@ -723,8 +735,24 @@
+             return response
+         step('ADSRC_NATIVE_SCHEMA_THROUGH_EXISTING_ROUTE', schema_request)
+ 
++        def photo_request():
++            _need(_select(runtime, database, 'SELECT COUNT(*) FROM vs_addad_photos').strip() == '0',
++                  'ADSRC_ZERO_PHOTO_BASELINE')
++            response = _http(customer, '/api/v7/lk/addad/photo', photo_multipart(runtime), result)
++            photo = response.get('photo', {})
++            receipt = photo_correlate(runtime, database, photo.get('id'), photo.get('url'), select=_select, business=_business)
++            _business(_select(runtime, database, 'SELECT COUNT(*) FROM vs_addad_photos').strip() == '1',
++                      'ADSRC_EXACT_ONE_NATIVE_PHOTO')
++            after = _counts(runtime, database)
++            _business(all(after[k] == 0 for k in ('ads','drafts','ext','source_rows','publication_consents','source_today')),
++                      'ADSRC_PHOTO_HAS_NOT_CREATED_LISTING_OR_SOURCE')
++            result['photo_upload'] = receipt
++            return {'response': response, 'owned_photo': receipt, 'automatic_retries': 0}
++        step('ADSRC_ONE_NATIVE_MULTIPART_PHOTO_POST', photo_request)
++
+         def draft_request():
+-            response = _http(customer, '/api/v7/lk/addad/draft', {'data': DRAFT_DATA}, result)
++            data = dict(DRAFT_DATA, photos=[{'id': result['photo_upload']['photo_id'], 'rot': 0}])
++            response = _http(customer, '/api/v7/lk/addad/draft', {'data': data}, result)
+             draft = response.get('draft', {})
+             _business(type(draft.get('id')) is int and 0 < draft['id'] < 2 ** 53
+                   and draft.get('saved_at_present') is True and draft.get('revision_present') is True,
+@@ -736,12 +764,17 @@
+             counts = _counts(runtime, database)
+             _business(counts['drafts'] == 1 and all(counts[k] == 0 for k in ('ads', 'ext', 'source_rows', 'publication_consents', 'source_today')),
+                   'ADSRC_DRAFT_HAS_NOT_PUBLISHED_OR_SEEDED_SOURCE')
++            photo = result['photo_upload']
++            photo_correlate(runtime, database, photo['photo_id'], photo['url'], select=_select, business=_business)
++            photo_json = _select(runtime, database,
++                f"SELECT JSON_LENGTH(JSON_EXTRACT(data,'$.photos')),JSON_UNQUOTE(JSON_EXTRACT(data,'$.photos[0].id')),JSON_UNQUOTE(JSON_EXTRACT(data,'$.photos[0].rot')) FROM vs_addad_drafts WHERE id={draft_id}").strip().split('\t')
++            _business(photo_json == ['1',str(photo['photo_id']),'0'], 'ADSRC_DRAFT_OWNS_THE_SAME_PHOTO')
+             result['draft_id'] = draft_id
+             result['before_publication'] = counts
+             return {'response': response, 'owned_draft_id': draft_id, 'user_id': UID,
+-                    'data_json_valid': True, 'photos': 0, 'location_mode': 'goods',
++                    'data_json_valid': True, 'photos': 1, 'photo_id': photo['photo_id'], 'location_mode': 'goods',
+                     'contact': 'chat', 'publication_consent_input': True,
+-                    'payload_sha256': _hash(json.dumps({'data': DRAFT_DATA}, ensure_ascii=False,
++                    'payload_sha256': _hash(json.dumps({'data': data}, ensure_ascii=False,
+                                                       separators=(',', ':')).encode()),
+                     'counts': counts}
+         step('ADSRC_ONE_NATIVE_DRAFT_POST', draft_request)
+@@ -769,6 +802,9 @@
+             correlation = _correlation(runtime, database, result['draft_id'], result['ad_id'])
+             _business(before['server_unix'] <= correlation['ad_created_unix'] <= correlation['source_created_unix'] <= counts['server_unix'],
+                   'ADSRC_CREATED_TIMES_IN_NATIVE_REQUEST_WINDOW')
++            photo = result['photo_upload']
++            result['photo_publication'] = photo_correlate(runtime, database, photo['photo_id'], photo['url'],
++                                                        listing_id=result['ad_id'], select=_select, business=_business)
+             result['native_row_correlation'] = correlation
+             result['sql_groups'] = _groups(runtime, database)
+             result['sql_after_publication'] = counts
+@@ -825,6 +861,12 @@
+             _business(_groups(runtime, database) == result['sql_groups'], 'ADSRC_SOURCE_GROUPS_CHANGED')
+             correlation = _correlation(runtime, database, result['draft_id'], result['ad_id'])
+             _business(correlation == result['native_row_correlation'], 'ADSRC_NATIVE_CORRELATION_CHANGED')
++            photo = result['photo_upload']
++            final_photo = photo_correlate(runtime, database, photo['photo_id'], photo['url'],
++                                          listing_id=result['ad_id'], select=_select, business=_business)
++            _business(final_photo == result['photo_publication']
++                      and _select(runtime, database, 'SELECT COUNT(*) FROM vs_addad_photos').strip() == '1',
++                      'ADSRC_FINAL_PHOTO_RELATION_CHANGED')
+             events = _native_trace(runtime)
+             staff.drain()
+             all_today = [row for row in staff.net.values()
+@@ -832,12 +874,12 @@
+             result['today_request_boundary']['observed_total_after_scenario'] = len(all_today)
+             _need(len(all_today) == 1, 'ADSRC_EXACT_ONE_NATIVE_TODAY_REQUEST')
+             posts = [row for row in runtime.http if row.get('method') == 'POST'
+-                     and row.get('path') in ('/api/v7/lk/addad/draft', '/api/v7/lk/addad/publish')]
+-            _need(len(posts) == 2 and [row['path'] for row in posts] == [
+-                '/api/v7/lk/addad/draft', '/api/v7/lk/addad/publish'] and all(row.get('status') == 200 for row in posts),
++                     and row.get('path') in ('/api/v7/lk/addad/photo', '/api/v7/lk/addad/draft', '/api/v7/lk/addad/publish')]
++            _need(len(posts) == 3 and [row['path'] for row in posts] == [
++                '/api/v7/lk/addad/photo', '/api/v7/lk/addad/draft', '/api/v7/lk/addad/publish'] and all(row.get('status') == 200 for row in posts),
+                 'ADSRC_SINGLE_PUBLICATION_NO_RETRY')
+             result['sql_final'] = counts
+-            return {'counts': counts, 'native_publication_requests': 1, 'draft_requests': 1,
++            return {'counts': counts, 'native_publication_requests': 1, 'draft_requests': 1, 'photo_requests': 1,
+                     'automatic_retries': 0, 'source_rows_manually_inserted': 0,
+                     'call_chain_events': len(events), 'modification_or_approval_requests': 0}
+         step('ADSRC_FINAL_SOURCE_IMMUTABILITY_AND_SINGLE_SUBMIT', after_check)
+--- /dev/null
++++ b/photo_support.py
+@@ -0,0 +1,251 @@
++"""Future isolated ADSRC photo support; importing does not allocate or execute.
++
++No product edits, SQL writes, credentials, network calls or CGI probe. The root
++must supply an approved, hash-pinned capability gate before the future run.
++"""
++from __future__ import annotations
++
++import base64
++import hashlib
++import json
++import os
++from pathlib import Path
++import re
++import stat
++import struct
++
++PNG_SHA = '9759a7561b89b9c64c10c419338887baaad02e3742ca14b4ee2427c6b7d4638f'
++BODY_SHA = '2f8dd57c231cea8c46fa61bb624c55ded856fe76ed25b692e9bb83ae96f5bc87'
++CONTENT_TYPE = 'multipart/form-data; boundary=----qa7419-photo-00000001'
++MODULES = ['pdo', 'mysqlnd', 'pdo_mysql', 'mbstring', 'ctype', 'fileinfo', 'iconv']
++CGI = Path('/usr/bin/php-cgi8.3')
++GD = Path('/usr/lib/php/20230831/gd.so')
++EXTENSION_DIR = GD.parent
++IMAGE = {'ImageOS': 'ubuntu24', 'ImageVersion': '20261129.29.1',
++         'RUNNER_OS': 'Linux', 'RUNNER_ARCH': 'X64'}
++
++
++def need(ok, reason):
++    if not ok:
++        raise RuntimeError(reason)
++
++
++def sha(raw):
++    return hashlib.sha256(raw).hexdigest()
++
++
++def directory(path, root, *, private=False):
++    path, root = Path(path), Path(root)
++    need(path.is_absolute() and root.is_absolute() and path.is_relative_to(root), 'PHOTO_DIRECTORY_SCOPE')
++    for current in [root, *reversed(path.parents[:len(path.relative_to(root).parts)-1]), path] if path != root else [root]:
++        # Inspect actual ancestors, not a string-prefix test. Repeated root is harmless.
++        need(current.is_relative_to(root), 'PHOTO_DIRECTORY_ANCESTOR_SCOPE')
++        s = current.lstat()
++        need(stat.S_ISDIR(s.st_mode) and not current.is_symlink() and current.resolve() == current
++             and s.st_uid == os.geteuid(), 'PHOTO_DIRECTORY_OWNERSHIP_OR_SYMLINK')
++    if private:
++        need(stat.S_IMODE(path.stat().st_mode) == 0o700, 'PHOTO_DIRECTORY_PRIVATE_MODE')
++    return path
++
++
++def regular(path, root, *, maximum=16 * 1024 * 1024, mode=None):
++    path = Path(path)
++    directory(path.parent, root)
++    before = path.lstat()
++    need(stat.S_ISREG(before.st_mode) and before.st_uid == os.geteuid()
++         and not path.is_symlink() and path.resolve() == path and 0 < before.st_size <= maximum,
++         'PHOTO_REGULAR_FILE_SCOPE')
++    if mode is not None:
++        need(stat.S_IMODE(before.st_mode) == mode, 'PHOTO_FILE_PRIVATE_MODE')
++    descriptor = os.open(path, os.O_RDONLY | os.O_NOFOLLOW)
++    with os.fdopen(descriptor, 'rb') as stream:
++        after = os.fstat(stream.fileno())
++        need((before.st_dev, before.st_ino, before.st_size) == (after.st_dev, after.st_ino, after.st_size),
++             'PHOTO_FILE_IDENTITY_CHANGED')
++        raw = stream.read(maximum + 1)
++    need(len(raw) == before.st_size, 'PHOTO_FILE_LENGTH_CHANGED')
++    return raw
++
++
++def system_pin(path, expected):
++    need(re.fullmatch(r'[a-f0-9]{64}', expected or '') is not None, 'PHOTO_SYSTEM_PIN_MISSING')
++    for p in [Path('/'), *reversed(path.parents[:-1]), path]:
++        s = p.lstat()
++        need(not p.is_symlink() and p.resolve() == p and s.st_uid == 0
++             and stat.S_IMODE(s.st_mode) & 0o022 == 0, 'PHOTO_SYSTEM_PATH_UNTRUSTED')
++    need(path.is_file() and sha(path.read_bytes()) == expected, 'PHOTO_SYSTEM_BINARY_HASH_CHANGED')
++
++
++def validate_gate(package, gate_path, expected_gate_sha):
++    """Read/hash-only gate before runtime/database construction; no CGI execution."""
++    package = directory(package, Path(package), private=True)
++    # This gate is derived from the ONE capability receipt; never accepts a guessed PASS.
++    gate_path = Path(gate_path)
++    need(gate_path == package / 'preflight' / 'CGI-GATE.json', 'PHOTO_GATE_PACKAGE_PATH')
++    raw = regular(gate_path, package, maximum=16384, mode=0o600)
++    need(sha(raw) == expected_gate_sha, 'PHOTO_CAPABILITY_GATE_PIN')
++    gate = json.loads(raw)
++    profile_raw = regular(package / 'preflight' / 'CGI-PROFILE.json', package, maximum=16384, mode=0o600)
++    need(sha(profile_raw) == gate.get('profile_sha256'), 'PHOTO_SHARED_CGI_PROFILE_PIN')
++    profile = json.loads(profile_raw)
++    need(gate.get('schema') == 'qa7420.adsrc.cgi-gate/v1' and gate.get('status') == 'PASS'
++         and gate.get('source_receipt_verified') is True
++         and gate.get('php') == '8.3.6' and gate.get('sapi') == 'cgi-fcgi'
++         and gate.get('binary') == str(CGI) and gate.get('gd_module') == str(GD)
++         and gate.get('host_ini_loaded') is False and gate.get('base_extensions') == MODULES
++         and gate.get('png_decoded') is True and gate.get('webp_encoded_readback') is True
++         and gate.get('cgi_timeout_seconds') == 22
++         and gate.get('file_uploads') is True and gate.get('enable_post_data_reading') is True
++         and type(gate.get('max_file_uploads')) is int and gate['max_file_uploads'] >= 1
++         and type(gate.get('upload_max_bytes')) is int and gate['upload_max_bytes'] >= 99
++         and type(gate.get('post_max_bytes')) is int and gate['post_max_bytes'] >= 263
++         and gate.get('capability_cleanup_complete') is True
++         and gate.get('capability_network_isolated') is True
++         and re.fullmatch(r'[a-f0-9]{64}', gate.get('source_receipt_sha256', '')) is not None,
++         'PHOTO_CAPABILITY_GATE_NOT_ACCEPTED')
++    need(profile.get('image') == gate.get('image') == IMAGE
++         and all(os.environ.get(k) == v for k,v in IMAGE.items()), 'PHOTO_RUNTIME_IMAGE_MISMATCH')
++    need(profile.get('binary') == str(CGI) and profile.get('existing_gd_module') == str(GD)
++         and profile.get('extension_dir') == str(EXTENSION_DIR)
++         and profile.get('baseline_extensions') == MODULES and profile.get('no_ini') is True
++         and profile.get('php_version') == '8.3.6' and profile.get('sapi') == 'cgi-fcgi'
++         and profile.get('cgi_timeout_seconds') == 22, 'PHOTO_SHARED_PROFILE_CONTRACT')
++    system_pin(CGI, gate['binary_sha256'])
++    system_pin(GD, gate['gd_module_sha256'])
++    module_pins = gate.get('baseline_module_sha256', {})
++    need(set(module_pins) == set(MODULES), 'PHOTO_BASELINE_MODULE_PINS_REQUIRED')
++    for module in MODULES:
++        system_pin(EXTENSION_DIR / (module + '.so'), module_pins[module])
++    return gate, profile
++
++
++def bind(runtime, root, package, gate_path, expected_gate_sha):
++    """Bind only verified existing CGI/GD and owned media/temp, before HTTP starts."""
++    need(not getattr(runtime, '_qa20_photo_bound', False) and not runtime.http, 'PHOTO_BIND_ONCE_BEFORE_HTTP')
++    root = directory(root, root, private=True)
++    private = directory(runtime.private_dir, root, private=True)
++    app = directory(runtime.app_root, root, private=True)
++    gate, profile = validate_gate(package, gate_path, expected_gate_sha)
++    package = Path(package)
++    need(Path(runtime.php_cgi) == CGI and runtime.php_version == '8.3.6', 'PHOTO_CGI_PROFILE_MISMATCH')
++    flags = list(runtime.php_flags)
++    need(flags[0] == '-n' and flags.count('-n') == 1, 'PHOTO_HOST_INI_FORBIDDEN')
++    extensions = [f.removeprefix('extension=') for f in flags if f.startswith('extension=')]
++    need(extensions == MODULES, 'PHOTO_EXTENSION_BASE_PROFILE_MISMATCH')
++    directives = dict(item.split('=', 1) for item in flags if '=' in item and not item.startswith('extension='))
++    need(directives.get('allow_url_fopen') == directives.get('allow_url_include') == '0'
++         and directives.get('sendmail_path') == '/bin/false'
++         and directives.get('disable_functions') == profile['ini']['disable_functions']
++         and sha(directives.get('disable_functions', '').encode()) == gate['disable_functions_sha256'],
++         'PHOTO_CGI_SECURITY_PROFILE_MISMATCH')
++    need(not any(f.startswith('upload_tmp_dir=') for f in flags), 'PHOTO_UPLOAD_TMP_ALREADY_BOUND')
++    f = private / 'f'; u = private / 'u'; t = private / 't'
++    media = app / 'public_html' / 'uploads' / 'ads' / 'new'
++    runtime._qa20_photo = {'root': root, 'private': private, 'input': f, 'upload': u, 'temp': t,
++                         'media': media, 'gate_sha256': expected_gate_sha}
++    for path in (f, u, t):
++        need(not path.exists() and not path.is_symlink(), 'PHOTO_RESOURCE_ALREADY_EXISTS')
++        path.mkdir(mode=0o700)
++        directory(path, root, private=True)
++    for name, length, pin in [('qa7419-photo.png', 99, PNG_SHA), ('qa7419-photo-multipart.bin', 263, BODY_SHA)]:
++        source = package / 'fixtures' / name
++        data = regular(source, package, maximum=263, mode=0o600)
++        need(len(data) == length and sha(data) == pin,
++             'PHOTO_SYNTHETIC_INPUT_PIN')
++        dest = f / name
++        fd = os.open(dest, os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o600)
++        with os.fdopen(fd, 'wb') as stream:
++            stream.write(data)
++        need(regular(dest, root, maximum=263, mode=0o600) == data, 'PHOTO_INPUT_COPY_PIN')
++    for path in (media.parent.parent, media.parent, media):
++        if not path.exists():
++            path.mkdir(mode=0o700)
++        directory(path, root)
++    need(not list(media.iterdir()), 'PHOTO_MEDIA_MUST_START_EMPTY')
++    # setup_mail() has already installed the unchanged observer/open_basedir.
++    need('open_basedir' in directives and str(private) in directives['open_basedir'].split(':'),
++         'PHOTO_OPEN_BASEDIR_MUST_CONTAIN_OWNED_PRIVATE')
++    need('extension_dir' not in directives or directives['extension_dir'] == str(EXTENSION_DIR),
++         'PHOTO_EXISTING_EXTENSION_DIR_CONFLICT')
++    flags += ['-d', 'extension_dir=' + str(EXTENSION_DIR), '-d', 'extension=' + str(GD),
++              '-d', 'sys_temp_dir=' + str(t), '-d', 'upload_tmp_dir=' + str(u)]
++    runtime.php_flags = flags
++    runtime._qa20_photo_bound = True
++    return {'status': 'PASS', 'future_runtime_only': True, 'source_capability_gate_sha256': expected_gate_sha,
++            'binary_sha256': gate['binary_sha256'], 'gd_module_sha256': gate['gd_module_sha256'],
++            'existing_module_only': True, 'owned_input_and_temp': True, 'initial_media_entries': 0,
++            'static_allowlist_expanded': False, 'cgi_timeout_seconds': 22,
++            'native_photo_rows_seeded': 0, 'input_bytes': 99, 'multipart_bytes': 263}
++
++
++def multipart(runtime):
++    env = runtime._qa20_photo
++    raw = regular(env['input'] / 'qa7419-photo-multipart.bin', env['root'], maximum=263, mode=0o600)
++    need(len(raw) == 263 and sha(raw) == BODY_SHA, 'PHOTO_MULTIPART_PIN')
++    return {'base64': base64.b64encode(raw).decode('ascii'), 'content_type': CONTENT_TYPE,
++            'bytes': len(raw), 'sha256': BODY_SHA}
++
++
++def webp_dimensions(raw):
++    need(len(raw) >= 30 and raw[:4] == b'RIFF' and raw[8:12] == b'WEBP'
++         and struct.unpack('<I', raw[4:8])[0] + 8 == len(raw), 'PHOTO_WEBP_CONTAINER')
++    offset = 12
++    while offset + 8 <= len(raw):
++        tag, length = raw[offset:offset+4], struct.unpack('<I', raw[offset+4:offset+8])[0]
++        value = raw[offset+8:offset+8+length]
++        need(len(value) == length, 'PHOTO_WEBP_CHUNK_BOUND')
++        if tag == b'VP8 ':
++            need(len(value) >= 10 and value[3:6] == b'\x9d\x01\x2a', 'PHOTO_WEBP_VP8_FRAME')
++            return (int.from_bytes(value[6:8], 'little') & 0x3fff,
++                    int.from_bytes(value[8:10], 'little') & 0x3fff)
++        if tag == b'VP8L':
++            need(len(value) >= 5 and value[0] == 0x2f, 'PHOTO_WEBP_VP8L_FRAME')
++            bits = int.from_bytes(value[1:5], 'little')
++            return ((bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1)
++        if tag == b'VP8X':
++            need(len(value) == 10, 'PHOTO_WEBP_VP8X_FRAME')
++            return (int.from_bytes(value[4:7], 'little') + 1, int.from_bytes(value[7:10], 'little') + 1)
++        offset += 8 + length + (length & 1)
++    raise RuntimeError('PHOTO_WEBP_IMAGE_CHUNK_MISSING')
++
++
++def correlate(runtime, database, photo_id, url, *, listing_id=None, select, business):
++    business(type(photo_id) is int and 0 < photo_id < 2**53
++         and isinstance(url, str) and re.fullmatch(r'/uploads/ads/new/[a-f0-9]{32}\.webp', url),
++         'PHOTO_NATIVE_RESPONSE_SHAPE')
++    need(listing_id is None or type(listing_id) is int and 0 < listing_id < 2**53, 'PHOTO_LISTING_ID_SHAPE')
++    expected_listing = 'NULL' if listing_id is None else str(listing_id)
++    rows = select(runtime, database,
++        f"SELECT id,user_id,file,COALESCE(CAST(listing_id AS CHAR),'NULL'),position,rotation "
++        f"FROM vs_addad_photos WHERE id={photo_id}").strip().splitlines()
++    business(rows == ['\t'.join([str(photo_id), '32002', url.rsplit('/',1)[1], expected_listing, '0', '0'])],
++         'PHOTO_OWNER_FILE_OR_LISTING_RELATION')
++    env = runtime._qa20_photo
++    directory(env['media'], env['root'])
++    entries = list(env['media'].iterdir())
++    final = env['media'] / url.rsplit('/',1)[1]
++    need(entries == [final] and not list(env['upload'].iterdir()), 'PHOTO_NATIVE_STAGE_OR_UPLOAD_RESIDUE')
++    data = regular(final, env['root'], maximum=10485760)
++    business(webp_dimensions(data) == (32,32), 'PHOTO_NATIVE_OUTPUT_DIMENSIONS')
++    receipt = {'photo_id': photo_id, 'user_id': 32002, 'listing_id': listing_id,
++               'position': 0, 'rotation': 0, 'url': url, 'sha256': sha(data), 'bytes': len(data),
++               'width': 32, 'height': 32, 'format': 'WebP', 'stage_residue': 0, 'upload_tmp_residue': 0,
++               'native_url_sql_owned_file_agree': True, 'http_image_get_attempts': 0}
++    previous = getattr(runtime, '_qa20_photo_uploaded', None)
++    if previous:
++        business(all(receipt[k] == previous[k] for k in ('photo_id','user_id','url','sha256','bytes','position','rotation')),
++             'PHOTO_CHANGED_AFTER_UPLOAD')
++    else:
++        runtime._qa20_photo_uploaded = receipt
++    return receipt
++
++
++def cleanup_receipt(runtime):
++    env = getattr(runtime, '_qa20_photo', None)
++    if not env:
++        return {'status': 'NOT_ALLOCATED', 'photo_resources_allocated': False}
++    exists = {name: p.exists() or p.is_symlink() for name,p in env.items() if isinstance(p, Path) and name not in ('root',)}
++    ok = not any(exists.values())
++    return {'status': 'PASS' if ok else 'BLOCKED', 'resource_roots_remaining': exists,
++            'input_upload_temp_final_webp_removed': ok, 'native_stage_cleanup_is_separate': True,
++            'whole_runtime_owner_teardown_used': True}
+--- /dev/null
++++ b/schema/06-native-photo-table.sql
+@@ -0,0 +1,18 @@
++-- FUTURE EXECUTION ONLY: one fresh isolated synthetic database; no rows seeded.
++-- COPY-VikSale@00d76fdd0c078e675ad673cdfffe02339e819c48:
++-- 29_Форма подачи объявления/1_Файлы_для_сайта/sql/addad_install.sql
++-- plus lib/listings/VsListingPublicationMigration.php (position, rotation, index).
++-- The full migration is NOT called; unrelated product/settings changes are excluded.
++CREATE TABLE vs_addad_photos (
++  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
++  user_id BIGINT UNSIGNED NOT NULL,
++  file VARCHAR(64) NOT NULL,
++  listing_id BIGINT UNSIGNED NULL,
++  created_at DATETIME NOT NULL,
++  position SMALLINT UNSIGNED NOT NULL DEFAULT 0,
++  rotation SMALLINT UNSIGNED NOT NULL DEFAULT 0,
++  PRIMARY KEY (id),
++  KEY idx_user (user_id, listing_id),
++  KEY idx_orphan (listing_id, created_at),
++  KEY idx_listing_position (listing_id, position, id)
++) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+--- a/schema/SCHEMA-CONTRACT.json
++++ b/schema/SCHEMA-CONTRACT.json
+@@ -1,6 +1,6 @@
+ {
+-  "schema": "viksale.qa7417.ads-source-schema-contract/v1",
+-  "prepared_utc": "2026-12-06T05:13:07.763763+00:00",
++  "schema": "viksale.qa7420.ads-source-photo-schema-contract/v1",
++  "prepared_utc": "2026-12-06T07:55:04.525692+00:00",
+   "status": "PREPARED_NOT_EXECUTED",
+   "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+   "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+@@ -37,6 +37,11 @@
+       "path": "05-synthetic-inputs.sql",
+       "bytes": 815,
+       "sha256": "52ad51d920a0581fe133c696579b4a16740c5bd90e63cba53662c78d07453437"
++    },
++    {
++      "path": "06-native-photo-table.sql",
++      "bytes": 943,
++      "sha256": "586664d5946c29521f4eff44d5289500bcb6f5f678498e0a2ad5b32740e62860"
+     }
+   ],
+   "fixture_file": {
+@@ -160,6 +165,18 @@
+         "created_at"
+       ],
+       "basis": "EXACT_NATIVE_CREATE"
++    },
++    "vs_addad_photos": {
++      "columns": [
++        "id",
++        "user_id",
++        "file",
++        "listing_id",
++        "created_at",
++        "position",
++        "rotation"
++      ],
++      "basis": "HISTORICAL_CREATE_PLUS_NATIVE_PUBLICATION_MIGRATION; source COPY pinned; no full migration execution"
+     }
+   },
+   "baseline": {
+@@ -186,7 +203,6 @@
+   },
+   "absent_unselected_tables": [
+     "vs_dash_cache",
+-    "vs_addad_photos",
+     "vs_dash_online",
+     "vs_dash_seen_day"
+   ],
+@@ -194,11 +210,12 @@
+     "ads",
+     "vs_addad_drafts",
+     "vs_listing_ext",
+-    "vs_dash_ad_src"
++    "vs_dash_ad_src",
++    "vs_addad_photos"
+   ],
+   "publication_consents_initially_empty": true,
+   "ddl_scope": {
+-    "new_tables": 8,
++    "new_tables": 9,
+     "users_new_columns": [
+       "account_type"
+     ],
+@@ -444,8 +461,9 @@
+   "open_scope": [
+     "GROWTH remains OPEN; no GROWTH schema, event or cron execution",
+     "ACT is not rerun and no ACT table DDL is imported",
+-    "No browser listing form or media/upload claim",
+-    "Historical ads CREATE does not establish a complete current production schema"
++    "Historical ads CREATE does not establish a complete current production schema",
++    "Future native API photo multipart included; full listing form and photo preview UI remain unclaimed",
++    "Accepted QA19 short browser path integration is a separate required gate, not implemented in this photo-only delta"
+   ],
+   "source_readback_packaging": "ANALYSIS_ONLY_EXCLUDED_FROM_EXECUTABLE_BUNDLE",
+   "legal_reference": {
+@@ -1029,6 +1047,50 @@
+         "default": null,
+         "extra": ""
+       }
++    },
++    "vs_addad_photos": {
++      "id": {
++        "type": "bigint unsigned",
++        "nullable": "NO",
++        "default": null,
++        "extra": "auto_increment"
++      },
++      "user_id": {
++        "type": "bigint unsigned",
++        "nullable": "NO",
++        "default": null,
++        "extra": ""
++      },
++      "file": {
++        "type": "varchar(64)",
++        "nullable": "NO",
++        "default": null,
++        "extra": ""
++      },
++      "listing_id": {
++        "type": "bigint unsigned",
++        "nullable": "YES",
++        "default": null,
++        "extra": ""
++      },
++      "created_at": {
++        "type": "datetime",
++        "nullable": "NO",
++        "default": null,
++        "extra": ""
++      },
++      "position": {
++        "type": "smallint unsigned",
++        "nullable": "NO",
++        "default": "0",
++        "extra": ""
++      },
++      "rotation": {
++        "type": "smallint unsigned",
++        "nullable": "NO",
++        "default": "0",
++        "extra": ""
++      }
+     }
+   },
+   "expected_index_metadata": {
+@@ -1344,6 +1406,80 @@
+         "non_unique": 0,
+         "position": 2,
+         "column": "version",
++        "prefix_length": null,
++        "type": "BTREE",
++        "visible": "YES"
++      }
++    ],
++    "vs_addad_photos": [
++      {
++        "name": "PRIMARY",
++        "non_unique": 0,
++        "position": 1,
++        "column": "id",
++        "prefix_length": null,
++        "type": "BTREE",
++        "visible": "YES"
++      },
++      {
++        "name": "idx_listing_position",
++        "non_unique": 1,
++        "position": 1,
++        "column": "listing_id",
++        "prefix_length": null,
++        "type": "BTREE",
++        "visible": "YES"
++      },
++      {
++        "name": "idx_listing_position",
++        "non_unique": 1,
++        "position": 2,
++        "column": "position",
++        "prefix_length": null,
++        "type": "BTREE",
++        "visible": "YES"
++      },
++      {
++        "name": "idx_listing_position",
++        "non_unique": 1,
++        "position": 3,
++        "column": "id",
++        "prefix_length": null,
++        "type": "BTREE",
++        "visible": "YES"
++      },
++      {
++        "name": "idx_orphan",
++        "non_unique": 1,
++        "position": 1,
++        "column": "listing_id",
++        "prefix_length": null,
++        "type": "BTREE",
++        "visible": "YES"
++      },
++      {
++        "name": "idx_orphan",
++        "non_unique": 1,
++        "position": 2,
++        "column": "created_at",
++        "prefix_length": null,
++        "type": "BTREE",
++        "visible": "YES"
++      },
++      {
++        "name": "idx_user",
++        "non_unique": 1,
++        "position": 1,
++        "column": "user_id",
++        "prefix_length": null,
++        "type": "BTREE",
++        "visible": "YES"
++      },
++      {
++        "name": "idx_user",
++        "non_unique": 1,
++        "position": 2,
++        "column": "listing_id",
+         "prefix_length": null,
+         "type": "BTREE",
+         "visible": "YES"
+@@ -1359,5 +1495,14 @@
+     "users_columns_scope": "Only new account_type; base users schema pinned separately. Complete baseline users index list compared.",
+     "legal_columns_scope": "All twelve columns, including unchanged baseline seven",
+     "collation": "Original DDL explicit clauses retained and actual metadata fingerprinted; expected semantic column gate does not invent an unspecified board_listing_ext collation"
++  },
++  "photo_contract": {
++    "full_native_migration_executed": false,
++    "fixture_rows": 0,
++    "native_upload_inserts_only": true,
++    "collation": "utf8mb4_unicode_ci",
++    "new_FK": 0,
++    "new_CHECK": 0,
++    "filename_unique_index": false
+   }
+ }
+--- a/schema/schema_runtime.py
++++ b/schema/schema_runtime.py
+@@ -38,14 +38,15 @@
+     folder = Path(__file__).resolve().parent
+     raw = (folder / 'SCHEMA-CONTRACT.json').read_bytes()
+     c = json.loads(raw)
+-    _need(c['schema'] == 'viksale.qa7417.ads-source-schema-contract/v1', 'SCHEMA_CONTRACT_VERSION')
++    _need(c['schema'] == 'viksale.qa7420.ads-source-photo-schema-contract/v1', 'SCHEMA_CONTRACT_VERSION')
+     _need(c['candidate_commit'] == '869d56919c50f5c4c6a6ab443ed977cff8d6d767', 'SCHEMA_CANDIDATE_PIN')
+     _need(c['upstream_commit'] == '00d76fdd0c078e675ad673cdfffe02339e819c48', 'SCHEMA_UPSTREAM_PIN')
+     _need(list(c['new_tables']) == ['ads', 'categories', 'cities', 'geo_cities', 'geo_countries',
+-                                  'vs_addad_drafts', 'vs_listing_ext', 'vs_dash_ad_src'], 'SCHEMA_TABLE_SCOPE')
++                                  'vs_addad_drafts', 'vs_listing_ext', 'vs_dash_ad_src', 'vs_addad_photos'], 'SCHEMA_TABLE_SCOPE')
+     _need([x['path'] for x in c['sql_files']] == [
+         '00-users-account-type.sql', '01-ads-historical.sql', '02-lookups-test-fixture.sql',
+-        '03-native-publication-tables.sql', '04-legal-editions.sql', '05-synthetic-inputs.sql'], 'SCHEMA_FILE_SCOPE')
++        '03-native-publication-tables.sql', '04-legal-editions.sql', '05-synthetic-inputs.sql',
++        '06-native-photo-table.sql'], 'SCHEMA_FILE_SCOPE')
+     for item in c['sql_files'] + [c['fixture_file']]:
+         p = folder / item['path']
+         _need(p.is_file() and not p.is_symlink() and p.resolve().parent == folder, 'SCHEMA_INPUT_PATH')
+@@ -284,6 +285,8 @@
+         "FROM information_schema.TRIGGERS WHERE TRIGGER_SCHEMA=DATABASE() AND EVENT_OBJECT_TABLE='vs_legal_versions' "
+         "ORDER BY TRIGGER_NAME", 'vs_legal_versions_bd:BEFORE:DELETE\nvs_legal_versions_bu:BEFORE:UPDATE',
+         'SCHEMA_LEGAL_TRIGGER_SET')
++    _eq(runtime, database, "SELECT TABLE_COLLATION FROM information_schema.TABLES WHERE TABLE_SCHEMA=DATABASE() "
++        "AND TABLE_NAME='vs_addad_photos'", 'utf8mb4_unicode_ci', 'SCHEMA_PHOTO_COLLATION')
+     expected_metadata = _expected_metadata(runtime, database, c)
+     metadata_queries = {
+         'columns': 'SELECT TABLE_NAME,COLUMN_NAME,COLUMN_TYPE,IS_NULLABLE,COALESCE(COLUMN_DEFAULT,\'<NULL>\'),EXTRA,COLLATION_NAME '

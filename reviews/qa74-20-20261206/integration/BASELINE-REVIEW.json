@@ -1,0 +1,39 @@
+{
+  "schema": "viksale.qa7420.baseline-review/v1",
+  "checked_utc": "2026-12-06 07:48:14 UTC",
+  "private_repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "private_base": "7e290b2a4426c75c84298ade1751eb96f7497c6b",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_file_count": 141,
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "accepted_browser": {
+    "run_id": 47621420411,
+    "result_commit": "278f19f41588522ce85da10ac56d43cb6b7b3c88",
+    "execution_commit": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31",
+    "status": "PASS",
+    "started_msk": "2026-12-06T10:09:22.327000+03:00",
+    "finished_msk": "2026-12-06T10:09:26.015255+03:00",
+    "receipt_sha256": "baa1a495138f33bd291d82bc52974230859bbe17a092ba5f3f0136077b497f81",
+    "cleanup_status": "PASS",
+    "repeat": false
+  },
+  "public_repository": "Garik1974/github-actions-sandbox",
+  "public_base": "cd4529c4a8ce17d80bff3f41c1c5028c2d4cb163",
+  "public_description": "Public sandbox for synthetic GitHub Actions checks.",
+  "existing_smoke": {
+    "run_id": 47622644145,
+    "status": "completed",
+    "conclusion": "success",
+    "created_utc": "2026-12-06T07:23:38Z",
+    "finished_utc": "2026-12-06T07:25:24Z",
+    "runtime": "ubuntu-slim container ubuntu24 image20261129.67.1",
+    "scope": "32 synthetic file checksum slots, not a CGI capability receipt",
+    "repeat": false
+  },
+  "new_diagnostic_scope": "One existing CGI GD/PNG/WebP check only; separate ubuntu-24.04 job pinned to prior image/version; no product/database/browser",
+  "timeweb_admission": "HOLD",
+  "ACT_01_repeat": false,
+  "ADSRC_01_execution": false,
+  "GROWTH_01_execution": false
+}

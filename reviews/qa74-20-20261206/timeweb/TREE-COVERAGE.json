@@ -1,0 +1,151 @@
+{
+  "schema": "qa7420.timeweb.tree-coverage.v1",
+  "revision": "7e290b2a4426c75c84298ade1751eb96f7497c6b",
+  "tree_api": "https://api.github.com/repos/Garik1974/Garik1974-viksale-timeweb-review/git/trees/7e290b2a4426c75c84298ade1751eb96f7497c6b?recursive=1",
+  "tree_truncated": false,
+  "total_entries": 2394,
+  "scope_filter": "reviews/ paths with timeweb|hosting|web-bindings|environment|php|SITE-PHP|TW01; plus QA18 Timeweb and QA19 release reports",
+  "scope_path_count": 297,
+  "later_matching_files": [
+    {
+      "path": "reviews/qa74-10-20261206/environment/ENVIRONMENT.json",
+      "sha": "ad6d51ef0eba4b84e295797c42b920179c7980e4",
+      "size": 3347
+    },
+    {
+      "path": "reviews/qa74-10-20261206/environment/LOCAL-CAPABILITIES.json",
+      "sha": "0738c97848acc443ba7a289b74d9633299c46c61",
+      "size": 728
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/run_case.php",
+      "sha": "2bac814a7462cbb7b152b6825f0ee9ead09a15c8",
+      "size": 28147
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/src/lib/dash/VsDash.php",
+      "sha": "b6998cabc6fc577008be5667b84661fbb4acc5e7",
+      "size": 65984
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/src/lib/dash/config59.php",
+      "sha": "f077ae18a3d0b8a9f6de7d686db0bc3eae64afd0",
+      "size": 29398
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/src/lib/growth/Core.php",
+      "sha": "020174acd982780b377117161533df22ad056c50",
+      "size": 21010
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/src/lib/growth/Stat.php",
+      "sha": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948",
+      "size": 36060
+    },
+    {
+      "path": "reviews/qa74-17-20261206/harness/environment/baseline_shop_runtime.py",
+      "sha": "9d1abd3a2b9b4928ca270fe4f86e0d89a54e53e7",
+      "size": 12344
+    },
+    {
+      "path": "reviews/qa74-17-20261206/preparation/PRIOR-ENVIRONMENT.json",
+      "sha": "b4716f450dbf8d2f9a65f646c579caf4658ccfa1",
+      "size": 3044
+    },
+    {
+      "path": "reviews/qa74-18-20261206/timeweb/CHECKSUMS.json",
+      "sha": "474a588a35eba3e39baf246a8e36797f9f0a8d41",
+      "size": 525
+    },
+    {
+      "path": "reviews/qa74-18-20261206/timeweb/SOURCE-PINS.json",
+      "sha": "94e114dfc7a3dba9b3c43c5311a4d1962c28d99f",
+      "size": 14350
+    },
+    {
+      "path": "reviews/qa74-18-20261206/timeweb/TW01-REPORT.md",
+      "sha": "fde9d52027d6e7f283dc1ece459310bec35229f1",
+      "size": 15546
+    },
+    {
+      "path": "reviews/qa74-18-20261206/timeweb/TW01-RESULT.json",
+      "sha": "614a48f1c62de868870fdbd2737f023011f9c57b",
+      "size": 17656
+    }
+  ],
+  "primary_current_main_comparison": [
+    {
+      "id": "panel",
+      "path": "reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+      "primary_ref": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "pinned_current_main_blob": "cfb1fd621c5888cd85f5629bc75e861698bbe817",
+      "primary_blob": "cfb1fd621c5888cd85f5629bc75e861698bbe817",
+      "unchanged_at_current_main": true
+    },
+    {
+      "id": "board_db",
+      "path": "reviews/qa74-timeweb-readiness-20261205/web-bindings/QA74-LIVE-BOARD-DB-METADATA.json",
+      "primary_ref": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "pinned_current_main_blob": "c93351e4d3a2258baa78c93b793303c928542274",
+      "primary_blob": "c93351e4d3a2258baa78c93b793303c928542274",
+      "unchanged_at_current_main": true
+    },
+    {
+      "id": "shop_panel",
+      "path": "reviews/qa74-1-20261205/environment/QA741-NATIVE-SHOP-PANEL-BINDING.json",
+      "primary_ref": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "pinned_current_main_blob": "d85a71850aaf83f071f18473e38f7743684fce73",
+      "primary_blob": "d85a71850aaf83f071f18473e38f7743684fce73",
+      "unchanged_at_current_main": true
+    },
+    {
+      "id": "shop_factory",
+      "path": "reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-FACTORY-003.json",
+      "primary_ref": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "pinned_current_main_blob": "56431cbbedd437e9dd0801ea749d3111b720be95",
+      "primary_blob": "56431cbbedd437e9dd0801ea749d3111b720be95",
+      "unchanged_at_current_main": true
+    },
+    {
+      "id": "shop_db",
+      "path": "reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json",
+      "primary_ref": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "pinned_current_main_blob": "cfb0259c465351426d9c305b80c5b69af7664d70",
+      "primary_blob": "cfb0259c465351426d9c305b80c5b69af7664d70",
+      "unchanged_at_current_main": true
+    },
+    {
+      "id": "tw_matrix",
+      "path": "reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json",
+      "primary_ref": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "pinned_current_main_blob": "5a60590f6e71315d1f1f462b7eb20ffac0619c7c",
+      "primary_blob": "5a60590f6e71315d1f1f462b7eb20ffac0619c7c",
+      "unchanged_at_current_main": true
+    },
+    {
+      "id": "provider",
+      "path": "reviews/qa74-1-20261205/environment/QA741-PROVIDER-WEB-PHP.json",
+      "primary_ref": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "pinned_current_main_blob": "a15de4256445804509353e9e3a7f24000cfd83cb",
+      "primary_blob": "a15de4256445804509353e9e3a7f24000cfd83cb",
+      "unchanged_at_current_main": true
+    },
+    {
+      "id": "process",
+      "path": "reviews/qa74-1-20261205/environment/background/QA741-LIVE-PROCESS-METADATA.json",
+      "primary_ref": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "pinned_current_main_blob": "1778aa8589330ce6a11f46d08835e79209b159dc",
+      "primary_blob": "1778aa8589330ce6a11f46d08835e79209b159dc",
+      "unchanged_at_current_main": true
+    },
+    {
+      "id": "board_shop_route",
+      "path": "reviews/qa74-timeweb-readiness-20261205/web-bindings/QA74-LIVE-TARGET-SHOP-ROUTE-V2.json",
+      "primary_ref": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "pinned_current_main_blob": "eaa292658c68c2f7eda291dfe0890be5a0945cb7",
+      "primary_blob": "eaa292658c68c2f7eda291dfe0890be5a0945cb7",
+      "unchanged_at_current_main": true
+    }
+  ],
+  "scope_limitation": "Inventory of retained named evidence and current pinned review tree. No assertion about unobserved provider records or hidden panel views; no live refresh."
+}

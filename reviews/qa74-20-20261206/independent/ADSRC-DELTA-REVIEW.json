@@ -1,0 +1,171 @@
+{
+  "schema": "qa7420.independent-adsrc-delta-review.v1",
+  "status": "PASS_STATIC_ONLY",
+  "checked_utc": "2026-12-06T07:56:58.421444+00:00",
+  "checked_msk": "2026-12-06T10:56:58.421444+03:00",
+  "environment": "CHAT_SHARED_SCRATCH_READ_ONLY_SOURCE_REVIEW_NO_RUNTIME",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "input_pins_report": "INPUT-PINS.json",
+  "remote_source_readback": "REMOTE-SOURCE-READBACK.json",
+  "overlay_files": [
+    {
+      "path": "adsrc_worker.py",
+      "action": "replace-test-harness",
+      "bytes": 23362,
+      "sha256": "ba0efb2a15bcb41de2284fc62a48c7af121a824ff829f473118ebd0c96e03414",
+      "before_sha256": "0ddaea39cbf7094f82c115372fcfeb818c47befb38b1e78cc4f87613d2b043d4",
+      "exact_after": true,
+      "exact_before": true,
+      "regular_non_symlink": true
+    },
+    {
+      "path": "browser_probe.py",
+      "action": "replace-test-harness",
+      "bytes": 61746,
+      "sha256": "e90c4af913005ef961baaf4118fdd718bcf829fec413877d35ab09b794aa1540",
+      "before_sha256": "248928722ce98683caf925ca5d7ae9bf6e14e1db80a18b445178b18b44db22ce",
+      "exact_after": true,
+      "exact_before": true,
+      "regular_non_symlink": true
+    },
+    {
+      "path": "fixtures/qa7419-photo-multipart.bin",
+      "action": "add-test-harness-or-synthetic-fixture",
+      "bytes": 263,
+      "sha256": "2f8dd57c231cea8c46fa61bb624c55ded856fe76ed25b692e9bb83ae96f5bc87",
+      "before_sha256": null,
+      "exact_after": true,
+      "exact_before": true,
+      "regular_non_symlink": true
+    },
+    {
+      "path": "fixtures/qa7419-photo.png",
+      "action": "add-test-harness-or-synthetic-fixture",
+      "bytes": 99,
+      "sha256": "9759a7561b89b9c64c10c419338887baaad02e3742ca14b4ee2427c6b7d4638f",
+      "before_sha256": null,
+      "exact_after": true,
+      "exact_before": true,
+      "regular_non_symlink": true
+    },
+    {
+      "path": "photo_support.py",
+      "action": "add-test-harness-or-synthetic-fixture",
+      "bytes": 14150,
+      "sha256": "89cd4e3bce2b82c8af0ed53a3a4d92c6795aa1f75718830474d3d87b6c372e33",
+      "before_sha256": null,
+      "exact_after": true,
+      "exact_before": true,
+      "regular_non_symlink": true
+    },
+    {
+      "path": "schema/06-native-photo-table.sql",
+      "action": "add-test-harness-or-synthetic-fixture",
+      "bytes": 943,
+      "sha256": "586664d5946c29521f4eff44d5289500bcb6f5f678498e0a2ad5b32740e62860",
+      "before_sha256": null,
+      "exact_after": true,
+      "exact_before": true,
+      "regular_non_symlink": true
+    },
+    {
+      "path": "schema/SCHEMA-CONTRACT.json",
+      "action": "replace-test-harness",
+      "bytes": 44603,
+      "sha256": "3ac136a501875cfacdebb1c06a4b6778625f53bde3302da07220e7be86cad7f3",
+      "before_sha256": "1924d77e3ac375a20227d5771c55170dd63ae04ef0954ae039d90fff0de4fa38",
+      "exact_after": true,
+      "exact_before": true,
+      "regular_non_symlink": true
+    },
+    {
+      "path": "schema/schema_runtime.py",
+      "action": "replace-test-harness",
+      "bytes": 24018,
+      "sha256": "7f94c8e45b53dbba65b1994c208cc02439d54b87cc3ea670d3caa6430c7adfb8",
+      "before_sha256": "3e2f79bbc3ac31f083aabf95f63bacd608bbc5da1c3a3794be77cf1ada148546",
+      "exact_after": true,
+      "exact_before": true,
+      "regular_non_symlink": true
+    }
+  ],
+  "changed_ast_nodes": [
+    {
+      "path": "adsrc_worker.py",
+      "changed_nodes": [
+        "main"
+      ],
+      "added_nodes": [],
+      "removed_nodes": []
+    },
+    {
+      "path": "browser_probe.py",
+      "changed_nodes": [
+        "HTTP_ACTION",
+        "_correlation",
+        "_http",
+        "_native_trace",
+        "run_adsrc_probe"
+      ],
+      "added_nodes": [],
+      "removed_nodes": []
+    },
+    {
+      "path": "schema/schema_runtime.py",
+      "changed_nodes": [
+        "_contract",
+        "verify"
+      ],
+      "added_nodes": [],
+      "removed_nodes": []
+    }
+  ],
+  "native_product_changed_files": 0,
+  "baseline_column_contracts_preserved": true,
+  "baseline_index_contracts_preserved": true,
+  "sql_executed": 0,
+  "cgi_executed": 0,
+  "browser_executed": 0,
+  "browser_pass_accepted_without_repeat": 47621420411,
+  "proven_static_controls": [
+    "Exact historical photo CREATE plus position/rotation/index from native migration; no full migration/no seeded photo or source",
+    "photo P, draft D, publish A tracked separately; numeric inequality D != A is not required",
+    "Exactly one POST photo/draft/publish, unchanged auth/CSRF/Origin/ownership/limits and native postcommit source hook",
+    "Single 263-byte real multipart wraps 99-byte PNG; no manually prepared PHP upload or source event",
+    "Owned canonical paths, bounded no-follow reads, f/u/t0700, input0600; generated WebP correlated by nativeURL+SQL+ownedfile, no static allowlist expansion",
+    "Native stage cleanup distinct from whole runtime teardown",
+    "Strict P59 SQL/API/DOM and capture conditions preserved; sus_min remains absent=>nativefalse=>0, no 5 assumption",
+    "Gate before runtime/SQL checks same image/path/version/profile and all current CGI/module hashes without another CGI capability invocation"
+  ],
+  "fixed_review_findings": [
+    {
+      "id": "R1",
+      "issue": "WebP header readback had been named decoded",
+      "resolution": "webp_encoded_readback; separate WebP decoding not claimed"
+    },
+    {
+      "id": "R2",
+      "issue": "Gate and fixture read happened before full private path/owner/size checks",
+      "resolution": "regular()+canonical parent/uid/mode/no-follow/devino guards before reads"
+    },
+    {
+      "id": "R3",
+      "issue": "Photo semantic mismatch would be BLOCKED instead of established FAIL",
+      "resolution": "BusinessMismatch callback for actual SQL owner/link/output disagreement; infrastructure remains BLOCKED"
+    },
+    {
+      "id": "R4",
+      "issue": "Early gate exception outside report try would lose bounded failure receipt",
+      "resolution": "First step in report try before source/runtime/DB, phase CAPABILITY_GATE_BEFORE_RUNTIME_AND_SQL"
+    }
+  ],
+  "open_before_future_full_run": [
+    "Actual capability PASS primary and derived pinned CGI-GATE/shared profile (no invented PASS)",
+    "Integrate accepted QA19 short browser TMPDIR/profile into separate owned browser subtree; preserve private PHP-root owner guards; no browser diagnostic repetition",
+    "Fresh private coordinator/complete manifest, exact input readback, forwarded actual image metadata; overlay alone is not runnable",
+    "One separately authorized future ADSRC only after native roles/legal/limits/zero-event/schema checks in fresh synthetic DB"
+  ],
+  "next_owner": "root integrator",
+  "timeweb_admission": "HOLD"
+}

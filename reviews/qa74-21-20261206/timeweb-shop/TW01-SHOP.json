@@ -1,0 +1,353 @@
+{
+  "schema": "qa7421.tw01-shop-review/v1",
+  "status": "BLOCKED",
+  "static_reconciliation": "PASS",
+  "target": "SHOP_TEST_PROPOSED",
+  "exact_vhost": "viksale-shop-review-cc131013.tw1.ru",
+  "environment": "CHAT_PRIVATE_GITHUB_READ_AND_IN_MEMORY_STATIC_REVIEW_ONLY; NO_NEW_TIMEWEB_OBSERVATION",
+  "agent": "/root/qa21_tw_shop",
+  "reviewed_utc": "2026-12-06T08:30:22Z",
+  "reviewed_msk": "2026-12-06T11:30:22.000+03:00",
+  "baseline_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+  "primary_receipt_revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "copy_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "target_candidate_installation_proven": false,
+  "latest_shop_panel": {
+    "observed_utc": "2026-12-05T19:38:14.483Z",
+    "observed_msk": "2026-12-05T22:38:14.483+03:00",
+    "configured_php": "8.4",
+    "ioncube_label": true,
+    "isolation_toggle": true,
+    "effective_runtime_observed": false,
+    "receipt_id": "panel",
+    "age_seconds_at_review": 46327.517,
+    "age_is_descriptive_no_ttl": true,
+    "current_continuity_proven": false
+  },
+  "contexts": [
+    {
+      "id": "BOARD_STATIC_SHOP",
+      "environment": "viksale-review-cc131013.tw1.ru /shop/",
+      "evidence": "Static ExactReferenceReader/HTML manifest; no native Shop execution proof",
+      "applicable_to_shop_runtime": false,
+      "source": "board_shop_route"
+    },
+    {
+      "id": "CURRENT_NATIVE_SHOP",
+      "environment": "viksale-shop-review-cc131013.tw1.ru",
+      "evidence": "Panel folder equality; public_html/shop/index.php and shop/lib/Db.php source shapes; effective factory/root/worker unproven",
+      "source": [
+        "shop_panel",
+        "shop_factory",
+        "shop_db"
+      ]
+    },
+    {
+      "id": "FUTURE_P55_P59",
+      "environment": "Proposed same separate test Shop, not assigned",
+      "evidence": "Exact owner vhost/root/entrypoint/bootstrap/manifest/schema/principal mapping still required",
+      "source": "tw_matrix"
+    }
+  ],
+  "missing": [
+    {
+      "id": "SHOP-WEB",
+      "field": "Effective web-PHP/SAPI",
+      "known": "Panel selected8.4 with ionCube label only; no actual patch/SAPI",
+      "required": "Full patch PHP version and SAPI from same actual Shop web worker; source/receipt/time",
+      "owner": "HOSTER_OR_OWNER_WITH_EXISTING_SITE_SPECIFIC_RUNTIME_VIEW",
+      "status": "BLOCKED",
+      "sources": [
+        "panel",
+        "provider",
+        "shop_factory"
+      ]
+    },
+    {
+      "id": "SHOP-MODULES",
+      "field": "Modules/functions",
+      "known": "No same-worker extension or feature booleans",
+      "required": "PDO,pdo_mysql,mbstring,ctype,json,session,hash,openssl,filter,fileinfo,iconv,sodium and sodium_crypto_secretbox for proposedP55/P59",
+      "owner": "HOSTER_OR_OWNER_WITH_EXISTING_SITE_SPECIFIC_RUNTIME_VIEW",
+      "status": "BLOCKED",
+      "sources": [
+        "tw_matrix"
+      ]
+    },
+    {
+      "id": "SHOP-ROOT",
+      "field": "Root/entrypoint/bootstrap",
+      "known": "Panel native-Shop folder equality and two pinned lexical source shapes; not executed web chain",
+      "required": "Actual vhost→stable root alias→entrypoint/bootstrap→source revision or installed manifest; resolve native factory/settings relationship without exporting configuration",
+      "owner": "HOSTER_FOR_WEBROOT; OWNER_FOR_SOURCE_MAPPING",
+      "status": "BLOCKED",
+      "sources": [
+        "shop_panel",
+        "shop_factory"
+      ]
+    },
+    {
+      "id": "SHOP-WORKER",
+      "field": "Worker/pool/OS identity",
+      "known": "No Shop-specific process receipt; saved process snapshot explicitly Board-root only",
+      "required": "Same-worker/pool/OSidentity stable aliases, architecture and scope bound to exact Shop vhost/root; reasoned N/A if no pool",
+      "owner": "HOSTER",
+      "status": "BLOCKED",
+      "sources": [
+        "process",
+        "panel"
+      ]
+    },
+    {
+      "id": "SHOP-DB",
+      "field": "Actual native loader/role/principal/test schema",
+      "known": "Static host/port equality and different literal schema/principal compared with Board; no connection or effective factory",
+      "required": "Native loader/factory→native SQL role→principal alias→literal isolated test-schema alias; full grants/roles/DEFINER kept underTW03",
+      "owner": "OWNER_FOR_MAPPING; HOSTER_FOR_ACTUAL_SCOPE",
+      "status": "BLOCKED",
+      "sources": [
+        "shop_factory",
+        "shop_db",
+        "tw_matrix"
+      ]
+    },
+    {
+      "id": "SHOP-ISOLATION",
+      "field": "Filesystem/process/DB/mail-egress isolation",
+      "known": "Panel isolation toggle=true only",
+      "required": "Actual method and bounded coverage for each isolation dimension, shared-resource aliases, continuity/version since old observation",
+      "owner": "HOSTER",
+      "status": "BLOCKED",
+      "sources": [
+        "panel",
+        "tw_matrix"
+      ]
+    },
+    {
+      "id": "SHOP-ASSIGNMENT",
+      "field": "Future P55/P59 context",
+      "known": "Proposed exact Shop vhost exists; no owner assignment or target candidate install proof",
+      "required": "Owner-approved current/native vs future P55/P59 source manifest, exact root/landing routes/bootstrap and distinct literal test-schema/principal aliases",
+      "owner": "PRODUCT_OWNER",
+      "status": "OPEN_DECISION_BLOCKING_TW03",
+      "sources": [
+        "shop_panel",
+        "shop_factory",
+        "board_shop_route",
+        "tw_matrix"
+      ]
+    }
+  ],
+  "owner_question": "Подтвердите или исправьте предложенное назначение будущего П55/П59 для viksale-shop-review-cc131013.tw1.ru: какой текущий source context сохраняется, какой точный root/entrypoint/bootstrap и конечный manifest/commit должны обслуживать П55/П59, и какие отдельные literal test-schema/principal aliases им назначены? Нужна одна явная цепочка vhost → root → entrypoint/bootstrap → manifest revision → native loader/role → principal alias → literal test-schema alias, отдельно от статического /shop/ Доски и установленного native Shop. Установку этим подтверждением не выполнять.",
+  "hoster_question": "Для viksale-shop-review-cc131013.tw1.ru предоставьте датированную квитанцию из уже существующего штатного представления либо ответ оператора: полная фактическая web-PHP/SAPI, перечисленные extension/function booleans того же worker, связь vhost → root/entrypoint → worker/pool → OS identity aliases и реальные границы filesystem/process/DB/mail-egress. Укажите источник, coverage и изменения после 05.12.2026 22:38:14.483 МСК. Если pool неприменим, поясните подтверждённую архитектуру; отсутствующие сведения отметьте UNKNOWN с владельцем. Без конфигураций, credentials, phpinfo/env dump, нового endpoint или исполнения приложения/SQL.",
+  "questions_sent": false,
+  "required_receipt": {
+    "receipt_id": "UNKNOWN",
+    "exact_vhost": "viksale-shop-review-cc131013.tw1.ru",
+    "observed_utc": "UNKNOWN",
+    "observed_msk": "UNKNOWN",
+    "source_and_coverage": "UNKNOWN",
+    "effective_web_php": "UNKNOWN",
+    "sapi": "UNKNOWN",
+    "extension_booleans": [
+      "PDO",
+      "pdo_mysql",
+      "mbstring",
+      "ctype",
+      "json",
+      "session",
+      "hash",
+      "openssl",
+      "filter",
+      "fileinfo",
+      "iconv",
+      "sodium"
+    ],
+    "feature_booleans": [
+      "sodium_crypto_secretbox"
+    ],
+    "root_entry_manifest_link": "UNKNOWN",
+    "worker_pool_osidentity_link": "UNKNOWN",
+    "native_loader_role_principal_literal_test_schema": "UNKNOWN",
+    "isolation": {
+      "filesystem": "UNKNOWN",
+      "process": "UNKNOWN",
+      "database": "UNKNOWN",
+      "mail_egress": "UNKNOWN"
+    },
+    "configuration_continuity": "UNKNOWN",
+    "unavailable_values_require_reason_and_owner": true,
+    "privacy": "Stable opaque aliases/equality only; no rawconfig/phpinfo/env/DSNs/keys/cookies/usernames/business rows"
+  },
+  "not_substitutable": {
+    "board_panel": false,
+    "board_process_snapshot": false,
+    "provider_phpinfo": false,
+    "cli_metadata": false,
+    "github_cgi_browser_diagnostics": false
+  },
+  "matrix": {
+    "source": "tw_matrix",
+    "compiled_msk": "2026-12-06T02:02:45.838167+03:00",
+    "closed": 0,
+    "required": 6,
+    "statuses": {
+      "TW-01": "BLOCKED",
+      "TW-02": "BLOCKED",
+      "TW-03": "BLOCKED",
+      "TW-04": "BLOCKED",
+      "TW-05": "BLOCKED",
+      "TW-06": "BLOCKED"
+    },
+    "historical_tw03_candidate": "34fd008722d29e4439fcf76f853f04951302b502",
+    "historical_tw03_native_files": 140,
+    "historical_target_installation_proven": false
+  },
+  "source_verification": {
+    "primary_full_bodies": 8,
+    "prior_qa20_full_bodies": 4,
+    "all_git_blobs_exact": true,
+    "all_primary_sha256_bytes_exact": true,
+    "prior_checksums_comparisons_exact": 3,
+    "checksums_anchored_to_base_tree": true,
+    "current_base_primary_blobs_unchanged": 8,
+    "tree_truncated": false
+  },
+  "minimum_next_step": "Owner provides exact future P55/P59 assignment; hoster/owner with existing runtime view provides one complete dated Shop worker receipt. Agent compares exact aliases/source hashes/coverage. No deployment or runtime start.",
+  "next_owner": [
+    "PRODUCT_OWNER",
+    "HOSTER_OR_OWNER_WITH_EXISTING_RUNTIME_VIEW"
+  ],
+  "agent_can_do_now": "Read and reconcile provided private receipts and hashes; cannot infer hidden runtime fields or choose deployment mapping.",
+  "timeweb_admission": "HOLD",
+  "actions": {
+    "local_sandbox_used": false,
+    "deepseek_used": false,
+    "public_repository_used": false,
+    "timeweb_calls": 0,
+    "sql_statements": 0,
+    "browser_calls": 0,
+    "new_diagnostic_runs": 0,
+    "product_changes": 0,
+    "installs": 0,
+    "outward_messages": 0,
+    "mail_or_payment_calls": 0,
+    "ref_mutations": 0,
+    "workflow_mutations": 0
+  },
+  "evidence": [
+    {
+      "id": "panel",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "path": "reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+      "bytes": 2367,
+      "sha256": "dfeaed11dc2e923fe36bc576936b4ae7ae9aebc878ea8a33dc181a66d53f0402",
+      "git_blob": "cfb1fd621c5888cd85f5629bc75e861698bbe817",
+      "exact": true,
+      "body_verified": true,
+      "blob_at_base": "cfb1fd621c5888cd85f5629bc75e861698bbe817",
+      "base_blob_unchanged": true
+    },
+    {
+      "id": "shop_panel",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "path": "reviews/qa74-1-20261205/environment/QA741-NATIVE-SHOP-PANEL-BINDING.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-1-20261205/environment/QA741-NATIVE-SHOP-PANEL-BINDING.json",
+      "bytes": 605,
+      "sha256": "3f886505599bb5da530c5097550acb31860ee29103b8db1158a3913bdaa43800",
+      "git_blob": "d85a71850aaf83f071f18473e38f7743684fce73",
+      "exact": true,
+      "body_verified": true,
+      "blob_at_base": "d85a71850aaf83f071f18473e38f7743684fce73",
+      "base_blob_unchanged": true
+    },
+    {
+      "id": "shop_factory",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "path": "reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-FACTORY-003.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-FACTORY-003.json",
+      "bytes": 5933,
+      "sha256": "3280f7b80dd21afaf205a456be734449264296ed0179db61b069d9d3b868518b",
+      "git_blob": "56431cbbedd437e9dd0801ea749d3111b720be95",
+      "exact": true,
+      "body_verified": true,
+      "blob_at_base": "56431cbbedd437e9dd0801ea749d3111b720be95",
+      "base_blob_unchanged": true
+    },
+    {
+      "id": "shop_db",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "path": "reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json",
+      "bytes": 2271,
+      "sha256": "1757c2a01305a3c8f56d9131af58e3acfd801385e7fc02516209db020b71f6c4",
+      "git_blob": "cfb0259c465351426d9c305b80c5b69af7664d70",
+      "exact": true,
+      "body_verified": true,
+      "blob_at_base": "cfb0259c465351426d9c305b80c5b69af7664d70",
+      "base_blob_unchanged": true
+    },
+    {
+      "id": "tw_matrix",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "path": "reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json",
+      "bytes": 30465,
+      "sha256": "91e671a3b6bdfa1df02f64b2f979151ecb268165ef0e6ad93fae5fd9b00e13c6",
+      "git_blob": "5a60590f6e71315d1f1f462b7eb20ffac0619c7c",
+      "exact": true,
+      "body_verified": true,
+      "blob_at_base": "5a60590f6e71315d1f1f462b7eb20ffac0619c7c",
+      "base_blob_unchanged": true
+    },
+    {
+      "id": "provider",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "path": "reviews/qa74-1-20261205/environment/QA741-PROVIDER-WEB-PHP.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-1-20261205/environment/QA741-PROVIDER-WEB-PHP.json",
+      "bytes": 452,
+      "sha256": "e5985286885c755e3f67db07b2bac0c39c84bea0501c24d2c4cf4d19667ba4c9",
+      "git_blob": "a15de4256445804509353e9e3a7f24000cfd83cb",
+      "exact": true,
+      "body_verified": true,
+      "blob_at_base": "a15de4256445804509353e9e3a7f24000cfd83cb",
+      "base_blob_unchanged": true
+    },
+    {
+      "id": "process",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "path": "reviews/qa74-1-20261205/environment/background/QA741-LIVE-PROCESS-METADATA.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-1-20261205/environment/background/QA741-LIVE-PROCESS-METADATA.json",
+      "bytes": 1643,
+      "sha256": "0eabb8cc2bf9d544dd30237828398a138f7d5986b700dbb13bd171da9f34307f",
+      "git_blob": "1778aa8589330ce6a11f46d08835e79209b159dc",
+      "exact": true,
+      "body_verified": true,
+      "blob_at_base": "1778aa8589330ce6a11f46d08835e79209b159dc",
+      "base_blob_unchanged": true
+    },
+    {
+      "id": "board_shop_route",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "path": "reviews/qa74-timeweb-readiness-20261205/web-bindings/QA74-LIVE-TARGET-SHOP-ROUTE-V2.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-timeweb-readiness-20261205/web-bindings/QA74-LIVE-TARGET-SHOP-ROUTE-V2.json",
+      "bytes": 3642,
+      "sha256": "38892724eda53cd84dc1a1440b79de8b344c1ee98ca733137473abf1913391ea",
+      "git_blob": "eaa292658c68c2f7eda291dfe0890be5a0945cb7",
+      "exact": true,
+      "body_verified": true,
+      "blob_at_base": "eaa292658c68c2f7eda291dfe0890be5a0945cb7",
+      "base_blob_unchanged": true
+    }
+  ]
+}

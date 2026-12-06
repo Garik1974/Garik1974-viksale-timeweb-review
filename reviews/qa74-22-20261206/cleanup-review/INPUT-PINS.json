@@ -266,5 +266,120 @@
       "manifest_pin": null,
       "manifest_pin_exact": null
     }
-  ]
+  ],
+  "original_review_commit": "d9cbb4a008c709d5783f31d0edfb55b1194136c4",
+  "final_caller_checked_utc": "2026-12-06T10:07:34Z",
+  "final_caller_inputs": [
+    {
+      "path": "reviews/qa74-22-20261206/caller/caller.py",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 23235,
+      "sha256": "9156eb49dd5b57ef65e9b8a7d1e0d9ac04162a001dc968453739e78d2495c532",
+      "git_blob": "aaf60f06831dc38495a6f0a59dc2ca46dab1d1ba",
+      "api_git_blob": "aaf60f06831dc38495a6f0a59dc2ca46dab1d1ba",
+      "api_blob_exact": true,
+      "manifest_pin_exact": true,
+      "unchanged_v2": false
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/bootstrap.py",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 10216,
+      "sha256": "96198674c802c27511a1d4890ec247e61b4d051b593a63babd15e8a6082691ba",
+      "git_blob": "487e6c6199967916ec56027b67adeafacf0a6662",
+      "api_git_blob": "487e6c6199967916ec56027b67adeafacf0a6662",
+      "api_blob_exact": true,
+      "manifest_pin_exact": true,
+      "unchanged_v2": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/workflow-template.yml",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 12802,
+      "sha256": "b875470aa27ba37421daeb78f948e0122b2b9e1996cb8444ac513c57f4784f40",
+      "git_blob": "209fa3925e62e9e0b460cc79d9e72908d2a6bb8e",
+      "api_git_blob": "209fa3925e62e9e0b460cc79d9e72908d2a6bb8e",
+      "api_blob_exact": true,
+      "manifest_pin_exact": true,
+      "unchanged_v2": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/git-askpass.py",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 122,
+      "sha256": "1a94ce34e17c603e0d09222be4ea402ddf53d3bd0e45b1771ef41acc0fbc2297",
+      "git_blob": "902d2b9b33e94f5d181f67bcbb5f523fe69eed86",
+      "api_git_blob": "902d2b9b33e94f5d181f67bcbb5f523fe69eed86",
+      "api_blob_exact": true,
+      "manifest_pin_exact": true,
+      "unchanged_v2": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/REQUEST.json",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 801,
+      "sha256": "8d0edcf188d19993e97ada720c4fe64513f251ca12060317dfc5978fd194fd87",
+      "git_blob": "f3d8dd88d7520828dca6b8159f4b1b6e47b96fa2",
+      "api_git_blob": "f3d8dd88d7520828dca6b8159f4b1b6e47b96fa2",
+      "api_blob_exact": true,
+      "manifest_pin_exact": true,
+      "unchanged_v2": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/ACTIVATE-TEMPLATE.json",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 944,
+      "sha256": "65baaa14474becac8dfa2d58c2817f98d47569d7a2cb38e0b359a35d89988fcd",
+      "git_blob": "9bbbdcdd07cb01e85b10a9d41d9e2f471faca151",
+      "api_git_blob": "9bbbdcdd07cb01e85b10a9d41d9e2f471faca151",
+      "api_blob_exact": true,
+      "manifest_pin_exact": true,
+      "unchanged_v2": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/AV-RECEIPT-TEMPLATE.json",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 2591,
+      "sha256": "ea9435479b65ffda9a9ca0d2edb8046c9b804b175b0d093777f1d7f953e0830d",
+      "git_blob": "dfc30909d50c7c509e2ffa88c10464bd151b9883",
+      "api_git_blob": "dfc30909d50c7c509e2ffa88c10464bd151b9883",
+      "api_blob_exact": true,
+      "manifest_pin_exact": true,
+      "unchanged_v2": false
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/CALLER-CONTRACT.json",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 5554,
+      "sha256": "1bb2669ad6e504bbb218ee01920204aa6720d88522a55266750b2b506a68dacb",
+      "git_blob": "ae1683d1c212613da3fa6061854111c5fb26eb82",
+      "api_git_blob": "ae1683d1c212613da3fa6061854111c5fb26eb82",
+      "api_blob_exact": true,
+      "manifest_pin_exact": true,
+      "unchanged_v2": false
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/README.md",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 7292,
+      "sha256": "e0e33ab06a1d266c904fe00eb5a7773622f3f565e6d47b39aac947d0e7ae869a",
+      "git_blob": "ae6197fd1f51ae5e3b5aaec476829f899c12b643",
+      "api_git_blob": "ae6197fd1f51ae5e3b5aaec476829f899c12b643",
+      "api_blob_exact": true,
+      "manifest_pin_exact": true,
+      "unchanged_v2": false
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/CALLER-FILES.json",
+      "revision": "61346436d844a32c8375da3a960635206acd89de",
+      "bytes": 3205,
+      "sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+      "git_blob": "0d768d27a4820ab4e22ade495efa3e622a222559",
+      "api_git_blob": "0d768d27a4820ab4e22ade495efa3e622a222559",
+      "api_blob_exact": true,
+      "manifest_pin_exact": null,
+      "unchanged_v2": null
+    }
+  ],
+  "original_inputs_not_reread": true
 }

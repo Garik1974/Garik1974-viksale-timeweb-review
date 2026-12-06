@@ -2,9 +2,9 @@
   "schema": "qa7422.cleanup-static-review/v1",
   "status": "PASS",
   "scope": "STATIC_CLEANUP_BRANCHES_ONLY",
-  "readiness": "OPEN_CALLER_AV_METHOD_FIX_AND_NEW_SCAN",
-  "checked_utc": "2026-12-06T10:01:36Z",
-  "checked_msk": "2026-12-06 13:01:36 МСК",
+  "readiness": "READY_STATIC_PENDING_NEW_CALLER_AV_AND_ALL_OTHER_GATES",
+  "checked_utc": "2026-12-06T10:07:34Z",
+  "checked_msk": "2026-12-06 13:07:34 МСК",
   "review_started_msk": "2026-12-06 12:57:51 МСК",
   "environment": "Chat private GitHub connector; in-memory source/hash review only",
   "repository": "Garik1974/Garik1974-viksale-timeweb-review",
@@ -13,8 +13,8 @@
   "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
   "accepted_package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
   "acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
-  "caller_commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
-  "caller_files_sha256": "fefe83938cde813f97df48fa8ce30d5b33d8fd4985b3df098ecc166fab86cd56",
+  "caller_commit": "61346436d844a32c8375da3a960635206acd89de",
+  "caller_files_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
   "package_manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
   "base_av": "ACCEPTED_OWNER_ATTESTATION; no independent raw-log read or scan by reviewer",
   "new_caller_av": "MISSING",
@@ -187,7 +187,7 @@
   "findings": [
     {
       "id": "CLN-AV-01",
-      "status": "OPEN",
+      "status": "CLOSED",
       "severity": "PRE_ACTIVATION_GATE_FIX_REQUIRED",
       "file": "reviews/qa74-22-20261206/caller/caller.py",
       "caller_commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
@@ -197,7 +197,9 @@
       "required_change": "Sole caller author may accept an explicitly documented CLI or GUI scan method while retaining installed scanner, exact inventory, primary report pin, times, zero detection/suspicion/skip/error counters and full coverage.",
       "owner": "/root/qa22_caller",
       "root_notified": true,
-      "caller_notified": true
+      "caller_notified": true,
+      "closed_in_caller_commit": "61346436d844a32c8375da3a960635206acd89de",
+      "closure": "Unconditional nonempty command_argv removed. CLI requires actual nonempty argv strings. GUI requires factual nonempty source and null/empty argv."
     }
   ],
   "limitations": [
@@ -208,7 +210,7 @@
     "GitHub hard cancellation can prevent final receipts. Never infer cleanup PASS from job termination.",
     "Raw secret-bearing logs stay unexported, including after failure; sanitized failure evidence takes precedence."
   ],
-  "next_step": "Author-only fix CLN-AV-01; short independent diff review of final caller, then exact NEW AV scope. Root alone may activate one attempt after all gates.",
+  "next_step": "Root integrates exact final caller and this static review, freezes NEW AV inventory and obtains matching scan receipt; then all remaining preflight conditions. No launch by reviewer.",
   "prohibitions_preserved": [
     "No local filesystem or shell execution",
     "No product or accepted package changes",
@@ -218,5 +220,182 @@
     "No ACT/GROWTH",
     "No external messages"
   ],
-  "Timeweb": "HOLD"
+  "Timeweb": "HOLD",
+  "original_cleanup_review": {
+    "commit": "d9cbb4a008c709d5783f31d0edfb55b1194136c4",
+    "checked_msk": "2026-12-06 13:01:36 МСК",
+    "inputs_read_and_hashed": 24,
+    "credit": "unchanged accepted package and unchanged caller cleanup regions; not re-executed or re-reviewed in full"
+  },
+  "final_diff": {
+    "schema": "qa7422.cleanup-final-caller-diff/v1",
+    "status": "PASS",
+    "scope": "STATIC_CALLER_DIFF_ONLY",
+    "checked_utc": "2026-12-06T10:07:34Z",
+    "checked_msk": "2026-12-06 13:07:34 МСК",
+    "reviewer": "/root/qa22_cleanup",
+    "credited_cleanup_review_commit": "d9cbb4a008c709d5783f31d0edfb55b1194136c4",
+    "from_caller_commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
+    "to_caller_commit": "61346436d844a32c8375da3a960635206acd89de",
+    "caller_files_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+    "raw_caller_files_read_and_hashed": 10,
+    "all_bytes_sha256_git_blob_exact": true,
+    "all_nine_manifest_rows_exact": true,
+    "executable_changes": [
+      "caller.py AV scan method compatibility only"
+    ],
+    "unchanged_files": [
+      "bootstrap.py",
+      "workflow-template.yml",
+      "git-askpass.py",
+      "REQUEST.json",
+      "ACTIVATE-TEMPLATE.json"
+    ],
+    "caller_exact_regions": {
+      "prefix_before_scan_same": true,
+      "suffix_from_inventory_same": true
+    },
+    "finding": {
+      "id": "CLN-AV-01",
+      "status": "CLOSED",
+      "fact": "Unconditional nonempty command_argv removed. CLI requires actual nonempty argv strings. GUI requires factual nonempty source and null/empty argv."
+    },
+    "preserved_gates": [
+      "installed scanner",
+      "completed scan",
+      "exit_code integer0",
+      "threats integer0",
+      "suspicious integer0",
+      "skipped integer0",
+      "errors integer0",
+      "scanner name and definitions",
+      "started and finished times",
+      "all inventory files scanned",
+      "no exclusions/uncovered active inputs",
+      "exact NEW inventory10 paths/bytes/SHA/Gitblob/source commit",
+      "immutable primary_report commit/path/SHA",
+      "already accepted BASE AV union",
+      "private/ref/run-attempt/atomic-claim limits"
+    ],
+    "new_defects": [],
+    "runtime_executions": 0,
+    "cleanup_observed": "NOT_APPLICABLE_NO_RUNTIME_ALLOCATED",
+    "new_caller_av": "MISSING",
+    "execution_authorized": false,
+    "Timeweb": "HOLD",
+    "inputs": [
+      {
+        "path": "reviews/qa74-22-20261206/caller/caller.py",
+        "revision": "61346436d844a32c8375da3a960635206acd89de",
+        "bytes": 23235,
+        "sha256": "9156eb49dd5b57ef65e9b8a7d1e0d9ac04162a001dc968453739e78d2495c532",
+        "git_blob": "aaf60f06831dc38495a6f0a59dc2ca46dab1d1ba",
+        "api_git_blob": "aaf60f06831dc38495a6f0a59dc2ca46dab1d1ba",
+        "api_blob_exact": true,
+        "manifest_pin_exact": true,
+        "unchanged_v2": false
+      },
+      {
+        "path": "reviews/qa74-22-20261206/caller/bootstrap.py",
+        "revision": "61346436d844a32c8375da3a960635206acd89de",
+        "bytes": 10216,
+        "sha256": "96198674c802c27511a1d4890ec247e61b4d051b593a63babd15e8a6082691ba",
+        "git_blob": "487e6c6199967916ec56027b67adeafacf0a6662",
+        "api_git_blob": "487e6c6199967916ec56027b67adeafacf0a6662",
+        "api_blob_exact": true,
+        "manifest_pin_exact": true,
+        "unchanged_v2": true
+      },
+      {
+        "path": "reviews/qa74-22-20261206/caller/workflow-template.yml",
+        "revision": "61346436d844a32c8375da3a960635206acd89de",
+        "bytes": 12802,
+        "sha256": "b875470aa27ba37421daeb78f948e0122b2b9e1996cb8444ac513c57f4784f40",
+        "git_blob": "209fa3925e62e9e0b460cc79d9e72908d2a6bb8e",
+        "api_git_blob": "209fa3925e62e9e0b460cc79d9e72908d2a6bb8e",
+        "api_blob_exact": true,
+        "manifest_pin_exact": true,
+        "unchanged_v2": true
+      },
+      {
+        "path": "reviews/qa74-22-20261206/caller/git-askpass.py",
+        "revision": "61346436d844a32c8375da3a960635206acd89de",
+        "bytes": 122,
+        "sha256": "1a94ce34e17c603e0d09222be4ea402ddf53d3bd0e45b1771ef41acc0fbc2297",
+        "git_blob": "902d2b9b33e94f5d181f67bcbb5f523fe69eed86",
+        "api_git_blob": "902d2b9b33e94f5d181f67bcbb5f523fe69eed86",
+        "api_blob_exact": true,
+        "manifest_pin_exact": true,
+        "unchanged_v2": true
+      },
+      {
+        "path": "reviews/qa74-22-20261206/caller/REQUEST.json",
+        "revision": "61346436d844a32c8375da3a960635206acd89de",
+        "bytes": 801,
+        "sha256": "8d0edcf188d19993e97ada720c4fe64513f251ca12060317dfc5978fd194fd87",
+        "git_blob": "f3d8dd88d7520828dca6b8159f4b1b6e47b96fa2",
+        "api_git_blob": "f3d8dd88d7520828dca6b8159f4b1b6e47b96fa2",
+        "api_blob_exact": true,
+        "manifest_pin_exact": true,
+        "unchanged_v2": true
+      },
+      {
+        "path": "reviews/qa74-22-20261206/caller/ACTIVATE-TEMPLATE.json",
+        "revision": "61346436d844a32c8375da3a960635206acd89de",
+        "bytes": 944,
+        "sha256": "65baaa14474becac8dfa2d58c2817f98d47569d7a2cb38e0b359a35d89988fcd",
+        "git_blob": "9bbbdcdd07cb01e85b10a9d41d9e2f471faca151",
+        "api_git_blob": "9bbbdcdd07cb01e85b10a9d41d9e2f471faca151",
+        "api_blob_exact": true,
+        "manifest_pin_exact": true,
+        "unchanged_v2": true
+      },
+      {
+        "path": "reviews/qa74-22-20261206/caller/AV-RECEIPT-TEMPLATE.json",
+        "revision": "61346436d844a32c8375da3a960635206acd89de",
+        "bytes": 2591,
+        "sha256": "ea9435479b65ffda9a9ca0d2edb8046c9b804b175b0d093777f1d7f953e0830d",
+        "git_blob": "dfc30909d50c7c509e2ffa88c10464bd151b9883",
+        "api_git_blob": "dfc30909d50c7c509e2ffa88c10464bd151b9883",
+        "api_blob_exact": true,
+        "manifest_pin_exact": true,
+        "unchanged_v2": false
+      },
+      {
+        "path": "reviews/qa74-22-20261206/caller/CALLER-CONTRACT.json",
+        "revision": "61346436d844a32c8375da3a960635206acd89de",
+        "bytes": 5554,
+        "sha256": "1bb2669ad6e504bbb218ee01920204aa6720d88522a55266750b2b506a68dacb",
+        "git_blob": "ae1683d1c212613da3fa6061854111c5fb26eb82",
+        "api_git_blob": "ae1683d1c212613da3fa6061854111c5fb26eb82",
+        "api_blob_exact": true,
+        "manifest_pin_exact": true,
+        "unchanged_v2": false
+      },
+      {
+        "path": "reviews/qa74-22-20261206/caller/README.md",
+        "revision": "61346436d844a32c8375da3a960635206acd89de",
+        "bytes": 7292,
+        "sha256": "e0e33ab06a1d266c904fe00eb5a7773622f3f565e6d47b39aac947d0e7ae869a",
+        "git_blob": "ae6197fd1f51ae5e3b5aaec476829f899c12b643",
+        "api_git_blob": "ae6197fd1f51ae5e3b5aaec476829f899c12b643",
+        "api_blob_exact": true,
+        "manifest_pin_exact": true,
+        "unchanged_v2": false
+      },
+      {
+        "path": "reviews/qa74-22-20261206/caller/CALLER-FILES.json",
+        "revision": "61346436d844a32c8375da3a960635206acd89de",
+        "bytes": 3205,
+        "sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+        "git_blob": "0d768d27a4820ab4e22ade495efa3e622a222559",
+        "api_git_blob": "0d768d27a4820ab4e22ade495efa3e622a222559",
+        "api_blob_exact": true,
+        "manifest_pin_exact": null,
+        "unchanged_v2": null
+      }
+    ]
+  },
+  "open_findings": [],
+  "inputs_read_and_hashed_definition": "Historical full review24 inputs credited; followup read10 final caller files and five v2 bodies for exact diff only; accepted base not repeated."
 }

@@ -1,0 +1,418 @@
+{
+  "schema": "qa7421.adsrc.photo-static-review/v1",
+  "status": "PASS",
+  "scope": "STATIC_PHOTO_CONTRACT_ONLY",
+  "future_adsrc_status": "OPEN",
+  "checked_utc": "2026-12-06T08:24:52Z",
+  "checked_msk": "2026-12-06T11:24:52+03:00",
+  "environment": "Chat; private GitHub connector reads and in-memory JavaScript text/hash analysis; no local sandbox",
+  "private_repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "basis_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+  "private_native_snapshot_commit": "f2abefdc699747a91da7db33d3359691cbfae042",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "accepted_diagnostics": {
+    "cgi_run_id": 47625804628,
+    "browser_run_id": 47621420411,
+    "repeated": false,
+    "cgi_private_receipt_sha256": "e006217acdcc34afb97b3c4881354134648e6a59fd80a514a327677ff659533b",
+    "cgi_gate_sha256": "ab553aa2d07b76fec112ec381d80fd6dfacd5d44fa0a48e322d573829944d31d"
+  },
+  "verification": {
+    "input_files": 34,
+    "all_git_blobs_exact": true,
+    "overlay8_exact": true,
+    "native8_exact": true,
+    "sql7_contract_pins_exact": true,
+    "fixture_bytes_and_crc": true,
+    "executed_language_syntax_checks": false,
+    "new_runs": 0,
+    "sql_executions": 0,
+    "cgi_executions": 0,
+    "browser_executions": 0,
+    "product_executions": 0,
+    "local_filesystem_accesses": 0,
+    "public_repository_calls": 0,
+    "deepseek_calls": 0,
+    "timeweb_calls": 0,
+    "external_messages": 0
+  },
+  "photo_schema": {
+    "table": "vs_addad_photos",
+    "columns": {
+      "id": {
+        "type": "bigint unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      "user_id": {
+        "type": "bigint unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "file": {
+        "type": "varchar(64)",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "listing_id": {
+        "type": "bigint unsigned",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "created_at": {
+        "type": "datetime",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "position": {
+        "type": "smallint unsigned",
+        "nullable": "NO",
+        "default": "0",
+        "extra": ""
+      },
+      "rotation": {
+        "type": "smallint unsigned",
+        "nullable": "NO",
+        "default": "0",
+        "extra": ""
+      }
+    },
+    "indexes": [
+      {
+        "name": "PRIMARY",
+        "non_unique": 0,
+        "position": 1,
+        "column": "id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_listing_position",
+        "non_unique": 1,
+        "position": 1,
+        "column": "listing_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_listing_position",
+        "non_unique": 1,
+        "position": 2,
+        "column": "position",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_listing_position",
+        "non_unique": 1,
+        "position": 3,
+        "column": "id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_orphan",
+        "non_unique": 1,
+        "position": 1,
+        "column": "listing_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_orphan",
+        "non_unique": 1,
+        "position": 2,
+        "column": "created_at",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_user",
+        "non_unique": 1,
+        "position": 1,
+        "column": "user_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_user",
+        "non_unique": 1,
+        "position": 2,
+        "column": "listing_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      }
+    ],
+    "engine": "InnoDB",
+    "collation": "utf8mb4_unicode_ci",
+    "new_foreign_keys": 0,
+    "new_checks": 0,
+    "filename_unique": false,
+    "created_at_source": "native gmdate UTC; no DDL default",
+    "historical_sources": "QA20 SOURCE-PINS historical CREATE plus native publication migration; original raw DDL not reread outside private repository",
+    "full_migration_must_not_execute": true
+  },
+  "limits": {
+    "png_bytes": 99,
+    "png_sha256": "9759a7561b89b9c64c10c419338887baaad02e3742ca14b4ee2427c6b7d4638f",
+    "multipart_bytes": 263,
+    "multipart_sha256": "2f8dd57c231cea8c46fa61bb624c55ded856fe76ed25b692e9bb83ae96f5bc87",
+    "content_type": "multipart/form-data; boundary=----qa7419-photo-00000001",
+    "field": "photo",
+    "filename": "qa7419-photo.png",
+    "cgi_upload_max_bytes": 2097152,
+    "cgi_post_max_bytes": 8388608,
+    "cgi_max_files": 20,
+    "gateway_body_bytes": 65536,
+    "native_source_max_bytes": 10485760,
+    "native_max_side": 6000,
+    "native_max_pixels": 24000000,
+    "native_fallback_longest_side": 1600,
+    "native_webp_quality": 82,
+    "native_addad_photo_rate": {
+      "count": 60,
+      "seconds": 3600
+    },
+    "native_photo_fallback_rate": {
+      "count": 60,
+      "seconds": 3600
+    },
+    "native_unbound_photo_count_must_be_less_than": 100,
+    "default_photos_per_listing": 10,
+    "no_limits_raised": true,
+    "upper_limits_tested": false
+  },
+  "roles": {
+    "seller": {
+      "id": 32002,
+      "role": "user",
+      "account_type": "private",
+      "status": "active",
+      "email_verified": true,
+      "phone_verified": true,
+      "contact": "chat"
+    },
+    "staff": {
+      "id": 32003,
+      "role": "moderator",
+      "active": true,
+      "native_password_otp": true
+    },
+    "csrf": "native authenticated page token; no stored/prepared token",
+    "origin": "native exact https Host comparison",
+    "setup_mode": 0,
+    "sec_dev_code": 0,
+    "sec_sms": "off",
+    "native_policy_mutations": 0
+  },
+  "initial": {
+    "empty_tables": [
+      "ads",
+      "vs_addad_drafts",
+      "vs_listing_ext",
+      "vs_dash_ad_src",
+      "vs_addad_photos"
+    ],
+    "publication_consent_count": 0,
+    "source_today_count": 0,
+    "media_entries": 0,
+    "photo_rows_seeded": 0,
+    "source_rows_seeded": 0,
+    "source_hook_direct_calls": 0,
+    "feature_dash_enabled": true,
+    "feature_dash_sus_min_row": "ABSENT",
+    "effective_sus_min": 0,
+    "cache_table": "ABSENT; native catch/compute fallback",
+    "growth_flags": "ABSENT"
+  },
+  "sequence": [
+    {
+      "step": "schema",
+      "method": "GET",
+      "path": "/api/v7/lk/addad/schema?category_id=741302",
+      "expected": {
+        "category_id": 741302,
+        "kind": "goods",
+        "fields_count": 0,
+        "location": "goods"
+      }
+    },
+    {
+      "step": "photo",
+      "method": "POST",
+      "path": "/api/v7/lk/addad/photo",
+      "limit": 1,
+      "expected": {
+        "id": "P = native upload.id",
+        "user_id": 32002,
+        "listing_id": null,
+        "position": 0,
+        "rotation": 0,
+        "url": "/uploads/ads/new/<32 lowercase hex>.webp",
+        "photos": 1,
+        "ads": 0,
+        "drafts": 0,
+        "ext": 0,
+        "source_rows": 0,
+        "publication_consents": 0,
+        "stage_residue": 0,
+        "upload_tmp_residue": 0
+      }
+    },
+    {
+      "step": "draft",
+      "method": "POST",
+      "path": "/api/v7/lk/addad/draft",
+      "limit": 1,
+      "expected": {
+        "id": "D = native draft.id",
+        "photos": [
+          {
+            "id": "P",
+            "rot": 0
+          }
+        ],
+        "user_id": 32002,
+        "listing_id": null,
+        "kind": "draft",
+        "draft_rows": 1,
+        "source_rows": 0,
+        "publication_consents": 0
+      }
+    },
+    {
+      "step": "publish",
+      "method": "POST",
+      "path": "/api/v7/lk/addad/publish",
+      "payload": {
+        "draft_id": "D"
+      },
+      "limit": 1,
+      "expected": {
+        "id": "A = native publish.id",
+        "status": "moderation",
+        "hidden": 1,
+        "edited": false,
+        "duplicate_property_absent": true,
+        "url": "/account/ads/",
+        "term_starts": "after_approval",
+        "consent_version": "2026-10-10"
+      }
+    },
+    {
+      "step": "correlation",
+      "expected": {
+        "ads_id": "A",
+        "source_ad_id": "A",
+        "draft_listing_id": "A",
+        "ext_listing_id": "A",
+        "photo_listing_id": "A",
+        "photo_id": "P",
+        "draft_id": "D",
+        "user_id": 32002,
+        "all_native_counts": 1,
+        "photo_position": 0,
+        "photo_rotation": 0,
+        "photos_unchanged": true,
+        "published_at": null,
+        "expires_at": null,
+        "first_published_at": null,
+        "source_created_in_native_request_window": true,
+        "network_hash_bytes": 8
+      }
+    }
+  ],
+  "identity_rule": "P, D and A refer to distinct entities; numeric equality between D and A is allowed. Only A is advertisement id.",
+  "p59": {
+    "path": "/admin2/",
+    "role": "moderator",
+    "native_ui_click": true,
+    "endpoint": "GET /admin2/api/dash?action=today",
+    "native_today_requests": 1,
+    "data_status_suspicious": "ok",
+    "sus_uid": [
+      {
+        "kind": "uid",
+        "uid": 32002,
+        "n": 1,
+        "name": "Покупатель Т."
+      }
+    ],
+    "sus_ip": [
+      {
+        "kind": "net",
+        "net": "<first four lower-case hex of SQL net_h>…",
+        "n": 1,
+        "accounts": 1
+      }
+    ],
+    "sql_uid_groups": 1,
+    "sql_network_groups": 1,
+    "dom_card": "Много объявлений с одной сети или одного аккаунта",
+    "dom_labels": [
+      "один аккаунт",
+      "одна сеть"
+    ],
+    "dom_values": [
+      "1 объявл.",
+      "1 объявл."
+    ],
+    "dom_captions": [
+      "ID 32002 · Покупатель Т.",
+      "Сеть <first four lower-case hex>… · аккаунтов: 1"
+    ],
+    "screenshots": "source-card before/after; strict label/value/caption/geometry; redacted failure artifacts",
+    "geometry_tolerance_css_px": 0.25,
+    "other_metrics_accepted": false,
+    "ads_today_and_ads_moder": "recorded only; not asserted by selected probe"
+  },
+  "findings": [
+    {
+      "id": "F-PHOTO-01",
+      "severity": "PRELAUNCH_MANIFEST_GATE",
+      "status": "REQUIRES_FINAL_ASSEMBLY_REVIEW",
+      "finding": "Pinned historical QA17 FIXTURE-INPUTS remains photo-free and differs from current DRAFT_DATA; historical SOURCE-MAP scenario also describes photos=[]/excluded media upload. These historical inventories must not be presented as the exact future request.",
+      "resolution": "Integrator supplies explicit CURRENT-SCENARIO-CONTRACT that supersedes the old example, while preserving historical fixture bytes/hash and selected runtime DRAFT_DATA.",
+      "sent_to_integrator": true
+    }
+  ],
+  "future_gates": [
+    "Final assembly binds exact eight overlay inputs, unchanged native originals and gate/profile",
+    "Current scenario contract explicitly binds photo P and exact DRAFT_DATA, superseding historical photo-free example",
+    "Short browser subtree is independently reviewed; legacy PHP/DB/root guards remain intact",
+    "Fresh own database metadata, roles, legal edition, initial zero states, paths and closed local delivery are verified before any scenario mutation",
+    "Exactly one photo, one draft, one publish; no retries, manual source/photographic row seed or duplicate hook",
+    "Full private coordinator/manifest/request and all new patches receive independent final review; no trigger in this stage"
+  ],
+  "classification": {
+    "PASS": "Measured future one-shot native chain matches all SQL/API/DOM and source-photo relations and completes its owned cleanup.",
+    "FAIL": "Completed native operation produces a measured business/semantic mismatch; keep actual values safely and do not retry.",
+    "BLOCKED": "Input/version/environment/schema/permission/path/transport/capture/cleanup gate fails or evidence is incomplete; stop before further mutation.",
+    "current": "PASS_STATIC_CONTRACT; future full ADSRC OPEN"
+  },
+  "scope_exclusions": [
+    "No full listing form/preview UI claim",
+    "No HTTP GET of generated WebP",
+    "No independent WebP decode claim",
+    "No limit-boundary testing",
+    "No production DDL completeness claim",
+    "No ACT/GROWTH or moderation approval execution"
+  ],
+  "next_owner": "Integrator, followed by independent final package reviewer",
+  "next_step": "Apply the explicit current scenario contract and all assembly gates; seal final private package without triggering it.",
+  "timeweb": "HOLD"
+}

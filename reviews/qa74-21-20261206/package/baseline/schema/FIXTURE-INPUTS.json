@@ -1,0 +1,86 @@
+{
+  "schema": "viksale.qa7417.synthetic-inputs/v1",
+  "provenance": "RECONSTRUCTED_FROM_PINNED_SOURCES_AND_ACCEPTED_CHAT_CONTRACT",
+  "qa7415_full_raw_text_available": false,
+  "seller": {
+    "user_id": 32002,
+    "role": "user",
+    "account_type": "private",
+    "status": "active",
+    "email_verified": true,
+    "native_masked_name": "Покупатель Т."
+  },
+  "staff": {
+    "admin_id": 32003,
+    "role": "moderator",
+    "native_password_and_own_login_otp": true,
+    "baseline_pass_scope_unchanged": [
+      "shop_orders"
+    ]
+  },
+  "category": {
+    "root_id": 741301,
+    "leaf_id": 741302,
+    "root_slug": "qa7415-goods",
+    "leaf_slug": "qa7415-item",
+    "kind_expected": "goods",
+    "fields_expected": []
+  },
+  "geography": {
+    "country_id": 741501,
+    "city_id": 741502,
+    "city_name": "QA7415 Тестоград",
+    "same_id_in_legacy_and_geo": true,
+    "lat": null,
+    "lng": null,
+    "status": {
+      "country": "active",
+      "city": 1,
+      "suggest_off": 0
+    }
+  },
+  "legal": {
+    "slug": "publication-consent",
+    "version": "2026-10-10",
+    "body_sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25",
+    "published_at": "2026-10-10 00:00:00",
+    "effective_at": "2026-10-10 00:00:00",
+    "accept_mode": "accept",
+    "audience": "all",
+    "type": "ORIGINAL_STATIC_LEGAL_REFERENCE",
+    "fictional_source_constant": false,
+    "body_is_not_customer_or_production_row": true
+  },
+  "tariff": {
+    "key": "tariff.listing_days.default",
+    "mysql_json_type": "INTEGER",
+    "value": 30
+  },
+  "draft_request": {
+    "data": {
+      "category_id": 741302,
+      "title": "Тестовый предмет QA7415",
+      "description": "Вымышленный товар для проверки публикации в изолированной среде.",
+      "price": 100,
+      "cond": "new",
+      "contact": "chat",
+      "consent": true,
+      "photos": [],
+      "f": {},
+      "location": {
+        "mode": "goods",
+        "city": "QA7415 Тестоград",
+        "address": "ул. Учебная, д. 1",
+        "visibility": "area",
+        "save_address": false
+      }
+    }
+  },
+  "publish_request": {
+    "draft_id": "NATIVE_RETURNED_DRAFT_ID_ONLY"
+  },
+  "event_rows_preseeded": false,
+  "maximum_native_draft_posts": 1,
+  "maximum_native_publish_posts": 1,
+  "no_optional_media_or_save_address": true
+}

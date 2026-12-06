@@ -1,0 +1,51 @@
+{
+  "schema": "viksale.qa7419.file-ownership/v1",
+  "created_utc": "2026-12-06 07:04:14 UTC",
+  "maximum_parallel_subagents": 3,
+  "assignments": [
+    {
+      "agent": "/root/qa19_harness",
+      "wave": 1,
+      "write_scope": "qa74-19/harness/",
+      "rights": "SOLE_EXECUTABLE_HARNESS_EDITOR"
+    },
+    {
+      "agent": "/root/qa19_verify",
+      "wave": 1,
+      "write_scope": "qa74-19/verify/",
+      "rights": "REPORTS_ONLY"
+    },
+    {
+      "agent": "/root/qa19_photo",
+      "wave": 1,
+      "write_scope": "qa74-19/adsrc/",
+      "rights": "REPORTS_AND_SYNTHETIC_PNG_DATA_ONLY"
+    },
+    {
+      "agent": "/root/qa19_growth",
+      "wave": 2,
+      "write_scope": "qa74-19/growth/",
+      "rights": "REPORTS_ONLY"
+    },
+    {
+      "agent": "/root/qa19_release",
+      "wave": 2,
+      "write_scope": "qa74-19/release/",
+      "rights": "REPORTS_ONLY"
+    },
+    {
+      "agent": "/root",
+      "wave": 0,
+      "write_scope": "qa74-19/integration/",
+      "rights": "INTEGRATION_REPORTS_PUBLICATION_AND_ONE_TRIGGER_ONLY_NO_HARNESS_EDITS"
+    }
+  ],
+  "candidate": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "timeweb": "HOLD",
+  "product_changes": 0,
+  "full_adsrc_runs": 0,
+  "growth_runs": 0,
+  "act_runs": 0,
+  "allowed_diagnostic_runs": 1
+}

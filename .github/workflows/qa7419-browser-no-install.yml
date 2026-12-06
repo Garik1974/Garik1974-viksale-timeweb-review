@@ -1,0 +1,38 @@
+name: QA74-19 isolated browser diagnostic without installations
+
+on:
+  push:
+    branches: [main]
+    paths: ['qa7419-requests/**']
+
+permissions:
+  contents: write
+
+jobs:
+  qa7419:
+    name: QA74-19 one browser-only diagnostic
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Check out the exact diagnostic request revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - name: Check installed tools and run one isolated empty-page diagnostic
+        id: execute_tasks
+        env:
+          QA7419_EVENT_BEFORE: ${{ github.event.before }}
+        run: python3 uploads/qa7419-browser-20261206-001/dispatch.py
+      - name: Publish only safe diagnostic results to a private result branch
+        if: always()
+        env:
+          CLOUD_SANDBOX_EXECUTION_OUTCOME: ${{ steps.execute_tasks.outcome }}
+        run: python3 sandbox/publish_results.py
+      - name: Retain safe diagnostic artifacts
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cloud-sandbox-task-results-${{ github.run_id }}
+          path: cloud-sandbox-output/
+          if-no-files-found: warn
+          retention-days: 90

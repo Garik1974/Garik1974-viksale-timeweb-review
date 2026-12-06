@@ -1,0 +1,181 @@
+{
+  "schema": "viksale.qa7419.static-review/v1",
+  "status": "PASS",
+  "reviewed_msk": "2026-12-06T10:05:31.919511+03:00",
+  "checks": [
+    {
+      "name": "syntax_compile_without_import",
+      "pass": true,
+      "details": "4 Python files; no subprocess, browser, SQL or PHP execution"
+    },
+    {
+      "name": "webdriver_byte_identity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "installed_versions_and_environment_preserved",
+      "pass": true,
+      "details": {
+        "IMAGE": {
+          "ImageOS": "ubuntu24",
+          "ImageVersion": "20261129.29.1",
+          "RUNNER_OS": "Linux",
+          "RUNNER_ARCH": "X64"
+        },
+        "VERSIONS": {
+          "chrome": "Google Chrome 158.0.8127.88",
+          "chromedriver": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})",
+          "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+          "python": "Python 3.12.3"
+        }
+      }
+    },
+    {
+      "name": "own_page_and_product_pins_preserved",
+      "pass": true,
+      "details": {
+        "blank_sha256": "ce8268c2aec98c1884ff350b2e2890e5df32ea8c8bbe166947ed3b0dc2c72f24",
+        "blank_bytes": 103
+      }
+    },
+    {
+      "name": "preserved_namespace_members",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "preserved_drain_namespace",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "preserved_driver_log_projection",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "preserved_run",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "preserved_safe_error",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "preserved_save",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "preserved_signal_stop",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "same_limits",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "short_path_lengths",
+      "pass": true,
+      "details": {
+        "browser_tmpdir_bytes": 32,
+        "profile_bytes": 40,
+        "runtime_bytes": 30,
+        "root_bytes": 19
+      }
+    },
+    {
+      "name": "all_owned_path_guards",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "driver_private_env_and_paths",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "explicit_path_guard_phases",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "one_browser_constructor_one_own_navigation_one_dom",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "one_fresh_request_first_push_no_retries",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "namespace_and_empty_env_unchanged",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "strict_cleanup_and_safe_output",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "isolated_new_workflow_trigger",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "same_actions_and_publisher",
+      "pass": true,
+      "details": null
+    }
+  ],
+  "files": [
+    {
+      "path": "diagnostic.py",
+      "bytes": 37710,
+      "sha256": "c35c3a7934d53ad299b7bd9af2bbf68e6f910ef5231bd0a039d8d874d40782b0",
+      "git_blob": "9857574981a40bf6f8e8fb53db2cc46e35f98efd",
+      "old_sha256": "c559efa13c3ed8624030b9b6774c504b40164a3588d684cd6fbc1f19edee5ebe",
+      "same_bytes": false
+    },
+    {
+      "path": "driver_launch.py",
+      "bytes": 1445,
+      "sha256": "0865130563455acaa953f3979640bf547ab9f03daca84e0e4dcf4a4da14d8b36",
+      "git_blob": "fe51460e97e3a19f4f70f86b0bc0beafbca30ed9",
+      "old_sha256": "cc44b8722b67dd71494718d1fdba78e654b374b21bf13ffe4e064004040f6cf1",
+      "same_bytes": false
+    },
+    {
+      "path": "webdriver.py",
+      "bytes": 18998,
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+      "git_blob": "2735eab0835e72bf88a350ca0d93e77867d96f1a",
+      "old_sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+      "same_bytes": true
+    },
+    {
+      "path": "dispatch.py",
+      "bytes": 10408,
+      "sha256": "222fbe7aac0eea11e98eb00a73c1de1cb50b9db2445f61af04b7cd5a24249486",
+      "git_blob": "8bc11e87386815dfcc9ff71c558e9e877ea6c341",
+      "old_sha256": "90457c05f70b195e10afcd31cabc045573aa3a7e15094195ca1a1bbe84544302",
+      "same_bytes": false
+    },
+    {
+      "path": "workflow.yml",
+      "bytes": 1269,
+      "sha256": "66bbc7450f55719d8c681b09fce28fd1a76d19d7f0971b32ca7f8beee9f59d89",
+      "git_blob": "a9fbfd469e47218a228982d1a1e88263a1f37db8",
+      "old_sha256": "f67c86bed19dcd0b2e101735b99fdba049e285a933e04fef0595a16ebdf44823",
+      "same_bytes": false
+    }
+  ],
+  "runtime_executed": false
+}

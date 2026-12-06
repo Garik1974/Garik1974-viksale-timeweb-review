@@ -1,0 +1,462 @@
+--- qa74-18/browser/diagnostic.py
++++ qa74-19/harness/diagnostic.py
+@@ -1,8 +1,8 @@
+-"""One isolated QA7418 ChromeDriver diagnostic. Standard library only.
++"""One isolated QA7419 ChromeDriver diagnostic. Standard library only.
+ 
+ No product source, database, authentication, fixtures or application endpoint
+ is loaded. Enter coordinator only inside a fresh network namespace, as root,
+-with a credential-free environment. Worker keeps the QA7417 browser path shape.
++with a credential-free environment. Worker uses the QA7419 short owned browser path shape.
+ """
+ from __future__ import annotations
+ 
+@@ -19,6 +19,7 @@
+ import shutil
+ import signal
+ import ssl
++import stat
+ import subprocess
+ import sys
+ import tempfile
+@@ -29,9 +30,9 @@
+ BASELINE_SHA256 = '4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d'
+ CANDIDATE = '869d56919c50f5c4c6a6ab443ed977cff8d6d767'
+ UPSTREAM = '00d76fdd0c078e675ad673cdfffe02339e819c48'
+-REFERENCE_EXECUTION = 'bd2965e9009e79192bbe2863d47a20a228ecf404'
+-REFERENCE_RESULT = '2d391a367e331149f18fb9677e4abf989e967465'
+-REFERENCE_SUMMARY = '29be55d76bd8f7ee756483194b1b7047f17d1522'
++REFERENCE_EXECUTION = '6e2dc311522e8305cd711ef172ac9b3177df3975'
++REFERENCE_RESULT = 'c53c182875c8bd8c999e2400a143ebfd22b81919'
++REFERENCE_SUMMARY = 'bd6051c75488d3ebeac6e4f2aa791387661ce0ba'
+ HOST = 'qa746-shop.example.test'
+ PAGE_PATH = '/__qa7418_blank.html'
+ BLANK = b'<!doctype html><html><head><meta charset="utf-8"><title>QA7418_EMPTY</title></head><body></body></html>'
+@@ -117,6 +118,29 @@
+         time.sleep(.05)
+     return {'residual_processes_before_cleanup': len(before),
+             'forced_kill_count': len(forced), 'remaining_processes': len(namespace_members(ns))}
++
++
++def owned_directory_receipt(path, scope):
++    """Check only this run's canonical directory chain; do not follow symlinks."""
++    need(path.is_absolute() and scope.is_absolute()
++         and re.fullmatch(r'/tmp/q19-[A-Za-z0-9_-]{8}', str(scope)) is not None
++         and scope.parent == Path('/tmp') and scope.parent.resolve() == scope.parent
++         and not scope.parent.is_symlink() and path.is_relative_to(scope), 'OWNED_PATH_SCOPE')
++    chain = [scope]
++    current = scope
++    for part in path.relative_to(scope).parts:
++        current = current / part
++        chain.append(current)
++    for component in chain:
++        value = component.lstat()
++        need(stat.S_ISDIR(value.st_mode) and not stat.S_ISLNK(value.st_mode)
++             and value.st_uid == os.geteuid() and value.st_mode & 0o777 == 0o700,
++             'OWNED_DIRECTORY_TYPE_OWNER_MODE')
++    need(path.resolve(strict=True) == path, 'OWNED_DIRECTORY_CANONICAL')
++    value = path.lstat()
++    return {'uid': value.st_uid, 'gid': value.st_gid, 'mode': '0700',
++            'no_symlink_in_owned_chain': True, 'canonical': True,
++            'checked_owned_components': len(chain), 'path_bytes': len(os.fsencode(path))}
+ 
+ 
+ def driver_log_projection(path):
+@@ -167,9 +191,9 @@
+     signal.signal(signal.SIGTERM, signal_stop)
+     signal.signal(signal.SIGINT, signal_stop)
+     start = time.monotonic()
+-    report = {'schema': 'viksale.qa7418.browser-diagnostic/v1', 'status': 'BLOCKED',
++    report = {'schema': 'viksale.qa7419.browser-diagnostic/v1', 'status': 'BLOCKED',
+               'started_utc': now(), 'checkout_commit': args.commit, 'candidate_commit': CANDIDATE,
+-              'upstream_commit': UPSTREAM, 'reference_run_id': 47613284132,
++              'upstream_commit': UPSTREAM, 'reference_run_id': 47619294827,
+               'reference_execution_commit': REFERENCE_EXECUTION, 'reference_result_commit': REFERENCE_RESULT,
+               'environment': 'EXISTING_UBUNTU_NATIVE_HEADED_CHROME_XVFB_LOOPBACK_NAMESPACE',
+               'baseline_webdriver_sha256': BASELINE_SHA256,
+@@ -181,12 +205,13 @@
+                   'Instrument raw WebDriver command boundaries; original implementation bytes unchanged',
+                   'Exec adapter enables ALL ChromeDriver log only in owned temporary directory',
+                   'Use own empty TLS loopback page instead of product CGI; no database or application is loaded'],
+-              'path_shape_preserved_from_qa7417': True}
++              'path_shape_preserved_from_qa7417': False,
++              'only_functional_delta_from_qa7418': 'SHORT_OWNED_RUNTIME_TMPDIR_PROFILE_PATHS_WITH_MATCHING_GUARDS'}
+     runtime = server = server_thread = browser = None
+     baseline = None
+     def checkpoint():
+-        save(args.out / 'QA7418-BROWSER-PHASES.json', {
+-            'schema': 'viksale.qa7418.browser-phase-checkpoint/v1',
++        save(args.out / 'QA7419-BROWSER-PHASES.json', {
++            'schema': 'viksale.qa7419.browser-phase-checkpoint/v1',
+             'checkout_commit': args.commit, 'candidate_commit': CANDIDATE,
+             'observed_utc': now(), 'active_phase': report['active_phase'],
+             'last_failed_phase': report.get('last_failed_phase'),
+@@ -195,10 +220,11 @@
+             'phases': report['phases'],
+         })
+     try:
+-        root = Path(os.environ.get('QA7418_OWNED_ROOT', '/nonexistent'))
++        root = Path(os.environ.get('QA7419_OWNED_ROOT', '/nonexistent'))
+         need(os.geteuid() == 0 and root.is_dir() and not root.is_symlink()
+-             and re.fullmatch(r'/tmp/qa743-shop-qa7417-owned-[A-Za-z0-9_-]{8}/runtime', str(root)) is not None,
++             and re.fullmatch(r'/tmp/q19-[A-Za-z0-9_-]{8}/r', str(root)) is not None,
+              'OWNED_RUNTIME_ROOT_REQUIRED')
++        report['owned_root'] = owned_directory_receipt(root, root.parent)
+         display = os.environ.get('DISPLAY', '')
+         authority = Path(os.environ.get('XAUTHORITY', '/nonexistent'))
+         need(re.fullmatch(r':[0-9]+(?:\.0)?', display) is not None, 'HEADED_DISPLAY_REQUIRED')
+@@ -209,7 +235,9 @@
+         need(args.chromedriver == '/usr/bin/chromedriver', 'EXISTING_DRIVER_PATH_PIN')
+         report['input_hashes'] = {name: sha((HERE / name).read_bytes())
+                                   for name in ('diagnostic.py', 'driver_launch.py', 'webdriver.py')}
+-        report['xauthority'] = {'owned': True, 'mode': '0600', 'under_runtime_root': True,
++        authority_parent = owned_directory_receipt(authority.parent, root.parent)
++        report['xauthority'] = {'owned': True, 'uid': authority.stat().st_uid, 'mode': '0600', 'under_runtime_root': True,
++                                'parent_chain': authority_parent,
+                                 'display_number': int(display[1:].split('.')[0])}
+         spec = importlib.util.spec_from_file_location('qa7417_webdriver_baseline', HERE / 'webdriver.py')
+         baseline = importlib.util.module_from_spec(spec)
+@@ -224,8 +252,12 @@
+                 if path == '/status':
+                     phase = 'CHROMEDRIVER_READINESS'
+                 elif path == '/session':
++                    report['active_phase'] = 'WEBDRIVER_SESSION_PATH_PREFLIGHT'
++                    checkpoint()
++                    report['path_observations']['browser_ownership_before_session'] = owned_directory_receipt(self.private, root.parent)
++                    need(not (self.private / 'profile').exists() and not (self.private / 'profile').is_symlink(),
++                         'FRESH_BROWSER_PROFILE_REQUIRED')
+                     phase = 'WEBDRIVER_NEW_SESSION'
+-                    report['browser_session_attempts'] += 1
+                 elif path.endswith('/goog/cdp/execute'):
+                     phase = 'CDP_' + payload['cmd'].replace('.', '_')
+                 elif method == 'DELETE':
+@@ -244,6 +276,9 @@
+                 checkpoint()
+                 tick = time.monotonic()
+                 try:
++                    if phase == 'WEBDRIVER_NEW_SESSION':
++                        report['browser_session_attempts'] += 1
++                        checkpoint()
+                     value = super().raw(method, path, payload, timeout)
+                     row['status'] = 'PASS'
+                     if phase != 'WEBDRIVER_DELETE_SESSION':
+@@ -272,19 +307,26 @@
+                     report['safe_driver_log'] = driver_log_projection(private / 'chromedriver-diagnostic.log')
+                 return result
+ 
+-        runtime = Path(tempfile.mkdtemp(prefix='qa7417-runtime-', dir=root))
++        runtime = Path(tempfile.mkdtemp(prefix='w-', dir=root))
+         runtime.chmod(0o700)
+         (runtime / 'tmp').mkdir(mode=0o700)
+-        browser_path = runtime / 'browser-customer'
++        browser_path = runtime / 'b'
++        runtime_ownership = owned_directory_receipt(runtime, root.parent)
++        need(not browser_path.exists() and not browser_path.is_symlink(), 'FRESH_BROWSER_DIRECTORY_REQUIRED')
++        need(len(os.fsencode(browser_path)) <= 32 and len(os.fsencode(browser_path / 'profile')) <= 40,
++             'SHORT_BROWSER_PATH_BOUND')
+         report['path_observations'] = {
+-            'owned_root_shape': '/tmp/qa743-shop-qa7417-owned-<8>/runtime',
+-            'runtime_shape': '<owned-root>/qa7417-runtime-<8>',
+-            'browser_shape': '<runtime>/browser-customer',
++            'owned_root_shape': '/tmp/q19-<8>/r',
++            'runtime_shape': '<owned-root>/w-<8>',
++            'browser_shape': '<runtime>/b',
+             'browser_tmpdir_equals_private': True,
+             'runtime_bytes': len(os.fsencode(runtime)),
+             'browser_tmpdir_bytes': len(os.fsencode(browser_path)),
+             'profile_bytes': len(os.fsencode(browser_path / 'profile')),
+             'path_length_failure_claimed_without_log': False,
++            'runtime_ownership': runtime_ownership,
++            'fresh_browser_directory_before_constructor': True,
++            'maximum_browser_tmpdir_bytes': 32, 'maximum_profile_bytes': 40,
+         }
+         report['active_phase'] = 'OWN_LOOPBACK_TLS_SETUP'
+         cert = runtime / 'tls.crt'
+@@ -350,6 +392,9 @@
+             spawn['duration_ms'] = round((datetime.fromisoformat(spawn['finished_utc']) -
+                                          datetime.fromisoformat(spawn['started_utc'])).total_seconds() * 1000, 3)
+             checkpoint()
++        report['active_phase'] = 'BROWSER_PROFILE_OWNERSHIP_CHECK'
++        checkpoint()
++        report['path_observations']['profile_ownership_after_session'] = owned_directory_receipt(browser.private / 'profile', root.parent)
+         report['negotiated_versions'] = browser.versions
+         report['initialization_command_errors'] = browser.command_errors
+         browser.goto(PAGE_PATH)
+@@ -398,8 +443,11 @@
+             except Exception as error:
+                 cleanup['tls_server_error_type'] = type(error).__name__
+         if runtime is not None:
+-            report['safe_driver_log'] = driver_log_projection(runtime / 'browser-customer' / 'chromedriver-diagnostic.log')
++            report['safe_driver_log'] = driver_log_projection(runtime / 'b' / 'chromedriver-diagnostic.log')
+             try:
++                cleanup['runtime_scope_rechecked_before_removal'] = owned_directory_receipt(runtime, root.parent)
++                need(shutil.rmtree.avoids_symlink_attacks, 'FD_SAFE_RMTREE_REQUIRED')
++                cleanup['fd_safe_rmtree'] = True
+                 cleanup['owned_descendants_before_removal'] = sum(1 for _ in runtime.rglob('*'))
+                 shutil.rmtree(runtime)
+                 cleanup['owned_runtime_removed'] = not runtime.exists()
+@@ -420,7 +468,7 @@
+         report['finished_msk'] = msk(report['finished_utc'])
+         report['duration_ms'] = round((time.monotonic() - start) * 1000, 3)
+         checkpoint()
+-        save(args.out / 'QA7418-BROWSER.json', report)
++        save(args.out / 'QA7419-BROWSER.json', report)
+     return {'PASS': 0, 'FAIL': 1, 'BLOCKED': 2}[report['status']]
+ 
+ 
+@@ -429,9 +477,9 @@
+     signal.signal(signal.SIGTERM, signal_stop)
+     signal.signal(signal.SIGINT, signal_stop)
+     started = time.monotonic()
+-    report = {'schema': 'viksale.qa7418.browser-execution/v1', 'status': 'BLOCKED',
++    report = {'schema': 'viksale.qa7419.browser-execution/v1', 'status': 'BLOCKED',
+               'started_utc': now(), 'checkout_commit': args.commit, 'candidate_commit': CANDIDATE,
+-              'upstream_commit': UPSTREAM, 'reference_run_id': 47613284132,
++              'upstream_commit': UPSTREAM, 'reference_run_id': 47619294827,
+               'reference_summary_commit': REFERENCE_SUMMARY, 'timeweb_admission': 'HOLD_UNCHANGED',
+               'installations': 0, 'product_code_loaded': False, 'sql_statements': 0,
+               'selected_diagnostics': ['BROWSER-EMPTY-PAGE-01'], 'browser_worker_launches': 0}
+@@ -471,12 +519,16 @@
+         need(args.chrome == '/usr/bin/google-chrome' and args.chromedriver == '/usr/bin/chromedriver',
+              'SAME_INSTALLED_BROWSER_PATHS_REQUIRED')
+         need(sha((HERE / 'webdriver.py').read_bytes()) == BASELINE_SHA256, 'BASELINE_WEBDRIVER_PIN')
+-        owned = Path(tempfile.mkdtemp(prefix='qa743-shop-qa7417-owned-', dir='/tmp'))
++        owned = Path(tempfile.mkdtemp(prefix='q19-', dir='/tmp'))
+         owned.chmod(0o700)
+         package = owned / 'package'
+         package.mkdir(mode=0o700)
+-        root = owned / 'runtime'
++        root = owned / 'r'
+         root.mkdir(mode=0o700)
++        report['owned_root'] = owned_directory_receipt(owned, owned)
++        report['runtime_root'] = owned_directory_receipt(root, owned)
++        report['package_root'] = owned_directory_receipt(package, owned)
++        need(shutil.rmtree.avoids_symlink_attacks, 'FD_SAFE_RMTREE_REQUIRED')
+         hashes = {}
+         for name in ('diagnostic.py', 'driver_launch.py', 'webdriver.py'):
+             raw = (HERE / name).read_bytes()
+@@ -485,7 +537,7 @@
+             (package / name).chmod(0o500 if name == 'driver_launch.py' else 0o400)
+         report['input_hashes'] = hashes
+         report['worker_environment'] = 'ENV_I_PLUS_OWNED_TMPDIR_XVFB_DISPLAY_XAUTHORITY'
+-        child_env = {**ENV, 'TMPDIR': str(root), 'QA7418_OWNED_ROOT': str(root)}
++        child_env = {**ENV, 'TMPDIR': str(root), 'QA7419_OWNED_ROOT': str(root)}
+         argv = [args.xvfb_run, '-a', '-s', '-screen 0 1280x900x24 -nolisten tcp',
+                 '/usr/bin/python3', '-I', '-B', str(package / 'diagnostic.py'), '--worker',
+                 '--out', str(args.out), '--commit', args.commit, '--chrome', args.chrome,
+@@ -505,7 +557,7 @@
+             except subprocess.TimeoutExpired:
+                 os.killpg(CURRENT.pid, signal.SIGKILL)
+                 report['worker_exit_code'] = CURRENT.wait(timeout=5)
+-        primary = args.out / 'QA7418-BROWSER.json'
++        primary = args.out / 'QA7419-BROWSER.json'
+         need(primary.is_file() and not primary.is_symlink() and primary.stat().st_size < 200000,
+              'BROWSER_PRIMARY_REQUIRED')
+         value = json.loads(primary.read_bytes())
+@@ -548,8 +600,17 @@
+         if ns and ns != args.outer_netns:
+             report['namespace_cleanup'] = drain_namespace(ns)
+         if owned is not None:
+-            report['runtime_paths_before_outer_cleanup'] = len(list((owned / 'runtime').iterdir())) if (owned / 'runtime').is_dir() else 0
+-            shutil.rmtree(owned, ignore_errors=True)
++            try:
++                report['owned_scope_rechecked_before_removal'] = owned_directory_receipt(owned, owned)
++                if (owned / 'r').exists():
++                    report['runtime_scope_rechecked_before_outer_removal'] = owned_directory_receipt(owned / 'r', owned)
++                    report['runtime_paths_before_outer_cleanup'] = len(list((owned / 'r').iterdir()))
++                else:
++                    report['runtime_paths_before_outer_cleanup'] = 0
++                need(shutil.rmtree.avoids_symlink_attacks, 'FD_SAFE_RMTREE_REQUIRED')
++                shutil.rmtree(owned)
++            except Exception as error:
++                report['owned_cleanup_error_type'] = type(error).__name__
+         report['owned_package_and_runtime_removed'] = owned is None or not owned.exists()
+         report['raw_logs_private_keys_profiles_exported'] = False
+         clean = report.get('namespace_cleanup', {})
+@@ -563,8 +624,8 @@
+         report['finished_msk'] = msk(report['finished_utc'])
+         report['duration_ms'] = round((time.monotonic() - started) * 1000, 3)
+         if args.out.is_dir():
+-            save(args.out / 'QA7418-BROWSER-EXECUTION.json', report)
+-            allowed = {'QA7418-BROWSER.json', 'QA7418-BROWSER-EXECUTION.json', 'QA7418-BROWSER-PHASES.json'}
++            save(args.out / 'QA7419-BROWSER-EXECUTION.json', report)
++            allowed = {'QA7419-BROWSER.json', 'QA7419-BROWSER-EXECUTION.json', 'QA7419-BROWSER-PHASES.json'}
+             exported = []
+             try:
+                 for path in args.out.iterdir():
+@@ -581,15 +642,15 @@
+                 report['output_audit'] = {'status': 'PASS', 'files': sorted(path.name for path in exported),
+                                           'file_owner_returned_to_output_directory_owner': True,
+                                           'output_directory_owner_changed': False}
+-                save(args.out / 'QA7418-BROWSER-EXECUTION.json', report)
+-                os.chown(args.out / 'QA7418-BROWSER-EXECUTION.json', *output_owner)
++                save(args.out / 'QA7419-BROWSER-EXECUTION.json', report)
++                os.chown(args.out / 'QA7419-BROWSER-EXECUTION.json', *output_owner)
+             except Exception as error:
+                 report['status'] = 'BLOCKED'
+                 report['reason'] = 'OUTPUT_AUDIT_FAILED'
+                 report['output_audit'] = {'status': 'BLOCKED', 'error_type': type(error).__name__}
+-                save(args.out / 'QA7418-BROWSER-EXECUTION.json', report)
++                save(args.out / 'QA7419-BROWSER-EXECUTION.json', report)
+                 if output_owner is not None:
+-                    os.chown(args.out / 'QA7418-BROWSER-EXECUTION.json', *output_owner)
++                    os.chown(args.out / 'QA7419-BROWSER-EXECUTION.json', *output_owner)
+     print(json.dumps({'status': report['status'], 'diagnostics': report['browser_worker_launches'], 'installations': 0}))
+     return {'PASS': 0, 'FAIL': 1, 'BLOCKED': 2}[report['status']]
+ 
+--- qa74-18/browser/driver_launch.py
++++ qa74-19/harness/driver_launch.py
+@@ -1,5 +1,5 @@
+ #!/usr/bin/python3 -I
+-"""QA7418 driver exec adapter: only the diagnostic log destination changes.
++"""QA7419 driver exec adapter: only the diagnostic log destination changes.
+ 
+ Chrome flags, explicit child environment, process group and cwd remain those of
+ the pinned QA7417 Browser constructor. This is diagnostic harness, not product.
+@@ -7,6 +7,7 @@
+ import os
+ from pathlib import Path
+ import re
++import stat
+ import sys
+ 
+ args = sys.argv[1:]
+@@ -15,12 +16,20 @@
+     len(args) == 4
+     and re.fullmatch(r'--port=[0-9]{1,5}', args[0]) is not None
+     and args[1:] == ['--allowed-ips=127.0.0.1', '--log-level=OFF', '--log-path=/dev/null']
+-    and re.fullmatch(r'/tmp/qa743-shop-qa7417-owned-[A-Za-z0-9_-]{8}/runtime/qa7417-runtime-[A-Za-z0-9_-]{8}/browser-customer', str(private)) is not None
+-    and private.stat().st_uid == os.geteuid()
+-    and private.stat().st_mode & 0o777 == 0o700
++    and re.fullmatch(r'/tmp/q19-[A-Za-z0-9_-]{8}/r/w-[A-Za-z0-9_-]{8}/b', str(private)) is not None
++    and os.environ.get('TMPDIR') == str(private)
++    and len(os.fsencode(private)) <= 32
++    and len(os.fsencode(private / 'profile')) <= 40
++    and private.resolve(strict=True) == private
++    and not (private / 'profile').exists() and not (private / 'profile').is_symlink()
+ )
+ if not allowed:
+     raise SystemExit(73)
++for path in (private, private.parent, private.parent.parent, private.parent.parent.parent):
++    value = path.lstat()
++    if not (stat.S_ISDIR(value.st_mode) and not stat.S_ISLNK(value.st_mode)
++            and value.st_uid == os.geteuid() and value.st_mode & 0o777 == 0o700):
++        raise SystemExit(73)
+ os.execv('/usr/bin/chromedriver', [
+     '/usr/bin/chromedriver', *args[:2], '--log-level=ALL',
+     '--log-path=' + str(private / 'chromedriver-diagnostic.log'),
+--- qa74-18/integration/dispatch.py
++++ qa74-19/harness/dispatch.py
+@@ -1,4 +1,4 @@
+-"""One QA7418 browser-only no-install diagnostic; no Cloud Agent inbox job."""
++"""One QA7419 browser-only no-install diagnostic; no Cloud Agent inbox job."""
+ from __future__ import annotations
+ from datetime import datetime, timezone
+ import hashlib
+@@ -24,7 +24,7 @@
+     'openssl':'OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)',
+     'python':'Python 3.12.3',
+ }
+-OUTPUTS = {'QA7418-BROWSER.json','QA7418-BROWSER-PHASES.json','QA7418-BROWSER-EXECUTION.json'}
++OUTPUTS = {'QA7419-BROWSER.json','QA7419-BROWSER-PHASES.json','QA7419-BROWSER-EXECUTION.json'}
+ PRIVATE_KEYS = {'session_id','sessionId','session_token','password','cookie','cookies','authorization',
+                 'csrf','request_body','response_body','headers','private_key','raw_log','VS_STAT_KEY'}
+ 
+@@ -71,7 +71,7 @@
+            'ip':shutil.which('ip',path=ENV['PATH']) or '', 'xvfb-run':'/usr/bin/xvfb-run',
+            'Xvfb':'/usr/bin/Xvfb','xauth':'/usr/bin/xauth','sudo':'/usr/bin/sudo'}
+     result={'status':'BLOCKED','scope':'READ_ONLY_INSTALLED_BROWSER_COMPONENTS','components':{},
+-            'image':{key:os.environ.get(key) for key in IMAGE},'previous_run':47613284132,
++            'image':{key:os.environ.get(key) for key in IMAGE},'previous_run':47619294827,
+             'installations':0,'downloads':0,'browser_launched':False}
+     for key,path in paths.items():
+         result['components'][key]={'path':path,'exists':bool(path and Path(path).is_file() and os.access(path,os.X_OK))}
+@@ -88,7 +88,7 @@
+     return result
+ 
+ def main():
+-    report={'schema':'viksale.qa7418.no-install-dispatch/v1','status':'BLOCKED','started_utc':now(),
++    report={'schema':'viksale.qa7419.no-install-dispatch/v1','status':'BLOCKED','started_utc':now(),
+             'candidate_commit':CANDIDATE,'installations':0,'database_statements':0,
+             'product_code_loaded':False,'timeweb_requests':0,'external_notifications':0,'payments':0,
+             'timeweb_admission':'HOLD_UNCHANGED','browser_diagnostic_invocations':0,
+@@ -97,16 +97,18 @@
+     OUT.mkdir(mode=0o700,exist_ok=True)
+     need(not OUT.is_symlink() and not any(OUT.iterdir()),'EMPTY_OWNED_OUTPUT_REQUIRED')
+     try:
+-        commit=run(['git','rev-parse','HEAD']);before=os.environ.get('QA7418_EVENT_BEFORE','')
++        commit=run(['git','rev-parse','HEAD']);before=os.environ.get('QA7419_EVENT_BEFORE','')
+         need(os.environ.get('GITHUB_EVENT_NAME')=='push' and os.environ.get('GITHUB_RUN_ATTEMPT')=='1','FIRST_PUSH_ATTEMPT_ONLY')
+         need(re.fullmatch(r'[a-f0-9]{40}',commit) and commit==os.environ.get('GITHUB_SHA'),'CHECKOUT_SHA')
+         need(re.fullmatch(r'[a-f0-9]{40}',before) and before!='0'*40,'BEFORE_SHA')
+-        lines=run(['git','diff','--name-status',before,commit,'--','qa7418-requests/']).splitlines()
++        lines=run(['git','diff','--name-status',before,commit]).splitlines()
+         need(len(lines)==1 and lines[0].startswith('A\t'),'ONE_NEW_DIAGNOSTIC_REQUEST')
+         request_path=lines[0].split('\t')[1]
+-        need(request_path=='qa7418-requests/qa7418-browser-20261206-001.json','EXACT_REQUEST_PATH')
++        need(request_path=='qa7419-requests/qa7419-browser-20261206-001.json','EXACT_REQUEST_PATH')
+         request=json.loads((ROOT/request_path).read_bytes())
+-        need(request['schema']=='viksale.qa7418.browser-request/v1' and request['candidate_commit']==CANDIDATE
++        need(request['preparation_commit']==before and request['maximum_attempts']==1
++             and request['automatic_retries']==0,'REVIEWED_PREPARATION_ONE_ATTEMPT_ONLY')
++        need(request['schema']=='viksale.qa7419.browser-request/v1' and request['candidate_commit']==CANDIDATE
+              and request['selected_diagnostics']==['BROWSER-EMPTY-PAGE-01'],'BROWSER_ONLY_REQUEST')
+         need(set(request['inputs'])=={'dispatch.py','diagnostic.py','driver_launch.py','webdriver.py'},'EXACT_DIAGNOSTIC_INPUTS')
+         for name,pin in request['inputs'].items():
+@@ -135,7 +137,7 @@
+         report['coordinator_exit_code']=process.returncode
+         need(len(output)<=4096,'BOUNDED_COORDINATOR_STDOUT')
+         report['output_audit']=audit()
+-        primary=OUT/'QA7418-BROWSER-EXECUTION.json'
++        primary=OUT/'QA7419-BROWSER-EXECUTION.json'
+         need(primary.is_file(),'DIAGNOSTIC_COORDINATOR_RECEIPT_REQUIRED')
+         value=json.loads(primary.read_bytes())
+         need(value['checkout_commit']==commit and value['candidate_commit']==CANDIDATE
+@@ -154,10 +156,10 @@
+                 try: os.killpg(process.pid,signal.SIGKILL);process.wait(timeout=5)
+                 except Exception: pass
+         report['finished_utc']=now()
+-        write('QA7418-NO-INSTALL-CAPABILITIES.json',report)
++        write('QA7419-NO-INSTALL-CAPABILITIES.json',report)
+         write('summary.json',{'status':{'PASS':'success','FAIL':'failure','BLOCKED':'blocked'}[report['status']],
+-                              'qa7418_status':report['status'],'installations':0})
+-        (OUT/'summary.md').write_text('# QA74-18 browser-only diagnostic\n\n'+report['status']+'\n')
++                              'qa7419_status':report['status'],'installations':0})
++        (OUT/'summary.md').write_text('# QA74-19 browser-only diagnostic\n\n'+report['status']+'\n')
+     print(json.dumps({'status':report['status'],'diagnostics':report['browser_diagnostic_invocations'],'installations':0}))
+     return {'PASS':0,'FAIL':1,'BLOCKED':2}[report['status']]
+ 
+--- qa74-18/integration/workflow.yml
++++ qa74-19/harness/workflow.yml
+@@ -1,16 +1,16 @@
+-name: QA74-18 isolated browser diagnostic without installations
++name: QA74-19 isolated browser diagnostic without installations
+ 
+ on:
+   push:
+     branches: [main]
+-    paths: ['qa7418-requests/**']
++    paths: ['qa7419-requests/**']
+ 
+ permissions:
+   contents: write
+ 
+ jobs:
+-  qa7418:
+-    name: QA74-18 one browser-only diagnostic
++  qa7419:
++    name: QA74-19 one browser-only diagnostic
+     runs-on: ubuntu-24.04
+     timeout-minutes: 8
+     steps:
+@@ -21,8 +21,8 @@
+       - name: Check installed tools and run one isolated empty-page diagnostic
+         id: execute_tasks
+         env:
+-          QA7418_EVENT_BEFORE: ${{ github.event.before }}
+-        run: python3 uploads/qa7418-browser-20261206-001/dispatch.py
++          QA7419_EVENT_BEFORE: ${{ github.event.before }}
++        run: python3 uploads/qa7419-browser-20261206-001/dispatch.py
+       - name: Publish only safe diagnostic results to a private result branch
+         if: always()
+         env:

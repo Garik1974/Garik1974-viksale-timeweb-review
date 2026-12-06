@@ -1,0 +1,79 @@
+{
+  "schema": "viksale.qa7419.owner-instruction-review/v1",
+  "observed_utc": "2026-12-06 07:04:14 UTC",
+  "review_repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "base_commit": "bd6051c75488d3ebeac6e4f2aa791387661ce0ba",
+  "repository_private": true,
+  "default_branch": "main",
+  "read_write_access_confirmed": true,
+  "public_instruction_commit": "4b1a8de227e5c833debc79666fb4e8e75ea74f8c",
+  "documents": [
+    {
+      "path": "CHATGPT_INSTRUCTIONS.md",
+      "ref": "4b1a8de227e5c833debc79666fb4e8e75ea74f8c",
+      "sha": "225aab8bec8d205f186af02f1e6f21dbd52eb8ab",
+      "same_as_installed": true
+    },
+    {
+      "path": "docs/TASK_SUBMISSION_PROTOCOL.md",
+      "ref": "4b1a8de227e5c833debc79666fb4e8e75ea74f8c",
+      "sha": "3f4124d043c60a3ead7913158bf4ebd0d0b3c872",
+      "same_as_installed": true
+    },
+    {
+      "path": "docs/SITE_HANDLER_INTEGRATION.md",
+      "ref": "4b1a8de227e5c833debc79666fb4e8e75ea74f8c",
+      "sha": "106ef79b52fe7b06f0bab221855bb1198b851a44",
+      "same_as_installed": true
+    },
+    {
+      "path": "docs/AI_SITE_OPERATIONS_RU.md",
+      "ref": "4b1a8de227e5c833debc79666fb4e8e75ea74f8c",
+      "sha": "13be9e24a7cdd7e889656170908c0ecfc8a9b542",
+      "same_as_installed": true
+    }
+  ],
+  "installation": {
+    "git_blob": "c799e396fcf762a3122c09ede616a3f3708cf042",
+    "source": {
+      "commit": "4b1a8de227e5c833debc79666fb4e8e75ea74f8c",
+      "version": "1.0.0-rc.10",
+      "repository": "dbnz1978-netizen/cloud-sandbox-app",
+      "channel": "candidate",
+      "branch": "main"
+    },
+    "declared_files": 70
+  },
+  "existing_setup": {
+    "workflow_id": 441262557,
+    "run_id": 47400711572,
+    "head_sha": "8f223bb1e7863765ff812cc8c824deefa31c5240",
+    "status": "completed",
+    "conclusion": "success",
+    "created_utc": "2026-12-04T18:43:15Z",
+    "finished_utc": "2026-12-04T18:45:04Z",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47400711572"
+  },
+  "selected_scope": "ONE_EXISTING_NO_INSTALL_LINUX_NETWORK_NAMESPACE_EMPTY_PAGE_DIAGNOSTIC",
+  "applicable_controls": [
+    "Read current owner instructions and exact target repository",
+    "Preserve installed distribution and publisher",
+    "Unique request ID uploaded after independently reviewed inputs",
+    "Exactly one run; no automatic retries",
+    "Read completed run and immutable primary result branch; verify bytes/hashes",
+    "No secrets, production data, installation, Site Handler, external delivery or payments"
+  ],
+  "not_applicable": {
+    "site_handler_preflight": "No hosting/site handler requests or product loaded; user requests Timeweb HOLD.",
+    "persistent_browser_profiles": "Disposable empty profile only, never persisted/exported.",
+    "windows_inbox_queue": "User requested narrow repair of existing isolated Linux diagnostic, not a Cloud Agent Windows queue job."
+  },
+  "additional_setup_runs": 0,
+  "timeweb_state": "HOLD",
+  "publisher": {
+    "path": "sandbox/publish_results.py",
+    "git_blob": "86759eb554fcef99bd1e7e564ff45dd5bbf813cd",
+    "changed": false
+  },
+  "status": "PASS_APPLICABLE_READ_ONLY_GATES"
+}

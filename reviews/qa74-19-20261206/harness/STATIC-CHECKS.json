@@ -1,0 +1,83 @@
+{
+  "schema": "viksale.qa7419.browser-static-checks/v1",
+  "status": "PASS",
+  "scope": "STATIC_PARSE_BYTES_AND_PATH_STRINGS_ONLY",
+  "observed_utc": "2026-12-06T07:05:34.651560+00:00",
+  "observed_msk": "2026-12-06T10:05:34.651560+03:00",
+  "checks": [
+    {
+      "name": "AST_COMPILE_diagnostic.py",
+      "status": "PASS",
+      "modules_executed": false
+    },
+    {
+      "name": "AST_COMPILE_driver_launch.py",
+      "status": "PASS",
+      "modules_executed": false
+    },
+    {
+      "name": "AST_COMPILE_webdriver.py",
+      "status": "PASS",
+      "modules_executed": false
+    },
+    {
+      "name": "AST_COMPILE_dispatch.py",
+      "status": "PASS",
+      "modules_executed": false
+    },
+    {
+      "name": "WEBDRIVER_BYTES_AND_ALL_CHROME_FLAGS_CAPABILITIES_CDP_TIMEOUTS",
+      "status": "PASS",
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d"
+    },
+    {
+      "name": "VERSION_AND_IMAGE_PINS_UNCHANGED",
+      "status": "PASS",
+      "versions": {
+        "chrome": "Google Chrome 158.0.8127.88",
+        "chromedriver": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})",
+        "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+        "python": "Python 3.12.3"
+      },
+      "image": {
+        "ImageOS": "ubuntu24",
+        "ImageVersion": "20261129.29.1",
+        "RUNNER_OS": "Linux",
+        "RUNNER_ARCH": "X64"
+      }
+    },
+    {
+      "name": "EXACT_OWN_EMPTY_PAGE_AND_BASELINE_PINS_PRESERVED",
+      "status": "PASS",
+      "fixture_sha256": "ce8268c2aec98c1884ff350b2e2890e5df32ea8c8bbe166947ed3b0dc2c72f24",
+      "bytes": 103
+    },
+    {
+      "name": "CONSISTENT_SHORT_PATH_SHAPE_AND_NEGATIVE_STRINGS",
+      "status": "PASS",
+      "runtime_bytes": 30,
+      "browser_tmpdir_bytes": 32,
+      "profile_bytes": 40,
+      "filesystem_resources_created": false
+    },
+    {
+      "name": "WORKFLOW_ONLY_NEW_TASK_NAMES_TRIGGER_PATH_AND_INPUT_PATH",
+      "status": "PASS",
+      "old_workflows_edited": false
+    },
+    {
+      "name": "WORKER_180_SECONDS_AND_COORDINATOR_240_SECONDS_PRESERVED",
+      "status": "PASS"
+    }
+  ],
+  "browser_sessions_started": 0,
+  "sql_statements": 0,
+  "product_loaded": false,
+  "owner_instruction_applicability_gate": {
+    "status": "PASS_APPLICABLE_READ_ONLY_GATES",
+    "source": "qa74-19/integration/OWNER-INSTRUCTION-REVIEW.json",
+    "sha256": "b73dd5465b1e05abf2849da3fee01ce9ecae9ab5f139fa56470728c580b9fbf3",
+    "read_by_executor": true,
+    "new_setup_executed": false
+  }
+}

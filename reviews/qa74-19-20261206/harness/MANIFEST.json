@@ -1,0 +1,103 @@
+{
+  "schema": "viksale.qa7419.browser-package-manifest/v1",
+  "status": "PASS_STATIC_AND_INDEPENDENT_LOCAL_REVIEW_PENDING_REMOTE_READBACK",
+  "prepared_utc": "2026-12-06T07:05:34.651560+00:00",
+  "prepared_msk": "2026-12-06T10:05:34.651560+03:00",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "reference_summary_commit": "bd6051c75488d3ebeac6e4f2aa791387661ce0ba",
+  "reference_result_commit": "c53c182875c8bd8c999e2400a143ebfd22b81919",
+  "reference_run_id": 47619294827,
+  "sole_harness_editor": "/root/qa19_harness",
+  "trigger_owner": "/root",
+  "diagnostic_executed": false,
+  "runtime_inputs": [
+    "dispatch.py",
+    "diagnostic.py",
+    "driver_launch.py",
+    "webdriver.py"
+  ],
+  "files": [
+    {
+      "path": "diagnostic.py",
+      "remote_path": "uploads/qa7419-browser-20261206-001/diagnostic.py",
+      "bytes": 37710,
+      "sha256": "c35c3a7934d53ad299b7bd9af2bbf68e6f910ef5231bd0a039d8d874d40782b0",
+      "git_blob_sha1": "9857574981a40bf6f8e8fb53db2cc46e35f98efd",
+      "source": "qa74-18/browser/diagnostic.py",
+      "source_sha256": "c559efa13c3ed8624030b9b6774c504b40164a3588d684cd6fbc1f19edee5ebe",
+      "changed": true
+    },
+    {
+      "path": "driver_launch.py",
+      "remote_path": "uploads/qa7419-browser-20261206-001/driver_launch.py",
+      "bytes": 1445,
+      "sha256": "0865130563455acaa953f3979640bf547ab9f03daca84e0e4dcf4a4da14d8b36",
+      "git_blob_sha1": "fe51460e97e3a19f4f70f86b0bc0beafbca30ed9",
+      "source": "qa74-18/browser/driver_launch.py",
+      "source_sha256": "cc44b8722b67dd71494718d1fdba78e654b374b21bf13ffe4e064004040f6cf1",
+      "changed": true
+    },
+    {
+      "path": "webdriver.py",
+      "remote_path": "uploads/qa7419-browser-20261206-001/webdriver.py",
+      "bytes": 18998,
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+      "git_blob_sha1": "2735eab0835e72bf88a350ca0d93e77867d96f1a",
+      "source": "qa74-18/browser/webdriver.py",
+      "source_sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+      "changed": false
+    },
+    {
+      "path": "dispatch.py",
+      "remote_path": "uploads/qa7419-browser-20261206-001/dispatch.py",
+      "bytes": 10408,
+      "sha256": "222fbe7aac0eea11e98eb00a73c1de1cb50b9db2445f61af04b7cd5a24249486",
+      "git_blob_sha1": "8bc11e87386815dfcc9ff71c558e9e877ea6c341",
+      "source": "qa74-18/integration/dispatch.py",
+      "source_sha256": "90457c05f70b195e10afcd31cabc045573aa3a7e15094195ca1a1bbe84544302",
+      "changed": true
+    },
+    {
+      "path": "workflow.yml",
+      "remote_path": ".github/workflows/qa7419-browser-no-install.yml",
+      "bytes": 1269,
+      "sha256": "66bbc7450f55719d8c681b09fce28fd1a76d19d7f0971b32ca7f8beee9f59d89",
+      "git_blob_sha1": "a9fbfd469e47218a228982d1a1e88263a1f37db8",
+      "source": "qa74-18/integration/workflow.yml",
+      "source_sha256": "f67c86bed19dcd0b2e101735b99fdba049e285a933e04fef0595a16ebdf44823",
+      "changed": true
+    }
+  ],
+  "request_template": "REQUEST-TEMPLATE.json",
+  "future_request_path": "qa7419-requests/qa7419-browser-20261206-001.json",
+  "request_preparation_commit_pending": true,
+  "publishing_rule": "Publish files WITHOUT request; sole executor fills concrete request after root provides prep commit and independent reviewer accepts. Root alone publishes exactly one new request commit.",
+  "independent_review": "qa74-19/verify/STATIC-REVIEW.json",
+  "documentation_files": [
+    {
+      "path": "README.md",
+      "bytes": 9215,
+      "sha256": "3c8a8f264adb7aeb2bddc22c284a0a8cbe87bb89b8a4b316960ecdb57c18d9dc",
+      "git_blob_sha1": "9e77f1db3eb28bafebf93c2e4b021a1762479391"
+    },
+    {
+      "path": "STATIC-CHECKS.json",
+      "bytes": 2576,
+      "sha256": "7e471a818f5ee953d10ff208c6ace086fe0f997412f576fb3350216bc9c52ed9",
+      "git_blob_sha1": "350da7d1efa12281b6bae43406768b02806dfb1b"
+    },
+    {
+      "path": "DELTA.patch",
+      "bytes": 26649,
+      "sha256": "f3f4453465009c9a5cf72b5eed9b9c5c645fa83025c568c92d97e56b12f0ba72",
+      "git_blob_sha1": "18dfc86f76f5be4b44ed122a90d66b25397b0e66"
+    },
+    {
+      "path": "REQUEST-TEMPLATE.json",
+      "bytes": 904,
+      "sha256": "80d320295b9552ce45fa18628f5a9828c594753829e2c8647ac72bc04c46730e",
+      "git_blob_sha1": "bd703b87efb550d072f58eaff46b82fa35a4e957"
+    }
+  ]
+}

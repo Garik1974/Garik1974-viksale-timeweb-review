@@ -1,0 +1,383 @@
+--- QA7411/browser_probe.py
++++ QA7412/browser_probe.py
+@@ -1,4 +1,4 @@
+-"""QA74-11 ACT: observe existing native event -> SQL -> P59 response -> widgets.
++"""QA74-12 ACT: observe existing native event -> SQL -> P59 response -> widgets.
+ 
+ Called only after root's immutable customer_login and staff_login helpers.
+ No authentication/session injection, native-function call, SQL write, fetch,
+@@ -164,6 +164,299 @@
+ """
+ 
+ 
++# QA74-12 capture-only helpers. Native DOM, viewport and application state remain unchanged.
++CAPTURE_TOLERANCE = .25
++CAPTURE_INSET = 2
++
++CAPTURE_READ_HELPERS = r"""
++const qaNorm=s=>String(s||'').replace(/\s+/g,' ').trim();
++const qaNumeric=s=>/^(?:0|[1-9][0-9]{0,8})$/.test(String(s||'').replace(/[\s\u00a0\u202f]/g,''));
++const qaCaption=s=>s==='за последние 5 минут'||s==='зарегистрированные, сегодня'||/^гостей (?:0|[1-9][0-9]{0,8}) · вошедших (?:0|[1-9][0-9]{0,8})$/.test(qaNorm(s));
++const qaRect=e=>{const r=e.getBoundingClientRect();return {x:r.x+scrollX,y:r.y+scrollY,width:r.width,height:r.height};};
++const qaFinite=r=>r&&['x','y','width','height'].every(k=>Number.isFinite(r[k]))&&r.x>=0&&r.y>=0&&r.x<10000&&r.y<10000&&r.width>=1&&r.width<=2000&&r.height>=1&&r.height<=1000;
++const qaViewport=()=>({width:innerWidth,height:innerHeight,client_width:document.documentElement.clientWidth,client_height:document.documentElement.clientHeight,
++ scroll_x:scrollX,scroll_y:scrollY,dpr:devicePixelRatio,visual_width:visualViewport?visualViewport.width:innerWidth,
++ visual_height:visualViewport?visualViewport.height:innerHeight,visual_x:visualViewport?visualViewport.offsetLeft:0,
++ visual_y:visualViewport?visualViewport.offsetTop:0,visual_scale:visualViewport?visualViewport.scale:1});
++const qaLocate=w=>{const out={};for(const key of Object.keys(w)){const hits=Array.from(document.querySelectorAll('.vd-today .vd-tiles .vd-tile')).filter(t=>qaNorm(t.querySelector('.vd-tile__l')?.textContent)===w[key]);if(hits.length===1)out[key]=hits[0];}return out;};
++const qaRawSafe=s=>!qaNorm(s)||Object.values(arguments[0]).includes(qaNorm(s))||qaNumeric(s)||qaCaption(s);
++function qaItem(tile,key,wanted){
++ const empty={key,present:false,label:null,value:null,caption:null,rect:null,text_allowed:false,contents_metric_only:false,redacted_fields:[]};
++ if(!tile||!tile.isConnected)return empty;
++ const label=tile.querySelector('.vd-tile__l'),value=tile.querySelector('.vd-tile__v'),caption=tile.querySelector('.vd-tile__s');
++ if(!label||!value||!caption)return empty;
++ const raw={label:qaNorm(label.textContent),value:value.textContent.trim(),caption:caption.textContent.trim()};
++ const allowed={label:Object.values(wanted).includes(raw.label),value:qaNumeric(raw.value),caption:qaCaption(raw.caption)};
++ const item={key,present:true,rect:qaRect(tile),text_allowed:Object.values(allowed).every(Boolean),contents_metric_only:true,redacted_fields:[]};
++ for(const field of ['label','value','caption']){item[field]=allowed[field]?raw[field]:null;if(!allowed[field])item.redacted_fields.push(field);}
++ const leaves=[label,value,caption],walker=document.createTreeWalker(tile,NodeFilter.SHOW_TEXT);
++ while(walker.nextNode()){const n=walker.currentNode;if(qaNorm(n.textContent)&&!leaves.some(e=>e.contains(n)))item.contents_metric_only=false;}
++ if(tile.querySelector('input,textarea,select,img,picture,canvas,video,audio,iframe,object,embed,foreignObject'))item.contents_metric_only=false;
++ for(const e of [tile,...tile.querySelectorAll('*')]){
++  const cs=getComputedStyle(e);
++  if(/url\s*\(/i.test(cs.backgroundImage||''))item.contents_metric_only=false;
++  for(const pseudo of ['::before','::after']){const c=getComputedStyle(e,pseudo).content;if(c&&!['none','normal','""',"''"].includes(c))item.contents_metric_only=false;}
++ }
++ return item;
++}
++function qaSnapshot(nodes,wanted){
++ const tiles={};for(const key of Object.keys(wanted))tiles[key]=qaItem(nodes[key],key,wanted);
++ return {tiles,viewport:qaViewport(),scope_ok:location.pathname==='/admin2/'&&location.search===''&&document.querySelector('[data-vd-root]')?.getAttribute('data-role')==='moderator',
++  document_complete:document.readyState==='complete',fonts_loaded:!document.fonts||document.fonts.status==='loaded'};
++}
++const qaClose=(a,b)=>a&&b&&['x','y','width','height'].every(k=>Number.isFinite(a[k])&&Number.isFinite(b[k])&&Math.abs(a[k]-b[k])<.25);
++const qaTextEqual=(a,b)=>a&&b&&['label','value','caption'].every(k=>a[k]===b[k]);
++function qaGeometryAnimations(nodes){
++ let count=0;
++ for(const a of document.getAnimations()){
++  if(!['running','pending'].includes(a.playState)&&!a.pending)continue;
++  const target=a.effect&&a.effect.target;
++  if(!target||!Object.values(nodes).some(t=>t&&(t===target||t.contains(target)||target.contains?.(t))))continue;
++  let frames=[];try{frames=a.effect.getKeyframes();}catch{return 1;}
++  if(frames.some(f=>Object.keys(f).some(k=>/^(?:transform|translate|scale|rotate|width|height|minWidth|maxWidth|minHeight|maxHeight|top|left|right|bottom|margin.*|padding.*|font.*|lineHeight|letterSpacing|wordSpacing|grid.*|flex.*)$/.test(k))))count++;
++ }
++ return count;
++}
++function qaPrivacy(snapshot,nodes,key,clip){
++ const item=snapshot.tiles[key],tile=nodes[key],reasons=[];
++ if(!snapshot.scope_ok)reasons.push('LOCATION_OR_ROLE');
++ if(!item||!item.present||!item.text_allowed||!item.contents_metric_only)reasons.push('NON_METRIC_CONTENT');
++ if(!qaFinite(item?.rect)||!qaFinite(clip))reasons.push('INVALID_BOUNDS');
++ else{
++  const r=item.rect,v=snapshot.viewport;
++  if(!(clip.x>=r.x+1&&clip.y>=r.y+1&&clip.x+clip.width<=r.x+r.width-1&&clip.y+clip.height<=r.y+r.height-1))reasons.push('CLIP_OUTSIDE_METRIC_INTERIOR');
++  if(!(v.dpr===1&&v.visual_scale===1&&v.visual_x===0&&v.visual_y===0&&clip.x>=v.scroll_x&&clip.y>=v.scroll_y&&clip.x+clip.width<=v.scroll_x+Math.min(v.width,v.client_width,v.visual_width)&&clip.y+clip.height<=v.scroll_y+Math.min(v.height,v.client_height,v.visual_height)))reasons.push('CLIP_OUTSIDE_EXISTING_VIEWPORT');
++  if(tile){
++   let collisions=0;
++   for(const e of document.querySelectorAll('body *')){
++    if(e===tile||tile.contains(e)||e.contains(tile))continue;
++    const r=e.getBoundingClientRect();if(r.width<=0||r.height<=0)continue;
++    const cs=getComputedStyle(e);if(cs.display==='none'||cs.visibility==='hidden'||Number(cs.opacity)===0)continue;
++    if(r.left+scrollX<clip.x+clip.width&&r.right+scrollX>clip.x&&r.top+scrollY<clip.y+clip.height&&r.bottom+scrollY>clip.y)collisions++;
++   }
++   if(collisions)reasons.push('UNRELATED_ELEMENT_OVERLAP');
++  }
++ }
++ return {safe:reasons.length===0,reasons};
++}
++"""
++
++LAYOUT_READY = CAPTURE_READ_HELPERS + r"""
++const wanted=arguments[0],expected=arguments[1],done=arguments[arguments.length-1],nodes=qaLocate(wanted);
++Object.defineProperty(window,'__qa7412ACTNodes',{value:nodes,configurable:true});
++const began=performance.now();let ended=false,frame=0,streak=0,anchor=null,last=null,first=null,changes=0,raf=null,timer=null;
++const extents={},failureFields=[];
++function finish(status,reason){if(ended)return;ended=true;if(raf!==null)cancelAnimationFrame(raf);clearTimeout(timer);
++ done({status,reason,elapsed_ms:performance.now()-began,observations:frame,required_stable_frames:3,stable_frames:streak,
++  tolerance_css_px:.25,fixed_sleep_used:false,first,last,geometry_transition_observations:changes,
++  failure_fields:failureFields,observed_rect_extents:extents});}
++function tick(){if(ended)return;frame++;const s=qaSnapshot(nodes,wanted);if(!first)first=s;last=s;
++ for(const k of Object.keys(wanted)){
++  const t=s.tiles[k];
++  for(const field of ['present','text_allowed','contents_metric_only'])if(!t[field])failureFields.push({metric:k,field,expected:true,observed:t[field]});
++  if(qaFinite(t.rect)){extents[k]=extents[k]||{};for(const field of ['x','y','width','height']){
++   const e=extents[k][field]||(extents[k][field]={minimum:t.rect[field],maximum:t.rect[field]});e.minimum=Math.min(e.minimum,t.rect[field]);e.maximum=Math.max(e.maximum,t.rect[field]);}}
++  else failureFields.push({metric:k,field:'rect',expected:'FINITE_SCOPED_BOUNDS',observed:null});
++ }
++ if(!s.scope_ok)failureFields.push({metric:null,field:'scope_ok',expected:true,observed:false});
++ if(failureFields.length)return finish('BLOCKED','ACT_CAPTURE_LAYOUT_UNSAFE');
++ for(const k of Object.keys(wanted)){
++  const t=s.tiles[k],e=expected[k];
++  for(const field of ['label','value','caption']){
++   const observed=field==='value'?t.value.replace(/[\s\u00a0\u202f]/g,''):field==='caption'?qaNorm(t.caption):t.label;
++   if(observed!==e[field])failureFields.push({metric:k,field,expected:e[field],observed:t[field]});
++  }
++ }
++ if(failureFields.length)return finish('BLOCKED','ACT_METRIC_CHANGED_DURING_LAYOUT_READINESS');
++ const geometricallySame=anchor&&Object.keys(wanted).every(k=>qaClose(anchor.tiles[k].rect,s.tiles[k].rect))&&JSON.stringify(anchor.viewport)===JSON.stringify(s.viewport);
++ const eligible=s.document_complete&&s.fonts_loaded&&qaGeometryAnimations(nodes)===0;
++ if(eligible&&geometricallySame)streak++;else{if(anchor&&!geometricallySame)changes++;anchor=s;streak=eligible?1:0;}
++ if(streak>=3)return finish('PASS',null);
++ if(performance.now()-began>=8000)return finish('BLOCKED','ACT_CAPTURE_LAYOUT_NOT_STABLE');
++ raf=requestAnimationFrame(tick);
++}
++timer=setTimeout(()=>finish('BLOCKED','ACT_CAPTURE_LAYOUT_NOT_STABLE'),8000);raf=requestAnimationFrame(tick);
++"""
++
++CAPTURE_BEGIN = CAPTURE_READ_HELPERS + r"""
++const wanted=arguments[0],key=arguments[1],refresh=arguments[2]===true;
++if(window.__qa7412ACTCapture)return {status:'BLOCKED',reason:'ACT_CAPTURE_GUARD_ALREADY_ACTIVE'};
++const old=window.__qa7412ACTNodes||{},located=qaLocate(wanted);
++const nodes=refresh?Object.fromEntries(Object.keys(wanted).map(k=>[k,old[k]?.isConnected?old[k]:located[k]])):(window.__qa7412ACTNodes||located),before=qaSnapshot(nodes,wanted),r=before.tiles[key]?.rect;
++const clip=qaFinite(r)?{x:r.x+2,y:r.y+2,width:r.width-4,height:r.height-4}:null;
++const initial=qaPrivacy(before,nodes,key,clip);
++if(!initial.safe)return {status:'BLOCKED',reason:'ACT_CAPTURE_PRIVACY_PRECHECK',before,clip,privacy:initial};
++const guard={nodes,key,wanted,clip,before,last:before,count:0,mutation_count:0,violations:new Set(),geometry_changed:false,viewport_changed:false,transient_fields:new Set(),raf:null,observer:null};
++function sample(){const s=qaSnapshot(nodes,wanted);guard.count++;guard.last=s;for(const reason of qaPrivacy(s,nodes,key,clip).reasons)guard.violations.add(reason);
++ if(JSON.stringify(s.viewport)!==JSON.stringify(before.viewport)){guard.viewport_changed=true;guard.violations.add('VIEWPORT_CHANGED');}
++ if(!qaClose(before.tiles[key].rect,s.tiles[key].rect))guard.geometry_changed=true;
++ for(const field of ['label','value','caption'])if(before.tiles[key][field]!==s.tiles[key][field])guard.transient_fields.add(field);
++}
++function inspect(records){guard.mutation_count+=records.length;
++ for(const m of records){
++  const tile=nodes[key],target=m.target.nodeType===Node.ELEMENT_NODE?m.target:m.target.parentElement;
++  if(!tile||!target||!(tile===target||tile.contains(target))){guard.violations.add('OUTSIDE_MUTATION_DURING_CAPTURE');continue;}
++  if(m.type==='characterData'&&!qaRawSafe(m.oldValue))guard.violations.add('UNSAFE_TRANSIENT_TEXT');
++  if(m.type==='childList')for(const removed of m.removedNodes){if(!qaRawSafe(removed.textContent))guard.violations.add('UNSAFE_REMOVED_CONTENT');}
++ }
++ if(records.length)sample();
++}
++guard.observer=new MutationObserver(inspect);guard.observer.observe(document.documentElement,{subtree:true,childList:true,attributes:true,characterData:true,characterDataOldValue:true});
++guard.sample=sample;guard.inspect=inspect;
++function tick(){sample();guard.raf=requestAnimationFrame(tick);}guard.raf=requestAnimationFrame(tick);
++Object.defineProperty(window,'__qa7412ACTCapture',{value:guard,configurable:true});
++return {status:'PASS',before,clip,privacy:initial};
++"""
++
++CAPTURE_END = CAPTURE_READ_HELPERS + r"""
++const g=window.__qa7412ACTCapture;if(!g)return {status:'BLOCKED',reason:'ACT_CAPTURE_GUARD_MISSING'};
++g.inspect(g.observer.takeRecords());g.sample();g.observer.disconnect();cancelAnimationFrame(g.raf);delete window.__qa7412ACTCapture;
++return {status:'PASS',after:g.last,observations:g.count,mutation_count:g.mutation_count,
++ privacy:{safe:g.violations.size===0,reasons:Array.from(g.violations)},geometry_changed:g.geometry_changed,
++ viewport_changed:g.viewport_changed,transient_changed_fields:Array.from(g.transient_fields)};
++"""
++
++
++def _metric_changes(before, after):
++    changes = []
++    for field in ('label', 'value', 'caption'):
++        if before.get(field) != after.get(field):
++            changes.append({'field': field, 'before': before.get(field), 'after': after.get(field),
++                            'fails_strict_comparison': True})
++    a, b = before.get('rect') or {}, after.get('rect') or {}
++    for field in ('x', 'y', 'width', 'height'):
++        av, bv = a.get(field), b.get(field)
++        if av != bv:
++            delta = bv - av if type(av) in (int, float) and type(bv) in (int, float) else None
++            changes.append({'field': 'rect.' + field, 'before': av, 'after': bv, 'delta_css_px': delta,
++                            'fails_strict_comparison': delta is None or abs(delta) >= CAPTURE_TOLERANCE})
++    for field in ('present', 'text_allowed', 'contents_metric_only'):
++        if field in after and after.get(field) is not True:
++            changes.append({'field': field, 'before': before.get(field, True), 'after': after.get(field),
++                            'fails_strict_comparison': True})
++    return changes
++
++
++def _png_dimensions(raw):
++    _need(raw.startswith(b'\x89PNG\r\n\x1a\n') and len(raw) >= 24 and raw[12:16] == b'IHDR', 'ACT_SCREENSHOT_PNG')
++    width, height = int.from_bytes(raw[16:20], 'big'), int.from_bytes(raw[20:24], 'big')
++    _need(1 <= width <= 2000 and 1 <= height <= 1000, 'ACT_SCREENSHOT_PIXEL_SCOPE')
++    return {'width': width, 'height': height}
++
++
++def _capture_one(staff, result, destination, key, phase, reference, refresh=False):
++    row = {'metric': key, 'phase': phase, 'status': 'BLOCKED', 'started_utc': _now(),
++           'reference': reference, 'geometry_tolerance_css_px': CAPTURE_TOLERANCE,
++           'capture_beyond_viewport': False, 'native_clip_inset_css_px': CAPTURE_INSET,
++           'raw_png_persisted': False, 'raw_png_withheld': True, 'image_validation_passed': False}
++    result.setdefault('capture_diagnostics', []).append(row)
++    raw = None
++    begin = end = None
++    operation = 'CAPTURE_BEGIN'
++    try:
++        begin = staff.js(CAPTURE_BEGIN, TILES, key, refresh)
++        row['precheck'] = begin
++        before = begin.get('before', {}).get('tiles', {}).get(key, {})
++        row['before'] = before
++        row['reference_to_before_changes'] = _metric_changes(reference, before)
++        _need(begin.get('status') == 'PASS', begin.get('reason') or 'ACT_CAPTURE_PRIVACY_PRECHECK')
++        operation = 'PAGE_CAPTURE_SCREENSHOT'
++        response = staff.cdp('Page.captureScreenshot', {'format': 'png', 'fromSurface': True,
++                             'captureBeyondViewport': False, 'clip': dict(begin['clip'], scale=1)})
++        operation = 'PNG_ENVELOPE_AND_CLIP_DIMENSIONS'
++        encoded = response.get('data')
++        _need(isinstance(encoded, str) and len(encoded) < 2 * 1024 * 1024, 'ACT_SCREENSHOT_BOUND')
++        raw = base64.b64decode(encoded, validate=True)
++        row['pixel_dimensions'] = _png_dimensions(raw)
++        _need(all(abs(row['pixel_dimensions'][axis] - begin['clip'][axis]) <= 1
++                  for axis in ('width', 'height')), 'ACT_SCREENSHOT_CLIP_DIMENSIONS')
++        row['image_validation_passed'] = True
++        del encoded, response
++    except Exception as error:
++        row['reason'] = _label(error)
++        row['error_type'] = type(error).__name__
++        row['failed_operation'] = operation
++        # A malformed or mis-sized CDP response must never reach disk, even
++        # when the subsequent DOM-only privacy check happens to pass.
++        raw = None
++    finally:
++        if begin and begin.get('status') == 'PASS':
++            try:
++                end = staff.js(CAPTURE_END, TILES)
++                row['postcheck'] = end
++                if end.get('status') != 'PASS':
++                    row.setdefault('reason', 'ACT_CAPTURE_GUARD_MISSING')
++            except Exception as error:
++                row.setdefault('reason', 'ACT_CAPTURE_GUARD_READ_FAILED')
++                row['postcheck_error_type'] = type(error).__name__
++                row['postcheck_failed_operation'] = 'CAPTURE_END'
++        if end and end.get('status') == 'PASS':
++            after = end['after']['tiles'][key]
++            row['after'] = after
++            row['before_to_after_changes'] = _metric_changes(row.get('before', {}), after)
++            row['reference_to_after_changes'] = _metric_changes(reference, after)
++            safe = bool(end.get('privacy', {}).get('safe')) and bool(begin.get('privacy', {}).get('safe'))
++            if raw is not None and row['image_validation_passed'] and safe:
++                name = 'ACT-P59-' + key + '-' + phase + '.png'
++                (destination / name).write_bytes(raw)
++                receipt = {'file': name, 'bytes': len(raw), 'sha256': _hash(raw), 'metric': key, 'phase': phase,
++                           'native_clip_only': True, 'full_page_written': False,
++                           'contains_only_validated_metric_tile': True, 'capture_beyond_viewport': False,
++                           'diagnostic_only': True}
++                row.update(raw_png_persisted=True, raw_png_withheld=False, screenshot=receipt)
++                result['screenshots'].append(receipt)
++            else:
++                row['withholding_reason'] = 'PRIVACY_GUARD_FAILED' if row['image_validation_passed'] else 'IMAGE_VALIDATION_FAILED'
++            changes = row['reference_to_before_changes'] + row['reference_to_after_changes'] + row['before_to_after_changes']
++            if any(c['fails_strict_comparison'] for c in changes) or end.get('geometry_changed') or end.get('transient_changed_fields'):
++                row.setdefault('reason', 'ACT_METRIC_CHANGED_DURING_CAPTURE')
++            if end.get('viewport_changed'):
++                row.setdefault('reason', 'ACT_VIEWPORT_CHANGED_DURING_CAPTURE')
++            if not safe:
++                row.setdefault('reason', 'ACT_CAPTURE_PRIVACY_GUARD_FAILED')
++        else:
++            row['withholding_reason'] = 'NO_COMPLETE_POST_CAPTURE_SAFETY_EVIDENCE'
++        raw = None
++        row['changed_fields'] = sorted({change['field'] for name in (
++            'reference_to_before_changes', 'reference_to_after_changes', 'before_to_after_changes')
++            for change in row.get(name, [])})
++        row['finished_utc'] = _now()
++        if not row.get('reason') and row['raw_png_persisted']:
++            row['status'] = 'PASS'
++    return row
++
++
++
++def _capture_readiness_failure(staff, result, destination, readiness, expected):
++    failures = readiness.get('failure_fields', [])
++    key = next((f.get('metric') for f in failures if f.get('metric') in TILES), None)
++    last = readiness.get('last') or {}
++    tiles = last.get('tiles') or {}
++    if key is None:
++        key = next((k for k in TILES if tiles.get(k, {}).get('present')), 'online')
++    item = tiles.get(key) or {}
++    rect = item.get('rect') or {}
++    safe_bounds = set(rect) == {'x', 'y', 'width', 'height'} and all(
++        type(v) in (int, float) and math.isfinite(v) for v in rect.values())
++    receipt = {'original_failure_preserved': readiness.get('reason') or 'ACT_CAPTURE_LAYOUT_NOT_STABLE',
++               'metric': key, 'status': 'NOT_ATTEMPTED', 'readiness_repeated': False,
++               'can_promote_result_to_pass': False}
++    result['readiness_capture'] = receipt
++    result['capture_failed_metric'] = key
++    result['capture_failed_phase'] = 'layout_readiness'
++    if not (safe_bounds and item.get('present') and item.get('text_allowed') and item.get('contents_metric_only')):
++        receipt['withholding_reason'] = 'READINESS_HAS_NO_CONFIRMED_SAFE_METRIC_BOUNDS_AND_CONTENT'
++        return receipt
++    reference = dict(expected[key], rect=rect)
++    before = _capture_one(staff, result, destination, key, 'readiness-before', reference, refresh=True)
++    after = _capture_one(staff, result, destination, key, 'readiness-after', reference, refresh=True)
++    receipt.update(status='DIAGNOSTIC_ATTEMPTED', phases=[before['status'], after['status']],
++                   safe_pngs_persisted=sum(row['raw_png_persisted'] for row in (before, after)))
++    if not receipt['safe_pngs_persisted']:
++        receipt['withholding_reason'] = 'NATIVE_CAPTURE_PRIVACY_OR_IMAGE_VALIDATION_DID_NOT_PASS'
++    return receipt
++
++
+ def run_act_probe(customer, staff, runtime, database, report, out):
+     """Return safe result; append ACT steps; persist result even on failure.
+ 
+@@ -177,7 +470,7 @@
+     destination.mkdir(parents=True, exist_ok=True)
+     result = {'schema': 'viksale.qa7411.act.native-browser/v1', 'status': 'BLOCKED',
+               'candidate_commit': CANDIDATE_COMMIT, 'candidate_tree_sha256': CANDIDATE_TREE,
+-              'started_at_utc': _now(), 'steps': [], 'screenshots': [],
++              'started_at_utc': _now(), 'steps': [], 'screenshots': [], 'task_id': 'QA74-12',
+               'scope': 'NATIVE_PUBLIC_CUSTOMER_EVENT_TO_AUTHORIZED_P59_TODAY_WIDGETS',
+               'manual_source_write': False, 'session_injection': False, 'native_function_called_directly': False,
+               'probe_sql_writes': 0, 'probe_fetch_calls': 0, 'probe_ua_overrides': 0,
+@@ -270,6 +563,18 @@
+             projection = result['today_response']['projection']
+             _need(all(projection['online'][k] == counts[k] for k in ('total', 'guests', 'users'))
+                   and projection['users_in_today'] == counts['seen_today'], 'ACT_SQL_API_MISMATCH')
++            expected = {'online': counts['total'], 'guests': counts['guests'], 'users_in_today': counts['seen_today']}
++            ready_expected = {key: {'label': title, 'value': str(expected[key]),
++                              'caption': ('гостей ' + str(counts['guests']) + ' · вошедших ' + str(counts['users'])
++                                          if key == 'online' else 'за последние 5 минут' if key == 'guests'
++                                          else 'зарегистрированные, сегодня')} for key, title in TILES.items()}
++            readiness = staff.async_js(LAYOUT_READY, TILES, ready_expected)
++            result['capture_layout_readiness'] = readiness
++            if readiness.get('status') != 'PASS':
++                _capture_readiness_failure(staff, result, destination, readiness, ready_expected)
++            _need(readiness.get('status') == 'PASS', readiness.get('reason') or 'ACT_CAPTURE_LAYOUT_NOT_STABLE')
++            # This first consistency anchor is sampled only after observed layout readiness.
++            # All subsequent capture comparisons retain the original strict <0.25px limit.
+             dom = staff.js(DOM_PROJECTION, TILES)
+             _need(dom.get('path') == '/admin2/' and dom.get('search') == '' and dom.get('root_role') == 'moderator', 'ACT_NATIVE_TODAY_LOCATION_ROLE')
+             _need(dom.get('click', {}).get('count') == 1 and dom['click'].get('trusted') is True, 'ACT_TRUSTED_NATIVE_MENU_CLICK')
+@@ -295,31 +600,21 @@
+ 
+         def capture():
+             for key, item in result['metric_dom']['tiles'].items():
+-                current = staff.js(DOM_PROJECTION, TILES)
+-                latest = current.get('tiles', {}).get(key, {})
+-                _need(latest.get('label') == item['label'] and latest.get('value') == item['value']
+-                      and latest.get('caption') == item['caption'], 'ACT_METRIC_CHANGED_BEFORE_CAPTURE')
+-                rect = item['rect']
+-                _need(set(latest.get('rect', {})) == set(rect) and all(abs(latest['rect'][k] - v) < .25 for k, v in rect.items()),
+-                      'ACT_METRIC_GEOMETRY_CHANGED_BEFORE_CAPTURE')
+-                _need(set(rect) == {'x', 'y', 'width', 'height'} and all(isinstance(v, (int, float)) and math.isfinite(v) for v in rect.values()), 'ACT_SCREENSHOT_RECT_SHAPE')
+-                _need(0 <= rect['x'] < 10000 and 0 <= rect['y'] < 10000 and 1 <= rect['width'] <= 2000 and 1 <= rect['height'] <= 1000, 'ACT_SCREENSHOT_RECT_SCOPE')
+-                response = staff.cdp('Page.captureScreenshot', {'format': 'png', 'fromSurface': True,
+-                                      'captureBeyondViewport': True, 'clip': dict(rect, scale=1)})
+-                encoded = response.get('data')
+-                _need(isinstance(encoded, str) and len(encoded) < 2 * 1024 * 1024, 'ACT_SCREENSHOT_BOUND')
+-                raw = base64.b64decode(encoded, validate=True)
+-                _need(raw.startswith(b'\x89PNG\r\n\x1a\n'), 'ACT_SCREENSHOT_PNG')
+-                after = staff.js(DOM_PROJECTION, TILES).get('tiles', {}).get(key, {})
+-                _need(after.get('label') == item['label'] and after.get('value') == item['value']
+-                      and after.get('caption') == item['caption'] and set(after.get('rect', {})) == set(rect)
+-                      and all(abs(after['rect'][k] - v) < .25 for k, v in rect.items()), 'ACT_METRIC_CHANGED_DURING_CAPTURE')
+-                name = 'ACT-P59-' + key + '.png'
+-                (destination / name).write_bytes(raw)
+-                result['screenshots'].append({'file': name, 'bytes': len(raw), 'sha256': _hash(raw),
+-                                              'native_clip_only': True, 'full_page_written': False,
+-                                              'metric': key, 'contains_only_validated_metric_tile': True})
+-            return {'captures': result['screenshots'], 'visual_reference_acceptance_claimed': False}
++                before = _capture_one(staff, result, destination, key, 'before', item)
++                # Always try one further safe native crop for diagnostics. A failed
++                # comparison is retained and cannot be recovered into PASS.
++                after = _capture_one(staff, result, destination, key, 'after', item, refresh=True)
++                failed = before if before['status'] != 'PASS' else after if after['status'] != 'PASS' else None
++                if failed is not None:
++                    result['capture_failed_metric'] = key
++                    result['capture_failed_phase'] = failed['phase']
++                    raise RuntimeError(failed.get('reason') or 'ACT_SAFE_NATIVE_CAPTURE_FAILED')
++                for receipt in result['screenshots']:
++                    if receipt['metric'] == key:
++                        receipt['diagnostic_only'] = False
++            return {'captures': result['screenshots'], 'capture_diagnostics': result['capture_diagnostics'],
++                    'capture_beyond_viewport': False, 'geometry_tolerance_css_px': CAPTURE_TOLERANCE,
++                    'visual_reference_acceptance_claimed': False}
+         step('ACT_SAFE_NATIVE_METRIC_CAPTURE', capture)
+ 
+         def preservation():

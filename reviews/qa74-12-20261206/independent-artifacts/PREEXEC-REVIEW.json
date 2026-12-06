@@ -1,0 +1,126 @@
+{
+  "schema": "viksale.qa7412.independent-preexec-review/v1",
+  "status": "PASS_CAPTURE_PATCH_PREEXEC",
+  "checked_at_utc": "2026-12-06T01:51:48.061623+00:00",
+  "reviewer_role": "independent source/strictness/privacy/persistence review",
+  "scope": "STATIC_SOURCE_REVIEW_NO_APPLICATION_OR_BROWSER_EXECUTION",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "reviewed_member": {
+    "path": "browser_probe.py",
+    "bytes": 42001,
+    "sha256": "29d3fbaacb5a4219d8a165818511764821fba7348472394cf6d5175ba5f32ff6",
+    "previous_bytes": 21726,
+    "previous_sha256": "98fba5273febc86403c5030bd9fe9880919570fd1ec8ce0d3fb4c039fd5a4d57"
+  },
+  "ast_preservation": {
+    "top_level_functions": {
+      "_now": true,
+      "_need": true,
+      "_hash": true,
+      "_label": true,
+      "_sql_counts": true,
+      "_public_events": true,
+      "_state_projection": true
+    },
+    "nested_functions": {
+      "step": true,
+      "inputs": true,
+      "event_and_sql": true,
+      "today": true,
+      "preservation": true
+    },
+    "constants": {
+      "CANDIDATE_COMMIT": true,
+      "CANDIDATE_TREE": true,
+      "API": true,
+      "EXCLUDED_UA": true,
+      "PINS": true,
+      "OTHER_UNAVAILABLE": true,
+      "TILES": true,
+      "CLICK_OBSERVER": true,
+      "TODAY_READY": true,
+      "DOM_PROJECTION": true
+    },
+    "all_old_compare_statements_preserved_in_order": true
+  },
+  "checks": [
+    {
+      "id": "SCOPE",
+      "status": "PASS",
+      "evidence": "Only observation/capture/reporting is changed in this reviewed member. Candidate/auth/schema/writer/network helpers retained."
+    },
+    {
+      "id": "STRICT_SQL_API_DOM",
+      "status": "PASS",
+      "evidence": "All old compare statements remain in order; old source, SQL/API projection, trusted click, exact numeric/caption/role and eight-unavailable assertions retained."
+    },
+    {
+      "id": "GEOMETRY_READINESS",
+      "status": "PASS",
+      "evidence": "Actual DOM readiness/fonts/geometry animations and three stable rAF observations; bounded at 8000ms; no fixed sleep or layout mutation. First/last/extents retained."
+    },
+    {
+      "id": "STRICT_GEOMETRY",
+      "status": "PASS",
+      "evidence": "Full tile reference/before/after geometry remains strict abs(delta)<0.25 CSS px; no tolerance increase. Clip interior inset is2 px; actual PNG dimensions checked separately with 1 px raster rounding allowance."
+    },
+    {
+      "id": "PRECISE_FIELD_DIFF",
+      "status": "PASS",
+      "evidence": "Metric key, phase, label/value/caption/rect fields, before/after, reference diffs and exact geometry deltas are recorded; unsafe text is represented by null and redacted_fields."
+    },
+    {
+      "id": "FAILURE_PERSISTENCE",
+      "status": "PASS",
+      "evidence": "Safe validated PNG is saved before metric mismatch determines BLOCKED. Diagnostic after phase cannot recover a failed before phase. Result is written by the existing finally path."
+    },
+    {
+      "id": "PRIVACY",
+      "status": "PASS",
+      "evidence": "Native CDP clip only, captureBeyondViewport=false, unchanged viewport/DPR1, inside metric interior, whitelist numeric/known labels/captions, overlap/pseudo/media/mutation guards; unsafe or invalid images withheld with a reason."
+    },
+    {
+      "id": "READINESS_FAILURE",
+      "status": "PASS",
+      "evidence": "Original readiness BLOCKED remains authoritative. One safe paired diagnostic attempt for one selected tile, or explicit NOT_ATTEMPTED withholding if no safe bounds/content; no repeated readiness/application request."
+    },
+    {
+      "id": "PNG_VALIDATION_DEFECT",
+      "status": "PASS_FIXED",
+      "evidence": "Draft could persist raw after invalid PNG/dimensions. Final requires image_validation_passed=true and clears raw on failure; IMAGE_VALIDATION_FAILED withholding."
+    },
+    {
+      "id": "CLEANUP_AND_PUBLICATION",
+      "status": "PASS_SOURCE_REVIEW",
+      "evidence": "Worker finally/cleanup unchanged. Existing workflow publish/upload both if:always(); publisher recursively copies PNG/JSON even for blocked outcome. Actual artifact persistence remains runtime verification."
+    },
+    {
+      "id": "HISTORICAL_AND_SCOPE",
+      "status": "PASS_BASELINE_REFERENCE",
+      "evidence": "Old run 47589083488 remains BLOCKED in immutable result 32b96349...; root candidate reviewer independently verified 141 native files and prior evidence. Only ACT-01 planned; ADSRC/GROWTH remain open."
+    }
+  ],
+  "blocking_findings": [],
+  "runtime_claimed": false,
+  "author_helper_verification": "Author receipt 51/51 deterministic helper checks; not a native application acceptance; reviewer did not repeat these tests.",
+  "historical_blocked": {
+    "run_id": 47589083488,
+    "result_commit": "32b96349b3347dbe5dbddfa05fefaa7f9a1af3ce",
+    "reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+    "unchanged_required": true
+  },
+  "preconditions_for_root": [
+    "Final input bundle differs only in browser_probe.py plus generated manifest metadata; other 21 members exact.",
+    "One separate GitHubActions ACT run only.",
+    "Read back actual published primary reports/PNG hashes and cleanup before final runtime status."
+  ],
+  "limitations": [
+    "This is a source review, not proof that the next screenshot or scenario succeeds.",
+    "No PNG can be published when native crop or image safety cannot be established; explicit withholding is required.",
+    "Changing captureBeyondViewport to false is a bounded capture policy, not proof of the old failure rootcause."
+  ],
+  "reviewer_new_application_runs": 0,
+  "reviewer_github_writes": 0,
+  "Timeweb": "HOLD_UNCHANGED"
+}

@@ -1,0 +1,139 @@
+{
+  "schema": "viksale.qa7411.no-install-input/v1",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "candidate_delta_files": 0,
+  "selected_cases": [
+    {
+      "case": "ACT-01",
+      "variant": "native-event-to-p59"
+    }
+  ],
+  "policy": "EXACT_QA748_SYNTHETIC_FIXTURE_REUSE_NO_NEW_ACCESS_POLICY",
+  "files": [
+    {
+      "path": "ACT-SCHEMA.json",
+      "bytes": 1762,
+      "sha256": "b6cf1f131ebbb1e095cef8ead80450dfc9ada11c739ab827e2f101c3a0cb924d"
+    },
+    {
+      "path": "act_worker.py",
+      "bytes": 11615,
+      "sha256": "2f4f187cc08487cd5e4e0b408d45fd70c574798f0722cc6ad49eb96767574904"
+    },
+    {
+      "path": "browser_probe.py",
+      "bytes": 42001,
+      "sha256": "29d3fbaacb5a4219d8a165818511764821fba7348472394cf6d5175ba5f32ff6"
+    },
+    {
+      "path": "candidate/CANDIDATE-PINS.json",
+      "bytes": 29863,
+      "sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45"
+    },
+    {
+      "path": "candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+      "bytes": 21173,
+      "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7"
+    },
+    {
+      "path": "candidate/admin2/assets/viksale-logo-text-293x88.png",
+      "bytes": 28332,
+      "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e"
+    },
+    {
+      "path": "candidate/api/v7/admin-dash.php",
+      "bytes": 29974,
+      "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0"
+    },
+    {
+      "path": "candidate/assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684"
+    },
+    {
+      "path": "candidate/js/vs-shop.min.js",
+      "bytes": 138610,
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c"
+    },
+    {
+      "path": "candidate/lib/VsPublicBrowse.php",
+      "bytes": 8187,
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4"
+    },
+    {
+      "path": "candidate/lib/dash/VsDashLegacy.php",
+      "bytes": 5808,
+      "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61"
+    },
+    {
+      "path": "environment/FULL-SOURCE-PINS.json",
+      "bytes": 23768,
+      "sha256": "5558bdbf697ff398159cdd987e814ca85a250524434c69f3ce7aa5cd62166417"
+    },
+    {
+      "path": "environment/baseline_shop_runtime.py",
+      "bytes": 11745,
+      "sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97"
+    },
+    {
+      "path": "environment/customer-auth-ddl.sql",
+      "bytes": 4319,
+      "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2"
+    },
+    {
+      "path": "environment/linux_flow.py",
+      "bytes": 37547,
+      "sha256": "b9aa933a0ca8e579f30163cc8a177f7b33cc7e83b9229d865c0bb0c6393d85ac"
+    },
+    {
+      "path": "environment/mail_preflight.php",
+      "bytes": 2493,
+      "sha256": "1be839cd66885cba6fd566fb25740f58544726ae10634afe43ee81871f345980"
+    },
+    {
+      "path": "environment/mail_receiver.py",
+      "bytes": 5544,
+      "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a"
+    },
+    {
+      "path": "environment/native-observer.php",
+      "bytes": 8860,
+      "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482"
+    },
+    {
+      "path": "environment/synthetic-fixture-supplement.sql",
+      "bytes": 1774,
+      "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b"
+    },
+    {
+      "path": "fixture/uploads/biz/p/qa32-sample.webp",
+      "bytes": 448,
+      "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3"
+    },
+    {
+      "path": "qa748_case_helpers.py",
+      "bytes": 21455,
+      "sha256": "184e7a80c25f03576bd559c427280b83c83aa0962c5190d56f64a41aa25a3dcf"
+    },
+    {
+      "path": "webdriver.py",
+      "bytes": 18998,
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d"
+    }
+  ],
+  "qa7412": {
+    "task": "QA74-12",
+    "prior_run_id": 47589083488,
+    "prior_attempt": 1,
+    "prior_result_commit": "32b96349b3347dbe5dbddfa05fefaa7f9a1af3ce",
+    "prior_status": "BLOCKED",
+    "prior_reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+    "allowed_changed_payload": [
+      "browser_probe.py"
+    ],
+    "max_application_runs": 1,
+    "timeweb": "HOLD_UNCHANGED",
+    "AD_SRC_GROWTH": "OPEN_UNCHANGED"
+  }
+}

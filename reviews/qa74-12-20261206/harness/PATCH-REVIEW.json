@@ -1,0 +1,95 @@
+{
+  "schema": "qa7412.capture-harness-patch-review/v1",
+  "status": "AUTHOR_STATIC_VERIFIED_PENDING_INDEPENDENT_REVIEW",
+  "task_id": "QA74-12",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_delta_files": 0,
+  "scope": "ONLY_TEST_HARNESS_BROWSER_PROBE_CAPTURE",
+  "before": {
+    "path": "browser_probe.py",
+    "bytes": 21726,
+    "sha256": "98fba5273febc86403c5030bd9fe9880919570fd1ec8ce0d3fb4c039fd5a4d57"
+  },
+  "after": {
+    "path": "browser_probe.py",
+    "bytes": 42001,
+    "sha256": "29d3fbaacb5a4219d8a165818511764821fba7348472394cf6d5175ba5f32ff6"
+  },
+  "compatibility": {
+    "call": "run_act_probe(customer, staff, runtime, database, report, out)",
+    "result_file": "ACT-NATIVE-RESULT.json",
+    "schema": "viksale.qa7411.act.native-browser/v1",
+    "success_status": "PASS_NATIVE_ACT_TO_P59_SYNTHETIC_ONLY",
+    "workflow_dispatcher_worker_unchanged": true
+  },
+  "changes": [
+    {
+      "area": "compare readiness",
+      "description": "Before first consistency DOM anchor, observe ready document/fonts, no relevant active geometry animation, exactly expected metric texts, and 3 consecutive requestAnimationFrame observations with rect difference strictly below 0.25px; deadline8000ms; first/last/extents/transitions retained. Any text mismatch blocks immediately."
+    },
+    {
+      "area": "capture strategy",
+      "description": "Native CDP Page.captureScreenshot, captureBeyondViewport=false, existing viewport preserved; clip inset2CSSpx within known metric tile; strict reference/fulltile geometry comparison remains <0.25px. No CSS/DOM changes."
+    },
+    {
+      "area": "failure evidence",
+      "description": "Two bounded crops before/after for each metric; first failure retained even if diagnostic second crop succeeds; numeric/static-text snapshots, exact changed fields, stages/error class retained before raising."
+    },
+    {
+      "area": "privacy",
+      "description": "Whitelisted metric labels/numbers/captions only; unexpected strings redacted; known metric interior, existing viewport, no unrelated overlapping element, no nonmetric descendants/pseudo text/images; MutationObserver+rAF check during capture. Invalid/unproven PNG not written; omission reason retained."
+    },
+    {
+      "area": "readiness failure diagnostics",
+      "description": "Readiness BLOCKED is retained; one paired diagnostic native crop is attempted only when the last failed/selected tile has known safe numeric content and finite bounds. Otherwise explicit NOT_ATTEMPTED/withholding reason. Never repeat readiness or promote to PASS."
+    }
+  ],
+  "limits": {
+    "strict_geometry_tolerance_css_px": 0.25,
+    "geometry_test": "absolute delta < tolerance; equality0.25 fails",
+    "capture_inset_css_px": 2,
+    "max_images": 6,
+    "capture_beyond_viewport": false,
+    "image_dimensions_match_clip_tolerance_pixels": 1,
+    "fixed_sleeps": 0,
+    "layout_timeout_ms": 8000,
+    "raw_full_page_images_written": false
+  },
+  "verification": {
+    "receipt": "HELPER-VERIFICATION.json",
+    "passed": 51,
+    "failed": 0,
+    "node_javascript_syntax_strings": 3,
+    "application_executed": false,
+    "browser_started": false,
+    "new_network_tests": 0,
+    "github_writes": 0,
+    "timeweb_requests": 0,
+    "installations": 0
+  },
+  "source_observations": {
+    "css": {
+      "path": "admin2/assets/vs-dash.min.css",
+      "bytes": 37392,
+      "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+      "facts": [
+        "Native tile grid is responsive, auto-fill/minmax176px and gap12px; narrow media rules change geometry.",
+        "Native light hover selectors can apply translateY; no candidate CSS changed."
+      ]
+    },
+    "baseline_qa7411": {
+      "failure": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+      "screenshots_saved": 0,
+      "post_capture_fields_saved": false,
+      "measured_metric_rects_fit_existing_1280x900_viewport": true
+    },
+    "cause_scope": "The historical combined guard did not record which field changed. captureBeyondViewport-related surface/viewport effects and ordinary layout settlement remain hypotheses, not a proven historical cause."
+  },
+  "preservation": [
+    "All candidate source pins unchanged",
+    "Native SQL projection and API projection functions AST-identical",
+    "TILES, DOM_PROJECTION, CLICK_OBSERVER, TODAY_READY and8unavailable contract unchanged",
+    "No session/auth injection, UA override, cache/time modification, app fetch or data write added",
+    "A failed first capture cannot be promoted by diagnostic followup"
+  ]
+}

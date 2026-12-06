@@ -1,0 +1,132 @@
+{
+  "schema": "viksale.qa7412.execution-plan/v1",
+  "task": "QA74-12",
+  "status": "PASS_READY_FOR_ONE_BOUNDED_ACT_RUN",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "selected_cases": [
+    {
+      "case": "ACT-01",
+      "variant": "native-event-to-p59"
+    }
+  ],
+  "max_application_runs": 1,
+  "automatic_reruns": false,
+  "installations_allowed": false,
+  "baseline_checker_commit": "0da6f8ff96954a9d24dc26cac17f4ff93180e5b3",
+  "prior_run": {
+    "id": 47589083488,
+    "attempt": 1,
+    "result_commit": "32b96349b3347dbe5dbddfa05fefaa7f9a1af3ce",
+    "status": "BLOCKED",
+    "reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+    "primary_path": "persistent-results/47589083488/QA7411-EXECUTION.json",
+    "primary_sha256": "38424737398019e22b90b672d59117ab784f917fddc1b48a211c0d28472fc464",
+    "act_primary_sha256": "a5bfabac9a0b53a41e6762a0ac14c11f0b1ed549a2d420b086f293f096e3ede3"
+  },
+  "mutation_scope": {
+    "native_candidate_files": 0,
+    "access_policy": 0,
+    "auth_fixture": 0,
+    "original_workflow": 0,
+    "original_dispatcher": 0,
+    "original_coordinator": 0,
+    "original_act_worker": 0,
+    "original_publisher": 0,
+    "allowed_payload_changes": [
+      "browser_probe.py"
+    ],
+    "manifest_change": "updated changed member size/SHA and QA74-12 provenance only"
+  },
+  "runtime": "unchanged QA7411 no-install Ubuntu GitHub Actions runner, fresh loopback-only namespace and fresh private MySQL datadir, headed Chrome/Xvfb",
+  "source_tables": "exact original vs_dash_online and vs_dash_seen_day CREATE blocks in new private synthetic DB, zero metric rows before native logins",
+  "capture_requirements": [
+    "tile key",
+    "safe label/value/caption/rect before and after screenshot",
+    "precise changed field and delta",
+    "native metric-only PNG retained on a safe repeated failure",
+    "unchanged SQL/API/DOM equality checks",
+    "unchanged <0.25px geometry tolerance",
+    "observed readiness without DOM/application mutations",
+    "failure remains BLOCKED with factual reason",
+    "no automatic retry to hide a failure"
+  ],
+  "output_compatibility": "Existing runner filenames and v1 schemas retained; this stage is identified by request, new run ID, manifest provenance and QA74-12 review report.",
+  "next_bundle_path": "uploads/qa7411-checks-20261206-002/qa7411-input.zip",
+  "next_request_path": "qa7411-requests/qa7411-act-qa7412-20261206-001.json",
+  "open_chains": {
+    "ADSRC-01": {
+      "status": "BLOCKED_UNCHANGED",
+      "inputs": [
+        "approved publication dependency closure",
+        "native post-commit source call already exists in original lk-addad.php",
+        "source-compatible synthetic schema"
+      ],
+      "missing_nodes": [
+        "lib/listings/VsListingRuntime.php",
+        "api/v7/lk-addad.php",
+        "lib/listings/VsListingForm.php",
+        "lib/listings/VsListingPublish.php",
+        "api/v7/lk-addad-legacy-lib.php",
+        "api/v7/lk-location.php"
+      ]
+    },
+    "GROWTH-01": {
+      "status": "BLOCKED_UNCHANGED",
+      "inputs": [
+        "accepted template/meta/consent binding",
+        "POST /st route and isolated origin binding",
+        "eight exact CREATE blocks and growth.stat/stat_collect/stat_time flags",
+        "shared private spool and HMAC context receipts",
+        "full native cron dependency/config scope",
+        "legitimate browser event accepted by unchanged filters and receiver spool proof"
+      ],
+      "missing_nodes": [
+        "assets/js/vs-stat.min.js",
+        "public/st.php",
+        "lib/growth/Core.php",
+        "lib/growth/Stat.php",
+        "lib/growth/Social.php",
+        "lib/growth/Yandex.php",
+        "cron/_boot.php",
+        "cron/growth-stat.php"
+      ]
+    }
+  },
+  "timeweb": "HOLD_NO_REQUESTS_OR_WRITES",
+  "production_data_used": false,
+  "external_mail_allowed": false,
+  "real_payments_allowed": false,
+  "original_owner_device_policy": "BLOCKED_UNCHANGED",
+  "reviewers": {
+    "candidate": "act_chain",
+    "harness_author": "adsrc_chain",
+    "artifacts": "growth_chain",
+    "orchestration": "root"
+  },
+  "bundle": {
+    "bytes": 193364,
+    "sha256": "c62d15df2946817581a77565748d90e3437120a23bff70f533e674a4dfed8cf3",
+    "path": "uploads/qa7411-checks-20261206-002/qa7411-input.zip"
+  },
+  "changed_member": {
+    "path": "browser_probe.py",
+    "bytes": 42001,
+    "sha256": "29d3fbaacb5a4219d8a165818511764821fba7348472394cf6d5175ba5f32ff6"
+  },
+  "capture_strategy": {
+    "within_existing_viewport": true,
+    "capture_beyond_viewport": false,
+    "clip_inset_css_px": 2,
+    "native_dom_modified": false,
+    "geometry_delta_must_be_less_than_css_px": 0.25,
+    "native_captures_per_tile": 2,
+    "max_native_pngs": 6,
+    "readiness": "document/fonts and three observed stable animation frames; bounded 8 seconds; no fixed sleep",
+    "on_failure": "retain original failure plus exact field diagnostics and safe validated native PNG; unsafe or invalid crop withheld with explicit reason"
+  },
+  "independent_preexec": [
+    "independent-candidate/PREEXEC-BOUNDARIES.json",
+    "independent-artifacts/PREEXEC-REVIEW.json"
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "schema": "qa7422.observed-run/v1",
+  "checked_utc": "2026-12-06 10:40:06 UTC",
+  "status": "BLOCKED",
+  "reason": "INSTALLED_COMPONENT_UNTRUSTED",
+  "phase": "ENTRY_COMPONENT_PATH_TRUST_BEFORE_VERSION_COMMANDS_ALLOCATION_AND_COORDINATOR",
+  "run": {
+    "id": 47638566450,
+    "name": "QA74-22 one private ADSRC attempt",
+    "status": "completed",
+    "conclusion": "failure",
+    "run_attempt": 1,
+    "event": "push",
+    "head_branch": "qa74-22-adsrc-20261206-001",
+    "head_sha": "7c3a112f07ef2053a140a1910f075498dda404a8",
+    "created_at": "2026-12-06T10:27:48Z",
+    "run_started_at": "2026-12-06T10:27:48Z",
+    "updated_at": "2026-12-06T10:28:06Z",
+    "html_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47638566450",
+    "path": ".github/workflows/qa7422-adsrc.yml",
+    "workflow_id": 442885510
+  },
+  "job": {
+    "id": 146047406008,
+    "run_id": 47638566450,
+    "status": "completed",
+    "conclusion": "failure",
+    "started_at": "2026-12-06T10:27:51Z",
+    "completed_at": "2026-12-06T10:28:05Z",
+    "head_sha": "7c3a112f07ef2053a140a1910f075498dda404a8",
+    "runner_id": 1000002380,
+    "runner_name": "GitHub Actions 1000002380",
+    "runner_group_name": "GitHub Actions",
+    "labels": [
+      "ubuntu-24.04"
+    ],
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1,
+        "started_at": "2026-12-06T10:27:52Z",
+        "completed_at": "2026-12-06T10:27:52Z"
+      },
+      {
+        "name": "Verify gates and call the accepted ADSRC entry once",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 2,
+        "started_at": "2026-12-06T10:27:52Z",
+        "completed_at": "2026-12-06T10:28:04Z"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3,
+        "started_at": "2026-12-06T10:28:04Z",
+        "completed_at": "2026-12-06T10:28:04Z"
+      }
+    ]
+  },
+  "activation_commit": "7c3a112f07ef2053a140a1910f075498dda404a8",
+  "result_commit": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+  "caller_result_commit": "e9a7cbbbfab8fcd466d6bfe36d5b39987bb07064",
+  "claim_commit": "a84cfaa9b2c344dbe9d9a35f2a98b3e9c18adb95",
+  "claim": {
+    "attempt": 1,
+    "checkout_commit": "7c3a112f07ef2053a140a1910f075498dda404a8",
+    "claimed_utc": "2026-12-06T10:27:56.759792+00:00",
+    "consumed_even_if_blocked": true,
+    "request_id": "qa7421-adsrc-qa7422-001",
+    "run_id": "47638566450",
+    "schema": "qa7422.single-attempt-claim/v1"
+  },
+  "caller": {
+    "schema": "qa7422.caller-result/v1",
+    "status": "BLOCKED",
+    "started_utc": "2026-12-06T10:27:55.778504+00:00",
+    "entry_calls": 1,
+    "claim_created": true,
+    "original_request_restored": true,
+    "runtime_cleanup_confirmed": true,
+    "installations": 0,
+    "diagnostics_repeated": false,
+    "Timeweb": "HOLD",
+    "antivirus": {
+      "receipt_sha256": "6bc14be103b28977ea3ad241ae205e5d8ae2831e9430bf3326273dc51811df19",
+      "scope": "FIXED_EXECUTABLE_SOURCE_AND_ARCHIVE_MEMBERS",
+      "installed_runtime_binaries_scanned": false,
+      "no_broad_runtime_scan_claim": true
+    },
+    "actual_image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "expected_image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "claim_commit": "a84cfaa9b2c344dbe9d9a35f2a98b3e9c18adb95",
+    "entry_exit": 2,
+    "bounded_entry_diagnostic": {
+      "status": "BLOCKED",
+      "reason": "INSTALLED_COMPONENT_UNTRUSTED",
+      "runtime_launches": 0,
+      "new_diagnostic_runs": 0
+    },
+    "reason": "INSTALLED_COMPONENT_UNTRUSTED",
+    "finished_utc": "2026-12-06T10:27:59.113384+00:00",
+    "request_id": "qa7421-adsrc-qa7422-001",
+    "checkout_commit": "7c3a112f07ef2053a140a1910f075498dda404a8",
+    "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+    "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+    "primary_files": [],
+    "control_checkout_cleanup": "bootstrap verifies and removes only its owned checkout after publication; separate receipt"
+  },
+  "bootstrap": {
+    "schema": "qa7422.bootstrap/v1",
+    "status": "BLOCKED",
+    "entry_calls": 1,
+    "checkout_created": true,
+    "installations": 0,
+    "dependency_downloads": 0,
+    "Timeweb": "HOLD",
+    "reason": "INSTALLED_COMPONENT_UNTRUSTED",
+    "published_commit": "e9a7cbbbfab8fcd466d6bfe36d5b39987bb07064",
+    "cleanup_confirmed": true,
+    "caller_exit": 2,
+    "owned_checkout_removed": true
+  },
+  "primary_file_hashes": [
+    {
+      "path": "reviews/qa74-22-20261206/execution/ATTEMPT-CLAIM.json",
+      "ref": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 273,
+      "sha256": "8853196f8888e079b07c161aa60a3306ce2f5460c944d805a4700f94e7a34efc",
+      "git_blob": "45a37645f1be8a28f97a67086dda5e04a089dc04",
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/execution/run-47638566450-attempt-1/QA7422-BOOTSTRAP.json",
+      "ref": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 375,
+      "sha256": "f9c5beeb662eb08dd88d022602bf27b522c4334de7de585e44bad958d103b915",
+      "git_blob": "87ed94a7ee36ccddfb2f7fc8f8cdbe522c5eddb8",
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/execution/run-47638566450-attempt-1/QA7422-CALLER.json",
+      "ref": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 1609,
+      "sha256": "feaad853a8d28c1f2776d83455f3c1fd92d536c96dea408e64640754e7c42aa2",
+      "git_blob": "ed496adbe4d7aaf178457d02a1307a6e9c191ce1",
+      "exact": true
+    }
+  ],
+  "safe_log": {
+    "job_id": 146047406008,
+    "run_id": 47638566450,
+    "source": "GitHub decoded workflow job log",
+    "full_decoded_utf8_bytes": 19221,
+    "full_decoded_utf8_sha256": "bf436dda64e38e80102ab6e7cd221b47f5324d292aaf7181578eff6b4e0c5b51",
+    "retained_excerpt_bytes": 625,
+    "retained_excerpt_sha256": "50fb7cac525f70afb2bd0232de1e4dd655112620439b58446738c524002bc539",
+    "filter": "Only runner image identifier/version, bounded bootstrap JSON and final exit-code line; no environment/token/source-code dump",
+    "filtered_lines": 4
+  },
+  "repository_receipt": {
+    "checked_utc": "2026-12-06 10:37:46 UTC",
+    "private": true,
+    "main_sha": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+    "execution_branch": "qa74-22-adsrc-20261206-001",
+    "result_head": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+    "branch_runs_total": 1,
+    "branch_runs": [
+      {
+        "id": 47638566450,
+        "run_attempt": 1,
+        "status": "completed",
+        "conclusion": "failure",
+        "head_sha": "7c3a112f07ef2053a140a1910f075498dda404a8"
+      }
+    ],
+    "all_runs_total": 58,
+    "all_runs_returned": 58,
+    "active_runs": []
+  },
+  "missing_entry_and_native_files_explanation": "component_paths() raised before out allocation and coordinator Popen; out=None in finally. Only bounded stdout is produced and retained in caller. No measured SQL/API/DOM data existed to lose.",
+  "exact_failed_component": null,
+  "exact_failed_ancestor": null,
+  "exact_failed_predicate": null,
+  "guard_source": "For canonical target and every canonical ancestor: not is_symlink, UID==0, mode&0o022==0. Original alias symlinks are allowed and resolved first.",
+  "next_input": {
+    "status": "OPEN",
+    "owner": "Owner and integrator in a separate read-only diagnostic task",
+    "kind": "INSTALLED_COMPONENT_METADATA_RECEIPT",
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "entry_source": {
+      "commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+      "path": "reviews/qa74-21-20261206/package/entry.py",
+      "sha256": "269c06123ac9e329b77e46ec3fffd89e23299c20a576dd987f00600f05151322",
+      "function": "component_paths"
+    },
+    "components": [
+      {
+        "name": "php_cli",
+        "configured_path": "/usr/bin/php8.3"
+      },
+      {
+        "name": "php_cgi",
+        "configured_path": "/usr/bin/php-cgi8.3"
+      },
+      {
+        "name": "mysql",
+        "configured_path": "/usr/bin/mysql"
+      },
+      {
+        "name": "mysqld",
+        "configured_path": "/usr/sbin/mysqld"
+      },
+      {
+        "name": "openssl",
+        "configured_path": "/usr/bin/openssl"
+      },
+      {
+        "name": "chrome",
+        "configured_path": "/usr/bin/google-chrome"
+      },
+      {
+        "name": "chromedriver",
+        "configured_path": "/usr/bin/chromedriver"
+      },
+      {
+        "name": "python",
+        "configured_path": "/usr/bin/python3"
+      },
+      {
+        "name": "sudo",
+        "configured_path": "/usr/bin/sudo"
+      },
+      {
+        "name": "unshare",
+        "configured_path": "/usr/bin/unshare"
+      },
+      {
+        "name": "Xvfb",
+        "configured_path": "/usr/bin/Xvfb"
+      },
+      {
+        "name": "xvfb-run",
+        "configured_path": "/usr/bin/xvfb-run"
+      },
+      {
+        "name": "xauth",
+        "configured_path": "/usr/bin/xauth"
+      },
+      {
+        "name": "ip",
+        "configured_path": "shutil.which('ip', path=ENV['PATH'])"
+      }
+    ],
+    "required_fields": [
+      "component name",
+      "input path and actual PATH resolution for ip",
+      "resolved canonical path",
+      "all alias/target/canonical ancestors",
+      "UID",
+      "GID",
+      "mode",
+      "symlink/readlink",
+      "device/inode",
+      "type",
+      "executable",
+      "exact failed predicate"
+    ],
+    "scope": "Metadata only; do not invoke target version commands or functional runtime. No SQL, browser/CGI, permissions changes, installation, replacement or guard weakening.",
+    "performed_in_QA7422": false
+  },
+  "cleanup": {
+    "wrapper_entry_returned": 2,
+    "wrapper_caller_returned": 2,
+    "original_request_restored": true,
+    "owned_checkout_removed": true,
+    "internal_runtime": "NOT_CREATED",
+    "database": "NOT_CREATED",
+    "native_CGI": "NOT_CREATED",
+    "browser_profiles": "NOT_CREATED",
+    "network_namespace": "NOT_CREATED",
+    "functional_cleanup_PASS_claimed": false
+  },
+  "Timeweb": "HOLD"
+}

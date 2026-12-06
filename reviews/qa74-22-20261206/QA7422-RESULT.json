@@ -1,0 +1,525 @@
+{
+  "schema": "qa7422.result/v1",
+  "status": "BLOCKED",
+  "reason": "INSTALLED_COMPONENT_UNTRUSTED",
+  "prepared_utc": "2026-12-06 10:40:06 UTC",
+  "case": "ADSRC-01",
+  "variant": "native-publication-to-p59",
+  "run_id": 47638566450,
+  "job_id": 146047406008,
+  "attempt": 1,
+  "run_record_created_msk": "2026-12-06T13:27:48+03:00",
+  "job_started_msk": "2026-12-06T13:27:51+03:00",
+  "job_completed_msk": "2026-12-06T13:28:05+03:00",
+  "run_final_updated_msk": "2026-12-06T13:28:06+03:00",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "package_acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "caller_source_commit": "61346436d844a32c8375da3a960635206acd89de",
+  "caller_files_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+  "activation_commit": "7c3a112f07ef2053a140a1910f075498dda404a8",
+  "runtime_result_commit": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+  "actual_image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "runner": {
+    "id": 146047406008,
+    "run_id": 47638566450,
+    "status": "completed",
+    "conclusion": "failure",
+    "started_at": "2026-12-06T10:27:51Z",
+    "completed_at": "2026-12-06T10:28:05Z",
+    "head_sha": "7c3a112f07ef2053a140a1910f075498dda404a8",
+    "runner_id": 1000002380,
+    "runner_name": "GitHub Actions 1000002380",
+    "runner_group_name": "GitHub Actions",
+    "labels": [
+      "ubuntu-24.04"
+    ],
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1,
+        "started_at": "2026-12-06T10:27:52Z",
+        "completed_at": "2026-12-06T10:27:52Z"
+      },
+      {
+        "name": "Verify gates and call the accepted ADSRC entry once",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 2,
+        "started_at": "2026-12-06T10:27:52Z",
+        "completed_at": "2026-12-06T10:28:04Z"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3,
+        "started_at": "2026-12-06T10:28:04Z",
+        "completed_at": "2026-12-06T10:28:04Z"
+      }
+    ]
+  },
+  "execution_branch": "qa74-22-adsrc-20261206-001",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_visibility": "private",
+  "main_unchanged": true,
+  "budget": {
+    "allowed_attempts": 1,
+    "observed_runs": 1,
+    "observed_run_attempt": 1,
+    "claim_consumed": true,
+    "entry_calls": 1,
+    "runtime_launches": 0,
+    "multipart_sent": 0,
+    "drafts_created": 0,
+    "publish_requests": 0,
+    "retries": 0,
+    "new_diagnostic_runs": 0
+  },
+  "measured_outcomes": {
+    "SQL": "NOT_RUN_NO_DATABASE_CREATED",
+    "API_P59": "NOT_RUN",
+    "DOM_P59": "NOT_RUN",
+    "photo": "NOT_RUN",
+    "draft": "NOT_RUN",
+    "publication": "NOT_RUN",
+    "source_event": "NOT_RUN",
+    "full_ADSRC_PASS": false,
+    "application_FAIL_measured": false
+  },
+  "cleanup": {
+    "wrapper_entry_returned": 2,
+    "wrapper_caller_returned": 2,
+    "original_request_restored": true,
+    "owned_checkout_removed": true,
+    "internal_runtime": "NOT_CREATED",
+    "database": "NOT_CREATED",
+    "native_CGI": "NOT_CREATED",
+    "browser_profiles": "NOT_CREATED",
+    "network_namespace": "NOT_CREATED",
+    "functional_cleanup_PASS_claimed": false
+  },
+  "stop": {
+    "code": "INSTALLED_COMPONENT_UNTRUSTED",
+    "phase": "ENTRY_COMPONENT_PATH_TRUST_BEFORE_VERSION_COMMANDS_ALLOCATION_AND_COORDINATOR",
+    "component": null,
+    "ancestor": null,
+    "predicate": null,
+    "entry_exit": 2,
+    "caller_exit": 2,
+    "github_conclusion": "failure",
+    "semantic_status": "BLOCKED"
+  },
+  "antivirus": {
+    "BASE355": "ACCEPTED_OWNER_ATTESTATION",
+    "NEW10": "ACCEPTED_OWNER_ATTESTATION",
+    "normalized_receipt_commit": "2dec93ec7921f4010dc5533b99f7037e90ae6868",
+    "normalized_receipt_path": "reviews/qa74-22-20261206/antivirus/AV-RECEIPT.json",
+    "normalized_receipt_sha256": "6bc14be103b28977ea3ad241ae205e5d8ae2831e9430bf3326273dc51811df19",
+    "new_owner_primary_commit": "7c1e7f6d23766e9dd9f60c149a6b6146257aaef8",
+    "new_owner_primary_sha256": "798d5028c6957073028165703ddd0c77ff0cb836095c54ba5fd6d85ac48487ce",
+    "raw_local_logs_read_by_root": false,
+    "installed_runtime_binaries_scanned_claim": false,
+    "AV_is_open_blocker": false
+  },
+  "team": {
+    "actual_subagents": 12,
+    "max_concurrent_subagents": 3,
+    "executor": "/root",
+    "caller_writer": "/root/qa22_caller",
+    "waves": [
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        3,
+        5,
+        11
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        12
+      ]
+    ],
+    "directions": [
+      {
+        "n": 1,
+        "agent": "qa22_pins",
+        "commit": "b772c67a2b1b31beb53e4ac4777bc386bbd2fe04",
+        "tree": "1eb39ea3f0a7f83c56a0cce5825c102d909268eb",
+        "status": "PASS_STATIC_PINS_AND_DUPLICATE_BASELINE",
+        "time_msk": "2026-12-06T12:37:09+03:00",
+        "title": "Цепочка версий и отсутствие дубля",
+        "static_review_path": "reviews/qa74-22-20261206/pins-review/PINS-REVIEW.md",
+        "static_status": "PASS",
+        "actual_scope_status": "PASS",
+        "summary": "Кандидат/пакет/манифест/приёмка совпали; одна фактическая попытка, claim сохранён.",
+        "review_msk": "2026-12-06T12:37:09+03:00"
+      },
+      {
+        "n": 2,
+        "agent": "qa22_inventory",
+        "commit": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+        "tree": "0c891edc11d914f0bf026c772fc4638382a32e65",
+        "review_msk": "2026-12-06T13:05:53+03:00",
+        "readback_msk": "2026-12-06T13:06:39+03:00",
+        "completion_evidence": "artifact_message_and_root_full_readback; turn interrupted after acceptance to free slot",
+        "previous_commit": "5cc12ab7d7e244d6dc4a094048c8963627a2429a",
+        "final_review_time_note": "Original inventory review time retained; final v3 readback 13:06:39 MSK separately recorded.",
+        "title": "Исполняемые входы и антивирусная опись",
+        "static_review_path": "reviews/qa74-22-20261206/inventory-review/INVENTORY-REVIEW.md",
+        "static_status": "PASS",
+        "actual_scope_status": "PASS",
+        "summary": "BASE355 и NEW10 закрыты квитанциями установленного Kaspersky; точные исходные байты совпали."
+      },
+      {
+        "n": 3,
+        "agent": "qa22_runtime",
+        "commit": "e2ee31a3ffdd8e23bfd2a2eb96c6a1c85bbf041a",
+        "tree": "815a12227be6308f41f6ff09586cfaa74d0847f4",
+        "status": "PASS_STATIC_COMPATIBILITY",
+        "time_msk": "2026-12-06T12:45:24+03:00",
+        "review_msk": "2026-12-06T12:43:21+03:00",
+        "title": "Образ, CGI/GD и браузер",
+        "static_review_path": "reviews/qa74-22-20261206/runtime-review/RUNTIME-REVIEW.md",
+        "static_status": "PASS",
+        "actual_scope_status": "BLOCKED",
+        "summary": "Идентификатор образа совпал, installed-component trust guard остановил entry до команд версий."
+      },
+      {
+        "n": 4,
+        "agent": "qa22_caller",
+        "commit": "61346436d844a32c8375da3a960635206acd89de",
+        "tree": "e253df1dde247a6de7cde8dcbe6ed6bdfad7c6d6",
+        "review_msk": "2026-12-06T13:02:36+03:00",
+        "readback_msk": "2026-12-06T13:03:54+03:00",
+        "previous_commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
+        "title": "Закрытый caller и однократность",
+        "static_review_path": "reviews/qa74-22-20261206/caller-review/CALLER-REVIEW.md",
+        "static_status": "AUTHOR_PREPARED_AND_INDEPENDENTLY_ACCEPTED",
+        "actual_scope_status": "PASS",
+        "summary": "Просканированный caller использован один раз; одна активация/claim, повторов нет."
+      },
+      {
+        "n": 5,
+        "agent": "qa22_isolation",
+        "commit": "eddb998e6749d1eb277800b9ac2dac6ce7e8fb5b",
+        "tree": "f3dac3805b8c8407d433bc1e9c09baa5f42388d7",
+        "review_msk": "2026-12-06T12:57:07+03:00",
+        "readback_msk": "2026-12-06T12:57:39+03:00",
+        "title": "Изоляция сети, БД и файлов",
+        "static_review_path": "reviews/qa74-22-20261206/isolation-review/ISOLATION-REVIEW.md",
+        "static_status": "PASS",
+        "actual_scope_status": "OPEN",
+        "summary": "Статическая изоляция принята; внутренний namespace/HTTP/DB runtime не создавался."
+      },
+      {
+        "n": 6,
+        "agent": "qa22_auth",
+        "commit": "fbaed70e3d56e993e3a01f703b3dde987e246593",
+        "tree": "e32f95bb6dce80ecb238e14770b38569505d369a",
+        "review_msk": "2026-12-06T13:05:27+03:00",
+        "readback_msk": "2026-12-06T13:06:05+03:00",
+        "title": "Роли, вход, CSRF и сессии",
+        "static_review_path": "reviews/qa74-22-20261206/auth-review/AUTH-REVIEW.md",
+        "static_status": "PASS",
+        "actual_scope_status": "OPEN",
+        "summary": "Статические роли/CSRF/сессии приняты; штатный вход в этом run не достигнут."
+      },
+      {
+        "n": 7,
+        "agent": "qa22_photo",
+        "commit": "3b01198e5cc350f15cefdda5190bee963dc35075",
+        "tree": "b5e6aaad1d04f761d03f84d89b0dce14abd280f4",
+        "review_msk": "2026-12-06T13:06:07+03:00",
+        "readback_msk": "2026-12-06T13:07:59+03:00",
+        "title": "Multipart, PNG/WebP и photo.id",
+        "static_review_path": "reviews/qa74-22-20261206/photo-review/PHOTO-REVIEW.md",
+        "static_status": "PASS",
+        "actual_scope_status": "OPEN",
+        "summary": "Статические PNG/multipart/фото-контракт приняты; multipart не отправлялся."
+      },
+      {
+        "n": 8,
+        "agent": "qa22_publish",
+        "commit": "57a9d45d3ce59b6b07652d74e0f491ba818213e8",
+        "tree": "fede99341e364c04ce6f0de6a2a6708d2de0d188",
+        "review_msk": "2026-12-06T13:11:28+03:00",
+        "readback_msk": "2026-12-06T13:12:10+03:00",
+        "title": "Draft → publish и связи по A",
+        "static_review_path": "reviews/qa74-22-20261206/publish-review/PUBLISH-REVIEW.md",
+        "static_status": "PASS",
+        "actual_scope_status": "OPEN",
+        "summary": "Статические P/D/A и штатный publish приняты; draft и публикация не создавались."
+      },
+      {
+        "n": 9,
+        "agent": "qa22_sql",
+        "commit": "a8aadcc8ba7f22957a62d89c50134a210b535013",
+        "tree": "11318d5822f06b3b6af57b8e2a6bc910e34c38e2",
+        "review_msk": "2026-12-06T13:14:53+03:00",
+        "readback_msk": "2026-12-06T13:15:08+03:00",
+        "title": "Штатный источник и SQL",
+        "static_review_path": "reviews/qa74-22-20261206/sql-review/SQL-REVIEW.md",
+        "static_status": "PASS",
+        "actual_scope_status": "OPEN",
+        "summary": "Статические SQL/source checks приняты; SQL в этом run не выполнялся."
+      },
+      {
+        "n": 10,
+        "agent": "qa22_p59",
+        "commit": "76ecf1abbd055bb90670ea333b58cf8554e24e58",
+        "tree": "4d7eb240e8176275bdbe7de8f25e5da5acad5911",
+        "review_msk": "2026-12-06T13:13:21+03:00",
+        "readback_msk": "2026-12-06T13:15:42+03:00",
+        "title": "API и видимая карточка П59",
+        "static_review_path": "reviews/qa74-22-20261206/p59-review/P59-REVIEW.md",
+        "static_status": "PASS",
+        "actual_scope_status": "OPEN",
+        "summary": "Статические API/DOM/snapshot checks приняты; П59 не открывался."
+      },
+      {
+        "n": 11,
+        "agent": "qa22_cleanup",
+        "commit": "2c5a71b23c844155a12208e67b416c16b3a12699",
+        "tree": "45496a52e8b770205cf781968c604911fd48fb87",
+        "review_msk": "2026-12-06T13:07:34+03:00",
+        "readback_msk": "2026-12-06T13:08:37+03:00",
+        "status": "PASS_STATIC_FINAL_V3",
+        "previous_commit": "d9cbb4a008c709d5783f31d0edfb55b1194136c4",
+        "title": "Остановка и собственная очистка",
+        "static_review_path": "reviews/qa74-22-20261206/cleanup-review/CLEANUP-REVIEW.md",
+        "static_status": "PASS",
+        "actual_scope_status": "PASS_CREATED_WRAPPER_ONLY",
+        "summary": "Entry/caller завершились, исходный request восстановлен, собственный checkout удалён; native cleanup N/A."
+      },
+      {
+        "n": 12,
+        "agent": "qa22_outcome",
+        "commit": "bb91e4fe980fddb076395d843b3cf3148a4f140a",
+        "tree": "04c411dfd46736ebdde180562f039569cbdb9d67",
+        "review_msk": "2026-12-06T13:20:50+03:00",
+        "readback_msk": "2026-12-06T13:21:46+03:00",
+        "title": "Критерии итогов и первичные файлы",
+        "static_review_path": "reviews/qa74-22-20261206/outcome-review/OUTCOME-REVIEW.md",
+        "static_status": "PASS",
+        "actual_scope_status": "PASS_RESULT_RECONCILIATION",
+        "summary": "Первичные данные согласуются с BLOCKED/exit2 и отсутствием прикладных измерений."
+      }
+    ],
+    "postrun_reviews": [
+      {
+        "direction": 3,
+        "agent": "qa22_runtime",
+        "commit": "bff5b6914d964b7eddf295d1081b344f68b0da75",
+        "tree": "b7faf0bfd5d5fc7de07dbc60cda854ed906ace35",
+        "reviewed_msk": "2026-12-06T13:34:00+03:00",
+        "readback_msk": "2026-12-06T13:35:35+03:00"
+      },
+      {
+        "direction": 11,
+        "agent": "qa22_cleanup",
+        "commit": "d91fda30c86dd606bc6bafb503db2bc32d6601bf",
+        "tree": "c3176579efb76f955cfdbf189fb0c31fe9991493",
+        "reviewed_msk": "2026-12-06T13:33:11+03:00",
+        "readback_msk": "2026-12-06T13:34:27+03:00"
+      },
+      {
+        "direction": 12,
+        "agent": "qa22_outcome",
+        "commit": "f76f00a3f3fe40d1013e5a37e919aa722d70d944",
+        "tree": "0a289609cd2cffd92695f94e01d3d7229dcd71a2",
+        "reviewed_msk": "2026-12-06T13:36:22+03:00",
+        "readback_msk": "2026-12-06T13:36:43+03:00"
+      }
+    ],
+    "new_executions_by_reviewers": 0
+  },
+  "primary_artifacts": [
+    {
+      "path": "reviews/qa74-22-20261206/execution/ATTEMPT-CLAIM.json",
+      "ref": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 273,
+      "sha256": "8853196f8888e079b07c161aa60a3306ce2f5460c944d805a4700f94e7a34efc",
+      "git_blob": "45a37645f1be8a28f97a67086dda5e04a089dc04",
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/execution/run-47638566450-attempt-1/QA7422-BOOTSTRAP.json",
+      "ref": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 375,
+      "sha256": "f9c5beeb662eb08dd88d022602bf27b522c4334de7de585e44bad958d103b915",
+      "git_blob": "87ed94a7ee36ccddfb2f7fc8f8cdbe522c5eddb8",
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/execution/run-47638566450-attempt-1/QA7422-CALLER.json",
+      "ref": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 1609,
+      "sha256": "feaad853a8d28c1f2776d83455f3c1fd92d536c96dea408e64640754e7c42aa2",
+      "git_blob": "ed496adbe4d7aaf178457d02a1307a6e9c191ce1",
+      "exact": true
+    }
+  ],
+  "safe_log": {
+    "job_id": 146047406008,
+    "run_id": 47638566450,
+    "source": "GitHub decoded workflow job log",
+    "full_decoded_utf8_bytes": 19221,
+    "full_decoded_utf8_sha256": "bf436dda64e38e80102ab6e7cd221b47f5324d292aaf7181578eff6b4e0c5b51",
+    "retained_excerpt_bytes": 625,
+    "retained_excerpt_sha256": "50fb7cac525f70afb2bd0232de1e4dd655112620439b58446738c524002bc539",
+    "filter": "Only runner image identifier/version, bounded bootstrap JSON and final exit-code line; no environment/token/source-code dump",
+    "filtered_lines": 4
+  },
+  "repository_observation": {
+    "checked_utc": "2026-12-06 10:37:46 UTC",
+    "private": true,
+    "main_sha": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+    "execution_branch": "qa74-22-adsrc-20261206-001",
+    "result_head": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+    "branch_runs_total": 1,
+    "branch_runs": [
+      {
+        "id": 47638566450,
+        "run_attempt": 1,
+        "status": "completed",
+        "conclusion": "failure",
+        "head_sha": "7c3a112f07ef2053a140a1910f075498dda404a8"
+      }
+    ],
+    "all_runs_total": 58,
+    "all_runs_returned": 58,
+    "active_runs": []
+  },
+  "next_input": {
+    "status": "OPEN",
+    "owner": "Owner and integrator in a separate read-only diagnostic task",
+    "kind": "INSTALLED_COMPONENT_METADATA_RECEIPT",
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "entry_source": {
+      "commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+      "path": "reviews/qa74-21-20261206/package/entry.py",
+      "sha256": "269c06123ac9e329b77e46ec3fffd89e23299c20a576dd987f00600f05151322",
+      "function": "component_paths"
+    },
+    "components": [
+      {
+        "name": "php_cli",
+        "configured_path": "/usr/bin/php8.3"
+      },
+      {
+        "name": "php_cgi",
+        "configured_path": "/usr/bin/php-cgi8.3"
+      },
+      {
+        "name": "mysql",
+        "configured_path": "/usr/bin/mysql"
+      },
+      {
+        "name": "mysqld",
+        "configured_path": "/usr/sbin/mysqld"
+      },
+      {
+        "name": "openssl",
+        "configured_path": "/usr/bin/openssl"
+      },
+      {
+        "name": "chrome",
+        "configured_path": "/usr/bin/google-chrome"
+      },
+      {
+        "name": "chromedriver",
+        "configured_path": "/usr/bin/chromedriver"
+      },
+      {
+        "name": "python",
+        "configured_path": "/usr/bin/python3"
+      },
+      {
+        "name": "sudo",
+        "configured_path": "/usr/bin/sudo"
+      },
+      {
+        "name": "unshare",
+        "configured_path": "/usr/bin/unshare"
+      },
+      {
+        "name": "Xvfb",
+        "configured_path": "/usr/bin/Xvfb"
+      },
+      {
+        "name": "xvfb-run",
+        "configured_path": "/usr/bin/xvfb-run"
+      },
+      {
+        "name": "xauth",
+        "configured_path": "/usr/bin/xauth"
+      },
+      {
+        "name": "ip",
+        "configured_path": "shutil.which('ip', path=ENV['PATH'])"
+      }
+    ],
+    "required_fields": [
+      "component name",
+      "input path and actual PATH resolution for ip",
+      "resolved canonical path",
+      "all alias/target/canonical ancestors",
+      "UID",
+      "GID",
+      "mode",
+      "symlink/readlink",
+      "device/inode",
+      "type",
+      "executable",
+      "exact failed predicate"
+    ],
+    "scope": "Metadata only; do not invoke target version commands or functional runtime. No SQL, browser/CGI, permissions changes, installation, replacement or guard weakening.",
+    "performed_in_QA7422": false
+  },
+  "historical_report_gate_resolution": "Earlier static reports recorded NEW_AV pending before owner supplied the successful NEW10 receipt. Those historical files stay unchanged; AV was closed before activation.",
+  "preserved": {
+    "candidate": true,
+    "accepted_package": true,
+    "manifest": true,
+    "original_QA21_disabled_request": true,
+    "webdriver": true,
+    "CGI_profile": true,
+    "roles": true,
+    "publication_protections": true,
+    "filters": true,
+    "Timeweb": true,
+    "production_databases": true,
+    "main_domain": true,
+    "payments": true,
+    "external_delivery": true
+  },
+  "ACT": "ACCEPTED_PRIOR_RESULT_NOT_REPEATED",
+  "GROWTH": "OPEN_OUT_OF_SCOPE",
+  "Timeweb": "HOLD",
+  "further_QA7422_execution_allowed": false
+}

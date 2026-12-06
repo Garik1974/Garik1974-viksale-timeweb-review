@@ -1,0 +1,91 @@
+{
+  "status": "OPEN",
+  "owner": "Owner and integrator in a separate read-only diagnostic task",
+  "kind": "INSTALLED_COMPONENT_METADATA_RECEIPT",
+  "image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "entry_source": {
+    "commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+    "path": "reviews/qa74-21-20261206/package/entry.py",
+    "sha256": "269c06123ac9e329b77e46ec3fffd89e23299c20a576dd987f00600f05151322",
+    "function": "component_paths"
+  },
+  "components": [
+    {
+      "name": "php_cli",
+      "configured_path": "/usr/bin/php8.3"
+    },
+    {
+      "name": "php_cgi",
+      "configured_path": "/usr/bin/php-cgi8.3"
+    },
+    {
+      "name": "mysql",
+      "configured_path": "/usr/bin/mysql"
+    },
+    {
+      "name": "mysqld",
+      "configured_path": "/usr/sbin/mysqld"
+    },
+    {
+      "name": "openssl",
+      "configured_path": "/usr/bin/openssl"
+    },
+    {
+      "name": "chrome",
+      "configured_path": "/usr/bin/google-chrome"
+    },
+    {
+      "name": "chromedriver",
+      "configured_path": "/usr/bin/chromedriver"
+    },
+    {
+      "name": "python",
+      "configured_path": "/usr/bin/python3"
+    },
+    {
+      "name": "sudo",
+      "configured_path": "/usr/bin/sudo"
+    },
+    {
+      "name": "unshare",
+      "configured_path": "/usr/bin/unshare"
+    },
+    {
+      "name": "Xvfb",
+      "configured_path": "/usr/bin/Xvfb"
+    },
+    {
+      "name": "xvfb-run",
+      "configured_path": "/usr/bin/xvfb-run"
+    },
+    {
+      "name": "xauth",
+      "configured_path": "/usr/bin/xauth"
+    },
+    {
+      "name": "ip",
+      "configured_path": "shutil.which('ip', path=ENV['PATH'])"
+    }
+  ],
+  "required_fields": [
+    "component name",
+    "input path and actual PATH resolution for ip",
+    "resolved canonical path",
+    "all alias/target/canonical ancestors",
+    "UID",
+    "GID",
+    "mode",
+    "symlink/readlink",
+    "device/inode",
+    "type",
+    "executable",
+    "exact failed predicate"
+  ],
+  "scope": "Metadata only; do not invoke target version commands or functional runtime. No SQL, browser/CGI, permissions changes, installation, replacement or guard weakening.",
+  "performed_in_QA7422": false
+}

@@ -1,0 +1,123 @@
+{
+  "schema": "qa7421.tw01-board.input-pins/v1",
+  "reviewed_utc": "2026-12-06T08:30:12Z",
+  "reviewed_msk": "2026-12-06T11:30:12.000+03:00",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "primary_revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+  "baseline_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+  "hash_method": "Pure JavaScript UTF-8 SHA256 and Git blob SHA1 in Chat memory; abc known vectors verified; no filesystem/process/runtime execution.",
+  "files": [
+    {
+      "path": "reviews/qa74-20-20261206/timeweb/TW01-FRESHNESS.json",
+      "revision": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "git_blob": "3411feb52a2231e4215c08c9e50b17867d5f3b29",
+      "sha256": "192cd9c8807578cb947e5aa19cb0a969eb3b6d2b6cfbe18ea69ac25d45015215",
+      "bytes": 17595,
+      "computed_git_blob": "3411feb52a2231e4215c08c9e50b17867d5f3b29",
+      "git_blob_exact": true,
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-20-20261206/timeweb/SOURCE-PINS.json",
+      "revision": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "git_blob": "de0e7dc93b6709b45bacf9b13c45893495b2e13c",
+      "sha256": "49b8cd27b61bf6b5802413fb45f10caeb1e619dd78c838743b72c593d709caa0",
+      "bytes": 7160,
+      "computed_git_blob": "de0e7dc93b6709b45bacf9b13c45893495b2e13c",
+      "git_blob_exact": true,
+      "exact": true
+    },
+    {
+      "path": "reviews/qa74-20-20261206/timeweb/REQUIRED-RECEIPT-TEMPLATE.json",
+      "revision": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "git_blob": "ec1f6ed4758494b366b828f51cc0d63c3cc9c3b1",
+      "sha256": "fe44bedbddc568ff30ab2b037d6870a9089b9382b534b1c5cba8cf0beb3887ed",
+      "bytes": 3149,
+      "computed_git_blob": "ec1f6ed4758494b366b828f51cc0d63c3cc9c3b1",
+      "git_blob_exact": true,
+      "exact": true
+    },
+    {
+      "id": "panel",
+      "path": "reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+      "git_blob": "cfb1fd621c5888cd85f5629bc75e861698bbe817",
+      "sha256": "dfeaed11dc2e923fe36bc576936b4ae7ae9aebc878ea8a33dc181a66d53f0402",
+      "bytes": 2367,
+      "exact": true,
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522"
+    },
+    {
+      "id": "board_db",
+      "path": "reviews/qa74-timeweb-readiness-20261205/web-bindings/QA74-LIVE-BOARD-DB-METADATA.json",
+      "git_blob": "c93351e4d3a2258baa78c93b793303c928542274",
+      "sha256": "3c3cbdcc2292e20343871839ec29bca3322074b9cacb501de7efde594923a138",
+      "bytes": 8080,
+      "exact": true,
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522"
+    },
+    {
+      "id": "tw_matrix",
+      "path": "reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json",
+      "git_blob": "5a60590f6e71315d1f1f462b7eb20ffac0619c7c",
+      "sha256": "91e671a3b6bdfa1df02f64b2f979151ecb268165ef0e6ad93fae5fd9b00e13c6",
+      "bytes": 30465,
+      "exact": true,
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522"
+    },
+    {
+      "id": "provider",
+      "path": "reviews/qa74-1-20261205/environment/QA741-PROVIDER-WEB-PHP.json",
+      "git_blob": "a15de4256445804509353e9e3a7f24000cfd83cb",
+      "sha256": "e5985286885c755e3f67db07b2bac0c39c84bea0501c24d2c4cf4d19667ba4c9",
+      "bytes": 452,
+      "exact": true,
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522"
+    },
+    {
+      "id": "process",
+      "path": "reviews/qa74-1-20261205/environment/background/QA741-LIVE-PROCESS-METADATA.json",
+      "git_blob": "1778aa8589330ce6a11f46d08835e79209b159dc",
+      "sha256": "0eabb8cc2bf9d544dd30237828398a138f7d5986b700dbb13bd171da9f34307f",
+      "bytes": 1643,
+      "exact": true,
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522"
+    }
+  ],
+  "current_tree_readback": {
+    "truncated": false,
+    "entry_count": 2466,
+    "rows": [
+      {
+        "path": "reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+        "git_blob_expected": "cfb1fd621c5888cd85f5629bc75e861698bbe817",
+        "git_blob_current": "cfb1fd621c5888cd85f5629bc75e861698bbe817",
+        "match": true
+      },
+      {
+        "path": "reviews/qa74-timeweb-readiness-20261205/web-bindings/QA74-LIVE-BOARD-DB-METADATA.json",
+        "git_blob_expected": "c93351e4d3a2258baa78c93b793303c928542274",
+        "git_blob_current": "c93351e4d3a2258baa78c93b793303c928542274",
+        "match": true
+      },
+      {
+        "path": "reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json",
+        "git_blob_expected": "5a60590f6e71315d1f1f462b7eb20ffac0619c7c",
+        "git_blob_current": "5a60590f6e71315d1f1f462b7eb20ffac0619c7c",
+        "match": true
+      },
+      {
+        "path": "reviews/qa74-1-20261205/environment/QA741-PROVIDER-WEB-PHP.json",
+        "git_blob_expected": "a15de4256445804509353e9e3a7f24000cfd83cb",
+        "git_blob_current": "a15de4256445804509353e9e3a7f24000cfd83cb",
+        "match": true
+      },
+      {
+        "path": "reviews/qa74-1-20261205/environment/background/QA741-LIVE-PROCESS-METADATA.json",
+        "git_blob_expected": "1778aa8589330ce6a11f46d08835e79209b159dc",
+        "git_blob_current": "1778aa8589330ce6a11f46d08835e79209b159dc",
+        "match": true
+      }
+    ]
+  },
+  "new_target_observations": 0
+}

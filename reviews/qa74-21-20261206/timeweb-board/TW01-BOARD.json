@@ -1,0 +1,225 @@
+{
+  "schema": "qa7421.tw01-board/v1",
+  "status": "BLOCKED",
+  "documentation_reconciliation": "PASS",
+  "direction": 6,
+  "agent": "/root/qa21_tw_board",
+  "environment": "CHAT_PRIVATE_GITHUB_RETAINED_RECEIPTS_AND_IN_MEMORY_STATIC_REVIEW_ONLY",
+  "reviewed_utc": "2026-12-06T08:30:12Z",
+  "reviewed_msk": "2026-12-06T11:30:12.000+03:00",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "baseline_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+  "primary_revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "exact_vhost": "viksale-review-cc131013.tw1.ru",
+  "candidate_deployed_on_target_proven": false,
+  "target_observed_utc": "2026-12-05T19:37:38.748Z",
+  "target_observed_msk": "2026-12-05T22:37:38.748+03:00",
+  "configured_facts": {
+    "php_selected": "8.4",
+    "ioncube_label_present": true,
+    "isolation_toggle": true,
+    "effective_runtime_exposed": false
+  },
+  "evidence_separation": {
+    "board_cli": {
+      "observed_msk": "2026-12-05T19:16:25.892500+03:00",
+      "php": "8.4.28",
+      "sapi": "cli",
+      "actual_web_identity_proven": false
+    },
+    "generic_provider": {
+      "observed_msk": "2026-12-05T19:49:39.628+03:00",
+      "php": "8.4.28",
+      "sapi": null,
+      "target_worker_proven": false
+    },
+    "board_process_snapshot": {
+      "observed_msk": "2026-12-05T20:03:08.407986+03:00",
+      "scope": "CURRENT_EFFECTIVE_UID_ACTIVE_PROCESS_SNAPSHOT_ONLY",
+      "shell_count": 1,
+      "actual_web_worker_proven": false
+    },
+    "no_shop_evidence_transferred": true,
+    "no_github_cgi_or_browser_evidence_transferred": true
+  },
+  "fields": [
+    {
+      "id": "WEB_RUNTIME",
+      "known": "Panel selected major.minor8.4 with ionCube label only; web PHP execution not observed.",
+      "unknown": [
+        "effective full PHP patch version",
+        "effective SAPI",
+        "same-worker extensions/features"
+      ],
+      "required": "Dated existing runtime view or operator receipt bound to this exact vhost and worker; full PHP/SAPI plus extension booleans and gd_webp.",
+      "owner": "HOSTER_OR_OWNER_WITH_EXISTING_SITE_SPECIFIC_RUNTIME_VIEW",
+      "agent": "Read provided metadata and match exact vhost/receipt/worker; no new endpoint or diagnostic invocation."
+    },
+    {
+      "id": "ROOT_ENTRY_SOURCE",
+      "known": "Static Board configuration root literal/origin equality and source pins observed; root_domain_binding_checked_by_observer=false.",
+      "unknown": [
+        "actual web root for executing request",
+        "actual entrypoint/source revision or installed manifest",
+        "web loader to root equality"
+      ],
+      "required": "Same receipt ID links vhost→opaque root alias→entrypoint/installed source manifest→worker. Owner confirms source assignment; no deployment inferred.",
+      "owner": "HOSTER_FOR_WEBROOT; OWNER_FOR_INSTALLED_SOURCE_ASSIGNMENT",
+      "agent": "Compare safe source hashes/aliases with candidate and retained source pins."
+    },
+    {
+      "id": "WORKER_IDENTITY",
+      "known": "One current-UID active-process snapshot; one shell. No entrypoint/root binding, other UID/service/provider visibility or dedicated worker proof.",
+      "unknown": [
+        "worker/service alias",
+        "pool alias or proved architectural N/A",
+        "OS execution identity alias",
+        "same/different identity relationship"
+      ],
+      "required": "Provider-supported mapping for actual worker with source/time/coverage. Pool N/A requires explicit alternative runtime architecture.",
+      "owner": "HOSTER",
+      "agent": "Reconcile aliases and stated coverage; do not infer isolation from the toggle or a shell snapshot."
+    },
+    {
+      "id": "ISOLATION_SCOPE",
+      "known": "Configured isolation toggle=true. Actual filesystem/process/DB/mail boundary unproven.",
+      "unknown": [
+        "filesystem boundary",
+        "process boundary",
+        "literal test database boundary",
+        "mail/egress boundary",
+        "shared resources within these scopes"
+      ],
+      "required": "Scoped isolation-policy/method receipt attached to the same worker/root/OS identity; explicit covered/shared/unknown resources. Actual loader/role→principalalias→literal test-schemaalias anchor; detailed grants/roles/DEFINER remain TW-02.",
+      "owner": "HOSTER_FOR_POLICY_AND_RUNTIME; OWNER_FOR_NATIVE_ROLE_ASSIGNMENT",
+      "agent": "Check coverage and retain TW-02–TW-06 independent gates. Do not query or test access to live databases."
+    },
+    {
+      "id": "TIME_CONTINUITY",
+      "known": "Last site-specific panel observation2026-12-05T22:37:38.748+03:00; QA21 reads are later file reads, not host observations.",
+      "unknown": [
+        "current continuity since saved observation",
+        "actual time/version of runtime configuration"
+      ],
+      "required": "receipt_id, observed_atUTC/MSK, source/coverage, configuration continuity or changes since the saved time. UNKNOWN/NA with reason and responsible party where unavailable.",
+      "owner": "OWNER_OR_HOSTER_WITH_CHANGE_RECORD",
+      "agent": "Compare times and versions. No invented TTL; the coverage gap existed in the original observation."
+    }
+  ],
+  "extensions": [
+    "PDO",
+    "pdo_mysql",
+    "mbstring",
+    "ctype",
+    "json",
+    "session",
+    "hash",
+    "openssl",
+    "filter",
+    "fileinfo",
+    "gd"
+  ],
+  "features": [
+    "gd_webp"
+  ],
+  "tw02_context_only": {
+    "static_public_client_security_writer_same_tuple": true,
+    "staff_and_placement_assignment_unresolved": true,
+    "schema_grant_pattern_contains_one_char_wildcard": true,
+    "partial_revokes": false,
+    "literal_schema_isolation_proven": false,
+    "production_access_inferred": false,
+    "full_transitive_privilege_isolation_proven": false
+  },
+  "required_question": "Для Доски viksale-review-cc131013.tw1.ru можете предоставить датированную квитанцию из уже существующего штатного представления либо операторского учёта, которая связывает этот vhost с фактическими полной версией web-PHP, SAPI, корнем/entrypoint, worker/pool и OS identity? Нужны привязанные к тому же worker признаки модулей PDO, pdo_mysql, mbstring, ctype, json, session, hash, openssl, filter, fileinfo, gd и gd_webp, а также фактический охват файловой, процессной, БД и почтовой/сетевой изоляции. Укажите ID, время, источник и границы квитанции, устойчивые обезличенные aliases, связь с тестовой схемой/штатной ролью и изменения после 05.12.2026 22:37:38.748 МСК. Недоступные поля отметьте UNKNOWN с причиной и ответственным; pool N/A — только с описанием подтверждённой альтернативной архитектуры. Конфигурации, phpinfo/env, секреты, реальные usernames/DSN и рабочие данные не нужны; новые endpoint, SQL, запуск приложения и тестовые письма для этого запроса не требуются.",
+  "question_sent": false,
+  "minimum_next_action": "Owner obtains this exact-vhost existing metadata or hoster receipt; agent verifies hashes, source/time/coverage and actual worker/root identity. No new runtime or database probe.",
+  "next_owner": "OWNER_OR_HOSTER",
+  "first_blocker": "TW-01 actual runtime/root/worker anchor; no later TW gate is automatically accepted by this receipt.",
+  "retained_matrix": {
+    "compiled_msk": "2026-12-06T02:02:45.838167+03:00",
+    "closed": 0,
+    "required": 6,
+    "statuses": {
+      "TW-01": "BLOCKED",
+      "TW-02": "BLOCKED",
+      "TW-03": "BLOCKED",
+      "TW-04": "BLOCKED",
+      "TW-05": "BLOCKED",
+      "TW-06": "BLOCKED"
+    }
+  },
+  "timeweb_admission": "HOLD",
+  "freshness": {
+    "new_target_observations": 0,
+    "review_time_is_not_host_observation": true,
+    "ttl_specified": false,
+    "current_continuity_proven": false,
+    "unknown_is_not_absent": true
+  },
+  "counts": {
+    "primary_files_read": 5,
+    "QA20_files_read": 3,
+    "full_body_hashes_verified": 8,
+    "primary_current_tree_matches": 5,
+    "timeweb_calls": 0,
+    "browser_calls": 0,
+    "sql_executed": 0,
+    "runtime_tests": 0,
+    "external_messages_sent": 0,
+    "installations": 0,
+    "local_sandbox_uses": 0,
+    "public_repository_uses": 0,
+    "deepseek_uses": 0
+  },
+  "write_scope": "reviews/qa74-21-20261206/timeweb-board/ detached Git objects only; no refs or workflows",
+  "proof_refs": [
+    {
+      "id": "panel",
+      "path": "reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+      "git_blob": "cfb1fd621c5888cd85f5629bc75e861698bbe817",
+      "sha256": "dfeaed11dc2e923fe36bc576936b4ae7ae9aebc878ea8a33dc181a66d53f0402",
+      "bytes": 2367
+    },
+    {
+      "id": "board_db",
+      "path": "reviews/qa74-timeweb-readiness-20261205/web-bindings/QA74-LIVE-BOARD-DB-METADATA.json",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-timeweb-readiness-20261205/web-bindings/QA74-LIVE-BOARD-DB-METADATA.json",
+      "git_blob": "c93351e4d3a2258baa78c93b793303c928542274",
+      "sha256": "3c3cbdcc2292e20343871839ec29bca3322074b9cacb501de7efde594923a138",
+      "bytes": 8080
+    },
+    {
+      "id": "tw_matrix",
+      "path": "reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json",
+      "git_blob": "5a60590f6e71315d1f1f462b7eb20ffac0619c7c",
+      "sha256": "91e671a3b6bdfa1df02f64b2f979151ecb268165ef0e6ad93fae5fd9b00e13c6",
+      "bytes": 30465
+    },
+    {
+      "id": "provider",
+      "path": "reviews/qa74-1-20261205/environment/QA741-PROVIDER-WEB-PHP.json",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-1-20261205/environment/QA741-PROVIDER-WEB-PHP.json",
+      "git_blob": "a15de4256445804509353e9e3a7f24000cfd83cb",
+      "sha256": "e5985286885c755e3f67db07b2bac0c39c84bea0501c24d2c4cf4d19667ba4c9",
+      "bytes": 452
+    },
+    {
+      "id": "process",
+      "path": "reviews/qa74-1-20261205/environment/background/QA741-LIVE-PROCESS-METADATA.json",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-1-20261205/environment/background/QA741-LIVE-PROCESS-METADATA.json",
+      "git_blob": "1778aa8589330ce6a11f46d08835e79209b159dc",
+      "sha256": "0eabb8cc2bf9d544dd30237828398a138f7d5986b700dbb13bd171da9f34307f",
+      "bytes": 1643
+    }
+  ]
+}

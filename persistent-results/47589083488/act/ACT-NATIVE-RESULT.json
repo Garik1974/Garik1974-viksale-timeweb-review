@@ -1,0 +1,324 @@
+{
+  "schema": "viksale.qa7411.act.native-browser/v1",
+  "status": "BLOCKED",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "started_at_utc": "2026-12-06T00:41:55.491349+00:00",
+  "steps": [
+    {
+      "step": "ACT_PINNED_SOURCES_AND_NATIVE_BROWSER_INPUTS",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T00:41:55.491366+00:00",
+      "facts": {
+        "separate_profiles": true,
+        "chain_source_pins": 9,
+        "browser_inputs": [
+          {
+            "actor": "customer",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "native_exclusion_match": false
+          },
+          {
+            "actor": "staff",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "native_exclusion_match": false
+          }
+        ],
+        "headed_process_and_no_override_attestation": "ROOT_ENVIRONMENT_RECEIPT_REQUIRED"
+      },
+      "finished_utc": "2026-12-06T00:41:55.503469+00:00"
+    },
+    {
+      "step": "ACT_NATIVE_PUBLIC_EVENT_AND_SOURCE_ROWS",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T00:41:55.503482+00:00",
+      "facts": {
+        "event": {
+          "trace_ordinal": 10,
+          "path": "/market/",
+          "status": 200,
+          "customer_authenticated": true,
+          "sapi": "cgi-fcgi",
+          "source_pins_match": true,
+          "required_includes": [
+            "index.php",
+            "bootstrap.php",
+            "lib/dash/VsDash.php",
+            "lib/dash/config59.php"
+          ]
+        },
+        "observed_authenticated_market_events": 1,
+        "extra_public_get_performed": false,
+        "sql": {
+          "server_unix": 1796517715,
+          "moscow_day": "2026-12-06",
+          "total": 3,
+          "guests": 2,
+          "users": 1,
+          "seen_today": 1,
+          "seen_customer": 1,
+          "seen_other": 0,
+          "all_online_rows": 3,
+          "all_seen_rows": 1
+        },
+        "session_rotation_guest_rows_preserved": true
+      },
+      "finished_utc": "2026-12-06T00:41:55.540491+00:00"
+    },
+    {
+      "step": "ACT_NATIVE_P59_TODAY_REQUEST",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T00:41:55.540506+00:00",
+      "facts": {
+        "request_id": "2784.116",
+        "path": "/admin2/api/dash",
+        "action": "today",
+        "method": "GET",
+        "http": 200,
+        "mime_type": "application/json",
+        "bytes": 1202,
+        "sha256": "009eb2060fd4fd502be9cb8b0e7d8cd7183e2b086df8a92e1bdde0901704e849",
+        "native_ui_request": true,
+        "projection": {
+          "online": {
+            "total": 3,
+            "guests": 2,
+            "users": 1
+          },
+          "users_in_today": 1,
+          "data_status": {
+            "online": "ok",
+            "users_in_today": "ok",
+            "reg_today": "ok",
+            "ads_today": "unavailable",
+            "ads_moder": "unavailable",
+            "orders_today": "unavailable",
+            "ads_by_hour": "unavailable",
+            "clicks": "unavailable",
+            "avg_time_sec": "unavailable",
+            "suspicious": "unavailable",
+            "problems": "unavailable"
+          },
+          "other_unavailable_count": 8,
+          "other_numeric_nulls_preserved": true
+        }
+      },
+      "finished_utc": "2026-12-06T00:41:55.751738+00:00"
+    },
+    {
+      "step": "ACT_SQL_API_NATIVE_WIDGET_CONSISTENCY",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T00:41:55.751753+00:00",
+      "facts": {
+        "sql_api_dom_equal": true,
+        "sql": {
+          "server_unix": 1796517715,
+          "moscow_day": "2026-12-06",
+          "total": 3,
+          "guests": 2,
+          "users": 1,
+          "seen_today": 1,
+          "seen_customer": 1,
+          "seen_other": 0,
+          "all_online_rows": 3,
+          "all_seen_rows": 1
+        },
+        "dom": {
+          "click": {
+            "count": 1,
+            "t": 564.2000000000116,
+            "trusted": true
+          },
+          "devicePixelRatio": 1,
+          "metric_scope_only": true,
+          "path": "/admin2/",
+          "root_role": "moderator",
+          "search": "",
+          "tiles": {
+            "guests": {
+              "caption": "за последние 5 минут",
+              "label": "Гостей без регистрации",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "value": "2",
+              "numeric_value": 2
+            },
+            "online": {
+              "caption": "гостей 2 · вошедших 1",
+              "label": "Сейчас на сайте",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "value": "3",
+              "numeric_value": 3
+            },
+            "users_in_today": {
+              "caption": "зарегистрированные, сегодня",
+              "label": "Зашли в кабинет",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "value": "1",
+              "numeric_value": 1
+            }
+          }
+        },
+        "other_eight_unavailable": [
+          "ads_today",
+          "ads_moder",
+          "orders_today",
+          "ads_by_hour",
+          "clicks",
+          "avg_time_sec",
+          "suspicious",
+          "problems"
+        ],
+        "application_wide_availability_promotion": false
+      },
+      "finished_utc": "2026-12-06T00:41:55.777090+00:00"
+    },
+    {
+      "step": "ACT_SAFE_NATIVE_METRIC_CAPTURE",
+      "status": "BLOCKED",
+      "attempted": true,
+      "started_utc": "2026-12-06T00:41:55.777107+00:00",
+      "reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+      "finished_utc": "2026-12-06T00:41:55.851949+00:00"
+    }
+  ],
+  "screenshots": [],
+  "scope": "NATIVE_PUBLIC_CUSTOMER_EVENT_TO_AUTHORIZED_P59_TODAY_WIDGETS",
+  "manual_source_write": false,
+  "session_injection": false,
+  "native_function_called_directly": false,
+  "probe_sql_writes": 0,
+  "probe_fetch_calls": 0,
+  "probe_ua_overrides": 0,
+  "fixed_sleeps": 0,
+  "application_cache_cleared": false,
+  "default_device_policy_claim": false,
+  "sql_before_today": {
+    "server_unix": 1796517715,
+    "moscow_day": "2026-12-06",
+    "total": 3,
+    "guests": 2,
+    "users": 1,
+    "seen_today": 1,
+    "seen_customer": 1,
+    "seen_other": 0,
+    "all_online_rows": 3,
+    "all_seen_rows": 1
+  },
+  "today_response": {
+    "request_id": "2784.116",
+    "path": "/admin2/api/dash",
+    "action": "today",
+    "method": "GET",
+    "http": 200,
+    "mime_type": "application/json",
+    "bytes": 1202,
+    "sha256": "009eb2060fd4fd502be9cb8b0e7d8cd7183e2b086df8a92e1bdde0901704e849",
+    "native_ui_request": true,
+    "projection": {
+      "online": {
+        "total": 3,
+        "guests": 2,
+        "users": 1
+      },
+      "users_in_today": 1,
+      "data_status": {
+        "online": "ok",
+        "users_in_today": "ok",
+        "reg_today": "ok",
+        "ads_today": "unavailable",
+        "ads_moder": "unavailable",
+        "orders_today": "unavailable",
+        "ads_by_hour": "unavailable",
+        "clicks": "unavailable",
+        "avg_time_sec": "unavailable",
+        "suspicious": "unavailable",
+        "problems": "unavailable"
+      },
+      "other_unavailable_count": 8,
+      "other_numeric_nulls_preserved": true
+    }
+  },
+  "sql_after_today": {
+    "server_unix": 1796517715,
+    "moscow_day": "2026-12-06",
+    "total": 3,
+    "guests": 2,
+    "users": 1,
+    "seen_today": 1,
+    "seen_customer": 1,
+    "seen_other": 0,
+    "all_online_rows": 3,
+    "all_seen_rows": 1
+  },
+  "metric_dom": {
+    "click": {
+      "count": 1,
+      "t": 564.2000000000116,
+      "trusted": true
+    },
+    "devicePixelRatio": 1,
+    "metric_scope_only": true,
+    "path": "/admin2/",
+    "root_role": "moderator",
+    "search": "",
+    "tiles": {
+      "guests": {
+        "caption": "за последние 5 минут",
+        "label": "Гостей без регистрации",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 489.390625,
+          "y": 296.1875
+        },
+        "value": "2",
+        "numeric_value": 2
+      },
+      "online": {
+        "caption": "гостей 2 · вошедших 1",
+        "label": "Сейчас на сайте",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.390625,
+          "x": 298,
+          "y": 296.1875
+        },
+        "value": "3",
+        "numeric_value": 3
+      },
+      "users_in_today": {
+        "caption": "зарегистрированные, сегодня",
+        "label": "Зашли в кабинет",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 872.1875,
+          "y": 296.1875
+        },
+        "value": "1",
+        "numeric_value": 1
+      }
+    }
+  },
+  "reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+  "finished_at_utc": "2026-12-06T00:41:55.851970+00:00"
+}

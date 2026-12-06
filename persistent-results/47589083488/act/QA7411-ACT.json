@@ -1,0 +1,4428 @@
+{
+  "schema": "viksale.qa7411.act-native-scenario/v1",
+  "status": "BLOCKED",
+  "started_utc": "2026-12-06T00:41:34.789053+00:00",
+  "checkout_commit": "0da6f8ff96954a9d24dc26cac17f4ff93180e5b3",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "environment": "EXISTING_UBUNTU_NATIVE_CGI_HEADED_CHROME_XVFB_LOOPBACK_NAMESPACE",
+  "steps": [
+    {
+      "step": "ACT_EXACT_NATIVE_SCHEMA_AND_ZERO_BASELINE",
+      "status": "PASS",
+      "started_utc": "2026-12-06T00:41:39.377111+00:00",
+      "attempted": true,
+      "facts": {
+        "status": "PASS",
+        "added_tables": [
+          "vs_dash_online",
+          "vs_dash_seen_day"
+        ],
+        "blocks": [
+          {
+            "table": "vs_dash_online",
+            "path": "59_\u041d\u043e\u0432\u044b\u0439 \u0434\u0430\u0448\u0431\u043e\u0440\u0434 \u0412\u0438\u043a\u0421\u0435\u0439\u043b Admin/1_\u0424\u0430\u0439\u043b\u044b_\u0434\u043b\u044f_\u0441\u0430\u0439\u0442\u0430/sql/dash59_install.sql",
+            "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+            "start_line": 7,
+            "end_line": 12,
+            "bytes": 512,
+            "sha256": "4f71b52e10db06f9df63fd4cbdcb7450f49512a18e87e8bbb126406866c59800"
+          },
+          {
+            "table": "vs_dash_seen_day",
+            "path": "59_\u041d\u043e\u0432\u044b\u0439 \u0434\u0430\u0448\u0431\u043e\u0440\u0434 \u0412\u0438\u043a\u0421\u0435\u0439\u043b Admin/1_\u0424\u0430\u0439\u043b\u044b_\u0434\u043b\u044f_\u0441\u0430\u0439\u0442\u0430/sql/dash59_install.sql",
+            "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+            "start_line": 15,
+            "end_line": 19,
+            "bytes": 218,
+            "sha256": "c67affff3cb9f91a0fc23c2c7cf4e65fe7fc6b4ec4a2389fd89512f0838bacd7"
+          }
+        ],
+        "bundle_schema_sha256": "b6cf1f131ebbb1e095cef8ead80450dfc9ada11c739ab827e2f101c3a0cb924d",
+        "schema_preexisted": false,
+        "baseline_counts": {
+          "online": 0,
+          "seen_day": 0
+        },
+        "metric_rows_seeded": 0,
+        "direct_writer_calls": 0,
+        "policy_alterations": 0,
+        "target_migration_claimed": false
+      },
+      "finished_utc": "2026-12-06T00:41:39.440076+00:00"
+    },
+    {
+      "step": "CUSTOMER_NATIVE_FORM",
+      "status": "PASS",
+      "started_utc": "2026-12-06T00:41:50.333086+00:00",
+      "attempted": true,
+      "facts": {
+        "native_form": true,
+        "empty_browser_profile": true,
+        "prepared_session": false
+      },
+      "finished_utc": "2026-12-06T00:41:50.814718+00:00"
+    },
+    {
+      "step": "CUSTOMER_NATIVE_LOGIN_AND_STOREFRONT",
+      "status": "PASS",
+      "started_utc": "2026-12-06T00:41:50.814732+00:00",
+      "attempted": true,
+      "facts": {
+        "native_code_autosubmit": true,
+        "native_session": true,
+        "native_me_http": 200,
+        "local_delivery": true,
+        "ui_home_ready": true
+      },
+      "finished_utc": "2026-12-06T00:41:53.290657+00:00"
+    },
+    {
+      "step": "STAFF_NATIVE_FORM",
+      "status": "PASS",
+      "started_utc": "2026-12-06T00:41:54.008537+00:00",
+      "attempted": true,
+      "facts": {
+        "native_form": true,
+        "empty_browser_profile": true,
+        "role": "moderator",
+        "policy": "EXPLICIT_QA746_002_PASSWORD_AND_OWN_OTP_UNCHANGED"
+      },
+      "finished_utc": "2026-12-06T00:41:54.376302+00:00"
+    },
+    {
+      "step": "STAFF_NATIVE_PASSWORD_OTP_AND_SESSION",
+      "status": "PASS",
+      "started_utc": "2026-12-06T00:41:54.376317+00:00",
+      "attempted": true,
+      "facts": {
+        "native_password": true,
+        "own_otp_required": true,
+        "guarded_document": true,
+        "local_delivery": true,
+        "prepared_session": false,
+        "original_device_policy_claim": false
+      },
+      "finished_utc": "2026-12-06T00:41:55.490851+00:00"
+    },
+    {
+      "step": "ACT_PINNED_SOURCES_AND_NATIVE_BROWSER_INPUTS",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T00:41:55.491366+00:00",
+      "facts": {
+        "separate_profiles": true,
+        "chain_source_pins": 9,
+        "browser_inputs": [
+          {
+            "actor": "customer",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "native_exclusion_match": false
+          },
+          {
+            "actor": "staff",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "native_exclusion_match": false
+          }
+        ],
+        "headed_process_and_no_override_attestation": "ROOT_ENVIRONMENT_RECEIPT_REQUIRED"
+      },
+      "finished_utc": "2026-12-06T00:41:55.503469+00:00"
+    },
+    {
+      "step": "ACT_NATIVE_PUBLIC_EVENT_AND_SOURCE_ROWS",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T00:41:55.503482+00:00",
+      "facts": {
+        "event": {
+          "trace_ordinal": 10,
+          "path": "/market/",
+          "status": 200,
+          "customer_authenticated": true,
+          "sapi": "cgi-fcgi",
+          "source_pins_match": true,
+          "required_includes": [
+            "index.php",
+            "bootstrap.php",
+            "lib/dash/VsDash.php",
+            "lib/dash/config59.php"
+          ]
+        },
+        "observed_authenticated_market_events": 1,
+        "extra_public_get_performed": false,
+        "sql": {
+          "server_unix": 1796517715,
+          "moscow_day": "2026-12-06",
+          "total": 3,
+          "guests": 2,
+          "users": 1,
+          "seen_today": 1,
+          "seen_customer": 1,
+          "seen_other": 0,
+          "all_online_rows": 3,
+          "all_seen_rows": 1
+        },
+        "session_rotation_guest_rows_preserved": true
+      },
+      "finished_utc": "2026-12-06T00:41:55.540491+00:00"
+    },
+    {
+      "step": "ACT_NATIVE_P59_TODAY_REQUEST",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T00:41:55.540506+00:00",
+      "facts": {
+        "request_id": "2784.116",
+        "path": "/admin2/api/dash",
+        "action": "today",
+        "method": "GET",
+        "http": 200,
+        "mime_type": "application/json",
+        "bytes": 1202,
+        "sha256": "009eb2060fd4fd502be9cb8b0e7d8cd7183e2b086df8a92e1bdde0901704e849",
+        "native_ui_request": true,
+        "projection": {
+          "online": {
+            "total": 3,
+            "guests": 2,
+            "users": 1
+          },
+          "users_in_today": 1,
+          "data_status": {
+            "online": "ok",
+            "users_in_today": "ok",
+            "reg_today": "ok",
+            "ads_today": "unavailable",
+            "ads_moder": "unavailable",
+            "orders_today": "unavailable",
+            "ads_by_hour": "unavailable",
+            "clicks": "unavailable",
+            "avg_time_sec": "unavailable",
+            "suspicious": "unavailable",
+            "problems": "unavailable"
+          },
+          "other_unavailable_count": 8,
+          "other_numeric_nulls_preserved": true
+        }
+      },
+      "finished_utc": "2026-12-06T00:41:55.751738+00:00"
+    },
+    {
+      "step": "ACT_SQL_API_NATIVE_WIDGET_CONSISTENCY",
+      "status": "PASS",
+      "attempted": true,
+      "started_utc": "2026-12-06T00:41:55.751753+00:00",
+      "facts": {
+        "sql_api_dom_equal": true,
+        "sql": {
+          "server_unix": 1796517715,
+          "moscow_day": "2026-12-06",
+          "total": 3,
+          "guests": 2,
+          "users": 1,
+          "seen_today": 1,
+          "seen_customer": 1,
+          "seen_other": 0,
+          "all_online_rows": 3,
+          "all_seen_rows": 1
+        },
+        "dom": {
+          "click": {
+            "count": 1,
+            "t": 564.2000000000116,
+            "trusted": true
+          },
+          "devicePixelRatio": 1,
+          "metric_scope_only": true,
+          "path": "/admin2/",
+          "root_role": "moderator",
+          "search": "",
+          "tiles": {
+            "guests": {
+              "caption": "\u0437\u0430 \u043f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u0435 5 \u043c\u0438\u043d\u0443\u0442",
+              "label": "\u0413\u043e\u0441\u0442\u0435\u0439 \u0431\u0435\u0437 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 489.390625,
+                "y": 296.1875
+              },
+              "value": "2",
+              "numeric_value": 2
+            },
+            "online": {
+              "caption": "\u0433\u043e\u0441\u0442\u0435\u0439 2 \u00b7 \u0432\u043e\u0448\u0435\u0434\u0448\u0438\u0445 1",
+              "label": "\u0421\u0435\u0439\u0447\u0430\u0441 \u043d\u0430 \u0441\u0430\u0439\u0442\u0435",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.390625,
+                "x": 298,
+                "y": 296.1875
+              },
+              "value": "3",
+              "numeric_value": 3
+            },
+            "users_in_today": {
+              "caption": "\u0437\u0430\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0435, \u0441\u0435\u0433\u043e\u0434\u043d\u044f",
+              "label": "\u0417\u0430\u0448\u043b\u0438 \u0432 \u043a\u0430\u0431\u0438\u043d\u0435\u0442",
+              "rect": {
+                "height": 136.796875,
+                "width": 179.40625,
+                "x": 872.1875,
+                "y": 296.1875
+              },
+              "value": "1",
+              "numeric_value": 1
+            }
+          }
+        },
+        "other_eight_unavailable": [
+          "ads_today",
+          "ads_moder",
+          "orders_today",
+          "ads_by_hour",
+          "clicks",
+          "avg_time_sec",
+          "suspicious",
+          "problems"
+        ],
+        "application_wide_availability_promotion": false
+      },
+      "finished_utc": "2026-12-06T00:41:55.777090+00:00"
+    },
+    {
+      "step": "ACT_SAFE_NATIVE_METRIC_CAPTURE",
+      "status": "BLOCKED",
+      "attempted": true,
+      "started_utc": "2026-12-06T00:41:55.777107+00:00",
+      "reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+      "finished_utc": "2026-12-06T00:41:55.851949+00:00"
+    }
+  ],
+  "installations": 0,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "access_policy_changed": false,
+  "original_new_device_policy": "BLOCKED_UNCHANGED",
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "full_order_chain_repeated": false,
+  "prior_qa7410_module_tests_repeated": false,
+  "candidate_delta_files": 0,
+  "positive_scope": [
+    "online",
+    "users_in_today"
+  ],
+  "other_eight_unproven_metrics": "UNAVAILABLE_REQUIRED",
+  "sources": {
+    "qa745_commit": "091b28cd09cf3536104310331c02996f45da9808",
+    "commerce_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+    "full_source_outer_sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+    "full_source_inner_sha256": "01f550711ae5424c36ffab7773e12e9fc668a7c5c5a6f4880712afeaf38e6fd7",
+    "full_source_files": 136,
+    "accepted_native_overlap": 46,
+    "native_runtime_sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80",
+    "application_bytes_modified": true,
+    "original_contact_bearing_source_republished": false,
+    "synthetic_sql_supplement_explicit": true,
+    "target_schema_compatibility": "BLOCKED",
+    "native_baseline_verified_files": 136,
+    "candidate_files": 141,
+    "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "candidate_changes": [
+      {
+        "path": "lib/VsPublicBrowse.php",
+        "operation": "replace",
+        "before_sha256": "cd2ee989336725dc9f544668ff57da34c0c76760af2a9905d70beb8d0ae7b37c",
+        "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4",
+        "bytes": 8187,
+        "source": "QA748 authored narrow edit over immutable QA747; see QA748-DELTA.json"
+      },
+      {
+        "path": "api/v7/admin-dash.php",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 29974,
+        "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0",
+        "kind": "exact native dependency recovery",
+        "source_evidence": "panel/SOURCE-PINS.json"
+      },
+      {
+        "path": "lib/dash/VsDashLegacy.php",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 5808,
+        "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61",
+        "kind": "exact native dependency recovery",
+        "source_evidence": "panel/SOURCE-PINS.json"
+      },
+      {
+        "path": "admin2/assets/viksale-logo-text-293x88-light.png",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 21173,
+        "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+        "kind": "exact native appearance dependency recovery",
+        "source_evidence": "appearance/SOURCE-PINS.json"
+      },
+      {
+        "path": "admin2/assets/viksale-logo-text-293x88.png",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 28332,
+        "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+        "kind": "exact native appearance dependency recovery",
+        "source_evidence": "appearance/SOURCE-PINS.json"
+      },
+      {
+        "path": "js/vs-shop.min.js",
+        "operation": "replace",
+        "before_sha256": "d10893b77bbbd8fd70d74b337add05e03c75f00e55d47226512df47f15bf5549",
+        "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+        "bytes": 138610,
+        "source": "QA748 authored narrow edit over immutable QA747; see QA748-DELTA.json"
+      },
+      {
+        "path": "assets/img/favicon/favicon.ico",
+        "operation": "add",
+        "before_sha256": null,
+        "bytes": 7522,
+        "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+        "kind": "exact original canonical favicon addition",
+        "source_repository": "Garik1974/COPY-VikSale",
+        "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+        "source_path": "assets/img/favicon/favicon.ico",
+        "source_git_blob": "7de9cb3ff98de76a6ff374386a2e977e66898b6e",
+        "source_receipt": "../SOURCE-PINS.json"
+      }
+    ],
+    "source_lineage_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "native_auth_code_modified": false,
+    "synthetic_media_fixtures": [
+      {
+        "path": "uploads/biz/p/qa32-sample.webp",
+        "bytes": 448,
+        "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+        "kind": "explicit synthetic test media; not native product visual"
+      }
+    ],
+    "modified_relative_to_pinned_QA7410_candidate": false
+  },
+  "phase": "SYNTHETIC_PRINCIPAL_AND_PRIVATE_CONFIG",
+  "fixture": {
+    "fresh_database": true,
+    "source_ddl_count": 27,
+    "auth_create_tables": 5,
+    "explicit_synthetic_users_supplement": true,
+    "native_users_migration_claimed": false,
+    "synthetic_accounts": 2,
+    "customer_verified_contact": true,
+    "staff_role": "moderator",
+    "staff_active_pass": true,
+    "setup_mode": false,
+    "sms_enabled": false,
+    "staff_policy_measured_from_synthetic_database": true,
+    "staff_policy": "EXPLICIT_NATIVE_PASSWORD_AND_OWN_LOGIN_OTP",
+    "additional_owner_device_challenge": false,
+    "default_device_policy_001_result": "BLOCKED_NOT_REPLACED",
+    "native_security_code_changed": false,
+    "seeded_sessions": false,
+    "initial_session_files": 0,
+    "payment": "on_receipt_only",
+    "online_payment_flags_disabled": true,
+    "database_transport": "LITERAL_IPV4_LOOPBACK",
+    "credentials_exported": false,
+    "sql_ledger": [
+      {
+        "source": "ddl/qa33/biz_install.sql",
+        "sha256": "3ecb76358e6727acbaa19d45b698c6d792c19cea362a3e744cdb9b59735a144a"
+      },
+      {
+        "source": "ddl/qa33/shop_install.sql",
+        "sha256": "f95cd731b4ae481f79ad229260f374aed3cc14fa93c425819486be534924f23d"
+      },
+      {
+        "source": "ddl/qa33/shop_brand_install.sql",
+        "sha256": "3d63ece79c5a973c6230913af7681beac038e42354c356216a251340fdeef8fb"
+      },
+      {
+        "source": "ddl/qa33/core-dependencies.sql",
+        "sha256": "6af895da8c0a21af77aaeb5f9b8b0160e90ee1515f0847a3de05a64679221e02"
+      },
+      {
+        "source": "ddl/qa33/note.sql",
+        "sha256": "8aecac5130fad18c664f32143b976f6de058140f433db60b984def295cb87311"
+      },
+      {
+        "source": "ddl/qa33/case.sql",
+        "sha256": "20b21aca08e99fcc9d00a0f72053af7a542b00c28a2ef7ab5a1c17bf3f2245f7"
+      },
+      {
+        "source": "ddl/qa33/complaints-structure.sql",
+        "sha256": "921d1f47d0e51e56086b88c544d17ebab45a4d1db3d4c9d01d6af28bf3022399"
+      },
+      {
+        "source": "ddl/qa33/local-synthetic-seed.sql",
+        "sha256": "65fa83e0b81c970e32dbd6b713b33120cdf56bc69d33ee9a5cf240d0a805c768"
+      },
+      {
+        "source": "ddl/qa63-users.sql",
+        "sha256": "e0b7db5a86c8bcf24877588f3fc27be495afbda21ff92b5bec541e9fdfe85035"
+      },
+      {
+        "source": "ddl/qa58/admins.sql",
+        "sha256": "2b8a5e936b7368974a9625f875707ee0bd9d65ff3bfb4c53939e44c54fc8a577"
+      },
+      {
+        "source": "ddl/qa58/vs_admin_roles.sql",
+        "sha256": "9b0212e6726bc9c71c5db3adcf959b4bf292c35564b0eca1746d3a7e3801df90"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_devices.sql",
+        "sha256": "e8eff0cdb9171b4a8d7d9a6e605e8570bf27b4257eab8bfb95251717d088d5b6"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_log.sql",
+        "sha256": "6b7eb05b0a8c04303973dfca242212a8ec04e6bcf541bf5591667bf1b84b6d0a"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_login_codes.sql",
+        "sha256": "14d6c99ccc37062223ac9b9ccb4953cacd379e9984769df87f1590cd102e021c"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_login_fail.sql",
+        "sha256": "7d986bb6d96459390363398d63c1ca270862bbddbab3f37565cff4fc2851258d"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_owner_audit.sql",
+        "sha256": "430951bcf003fe84d6e1a6a91e34cad68ebf5248b4a8edad794b64a944fa6914"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_settings.sql",
+        "sha256": "206a9bf63b66e2d04d2ffde9d11e212afdd54e935b0fd5b10bb19b87ab190663"
+      },
+      {
+        "source": "ddl/qa58/vs_dash_staff.sql",
+        "sha256": "7313683361ff1002ce91cbfdcc7f851a469bfdcdfa5e2eac2b032eccbec5b17d"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_ack.sql",
+        "sha256": "1666b74730284dc53a2f227b3e88151e617ea26e7aa1d356539e9fba69a6cd56"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_events.sql",
+        "sha256": "68acc7663f25e1c5e09f9ee9c4051f214d2a64cb41e887befc0cac2b4fd178d5"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_geo.sql",
+        "sha256": "3fb9dcfce3b981c025fe79a461170c09cc165ef0d24352532e24c6c73edd3180"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_links.sql",
+        "sha256": "01582d14826934a93acc223824c358223b4dc610981ee92f078fa0860dc2028d"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_owner_reset.sql",
+        "sha256": "1eaf7730471fd9daab9784ca74f384634a3932f9e4c02f3e85e54583eca46afe"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_passes.sql",
+        "sha256": "46613a140211dc1e849d2646f0fecc25dcedd36d341c16a76999386ec0d615db"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_pwver.sql",
+        "sha256": "44326f848b4692d3bdc69de368552778bb31dbe3a386b28dae0a1f76bf7a65f7"
+      },
+      {
+        "source": "ddl/qa58/vs_sec_sessions.sql",
+        "sha256": "693a0aa89a01e81b4887051c45042f33170ade85ff8ae8512a0211ae56c078aa"
+      },
+      {
+        "source": "ddl/qa72-synthetic.sql",
+        "sha256": "fff309c1dd7099686201c07232222369ef26db3b0053f30edb0cb11c63ff91a2"
+      },
+      {
+        "test_attachment": "customer-auth-ddl.sql",
+        "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2"
+      },
+      {
+        "test_attachment": "synthetic-fixture-supplement.sql",
+        "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b"
+      }
+    ]
+  },
+  "environment_versions": {
+    "php_cli": {
+      "version": "8.3.6",
+      "sapi": "cli",
+      "extensions": {
+        "PDO": true,
+        "pdo_mysql": true,
+        "mbstring": true,
+        "ctype": true,
+        "json": true,
+        "session": true,
+        "hash": true,
+        "openssl": true,
+        "filter": true,
+        "fileinfo": true,
+        "iconv": true,
+        "sodium": true
+      },
+      "sodium_secretbox": true,
+      "host_ini_loaded": false
+    },
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "php_lint_files": 47
+  },
+  "database_isolation": {
+    "fresh_private_datadir": true,
+    "database_fingerprint": "dba1fbf622a001c1246d79096ffce5bca8dd77ad4ec91287ff3049c09ce260a0",
+    "shared_with_other_scenario": false
+  },
+  "act_schema": {
+    "status": "PASS",
+    "added_tables": [
+      "vs_dash_online",
+      "vs_dash_seen_day"
+    ],
+    "blocks": [
+      {
+        "table": "vs_dash_online",
+        "path": "59_\u041d\u043e\u0432\u044b\u0439 \u0434\u0430\u0448\u0431\u043e\u0440\u0434 \u0412\u0438\u043a\u0421\u0435\u0439\u043b Admin/1_\u0424\u0430\u0439\u043b\u044b_\u0434\u043b\u044f_\u0441\u0430\u0439\u0442\u0430/sql/dash59_install.sql",
+        "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+        "start_line": 7,
+        "end_line": 12,
+        "bytes": 512,
+        "sha256": "4f71b52e10db06f9df63fd4cbdcb7450f49512a18e87e8bbb126406866c59800"
+      },
+      {
+        "table": "vs_dash_seen_day",
+        "path": "59_\u041d\u043e\u0432\u044b\u0439 \u0434\u0430\u0448\u0431\u043e\u0440\u0434 \u0412\u0438\u043a\u0421\u0435\u0439\u043b Admin/1_\u0424\u0430\u0439\u043b\u044b_\u0434\u043b\u044f_\u0441\u0430\u0439\u0442\u0430/sql/dash59_install.sql",
+        "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+        "start_line": 15,
+        "end_line": 19,
+        "bytes": 218,
+        "sha256": "c67affff3cb9f91a0fc23c2c7cf4e65fe7fc6b4ec4a2389fd89512f0838bacd7"
+      }
+    ],
+    "bundle_schema_sha256": "b6cf1f131ebbb1e095cef8ead80450dfc9ada11c739ab827e2f101c3a0cb924d",
+    "schema_preexisted": false,
+    "baseline_counts": {
+      "online": 0,
+      "seen_day": 0
+    },
+    "metric_rows_seeded": 0,
+    "direct_writer_calls": 0,
+    "policy_alterations": 0,
+    "target_migration_claimed": false
+  },
+  "mail_preflight": {
+    "schema": "viksale.qa746.mail-preflight/v1",
+    "php": "8.3.6",
+    "sapi": "cgi-fcgi",
+    "modules": {
+      "PDO": true,
+      "pdo_mysql": true,
+      "mbstring": true,
+      "ctype": true,
+      "json": true,
+      "session": true,
+      "hash": true,
+      "openssl": true,
+      "filter": true,
+      "fileinfo": true,
+      "iconv": true,
+      "sodium": true
+    },
+    "sodium_secretbox": true,
+    "disabled_functions": {
+      "mail": true,
+      "mb_send_mail": true,
+      "fsockopen": true,
+      "pfsockopen": true,
+      "stream_socket_client": true,
+      "stream_socket_server": true,
+      "stream_socket_accept": true,
+      "socket_create": true,
+      "socket_create_listen": true,
+      "socket_connect": true,
+      "socket_send": true,
+      "socket_sendto": true,
+      "socket_sendmsg": true,
+      "curl_exec": true,
+      "curl_multi_exec": true,
+      "exec": true,
+      "passthru": true,
+      "shell_exec": true,
+      "system": true,
+      "popen": true,
+      "proc_open": true,
+      "pcntl_exec": true
+    },
+    "allow_url_fopen_disabled": true,
+    "allow_url_include_disabled": true,
+    "sendmail_path_disabled": true,
+    "adapter_selected": true,
+    "local_fifo_pair_type_owner_mode": true,
+    "purposes": {
+      "customer": {
+        "allowed_synthetic_policy": true,
+        "outside_allowlist_denied": true,
+        "cross_purpose_denied": true,
+        "outside_send_denied_before_transport": true,
+        "external_domain_denied": true
+      },
+      "staff": {
+        "allowed_synthetic_policy": true,
+        "outside_allowlist_denied": true,
+        "cross_purpose_denied": true,
+        "outside_send_denied_before_transport": true,
+        "external_domain_denied": true
+      }
+    },
+    "outbound_transport_calls": 0,
+    "receiver": {
+      "transport": "LOCAL_FIFO_RECEIVER",
+      "address_family": "NONE",
+      "tcp_listener": false,
+      "relay": false,
+      "forwarding": false,
+      "queue_or_spool": false,
+      "persistent_message_storage": false,
+      "directory_owner_matches_runtime": true,
+      "directory_mode_private": true,
+      "private_fifo_pairs_verified": true,
+      "channels_created": 1,
+      "accepted_by_purpose": {
+        "auth_code": 0,
+        "login_code": 0
+      },
+      "rejected": 0,
+      "protocol_errors": 0,
+      "native_calls": [],
+      "otp_storage": "RAM_ONLY",
+      "raw_mail_or_otp_exported": false
+    },
+    "native_call_source_pin_confirmed": true,
+    "scope": "PHP web-CGI transport capabilities plus closed FIFO receiver; no host-wide kernel firewall claim",
+    "observed_at_utc": "2026-12-06T00:41:39.541388+00:00",
+    "status": "PASS"
+  },
+  "browser_identities": [
+    {
+      "actor": "customer",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "navigator_webdriver": true,
+      "user_agent_override": false,
+      "webdriver_signal_hidden": false,
+      "headless": false
+    },
+    {
+      "actor": "staff",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "navigator_webdriver": true,
+      "user_agent_override": false,
+      "webdriver_signal_hidden": false,
+      "headless": false
+    }
+  ],
+  "act_native": {
+    "schema": "viksale.qa7411.act.native-browser/v1",
+    "status": "BLOCKED",
+    "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+    "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "started_at_utc": "2026-12-06T00:41:55.491349+00:00",
+    "steps": [
+      {
+        "step": "ACT_PINNED_SOURCES_AND_NATIVE_BROWSER_INPUTS",
+        "status": "PASS",
+        "attempted": true,
+        "started_utc": "2026-12-06T00:41:55.491366+00:00",
+        "facts": {
+          "separate_profiles": true,
+          "chain_source_pins": 9,
+          "browser_inputs": [
+            {
+              "actor": "customer",
+              "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "native_exclusion_match": false
+            },
+            {
+              "actor": "staff",
+              "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "native_exclusion_match": false
+            }
+          ],
+          "headed_process_and_no_override_attestation": "ROOT_ENVIRONMENT_RECEIPT_REQUIRED"
+        },
+        "finished_utc": "2026-12-06T00:41:55.503469+00:00"
+      },
+      {
+        "step": "ACT_NATIVE_PUBLIC_EVENT_AND_SOURCE_ROWS",
+        "status": "PASS",
+        "attempted": true,
+        "started_utc": "2026-12-06T00:41:55.503482+00:00",
+        "facts": {
+          "event": {
+            "trace_ordinal": 10,
+            "path": "/market/",
+            "status": 200,
+            "customer_authenticated": true,
+            "sapi": "cgi-fcgi",
+            "source_pins_match": true,
+            "required_includes": [
+              "index.php",
+              "bootstrap.php",
+              "lib/dash/VsDash.php",
+              "lib/dash/config59.php"
+            ]
+          },
+          "observed_authenticated_market_events": 1,
+          "extra_public_get_performed": false,
+          "sql": {
+            "server_unix": 1796517715,
+            "moscow_day": "2026-12-06",
+            "total": 3,
+            "guests": 2,
+            "users": 1,
+            "seen_today": 1,
+            "seen_customer": 1,
+            "seen_other": 0,
+            "all_online_rows": 3,
+            "all_seen_rows": 1
+          },
+          "session_rotation_guest_rows_preserved": true
+        },
+        "finished_utc": "2026-12-06T00:41:55.540491+00:00"
+      },
+      {
+        "step": "ACT_NATIVE_P59_TODAY_REQUEST",
+        "status": "PASS",
+        "attempted": true,
+        "started_utc": "2026-12-06T00:41:55.540506+00:00",
+        "facts": {
+          "request_id": "2784.116",
+          "path": "/admin2/api/dash",
+          "action": "today",
+          "method": "GET",
+          "http": 200,
+          "mime_type": "application/json",
+          "bytes": 1202,
+          "sha256": "009eb2060fd4fd502be9cb8b0e7d8cd7183e2b086df8a92e1bdde0901704e849",
+          "native_ui_request": true,
+          "projection": {
+            "online": {
+              "total": 3,
+              "guests": 2,
+              "users": 1
+            },
+            "users_in_today": 1,
+            "data_status": {
+              "online": "ok",
+              "users_in_today": "ok",
+              "reg_today": "ok",
+              "ads_today": "unavailable",
+              "ads_moder": "unavailable",
+              "orders_today": "unavailable",
+              "ads_by_hour": "unavailable",
+              "clicks": "unavailable",
+              "avg_time_sec": "unavailable",
+              "suspicious": "unavailable",
+              "problems": "unavailable"
+            },
+            "other_unavailable_count": 8,
+            "other_numeric_nulls_preserved": true
+          }
+        },
+        "finished_utc": "2026-12-06T00:41:55.751738+00:00"
+      },
+      {
+        "step": "ACT_SQL_API_NATIVE_WIDGET_CONSISTENCY",
+        "status": "PASS",
+        "attempted": true,
+        "started_utc": "2026-12-06T00:41:55.751753+00:00",
+        "facts": {
+          "sql_api_dom_equal": true,
+          "sql": {
+            "server_unix": 1796517715,
+            "moscow_day": "2026-12-06",
+            "total": 3,
+            "guests": 2,
+            "users": 1,
+            "seen_today": 1,
+            "seen_customer": 1,
+            "seen_other": 0,
+            "all_online_rows": 3,
+            "all_seen_rows": 1
+          },
+          "dom": {
+            "click": {
+              "count": 1,
+              "t": 564.2000000000116,
+              "trusted": true
+            },
+            "devicePixelRatio": 1,
+            "metric_scope_only": true,
+            "path": "/admin2/",
+            "root_role": "moderator",
+            "search": "",
+            "tiles": {
+              "guests": {
+                "caption": "\u0437\u0430 \u043f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u0435 5 \u043c\u0438\u043d\u0443\u0442",
+                "label": "\u0413\u043e\u0441\u0442\u0435\u0439 \u0431\u0435\u0437 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438",
+                "rect": {
+                  "height": 136.796875,
+                  "width": 179.40625,
+                  "x": 489.390625,
+                  "y": 296.1875
+                },
+                "value": "2",
+                "numeric_value": 2
+              },
+              "online": {
+                "caption": "\u0433\u043e\u0441\u0442\u0435\u0439 2 \u00b7 \u0432\u043e\u0448\u0435\u0434\u0448\u0438\u0445 1",
+                "label": "\u0421\u0435\u0439\u0447\u0430\u0441 \u043d\u0430 \u0441\u0430\u0439\u0442\u0435",
+                "rect": {
+                  "height": 136.796875,
+                  "width": 179.390625,
+                  "x": 298,
+                  "y": 296.1875
+                },
+                "value": "3",
+                "numeric_value": 3
+              },
+              "users_in_today": {
+                "caption": "\u0437\u0430\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0435, \u0441\u0435\u0433\u043e\u0434\u043d\u044f",
+                "label": "\u0417\u0430\u0448\u043b\u0438 \u0432 \u043a\u0430\u0431\u0438\u043d\u0435\u0442",
+                "rect": {
+                  "height": 136.796875,
+                  "width": 179.40625,
+                  "x": 872.1875,
+                  "y": 296.1875
+                },
+                "value": "1",
+                "numeric_value": 1
+              }
+            }
+          },
+          "other_eight_unavailable": [
+            "ads_today",
+            "ads_moder",
+            "orders_today",
+            "ads_by_hour",
+            "clicks",
+            "avg_time_sec",
+            "suspicious",
+            "problems"
+          ],
+          "application_wide_availability_promotion": false
+        },
+        "finished_utc": "2026-12-06T00:41:55.777090+00:00"
+      },
+      {
+        "step": "ACT_SAFE_NATIVE_METRIC_CAPTURE",
+        "status": "BLOCKED",
+        "attempted": true,
+        "started_utc": "2026-12-06T00:41:55.777107+00:00",
+        "reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+        "finished_utc": "2026-12-06T00:41:55.851949+00:00"
+      }
+    ],
+    "screenshots": [],
+    "scope": "NATIVE_PUBLIC_CUSTOMER_EVENT_TO_AUTHORIZED_P59_TODAY_WIDGETS",
+    "manual_source_write": false,
+    "session_injection": false,
+    "native_function_called_directly": false,
+    "probe_sql_writes": 0,
+    "probe_fetch_calls": 0,
+    "probe_ua_overrides": 0,
+    "fixed_sleeps": 0,
+    "application_cache_cleared": false,
+    "default_device_policy_claim": false,
+    "sql_before_today": {
+      "server_unix": 1796517715,
+      "moscow_day": "2026-12-06",
+      "total": 3,
+      "guests": 2,
+      "users": 1,
+      "seen_today": 1,
+      "seen_customer": 1,
+      "seen_other": 0,
+      "all_online_rows": 3,
+      "all_seen_rows": 1
+    },
+    "today_response": {
+      "request_id": "2784.116",
+      "path": "/admin2/api/dash",
+      "action": "today",
+      "method": "GET",
+      "http": 200,
+      "mime_type": "application/json",
+      "bytes": 1202,
+      "sha256": "009eb2060fd4fd502be9cb8b0e7d8cd7183e2b086df8a92e1bdde0901704e849",
+      "native_ui_request": true,
+      "projection": {
+        "online": {
+          "total": 3,
+          "guests": 2,
+          "users": 1
+        },
+        "users_in_today": 1,
+        "data_status": {
+          "online": "ok",
+          "users_in_today": "ok",
+          "reg_today": "ok",
+          "ads_today": "unavailable",
+          "ads_moder": "unavailable",
+          "orders_today": "unavailable",
+          "ads_by_hour": "unavailable",
+          "clicks": "unavailable",
+          "avg_time_sec": "unavailable",
+          "suspicious": "unavailable",
+          "problems": "unavailable"
+        },
+        "other_unavailable_count": 8,
+        "other_numeric_nulls_preserved": true
+      }
+    },
+    "sql_after_today": {
+      "server_unix": 1796517715,
+      "moscow_day": "2026-12-06",
+      "total": 3,
+      "guests": 2,
+      "users": 1,
+      "seen_today": 1,
+      "seen_customer": 1,
+      "seen_other": 0,
+      "all_online_rows": 3,
+      "all_seen_rows": 1
+    },
+    "metric_dom": {
+      "click": {
+        "count": 1,
+        "t": 564.2000000000116,
+        "trusted": true
+      },
+      "devicePixelRatio": 1,
+      "metric_scope_only": true,
+      "path": "/admin2/",
+      "root_role": "moderator",
+      "search": "",
+      "tiles": {
+        "guests": {
+          "caption": "\u0437\u0430 \u043f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u0435 5 \u043c\u0438\u043d\u0443\u0442",
+          "label": "\u0413\u043e\u0441\u0442\u0435\u0439 \u0431\u0435\u0437 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438",
+          "rect": {
+            "height": 136.796875,
+            "width": 179.40625,
+            "x": 489.390625,
+            "y": 296.1875
+          },
+          "value": "2",
+          "numeric_value": 2
+        },
+        "online": {
+          "caption": "\u0433\u043e\u0441\u0442\u0435\u0439 2 \u00b7 \u0432\u043e\u0448\u0435\u0434\u0448\u0438\u0445 1",
+          "label": "\u0421\u0435\u0439\u0447\u0430\u0441 \u043d\u0430 \u0441\u0430\u0439\u0442\u0435",
+          "rect": {
+            "height": 136.796875,
+            "width": 179.390625,
+            "x": 298,
+            "y": 296.1875
+          },
+          "value": "3",
+          "numeric_value": 3
+        },
+        "users_in_today": {
+          "caption": "\u0437\u0430\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0435, \u0441\u0435\u0433\u043e\u0434\u043d\u044f",
+          "label": "\u0417\u0430\u0448\u043b\u0438 \u0432 \u043a\u0430\u0431\u0438\u043d\u0435\u0442",
+          "rect": {
+            "height": 136.796875,
+            "width": 179.40625,
+            "x": 872.1875,
+            "y": 296.1875
+          },
+          "value": "1",
+          "numeric_value": 1
+        }
+      }
+    },
+    "reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+    "finished_at_utc": "2026-12-06T00:41:55.851970+00:00"
+  },
+  "reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+  "runtime_phase": "RUNTIME_READY_FOR_FIXTURE",
+  "teardown_boundary": {
+    "status": "PASS",
+    "polls": 1,
+    "elapsed_ms": 18.658,
+    "observation_only": true,
+    "new_application_requests": 0,
+    "snapshot": {
+      "pending_observed_requests_by_actor": {
+        "customer": 0,
+        "staff": 0
+      },
+      "php_inflight": 0,
+      "gateway_errors": 0
+    }
+  },
+  "browser_receipts": [
+    {
+      "actor": "customer",
+      "http": [
+        {
+          "actor": "customer",
+          "path": "/login",
+          "method": "GET",
+          "action": null,
+          "request_t": 85.090431,
+          "status": 200,
+          "mime_type": "text/html",
+          "response_t": 85.235293,
+          "cache_control": "no-store",
+          "finished_t": 85.233049
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/auth-original/original-shell.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 85.365973,
+          "status": 404,
+          "mime_type": "text/html",
+          "response_t": 85.473242,
+          "cache_control": "no-store, no-cache, must-revalidate",
+          "failed": true,
+          "canceled": true,
+          "network_error": "ERR_ABORTED"
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/auth-original/logo-text.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 85.366585,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 85.398488,
+          "finished_t": 85.408371
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/auth-original/logo-text-light.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 85.366669,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 85.398301,
+          "finished_t": 85.408544
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/auth-original/vs-ui-original.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 85.366717,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 85.411772,
+          "finished_t": 85.408722
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-enter.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 85.366745,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 85.411071,
+          "finished_t": 85.406045
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/auth-original/theme-button.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 85.366768,
+          "status": 404,
+          "mime_type": "text/html",
+          "response_t": 85.508914,
+          "cache_control": "no-store, no-cache, must-revalidate",
+          "failed": true,
+          "canceled": true,
+          "network_error": "ERR_ABORTED"
+        },
+        {
+          "actor": "customer",
+          "path": "/favicon.ico",
+          "method": "GET",
+          "action": null,
+          "request_t": 85.528118,
+          "status": 404,
+          "mime_type": "text/html",
+          "response_t": 85.654624,
+          "cache_control": "no-store, no-cache, must-revalidate",
+          "finished_t": 85.635209
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/auth/enter/send",
+          "method": "POST",
+          "action": null,
+          "request_t": 85.751345,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 85.994629,
+          "cache_control": "no-store",
+          "finished_t": 85.994499
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/auth/enter/check",
+          "method": "POST",
+          "action": null,
+          "request_t": 86.040797,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 86.14736,
+          "cache_control": "no-store",
+          "finished_t": 86.14771
+        },
+        {
+          "actor": "customer",
+          "path": "/market/",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.355915,
+          "status": 200,
+          "mime_type": "text/html",
+          "response_t": 87.461142,
+          "cache_control": "private, no-store",
+          "finished_t": 87.460559
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/home-a.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467414,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.480846,
+          "finished_t": 87.482041
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-ui.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467606,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.48479,
+          "finished_t": 87.486473
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-unified-style.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467647,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.485161,
+          "finished_t": 87.486983
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-lk-core.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467677,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.485451,
+          "finished_t": 87.487286
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/css/vs-site38.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467706,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.494452,
+          "finished_t": 87.495655
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-suggest.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467734,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.492556,
+          "finished_t": 87.491676
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-acct.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467771,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.49194,
+          "finished_t": 87.490301
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-fav.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467801,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.494749,
+          "finished_t": 87.498903
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-infeed.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467835,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.497267,
+          "finished_t": 87.497582
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/css/vs-theme-fix.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467862,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.497369,
+          "finished_t": 87.499539
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/js/vs-site38.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467893,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 87.524435,
+          "finished_t": 87.523864
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-suggest.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467917,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 87.53303,
+          "finished_t": 87.526847
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-city-boot.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.46794,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 87.528191,
+          "finished_t": 87.52627
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-lk-core.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.467964,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.502126,
+          "finished_t": 87.505689
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-pick.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.468029,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.501245,
+          "finished_t": 87.501603
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-gallery.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.468651,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.505149,
+          "finished_t": 87.504741
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-call.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.468705,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.522118,
+          "finished_t": 87.514323
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-shop.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.468907,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.522742,
+          "finished_t": 87.52436
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-lk-core.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.468984,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 87.541815,
+          "finished_t": 87.539513
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-pick.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.46907,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 87.548157,
+          "finished_t": 87.540996
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-gallery.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.469094,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 87.548879,
+          "finished_t": 87.541577
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-call.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.469118,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 87.548771,
+          "finished_t": 87.542616
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-shop.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.469324,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 87.613747,
+          "finished_t": 87.54354
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/theme-boot.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.469362,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 87.614152,
+          "finished_t": 87.551913
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-ui.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.46939,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 87.614504,
+          "finished_t": 87.555795
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/vs-acct.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.469449,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 87.614401,
+          "finished_t": 87.555991
+        },
+        {
+          "actor": "customer",
+          "path": "/css/vs-suggest.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.508761,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 87.536258,
+          "finished_t": 87.540325
+        },
+        {
+          "actor": "customer",
+          "path": "/js/vs-suggest.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.545669,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 87.614608,
+          "finished_t": 87.558785
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/logo-text.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.567366,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 87.593847,
+          "finished_t": 87.591656
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/vk-logo.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.56745,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 87.59412,
+          "finished_t": 87.590884
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/telegram-logo.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.567489,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 87.599791,
+          "finished_t": 87.591308
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/rutube-logo.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.567537,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 87.606715,
+          "finished_t": 87.598863
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/vkvideo-logo.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.567566,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 87.604071,
+          "finished_t": 87.596347
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-rustore.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.56759,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 87.604781,
+          "finished_t": 87.596994
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-googleplay.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.567619,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 87.609761,
+          "finished_t": 87.603189
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-appgallery.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.567646,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 87.611236,
+          "finished_t": 87.603745
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-galaxy.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.569915,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 87.610746,
+          "finished_t": 87.603496
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-appstore.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.570213,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 87.612207,
+          "finished_t": 87.608761
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/logo-text.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.624637,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 87.651615,
+          "finished_t": 87.645731
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/logo-text-light.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.627927,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 87.651809,
+          "finished_t": 87.645828
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-rustore.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.628303,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 87.64863,
+          "finished_t": 87.645305
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-googleplay.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.62839,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 87.65202,
+          "finished_t": 87.645527
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-appgallery.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.628447,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 87.652785,
+          "finished_t": 87.649402
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-galaxy.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.628874,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 87.657941,
+          "finished_t": 87.65535
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/stores/store-appstore.svg",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.628981,
+          "status": 200,
+          "mime_type": "image/svg+xml",
+          "response_t": 87.656642,
+          "finished_t": 87.654274
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/me",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.63024,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 87.744361,
+          "cache_control": "no-store",
+          "finished_t": 87.74438
+        },
+        {
+          "actor": "customer",
+          "path": "/assets/img/favicon/favicon.ico",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.680671,
+          "status": 200,
+          "mime_type": "image/vnd.microsoft.icon",
+          "response_t": 87.69083,
+          "finished_t": 87.691265
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/cart-count",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.745693,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 87.853139,
+          "cache_control": "no-store",
+          "finished_t": 87.853775
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/fav-ids",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.746062,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 87.851916,
+          "cache_control": "no-store",
+          "finished_t": 87.853115
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/tree",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.855793,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 87.96482,
+          "cache_control": "no-store",
+          "finished_t": 87.962987
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/home",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.855946,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 87.965152,
+          "cache_control": "no-store",
+          "finished_t": 87.963191
+        },
+        {
+          "actor": "customer",
+          "path": "/api/v7/shop/me",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.895857,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 88.004869,
+          "cache_control": "no-store",
+          "finished_t": 88.004651
+        },
+        {
+          "actor": "customer",
+          "path": "/uploads/biz/p/qa32-sample.webp",
+          "method": "GET",
+          "action": null,
+          "request_t": 87.981835,
+          "status": 200,
+          "mime_type": "image/webp",
+          "response_t": 87.990538,
+          "finished_t": 87.98696
+        }
+      ],
+      "http_truncated": false,
+      "observations": {
+        "clock": "DOCUMENT_PERFORMANCE_TIME",
+        "errors": [],
+        "resources": [
+          {
+            "duration": 108,
+            "path": "/api/v7/shop/cart-count",
+            "responseEnd": 502.6000000000058,
+            "startTime": 394.6000000000058
+          }
+        ],
+        "rows": [
+          {
+            "checkout": false,
+            "kind": "main_shape",
+            "order": false,
+            "path": "/market/",
+            "signature": "false|false|false|false",
+            "t": 308.5
+          },
+          {
+            "checkout": false,
+            "kind": "main_shape",
+            "order": false,
+            "path": "/market/",
+            "signature": "false|true|false|false",
+            "t": 630.9000000000087
+          }
+        ]
+      },
+      "observation_scope": "CURRENT_DOCUMENT_ONLY",
+      "webdriver_command_errors": [],
+      "browser_javascript_errors": [],
+      "browser_javascript_error_count": 0,
+      "browser_javascript_errors_truncated": false,
+      "versions": {
+        "browser": "158.0.8127.88",
+        "driver": "158.0.8127.88",
+        "automation": "W3C WebDriver HTTP through Python standard library",
+        "headed": true,
+        "user_agent_override": false,
+        "webdriver_signal_hidden": false,
+        "responsive_emulation": true,
+        "physical_phone": false,
+        "chrome_sandbox": "disabled inside disposable owned GitHub VM; no host sandbox claim"
+      },
+      "transport": {
+        "mode": "FIXED_CONNECT_PROXY_TO_OWNED_IPV4_LOOPBACK",
+        "allowed_target": "qa746-shop.example.test:443",
+        "accepted_connections": 64,
+        "denied_other_connections": 3,
+        "forwarded_nonloopback": 0,
+        "tls_exception": "ONLY_OWNED_CERTIFICATE_SPKI",
+        "host_wide_kernel_firewall_claimed": false
+      }
+    },
+    {
+      "actor": "staff",
+      "http": [
+        {
+          "actor": "staff",
+          "path": "/admin2/login.php",
+          "method": "GET",
+          "action": null,
+          "request_t": 88.761096,
+          "status": 200,
+          "mime_type": "text/html",
+          "response_t": 88.978915,
+          "cache_control": "no-store, private",
+          "finished_t": 88.978618
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 88.987245,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 88.995121,
+          "finished_t": 88.993824
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-sec.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 88.987738,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 89.012903,
+          "finished_t": 89.003602
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 88.988657,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 89.025808,
+          "finished_t": 89.020216
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/viksale-logo-text-293x88.png",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.048571,
+          "status": 200,
+          "mime_type": "image/png",
+          "response_t": 89.058204,
+          "finished_t": 89.058687
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.049425,
+          "status": 200,
+          "mime_type": "image/png",
+          "response_t": 89.06158,
+          "finished_t": 89.058845
+        },
+        {
+          "actor": "staff",
+          "path": "/favicon.ico",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.069769,
+          "status": 404,
+          "mime_type": "text/html",
+          "response_t": 89.184693,
+          "cache_control": "no-store, no-cache, must-revalidate",
+          "finished_t": 89.184299
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/api/login",
+          "method": "POST",
+          "action": "password",
+          "request_t": 89.373453,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 89.58775,
+          "cache_control": "no-store",
+          "finished_t": 89.587438
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/api/login",
+          "method": "POST",
+          "action": "code",
+          "request_t": 89.658636,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 89.763992,
+          "cache_control": "no-store",
+          "finished_t": 89.764319
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.77144,
+          "status": 200,
+          "mime_type": "text/html",
+          "response_t": 89.876397,
+          "cache_control": "no-store, private",
+          "finished_t": 89.875875
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.88415,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.907621,
+          "finished_t": 89.90138
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-acc.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884341,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.912498,
+          "finished_t": 89.909892
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-receipts.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884395,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.913091,
+          "finished_t": 89.915917
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-rates-expiry.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884435,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.91707,
+          "finished_t": 89.918872
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-anim.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.88447,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.918179,
+          "finished_t": 89.92007
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-kit.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884504,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.917399,
+          "finished_t": 89.921167
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-vip.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884532,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.919431,
+          "finished_t": 89.921749
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-docs.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884562,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.925183,
+          "finished_t": 89.932671
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-shop.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884646,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.932124,
+          "finished_t": 89.939385
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-shopmoney.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884682,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.929591,
+          "finished_t": 89.930705
+        },
+        {
+          "actor": "staff",
+          "path": "/css/vs-suggest.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884707,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.936886,
+          "finished_t": 89.94242
+        },
+        {
+          "actor": "staff",
+          "path": "/css/vs-pick.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884735,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.93495,
+          "finished_t": 89.935236
+        },
+        {
+          "actor": "staff",
+          "path": "/css/vs-catpick.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884771,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.933667,
+          "finished_t": 89.942915
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-dicts.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884798,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.940653,
+          "finished_t": 89.943453
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-business.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884828,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.940732,
+          "finished_t": 89.943699
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-suggest.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884857,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.945948,
+          "finished_t": 89.947394
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884899,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.946851,
+          "finished_t": 89.947945
+        },
+        {
+          "actor": "staff",
+          "path": "/css/vs-travel.min.css",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884924,
+          "status": 200,
+          "mime_type": "text/css",
+          "response_t": 89.950916,
+          "finished_t": 89.951329
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884957,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 89.979546,
+          "finished_t": 89.960334
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-acc.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.884985,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.026709,
+          "finished_t": 89.977226
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-receipts.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885031,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.030096,
+          "finished_t": 89.978944
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-rates-expiry.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885058,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.057433,
+          "finished_t": 89.985761
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-alerts.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885085,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.058128,
+          "finished_t": 89.988041
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-proposal.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885107,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.053075,
+          "finished_t": 89.982822
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-shopmoney.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885132,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.066296,
+          "finished_t": 89.989146
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-owner.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885157,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.067383,
+          "finished_t": 90.007212
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-session.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885189,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.066832,
+          "finished_t": 90.000228
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-promo.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885214,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.078456,
+          "finished_t": 90.011735
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-docs.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885331,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.067293,
+          "finished_t": 90.010644
+        },
+        {
+          "actor": "staff",
+          "path": "/js/vs-city-boot.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.88536,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.067091,
+          "finished_t": 90.007734
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-kit.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885387,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.076357,
+          "finished_t": 90.015504
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-users.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.88542,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.076502,
+          "finished_t": 90.021458
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-lists.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.88546,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.09275,
+          "finished_t": 90.034148
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-chat.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885488,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.092634,
+          "finished_t": 90.032794
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-phone.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885515,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.096338,
+          "finished_t": 90.03811
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-vip.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885536,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.116213,
+          "finished_t": 90.044619
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-shop.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885562,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.121928,
+          "finished_t": 90.045473
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-sec.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885593,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.1141,
+          "finished_t": 90.054211
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-mascot.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885621,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.118964,
+          "finished_t": 90.056843
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-support.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885645,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.14379,
+          "finished_t": 90.064802
+        },
+        {
+          "actor": "staff",
+          "path": "/js/vs-anim.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.88567,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.14661,
+          "finished_t": 90.073243
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-anim.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885689,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.15237,
+          "finished_t": 90.08872
+        },
+        {
+          "actor": "staff",
+          "path": "/js/vs-phone.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885713,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.152236,
+          "finished_t": 90.095607
+        },
+        {
+          "actor": "staff",
+          "path": "/js/vs-pick.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885735,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.154807,
+          "finished_t": 90.09984
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-dicts.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885763,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.173672,
+          "finished_t": 90.107077
+        },
+        {
+          "actor": "staff",
+          "path": "/js/vs-catpick.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885789,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.180233,
+          "finished_t": 90.117236
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/vs-dash-catpick.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 89.885812,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.185518,
+          "finished_t": 90.115743
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/api/dash",
+          "method": "GET",
+          "action": null,
+          "request_t": 90.020933,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 90.237566,
+          "cache_control": "no-store",
+          "finished_t": 90.236549
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/api/dash",
+          "method": "GET",
+          "action": "badges",
+          "request_t": 90.024157,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 90.25157,
+          "cache_control": "no-store",
+          "finished_t": 90.25137
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/viksale-logo-text-293x88.png",
+          "method": "GET",
+          "action": null,
+          "request_t": 90.024297,
+          "status": 200,
+          "mime_type": "image/png",
+          "response_t": 90.074601,
+          "finished_t": 90.067913
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+          "method": "GET",
+          "action": null,
+          "request_t": 90.02435,
+          "status": 200,
+          "mime_type": "image/png",
+          "response_t": 90.118828,
+          "finished_t": 90.1183
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/api/dash",
+          "method": "GET",
+          "action": null,
+          "request_t": 90.086037,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 90.306953,
+          "cache_control": "no-store",
+          "finished_t": 90.306882
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/api/dash-shop",
+          "method": "GET",
+          "action": "orders",
+          "request_t": 90.13547,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 90.349332,
+          "cache_control": "no-store",
+          "finished_t": 90.351328
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/api/sec",
+          "method": "GET",
+          "action": null,
+          "request_t": 90.140256,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 90.357574,
+          "cache_control": "no-store",
+          "finished_t": 90.357635
+        },
+        {
+          "actor": "staff",
+          "path": "/js/vs-suggest.min.js",
+          "method": "GET",
+          "action": null,
+          "request_t": 90.155741,
+          "status": 200,
+          "mime_type": "text/javascript",
+          "response_t": 90.190391,
+          "finished_t": 90.167238
+        },
+        {
+          "actor": "staff",
+          "path": "/admin2/api/dash",
+          "method": "GET",
+          "action": "today",
+          "request_t": 90.331708,
+          "status": 200,
+          "mime_type": "application/json",
+          "response_t": 90.445101,
+          "cache_control": "no-store",
+          "finished_t": 90.445035
+        }
+      ],
+      "http_truncated": false,
+      "observations": {
+        "clock": "DOCUMENT_PERFORMANCE_TIME",
+        "errors": [],
+        "resources": [],
+        "rows": []
+      },
+      "observation_scope": "CURRENT_DOCUMENT_ONLY",
+      "webdriver_command_errors": [],
+      "browser_javascript_errors": [],
+      "browser_javascript_error_count": 0,
+      "browser_javascript_errors_truncated": false,
+      "versions": {
+        "browser": "158.0.8127.88",
+        "driver": "158.0.8127.88",
+        "automation": "W3C WebDriver HTTP through Python standard library",
+        "headed": true,
+        "user_agent_override": false,
+        "webdriver_signal_hidden": false,
+        "responsive_emulation": true,
+        "physical_phone": false,
+        "chrome_sandbox": "disabled inside disposable owned GitHub VM; no host sandbox claim"
+      },
+      "transport": {
+        "mode": "FIXED_CONNECT_PROXY_TO_OWNED_IPV4_LOOPBACK",
+        "allowed_target": "qa746-shop.example.test:443",
+        "accepted_connections": 66,
+        "denied_other_connections": 5,
+        "forwarded_nonloopback": 0,
+        "tls_exception": "ONLY_OWNED_CERTIFICATE_SPKI",
+        "host_wide_kernel_firewall_claimed": false
+      }
+    }
+  ],
+  "safe_php_diagnostics": {
+    "sqlstates": [],
+    "vendor_numbers": [],
+    "labels": [],
+    "raw_log_exported": false,
+    "messages_paths_query_values_exported": false
+  },
+  "database_postconditions": {
+    "orders": [],
+    "counts": {
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0
+    },
+    "concurrency_test_repeated": false,
+    "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+  },
+  "native_http": {
+    "requests": 25,
+    "all_source_pins_match": true,
+    "unknown_includes": 0,
+    "fatal_requests": 0,
+    "profiles": [
+      [
+        "8.3.6",
+        "cgi-fcgi"
+      ]
+    ],
+    "included_source_paths_union": [
+      "admin2/_layout.php",
+      "admin2/index.php",
+      "admin2/login.php",
+      "api/v7/_biz_lib.php",
+      "api/v7/_lk_common.php",
+      "api/v7/_shop_lib.php",
+      "api/v7/admin-dash-shop.php",
+      "api/v7/admin-dash.php",
+      "api/v7/admin-login.php",
+      "api/v7/admin-sec.php",
+      "api/v7/lk-enter-lib.php",
+      "api/v7/lk-enter.php",
+      "api/v7/lk-pro-sitelink.php",
+      "api/v7/lk-register-lib.php",
+      "api/v7/shop.php",
+      "bootstrap.php",
+      "index.php",
+      "lib/VsCategoryPage.php",
+      "lib/VsOwnerCfg.php",
+      "lib/VsPublicBrowse.php",
+      "lib/VsPublicShell.php",
+      "lib/auth/VsAuthOriginalPolicy.php",
+      "lib/auth/VsPublicAuthAdapter.php",
+      "lib/bonus/VsBonusRead.php",
+      "lib/dash/VsAdminGuard.php",
+      "lib/dash/VsAdminSessionBridge.php",
+      "lib/dash/VsDash.php",
+      "lib/dash/VsDashAccess.php",
+      "lib/dash/VsDashLegacy.php",
+      "lib/dash/VsDashShop.php",
+      "lib/dash/config59.php",
+      "lib/prices-tariff.php",
+      "lib/shop/VsVerifiedContacts.php",
+      "lib_layout.php",
+      "templates/auth-original-page.php",
+      "templates/market.php"
+    ],
+    "traces": [
+      {
+        "event": "HTTP_FINISH",
+        "path": "/__qa746_preflight.php",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 0
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/login",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 8
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/assets/auth-original/original-shell.css",
+        "status": 404,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 8
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/assets/auth-original/theme-button.js",
+        "status": 404,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 8
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/favicon.ico",
+        "status": 404,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 8
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/auth/enter/send",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/auth/enter/check",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/market/",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 15
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/me",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/fav-ids",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/cart-count",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/home",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/tree",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/api/v7/shop/me",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": true,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 14
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/admin2/login.php",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 12
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/favicon.ico",
+        "status": 404,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 8
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/admin2/api/login",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": false,
+        "adapter_selected": true,
+        "included_source_count": 15
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/admin2/api/login",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": true,
+        "adapter_selected": true,
+        "included_source_count": 15
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/admin2/",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": true,
+        "adapter_selected": true,
+        "included_source_count": 13
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/admin2/api/dash",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": true,
+        "adapter_selected": true,
+        "included_source_count": 16
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/admin2/api/dash",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": true,
+        "adapter_selected": true,
+        "included_source_count": 16
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/admin2/api/dash",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": true,
+        "adapter_selected": true,
+        "included_source_count": 16
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/admin2/api/dash-shop",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": true,
+        "adapter_selected": true,
+        "included_source_count": 18
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/admin2/api/sec",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": true,
+        "adapter_selected": true,
+        "included_source_count": 15
+      },
+      {
+        "event": "HTTP_FINISH",
+        "path": "/admin2/api/dash",
+        "status": 200,
+        "sapi": "cgi-fcgi",
+        "php": "8.3.6",
+        "source_pins_match": true,
+        "unknown_includes": 0,
+        "fatal_type": null,
+        "customer_authenticated": false,
+        "staff_authenticated": true,
+        "adapter_selected": true,
+        "included_source_count": 16
+      }
+    ],
+    "traces_truncated": false,
+    "environment_PASS_scope": "input/runtime/local delivery only; browser scenarios have independent step statuses"
+  },
+  "mail_events": [
+    {
+      "event": "MAIL_DENIED",
+      "purpose": "auth_code",
+      "reason": "RECIPIENT_OR_PURPOSE",
+      "before_transport": true
+    },
+    {
+      "event": "MAIL_DENIED",
+      "purpose": "login_code",
+      "reason": "RECIPIENT_OR_PURPOSE",
+      "before_transport": true
+    },
+    {
+      "event": "MAIL_RESULT",
+      "purpose": "auth_code",
+      "accepted": true,
+      "transport": "LOCAL_FIFO_RECEIVER",
+      "native_callers": [
+        "vsMailSystem",
+        "vseMailSend",
+        "vsaoNativeMailCodeSend",
+        "vsaoWithMailLocks",
+        "vseMailCodeSend",
+        "require"
+      ],
+      "source_caller_pin_match": true
+    },
+    {
+      "event": "MAIL_RESULT",
+      "purpose": "login_code",
+      "accepted": true,
+      "transport": "LOCAL_FIFO_RECEIVER",
+      "native_callers": [
+        "vsMailSystem",
+        "vsdMailSystem",
+        "vsdCodeSend",
+        "require"
+      ],
+      "source_caller_pin_match": true
+    }
+  ],
+  "mail_receiver": {
+    "transport": "LOCAL_FIFO_RECEIVER",
+    "address_family": "NONE",
+    "tcp_listener": false,
+    "relay": false,
+    "forwarding": false,
+    "queue_or_spool": false,
+    "persistent_message_storage": false,
+    "directory_owner_matches_runtime": true,
+    "directory_mode_private": true,
+    "private_fifo_pairs_verified": true,
+    "channels_created": 25,
+    "accepted_by_purpose": {
+      "auth_code": 1,
+      "login_code": 1
+    },
+    "rejected": 0,
+    "protocol_errors": 0,
+    "native_calls": [
+      {
+        "purpose": "auth_code",
+        "native_callers": [
+          "vsMailSystem",
+          "vseMailSend",
+          "vsaoNativeMailCodeSend",
+          "vsaoWithMailLocks",
+          "vseMailCodeSend",
+          "require"
+        ],
+        "accepted": true
+      },
+      {
+        "purpose": "login_code",
+        "native_callers": [
+          "vsMailSystem",
+          "vsdMailSystem",
+          "vsdCodeSend",
+          "require"
+        ],
+        "accepted": true
+      }
+    ],
+    "otp_storage": "RAM_ONLY",
+    "raw_mail_or_otp_exported": false
+  },
+  "gateway": {
+    "application_route_delta_pinned": true,
+    "requests": 130,
+    "request_capture_limit": 800,
+    "request_capture_truncated": false,
+    "rows": [
+      {
+        "method": "GET",
+        "path": "/login",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/assets/auth-original/logo-text.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 8816,
+          "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/auth-original/logo-text-light.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 15130,
+          "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-enter.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 36542,
+          "sha256": "aceee0e1b31c352337a3c6c1b01458f64669d6bb32972f338f41cb8c8fb78a16",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/auth-original/vs-ui-original.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 25359,
+          "sha256": "268294fb1e02ec02a58466f6ea315b64e028e4242cc367f5f10b6d390b3201d3",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/auth-original/original-shell.css",
+        "status": 404,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/assets/auth-original/theme-button.js",
+        "status": 404,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/favicon.ico",
+        "status": 404,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "POST",
+        "path": "/api/v7/auth/enter/send",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "POST",
+        "path": "/api/v7/auth/enter/check",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/market/",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/assets/home-a.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 42425,
+          "sha256": "417bba926aee24932e3c408e661240fde90674f1e1bf24b623092684c19eef2e",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-ui.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 16157,
+          "sha256": "54ce13d394f2f0fe616b83c6437a6d5e2ca8f84114dafbd1f2896616f39ecc8a",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-unified-style.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 12576,
+          "sha256": "86ed472f92090a81cbf18a595dceec6c6e92b88a7b50280fda5967c167eb9f88",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-lk-core.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 50304,
+          "sha256": "6677cbc0dbe1b574c06a5cdc7180446d1989a1bfb35d4f26a579832599ba8707",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-acct.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2315,
+          "sha256": "2b0df55c0bf4a2251c6dae74ae99074c09f7037c4f587200c1a15f48691ba56e",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-suggest.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 11188,
+          "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/css/vs-site38.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 30373,
+          "sha256": "562e2b1e1b0c4ca13cbd83dc2678e58735b0a78a63a5870554f96c549a969845",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-fav.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 4338,
+          "sha256": "ef0d0f79629c1f451ee8430be95d0ca868b190a318820d136771fc41bfa43d16",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/css/vs-theme-fix.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 9231,
+          "sha256": "0392373db09ebc9275af039c750e0529ad40587bfac266f34bc639cb84cdcd83",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-infeed.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1237,
+          "sha256": "e6ffce6a6f36901e9f21f14e6a70207392ce2b32000bc23a41bc5679b75897fd",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-pick.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2647,
+          "sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-lk-core.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 49262,
+          "sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-gallery.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2798,
+          "sha256": "eee9d2f4c66a414e206fc78d3e998163660398b65d7a07bab8b6b6a1448d24e2",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-call.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2175,
+          "sha256": "2d73dc75b435fd23ad309ba5f18118dbd667e19bd4dfdcf9cd9b23f31b64470c",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-shop.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 31012,
+          "sha256": "0f25255962dfaa7fff9c74e5273b20dd6b301f3798ef4be0028cd474c1f4fae2",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-suggest.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 63798,
+          "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/js/vs-site38.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 13654,
+          "sha256": "acd0ff3cc9e0de774c0d40e889db736d6b64fb5b275fe0b5e1044c347e888f04",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-city-boot.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2440,
+          "sha256": "b57e641ea4ed4ba08409f568ef51af348ab7a62a79434d68da65bd5513b69ee0",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-lk-core.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 71026,
+          "sha256": "d9429c3df11796991ba9006185144557c99ae9ef132a90fd59a2be06fca77848",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-suggest.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 11188,
+          "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-pick.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 14462,
+          "sha256": "3d4e199552c343cd4892824e82582b3f53c9bb2ae5041f972a5e7e70dfdaadad",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-gallery.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 7759,
+          "sha256": "99e9c8c02e61f7dd5b67297038d0e37f9db14ed4acfd11f204696977fe747c02",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-call.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 9385,
+          "sha256": "9cce3d0abe003bb7bebf4e04728e86e7c323ce51cfdf6d7703e936de8cc578f5",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-shop.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 138610,
+          "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-ui.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 28174,
+          "sha256": "ccba333234542ae3f46b674a817488724e29b0ad3cc4abece796018824e05864",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/theme-boot.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1978,
+          "sha256": "3cb39b293a3ded453ba5db1586d24e19f048c7d749ee09d028343ae001ac7cf9",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/vs-acct.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2768,
+          "sha256": "f73f3c929125de561f1d41c83d6d6bf52d7d0ee90727c293080317eda4a0f083",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/js/vs-suggest.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 63798,
+          "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/logo-text.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 8816,
+          "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/vk-logo.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 759,
+          "sha256": "1811053dc0f3b262fe387618d3497f596aa7caff78f4bf8ea792c16c36a67ac2",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/telegram-logo.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1546,
+          "sha256": "8c7ce44ab84c5b5f01b8f116837a5487ca79a1291c03f5e2c52b783d6996375c",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/rutube-logo.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 762,
+          "sha256": "d271433e7ef7d4e4675dd6a1f33008254996549861b04d5f7dae4c6ed627174b",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/vkvideo-logo.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 762,
+          "sha256": "b4ef19ed1781aaab83534fab1924c8ab3cb245445e3e123dba26fab67fc35bc8",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-rustore.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1239,
+          "sha256": "dfe6b70dfb7ee68b44ac625b92a08311c8ac69c434809e66fd06e23a8ffed610",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-googleplay.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 534,
+          "sha256": "4277a35ec9954283d5537cf069cb142a6933704938b9b33fea2658d85dc08dd4",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-galaxy.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2690,
+          "sha256": "dbf3a77d33c8e1def64b46e23e68480d4960a037381c590581b0e4a951ae7a6b",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-appgallery.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1467,
+          "sha256": "997c9ced55297e71ee1429465685624f9a72302310509bd62d1ba8ab72a02790",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-appstore.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 3241,
+          "sha256": "830a29325498c8d7a4140f6abc0bc1d91e3693f92321b60a1d267b36271470ea",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-rustore.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1239,
+          "sha256": "dfe6b70dfb7ee68b44ac625b92a08311c8ac69c434809e66fd06e23a8ffed610",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/logo-text.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 8816,
+          "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-googleplay.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 534,
+          "sha256": "4277a35ec9954283d5537cf069cb142a6933704938b9b33fea2658d85dc08dd4",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/logo-text-light.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 15130,
+          "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-appgallery.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1467,
+          "sha256": "997c9ced55297e71ee1429465685624f9a72302310509bd62d1ba8ab72a02790",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-appstore.svg",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 3241,
+          "sha256": "830a29325498c8d7a4140f6abc0bc1d91e3693f92321b60a1d267b36271470ea",
+          "content_type": "image/svg+xml"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/stores/store-galaxy.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2690,
+          "sha256": "dbf3a77d33c8e1def64b46e23e68480d4960a037381c590581b0e4a951ae7a6b",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/assets/img/favicon/favicon.ico",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 7522,
+          "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+          "content_type": "image/vnd.microsoft.icon"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/me",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/cart-count",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/fav-ids",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/tree",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/home",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/uploads/biz/p/qa32-sample.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 448,
+          "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/me",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/login.php",
+        "status": 200,
+        "dispatch": "NATIVE_PHP_FILE",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 37392,
+          "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-sec.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 39241,
+          "sha256": "bf489091e966dc2d8b1307493a57944d5a37330cd3c9ab47681159ec43d40551",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 196083,
+          "sha256": "c9382ff4980ac7e5cd8d06a637bb8fe7a4c3411a8372da4cc7d6b79016961d23",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88.png",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 28332,
+          "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+          "content_type": "image/png"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 21173,
+          "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+          "content_type": "image/png"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/favicon.ico",
+        "status": 404,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "POST",
+        "path": "/admin2/api/login",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "POST",
+        "path": "/admin2/api/login",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/",
+        "status": 200,
+        "dispatch": "NATIVE_PHP_FILE",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 37392,
+          "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-acc.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 13459,
+          "sha256": "0128ad79acdba41dc6d49607e288ae5ffbe358779787b71317e7ccbf792dc8ad",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-receipts.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 3116,
+          "sha256": "d799b09a4a8d8a21c9d371dfa656b9374951da3edd323a8dd19618cf575dec5f",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-anim.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 5968,
+          "sha256": "601136ade17c8a51491da24ca577baa1ff2f83012ae4da19f315834ffb4e5851",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-rates-expiry.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 59351,
+          "sha256": "8316c86bbbd22b1d57a463f5c24f45508941caed8fd89aa5566b66975813c8de",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-kit.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 8052,
+          "sha256": "cf62efff58e881cd2875518870832eebf3cc915ca486ce44bde371329ac20130",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-vip.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 12815,
+          "sha256": "29ef9643e466b6d0b7daafea79bb67be9fa07355515f4a59339a97a2d47159fa",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-docs.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 11073,
+          "sha256": "41e3a6401da2ee22dfc2973a3efd47e97b17ae2fba1f8c28e8646e20ee341c9d",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-shopmoney.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1490,
+          "sha256": "05474086c57aa311e48d83383ef81472d04efa0ba51ece41101853919eb0b839",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-shop.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 18361,
+          "sha256": "bd1d33b8238cfe75c4155d2921a90fb10e4ff2dc9b8f085bb25da9a5bff3aa44",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-catpick.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 7887,
+          "sha256": "3d9f423699aaec5dfc5eb131f3a45a3132df9b0422e6543bbc826d8ea659779a",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-pick.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2647,
+          "sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-suggest.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 11188,
+          "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-dicts.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 5246,
+          "sha256": "1d069a182488576ab1270b9245b3fa2be99de0d0cd6549a72b5e78f4a57b22c7",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-business.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 11493,
+          "sha256": "acd786ccd9d11b305f6969603cced55b116e5de776418003b25fef1caea54d67",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-suggest.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 2333,
+          "sha256": "c443d365fabc8101e0522dbb7dbaf2892cbaf6218a2f3bb39f90cd6d3447337c",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-citysuggest.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 1690,
+          "sha256": "ed1be1ded8e5a58b2e899861e9e7708b65df176fa4e23d634e3becc066cf435f",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/css/vs-travel.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 28787,
+          "sha256": "266ba802c437dedb6cac0c202833bd10fb68756fb28240e4da6fd136ba79a5f4",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 196083,
+          "sha256": "c9382ff4980ac7e5cd8d06a637bb8fe7a4c3411a8372da4cc7d6b79016961d23",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-receipts.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 80613,
+          "sha256": "bda0ff4e4f85a8541cd7d616328be9f6e8f762c31bc66f9488f3de9eb8841f53",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-acc.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 189866,
+          "sha256": "0ee0a4c1782491628359f50e21bc1cb8701dafbed03776dd989761f8031c6a64",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-alerts.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 31336,
+          "sha256": "b1f1d07d2e1487a15773289677d2c6b6b68beef813c9b36ee92a2a07c48e778a",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-proposal.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 5717,
+          "sha256": "eae4b20998aaa96b430a6a66c3fa8ef63db3c27c33a1923c3e01ae624e521ff8",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-rates-expiry.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 128004,
+          "sha256": "938d5cd3f8b5a22419e1e83fc1a6fbed53e5368ba844d75832e3984598f2cf8f",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-shopmoney.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 57980,
+          "sha256": "b821565e1cfb07a6a669c1d775b1a14fb64cf3b05ed1d70eef967bbb5bfe3828",
+          "content_type": "text/javascript"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-owner.min.js",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 102429,
+          "sha256": "23890e3a4956dabd4b72ab4cd364aeff2926dfc3b24970130c9522ebd6ac57d7",
+          "content_type": "text/javascript"
+        }
+      }
+    ],
+    "rows_truncated": true,
+    "changed_static_assets": [
+      {
+        "method": "GET",
+        "path": "/uploads/biz/p/qa32-sample.webp",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 448,
+          "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+          "content_type": "image/webp"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 37392,
+          "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88.png",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 28332,
+          "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+          "content_type": "image/png"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 21173,
+          "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+          "content_type": "image/png"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 37392,
+          "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/vs-dash-shop.min.css",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 18361,
+          "sha256": "bd1d33b8238cfe75c4155d2921a90fb10e4ff2dc9b8f085bb25da9a5bff3aa44",
+          "content_type": "text/css"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88.png",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 28332,
+          "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+          "content_type": "image/png"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/admin2/assets/viksale-logo-text-293x88-light.png",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "native_error_label": null,
+        "static": {
+          "bytes": 21173,
+          "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+          "content_type": "image/png"
+        }
+      }
+    ],
+    "errors": [],
+    "error_diagnostics": [],
+    "listener_queue_size": 128,
+    "tls_handshake_in_worker": true,
+    "tls_handshake_timeout_seconds": 8,
+    "native_index_unchanged": true,
+    "missing_api_routes_added": false,
+    "direct_handler_fallbacks_added": false
+  },
+  "source_after_run": {
+    "files": 142,
+    "all_exact": true,
+    "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+  },
+  "policy_preservation": {
+    "status": "PASS",
+    "before": {
+      "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+      "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+      "feature_policy": "16ac748dcea75ba32351173d79db33f93d30da8f68726561f8bc5b36eb987e8e"
+    },
+    "after": {
+      "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+      "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+      "feature_policy": "16ac748dcea75ba32351173d79db33f93d30da8f68726561f8bc5b36eb987e8e"
+    },
+    "exact_QA748_fixture_reused": true,
+    "staff_role": "moderator",
+    "original_owner_device_claim": false
+  },
+  "cleanup": {
+    "native": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true
+    },
+    "browsers_closed": true,
+    "browser_details": [
+      {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      },
+      {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      }
+    ],
+    "staging_removed": true,
+    "completed": true
+  },
+  "terminated": false,
+  "finished_utc": "2026-12-06T00:41:57.246466+00:00"
+}

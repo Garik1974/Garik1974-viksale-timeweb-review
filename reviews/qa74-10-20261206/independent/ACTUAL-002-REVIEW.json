@@ -1,0 +1,209 @@
+{
+  "schema": "viksale.qa7410.independent-actual-review/v1",
+  "revision": "002",
+  "review_status": "PASS",
+  "execution_status": "BLOCKED_PRESERVED",
+  "reviewer": "/root/device",
+  "reviewed_at_utc": "2026-12-05T23:58:55.601163+00:00",
+  "reviewed_at_moscow": "2026-12-06T02:58:55.601163+03:00",
+  "input_commit": "4cd26372f4bcd9c29dc44538c6b5417b18951fb0",
+  "execution_commit": "e4ef7956334e3a1088e5fdaef0b5965110d17233",
+  "result_commit": "33ae86094b0963130ad6c9b41b54427319a9fbd2",
+  "run_id": 47584919679,
+  "primary_integrity": {
+    "remote_files_exact": 9,
+    "manifest_files_exact": 6,
+    "primary_readback": {
+      "path": "independent/PRIMARY-002-READBACK.json",
+      "bytes": 3766,
+      "sha256": "f57398fc789f4b9d8c476573ac28068e4b6678f5fa70778829fbfdd55d43c3ca"
+    },
+    "aggregate": {
+      "path": "evidence/run-002/QA7410-EXECUTION.json",
+      "bytes": 3145,
+      "sha256": "4ccfa0b0a69aa3a17463a89a1cef0bbfe7a8aaf894674c9c1c4ab54586d9626b"
+    },
+    "wrapper": {
+      "path": "evidence/run-002/favicon/QA7410-FAVICON.json",
+      "bytes": 47237,
+      "sha256": "7dc5bc72eb6e509bc5558512c3c0cce37e2d48e3a53a4867a1caeb3357b58690"
+    },
+    "browser": {
+      "path": "evidence/run-002/favicon/FAVICON-BROWSER-RECEIPT.json",
+      "bytes": 6756,
+      "sha256": "4eb2a170885d79916c8bcc8fae0799a8cc8953cf3eea668a0f1d349d4610c8af"
+    }
+  },
+  "scope": {
+    "favicon_only": true,
+    "metrics_repeated": false,
+    "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "candidate_delta_from_001": 0,
+    "native_plus_fixture_pins_exact": 142
+  },
+  "actual_favicon": {
+    "status": "PASS_4_BROWSER_COMPONENT_STEPS",
+    "steps": [
+      {
+        "step": "FAVICON_NATIVE_HTML_LINK",
+        "status": "PASS",
+        "reason": "NATIVE_HTML_200_AND_SAME_DOM_LINK"
+      },
+      {
+        "step": "FAVICON_AUTOMATIC_BROWSER_REQUEST",
+        "status": "PASS",
+        "reason": "AUTOMATIC_LINKED_ICON_NETWORK_COMPLETE"
+      },
+      {
+        "step": "FAVICON_BROWSER_RESPONSE_BYTES",
+        "status": "PASS",
+        "reason": "AUTOMATIC_REQUEST_CDP_BYTES_EXACT"
+      },
+      {
+        "step": "FAVICON_GATEWAY_CORRELATION",
+        "status": "PASS",
+        "reason": "GATEWAY_PINNED_STATIC_BYTES_AND_MIME_EXACT"
+      }
+    ],
+    "automatic_response": {
+      "request_id": "2445.87",
+      "path": "/assets/img/favicon/favicon.ico",
+      "status": 200,
+      "content_type": "image/vnd.microsoft.icon",
+      "mime_type": "image/vnd.microsoft.icon",
+      "body_bytes": 7522,
+      "body_sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+      "capture": "CDP_NETWORK_GET_RESPONSE_BODY",
+      "base64_encoded_in_CDP": true
+    },
+    "diagnostic_fetch_performed": false
+  },
+  "strict_wrapper": {
+    "status": "BLOCKED",
+    "reason": "GUEST_NATIVE_BOOT_NOT_SETTLED_BEFORE_TEARDOWN",
+    "teardown_observation": {
+      "status": "BLOCKED",
+      "started_utc": "2026-12-05T23:55:19.779076+00:00",
+      "finished_utc": "2026-12-05T23:55:44.811877+00:00",
+      "deadline_seconds": 25,
+      "elapsed_ms": 25032.831,
+      "polls": 594,
+      "observations": {
+        "dom": {
+          "feed_settled": true,
+          "fonts_loaded": true,
+          "images_complete": false,
+          "native_home_heading": true,
+          "native_resource_completed": {
+            "/api/v7/shop/home": true,
+            "/api/v7/shop/me": true,
+            "/api/v7/shop/tree": true
+          }
+        },
+        "native_gateway_completed_200": {
+          "/api/v7/shop/me": 1,
+          "/api/v7/shop/tree": 1,
+          "/api/v7/shop/home": 1
+        },
+        "php_inflight": 0,
+        "gateway_error_count": 0
+      },
+      "extra_application_requests": 0,
+      "dom_mutations": 0,
+      "fixed_sleep_before_probe": false,
+      "scope": "Only observe the original guest boot and completed writes before closing the browser; not full storefront acceptance."
+    },
+    "browser_close_started_utc": "2026-12-05T23:55:44.816128+00:00",
+    "browser_close_finished_utc": "2026-12-05T23:55:44.956816+00:00",
+    "gateway_requests": 51,
+    "gateway_errors": [],
+    "native_fatal_requests": 0,
+    "source_pins_exact": true,
+    "guest_postconditions": {
+      "users": 0,
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0,
+      "mail_accepted": 0,
+      "expected_prebrowser_denials": 2,
+      "new_browser_mail_events": 0,
+      "auth_policy_fixture": false,
+      "guard_access_table_families_absent": true,
+      "accepted_commerce_table_exceptions": [
+        "vs_dash_shop_case",
+        "vs_dash_shop_note"
+      ]
+    },
+    "cleanup": {
+      "native": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      },
+      "browser_closed": true,
+      "browser_details": {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      },
+      "staging_removed": true,
+      "completed": true
+    }
+  },
+  "first_differing_observation_from_001": "Native /me plus /tree and /home completed200 before teardown; no gateway response-write error. Failure moved to added all-document-images completion predicate.",
+  "review_finding": {
+    "id": "POST-002-OVERBROAD-IMAGE-READINESS",
+    "classification": "TEST_HARNESS_CONDITION_OUTSIDE_CANONICAL_FAVICON_CONTRACT",
+    "native_source": "runtime/package/candidate/js/vs-shop.min.js",
+    "native_source_sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+    "source_observation": "card chooses eager or lazy; grid(...,true) marks first4 eager and subsequent images lazy. Native all-images completion is not a general page-readiness guarantee.",
+    "actual_002_pending_image_classification": "NOT_RECORDED; only aggregate images_complete=false exists. Lazy is a possible source-supported mechanism, not a measured002cause.",
+    "narrow_correction": "Remove only global all-document-images boolean from acceptance; preserve bounded safe image audit, already-completed native resources, PHP0, strict error and cleanup gates. Repeat only favicon on identical candidate.",
+    "open_image_observations": "If003records pending eager/missing resources, preserve them explicitly; do not promote full visual/storefront acceptance."
+  },
+  "environment": {
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "php": "8.3.6",
+    "network_namespace": {
+      "status": "PASS",
+      "different_from_dispatcher": true,
+      "interfaces": [
+        "lo"
+      ],
+      "loopback_up": true,
+      "non_loopback_interfaces": 0,
+      "default_routes": 0,
+      "routes_loopback_only": true,
+      "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+      "namespace_fingerprint": "a080e8bd94c8527c9bd07516eed033b158d5f79b5105fa922bb488fe4a33cecb",
+      "inherited_environment_keys": [
+        "LANG",
+        "LC_ALL",
+        "PATH",
+        "PYTHONDONTWRITEBYTECODE"
+      ]
+    },
+    "started_utc": "2026-12-05T23:55:04.386656+00:00",
+    "finished_utc": "2026-12-05T23:55:45.959019+00:00"
+  },
+  "retained_proofs": {
+    "metrics001": "10variants/88stepsPASS_NOT_REPEATED",
+    "QA747_8": "NOT_REPEATED",
+    "ten_application_metrics": "UNAVAILABLE_UNCHANGED",
+    "timeweb": "HOLD_UNCHANGED"
+  },
+  "actions_by_reviewer": {
+    "application_or_runtime_executions": 0,
+    "remote_dispatches": 0,
+    "installs": 0,
+    "timeweb_actions": 0,
+    "external_delivery": 0
+  }
+}

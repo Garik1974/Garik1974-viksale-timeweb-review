@@ -1,0 +1,96 @@
+{
+  "schema": "viksale.qa7410.execution/v1",
+  "status": "PASS",
+  "started_utc": "2026-12-06T00:01:44.942832+00:00",
+  "checkout_commit": "b9f7bc7ae763212d6ddb869426238825ed6fc057",
+  "installations": 0,
+  "timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "production_data_used": false,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "full_order_chain_repeated": false,
+  "historical_qa747_8_preserved": true,
+  "ten_unproven_metrics": "UNAVAILABLE_UNCHANGED",
+  "cases": [
+    {
+      "status": "PASS",
+      "timed_out": false,
+      "return_code": 0,
+      "primary_file": "QA7410-FAVICON.json",
+      "primary_bytes": 48618,
+      "primary_sha256": "fe73dc6d349cd71c6a64a9e6be98206427cae481307647dc76c3b1bcbdcea417",
+      "cleanup": {
+        "native": {
+          "attempted": true,
+          "processes_stopped": true,
+          "private_tree_removed": true,
+          "otp_ram_cleared": true
+        },
+        "browser_closed": true,
+        "browser_details": {
+          "driver_stopped": true,
+          "owned_process_group_absent": true,
+          "completed": true
+        },
+        "staging_removed": true,
+        "completed": true
+      },
+      "reason": null,
+      "step_statuses": {
+        "FAVICON_NATIVE_HTML_LINK": "PASS",
+        "FAVICON_AUTOMATIC_BROWSER_REQUEST": "PASS",
+        "FAVICON_BROWSER_RESPONSE_BYTES": "PASS",
+        "FAVICON_GATEWAY_CORRELATION": "PASS",
+        "GUEST_NATIVE_BOOT_SETTLED_BEFORE_TEARDOWN": "PASS"
+      },
+      "namespace_cleanup": {
+        "residual_processes_before_cleanup": 0,
+        "forced_kill_count": 0,
+        "remaining_processes": 0
+      },
+      "emergency_private_roots_removed": 0,
+      "emergency_private_roots_remaining": 0,
+      "case": "FAVICON",
+      "variant": "guest",
+      "path": "favicon"
+    }
+  ],
+  "network_namespace": {
+    "status": "PASS",
+    "different_from_dispatcher": true,
+    "interfaces": [
+      "lo"
+    ],
+    "loopback_up": true,
+    "non_loopback_interfaces": 0,
+    "default_routes": 0,
+    "routes_loopback_only": true,
+    "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+    "namespace_fingerprint": "9e4016245c30d30bd16f962d2b175805c6468f5d906961c661c66c4f57cece31",
+    "inherited_environment_keys": [
+      "LANG",
+      "LC_ALL",
+      "PATH",
+      "PYTHONDONTWRITEBYTECODE"
+    ]
+  },
+  "input_bundle": {
+    "bytes": 265997,
+    "sha256": "3588fd64a797047518d810501a3a5b17d4f6febf30c8c8fec7425ea7017e50f0",
+    "path": "uploads/qa7410-checks-20261206-003/qa7410-input.zip"
+  },
+  "selected_metric_variants": [],
+  "favicon_selected": true,
+  "bundle_members_verified": 43,
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "metrics_executor_php_lint": "NOT_REPEATED_ALREADY_PASS_001",
+  "input_members_after_run_exact": true,
+  "final_namespace_cleanup": {
+    "residual_processes_before_cleanup": 0,
+    "forced_kill_count": 0,
+    "remaining_processes": 0
+  },
+  "owned_package_removed": true,
+  "finished_utc": "2026-12-06T00:02:00.221759+00:00"
+}

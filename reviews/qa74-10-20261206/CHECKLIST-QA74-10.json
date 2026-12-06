@@ -1,0 +1,114 @@
+{
+  "schema": "viksale.qa7410.checklist/v1",
+  "compiled_at_utc": "2026-12-06T00:06:24.893682+00:00",
+  "compiled_at_moscow": "2026-12-06T03:06:24.893682+03:00",
+  "status": "PASS_SCOPED_QA7410_TARGETS",
+  "candidate_input_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "rows": [
+    {
+      "id": "FAV-SOURCE",
+      "status": "PASS",
+      "scope": "Originalico,exactbytes/nativepath;140baselinefilespreserved;141newcandidate",
+      "evidence": [
+        "favicon/BASELINE-PRESERVATION.json",
+        "favicon/SOURCE-PINS.json"
+      ]
+    },
+    {
+      "id": "FAV-BROWSER",
+      "status": "PASS",
+      "run": "003",
+      "steps": 5,
+      "scope": "GuestnativeHTMLlink,automaticChromeGET,MIME,same-requestCDPbodyhash,gateway,settlednativeboot+cleanup",
+      "evidence": [
+        "evidence/run-003/favicon/QA7410-FAVICON.json"
+      ]
+    },
+    {
+      "id": "ACT-01",
+      "status": "PASS",
+      "run": "001",
+      "variants": 4,
+      "scope": "Exactnativefunctionsandnegativeguards,syntheticDBs",
+      "evidence": [
+        "metrics/ACTUAL-001-REVIEW.json"
+      ]
+    },
+    {
+      "id": "ADSRC-01",
+      "status": "PASS",
+      "run": "001",
+      "variants": 1,
+      "scope": "Exactnativehelper/networkthresholdandduplicate",
+      "evidence": [
+        "metrics/ACTUAL-001-REVIEW.json"
+      ]
+    },
+    {
+      "id": "GROWTH-01",
+      "status": "PASS",
+      "run": "001",
+      "variants": 5,
+      "scope": "ExactStat/Core/consumer,cohort/replay/null/validzero",
+      "evidence": [
+        "metrics/ACTUAL-001-REVIEW.json"
+      ]
+    },
+    {
+      "id": "INDEPENDENT-ACTUAL",
+      "status": "PASS",
+      "scope": "Separateauthorandindependentreadback;historicalBLOCKEDunchanged",
+      "evidence": [
+        "independent/ACTUAL-001-REVIEW.json",
+        "independent/ACTUAL-003-REVIEW.json"
+      ]
+    },
+    {
+      "id": "P59-UNPROVEN-METRICS",
+      "status": "BLOCKED",
+      "unavailable": [
+        "ads_today",
+        "ads_moder",
+        "orders_today",
+        "online",
+        "ads_by_hour",
+        "clicks",
+        "avg_time_sec",
+        "users_in_today",
+        "suspicious",
+        "problems"
+      ],
+      "integration_changed": false
+    },
+    {
+      "id": "TARGET-TIMEWEB",
+      "status": "BLOCKED",
+      "closed_gates": 0,
+      "required_gates": 6,
+      "admission": "HOLD"
+    }
+  ],
+  "selected_proof_steps": 93,
+  "metric_variants_executed": 10,
+  "metric_repeats": 0,
+  "favicon_runs": 3,
+  "fresh_owned_database_workloads": 13,
+  "full_prior_suites_repeated": false,
+  "QA747_order": "PASS_RETAINED_ORIGINAL_CANDIDATE",
+  "QA748_race_summary_P59": "PASS_RETAINED_ORIGINAL_CANDIDATE",
+  "application_authentication_policy_changed": false,
+  "original_device_policy": "BLOCKED_RETAINED",
+  "summary_private_header_contract": "BLOCKED_RETAINED",
+  "exact_visual_green_references": "BLOCKED_RETAINED",
+  "root_favicon_route": "UNCHANGED_UNPROVEN_MAPPING_NOT_NEEDED_FOR_CANONICAL_FAVICON",
+  "Timeweb": "HOLD",
+  "owner_decision_required_after_target_proofs": true,
+  "full_candidate_admission": "BLOCKED",
+  "installations": 0,
+  "external_mail_sent": 0,
+  "payments": 0,
+  "new_diagnostic_application_endpoints": 0,
+  "Timeweb_requests": 0,
+  "production_or_domain_changes": 0
+}

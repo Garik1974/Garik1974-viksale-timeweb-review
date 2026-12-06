@@ -1,0 +1,347 @@
+{
+  "schema": "qa7410.favicon-actual003-review.v1",
+  "reviewed_at_utc": "2026-12-06T00:04:10.431710+00:00",
+  "reviewed_at_msk": "2026-12-06T03:04:10.431710+03:00",
+  "reviewer": "panel / favicon stream author",
+  "independence": {
+    "independent_review_of_own_probe_claimed": false,
+    "scope": "Final interpretation of exact run 003 receipts and executed input; no optional tests or runtime execution by this reviewer."
+  },
+  "decision": {
+    "status": "PASS",
+    "scope": "Original canonical favicon addition accepted in the isolated guest candidate: native HTML link, automatic Chrome request, exact same-response bytes, static source correlation and observed native guest settlement.",
+    "step_count": 5,
+    "favicon_step_count": 4,
+    "full_visual_acceptance": false,
+    "production_or_Timeweb_admission_changed": false,
+    "root_favicon_alias_approved": false
+  },
+  "execution": {
+    "run_id": 47585517070,
+    "run_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47585517070",
+    "execution_commit": "b9f7bc7ae763212d6ddb869426238825ed6fc057",
+    "result_commit": "07e89d181fbfa69e0dce74642b6124841328fd8f",
+    "started_utc": "2026-12-06T00:01:45.045128+00:00",
+    "finished_utc": "2026-12-06T00:02:00.181568+00:00",
+    "started_msk": "2026-12-06T03:01:45.045128+03:00",
+    "finished_msk": "2026-12-06T03:02:00.181568+03:00",
+    "environment": "OWNED_UBUNTU_NATIVE_CGI_CHROME_LOOPBACK_NET_NAMESPACE",
+    "browser": "158.0.8127.88",
+    "chromedriver": "158.0.8127.88",
+    "php": "8.3.6 / cgi-fcgi",
+    "installations": 0
+  },
+  "evidence_pins": [
+    {
+      "path": "evidence/run-003/favicon/QA7410-FAVICON.json",
+      "bytes": 48618,
+      "sha256": "fe73dc6d349cd71c6a64a9e6be98206427cae481307647dc76c3b1bcbdcea417"
+    },
+    {
+      "path": "evidence/run-003/favicon/FAVICON-BROWSER-RECEIPT.json",
+      "bytes": 6754,
+      "sha256": "1e7e693b9af240ab285915aed321f2b1264e32413b040be1f1a0d1e7d2a47c9b"
+    }
+  ],
+  "executed_input": {
+    "repository_path": "uploads/qa7410-checks-20261206-003/qa7410-input.zip",
+    "bytes": 265997,
+    "sha256": "3588fd64a797047518d810501a3a5b17d4f6febf30c8c8fec7425ea7017e50f0",
+    "request_receipt": "runtime/REQUEST-003.json",
+    "members": [
+      {
+        "path": "favicon_worker.py",
+        "bytes": 16547,
+        "sha256": "1a3c309dd52c2aff2ab89b9943a2834364f2389f7e8c21cdbb297491a450e1a1"
+      },
+      {
+        "path": "environment/linux_flow.py",
+        "bytes": 37547,
+        "sha256": "b9aa933a0ca8e579f30163cc8a177f7b33cc7e83b9229d865c0bb0c6393d85ac"
+      },
+      {
+        "path": "browser_probe.py",
+        "bytes": 24256,
+        "sha256": "67c99830d31985b86330d80306ae1a8b590f5f9cbdd0aaac232a905b790031d2"
+      },
+      {
+        "path": "webdriver.py",
+        "bytes": 18621,
+        "sha256": "0a9768fecbefd8770e8215ecc5332e58abf9f4c3086f2ed46049c01aa7e79499"
+      }
+    ]
+  },
+  "candidate": {
+    "native_files": 141,
+    "tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "only_QA7410_native_addition": "assets/img/favicon/favicon.ico",
+    "prior_140_native_files_unchanged": true,
+    "root_favicon_alias_created": false,
+    "source_after_run": {
+      "files": 142,
+      "all_exact": true,
+      "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+    },
+    "runtime_142_meaning": "141 native files plus separately pinned unchanged synthetic product media."
+  },
+  "actual_steps": [
+    {
+      "step": "FAVICON_NATIVE_HTML_LINK",
+      "status": "PASS",
+      "reason": "NATIVE_HTML_200_AND_SAME_DOM_LINK"
+    },
+    {
+      "step": "FAVICON_AUTOMATIC_BROWSER_REQUEST",
+      "status": "PASS",
+      "reason": "AUTOMATIC_LINKED_ICON_NETWORK_COMPLETE"
+    },
+    {
+      "step": "FAVICON_BROWSER_RESPONSE_BYTES",
+      "status": "PASS",
+      "reason": "AUTOMATIC_REQUEST_CDP_BYTES_EXACT"
+    },
+    {
+      "step": "FAVICON_GATEWAY_CORRELATION",
+      "status": "PASS",
+      "reason": "GATEWAY_PINNED_STATIC_BYTES_AND_MIME_EXACT"
+    },
+    {
+      "step": "GUEST_NATIVE_BOOT_SETTLED_BEFORE_TEARDOWN",
+      "status": "PASS",
+      "started_utc": "2026-12-06T00:01:58.777750+00:00",
+      "finished_utc": "2026-12-06T00:01:59.000491+00:00"
+    }
+  ],
+  "automatic_favicon_receipt": {
+    "native_document_path": "/market/",
+    "native_document_status": 200,
+    "native_DOM_link": {
+      "fragment_empty": true,
+      "icon_link_count": 1,
+      "links": [
+        {
+          "canonical": true,
+          "href": "/assets/img/favicon/favicon.ico",
+          "resolved_path": "/assets/img/favicon/favicon.ico",
+          "sizes": "48x48"
+        }
+      ],
+      "native_root": true,
+      "origin_matches": true,
+      "path_matches": true,
+      "query_empty": true,
+      "ready": "complete"
+    },
+    "automatic_request": {
+      "request_id": "2498.87",
+      "path": "/assets/img/favicon/favicon.ico",
+      "method": "GET",
+      "phase": "NATIVE_BEFORE_DIAGNOSTIC_FETCH",
+      "request_t": 41.03189,
+      "resource_type": "Other",
+      "initiator_type": "other",
+      "document_url_matches": true,
+      "redirect_observed": false,
+      "status": 200,
+      "response_t": 41.046274,
+      "response_url_matches": true,
+      "mime_type": "image/vnd.microsoft.icon",
+      "content_type": "image/vnd.microsoft.icon",
+      "from_disk_cache": false,
+      "from_service_worker": false,
+      "from_prefetch_cache": false,
+      "finished_t": 41.046193,
+      "encoded_data_length": 7695
+    },
+    "same_request_response_body": {
+      "request_id": "2498.87",
+      "path": "/assets/img/favicon/favicon.ico",
+      "status": 200,
+      "content_type": "image/vnd.microsoft.icon",
+      "mime_type": "image/vnd.microsoft.icon",
+      "body_bytes": 7522,
+      "body_sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+      "capture": "CDP_NETWORK_GET_RESPONSE_BODY",
+      "base64_encoded_in_CDP": true
+    },
+    "gateway_target_rows": [
+      {
+        "path": "/market/",
+        "method": "GET",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "static": null
+      },
+      {
+        "path": "/assets/img/favicon/favicon.ico",
+        "method": "GET",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "static": {
+          "bytes": 7522,
+          "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+          "content_type": "image/vnd.microsoft.icon"
+        }
+      }
+    ],
+    "automatic_load_claim": true,
+    "diagnostic_browser_fetch_performed": false,
+    "first_missing_step": null,
+    "raw_HTML_or_response_body_persisted": false
+  },
+  "native_settlement": {
+    "status": "PASS",
+    "started_utc": "2026-12-06T00:01:58.777750+00:00",
+    "finished_utc": "2026-12-06T00:01:59.000469+00:00",
+    "elapsed_ms": 222.725,
+    "polls": 4,
+    "deadline_seconds": 25,
+    "native_home_heading": true,
+    "feed_settled": true,
+    "feed_error_present": false,
+    "native_resource_completed": {
+      "/api/v7/shop/home": true,
+      "/api/v7/shop/me": true,
+      "/api/v7/shop/tree": true
+    },
+    "native_gateway_completed_200": {
+      "/api/v7/shop/me": 1,
+      "/api/v7/shop/tree": 1,
+      "/api/v7/shop/home": 1
+    },
+    "php_inflight": 0,
+    "observed_after_probe_pending_network_requests": 0,
+    "fonts_loaded": true,
+    "gateway_error_count": 0,
+    "browser_close_started_utc": "2026-12-06T00:01:59.009375+00:00",
+    "browser_close_finished_utc": "2026-12-06T00:01:59.478493+00:00",
+    "extra_application_requests": 0,
+    "dom_mutations": 0,
+    "all_DOM_images_complete_is_acceptance_gate": false,
+    "network_scope_limit": "The zero pending request count covers request starts observed after the favicon probe; it is not a reconstruction of every earlier request or a universal network-idle claim. Required native API paths additionally have terminal ResourceTiming and gateway 200 evidence."
+  },
+  "image_diagnostic": {
+    "observation": {
+      "acceptance_gate": false,
+      "eager_or_auto_pending": 0,
+      "lazy_pending": 1,
+      "missing_resource_timing_means": "UNKNOWN_NOT_PROOF_OF_NO_REQUEST",
+      "pending": 1,
+      "pending_rows": [
+        {
+          "complete": false,
+          "completed_resource_timing_entries": 0,
+          "declared_source_present": true,
+          "loading": "lazy",
+          "natural_width_positive": false,
+          "path": "/assets/img/logo-text-light.webp",
+          "same_origin": true,
+          "source_selected": false,
+          "request_start_observed_after_probe": false,
+          "request_start_before_probe": "UNKNOWN_THIS_PHASE_DOES_NOT_RECONSTRUCT_PRIOR_EVENTS"
+        }
+      ],
+      "rows_truncated": false,
+      "total": 19
+    },
+    "interpretation": "In 003 exactly one DOM image remained incomplete: /assets/img/logo-text-light.webp, loading=lazy. No request start was observed after the probe; its prior request phase remains UNKNOWN. This is diagnostic only and does not block the scoped favicon contract.",
+    "actual_002_pending_image_identified_by_this": false,
+    "cause_of_002_inferred": false,
+    "all_media_or_theme_accepted": false,
+    "missing_resource_timing_means": "UNKNOWN_NOT_PROOF_OF_NO_REQUEST"
+  },
+  "final_postconditions": {
+    "native_source_pins_match": true,
+    "unknown_includes": 0,
+    "native_fatal_requests": 0,
+    "gateway_requests": 51,
+    "gateway_errors": [],
+    "gateway_error_diagnostics": [],
+    "guest": {
+      "users": 0,
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0,
+      "mail_accepted": 0,
+      "expected_prebrowser_denials": 2,
+      "new_browser_mail_events": 0,
+      "auth_policy_fixture": false,
+      "guard_access_table_families_absent": true,
+      "accepted_commerce_table_exceptions": [
+        "vs_dash_shop_case",
+        "vs_dash_shop_note"
+      ]
+    },
+    "cleanup": {
+      "native": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      },
+      "browser_closed": true,
+      "browser_details": {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      },
+      "staging_removed": true,
+      "completed": true
+    },
+    "timeweb_requests": 0,
+    "external_mail_sent": 0,
+    "real_payments": 0,
+    "production_data_used": false,
+    "access_policy_changed": false,
+    "full_order_chain_repeated": false
+  },
+  "historical_statuses": {
+    "001": "BLOCKED: gateway response-write SSLEOFError; 4 favicon assertions PASS.",
+    "002": "BLOCKED: blanket all-document image completeness timeout; 4 favicon assertions PASS.",
+    "003": "PASS: 4 favicon assertions plus bounded source-grounded guest settlement; no final gateway/native errors.",
+    "prior_results_rewritten": false
+  },
+  "unchanged_scope": {
+    "source_probe_freeze": {
+      "path": "favicon/DELIVERY-FREEZE.json",
+      "bytes": 2267,
+      "sha256": "c2fae42213a5bdadf8fc2eb7710e44cb6cde5edc0aa61d7ebedc40d8ac3ed52d"
+    },
+    "probe": {
+      "path": "favicon/browser_probe.py",
+      "bytes": 24256,
+      "sha256": "67c99830d31985b86330d80306ae1a8b590f5f9cbdd0aaac232a905b790031d2"
+    },
+    "prior_review_pins": [
+      {
+        "path": "favicon/ACTUAL-001-REVIEW.json",
+        "bytes": 14867,
+        "sha256": "f3aad3fdf61b96632398488117f42e75b16c099e3d38de387205246bce74369e"
+      },
+      {
+        "path": "favicon/ACTUAL-001-REVIEW.md",
+        "bytes": 9679,
+        "sha256": "49eb1ea6831e964d31379397b2a1d504df47d6ca3334705af3ffa765a008c2c5"
+      },
+      {
+        "path": "favicon/ACTUAL-002-REVIEW.json",
+        "bytes": 14718,
+        "sha256": "ccacf0784cb2a775d1395cb668c5f3822c69d8a99d69f94f4c0be6199efa89ef"
+      },
+      {
+        "path": "favicon/ACTUAL-002-REVIEW.md",
+        "bytes": 9146,
+        "sha256": "c6ef097d0af46d6a981e3886e623b3dbe6a8754033b0ff2256fcd52ab576a600"
+      }
+    ],
+    "prior_files_modified": false,
+    "new_files": [
+      "favicon/ACTUAL-003-REVIEW.json",
+      "favicon/ACTUAL-003-REVIEW.md"
+    ],
+    "candidate_or_runtime_modified_by_reviewer": false,
+    "extra_run_or_optional_test_performed_by_reviewer": false,
+    "direction_status": "COMPLETE_FOR_SCOPED_ORIGINAL_FAVICON_ADDITION"
+  }
+}

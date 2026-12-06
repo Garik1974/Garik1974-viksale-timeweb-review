@@ -1,0 +1,926 @@
+{
+  "schema": "viksale.qa7410.metrics-actual-review/v1",
+  "status": "PASS_SCOPED_METRIC_MODULE_CASES",
+  "review_kind": "AUTHOR_SCOPE_READ_ONLY_PRIMARY_REVIEW; separate independent reviewer remains distinct",
+  "reviewed_at_utc": "2026-12-05T23:53:15.760837+00:00",
+  "reviewed_at_moscow": "2026-12-06T02:53:15.760837+03:00",
+  "run": {
+    "sequence": "001",
+    "workflow_run_id": 47584248654,
+    "workflow_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47584248654",
+    "execution_commit": "07145da6f87e692db53eb941e295d3ceb44b3478",
+    "result_commit": "c98be3bc81e245471d2b907b3efc5f6215db4e60",
+    "aggregate": {
+      "path": "evidence/run-001/QA7410-EXECUTION.json",
+      "bytes": 14541,
+      "sha256": "bc18ea7dee6ac601e99dbd00586bf920aa0611eaba2febde622c18d98c2f6906",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/QA7410-EXECUTION.json",
+      "remote_readback_git_blob": "22b06331dde7ae467d438637a951e39a16c80168",
+      "remote_exact_readback": true
+    },
+    "aggregate_status": "BLOCKED",
+    "scope_excluded_case": "FAVICON/guest; original aggregate status is retained, no claim of whole run PASS",
+    "metrics_started_utc": "2026-12-05T23:47:34.161363+00:00",
+    "metrics_finished_utc": "2026-12-05T23:48:11.796597+00:00",
+    "metrics_started_moscow": "2026-12-06T02:47:34.161363+03:00",
+    "metrics_finished_moscow": "2026-12-06T02:48:11.796597+03:00",
+    "input_bundle": {
+      "path": "uploads/qa7410-checks-20261206-001/qa7410-input.zip",
+      "commit": "07145da6f87e692db53eb941e295d3ceb44b3478",
+      "bytes": 264053,
+      "sha256": "b122a5183f10a2efaf9480409b94958ca9db9ca46be77571ad1c9441654a920f",
+      "local_immutable_copy": "runtime/revisions/001/qa7410-input.zip",
+      "member_count_exact": 43
+    },
+    "preserved_application_baseline_reference": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "co_run_favicon_candidate_tree": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "metric_helpers_are_application_candidate_acceptance": false
+  },
+  "environment": {
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "php_cli": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "python": "3.12.3",
+    "capabilities_subreceipt_status": "PASS",
+    "dispatcher_aggregate_status": "BLOCKED",
+    "capability_receipt": {
+      "path": "evidence/run-001/QA7410-NO-INSTALL-CAPABILITIES.json",
+      "bytes": 3116,
+      "sha256": "ccfc99899dd0d2f8a3a54d9afec73e7f2e5b7b84ec746a3238ad96dac7989c3a"
+    },
+    "network_namespace": {
+      "status": "PASS",
+      "different_from_dispatcher": true,
+      "interfaces": [
+        "lo"
+      ],
+      "loopback_up": true,
+      "non_loopback_interfaces": 0,
+      "default_routes": 0,
+      "routes_loopback_only": true,
+      "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+      "namespace_fingerprint": "caa7c78428d348232e11771cd0aee11ecd7e0477f5f7ce588fca1441b6ec1475",
+      "inherited_environment_keys": [
+        "LANG",
+        "LC_ALL",
+        "PATH",
+        "PYTHONDONTWRITEBYTECODE"
+      ]
+    },
+    "mysql_instances": 10,
+    "unique_databases": 10,
+    "schema_scope": "47 applications of 11 exact native CREATE blocks across separate owned empty DBs; no package-wide SQL",
+    "software_installations": 0,
+    "metrics_browser_or_CGI_requests": 0,
+    "native_HTTP_receiver_executed": false,
+    "app_policy_or_auth_changes": false
+  },
+  "source_proof": {
+    "QA749_plan_commit": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+    "plan_sha256": "5a16580452ed16a8acd5389552dfd8e1231bf451478978393368e3bdc8fbc689",
+    "schema_sha256": "54c1c234aef432c395b2c24982c4f48d9c303c01ccf941e783ba2fbc2e3fd7d1",
+    "case_manifest_sha256": "a59991be0f63f4e34edbd5e317223b9de5a6b0fff0c569e7b50da21df73b399c",
+    "helper_sha256": "4ca1f5a7ec2553b360cba2e8473ff6a801a1d22f095a15df7c7c67ccdfb27412",
+    "metrics_worker_sha256": "01f51c545a3dac3bcbe5284953604469bdac4f714780678db24e1b9dbda8ae9c",
+    "native_sources": [
+      {
+        "path": "src/lib/growth/Stat.php",
+        "bytes": 36060,
+        "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+        "origin_path": "lib/growth/Stat.php"
+      },
+      {
+        "path": "src/lib/dash/config59.php",
+        "bytes": 29398,
+        "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+        "origin_path": "lib/dash/config59.php"
+      },
+      {
+        "path": "src/lib/growth/Core.php",
+        "bytes": 21010,
+        "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+        "origin_path": "lib/growth/Core.php"
+      },
+      {
+        "path": "src/lib/dash/VsDash.php",
+        "bytes": 65984,
+        "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+        "origin_path": "lib/dash/VsDash.php"
+      }
+    ],
+    "distinct_ddl_blocks": [
+      {
+        "table": "vs_dash_ad_src",
+        "statement_sha256": "690ce7780813db4f850d34d3dc150921d4e03215a6be7627e587dc40c0caad36",
+        "origin_path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+        "origin_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4"
+      },
+      {
+        "table": "vs_dash_online",
+        "statement_sha256": "4f71b52e10db06f9df63fd4cbdcb7450f49512a18e87e8bbb126406866c59800",
+        "origin_path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+        "origin_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4"
+      },
+      {
+        "table": "vs_dash_seen_day",
+        "statement_sha256": "c67affff3cb9f91a0fc23c2c7cf4e65fe7fc6b4ec4a2389fd89512f0838bacd7",
+        "origin_path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+        "origin_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4"
+      },
+      {
+        "table": "vsg_settings",
+        "statement_sha256": "853a24f6f5a3f32843af2641b2d5df1b6bbc70c75e2ca6211e53d7e9ae722569",
+        "origin_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "origin_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6"
+      },
+      {
+        "table": "vsg_stat_day",
+        "statement_sha256": "7810634155c1c9371b19929fd4bcfccfd43ac14d349da3c06eca2d9c8187cd10",
+        "origin_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "origin_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6"
+      },
+      {
+        "table": "vsg_stat_game",
+        "statement_sha256": "4bc82d77f061ca1e0bc165b76e9ce4e2c4134ced09e576a3d9050550e78b5b57",
+        "origin_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "origin_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6"
+      },
+      {
+        "table": "vsg_stat_health",
+        "statement_sha256": "3650d2258ca07f2b8ebb5fdf302cc063acb29c34ec21aaad625b17c17e97eed3",
+        "origin_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "origin_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6"
+      },
+      {
+        "table": "vsg_stat_pages",
+        "statement_sha256": "bef914302d256a26198468c4fe09ab537ec198eceb019bc7c30223e25552d2e1",
+        "origin_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "origin_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6"
+      },
+      {
+        "table": "vsg_stat_pv",
+        "statement_sha256": "7d949919589e5612f2834fbf78fea7561b86bd8e30ac194075be06dd4c321f65",
+        "origin_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "origin_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6"
+      },
+      {
+        "table": "vsg_stat_src",
+        "statement_sha256": "bfcf3aa6924eca875bddc9596335a6739b3a291a76ed00c056b8c139a55c1a3f",
+        "origin_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "origin_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6"
+      },
+      {
+        "table": "vsg_stat_vis",
+        "statement_sha256": "f2517cc2b40d58f7e571ce5af4a4060a9b850553b53e66a71a64e524cb9c6978",
+        "origin_path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "origin_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6"
+      }
+    ],
+    "fixture_files_exact": 11,
+    "source_after_comparisons_exact": 40,
+    "root_input_members_after_run_exact": true,
+    "original_prepared_delivery_sha256": "69a525ab371b562e91b999399cbaf0095f9966d12405d4836adea81ee0e54739",
+    "original_prepared_payload_files_unchanged": 23,
+    "native_source_repository": "Garik1974/COPY-VikSale",
+    "native_source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "QA749_delivery_freeze_sha256": "876900a665a376e6d2be3c0b8eaa0877a4b87992236c133340653d000a3bebc0"
+  },
+  "summary": {
+    "cases_pass": 10,
+    "cases_total": 10,
+    "steps_pass": 88,
+    "steps_total": 88,
+    "selected_ddl_applications": 47,
+    "distinct_native_ddl_blocks": 11,
+    "database_names_unique": 10,
+    "database_drops_verified": 10,
+    "php_and_mysql_process_cleanup_pass": 10,
+    "private_cleanup_pass": 10,
+    "unexpected_native_errors": 0,
+    "expected_absent_source_PDO_errors": 2,
+    "php_warnings": 0,
+    "namespace_residual_processes": 0,
+    "full_application_metrics_status": "UNAVAILABLE_UNCHANGED"
+  },
+  "cases": [
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "status": "PASS",
+      "step_count": 11,
+      "all_step_statuses_pass": true,
+      "native_receipt": {
+        "path": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json",
+        "bytes": 8295,
+        "sha256": "689e3f7f4377ad7dbd396a0659a5115ee4b5a40e1a6178a6ac21ec85de8ff0da",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/act-01-positive/NATIVE-METRIC-CASE.json"
+      },
+      "wrapper_receipt": {
+        "path": "evidence/run-001/act-01-positive/QA7410-METRIC-WRAPPER.json",
+        "bytes": 1340,
+        "sha256": "bee035386b6c2d06e4a6c246acef81c6097b45f646ed20416351b168c6241631",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/act-01-positive/QA7410-METRIC-WRAPPER.json"
+      },
+      "started_utc": "2026-12-05T23:47:34.161363+00:00",
+      "finished_utc": "2026-12-05T23:47:37.912223+00:00",
+      "started_moscow": "2026-12-06T02:47:34.161363+03:00",
+      "finished_moscow": "2026-12-06T02:47:37.912223+03:00",
+      "native_started_utc": "2026-12-05T23:47:36Z",
+      "native_finished_utc": "2026-12-05T23:47:37Z",
+      "database": "qa7410_m_act_positive_f724c3643621",
+      "fresh_datadir_and_empty_db": true,
+      "unix_socket_skip_networking": true,
+      "tables": [
+        "vs_dash_online",
+        "vs_dash_seen_day"
+      ],
+      "ddl_block_hashes_exact": true,
+      "native_sources_before_and_after_exact": true,
+      "native_sources_loaded": 2,
+      "observed_values": {
+        "ACT_GUEST_NATIVE_TOUCH": {
+          "online_ok": true,
+          "seen_ok": true,
+          "guest_rows": 1,
+          "user_rows": 0,
+          "online_rows": 1,
+          "seen_today": 0
+        },
+        "ACT_IDENTITY_CHANGE_NATIVE_TOUCH": {
+          "online_ok": true,
+          "seen_ok": true,
+          "guest_rows": 0,
+          "user_rows": 1,
+          "online_rows": 1,
+          "seen_today": 1,
+          "identity_changed_without_wait": true
+        },
+        "ACT_REPEAT_NATIVE_TOUCH": {
+          "online_ok": true,
+          "seen_ok": true,
+          "guest_rows": 0,
+          "user_rows": 1,
+          "online_rows": 1,
+          "seen_today": 1,
+          "no_duplicate_seen": true
+        },
+        "ACT_SECOND_SESSION_NATIVE_TOUCH": {
+          "online_ok": true,
+          "seen_ok": true,
+          "guest_rows": 1,
+          "user_rows": 1,
+          "online_rows": 2,
+          "seen_today": 1
+        },
+        "ACT_FINAL_NATIVE_SELECT": {
+          "online_ok": true,
+          "seen_ok": true,
+          "guest_rows": 1,
+          "user_rows": 1,
+          "online_rows": 2,
+          "seen_today": 1
+        }
+      },
+      "expected_native_PDO_errors": 0,
+      "unexpected_native_errors": 0,
+      "php_warnings": 0,
+      "database_drop_verified": true,
+      "php_and_mysql_stopped": true,
+      "private_cleanup": "PASS",
+      "namespace_residual_processes": 0
+    },
+    {
+      "case": "ACT-01",
+      "variant": "bot",
+      "status": "PASS",
+      "step_count": 7,
+      "all_step_statuses_pass": true,
+      "native_receipt": {
+        "path": "evidence/run-001/act-01-bot/NATIVE-METRIC-CASE.json",
+        "bytes": 6415,
+        "sha256": "76557523e98328be27ff0cfcf1a92f6e282d7fc88cf7c691e81c2857827633ff",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/act-01-bot/NATIVE-METRIC-CASE.json"
+      },
+      "wrapper_receipt": {
+        "path": "evidence/run-001/act-01-bot/QA7410-METRIC-WRAPPER.json",
+        "bytes": 1329,
+        "sha256": "941399356d5c77633c4f49ed9ddc56f375df87e1a999ae56b5851700f60b90bd",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/act-01-bot/QA7410-METRIC-WRAPPER.json"
+      },
+      "started_utc": "2026-12-05T23:47:37.951089+00:00",
+      "finished_utc": "2026-12-05T23:47:41.657708+00:00",
+      "started_moscow": "2026-12-06T02:47:37.951089+03:00",
+      "finished_moscow": "2026-12-06T02:47:41.657708+03:00",
+      "native_started_utc": "2026-12-05T23:47:40Z",
+      "native_finished_utc": "2026-12-05T23:47:40Z",
+      "database": "qa7410_m_act_bot_d9b74873a1cd",
+      "fresh_datadir_and_empty_db": true,
+      "unix_socket_skip_networking": true,
+      "tables": [
+        "vs_dash_online",
+        "vs_dash_seen_day"
+      ],
+      "ddl_block_hashes_exact": true,
+      "native_sources_before_and_after_exact": true,
+      "native_sources_loaded": 2,
+      "observed_values": {
+        "ACT_BOT_NATIVE_GUARD": {
+          "online_ok": true,
+          "seen_ok": true,
+          "guest_rows": 0,
+          "user_rows": 0,
+          "online_rows": 0,
+          "seen_today": 0
+        }
+      },
+      "expected_native_PDO_errors": 0,
+      "unexpected_native_errors": 0,
+      "php_warnings": 0,
+      "database_drop_verified": true,
+      "php_and_mysql_stopped": true,
+      "private_cleanup": "PASS",
+      "namespace_residual_processes": 0
+    },
+    {
+      "case": "ACT-01",
+      "variant": "no_session",
+      "status": "PASS",
+      "step_count": 7,
+      "all_step_statuses_pass": true,
+      "native_receipt": {
+        "path": "evidence/run-001/act-01-no_session/NATIVE-METRIC-CASE.json",
+        "bytes": 6443,
+        "sha256": "b0f22e7f05ff66d4d931d5c25392d07a1e561af18637fa897dfc9974d7263943",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/act-01-no_session/NATIVE-METRIC-CASE.json"
+      },
+      "wrapper_receipt": {
+        "path": "evidence/run-001/act-01-no_session/QA7410-METRIC-WRAPPER.json",
+        "bytes": 1343,
+        "sha256": "586443b3711e5903b7faa796ecb507bf9365a44739ecf55d5bba02dd05d58b2e",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/act-01-no_session/QA7410-METRIC-WRAPPER.json"
+      },
+      "started_utc": "2026-12-05T23:47:41.696770+00:00",
+      "finished_utc": "2026-12-05T23:47:45.400605+00:00",
+      "started_moscow": "2026-12-06T02:47:41.696770+03:00",
+      "finished_moscow": "2026-12-06T02:47:45.400605+03:00",
+      "native_started_utc": "2026-12-05T23:47:44Z",
+      "native_finished_utc": "2026-12-05T23:47:44Z",
+      "database": "qa7410_m_act_no_session_0ecc96e441e8",
+      "fresh_datadir_and_empty_db": true,
+      "unix_socket_skip_networking": true,
+      "tables": [
+        "vs_dash_online",
+        "vs_dash_seen_day"
+      ],
+      "ddl_block_hashes_exact": true,
+      "native_sources_before_and_after_exact": true,
+      "native_sources_loaded": 2,
+      "observed_values": {
+        "ACT_NO_SESSION_NATIVE_GUARD": {
+          "online_ok": true,
+          "seen_ok": true,
+          "guest_rows": 0,
+          "user_rows": 0,
+          "online_rows": 0,
+          "seen_today": 0
+        }
+      },
+      "expected_native_PDO_errors": 0,
+      "unexpected_native_errors": 0,
+      "php_warnings": 0,
+      "database_drop_verified": true,
+      "php_and_mysql_stopped": true,
+      "private_cleanup": "PASS",
+      "namespace_residual_processes": 0
+    },
+    {
+      "case": "ACT-01",
+      "variant": "absent",
+      "status": "PASS",
+      "step_count": 7,
+      "all_step_statuses_pass": true,
+      "native_receipt": {
+        "path": "evidence/run-001/act-01-absent/NATIVE-METRIC-CASE.json",
+        "bytes": 5965,
+        "sha256": "b911a712c9b01af67ee2661b72612d12a3e447be6ff8afb8594f8d340dd5e71c",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/act-01-absent/NATIVE-METRIC-CASE.json"
+      },
+      "wrapper_receipt": {
+        "path": "evidence/run-001/act-01-absent/QA7410-METRIC-WRAPPER.json",
+        "bytes": 1335,
+        "sha256": "f235ec07be637d9ec2152cd39f841e6c83366c754feb9223272aabeb0740f4d3",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/act-01-absent/QA7410-METRIC-WRAPPER.json"
+      },
+      "started_utc": "2026-12-05T23:47:45.440091+00:00",
+      "finished_utc": "2026-12-05T23:47:49.180229+00:00",
+      "started_moscow": "2026-12-06T02:47:45.440091+03:00",
+      "finished_moscow": "2026-12-06T02:47:49.180229+03:00",
+      "native_started_utc": "2026-12-05T23:47:48Z",
+      "native_finished_utc": "2026-12-05T23:47:48Z",
+      "database": "qa7410_m_act_absent_a00e5b03a589",
+      "fresh_datadir_and_empty_db": true,
+      "unix_socket_skip_networking": true,
+      "tables": [],
+      "ddl_block_hashes_exact": true,
+      "native_sources_before_and_after_exact": true,
+      "native_sources_loaded": 2,
+      "observed_values": {
+        "ACT_ABSENT_NATIVE_CONSUMER": {
+          "online_ok": false,
+          "seen_ok": false,
+          "guest_rows": null,
+          "user_rows": null,
+          "online_rows": null,
+          "seen_today": null
+        }
+      },
+      "expected_native_PDO_errors": 2,
+      "unexpected_native_errors": 0,
+      "php_warnings": 0,
+      "database_drop_verified": true,
+      "php_and_mysql_stopped": true,
+      "private_cleanup": "PASS",
+      "namespace_residual_processes": 0
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "status": "PASS",
+      "step_count": 10,
+      "all_step_statuses_pass": true,
+      "native_receipt": {
+        "path": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json",
+        "bytes": 7549,
+        "sha256": "5f54a7bfa44c1d47c4365365cd146b7251ec97c061b5442dcd1de1c78947979e",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/adsrc-01-positive/NATIVE-METRIC-CASE.json"
+      },
+      "wrapper_receipt": {
+        "path": "evidence/run-001/adsrc-01-positive/QA7410-METRIC-WRAPPER.json",
+        "bytes": 1344,
+        "sha256": "7d1205c8f284e7e43d30c78458e5309897d48da0de6cf70e33147dc0f668aae5",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/adsrc-01-positive/QA7410-METRIC-WRAPPER.json"
+      },
+      "started_utc": "2026-12-05T23:47:49.219805+00:00",
+      "finished_utc": "2026-12-05T23:47:52.919741+00:00",
+      "started_moscow": "2026-12-06T02:47:49.219805+03:00",
+      "finished_moscow": "2026-12-06T02:47:52.919741+03:00",
+      "native_started_utc": "2026-12-05T23:47:52Z",
+      "native_finished_utc": "2026-12-05T23:47:52Z",
+      "database": "qa7410_m_adsrc_positive_2fedc5a54150",
+      "fresh_datadir_and_empty_db": true,
+      "unix_socket_skip_networking": true,
+      "tables": [
+        "vs_dash_ad_src"
+      ],
+      "ddl_block_hashes_exact": true,
+      "native_sources_before_and_after_exact": true,
+      "native_sources_loaded": 2,
+      "observed_values": {
+        "ADSOURCE_FIRST_FOUR_NATIVE_WRITES": {
+          "rows": 4,
+          "distinct_user_ids": 2,
+          "distinct_network_hashes": 1,
+          "network_hash_bytes_min": 8,
+          "network_hash_bytes_max": 8
+        },
+        "ADSOURCE_BELOW_THRESHOLD_NATIVE_READ": {
+          "ok": true,
+          "uid_entries": 0,
+          "net_entries": 0
+        },
+        "ADSOURCE_FIFTH_NATIVE_WRITE_AND_READ": {
+          "ok": true,
+          "uid_entries": 0,
+          "net_entries": 1,
+          "net_count": 5,
+          "accounts": 2,
+          "network_output_mask_valid": true
+        },
+        "ADSOURCE_DUPLICATE_NATIVE_WRITE_AND_READ": {
+          "ok": true,
+          "uid_entries": 0,
+          "net_entries": 1,
+          "net_count": 5,
+          "accounts": 2,
+          "network_output_mask_valid": true,
+          "table_rows": 5,
+          "duplicate_ignored": true
+        }
+      },
+      "expected_native_PDO_errors": 0,
+      "unexpected_native_errors": 0,
+      "php_warnings": 0,
+      "database_drop_verified": true,
+      "php_and_mysql_stopped": true,
+      "private_cleanup": "PASS",
+      "namespace_residual_processes": 0
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "status": "PASS",
+      "step_count": 10,
+      "all_step_statuses_pass": true,
+      "native_receipt": {
+        "path": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json",
+        "bytes": 10187,
+        "sha256": "5824bd3b2e495c6514f7a53bd4c79d7b72f664426bcd3e4fb991005ccc56bbae",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-positive/NATIVE-METRIC-CASE.json"
+      },
+      "wrapper_receipt": {
+        "path": "evidence/run-001/growth-01-positive/QA7410-METRIC-WRAPPER.json",
+        "bytes": 1347,
+        "sha256": "0ebc389763fa41d29eea6a9be22b3838b73729401ed3e4ee38645be5fc0e85b6",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-positive/QA7410-METRIC-WRAPPER.json"
+      },
+      "started_utc": "2026-12-05T23:47:52.958592+00:00",
+      "finished_utc": "2026-12-05T23:47:56.700562+00:00",
+      "started_moscow": "2026-12-06T02:47:52.958592+03:00",
+      "finished_moscow": "2026-12-06T02:47:56.700562+03:00",
+      "native_started_utc": "2026-12-05T23:47:55Z",
+      "native_finished_utc": "2026-12-05T23:47:55Z",
+      "database": "qa7410_m_growth_positive_ebd136db58e6",
+      "fresh_datadir_and_empty_db": true,
+      "unix_socket_skip_networking": true,
+      "tables": [
+        "vsg_settings",
+        "vsg_stat_day",
+        "vsg_stat_game",
+        "vsg_stat_health",
+        "vsg_stat_pages",
+        "vsg_stat_pv",
+        "vsg_stat_src",
+        "vsg_stat_vis"
+      ],
+      "ddl_block_hashes_exact": true,
+      "native_sources_before_and_after_exact": true,
+      "native_sources_loaded": 4,
+      "observed_values": {
+        "GROWTH_NATIVE_AGGREGATE": {
+          "files": 3,
+          "pv": 5,
+          "tm": 5,
+          "replayed": 0,
+          "ms": 10,
+          "pending_spool_files": 0
+        },
+        "GROWTH_NATIVE_AVERAGE_CONSUMER": {
+          "cohort": {
+            "section": "_consented",
+            "pv": 3,
+            "visitors": 2,
+            "sec": 180
+          },
+          "all": {
+            "section": "_all",
+            "pv": 5,
+            "visitors": 3,
+            "sec": 390
+          },
+          "average": {
+            "ok": true,
+            "value": 90
+          }
+        },
+        "GROWTH_NATIVE_REPLAY": {
+          "files": 3,
+          "pv": 0,
+          "tm": 0,
+          "replayed": 3,
+          "ms": 1,
+          "aggregate_unchanged": true,
+          "marker_rows": 3,
+          "retired_files": true
+        }
+      },
+      "expected_native_PDO_errors": 0,
+      "unexpected_native_errors": 0,
+      "php_warnings": 0,
+      "database_drop_verified": true,
+      "php_and_mysql_stopped": true,
+      "private_cleanup": "PASS",
+      "namespace_residual_processes": 0
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "legacy_only",
+      "status": "PASS",
+      "step_count": 9,
+      "all_step_statuses_pass": true,
+      "native_receipt": {
+        "path": "evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json",
+        "bytes": 9318,
+        "sha256": "48f912a881849fda536bffcaecf143f00914f9a971ca11ae5306525431c373d1",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-legacy_only/NATIVE-METRIC-CASE.json"
+      },
+      "wrapper_receipt": {
+        "path": "evidence/run-001/growth-01-legacy_only/QA7410-METRIC-WRAPPER.json",
+        "bytes": 1351,
+        "sha256": "abaa5e3aa9c49df1e279d3bebdf42ececb128e56988c07a8292de9e0bb1225ca",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-legacy_only/QA7410-METRIC-WRAPPER.json"
+      },
+      "started_utc": "2026-12-05T23:47:56.739817+00:00",
+      "finished_utc": "2026-12-05T23:48:00.476301+00:00",
+      "started_moscow": "2026-12-06T02:47:56.739817+03:00",
+      "finished_moscow": "2026-12-06T02:48:00.476301+03:00",
+      "native_started_utc": "2026-12-05T23:47:59Z",
+      "native_finished_utc": "2026-12-05T23:47:59Z",
+      "database": "qa7410_m_growth_legacy_only_d79161cb8a6a",
+      "fresh_datadir_and_empty_db": true,
+      "unix_socket_skip_networking": true,
+      "tables": [
+        "vsg_settings",
+        "vsg_stat_day",
+        "vsg_stat_game",
+        "vsg_stat_health",
+        "vsg_stat_pages",
+        "vsg_stat_pv",
+        "vsg_stat_src",
+        "vsg_stat_vis"
+      ],
+      "ddl_block_hashes_exact": true,
+      "native_sources_before_and_after_exact": true,
+      "native_sources_loaded": 4,
+      "observed_values": {
+        "GROWTH_NATIVE_AGGREGATE": {
+          "files": 2,
+          "pv": 1,
+          "tm": 1,
+          "replayed": 0,
+          "ms": 8,
+          "pending_spool_files": 0
+        },
+        "GROWTH_NATIVE_AVERAGE_CONSUMER": {
+          "cohort": null,
+          "all": {
+            "section": "_all",
+            "pv": 1,
+            "visitors": 1,
+            "sec": 120
+          },
+          "average": {
+            "ok": false,
+            "value": null
+          }
+        }
+      },
+      "expected_native_PDO_errors": 0,
+      "unexpected_native_errors": 0,
+      "php_warnings": 0,
+      "database_drop_verified": true,
+      "php_and_mysql_stopped": true,
+      "private_cleanup": "PASS",
+      "namespace_residual_processes": 0
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "anonymous_only",
+      "status": "PASS",
+      "step_count": 9,
+      "all_step_statuses_pass": true,
+      "native_receipt": {
+        "path": "evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json",
+        "bytes": 9479,
+        "sha256": "2a73302fd5386cc82eeb34f223f883a6a3a90864e99cea6e6c84e31278b910a0",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-anonymous_only/NATIVE-METRIC-CASE.json"
+      },
+      "wrapper_receipt": {
+        "path": "evidence/run-001/growth-01-anonymous_only/QA7410-METRIC-WRAPPER.json",
+        "bytes": 1357,
+        "sha256": "f758677876c4c0cba2bb2fba30589574ef27c704de0480015d4a500659b5f794",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-anonymous_only/QA7410-METRIC-WRAPPER.json"
+      },
+      "started_utc": "2026-12-05T23:48:00.515436+00:00",
+      "finished_utc": "2026-12-05T23:48:04.248953+00:00",
+      "started_moscow": "2026-12-06T02:48:00.515436+03:00",
+      "finished_moscow": "2026-12-06T02:48:04.248953+03:00",
+      "native_started_utc": "2026-12-05T23:48:03Z",
+      "native_finished_utc": "2026-12-05T23:48:03Z",
+      "database": "qa7410_m_growth_anonymous_only_3f414d945bc7",
+      "fresh_datadir_and_empty_db": true,
+      "unix_socket_skip_networking": true,
+      "tables": [
+        "vsg_settings",
+        "vsg_stat_day",
+        "vsg_stat_game",
+        "vsg_stat_health",
+        "vsg_stat_pages",
+        "vsg_stat_pv",
+        "vsg_stat_src",
+        "vsg_stat_vis"
+      ],
+      "ddl_block_hashes_exact": true,
+      "native_sources_before_and_after_exact": true,
+      "native_sources_loaded": 4,
+      "observed_values": {
+        "GROWTH_NATIVE_AGGREGATE": {
+          "files": 2,
+          "pv": 1,
+          "tm": 1,
+          "replayed": 0,
+          "ms": 7,
+          "pending_spool_files": 0
+        },
+        "GROWTH_NATIVE_AVERAGE_CONSUMER": {
+          "cohort": {
+            "section": "_consented",
+            "pv": 0,
+            "visitors": 0,
+            "sec": 0
+          },
+          "all": {
+            "section": "_all",
+            "pv": 1,
+            "visitors": 0,
+            "sec": 60
+          },
+          "average": {
+            "ok": false,
+            "value": null
+          }
+        }
+      },
+      "expected_native_PDO_errors": 0,
+      "unexpected_native_errors": 0,
+      "php_warnings": 0,
+      "database_drop_verified": true,
+      "php_and_mysql_stopped": true,
+      "private_cleanup": "PASS",
+      "namespace_residual_processes": 0
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "time_flag_off",
+      "status": "PASS",
+      "step_count": 9,
+      "all_step_statuses_pass": true,
+      "native_receipt": {
+        "path": "evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json",
+        "bytes": 9561,
+        "sha256": "148eb20ca99b15a6ec13f16012c7e2bfbd164a4abb5e889787f374c86f024813",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-time_flag_off/NATIVE-METRIC-CASE.json"
+      },
+      "wrapper_receipt": {
+        "path": "evidence/run-001/growth-01-time_flag_off/QA7410-METRIC-WRAPPER.json",
+        "bytes": 1355,
+        "sha256": "9b3d6dd61471b6f50eaba7e07cc019a7182dca67988390eb56754a8e24b74be5",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-time_flag_off/QA7410-METRIC-WRAPPER.json"
+      },
+      "started_utc": "2026-12-05T23:48:04.287864+00:00",
+      "finished_utc": "2026-12-05T23:48:08.025617+00:00",
+      "started_moscow": "2026-12-06T02:48:04.287864+03:00",
+      "finished_moscow": "2026-12-06T02:48:08.025617+03:00",
+      "native_started_utc": "2026-12-05T23:48:07Z",
+      "native_finished_utc": "2026-12-05T23:48:07Z",
+      "database": "qa7410_m_growth_time_flag_off_d78632fd5c2d",
+      "fresh_datadir_and_empty_db": true,
+      "unix_socket_skip_networking": true,
+      "tables": [
+        "vsg_settings",
+        "vsg_stat_day",
+        "vsg_stat_game",
+        "vsg_stat_health",
+        "vsg_stat_pages",
+        "vsg_stat_pv",
+        "vsg_stat_src",
+        "vsg_stat_vis"
+      ],
+      "ddl_block_hashes_exact": true,
+      "native_sources_before_and_after_exact": true,
+      "native_sources_loaded": 4,
+      "observed_values": {
+        "GROWTH_NATIVE_AGGREGATE": {
+          "files": 3,
+          "pv": 5,
+          "tm": 0,
+          "replayed": 0,
+          "ms": 8,
+          "pending_spool_files": 0
+        },
+        "GROWTH_NATIVE_AVERAGE_CONSUMER": {
+          "cohort": null,
+          "all": {
+            "section": "_all",
+            "pv": 5,
+            "visitors": 3,
+            "sec": 0
+          },
+          "average": {
+            "ok": false,
+            "value": null
+          }
+        }
+      },
+      "expected_native_PDO_errors": 0,
+      "unexpected_native_errors": 0,
+      "php_warnings": 0,
+      "database_drop_verified": true,
+      "php_and_mysql_stopped": true,
+      "private_cleanup": "PASS",
+      "namespace_residual_processes": 0
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "valid_zero",
+      "status": "PASS",
+      "step_count": 9,
+      "all_step_statuses_pass": true,
+      "native_receipt": {
+        "path": "evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json",
+        "bytes": 9223,
+        "sha256": "c696c2a740724c93301fb1d4782bb3839da8f55281a373929c6f389fe5461f63",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-valid_zero/NATIVE-METRIC-CASE.json"
+      },
+      "wrapper_receipt": {
+        "path": "evidence/run-001/growth-01-valid_zero/QA7410-METRIC-WRAPPER.json",
+        "bytes": 1349,
+        "sha256": "3cd2dcf79c69ac82b2c64bac9b538774e64075aaf46e0afc870cdc59a7791e7a",
+        "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-valid_zero/QA7410-METRIC-WRAPPER.json"
+      },
+      "started_utc": "2026-12-05T23:48:08.064769+00:00",
+      "finished_utc": "2026-12-05T23:48:11.796597+00:00",
+      "started_moscow": "2026-12-06T02:48:08.064769+03:00",
+      "finished_moscow": "2026-12-06T02:48:11.796597+03:00",
+      "native_started_utc": "2026-12-05T23:48:10Z",
+      "native_finished_utc": "2026-12-05T23:48:10Z",
+      "database": "qa7410_m_growth_valid_zero_4ba03727ec49",
+      "fresh_datadir_and_empty_db": true,
+      "unix_socket_skip_networking": true,
+      "tables": [
+        "vsg_settings",
+        "vsg_stat_day",
+        "vsg_stat_game",
+        "vsg_stat_health",
+        "vsg_stat_pages",
+        "vsg_stat_pv",
+        "vsg_stat_src",
+        "vsg_stat_vis"
+      ],
+      "ddl_block_hashes_exact": true,
+      "native_sources_before_and_after_exact": true,
+      "native_sources_loaded": 4,
+      "observed_values": {
+        "GROWTH_NATIVE_AGGREGATE": {
+          "files": 1,
+          "pv": 1,
+          "tm": 0,
+          "replayed": 0,
+          "ms": 7,
+          "pending_spool_files": 0
+        },
+        "GROWTH_NATIVE_AVERAGE_CONSUMER": {
+          "cohort": {
+            "section": "_consented",
+            "pv": 1,
+            "visitors": 1,
+            "sec": 0
+          },
+          "all": {
+            "section": "_all",
+            "pv": 1,
+            "visitors": 1,
+            "sec": 0
+          },
+          "average": {
+            "ok": true,
+            "value": 0
+          }
+        }
+      },
+      "expected_native_PDO_errors": 0,
+      "unexpected_native_errors": 0,
+      "php_warnings": 0,
+      "database_drop_verified": true,
+      "php_and_mysql_stopped": true,
+      "private_cleanup": "PASS",
+      "namespace_residual_processes": 0
+    }
+  ],
+  "boundary": {
+    "proved": [
+      "Selected exact native producer/helper and consumer contracts in synthetic isolated MySQL DBs.",
+      "Null for absent sources/cohort versus valid zero with a real source-produced denominator.",
+      "Native duplicate/replay behaviour for the specified inputs."
+    ],
+    "not_proved": [
+      "Normal client or staff login; ACT uses empty module test sessions and explicit UID inputs.",
+      "Full native ads publication or caller installation; ADSRC proves helper and network consumer only.",
+      "Native browser consent, public/st.php receipt, template binding or cron operation; GROWTH starts at a synthetic spool boundary.",
+      "Paid vs_orders, advertising click integration, bots/notification producers, full P59 app metrics or Timeweb admission."
+    ],
+    "ten_application_unavailable_preserved": true,
+    "software_installations": 0,
+    "Timeweb_requests": 0,
+    "external_mail_sent": 0,
+    "real_payments": 0,
+    "new_native_or_SQL_execution_by_this_review": false,
+    "repeat_run_requested_or_performed": false,
+    "original_primary_and_payload_modified": false,
+    "independent_review": "Separate /root/device role; this authored-scope review does not relabel itself as independent implementation review."
+  }
+}

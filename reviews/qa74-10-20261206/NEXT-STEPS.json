@@ -1,0 +1,54 @@
+{
+  "schema": "viksale.qa7410.next-steps/v1",
+  "status": "OPEN_INPUTS_RETAINED",
+  "candidate_input_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "closed_in_QA7410": [
+    "canonicaloriginalfaviconinstallation+nativebrowserproof",
+    "ACT-01limitedexecution",
+    "ADSRC-01limitedexecution",
+    "GROWTH-01limitedexecution"
+  ],
+  "remaining_runtime_work_in_authorized_QA7410_scope": [],
+  "full_prior_suites_to_repeat": [],
+  "steps": [
+    {
+      "id": "METRIC_INTEGRATION",
+      "status": "BLOCKED",
+      "required": "Подтвердить точные связи производителей, схем и кандидата для 10 показателей приложения. PASS ограниченных функций сохранён. Заказы с оплатой при получении из vs_biz_orders не заменяют оплаченные vs_orders.",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c29b64f74c22d48e76c36bba3b5cb381f42616b5/reviews/qa74-9-20261206/metrics/CONTRACTS.json"
+    },
+    {
+      "id": "VISUAL_REFERENCES",
+      "status": "BLOCKED",
+      "required": "Нужны утверждённые зелёные CSS/JS с ревизией и SHA-256; точные desktop/mobile эталоны с состоянием, viewport и DPR; исходники original-shell.css/theme-button.js либо согласованный контракт извлечения.",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c29b64f74c22d48e76c36bba3b5cb381f42616b5/reviews/qa74-9-20261206/appearance/MISSING-INPUTS.json"
+    },
+    {
+      "id": "ROOT_FAVICON_INTENT",
+      "status": "BLOCKED_SEPARATE_FROM_CANONICAL_ICON",
+      "required": "Если потребуется маршрут /favicon.ico, нужен оригинальный файл или документированное назначение маршрута. Canonical favicon уже PASS; alias не создавался.",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c29b64f74c22d48e76c36bba3b5cb381f42616b5/reviews/qa74-9-20261206/appearance/FAVICON-CONTRACT.json"
+    },
+    {
+      "id": "DEVICE_POLICY",
+      "status": "BLOCKED",
+      "required": "Нужны совместимая миграция scope=device, происхождение эффективных owner/policy/channel входов, контракт локального приёмника для этой цели и доказательство исходной ветки. В QA74-10 политика и проверки доступа не менялись.",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c29b64f74c22d48e76c36bba3b5cb381f42616b5/reviews/qa74-9-20261206/policy/MISSING-INPUTS.json"
+    },
+    {
+      "id": "TIMEWEB_TW01_TW06",
+      "status": "BLOCKED",
+      "required": "Получить датированные квитанции целевой среды по шести условиям и затем решение владельца для точной описи. Подготовленный ранее запрос провайдеру остаётся неотправленным.",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c29b64f74c22d48e76c36bba3b5cb381f42616b5/reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json"
+    },
+    {
+      "id": "SUMMARY_PRIVATE_HEADER",
+      "status": "BLOCKED_RETAINED",
+      "required": "В отдельном согласованном изменении разрешить расхождение private,no-store обработчика и no-store общего writer. Ранее подтверждённые no-store и отказы доступа обычных ролей сохранены.",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b0d3d633c57da52902bab0ad54bb9b8e90131f08/reviews/qa74-8-20261206/summary/RUNTIME-RESULT.json"
+    }
+  ],
+  "Timeweb": "HOLD",
+  "new_provider_message_sent": false,
+  "owner_permission_requested_by_this_report": false
+}

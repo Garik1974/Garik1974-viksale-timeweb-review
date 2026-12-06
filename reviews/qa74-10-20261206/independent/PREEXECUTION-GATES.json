@@ -1,0 +1,64 @@
+{
+  "schema": "viksale.qa7410.independent-preexecution-gates/v1",
+  "status": "PENDING_FROZEN_RUNTIME_AND_CANDIDATE",
+  "reviewer": "/root/device",
+  "scope": [
+    "ACT-01 with three negative variants",
+    "ADSRC-01 native helper/network consumer",
+    "GROWTH-01 with four variants",
+    "Guest native canonical favicon browser response"
+  ],
+  "authorization": "Current QA74-10 user instruction authorizes these executions. QA749 PREPARED_ONLY is historical and does not impose a new approval request.",
+  "independent_reviewer_writes_only": "qa74-10/independent/**",
+  "baseline_readback": "BASELINE-READBACK.json",
+  "gates": [
+    {
+      "id": "P01_SOURCE_AND_CANDIDATE",
+      "required": "Reconstruct exact accepted 140 native files; only added native file assets/img/favicon/favicon.ico is7522B SHA f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684. Candidate native141 list and tree digest pinned. Explicit historical synthetic WebP stays outside native tree. No /favicon.ico alias, no native PHP/JS/auth/schema policy patch."
+    },
+    {
+      "id": "P02_EXACT_MODULE_BOUNDARIES",
+      "required": "All executed native functions and included dependencies match approved origin pins. ACT/ADSRC use native VsDash/config59; GROWTH uses exact root Core/Stat plus native average consumer. Only named 11 CREATE substrings; no full package import, guessed columns, ALTER, role/config seed or paid producer. Module adapters are exact scoped db/feature/tariff inputs, not application authentication."
+    },
+    {
+      "id": "P03_CASES_AND_ASSERTIONS",
+      "required": "ACT main plus bot/no-session/absent variants; ADSRC threshold4→5 and duplicate; GROWTH main/replay plus legacy/anonymous/time-off/valid-zero. Each variant separate fresh DB/PHP process. Fixed versioned spools exactly match3 published hashes. Predictions become PASS only from observed values; source unavailable→null stays distinct from validzero. Day/salt boundary changes block affected live-day claims."
+    },
+    {
+      "id": "P04_EXISTING_ENVIRONMENT",
+      "required": "New no-install workflow/dispatcher only. Existing component capability failure yields BLOCKED. No apt/pip/npm/container downloads. Exact workflow, coordinator, inputs and selected cases pinned. Old dispatchers and prior evidence unchanged."
+    },
+    {
+      "id": "P05_ISOLATION_AND_PRIVACY",
+      "required": "Sanitized child env; existing unshare network namespace with loopback-only/no default route before workload. No host network fallback. Unique private mysqld datadir/server/socket per module variant with --skip-networking, exact empty target DB gate. PHP-n network/mail/process restrictions and bounded open_basedir. No real DSN, copied credentials, outbound providers, app roles/logins/consent/security bypass. Redacted finite evidence only."
+    },
+    {
+      "id": "P06_FAVICON_BROWSER",
+      "required": "Guest /market/ through native page/layout; native rel=icon resolves canonical path. Observe Chrome request/response status, real Content-Type and same-request body SHA/7522length. UA automatic load and any explicit same-href fetch labelled separately. Preserve root route. No login, checkout, order or metrics ingestion UI."
+    },
+    {
+      "id": "P07_FAILURE_AND_CLEANUP",
+      "required": "Finite timeout/process bounds and safe exception categories. On success, failure and termination, remove owned case DB/datadir/sessions/spool/profiles; verify owned processes/listeners gone and no residual sources/fixture mutations. Cleanup PASS requires measured booleans. Partial observations preserved; failure does not trigger broader or repair reruns."
+    },
+    {
+      "id": "P08_PUBLICATION_AND_CLAIMS",
+      "required": "Immutable input commit and full-byte readback before authorized root dispatch; reviewer gate records exact frozen pins. Post-run independent evidence review covers source/runtime/DB/namespace/cleanup and cases. Tests stay module scoped; historical Today10unavailable is not promoted, original new-device policy and Timeweb remain open. No old full suite repetition."
+    }
+  ],
+  "excluded": [
+    "Timeweb actions",
+    "software installations",
+    "external mail/SMS/Telegram/webhooks",
+    "real payments",
+    "production/domain/deploy changes",
+    "access-policy or role changes",
+    "full ads publication",
+    "paid-order acceptance",
+    "native browser consent acceptance",
+    "ad clicks",
+    "bot/notification emission",
+    "independent reviewer runtime/remote dispatch"
+  ],
+  "observed_execution_count": 0,
+  "preexecution_PASS_issued": false
+}

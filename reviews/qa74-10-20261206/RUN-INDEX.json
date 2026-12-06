@@ -1,0 +1,159 @@
+{
+  "schema": "viksale.qa7410.run-index/v1",
+  "runs": [
+    {
+      "revision": "001",
+      "run_id": 47584248654,
+      "input_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "execution_commit": "07145da6f87e692db53eb941e295d3ceb44b3478",
+      "result_commit": "c98be3bc81e245471d2b907b3efc5f6215db4e60",
+      "status": "BLOCKED",
+      "selected_cases": 11,
+      "started_utc": "2026-12-05T23:47:17.683949+00:00",
+      "finished_utc": "2026-12-05T23:48:11.817864+00:00",
+      "started_moscow": "2026-12-06T02:47:17.683949+03:00",
+      "finished_moscow": "2026-12-06T02:48:11.817864+03:00",
+      "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+      "input_bundle": {
+        "bytes": 264053,
+        "sha256": "b122a5183f10a2efaf9480409b94958ca9db9ca46be77571ad1c9441654a920f",
+        "path": "uploads/qa7410-checks-20261206-001/qa7410-input.zip"
+      },
+      "capabilities_status": "PASS",
+      "primary": {
+        "path": "evidence/run-001/QA7410-EXECUTION.json",
+        "bytes": 14541,
+        "sha256": "bc18ea7dee6ac601e99dbd00586bf920aa0611eaba2febde622c18d98c2f6906"
+      },
+      "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/QA7410-EXECUTION.json",
+      "actions_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47584248654",
+      "namespace": {
+        "status": "PASS",
+        "different_from_dispatcher": true,
+        "interfaces": [
+          "lo"
+        ],
+        "loopback_up": true,
+        "non_loopback_interfaces": 0,
+        "default_routes": 0,
+        "routes_loopback_only": true,
+        "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+        "namespace_fingerprint": "caa7c78428d348232e11771cd0aee11ecd7e0477f5f7ce588fca1441b6ec1475",
+        "inherited_environment_keys": [
+          "LANG",
+          "LC_ALL",
+          "PATH",
+          "PYTHONDONTWRITEBYTECODE"
+        ]
+      },
+      "source_after_exact": true,
+      "owned_package_removed": true,
+      "namespace_residual_processes": 0
+    },
+    {
+      "revision": "002",
+      "run_id": 47584919679,
+      "input_commit": "4cd26372f4bcd9c29dc44538c6b5417b18951fb0",
+      "execution_commit": "e4ef7956334e3a1088e5fdaef0b5965110d17233",
+      "result_commit": "33ae86094b0963130ad6c9b41b54427319a9fbd2",
+      "status": "BLOCKED",
+      "selected_cases": 1,
+      "started_utc": "2026-12-05T23:55:04.386656+00:00",
+      "finished_utc": "2026-12-05T23:55:45.959019+00:00",
+      "started_moscow": "2026-12-06T02:55:04.386656+03:00",
+      "finished_moscow": "2026-12-06T02:55:45.959019+03:00",
+      "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+      "input_bundle": {
+        "bytes": 265168,
+        "sha256": "6e1a6348f9131efbbc3be46d5caeb3b31be3022c2c76f14dadbb2165f19aebf5",
+        "path": "uploads/qa7410-checks-20261206-002/qa7410-input.zip"
+      },
+      "capabilities_status": "PASS",
+      "primary": {
+        "path": "evidence/run-002/QA7410-EXECUTION.json",
+        "bytes": 3145,
+        "sha256": "4ccfa0b0a69aa3a17463a89a1cef0bbfe7a8aaf894674c9c1c4ab54586d9626b"
+      },
+      "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/33ae86094b0963130ad6c9b41b54427319a9fbd2/persistent-results/47584919679/QA7410-EXECUTION.json",
+      "actions_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47584919679",
+      "namespace": {
+        "status": "PASS",
+        "different_from_dispatcher": true,
+        "interfaces": [
+          "lo"
+        ],
+        "loopback_up": true,
+        "non_loopback_interfaces": 0,
+        "default_routes": 0,
+        "routes_loopback_only": true,
+        "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+        "namespace_fingerprint": "a080e8bd94c8527c9bd07516eed033b158d5f79b5105fa922bb488fe4a33cecb",
+        "inherited_environment_keys": [
+          "LANG",
+          "LC_ALL",
+          "PATH",
+          "PYTHONDONTWRITEBYTECODE"
+        ]
+      },
+      "source_after_exact": true,
+      "owned_package_removed": true,
+      "namespace_residual_processes": 0
+    },
+    {
+      "revision": "003",
+      "run_id": 47585517070,
+      "input_commit": "2bb089fc47d6448cafa8e420dd23d43a14ef2619",
+      "execution_commit": "b9f7bc7ae763212d6ddb869426238825ed6fc057",
+      "result_commit": "07e89d181fbfa69e0dce74642b6124841328fd8f",
+      "status": "PASS",
+      "selected_cases": 1,
+      "started_utc": "2026-12-06T00:01:44.942832+00:00",
+      "finished_utc": "2026-12-06T00:02:00.221759+00:00",
+      "started_moscow": "2026-12-06T03:01:44.942832+03:00",
+      "finished_moscow": "2026-12-06T03:02:00.221759+03:00",
+      "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+      "input_bundle": {
+        "bytes": 265997,
+        "sha256": "3588fd64a797047518d810501a3a5b17d4f6febf30c8c8fec7425ea7017e50f0",
+        "path": "uploads/qa7410-checks-20261206-003/qa7410-input.zip"
+      },
+      "capabilities_status": "PASS",
+      "primary": {
+        "path": "evidence/run-003/QA7410-EXECUTION.json",
+        "bytes": 3093,
+        "sha256": "3a985fdd7fe728935017eb89dd10d15b9404ce018ae895f08796c2d37bb11acd"
+      },
+      "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/07e89d181fbfa69e0dce74642b6124841328fd8f/persistent-results/47585517070/QA7410-EXECUTION.json",
+      "actions_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47585517070",
+      "namespace": {
+        "status": "PASS",
+        "different_from_dispatcher": true,
+        "interfaces": [
+          "lo"
+        ],
+        "loopback_up": true,
+        "non_loopback_interfaces": 0,
+        "default_routes": 0,
+        "routes_loopback_only": true,
+        "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+        "namespace_fingerprint": "9e4016245c30d30bd16f962d2b175805c6468f5d906961c661c66c4f57cece31",
+        "inherited_environment_keys": [
+          "LANG",
+          "LC_ALL",
+          "PATH",
+          "PYTHONDONTWRITEBYTECODE"
+        ]
+      },
+      "source_after_exact": true,
+      "owned_package_removed": true,
+      "namespace_residual_processes": 0
+    }
+  ],
+  "selected_acceptance_proofs": [
+    "001:metriccases",
+    "003:favicon"
+  ],
+  "one_combined_integration_run_claimed": false,
+  "old_QA747_QA748_full_suites_repeated": false,
+  "fresh_owned_database_workloads": 13
+}

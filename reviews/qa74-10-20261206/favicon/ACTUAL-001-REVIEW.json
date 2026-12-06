@@ -1,0 +1,366 @@
+{
+  "schema": "qa7410.favicon-actual001-review.v1",
+  "reviewed_at_utc": "2026-12-05T23:55:10.100688+00:00",
+  "reviewed_at_msk": "2026-12-06T02:55:10.100688+03:00",
+  "reviewer": "panel / favicon stream author",
+  "independence": {
+    "independent_review_of_own_probe_claimed": false,
+    "scope": "Interpretation of the exact 001 runtime receipts, accepted native startup source and executed worker teardown order; root/runtime files inspected read-only."
+  },
+  "execution": {
+    "run_id": 47584248654,
+    "run_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47584248654",
+    "execution_commit": "07145da6f87e692db53eb941e295d3ceb44b3478",
+    "result_commit": "c98be3bc81e245471d2b907b3efc5f6215db4e60",
+    "environment": "OWNED_UBUNTU_NATIVE_CGI_CHROME_LOOPBACK_NET_NAMESPACE",
+    "started_utc": "2026-12-05T23:47:17.767528+00:00",
+    "finished_utc": "2026-12-05T23:47:34.113771+00:00",
+    "started_msk": "2026-12-06T02:47:17.767528+03:00",
+    "finished_msk": "2026-12-06T02:47:34.113771+03:00",
+    "browser": "Chrome 158.0.8127.88",
+    "driver": "ChromeDriver 158.0.8127.88",
+    "php": "8.3.6 / cgi-fcgi",
+    "installations": 0
+  },
+  "evidence_pins": [
+    {
+      "path": "evidence/run-001/favicon/QA7410-FAVICON.json",
+      "bytes": 42125,
+      "sha256": "fbf52e9c1253cd0ee521aaf65d40cab05217b6008c66bc49533c1f0b2447ff5a"
+    },
+    {
+      "path": "evidence/run-001/favicon/FAVICON-BROWSER-RECEIPT.json",
+      "bytes": 6752,
+      "sha256": "d89b3bedbe856898f7c3312a50c77aab92701551abaa36568b8a2f2ad2373cf9"
+    }
+  ],
+  "executed_source_pins": [
+    {
+      "path": "runtime/revisions/001/qa7410-input.zip",
+      "bytes": 264053,
+      "sha256": "b122a5183f10a2efaf9480409b94958ca9db9ca46be77571ad1c9441654a920f"
+    },
+    {
+      "path": "runtime/revisions/001/package/favicon_worker.py",
+      "bytes": 11656,
+      "sha256": "a08c513009f20e5e2399ee99e68f874a3a8c6d8e8eafbc25c8ddfb1c4401fed4"
+    },
+    {
+      "path": "runtime/revisions/001/package/environment/linux_flow.py",
+      "bytes": 37547,
+      "sha256": "b9aa933a0ca8e579f30163cc8a177f7b33cc7e83b9229d865c0bb0c6393d85ac"
+    },
+    {
+      "path": "runtime/revisions/001/package/webdriver.py",
+      "bytes": 18621,
+      "sha256": "0a9768fecbefd8770e8215ecc5332e58abf9f4c3086f2ed46049c01aa7e79499"
+    },
+    {
+      "path": "runtime/revisions/001/package/browser_probe.py",
+      "bytes": 24256,
+      "sha256": "67c99830d31985b86330d80306ae1a8b590f5f9cbdd0aaac232a905b790031d2"
+    }
+  ],
+  "candidate": {
+    "native_files": 141,
+    "tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "prior_140_native_files_unchanged": true,
+    "sole_addition": "assets/img/favicon/favicon.ico",
+    "asset": {
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684"
+    },
+    "root_favicon_alias_created": false,
+    "runtime_source_receipt": {
+      "files": 142,
+      "all_exact": true,
+      "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+    },
+    "runtime_142_explanation": "141 native files plus the separately pinned, unchanged synthetic product media fixture."
+  },
+  "outcome": {
+    "favicon_contract": "PASS",
+    "favicon_steps": [
+      {
+        "step": "FAVICON_NATIVE_HTML_LINK",
+        "status": "PASS",
+        "reason": "NATIVE_HTML_200_AND_SAME_DOM_LINK"
+      },
+      {
+        "step": "FAVICON_AUTOMATIC_BROWSER_REQUEST",
+        "status": "PASS",
+        "reason": "AUTOMATIC_LINKED_ICON_NETWORK_COMPLETE"
+      },
+      {
+        "step": "FAVICON_BROWSER_RESPONSE_BYTES",
+        "status": "PASS",
+        "reason": "AUTOMATIC_REQUEST_CDP_BYTES_EXACT"
+      },
+      {
+        "step": "FAVICON_GATEWAY_CORRELATION",
+        "status": "PASS",
+        "reason": "GATEWAY_PINNED_STATIC_BYTES_AND_MIME_EXACT"
+      }
+    ],
+    "automatic_native_icon_request": "PASS",
+    "diagnostic_fetch_performed": false,
+    "strict_001_aggregate": "BLOCKED",
+    "first_favicon_missing_step": null,
+    "first_aggregate_failure": "GUEST_NATIVE_RUNTIME_ERROR",
+    "cleanup": "PASS",
+    "original_001_status_preserved": true
+  },
+  "browser_proof": {
+    "native_document": {
+      "request_id": "C5974405A059FD87AEDE618B19858E35",
+      "path": "/market/",
+      "method": "GET",
+      "phase": "NATIVE_BEFORE_DIAGNOSTIC_FETCH",
+      "request_t": 93.972845,
+      "resource_type": "Document",
+      "initiator_type": "other",
+      "document_url_matches": true,
+      "redirect_observed": false,
+      "status": 200,
+      "response_t": 94.127522,
+      "response_url_matches": true,
+      "mime_type": "text/html",
+      "content_type": "text/html; charset=utf-8",
+      "from_disk_cache": false,
+      "from_service_worker": false,
+      "from_prefetch_cache": false,
+      "finished_t": 94.094801,
+      "encoded_data_length": 21447
+    },
+    "native_DOM_link": {
+      "fragment_empty": true,
+      "icon_link_count": 1,
+      "links": [
+        {
+          "canonical": true,
+          "href": "/assets/img/favicon/favicon.ico",
+          "resolved_path": "/assets/img/favicon/favicon.ico",
+          "sizes": "48x48"
+        }
+      ],
+      "native_root": true,
+      "origin_matches": true,
+      "path_matches": true,
+      "query_empty": true,
+      "ready": "complete"
+    },
+    "automatic_request": {
+      "request_id": "2438.87",
+      "path": "/assets/img/favicon/favicon.ico",
+      "method": "GET",
+      "phase": "NATIVE_BEFORE_DIAGNOSTIC_FETCH",
+      "request_t": 94.544342,
+      "resource_type": "Other",
+      "initiator_type": "other",
+      "document_url_matches": true,
+      "redirect_observed": false,
+      "status": 200,
+      "response_t": 94.55259,
+      "response_url_matches": true,
+      "mime_type": "image/vnd.microsoft.icon",
+      "content_type": "image/vnd.microsoft.icon",
+      "from_disk_cache": false,
+      "from_service_worker": false,
+      "from_prefetch_cache": false,
+      "finished_t": 94.55272,
+      "encoded_data_length": 7695
+    },
+    "same_request_response_body": {
+      "request_id": "2438.87",
+      "path": "/assets/img/favicon/favicon.ico",
+      "status": 200,
+      "content_type": "image/vnd.microsoft.icon",
+      "mime_type": "image/vnd.microsoft.icon",
+      "body_bytes": 7522,
+      "body_sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+      "capture": "CDP_NETWORK_GET_RESPONSE_BODY",
+      "base64_encoded_in_CDP": true
+    },
+    "gateway_target_rows": [
+      {
+        "path": "/market/",
+        "method": "GET",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "static": null
+      },
+      {
+        "path": "/assets/img/favicon/favicon.ico",
+        "method": "GET",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "static": {
+          "bytes": 7522,
+          "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+          "content_type": "image/vnd.microsoft.icon"
+        }
+      }
+    ],
+    "body_length_is_not_encoded_network_length": true,
+    "raw_HTML_or_response_body_persisted": false
+  },
+  "first_differing_observation": {
+    "description": "The favicon probe completed while native guest startup /api/v7/shop/me was already in flight; its recorded terminal gateway event was a response-write SSLEOFError after probe completion, despite native PHP status 200.",
+    "gateway_diagnostic": {
+      "path": "/api/v7/shop/me",
+      "operation": "response-write",
+      "exception_class": "SSLEOFError",
+      "safe_reason": "UNCLASSIFIED",
+      "ssl_reason": null,
+      "native_status_before_write": 200,
+      "request_started_utc": "2026-12-05T23:47:32.485521+00:00",
+      "observed_at_utc": "2026-12-05T23:47:32.586914+00:00"
+    },
+    "probe_finished_utc": "2026-12-05T23:47:32.558291+00:00",
+    "me_request_started_ms_before_probe_finished": 72.77,
+    "gateway_write_error_ms_after_probe_finished": 28.623,
+    "worker_order": [
+      "run_favicon_probe returns PASS",
+      "browser.safe_observations",
+      "browser.close",
+      "native.postconditions checks all gateway errors"
+    ],
+    "browser_http_tail_empty_is_not_idle_proof": true,
+    "reason_empty_tail_is_insufficient": "The favicon probe exclusively consumes performance events and retains only its target paths. The original Browser.drain cannot correlate a late response to a non-target requestWillBeSent that the probe already consumed.",
+    "exact_browser_close_wall_timestamp_recorded": false,
+    "diagnosis": "SUPPORTED_TEARDOWN_RACE_INFERENCE_NOT_FULL_SSL_CAUSE_PROOF",
+    "limits": [
+      "001 does not record an exact browser.close wall-clock timestamp.",
+      "safe_reason is UNCLASSIFIED and ssl_reason is null; no stronger TLS cause is asserted.",
+      "The final gateway row contains status 502; native PHP 200 does not establish successful browser delivery.",
+      "The empty final browser http array is not a network-idle receipt."
+    ]
+  },
+  "native_startup_contract": {
+    "source": {
+      "path": "/workspace/scratch/51d81a993dbc/qa74-8/candidate/js/vs-shop.min.js",
+      "bytes": 138610,
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c"
+    },
+    "chain": [
+      "frame creates #vssMain before bootstrap completion",
+      "boot performs native GET me",
+      "guest refreshCart and loadFav use local storage and return local resolved promises",
+      "boot resolves, render calls vHome",
+      "vHome creates #vssMain #vssHelloH and starts native GET tree and GET home",
+      "home response replaces [data-feed] skeleton with native grid or error state"
+    ],
+    "bootstrap_complete_not_implied_by": [
+      "document.readyState complete",
+      "#vss root exists",
+      "favicon loadingFinished",
+      "favicon source hash matches"
+    ],
+    "required_native_api_paths": [
+      "/api/v7/shop/me",
+      "/api/v7/shop/tree",
+      "/api/v7/shop/home"
+    ],
+    "process_count_limit": "linux_flow removes the CGI subprocess from php_processes before the gateway writes its response. An empty php_processes set alone does not close the response-write race."
+  },
+  "minimal_followup_contract": {
+    "status": "PROPOSED_SOURCE_GROUNDED_SETTLEMENT_NOT_AN_EXECUTED_002_RESULT",
+    "scope": "Only the favicon guest case with the same 141-file candidate and unchanged frozen favicon probe; no login, full order, policy, metrics or hosting rerun.",
+    "placement": "After successful favicon assertions and before browser.close.",
+    "deadline_seconds": 25,
+    "read_only_conditions": [
+      "Native #vssMain #vssHelloH exists in the same guest /market/ document.",
+      "Native home feed has left its loading skeleton; require the declared success state rather than treating an error box as success.",
+      "Same-origin ResourceTiming records have responseEnd > 0 for me, tree and home, with exact paths.",
+      "The corresponding native GET requests have terminal gateway rows with HTTP 200 and no gateway error.",
+      "No active native PHP subprocess remains, inspected under the existing process lock.",
+      "Currently rendered native images have completed and fonts are loaded, preventing closure while newly rendered fixture media is pending."
+    ],
+    "observations_to_record": [
+      "Readiness start and completion UTC timestamps, plus browser.close start and completion timestamps.",
+      "Required API paths with completed ResourceTiming and terminal gateway status.",
+      "Native DOM/feed/image/font readiness booleans and remaining PHP process count.",
+      "On finite deadline, exact missing paths or incomplete conditions; preserve BLOCKED and clean up."
+    ],
+    "implementation_boundary": "Polling checks observed completion, with no arbitrary fixed wait used as proof. Do not fetch, reload, click, mutate native DOM/CSS, reroute requests or suppress gateway errors.",
+    "strict_checks_retained": [
+      "No native PHP fatal errors or unknown includes.",
+      "No gateway errors, including errors arising after favicon assertions or during teardown.",
+      "All declared source hashes remain exact.",
+      "No guest-created accounts, orders, items, checkouts, reserved units or policy tables.",
+      "Only the two expected prebrowser MAIL_DENIED events; zero accepted mail and zero new browser mail events.",
+      "Complete browser/runtime/private-tree cleanup."
+    ],
+    "active_gateway_counter_if_added": "Count actual request handlers through their terminal finally block, not idle keepalive/TLS connections; it must cover response-write.",
+    "root_implementation_reported": "Parent reports implementing a 25-second observed native-settlement gate; that new helper and any 002 execution are not certified by this 001 interpretation."
+  },
+  "bounded_nonregression_observations": {
+    "native_php_fatal_requests": 0,
+    "native_source_pins_match": true,
+    "unknown_includes": 0,
+    "database_counts": {
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0
+    },
+    "mail_accepted_by_purpose": {
+      "auth_code": 0,
+      "login_code": 0
+    },
+    "mail_events": [
+      {
+        "event": "MAIL_DENIED",
+        "purpose": "auth_code",
+        "reason": "RECIPIENT_OR_PURPOSE",
+        "before_transport": true
+      },
+      {
+        "event": "MAIL_DENIED",
+        "purpose": "login_code",
+        "reason": "RECIPIENT_OR_PURPOSE",
+        "before_transport": true
+      }
+    ],
+    "cleanup": {
+      "native": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      },
+      "browser_closed": true,
+      "browser_details": {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      },
+      "staging_removed": true,
+      "completed": true
+    },
+    "guest_postconditions_object_present": false,
+    "guest_postconditions_object_note": "The aggregate exception occurs before this success object is assigned; do not claim that a guest_postconditions success object was recorded."
+  },
+  "scope_preservation": {
+    "existing_source_probe_freeze": {
+      "path": "favicon/DELIVERY-FREEZE.json",
+      "bytes": 2267,
+      "sha256": "c2fae42213a5bdadf8fc2eb7710e44cb6cde5edc0aa61d7ebedc40d8ac3ed52d"
+    },
+    "probe": {
+      "path": "favicon/browser_probe.py",
+      "bytes": 24256,
+      "sha256": "67c99830d31985b86330d80306ae1a8b590f5f9cbdd0aaac232a905b790031d2"
+    },
+    "existing_freeze_changed": false,
+    "candidate_changed_by_this_review": false,
+    "runtime_code_changed_by_this_review": false,
+    "remote_or_browser_execution_by_this_review": false,
+    "timeweb_requests_by_this_review": 0,
+    "mail_sent_by_this_review": 0,
+    "new_files": [
+      "favicon/ACTUAL-001-REVIEW.json",
+      "favicon/ACTUAL-001-REVIEW.md"
+    ]
+  }
+}

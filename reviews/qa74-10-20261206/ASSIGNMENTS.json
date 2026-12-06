@@ -1,0 +1,39 @@
+{
+  "schema": "viksale.qa7410.assignment-ledger/v1",
+  "max_parallel_subagents": 3,
+  "root": "assembly,execution,publishing,canonicaljournal",
+  "assignments": [
+    {
+      "agent": "/root/panel",
+      "task": "originalfavicon,candidatepins,guestbrowserprobe",
+      "owned_paths": [
+        "qa74-10/favicon/**"
+      ]
+    },
+    {
+      "agent": "/root/quote",
+      "task": "exactACT01ADSRC01GROWTH01nativecases+10variants",
+      "owned_paths": [
+        "qa74-10/metrics/**"
+      ]
+    },
+    {
+      "agent": "/root/device",
+      "task": "independentbaseline,source,runtime,artifactreviews",
+      "owned_paths": [
+        "qa74-10/independent/**"
+      ]
+    }
+  ],
+  "root_owned_paths": [
+    "qa74-10/runtime/**",
+    "qa74-10/publication/**",
+    "qa74-10/evidence/**",
+    "qa74-10/QA74-10-REPORT.md",
+    "qa74-10/CHECKLIST-QA74-10.json"
+  ],
+  "candidate_delta": "one_original_favicon",
+  "database_ownership": "onefreshguestcommerceDBandonefreshserverDBpermetricvariant",
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "mode_switched": false
+}

@@ -1,0 +1,117 @@
+{
+  "schema": "viksale.qa7410.environment/v1",
+  "status": "PASS",
+  "runner_image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "components": {
+    "php_cli": {
+      "path": "/usr/bin/php8.3",
+      "exists": true,
+      "version": "PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)"
+    },
+    "php_cgi": {
+      "path": "/usr/bin/php-cgi8.3",
+      "exists": true,
+      "version": "PHP 8.3.6 (cgi-fcgi) (built: Nov 18 2026 23:42:07)"
+    },
+    "mysql": {
+      "path": "/usr/bin/mysql",
+      "exists": true,
+      "version": "/usr/bin/mysql  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+    },
+    "mysqld": {
+      "path": "/usr/sbin/mysqld",
+      "exists": true,
+      "version": "/usr/sbin/mysqld  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+    },
+    "openssl": {
+      "path": "/usr/bin/openssl",
+      "exists": true,
+      "version": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)"
+    },
+    "python": {
+      "path": "/usr/bin/python3",
+      "exists": true
+    },
+    "unshare": {
+      "path": "/usr/bin/unshare",
+      "exists": true
+    },
+    "ip": {
+      "path": "/usr/sbin/ip",
+      "exists": true
+    },
+    "chrome": {
+      "path": "/usr/bin/google-chrome",
+      "exists": true,
+      "version": "Google Chrome 158.0.8127.88"
+    },
+    "chromedriver": {
+      "path": "/usr/bin/chromedriver",
+      "exists": true,
+      "version": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})"
+    }
+  },
+  "python_version": "3.12.3",
+  "three_runs_same_measured_component_profile": true,
+  "php_CGI_observed": [
+    [
+      "8.3.6",
+      "cgi-fcgi"
+    ]
+  ],
+  "browser": {
+    "browser": "158.0.8127.88",
+    "driver": "158.0.8127.88",
+    "automation": "W3C WebDriver HTTP through Python standard library",
+    "responsive_emulation": true,
+    "physical_phone": false,
+    "chrome_sandbox": "disabled inside disposable owned GitHub VM; no host sandbox claim"
+  },
+  "fresh_network_namespace_each_run": true,
+  "interfaces": [
+    "lo"
+  ],
+  "default_routes": 0,
+  "host_wide_firewall_change_claimed": false,
+  "child_environment_keys": [
+    "LANG",
+    "LC_ALL",
+    "PATH",
+    "PYTHONDONTWRITEBYTECODE"
+  ],
+  "metric_databases": "10freshinstances;UNIXsocket;skip_networking;exactemptyDBgate",
+  "guest_databases": "3freshinstances;namespace127.0.0.1;noaccountsorroles;closedlocalFIFOaccepted0",
+  "fresh_owned_database_workloads": 13,
+  "native_candidate_files": 141,
+  "separate_historical_synthetic_WebP_files": 1,
+  "installations": 0,
+  "Timeweb_requests": 0,
+  "external_mail_sent": 0,
+  "real_payments": 0,
+  "domain_changes": 0,
+  "production_data_changed": false,
+  "access_policy_changed": false,
+  "mode_switched": false,
+  "run_windows": [
+    {
+      "revision": "001",
+      "started_moscow": "2026-12-06T02:47:17.683949+03:00",
+      "finished_moscow": "2026-12-06T02:48:11.817864+03:00"
+    },
+    {
+      "revision": "002",
+      "started_moscow": "2026-12-06T02:55:04.386656+03:00",
+      "finished_moscow": "2026-12-06T02:55:45.959019+03:00"
+    },
+    {
+      "revision": "003",
+      "started_moscow": "2026-12-06T03:01:44.942832+03:00",
+      "finished_moscow": "2026-12-06T03:02:00.221759+03:00"
+    }
+  ]
+}

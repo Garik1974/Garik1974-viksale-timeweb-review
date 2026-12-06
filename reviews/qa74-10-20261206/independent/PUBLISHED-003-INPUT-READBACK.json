@@ -1,0 +1,95 @@
+{
+  "schema": "viksale.qa7410.independent-published-input-readback/v1",
+  "revision": "003",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "input_commit": "2bb089fc47d6448cafa8e420dd23d43a14ef2619",
+  "execution_commit": "b9f7bc7ae763212d6ddb869426238825ed6fc057",
+  "retrieval_started_utc": "2026-12-06 00:02:11 UTC",
+  "retrieval_finished_utc": "2026-12-06 00:02:12 UTC",
+  "input_files": [
+    {
+      "path": "uploads/qa7410-runtime-20261206-003/dispatch.py",
+      "bytes": 7966,
+      "sha256": "b402b03723f8d33ad35a1d572bbc2b1bbdde5024c5369e28ab891e31725a3bde",
+      "git_blob": "246ce86b5ea79e7e397910b0f3dcbac17bb97919",
+      "reviewed_freeze_exact": true
+    },
+    {
+      "path": "uploads/qa7410-runtime-20261206-003/run_cases.py",
+      "bytes": 12725,
+      "sha256": "5315a4c353e229e0e5d5bf60a5b5055c0a8d52fdf232689897c0cd50417c75b5",
+      "git_blob": "2c39d41304ecb628d4e0dea1ad83a02aa1590b4c",
+      "reviewed_freeze_exact": true
+    },
+    {
+      "path": ".github/workflows/qa7410-no-install.yml",
+      "bytes": 1217,
+      "sha256": "8fe0329c66cf7d5e0abd6fe6df8092b0e2596993ce1336bdece0ea98e2cbdea5",
+      "git_blob": "70b1a10f2104a149674b1b46939e4c5732091a3d",
+      "reviewed_freeze_exact": true
+    },
+    {
+      "path": "uploads/qa7410-checks-20261206-003/qa7410-input.zip",
+      "bytes": 265997,
+      "sha256": "3588fd64a797047518d810501a3a5b17d4f6febf30c8c8fec7425ea7017e50f0",
+      "git_blob": "8de18d593c44849ad2f61880e9b9909a45bfb5e0",
+      "reviewed_freeze_exact": true
+    },
+    {
+      "path": "uploads/qa7410-checks-20261206-003/INPUT-MANIFEST.json",
+      "bytes": 8278,
+      "sha256": "b7bd3ab7e28ebab23b5cb84ef028c60eb71a7322f6e831f65619a86165970e4e",
+      "git_blob": "ce084736e974e5dfec2477ee09a9a361efce1bb7",
+      "reviewed_freeze_exact": true
+    },
+    {
+      "path": "uploads/qa7410-checks-20261206-003/RUNTIME-FREEZE.json",
+      "bytes": 1454,
+      "sha256": "b922d91d63ecc29e660595b2c82b935a444fa81c8183dfebfe7b7caee305d530",
+      "git_blob": "2371a87079c7c6342ebb25599dd92240370563e1",
+      "reviewed_freeze_exact": true
+    }
+  ],
+  "input_parent": [
+    "e4ef7956334e3a1088e5fdaef0b5965110d17233"
+  ],
+  "input_committed_at_utc": "2026-12-06T00:01:18Z",
+  "execution_parent": [
+    "2bb089fc47d6448cafa8e420dd23d43a14ef2619"
+  ],
+  "execution_committed_at_utc": "2026-12-06T00:01:30Z",
+  "execution_changed_files": [
+    {
+      "path": "qa7410-requests/qa7410-checks-20261206-003.json",
+      "git_blob": "cdf84418888c8c59d64edabdbc19a3826b79b749",
+      "status": "added"
+    },
+    {
+      "path": "reviews/qa74-10-20261206/publication/INPUT-003-PUBLICATION.json",
+      "git_blob": "9016139675e2a60c3317902273ffaefc73316222",
+      "status": "added"
+    }
+  ],
+  "request": {
+    "path": "qa7410-requests/qa7410-checks-20261206-003.json",
+    "git_blob": "cdf84418888c8c59d64edabdbc19a3826b79b749",
+    "bytes": 287,
+    "sha256": "956583f1ad4563f241f07bedd3532914e4a33bef411bb27a2b7c07e79a2d2667",
+    "content": {
+      "version": 1,
+      "task": "execution",
+      "entry_sha256": "5315a4c353e229e0e5d5bf60a5b5055c0a8d52fdf232689897c0cd50417c75b5",
+      "bundle_path": "uploads/qa7410-checks-20261206-003/qa7410-input.zip",
+      "bundle_sha256": "3588fd64a797047518d810501a3a5b17d4f6febf30c8c8fec7425ea7017e50f0"
+    },
+    "reviewed_freeze_exact": true
+  },
+  "scope": "Independent six critical published bodies plus exact request and commit ancestry; root separately read all9published files.",
+  "actions_by_reviewer": {
+    "github_read_only": true,
+    "executions": 0,
+    "publishing": 0
+  }
+}

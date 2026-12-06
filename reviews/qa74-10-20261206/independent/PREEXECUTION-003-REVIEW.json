@@ -1,0 +1,137 @@
+{
+  "schema": "viksale.qa7410.independent-preexecution/v1",
+  "revision": "003",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "review_completed_at_utc": "2026-12-06T00:00:55+00:00",
+  "review_completed_at_moscow": "2026-12-06T03:00:55+03:00",
+  "gate_communicated_to_root_before_dispatch": true,
+  "record_written_at_utc": "2026-12-06T00:01:20.124410+00:00",
+  "scope": "Delta002→003: same guest favicon probe/candidate; correct overbroad all-DOM-image readiness and record bounded diagnostic audit. Zero metric cases.",
+  "remaining_preexecution_blockers": [],
+  "candidate_runtime_result": "PENDING_003",
+  "original_001_status": "BLOCKED_PRESERVED",
+  "original_002_status": "BLOCKED_PRESERVED",
+  "reviewed_frozen_inputs": [
+    {
+      "path": "runtime/dispatch.py",
+      "bytes": 7966,
+      "sha256": "b402b03723f8d33ad35a1d572bbc2b1bbdde5024c5369e28ab891e31725a3bde"
+    },
+    {
+      "path": "runtime/run_cases.py",
+      "bytes": 12725,
+      "sha256": "5315a4c353e229e0e5d5bf60a5b5055c0a8d52fdf232689897c0cd50417c75b5"
+    },
+    {
+      "path": "runtime/qa7410-no-install.yml",
+      "bytes": 1217,
+      "sha256": "8fe0329c66cf7d5e0abd6fe6df8092b0e2596993ce1336bdece0ea98e2cbdea5"
+    },
+    {
+      "path": "runtime/INPUT-MANIFEST.json",
+      "bytes": 8278,
+      "sha256": "b7bd3ab7e28ebab23b5cb84ef028c60eb71a7322f6e831f65619a86165970e4e"
+    },
+    {
+      "path": "runtime/qa7410-input.zip",
+      "bytes": 265997,
+      "sha256": "3588fd64a797047518d810501a3a5b17d4f6febf30c8c8fec7425ea7017e50f0"
+    },
+    {
+      "path": "runtime/RUNTIME-FREEZE.json",
+      "bytes": 1454,
+      "sha256": "b922d91d63ecc29e660595b2c82b935a444fa81c8183dfebfe7b7caee305d530"
+    },
+    {
+      "path": "runtime/REQUEST-003.json",
+      "bytes": 287,
+      "sha256": "956583f1ad4563f241f07bedd3532914e4a33bef411bb27a2b7c07e79a2d2667"
+    },
+    {
+      "path": "runtime/CORRECTION-003.json",
+      "bytes": 3008,
+      "sha256": "532843a49ce532292fe3e236dbe9255a63b07663038ceacfc6ec7eeb4a285c79"
+    },
+    {
+      "path": "runtime/package/favicon_worker.py",
+      "bytes": 16547,
+      "sha256": "1a3c309dd52c2aff2ab89b9943a2834364f2389f7e8c21cdbb297491a450e1a1"
+    }
+  ],
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "candidate_delta_from_001": 0,
+  "archive": {
+    "payload_files": 43,
+    "changed_payload_files": [
+      "favicon_worker.py"
+    ],
+    "changed_other_entries": [
+      "MANIFEST.json"
+    ],
+    "all_payload_hashes_and_disk_bytes_exact": true,
+    "all_other_payloads_byte_equal002": true,
+    "python_AST_parse": "PASS",
+    "new_embedded_JS_compile_only": "PASS"
+  },
+  "checks": [
+    {
+      "id": "EXACT_SCOPE",
+      "status": "PASS",
+      "facts": [
+        "Coordinator is byte-identical002; selected_metric_variants=[]; metrics workers/lint not invoked.",
+        "Dispatch/workflow only update fixed revision entry/dispatch paths.",
+        "Only favicon_worker and its manifest hash/selection-description changed inside ZIP.",
+        "All candidate/source/SQL/metrics/fixture/probe/gateway/WebDriver/mail inputs remain exact001/002."
+      ]
+    },
+    {
+      "id": "TEARDOWN_ACCEPTANCE",
+      "status": "PASS",
+      "facts": [
+        "Global all-document-images completion is diagnostic only; four native favicon acceptance steps are untouched.",
+        "Still require completed native me/tree/home ResourceTiming and final gateway GET200 rows, original home DOM, fonts loaded, zero PHP processes and no gateway errors.",
+        "Native feed now requires actual .vss-grid without skeleton; the error/empty marker alone is not accepted.",
+        "Unchanged Browser.drain begins only after the favicon probe stops its performance collector; no competing consumer.",
+        "Zero unfinished requests applies only to actual observed request-start records after the collector boundary, not a reconstruction of earlier network activity.",
+        "No explicit app request/navigation/DOM mutation added; original strict postconditions and cleanup retained."
+      ]
+    },
+    {
+      "id": "PRIVACY_AND_EVIDENCE",
+      "status": "PASS",
+      "facts": [
+        "Image audit keeps counts and at most20pending rows; paths are bounded same-origin pathname only.",
+        "No raw src/query/external URL/HTML/body enters audit; loading enum, boolean complete/naturalWidth/source-selection and completed timing counts are bounded.",
+        "No completed ResourceTiming entry means UNKNOWN; source-supported lazy mechanism is not retroactively called observed002cause.",
+        "Pending eager/missing images remain visual observations, not proof of full storefront or theme acceptance."
+      ]
+    }
+  ],
+  "resolved_observation": {
+    "id": "POST-002-OVERBROAD-IMAGE-READINESS",
+    "original_result": "BLOCKED_PRESERVED",
+    "correction": "Acceptance excludes the blanket image boolean; preserves diagnostics and actual request/boot/error checks.",
+    "specific_002_pending_image_cause": "UNKNOWN_NOT_RECORDED"
+  },
+  "limitations": [
+    "Readiness polling deadline25seconds remains subject to bounded individual W3C calls and outer240second worker limit.",
+    "After-probe drain cannot reconstruct earlier discarded request-start events; this boundary is explicit.",
+    "Pass of this gate permits only the stated isolated favicon repetition, not full visual/application/Timeweb admission."
+  ],
+  "request": {
+    "version": 1,
+    "task": "execution",
+    "entry_sha256": "5315a4c353e229e0e5d5bf60a5b5055c0a8d52fdf232689897c0cd50417c75b5",
+    "bundle_path": "uploads/qa7410-checks-20261206-003/qa7410-input.zip",
+    "bundle_sha256": "3588fd64a797047518d810501a3a5b17d4f6febf30c8c8fec7425ea7017e50f0"
+  },
+  "actions_by_reviewer": {
+    "application_or_runtime_executions": 0,
+    "remote_dispatches": 0,
+    "installs": 0,
+    "timeweb_actions": 0,
+    "external_delivery": 0,
+    "static_JS_compile_only": 1
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "schema": "viksale.qa7410.independent-final-review/v1",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "reviewed_at_utc": "2026-12-06T00:11:26.726101+00:00",
+  "reviewed_at_moscow": "2026-12-06T03:11:26.726101+03:00",
+  "scope": "Exact original canonical favicon addition plus approved isolated ACT-01/ADSRC-01/GROWTH-01 execution and accuracy of final report/matrix/checklist/journal. No full application or Timeweb admission.",
+  "independence": {
+    "authored_candidate_or_harness": false,
+    "authored_metrics_or_favicon_probes": false,
+    "reviewer_wrote_only": "independent/**",
+    "subagents_created": 0,
+    "workload_runs_performed_by_reviewer": 0
+  },
+  "QA7410_scoped_result": "PASS",
+  "full_candidate_admission": "BLOCKED",
+  "Timeweb": "HOLD_UNCHANGED",
+  "remaining_review_blockers": [],
+  "candidate": {
+    "input_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+    "native_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "native_files": 141,
+    "baseline_files_byte_preserved": 140,
+    "only_addition": {
+      "path": "assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684"
+    },
+    "replacements": 0,
+    "deletions": 0,
+    "root_favicon_alias_created": false
+  },
+  "accepted_evidence": {
+    "metrics": {
+      "run": "001",
+      "run_id": 47584248654,
+      "result_commit": "c98be3bc81e245471d2b907b3efc5f6215db4e60",
+      "variants": 10,
+      "steps": 88,
+      "status": "PASS_MODULE_SCOPE"
+    },
+    "favicon": {
+      "run": "003",
+      "run_id": 47585517070,
+      "result_commit": "07e89d181fbfa69e0dce74642b6124841328fd8f",
+      "target_steps": 4,
+      "teardown_steps": 1,
+      "status": "PASS",
+      "automatic_request_id": "2498.87",
+      "automatic_response_content_type": "image/vnd.microsoft.icon",
+      "automatic_body_bytes": 7522,
+      "additional_fetch_performed": false
+    },
+    "selected_total_steps": 93,
+    "historical_statuses": {
+      "001": "BLOCKED_PRESERVED",
+      "002": "BLOCKED_PRESERVED",
+      "003": "PASS"
+    },
+    "single_full_integration_run_claimed": false
+  },
+  "checks": [
+    {
+      "id": "SOURCE_AND_INPUTS",
+      "status": "PASS",
+      "facts": [
+        "18 pinned source/metadata reads and exact native candidate reconstruction reviewed before execution.",
+        "Each revision received independent gate before armed request. Published critical input bodies6×3 plus exact requests matched reviewed freezes.",
+        "Four final fresh reads confirmed published candidate manifest/icon and canonical journal base at both baseline and last execution commit."
+      ]
+    },
+    {
+      "id": "PRIMARY_RESULTS",
+      "status": "PASS",
+      "facts": [
+        "47freshremoteprimaryfiles29+9+9 matched local size/SHA256/Gitblob at immutable result commits.",
+        "Original001/002BLOCKED remain unchanged;003PASS retains all native/favicon/error/cleanup gates.",
+        "All three candidate trees and142runtime-file after-pins agree; only test harness teardown readiness changed between attempts."
+      ]
+    },
+    {
+      "id": "METRIC_CONTRACTS",
+      "status": "PASS",
+      "facts": [
+        "Ten unique initially empty metric DBs/servers;47applications of11exact native CREATE blocks;40source-after hashes exact.",
+        "ACT activity/guards, ADSRC threshold+duplicate, GROWTH cohort/replay/null/valid-zero match primary values.",
+        "Metrics run once; four native module sources are not declared installed application producer integration."
+      ]
+    },
+    {
+      "id": "SAFETY_CLEANUP",
+      "status": "PASS",
+      "facts": [
+        "Three measured fresh loopback-only kernel namespaces; no external interface/default route or inherited GitHub environment.",
+        "Ten metric DB DROP/process/private cleanups and three guest native/browser private-runtime cleanups confirmed; zero residual processes.",
+        "Guest users/orders/items/checkouts/reserve/mail accepted0; only two expected prebrowserMAIL_DENIED; no auth/device-policy fixture.",
+        "Installations/external delivery/payments/Timeweb/production/domain/access changes0 in requested work."
+      ]
+    },
+    {
+      "id": "REPORT_MATRIX_CHECKLIST",
+      "status": "PASS",
+      "facts": [
+        "All88metricstep rows and5faviconsteps match exact raw receipts; counts, versions, UTC/Moscow windows and commit/source boundaries checked.",
+        "Application unavailable is explicitly retained QA748/9status; P59 is not claimed executed here.",
+        "Image003diagnostic remains scoped; prior002pending image/cause unknown; network pending count limited to observed post-probe starts.",
+        "Historical QA747 order and QA748 suite proofs remain on original candidates; no full repeat or combined integration run asserted."
+      ]
+    },
+    {
+      "id": "JOURNAL_AND_PACKET",
+      "status": "PASS",
+      "facts": [
+        "Fresh remote canonical journal prefix66184bytes matches original SHA256; new entry is exact append only.",
+        "Prepared packet136manifest rows+manifest137files: UTF8/base64 bytes,SHA256,Gitblob and local files all equal; relative Markdown links resolve.",
+        "Existing code/candidate/workflow/earlier evidence are not mutated by final review publication; final manifest expansion only adds reviewer artifacts and is checked by publisher."
+      ]
+    }
+  ],
+  "resolved_report_comments": [
+    {
+      "id": "DOC-001-CAUSE-QUALIFIER",
+      "resolution": "Journal now identifies001teardown causal explanation as inference from source/time, with missing exact close timestamp."
+    },
+    {
+      "id": "DOC-SUMMARY-CACHE",
+      "resolution": "Report preserves earlier no-storePASS and leaves only private Cache-Control component open."
+    }
+  ],
+  "open_limits": [
+    "Ten application metrics remain unavailable until exact integrated producers/schemas/candidate bindings are demonstrated.",
+    "Full visual/green theme/reference acceptance and original new-device policy remain open.",
+    "One native lazy logo image in003 remains diagnostic only; its earlier request phase and relation to002 are unknown.",
+    "Original root /favicon.ico route intent remains separate from accepted canonical icon.",
+    "Private component of summary Cache-Control remains open; earlier no-store/access proof retained.",
+    "Six target Timeweb gates and later owner decision remain open; no Timeweb action occurred."
+  ],
+  "reviewed_root_document_pins": [
+    {
+      "path": "QA74-10-REPORT.md",
+      "bytes": 13678,
+      "sha256": "080125e1677ac7a3a356604ea9ef166e9e522034e98f1ac82a2f1b3df71595ed"
+    },
+    {
+      "path": "MATRIX.json",
+      "bytes": 31267,
+      "sha256": "ef6e4a4f3b21e566e15723cd6ca0b49f77815ba50f4e80728196a21af2c98c87"
+    },
+    {
+      "path": "CHECKLIST-QA74-10.json",
+      "bytes": 3350,
+      "sha256": "825e4a03de9d581114025b882963ecb67a861cb00ca2c739b514cbb177c59066"
+    },
+    {
+      "path": "RUN-INDEX.json",
+      "bytes": 6702,
+      "sha256": "bdbd4b7bda1b23b06ce6789fa68b9393cea9de3cc8223e109d12555168d60a82"
+    },
+    {
+      "path": "SOURCE-AND-INPUT-INDEX.json",
+      "bytes": 8340,
+      "sha256": "c18973ff22f6fb9d77f4206cd18dfc7658a849d69d58789633152a2c25a9283d"
+    },
+    {
+      "path": "NEXT-STEPS.json",
+      "bytes": 4167,
+      "sha256": "effa8fe2b8164f15bad5dcf2c0cd18c41ccf2250f10ec33b16bbae9015c2bbde"
+    },
+    {
+      "path": "NEXT-STEPS.md",
+      "bytes": 3859,
+      "sha256": "97ed90b497279f30999857c3fadae94bae6ee510f04005482549aa23de711db0"
+    },
+    {
+      "path": "environment/ENVIRONMENT.json",
+      "bytes": 3347,
+      "sha256": "d5e65176bc9ae5c52b579a6ddaf9b2a0a5e3d279e09181615fd3c7bc1e6d8c2e"
+    },
+    {
+      "path": "ASSIGNMENTS.json",
+      "bytes": 1060,
+      "sha256": "019fddee758369d38ca7a2583a563b987cda55552ecb904237468dcc3bebddf8"
+    },
+    {
+      "path": "BUILD-JOURNAL-ENTRY.md",
+      "bytes": 3462,
+      "sha256": "fe565723b791ecd51945ed281573dd2842ec14f1d2cc186add07598d8b8501ba"
+    },
+    {
+      "path": "JOURNAL-APPEND.json",
+      "bytes": 634,
+      "sha256": "f778ba52252d0eb5eb6225db63e71110b2490ef24a5bd22398642732f69eedb9"
+    },
+    {
+      "path": "publication/BUILD-JOURNAL-QA72.md",
+      "bytes": 69646,
+      "sha256": "511e01f8cb0e8c68aa3bbe5a1fdb84257103493f5d3f1266ed65e4a5a252bec3"
+    }
+  ],
+  "reviewed_authored_results": [
+    {
+      "path": "metrics/ACTUAL-001-REVIEW.json",
+      "bytes": 37732,
+      "sha256": "0a0ea40131fed895bbfd847718c4dc15978b1f6ea2f4373967971e805dc48c4d"
+    },
+    {
+      "path": "metrics/ACTUAL-001-REVIEW.md",
+      "bytes": 11582,
+      "sha256": "b3c8d60902d6a6d1d59c358617e6cc238d05bd0d433702f74d5ecfe267adc90e"
+    },
+    {
+      "path": "favicon/ACTUAL-003-REVIEW.json",
+      "bytes": 12309,
+      "sha256": "736fd245aa9bccf8caab99c2411342f3abc91a798cf3cb5916060c9c89dad24a"
+    },
+    {
+      "path": "favicon/ACTUAL-003-REVIEW.md",
+      "bytes": 6527,
+      "sha256": "c7e10feededaa5f19d6a756b013ef012f71f43e728319bf5785d91e3332ef5a9"
+    }
+  ],
+  "independent_evidence": [
+    {
+      "path": "independent/BASELINE-READBACK.json",
+      "bytes": 15267,
+      "sha256": "0913c2afea8422f27095866a41435f02fa674595abc19e2bd9dc00f92ddba371"
+    },
+    {
+      "path": "independent/CANDIDATE-BASELINE-CHECK.json",
+      "bytes": 2319,
+      "sha256": "a07bb23e5d82fdda3c3ee4d207e81140e91004e7812fa8a64c61e6dfd4cd55b3"
+    },
+    {
+      "path": "independent/PROBE-SOURCE-REVIEW.json",
+      "bytes": 10080,
+      "sha256": "d89338b72f6c386eeeebe5fcfc82ff70dbe559ffc1d5d1a84e4de08d1c21d62f"
+    },
+    {
+      "path": "independent/PREEXECUTION-001-REVIEW.json",
+      "bytes": 13658,
+      "sha256": "e1b0ba1312d1cb3136d2edf4c70238f8814db3c3f7d1bed5280864ce3c499591"
+    },
+    {
+      "path": "independent/PREEXECUTION-002-REVIEW.json",
+      "bytes": 5486,
+      "sha256": "697ca9ab8d62e0b1d976af2623a8920b7777e4c792629123e90d840a62fed2ae"
+    },
+    {
+      "path": "independent/PREEXECUTION-003-REVIEW.json",
+      "bytes": 5933,
+      "sha256": "93315b23fc51f8c644d4f79df0b0e51ee79106c54ea058d4b08ff41ca5ba1459"
+    },
+    {
+      "path": "independent/PUBLISHED-INPUT-READBACK.json",
+      "bytes": 4659,
+      "sha256": "935b44b2af02acc4359d1fff26ad2dbdca733a9846649c106527eb1043ef18ef"
+    },
+    {
+      "path": "independent/PUBLISHED-002-INPUT-READBACK.json",
+      "bytes": 3647,
+      "sha256": "86627cbc8aab7ebf1a5343a3babb10db2d92dce7c8c70a04d07713bc1dda0dbc"
+    },
+    {
+      "path": "independent/PUBLISHED-003-INPUT-READBACK.json",
+      "bytes": 3646,
+      "sha256": "697ee07944e263b07bcb01ca5d8903143322c90768c078cea62583e144c79159"
+    },
+    {
+      "path": "independent/PRIMARY-001-READBACK.json",
+      "bytes": 14261,
+      "sha256": "16559e84aa0ba8248ff9d1028c43c19cdb5e533fa1eef590ff5411519478ae92"
+    },
+    {
+      "path": "independent/PRIMARY-002-READBACK.json",
+      "bytes": 3766,
+      "sha256": "f57398fc789f4b9d8c476573ac28068e4b6678f5fa70778829fbfdd55d43c3ca"
+    },
+    {
+      "path": "independent/PRIMARY-003-READBACK.json",
+      "bytes": 3754,
+      "sha256": "ed81b464f65c0571ca07a1de0dc80c79509d212e1b7122d5089f4b18bde841ea"
+    },
+    {
+      "path": "independent/ACTUAL-001-REVIEW.json",
+      "bytes": 32784,
+      "sha256": "caf822bff7cd06e95a4e95786ade6e4ec560e67fbb933503143fe884c11c9447"
+    },
+    {
+      "path": "independent/ACTUAL-002-REVIEW.json",
+      "bytes": 7661,
+      "sha256": "badf66523f33a89a14f72dca4391ed3c20c2612c4cf32a262d123663cefabade"
+    },
+    {
+      "path": "independent/ACTUAL-003-REVIEW.json",
+      "bytes": 10963,
+      "sha256": "d7312e7203f5a2c3b87ac485b5909e095d2661279ae1803b963d738d03a17f51"
+    },
+    {
+      "path": "independent/FINAL-SOURCE-READBACK.json",
+      "bytes": 1999,
+      "sha256": "b19d19951cbe9da61620ed2271b559d23cbb89ce45382c26fdce95d7b5ae66ef"
+    }
+  ],
+  "journal": {
+    "schema": "viksale.qa7410.journal-append/v1",
+    "status": "PASS",
+    "canonical_path": "reviews/qa72-main32-20261205/BUILD-JOURNAL-QA72.md",
+    "baseline_read_commit": "07145da6f87e692db53eb941e295d3ceb44b3478",
+    "before_bytes": 66184,
+    "before_sha256": "4cb638cb4701601bc5d12c7c332a6caf0bfdbcaf92f7c19a8dfb0bd49b7537f7",
+    "append_bytes": 3462,
+    "append_sha256": "fe565723b791ecd51945ed281573dd2842ec14f1d2cc186add07598d8b8501ba",
+    "after_bytes": 69646,
+    "after_sha256": "511e01f8cb0e8c68aa3bbe5a1fdb84257103493f5d3f1266ed65e4a5a252bec3",
+    "entire_original_prefix_unchanged": true,
+    "entry_path": "BUILD-JOURNAL-ENTRY.md"
+  },
+  "prepared_packet_snapshot": {
+    "manifest": {
+      "path": "ARTIFACT-MANIFEST.json",
+      "bytes": 35984,
+      "sha256": "a37010d3edc2b87636527200362d540bfb4d09d5236c7d67e4ebcd306e254124"
+    },
+    "listed_files": 136,
+    "payload_files_including_manifest": 137,
+    "total_bytes": 1231782,
+    "all_hashes_and_local_payloads_exact": true,
+    "unresolved_relative_links": 0,
+    "snapshot_precedes_final_reviewer_artifacts": true
+  },
+  "publication": {
+    "final_report_published_at_review_time": false,
+    "publisher_responsibility": "Append final reviewer files to manifest, preserve these core hashes, publish with lease and perform full byte readback; no new workload execution required.",
+    "reviewer_performed_publication": false
+  },
+  "actions_by_reviewer": {
+    "application_or_runtime_executions": 0,
+    "remote_dispatches": 0,
+    "software_installs": 0,
+    "Timeweb_actions": 0,
+    "external_messages_or_delivery": 0
+  }
+}

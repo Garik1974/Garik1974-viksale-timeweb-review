@@ -1,0 +1,357 @@
+{
+  "schema": "qa7410.favicon-actual002-review.v1",
+  "reviewed_at_utc": "2026-12-05T23:59:45.301129+00:00",
+  "reviewed_at_msk": "2026-12-06T02:59:45.301129+03:00",
+  "reviewer": "panel / favicon stream author",
+  "independence": {
+    "independent_review_of_own_probe_claimed": false,
+    "scope": "Interpret exact 002 receipts and the accepted P55 source; identify the excessive teardown criterion without claiming that the unidentified pending image was lazy."
+  },
+  "execution": {
+    "run_id": 47584919679,
+    "run_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47584919679",
+    "execution_commit": "e4ef7956334e3a1088e5fdaef0b5965110d17233",
+    "result_commit": "33ae86094b0963130ad6c9b41b54427319a9fbd2",
+    "environment": "OWNED_UBUNTU_NATIVE_CGI_CHROME_LOOPBACK_NET_NAMESPACE",
+    "started_utc": "2026-12-05T23:55:04.462184+00:00",
+    "finished_utc": "2026-12-05T23:55:45.929836+00:00",
+    "started_msk": "2026-12-06T02:55:04.462184+03:00",
+    "finished_msk": "2026-12-06T02:55:45.929836+03:00"
+  },
+  "evidence_pins": [
+    {
+      "path": "evidence/run-002/favicon/QA7410-FAVICON.json",
+      "bytes": 47237,
+      "sha256": "7dc5bc72eb6e509bc5558512c3c0cce37e2d48e3a53a4867a1caeb3357b58690"
+    },
+    {
+      "path": "evidence/run-002/favicon/FAVICON-BROWSER-RECEIPT.json",
+      "bytes": 6756,
+      "sha256": "4eb2a170885d79916c8bcc8fae0799a8cc8953cf3eea668a0f1d349d4610c8af"
+    }
+  ],
+  "executed_input": {
+    "repository_path": "uploads/qa7410-checks-20261206-002/qa7410-input.zip",
+    "bytes": 265168,
+    "sha256": "6e1a6348f9131efbbc3be46d5caeb3b31be3022c2c76f14dadbb2165f19aebf5",
+    "verification": "Read local current 002 bundle before root modification; exact match to runtime/REQUEST-002.json bundle_sha256 and runtime freeze revision 002.",
+    "members": [
+      {
+        "path": "favicon_worker.py",
+        "bytes": 14391,
+        "sha256": "96b3563f5c48e3e355a9f73e095960c53680d6d4e07c3b0be8f48f8f3a541e84"
+      },
+      {
+        "path": "environment/linux_flow.py",
+        "bytes": 37547,
+        "sha256": "b9aa933a0ca8e579f30163cc8a177f7b33cc7e83b9229d865c0bb0c6393d85ac"
+      },
+      {
+        "path": "browser_probe.py",
+        "bytes": 24256,
+        "sha256": "67c99830d31985b86330d80306ae1a8b590f5f9cbdd0aaac232a905b790031d2"
+      },
+      {
+        "path": "webdriver.py",
+        "bytes": 18621,
+        "sha256": "0a9768fecbefd8770e8215ecc5332e58abf9f4c3086f2ed46049c01aa7e79499"
+      }
+    ]
+  },
+  "candidate": {
+    "native_files": 141,
+    "tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "only_QA7410_native_addition": "assets/img/favicon/favicon.ico",
+    "probe_sha256": "67c99830d31985b86330d80306ae1a8b590f5f9cbdd0aaac232a905b790031d2",
+    "source_after_run": {
+      "files": 142,
+      "all_exact": true,
+      "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+    },
+    "source_after_run_142_meaning": "141 native files plus separately pinned unchanged synthetic product media",
+    "application_source_change_in_002": false
+  },
+  "actual_outcome": {
+    "favicon": "PASS_4_OF_4",
+    "favicon_steps": [
+      {
+        "step": "FAVICON_NATIVE_HTML_LINK",
+        "status": "PASS",
+        "reason": "NATIVE_HTML_200_AND_SAME_DOM_LINK"
+      },
+      {
+        "step": "FAVICON_AUTOMATIC_BROWSER_REQUEST",
+        "status": "PASS",
+        "reason": "AUTOMATIC_LINKED_ICON_NETWORK_COMPLETE"
+      },
+      {
+        "step": "FAVICON_BROWSER_RESPONSE_BYTES",
+        "status": "PASS",
+        "reason": "AUTOMATIC_REQUEST_CDP_BYTES_EXACT"
+      },
+      {
+        "step": "FAVICON_GATEWAY_CORRELATION",
+        "status": "PASS",
+        "reason": "GATEWAY_PINNED_STATIC_BYTES_AND_MIME_EXACT"
+      }
+    ],
+    "automatic_load_claim": true,
+    "diagnostic_browser_fetch_performed": false,
+    "strict_002_aggregate": "BLOCKED",
+    "aggregate_reason": "GUEST_NATIVE_BOOT_NOT_SETTLED_BEFORE_TEARDOWN",
+    "first_favicon_missing_step": null,
+    "gateway_error_count": 0,
+    "native_fatal_requests": 0,
+    "cleanup": "PASS",
+    "original_001_and_002_statuses_preserved": true
+  },
+  "automatic_favicon_evidence": {
+    "request": {
+      "request_id": "2445.87",
+      "path": "/assets/img/favicon/favicon.ico",
+      "method": "GET",
+      "phase": "NATIVE_BEFORE_DIAGNOSTIC_FETCH",
+      "request_t": 69.760898,
+      "resource_type": "Other",
+      "initiator_type": "other",
+      "document_url_matches": true,
+      "redirect_observed": false,
+      "status": 200,
+      "response_t": 69.765271,
+      "response_url_matches": true,
+      "mime_type": "image/vnd.microsoft.icon",
+      "content_type": "image/vnd.microsoft.icon",
+      "from_disk_cache": false,
+      "from_service_worker": false,
+      "from_prefetch_cache": false,
+      "finished_t": 69.765711,
+      "encoded_data_length": 7695
+    },
+    "same_request_response_body": {
+      "request_id": "2445.87",
+      "path": "/assets/img/favicon/favicon.ico",
+      "status": 200,
+      "content_type": "image/vnd.microsoft.icon",
+      "mime_type": "image/vnd.microsoft.icon",
+      "body_bytes": 7522,
+      "body_sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+      "capture": "CDP_NETWORK_GET_RESPONSE_BODY",
+      "base64_encoded_in_CDP": true
+    },
+    "gateway_target_rows": [
+      {
+        "path": "/market/",
+        "method": "GET",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "static": null
+      },
+      {
+        "path": "/assets/img/favicon/favicon.ico",
+        "method": "GET",
+        "status": 200,
+        "dispatch": "PINNED_STATIC",
+        "static": {
+          "bytes": 7522,
+          "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+          "content_type": "image/vnd.microsoft.icon"
+        }
+      }
+    ]
+  },
+  "actual_teardown_observation": {
+    "boundary": {
+      "status": "BLOCKED",
+      "started_utc": "2026-12-05T23:55:19.779076+00:00",
+      "finished_utc": "2026-12-05T23:55:44.811877+00:00",
+      "deadline_seconds": 25,
+      "elapsed_ms": 25032.831,
+      "polls": 594,
+      "observations": {
+        "dom": {
+          "feed_settled": true,
+          "fonts_loaded": true,
+          "images_complete": false,
+          "native_home_heading": true,
+          "native_resource_completed": {
+            "/api/v7/shop/home": true,
+            "/api/v7/shop/me": true,
+            "/api/v7/shop/tree": true
+          }
+        },
+        "native_gateway_completed_200": {
+          "/api/v7/shop/me": 1,
+          "/api/v7/shop/tree": 1,
+          "/api/v7/shop/home": 1
+        },
+        "php_inflight": 0,
+        "gateway_error_count": 0
+      },
+      "extra_application_requests": 0,
+      "dom_mutations": 0,
+      "fixed_sleep_before_probe": false,
+      "scope": "Only observe the original guest boot and completed writes before closing the browser; not full storefront acceptance."
+    },
+    "browser_close_started_utc": "2026-12-05T23:55:44.816128+00:00",
+    "browser_close_finished_utc": "2026-12-05T23:55:44.956816+00:00",
+    "first_missing_condition": "ALL_DOCUMENT_IMAGES_COMPLETE",
+    "all_other_measured_002_helper_conditions_true": true,
+    "api_terminal_rows": [
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/me",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/tree",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      },
+      {
+        "method": "GET",
+        "path": "/api/v7/shop/home",
+        "status": 200,
+        "dispatch": "NATIVE_INDEX",
+        "native_error_label": null,
+        "static": null
+      }
+    ],
+    "no_final_gateway_write_error": true
+  },
+  "source_analysis": {
+    "native_P55_source": {
+      "path": "/workspace/scratch/51d81a993dbc/qa74-8/candidate/js/vs-shop.min.js",
+      "bytes": 138610,
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c"
+    },
+    "card_image_policy": "card(p,opt) writes loading=(opt.eager ? eager : lazy), with the first image or an empty src when no image exists.",
+    "grid_policy": "grid(items,cls,eager) passes eager && i<4 into each card.",
+    "home_policy": "vHome calls grid(d.items||[], vss-grid--home, true): the first four home cards are eager, remaining home cards may be lazy.",
+    "other_lazy_paths": "Native product gallery thumbnails, review photos, cart-item images and order-item images also carry loading=lazy; these paths were inspected as source only, not executed in this guest case.",
+    "image_readiness_scope": "An all-document image completeness requirement was introduced by the test wrapper; it is not part of the native favicon link/body contract or the stated guest API teardown boundary.",
+    "actual_incomplete_image_002_identified": false,
+    "lazy_image_cause_proven_for_002": false,
+    "missing_002_projection": [
+      "Pending image count and its source path.",
+      "loading attribute/property of each pending image.",
+      "Eager/lazy/unspecified grouping.",
+      "Whether an actual request-start event was observed.",
+      "A matching completed ResourceTiming entry or terminal gateway row for that image."
+    ],
+    "additional_helper_precision_issue": {
+      "description": "The existing feed_settled boolean accepts .vss-grid or .vsl-empty. skel() also creates .vss-grid, and errBox() creates .vsl-empty, so that predicate alone does not distinguish a successful settled home feed.",
+      "source_verified": true,
+      "observed_002_cause": false,
+      "minimal_tightening": "Require native success grid without .vss-card--sk; for the declared one-product synthetic fixture, require its native card count. Do not treat a generic error .vsl-empty as successful feed readiness."
+    }
+  },
+  "minimal_003_recommendation": {
+    "status": "SOURCE_GROUNDED_NARROW_HARNESS_CORRECTION_ONLY_NOT_RUNTIME_PASS",
+    "change": "Remove the blanket every(document.images.complete) conjunct from favicon teardown acceptance. Retain image projection as diagnostic evidence, not a declaration that all media loaded successfully.",
+    "reason": "The favicon HTTP/MIME/body/link assertions already target the original required asset. Waiting for all document images extends acceptance to unrelated native image policies and does not by itself establish the required guest API completion.",
+    "retained_acceptance": [
+      "Unchanged four favicon assertions, including automatic request and same-request exact bytes.",
+      "Same-document native home heading and precise successful feed readiness.",
+      "Same-origin me/tree/home ResourceTiming completion plus corresponding terminal native gateway GET 200 rows.",
+      "No active native PHP under the process lock, fonts loaded, finite 25-second bound.",
+      "Strict gateway error, native PHP fatal, source pin, zero commerce/account/mail writes and cleanup checks after browser close."
+    ],
+    "diagnostic_projection": {
+      "bounded": true,
+      "counts": [
+        "total images",
+        "complete images",
+        "pending lazy images",
+        "pending eager images",
+        "pending images with unspecified loading"
+      ],
+      "per_pending_image": [
+        "allowlisted same-origin pathname only; never raw query/token/HTML/contact text",
+        "loading enum",
+        "complete boolean",
+        "natural dimensions positive boolean",
+        "number of matching completed ResourceTiming entries",
+        "request-start observation: OBSERVED, NOT_OBSERVED_WITH_COMPLETE_CAPTURE, or UNKNOWN"
+      ],
+      "resource_timing_limit": "A completed ResourceTiming entry proves a past resource request completed. Absence of such an entry alone does not prove that a pending resource has not started. currentSrc alone is also not a request-start receipt.",
+      "no_forcing_load": "Do not scroll, click, fetch, rewrite loading/src attributes or reload to force unrelated images into the favicon scenario."
+    },
+    "race_protection": "Removing the blanket image criterion must not discard gateway failures. If an already-started resource produces a write error during teardown, preserve the error and BLOCKED; diagnostics should identify it rather than relabel it as harmless lazy loading.",
+    "execution_scope": "Only the guest favicon case on the same candidate; no full QA747/8, login/order, policy, metrics or Timeweb run.",
+    "002_history": "Do not retroactively mark 002 PASS. A future corrected narrow run must produce its own immutable evidence."
+  },
+  "safety_and_cleanup_observed": {
+    "native_http": {
+      "all_source_pins_match": true,
+      "unknown_includes": 0,
+      "fatal_requests": 0
+    },
+    "guest_postconditions": {
+      "users": 0,
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0,
+      "mail_accepted": 0,
+      "expected_prebrowser_denials": 2,
+      "new_browser_mail_events": 0,
+      "auth_policy_fixture": false,
+      "guard_access_table_families_absent": true,
+      "accepted_commerce_table_exceptions": [
+        "vs_dash_shop_case",
+        "vs_dash_shop_note"
+      ]
+    },
+    "cleanup": {
+      "native": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      },
+      "browser_closed": true,
+      "browser_details": {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      },
+      "staging_removed": true,
+      "completed": true
+    },
+    "timeweb_requests": 0,
+    "external_mail_sent": 0,
+    "real_payments": 0,
+    "access_policy_changed": false,
+    "full_order_chain_repeated": false
+  },
+  "review_preservation": {
+    "existing_source_probe_freeze": {
+      "path": "favicon/DELIVERY-FREEZE.json",
+      "bytes": 2267,
+      "sha256": "c2fae42213a5bdadf8fc2eb7710e44cb6cde5edc0aa61d7ebedc40d8ac3ed52d"
+    },
+    "unchanged_probe": {
+      "path": "favicon/browser_probe.py",
+      "bytes": 24256,
+      "sha256": "67c99830d31985b86330d80306ae1a8b590f5f9cbdd0aaac232a905b790031d2"
+    },
+    "001_review": {
+      "path": "favicon/ACTUAL-001-REVIEW.json",
+      "bytes": 14867,
+      "sha256": "f3aad3fdf61b96632398488117f42e75b16c099e3d38de387205246bce74369e"
+    },
+    "original_freeze_or_probe_modified": false,
+    "candidate_or_runtime_modified_by_reviewer": false,
+    "new_browser_or_remote_execution_by_reviewer": false,
+    "new_files": [
+      "favicon/ACTUAL-002-REVIEW.json",
+      "favicon/ACTUAL-002-REVIEW.md"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "viksale.qa7410.metrics-preparation-check/v1",
+  "status": "PASS_METADATA_ONLY",
+  "checked_at_utc": "2026-12-05T23:38:32.387501+00:00",
+  "checked_at_moscow": "2026-12-06T02:38:32.387501+03:00",
+  "checks": {
+    "published_inputs_exact": true,
+    "four_native_sources_exact": true,
+    "eleven_fixture_files_exact": true,
+    "ten_case_variants_unique": true,
+    "database_names_fit_mysql_bound": true,
+    "no_protected_config_in_payload": true,
+    "no_email_literal_in_executable_native_sources": true
+  },
+  "PHP_or_SQL_executed": false,
+  "native_case_results_exist": false,
+  "syntax_validation": "Required with existing PHP in root runner before workload; local PHP is absent.",
+  "helper_sha256": "4ca1f5a7ec2553b360cba2e8473ff6a801a1d22f095a15df7c7c67ccdfb27412"
+}

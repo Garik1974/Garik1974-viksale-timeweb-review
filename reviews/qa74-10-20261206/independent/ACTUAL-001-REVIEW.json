@@ -1,0 +1,1015 @@
+{
+  "schema": "viksale.qa7410.independent-actual-review/v1",
+  "revision": "001",
+  "review_status": "PASS",
+  "execution_status": "BLOCKED",
+  "full_admission": "BLOCKED",
+  "timeweb": "HOLD_UNCHANGED",
+  "reviewer": "/root/device",
+  "reviewed_at_utc": "2026-12-05T23:55:19.940340+00:00",
+  "reviewed_at_moscow": "2026-12-06T02:55:19.940340+03:00",
+  "input_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "execution_commit": "07145da6f87e692db53eb941e295d3ceb44b3478",
+  "result_commit": "c98be3bc81e245471d2b907b3efc5f6215db4e60",
+  "run_id": 47584248654,
+  "source_scope": "Independent read/hash/source review only; reviewer did not execute PHP/SQL/browser/runtime.",
+  "remote_primary_receipt": {
+    "path": "independent/PRIMARY-001-READBACK.json",
+    "bytes": 14261,
+    "sha256": "16559e84aa0ba8248ff9d1028c43c19cdb5e533fa1eef590ff5411519478ae92"
+  },
+  "primary_manifest": {
+    "path": "evidence/run-001/PERSISTENCE_MANIFEST.json",
+    "bytes": 5322,
+    "sha256": "788e28c22d48fe03923fd1bd797cb231de3a49410e8944133700fa07f83a8ffa"
+  },
+  "aggregate": {
+    "path": "evidence/run-001/QA7410-EXECUTION.json",
+    "bytes": 14541,
+    "sha256": "bc18ea7dee6ac601e99dbd00586bf920aa0611eaba2febde622c18d98c2f6906"
+  },
+  "primary_integrity": {
+    "remote_files_exact": 29,
+    "manifest_files_exact": 26,
+    "payload_members_after_run_exact": 43
+  },
+  "environment": {
+    "capabilities": {
+      "status": "PASS",
+      "scope": "READ_ONLY_EXISTING_COMPONENTS_AND_PHP_CLI_ONLY",
+      "components": {
+        "php_cli": {
+          "path": "/usr/bin/php8.3",
+          "exists": true,
+          "version": "PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)"
+        },
+        "php_cgi": {
+          "path": "/usr/bin/php-cgi8.3",
+          "exists": true,
+          "version": "PHP 8.3.6 (cgi-fcgi) (built: Nov 18 2026 23:42:07)"
+        },
+        "mysql": {
+          "path": "/usr/bin/mysql",
+          "exists": true,
+          "version": "/usr/bin/mysql  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+        },
+        "mysqld": {
+          "path": "/usr/sbin/mysqld",
+          "exists": true,
+          "version": "/usr/sbin/mysqld  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+        },
+        "openssl": {
+          "path": "/usr/bin/openssl",
+          "exists": true,
+          "version": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)"
+        },
+        "python": {
+          "path": "/usr/bin/python3",
+          "exists": true
+        },
+        "unshare": {
+          "path": "/usr/bin/unshare",
+          "exists": true
+        },
+        "ip": {
+          "path": "/usr/sbin/ip",
+          "exists": true
+        },
+        "chrome": {
+          "path": "/usr/bin/google-chrome",
+          "exists": true,
+          "version": "Google Chrome 158.0.8127.88"
+        },
+        "chromedriver": {
+          "path": "/usr/bin/chromedriver",
+          "exists": true,
+          "version": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})"
+        }
+      },
+      "installations": 0,
+      "downloads": 0,
+      "services_started": 0,
+      "database_writes": 0,
+      "browser_launched": false,
+      "web_cgi_profile_tested": false,
+      "chrome_driver_session_tested": false,
+      "stage": "COMPLETE",
+      "php_explicit_ini_profile": {
+        "version": "8.3.6",
+        "sapi": "cli",
+        "required": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "sodium_secretbox": true
+      },
+      "image": {
+        "ImageOS": "ubuntu24",
+        "ImageVersion": "20261129.29.1",
+        "RUNNER_OS": "Linux",
+        "RUNNER_ARCH": "X64"
+      },
+      "python_version": "3.12.3"
+    },
+    "network_namespace": {
+      "status": "PASS",
+      "different_from_dispatcher": true,
+      "interfaces": [
+        "lo"
+      ],
+      "loopback_up": true,
+      "non_loopback_interfaces": 0,
+      "default_routes": 0,
+      "routes_loopback_only": true,
+      "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+      "namespace_fingerprint": "caa7c78428d348232e11771cd0aee11ecd7e0477f5f7ce588fca1441b6ec1475",
+      "inherited_environment_keys": [
+        "LANG",
+        "LC_ALL",
+        "PATH",
+        "PYTHONDONTWRITEBYTECODE"
+      ]
+    },
+    "started_utc": "2026-12-05T23:47:17.683949+00:00",
+    "finished_utc": "2026-12-05T23:48:11.817864+00:00"
+  },
+  "candidate": {
+    "native_files": 141,
+    "native_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "runtime_files_plus_synthetic_media": 142,
+    "all_after_run_exact": true,
+    "delta_from_QA748": "only canonical native favicon addition"
+  },
+  "metrics": {
+    "status": "PASS",
+    "variants": 10,
+    "steps": 88,
+    "unique_named_databases": 10,
+    "cases": [
+      {
+        "case": "ACT-01",
+        "variant": "positive",
+        "status": "PASS",
+        "steps": 11,
+        "database": {
+          "name": "qa7410_m_act_positive_f724c3643621",
+          "transport": "UNIX_SOCKET",
+          "preexisting_tables": 0,
+          "mysql_version": "8.0.46-0ubuntu0.24.04.5"
+        },
+        "business_facts": {
+          "ACT_GUEST_NATIVE_TOUCH": {
+            "online_ok": true,
+            "seen_ok": true,
+            "guest_rows": 1,
+            "user_rows": 0,
+            "online_rows": 1,
+            "seen_today": 0
+          },
+          "ACT_IDENTITY_CHANGE_NATIVE_TOUCH": {
+            "online_ok": true,
+            "seen_ok": true,
+            "guest_rows": 0,
+            "user_rows": 1,
+            "online_rows": 1,
+            "seen_today": 1,
+            "identity_changed_without_wait": true
+          },
+          "ACT_REPEAT_NATIVE_TOUCH": {
+            "online_ok": true,
+            "seen_ok": true,
+            "guest_rows": 0,
+            "user_rows": 1,
+            "online_rows": 1,
+            "seen_today": 1,
+            "no_duplicate_seen": true
+          },
+          "ACT_SECOND_SESSION_NATIVE_TOUCH": {
+            "online_ok": true,
+            "seen_ok": true,
+            "guest_rows": 1,
+            "user_rows": 1,
+            "online_rows": 2,
+            "seen_today": 1
+          },
+          "ACT_FINAL_NATIVE_SELECT": {
+            "online_ok": true,
+            "seen_ok": true,
+            "guest_rows": 1,
+            "user_rows": 1,
+            "online_rows": 2,
+            "seen_today": 1
+          }
+        },
+        "native_log": {
+          "lines": 0,
+          "classes": [],
+          "unclassified": 0,
+          "expected_absent_source_errors": 0
+        },
+        "cleanup": {
+          "database_created": true,
+          "database_drop_verified": true,
+          "php_stopped": true,
+          "mysql_stopped": true,
+          "private_ownership_established": true,
+          "owned_datadir_private_tree_removed": true,
+          "completed": true
+        },
+        "primary": {
+          "path": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json",
+          "bytes": 8295,
+          "sha256": "689e3f7f4377ad7dbd396a0659a5115ee4b5a40e1a6178a6ac21ec85de8ff0da"
+        },
+        "wrapper": {
+          "path": "evidence/run-001/act-01-positive/QA7410-METRIC-WRAPPER.json",
+          "bytes": 1340,
+          "sha256": "bee035386b6c2d06e4a6c246acef81c6097b45f646ed20416351b168c6241631"
+        }
+      },
+      {
+        "case": "ACT-01",
+        "variant": "bot",
+        "status": "PASS",
+        "steps": 7,
+        "database": {
+          "name": "qa7410_m_act_bot_d9b74873a1cd",
+          "transport": "UNIX_SOCKET",
+          "preexisting_tables": 0,
+          "mysql_version": "8.0.46-0ubuntu0.24.04.5"
+        },
+        "business_facts": {
+          "ACT_BOT_NATIVE_GUARD": {
+            "online_ok": true,
+            "seen_ok": true,
+            "guest_rows": 0,
+            "user_rows": 0,
+            "online_rows": 0,
+            "seen_today": 0
+          }
+        },
+        "native_log": {
+          "lines": 0,
+          "classes": [],
+          "unclassified": 0,
+          "expected_absent_source_errors": 0
+        },
+        "cleanup": {
+          "database_created": true,
+          "database_drop_verified": true,
+          "php_stopped": true,
+          "mysql_stopped": true,
+          "private_ownership_established": true,
+          "owned_datadir_private_tree_removed": true,
+          "completed": true
+        },
+        "primary": {
+          "path": "evidence/run-001/act-01-bot/NATIVE-METRIC-CASE.json",
+          "bytes": 6415,
+          "sha256": "76557523e98328be27ff0cfcf1a92f6e282d7fc88cf7c691e81c2857827633ff"
+        },
+        "wrapper": {
+          "path": "evidence/run-001/act-01-bot/QA7410-METRIC-WRAPPER.json",
+          "bytes": 1329,
+          "sha256": "941399356d5c77633c4f49ed9ddc56f375df87e1a999ae56b5851700f60b90bd"
+        }
+      },
+      {
+        "case": "ACT-01",
+        "variant": "no_session",
+        "status": "PASS",
+        "steps": 7,
+        "database": {
+          "name": "qa7410_m_act_no_session_0ecc96e441e8",
+          "transport": "UNIX_SOCKET",
+          "preexisting_tables": 0,
+          "mysql_version": "8.0.46-0ubuntu0.24.04.5"
+        },
+        "business_facts": {
+          "ACT_NO_SESSION_NATIVE_GUARD": {
+            "online_ok": true,
+            "seen_ok": true,
+            "guest_rows": 0,
+            "user_rows": 0,
+            "online_rows": 0,
+            "seen_today": 0
+          }
+        },
+        "native_log": {
+          "lines": 0,
+          "classes": [],
+          "unclassified": 0,
+          "expected_absent_source_errors": 0
+        },
+        "cleanup": {
+          "database_created": true,
+          "database_drop_verified": true,
+          "php_stopped": true,
+          "mysql_stopped": true,
+          "private_ownership_established": true,
+          "owned_datadir_private_tree_removed": true,
+          "completed": true
+        },
+        "primary": {
+          "path": "evidence/run-001/act-01-no_session/NATIVE-METRIC-CASE.json",
+          "bytes": 6443,
+          "sha256": "b0f22e7f05ff66d4d931d5c25392d07a1e561af18637fa897dfc9974d7263943"
+        },
+        "wrapper": {
+          "path": "evidence/run-001/act-01-no_session/QA7410-METRIC-WRAPPER.json",
+          "bytes": 1343,
+          "sha256": "586443b3711e5903b7faa796ecb507bf9365a44739ecf55d5bba02dd05d58b2e"
+        }
+      },
+      {
+        "case": "ACT-01",
+        "variant": "absent",
+        "status": "PASS",
+        "steps": 7,
+        "database": {
+          "name": "qa7410_m_act_absent_a00e5b03a589",
+          "transport": "UNIX_SOCKET",
+          "preexisting_tables": 0,
+          "mysql_version": "8.0.46-0ubuntu0.24.04.5"
+        },
+        "business_facts": {
+          "ACT_ABSENT_NATIVE_CONSUMER": {
+            "online_ok": false,
+            "seen_ok": false,
+            "guest_rows": null,
+            "user_rows": null,
+            "online_rows": null,
+            "seen_today": null
+          }
+        },
+        "native_log": {
+          "lines": 2,
+          "classes": {
+            "PDOException": 2
+          },
+          "unclassified": 0,
+          "expected_absent_source_errors": 2
+        },
+        "cleanup": {
+          "database_created": true,
+          "database_drop_verified": true,
+          "php_stopped": true,
+          "mysql_stopped": true,
+          "private_ownership_established": true,
+          "owned_datadir_private_tree_removed": true,
+          "completed": true
+        },
+        "primary": {
+          "path": "evidence/run-001/act-01-absent/NATIVE-METRIC-CASE.json",
+          "bytes": 5965,
+          "sha256": "b911a712c9b01af67ee2661b72612d12a3e447be6ff8afb8594f8d340dd5e71c"
+        },
+        "wrapper": {
+          "path": "evidence/run-001/act-01-absent/QA7410-METRIC-WRAPPER.json",
+          "bytes": 1335,
+          "sha256": "f235ec07be637d9ec2152cd39f841e6c83366c754feb9223272aabeb0740f4d3"
+        }
+      },
+      {
+        "case": "ADSRC-01",
+        "variant": "positive",
+        "status": "PASS",
+        "steps": 10,
+        "database": {
+          "name": "qa7410_m_adsrc_positive_2fedc5a54150",
+          "transport": "UNIX_SOCKET",
+          "preexisting_tables": 0,
+          "mysql_version": "8.0.46-0ubuntu0.24.04.5"
+        },
+        "business_facts": {
+          "ADSOURCE_FIRST_FOUR_NATIVE_WRITES": {
+            "rows": 4,
+            "distinct_user_ids": 2,
+            "distinct_network_hashes": 1,
+            "network_hash_bytes_min": 8,
+            "network_hash_bytes_max": 8
+          },
+          "ADSOURCE_BELOW_THRESHOLD_NATIVE_READ": {
+            "ok": true,
+            "uid_entries": 0,
+            "net_entries": 0
+          },
+          "ADSOURCE_FIFTH_NATIVE_WRITE_AND_READ": {
+            "ok": true,
+            "uid_entries": 0,
+            "net_entries": 1,
+            "net_count": 5,
+            "accounts": 2,
+            "network_output_mask_valid": true
+          },
+          "ADSOURCE_DUPLICATE_NATIVE_WRITE_AND_READ": {
+            "ok": true,
+            "uid_entries": 0,
+            "net_entries": 1,
+            "net_count": 5,
+            "accounts": 2,
+            "network_output_mask_valid": true,
+            "table_rows": 5,
+            "duplicate_ignored": true
+          }
+        },
+        "native_log": {
+          "lines": 0,
+          "classes": [],
+          "unclassified": 0,
+          "expected_absent_source_errors": 0
+        },
+        "cleanup": {
+          "database_created": true,
+          "database_drop_verified": true,
+          "php_stopped": true,
+          "mysql_stopped": true,
+          "private_ownership_established": true,
+          "owned_datadir_private_tree_removed": true,
+          "completed": true
+        },
+        "primary": {
+          "path": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json",
+          "bytes": 7549,
+          "sha256": "5f54a7bfa44c1d47c4365365cd146b7251ec97c061b5442dcd1de1c78947979e"
+        },
+        "wrapper": {
+          "path": "evidence/run-001/adsrc-01-positive/QA7410-METRIC-WRAPPER.json",
+          "bytes": 1344,
+          "sha256": "7d1205c8f284e7e43d30c78458e5309897d48da0de6cf70e33147dc0f668aae5"
+        }
+      },
+      {
+        "case": "GROWTH-01",
+        "variant": "positive",
+        "status": "PASS",
+        "steps": 10,
+        "database": {
+          "name": "qa7410_m_growth_positive_ebd136db58e6",
+          "transport": "UNIX_SOCKET",
+          "preexisting_tables": 0,
+          "mysql_version": "8.0.46-0ubuntu0.24.04.5"
+        },
+        "business_facts": {
+          "GROWTH_STAGE_EXACT_SYNTHETIC_SPOOL": {
+            "files": [
+              {
+                "name": "ev-202612052110.log",
+                "bytes": 622,
+                "sha256": "0da1120b45644c8950b762677645daf417a7fe01741af5fee4a682c3fdbd83d8"
+              },
+              {
+                "name": "ev-202612052111.log",
+                "bytes": 376,
+                "sha256": "afceada637b68b4ebde09c6eaf14f2d3e872fdc88770b5ecf79b03b42bf19490"
+              },
+              {
+                "name": "ev-202612052112.log",
+                "bytes": 267,
+                "sha256": "a65978468bcbb508e0bf18d7b1ba3a83d2d9e6d7b911c1b990dd22afed90722c"
+              }
+            ],
+            "synthetic_module_boundary": true,
+            "native_http_receiver_executed": false
+          },
+          "GROWTH_NATIVE_AGGREGATE": {
+            "files": 3,
+            "pv": 5,
+            "tm": 5,
+            "replayed": 0,
+            "ms": 10,
+            "pending_spool_files": 0
+          },
+          "GROWTH_NATIVE_AVERAGE_CONSUMER": {
+            "cohort": {
+              "section": "_consented",
+              "pv": 3,
+              "visitors": 2,
+              "sec": 180
+            },
+            "all": {
+              "section": "_all",
+              "pv": 5,
+              "visitors": 3,
+              "sec": 390
+            },
+            "average": {
+              "ok": true,
+              "value": 90
+            }
+          },
+          "GROWTH_NATIVE_REPLAY": {
+            "files": 3,
+            "pv": 0,
+            "tm": 0,
+            "replayed": 3,
+            "ms": 1,
+            "aggregate_unchanged": true,
+            "marker_rows": 3,
+            "retired_files": true
+          }
+        },
+        "native_log": {
+          "lines": 0,
+          "classes": [],
+          "unclassified": 0,
+          "expected_absent_source_errors": 0
+        },
+        "cleanup": {
+          "database_created": true,
+          "database_drop_verified": true,
+          "php_stopped": true,
+          "mysql_stopped": true,
+          "private_ownership_established": true,
+          "owned_datadir_private_tree_removed": true,
+          "completed": true
+        },
+        "primary": {
+          "path": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json",
+          "bytes": 10187,
+          "sha256": "5824bd3b2e495c6514f7a53bd4c79d7b72f664426bcd3e4fb991005ccc56bbae"
+        },
+        "wrapper": {
+          "path": "evidence/run-001/growth-01-positive/QA7410-METRIC-WRAPPER.json",
+          "bytes": 1347,
+          "sha256": "0ebc389763fa41d29eea6a9be22b3838b73729401ed3e4ee38645be5fc0e85b6"
+        }
+      },
+      {
+        "case": "GROWTH-01",
+        "variant": "legacy_only",
+        "status": "PASS",
+        "steps": 9,
+        "database": {
+          "name": "qa7410_m_growth_legacy_only_d79161cb8a6a",
+          "transport": "UNIX_SOCKET",
+          "preexisting_tables": 0,
+          "mysql_version": "8.0.46-0ubuntu0.24.04.5"
+        },
+        "business_facts": {
+          "GROWTH_STAGE_EXACT_SYNTHETIC_SPOOL": {
+            "files": [
+              {
+                "name": "ev-202612052110.log",
+                "bytes": 122,
+                "sha256": "2c3472d9f4efd6742d7e55690ce2960e574d42102afa9bb1fa3e320d3d83703d"
+              },
+              {
+                "name": "ev-202612052112.log",
+                "bytes": 130,
+                "sha256": "9969dfcfae5a376e0539571df0e4f5ef4ea46b589be040bdca34c263380c9552"
+              }
+            ],
+            "synthetic_module_boundary": true,
+            "native_http_receiver_executed": false
+          },
+          "GROWTH_NATIVE_AGGREGATE": {
+            "files": 2,
+            "pv": 1,
+            "tm": 1,
+            "replayed": 0,
+            "ms": 8,
+            "pending_spool_files": 0
+          },
+          "GROWTH_NATIVE_AVERAGE_CONSUMER": {
+            "cohort": null,
+            "all": {
+              "section": "_all",
+              "pv": 1,
+              "visitors": 1,
+              "sec": 120
+            },
+            "average": {
+              "ok": false,
+              "value": null
+            }
+          }
+        },
+        "native_log": {
+          "lines": 0,
+          "classes": [],
+          "unclassified": 0,
+          "expected_absent_source_errors": 0
+        },
+        "cleanup": {
+          "database_created": true,
+          "database_drop_verified": true,
+          "php_stopped": true,
+          "mysql_stopped": true,
+          "private_ownership_established": true,
+          "owned_datadir_private_tree_removed": true,
+          "completed": true
+        },
+        "primary": {
+          "path": "evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json",
+          "bytes": 9318,
+          "sha256": "48f912a881849fda536bffcaecf143f00914f9a971ca11ae5306525431c373d1"
+        },
+        "wrapper": {
+          "path": "evidence/run-001/growth-01-legacy_only/QA7410-METRIC-WRAPPER.json",
+          "bytes": 1351,
+          "sha256": "abaa5e3aa9c49df1e279d3bebdf42ececb128e56988c07a8292de9e0bb1225ca"
+        }
+      },
+      {
+        "case": "GROWTH-01",
+        "variant": "anonymous_only",
+        "status": "PASS",
+        "steps": 9,
+        "database": {
+          "name": "qa7410_m_growth_anonymous_only_3f414d945bc7",
+          "transport": "UNIX_SOCKET",
+          "preexisting_tables": 0,
+          "mysql_version": "8.0.46-0ubuntu0.24.04.5"
+        },
+        "business_facts": {
+          "GROWTH_STAGE_EXACT_SYNTHETIC_SPOOL": {
+            "files": [
+              {
+                "name": "ev-202612052110.log",
+                "bytes": 113,
+                "sha256": "0e73e8af0d6a2dfb06f6d2d8cf3d91558505445bde96d68b033bdfcbd13f1459"
+              },
+              {
+                "name": "ev-202612052111.log",
+                "bytes": 120,
+                "sha256": "a3211275cdab08a74d13c529cdeaf2095a3707818e7e7a08c06c10f1ed11c47c"
+              }
+            ],
+            "synthetic_module_boundary": true,
+            "native_http_receiver_executed": false
+          },
+          "GROWTH_NATIVE_AGGREGATE": {
+            "files": 2,
+            "pv": 1,
+            "tm": 1,
+            "replayed": 0,
+            "ms": 7,
+            "pending_spool_files": 0
+          },
+          "GROWTH_NATIVE_AVERAGE_CONSUMER": {
+            "cohort": {
+              "section": "_consented",
+              "pv": 0,
+              "visitors": 0,
+              "sec": 0
+            },
+            "all": {
+              "section": "_all",
+              "pv": 1,
+              "visitors": 0,
+              "sec": 60
+            },
+            "average": {
+              "ok": false,
+              "value": null
+            }
+          }
+        },
+        "native_log": {
+          "lines": 0,
+          "classes": [],
+          "unclassified": 0,
+          "expected_absent_source_errors": 0
+        },
+        "cleanup": {
+          "database_created": true,
+          "database_drop_verified": true,
+          "php_stopped": true,
+          "mysql_stopped": true,
+          "private_ownership_established": true,
+          "owned_datadir_private_tree_removed": true,
+          "completed": true
+        },
+        "primary": {
+          "path": "evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json",
+          "bytes": 9479,
+          "sha256": "2a73302fd5386cc82eeb34f223f883a6a3a90864e99cea6e6c84e31278b910a0"
+        },
+        "wrapper": {
+          "path": "evidence/run-001/growth-01-anonymous_only/QA7410-METRIC-WRAPPER.json",
+          "bytes": 1357,
+          "sha256": "f758677876c4c0cba2bb2fba30589574ef27c704de0480015d4a500659b5f794"
+        }
+      },
+      {
+        "case": "GROWTH-01",
+        "variant": "time_flag_off",
+        "status": "PASS",
+        "steps": 9,
+        "database": {
+          "name": "qa7410_m_growth_time_flag_off_d78632fd5c2d",
+          "transport": "UNIX_SOCKET",
+          "preexisting_tables": 0,
+          "mysql_version": "8.0.46-0ubuntu0.24.04.5"
+        },
+        "business_facts": {
+          "GROWTH_STAGE_EXACT_SYNTHETIC_SPOOL": {
+            "files": [
+              {
+                "name": "ev-202612052110.log",
+                "bytes": 622,
+                "sha256": "0da1120b45644c8950b762677645daf417a7fe01741af5fee4a682c3fdbd83d8"
+              },
+              {
+                "name": "ev-202612052111.log",
+                "bytes": 376,
+                "sha256": "afceada637b68b4ebde09c6eaf14f2d3e872fdc88770b5ecf79b03b42bf19490"
+              },
+              {
+                "name": "ev-202612052112.log",
+                "bytes": 267,
+                "sha256": "a65978468bcbb508e0bf18d7b1ba3a83d2d9e6d7b911c1b990dd22afed90722c"
+              }
+            ],
+            "synthetic_module_boundary": true,
+            "native_http_receiver_executed": false
+          },
+          "GROWTH_NATIVE_AGGREGATE": {
+            "files": 3,
+            "pv": 5,
+            "tm": 0,
+            "replayed": 0,
+            "ms": 8,
+            "pending_spool_files": 0
+          },
+          "GROWTH_NATIVE_AVERAGE_CONSUMER": {
+            "cohort": null,
+            "all": {
+              "section": "_all",
+              "pv": 5,
+              "visitors": 3,
+              "sec": 0
+            },
+            "average": {
+              "ok": false,
+              "value": null
+            }
+          }
+        },
+        "native_log": {
+          "lines": 0,
+          "classes": [],
+          "unclassified": 0,
+          "expected_absent_source_errors": 0
+        },
+        "cleanup": {
+          "database_created": true,
+          "database_drop_verified": true,
+          "php_stopped": true,
+          "mysql_stopped": true,
+          "private_ownership_established": true,
+          "owned_datadir_private_tree_removed": true,
+          "completed": true
+        },
+        "primary": {
+          "path": "evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json",
+          "bytes": 9561,
+          "sha256": "148eb20ca99b15a6ec13f16012c7e2bfbd164a4abb5e889787f374c86f024813"
+        },
+        "wrapper": {
+          "path": "evidence/run-001/growth-01-time_flag_off/QA7410-METRIC-WRAPPER.json",
+          "bytes": 1355,
+          "sha256": "9b3d6dd61471b6f50eaba7e07cc019a7182dca67988390eb56754a8e24b74be5"
+        }
+      },
+      {
+        "case": "GROWTH-01",
+        "variant": "valid_zero",
+        "status": "PASS",
+        "steps": 9,
+        "database": {
+          "name": "qa7410_m_growth_valid_zero_4ba03727ec49",
+          "transport": "UNIX_SOCKET",
+          "preexisting_tables": 0,
+          "mysql_version": "8.0.46-0ubuntu0.24.04.5"
+        },
+        "business_facts": {
+          "GROWTH_STAGE_EXACT_SYNTHETIC_SPOOL": {
+            "files": [
+              {
+                "name": "ev-202612052110.log",
+                "bytes": 129,
+                "sha256": "2509d6e6ece3fdab4373fead26ed3a863b225e87bfcf0c0934166266c577a516"
+              }
+            ],
+            "synthetic_module_boundary": true,
+            "native_http_receiver_executed": false
+          },
+          "GROWTH_NATIVE_AGGREGATE": {
+            "files": 1,
+            "pv": 1,
+            "tm": 0,
+            "replayed": 0,
+            "ms": 7,
+            "pending_spool_files": 0
+          },
+          "GROWTH_NATIVE_AVERAGE_CONSUMER": {
+            "cohort": {
+              "section": "_consented",
+              "pv": 1,
+              "visitors": 1,
+              "sec": 0
+            },
+            "all": {
+              "section": "_all",
+              "pv": 1,
+              "visitors": 1,
+              "sec": 0
+            },
+            "average": {
+              "ok": true,
+              "value": 0
+            }
+          }
+        },
+        "native_log": {
+          "lines": 0,
+          "classes": [],
+          "unclassified": 0,
+          "expected_absent_source_errors": 0
+        },
+        "cleanup": {
+          "database_created": true,
+          "database_drop_verified": true,
+          "php_stopped": true,
+          "mysql_stopped": true,
+          "private_ownership_established": true,
+          "owned_datadir_private_tree_removed": true,
+          "completed": true
+        },
+        "primary": {
+          "path": "evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json",
+          "bytes": 9223,
+          "sha256": "c696c2a740724c93301fb1d4782bb3839da8f55281a373929c6f389fe5461f63"
+        },
+        "wrapper": {
+          "path": "evidence/run-001/growth-01-valid_zero/QA7410-METRIC-WRAPPER.json",
+          "bytes": 1349,
+          "sha256": "3cd2dcf79c69ac82b2c64bac9b538774e64075aaf46e0afc870cdc59a7791e7a"
+        }
+      }
+    ],
+    "application_integration": false,
+    "unproven_ten_dashboard_metrics": "UNAVAILABLE_UNCHANGED"
+  },
+  "favicon": {
+    "steps": [
+      {
+        "step": "FAVICON_NATIVE_HTML_LINK",
+        "status": "PASS",
+        "reason": "NATIVE_HTML_200_AND_SAME_DOM_LINK"
+      },
+      {
+        "step": "FAVICON_AUTOMATIC_BROWSER_REQUEST",
+        "status": "PASS",
+        "reason": "AUTOMATIC_LINKED_ICON_NETWORK_COMPLETE"
+      },
+      {
+        "step": "FAVICON_BROWSER_RESPONSE_BYTES",
+        "status": "PASS",
+        "reason": "AUTOMATIC_REQUEST_CDP_BYTES_EXACT"
+      },
+      {
+        "step": "FAVICON_GATEWAY_CORRELATION",
+        "status": "PASS",
+        "reason": "GATEWAY_PINNED_STATIC_BYTES_AND_MIME_EXACT"
+      }
+    ],
+    "browser_component_status": "PASS",
+    "wrapper_status": "BLOCKED",
+    "canonical_path": "/assets/img/favicon/favicon.ico",
+    "native_HTML_link": {
+      "fragment_empty": true,
+      "icon_link_count": 1,
+      "links": [
+        {
+          "canonical": true,
+          "href": "/assets/img/favicon/favicon.ico",
+          "resolved_path": "/assets/img/favicon/favicon.ico",
+          "sizes": "48x48"
+        }
+      ],
+      "native_root": true,
+      "origin_matches": true,
+      "path_matches": true,
+      "query_empty": true,
+      "ready": "complete"
+    },
+    "automatic_request": {
+      "request_id": "2438.87",
+      "path": "/assets/img/favicon/favicon.ico",
+      "method": "GET",
+      "phase": "NATIVE_BEFORE_DIAGNOSTIC_FETCH",
+      "request_t": 94.544342,
+      "resource_type": "Other",
+      "initiator_type": "other",
+      "document_url_matches": true,
+      "redirect_observed": false,
+      "status": 200,
+      "response_t": 94.55259,
+      "response_url_matches": true,
+      "mime_type": "image/vnd.microsoft.icon",
+      "content_type": "image/vnd.microsoft.icon",
+      "from_disk_cache": false,
+      "from_service_worker": false,
+      "from_prefetch_cache": false,
+      "finished_t": 94.55272,
+      "encoded_data_length": 7695
+    },
+    "body": {
+      "request_id": "2438.87",
+      "path": "/assets/img/favicon/favicon.ico",
+      "status": 200,
+      "content_type": "image/vnd.microsoft.icon",
+      "mime_type": "image/vnd.microsoft.icon",
+      "body_bytes": 7522,
+      "body_sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+      "capture": "CDP_NETWORK_GET_RESPONSE_BODY",
+      "base64_encoded_in_CDP": true
+    },
+    "diagnostic_fetch_performed": false,
+    "browser_primary": {
+      "path": "evidence/run-001/favicon/FAVICON-BROWSER-RECEIPT.json",
+      "bytes": 6752,
+      "sha256": "d89b3bedbe856898f7c3312a50c77aab92701551abaa36568b8a2f2ad2373cf9"
+    },
+    "wrapper_primary": {
+      "path": "evidence/run-001/favicon/QA7410-FAVICON.json",
+      "bytes": 42125,
+      "sha256": "fbf52e9c1253cd0ee521aaf65d40cab05217b6008c66bc49533c1f0b2447ff5a"
+    }
+  },
+  "blocking_observation": {
+    "code": "GUEST_NATIVE_RUNTIME_ERROR",
+    "gateway": {
+      "path": "/api/v7/shop/me",
+      "operation": "response-write",
+      "exception_class": "SSLEOFError",
+      "safe_reason": "UNCLASSIFIED",
+      "ssl_reason": null,
+      "native_status_before_write": 200,
+      "request_started_utc": "2026-12-05T23:47:32.485521+00:00",
+      "observed_at_utc": "2026-12-05T23:47:32.586914+00:00"
+    },
+    "probe_finished_utc": "2026-12-05T23:47:32.558291+00:00",
+    "failure_after_probe_ms": 28.623,
+    "native_fatal_requests": 0,
+    "close_timestamps_recorded_in_001": false,
+    "interpretation": "Source order and timing strongly support teardown cutting off pending native /me. Exact browser-close timing was not measured in001, so causal attribution is an inference; originalBLOCKED is retained."
+  },
+  "safety_and_cleanup": {
+    "guest_database_fresh": true,
+    "guest_account_seed": false,
+    "guest_orders_items_checkouts_reserved": {
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0
+    },
+    "expected_preflight_denials": 2,
+    "browser_mail_events_added": 0,
+    "mail_accepted": 0,
+    "all_11_worker_cleanups_confirmed": true,
+    "namespace_residual_processes": 0,
+    "emergency_cleanup_roots": 0,
+    "owned_package_removed": true,
+    "installations": 0,
+    "timeweb_actions": 0,
+    "external_mail": 0,
+    "real_payments": 0
+  },
+  "review_findings": [],
+  "remaining_work": [
+    "Narrow unchanged-candidate favicon repetition with observed native boot completion before browser close, retaining strict error and cleanup gates.",
+    "Do not repeat ten passed metric variants or historical QA747/8 suites.",
+    "Await independent002actual and final root report/matrix/checklist/publication review."
+  ],
+  "limitations": [
+    "Native metric modules executed in isolated synthetic DBs; installed P59 metric integration is not proved.",
+    "No new-device policy test, access change, full order, accepted green theme or hosting admission is proved.",
+    "Favicon proof covers actual automatic HTTP/CDP bytes; browser toolbar pixels are not claimed."
+  ],
+  "checker": {
+    "path": "independent/verify_actual_001.py",
+    "bytes": 17309,
+    "sha256": "4913b55b271797ad8ba0b32ac1358cf7e9c06102fe57e9570345a48c8fc8fbb0"
+  },
+  "actions_by_reviewer": {
+    "application_executions": 0,
+    "remote_requests_dispatched": 0,
+    "installations": 0,
+    "timeweb_actions": 0,
+    "external_delivery": 0
+  }
+}

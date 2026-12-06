@@ -1,0 +1,122 @@
+{
+  "schema": "viksale.qa7410.independent-published-input-readback/v1",
+  "status": "PASS",
+  "reviewer": "/root/device",
+  "scope": "Fresh read-only GitHub body/hash verification; no publishing, requests or runtime execution by reviewer.",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "input_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "retrieval_started_utc": "2026-12-05 23:48:46 UTC",
+  "retrieval_finished_utc": "2026-12-05 23:48:48 UTC",
+  "input_files": [
+    {
+      "path": "uploads/qa7410-runtime-20261206/dispatch.py",
+      "bytes": 7962,
+      "sha256": "06682d67005ee1ffa01530ea31ce927406a1af931224a129369146e4573de6a8",
+      "git_blob": "17bc79e4e9b1a6a432e7f8c1750e720a80c27476",
+      "reviewed_freeze_exact": true
+    },
+    {
+      "path": "uploads/qa7410-runtime-20261206/run_cases.py",
+      "bytes": 12365,
+      "sha256": "eeca6155ff8507a0d4467cfdb8449f5e2c105caade691a2930f4ea4616b07cfa",
+      "git_blob": "b8915192e7fc754a1c5d22edcb996013c0d022c4",
+      "reviewed_freeze_exact": true
+    },
+    {
+      "path": ".github/workflows/qa7410-no-install.yml",
+      "bytes": 1213,
+      "sha256": "35eb5bdcd94b9d04904607f6aefd1d857a04c9be6bde732cd3b8af29cfa90ab7",
+      "git_blob": "e4abc3a961a2868d60396f162ede8ca067e7339f",
+      "reviewed_freeze_exact": true
+    },
+    {
+      "path": "uploads/qa7410-checks-20261206-001/qa7410-input.zip",
+      "bytes": 264053,
+      "sha256": "b122a5183f10a2efaf9480409b94958ca9db9ca46be77571ad1c9441654a920f",
+      "git_blob": "7381562122f883979f9b1ff03078b220c5bc8939",
+      "reviewed_freeze_exact": true
+    },
+    {
+      "path": "uploads/qa7410-checks-20261206-001/INPUT-MANIFEST.json",
+      "bytes": 8677,
+      "sha256": "a37f69587aa5062004b9131703fc8ece503dc37ec9c2ae4d5a2f5eba5809e946",
+      "git_blob": "af4cfc0a33dd6f72ef89f56860d8724623317f56",
+      "reviewed_freeze_exact": true
+    },
+    {
+      "path": "uploads/qa7410-checks-20261206-001/RUNTIME-FREEZE.json",
+      "bytes": 1441,
+      "sha256": "55ae55481483eaa4eccb334f472a8e7cc7bb0a98ee426403afb1b0c00dd32882",
+      "git_blob": "3ed7e6ddd7784d1e1dfe84ac7fb7830122fe06fd",
+      "reviewed_freeze_exact": true
+    }
+  ],
+  "input_ancestry": {
+    "sha": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+    "tree": "f62b86a5987884c20285f6e8599df7690f0ca667",
+    "parents": [
+      "c29b64f74c22d48e76c36bba3b5cb381f42616b5"
+    ],
+    "committed_at_utc": "2026-12-05T23:46:17Z"
+  },
+  "execution_ancestry": {
+    "sha": "07145da6f87e692db53eb941e295d3ceb44b3478",
+    "tree": "cb97f108944f3f20f9324f3d718c6699e19bb186",
+    "parents": [
+      "869d56919c50f5c4c6a6ab443ed977cff8d6d767"
+    ],
+    "committed_at_utc": "2026-12-05T23:46:56Z",
+    "changed_files": [
+      {
+        "path": "qa7410-requests/qa7410-checks-20261206-001.json",
+        "git_blob": "9d8fbc4e77b4922f87cc5c54d79a08eafed2604c",
+        "status": "added"
+      },
+      {
+        "path": "reviews/qa74-10-20261206/publication/INPUT-PUBLICATION.json",
+        "git_blob": "6d35da07a7e5b8968bcdafd76ed42a735dba5c65",
+        "status": "added"
+      }
+    ],
+    "runtime_inputs_changed": false,
+    "finite_trigger_request_count": 1
+  },
+  "request": {
+    "path": "qa7410-requests/qa7410-checks-20261206-001.json",
+    "ref": "07145da6f87e692db53eb941e295d3ceb44b3478",
+    "git_blob": "9d8fbc4e77b4922f87cc5c54d79a08eafed2604c",
+    "bytes": 287,
+    "sha256": "2e8b8405b4ce05e29491d0164f2556bb288179ddcf21665ae28aea23f865924a",
+    "content": {
+      "version": 1,
+      "task": "execution",
+      "entry_sha256": "eeca6155ff8507a0d4467cfdb8449f5e2c105caade691a2930f4ea4616b07cfa",
+      "bundle_path": "uploads/qa7410-checks-20261206-001/qa7410-input.zip",
+      "bundle_sha256": "b122a5183f10a2efaf9480409b94958ca9db9ca46be77571ad1c9441654a920f"
+    },
+    "matches_reviewed_request": true
+  },
+  "run_snapshot": {
+    "id": 47584248654,
+    "run_attempt": 1,
+    "event": "push",
+    "path": ".github/workflows/qa7410-no-install.yml",
+    "head_sha": "07145da6f87e692db53eb941e295d3ceb44b3478",
+    "status": "completed",
+    "conclusion": "failure",
+    "run_started_at": "2026-12-05T23:47:00Z",
+    "updated_at": "2026-12-05T23:48:16Z",
+    "snapshot_is_postexecution": true
+  },
+  "limitations": [
+    "Only six critical input files were independently fetched here; root full publication receipt separately covers all 28 input files.",
+    "Completed/failure is the original run status; no cause or scenario success is inferred from this metadata."
+  ],
+  "actions_by_reviewer": {
+    "github_reads_only": true,
+    "executions": 0,
+    "installations": 0,
+    "timeweb_reads": 0,
+    "external_delivery": 0
+  }
+}

@@ -1,0 +1,979 @@
+{
+  "schema": "viksale.qa7410.matrix/v1",
+  "status": "PASS_SCOPED_QA7410_TARGETS",
+  "candidate_input_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "favicon": {
+    "run": "003",
+    "status": "PASS",
+    "steps": [
+      {
+        "step": "FAVICON_NATIVE_HTML_LINK",
+        "status": "PASS",
+        "reason": "NATIVE_HTML_200_AND_SAME_DOM_LINK"
+      },
+      {
+        "step": "FAVICON_AUTOMATIC_BROWSER_REQUEST",
+        "status": "PASS",
+        "reason": "AUTOMATIC_LINKED_ICON_NETWORK_COMPLETE"
+      },
+      {
+        "step": "FAVICON_BROWSER_RESPONSE_BYTES",
+        "status": "PASS",
+        "reason": "AUTOMATIC_REQUEST_CDP_BYTES_EXACT"
+      },
+      {
+        "step": "FAVICON_GATEWAY_CORRELATION",
+        "status": "PASS",
+        "reason": "GATEWAY_PINNED_STATIC_BYTES_AND_MIME_EXACT"
+      },
+      {
+        "step": "GUEST_NATIVE_BOOT_SETTLED_BEFORE_TEARDOWN",
+        "status": "PASS",
+        "started_utc": "2026-12-06T00:01:58.777750+00:00",
+        "finished_utc": "2026-12-06T00:01:59.000491+00:00",
+        "facts": {
+          "dom": {
+            "feed_error_present": false,
+            "feed_settled": true,
+            "fonts_loaded": true,
+            "image_audit": {
+              "acceptance_gate": false,
+              "eager_or_auto_pending": 0,
+              "lazy_pending": 1,
+              "missing_resource_timing_means": "UNKNOWN_NOT_PROOF_OF_NO_REQUEST",
+              "pending": 1,
+              "pending_rows": [
+                {
+                  "complete": false,
+                  "completed_resource_timing_entries": 0,
+                  "declared_source_present": true,
+                  "loading": "lazy",
+                  "natural_width_positive": false,
+                  "path": "/assets/img/logo-text-light.webp",
+                  "same_origin": true,
+                  "source_selected": false,
+                  "request_start_observed_after_probe": false,
+                  "request_start_before_probe": "UNKNOWN_THIS_PHASE_DOES_NOT_RECONSTRUCT_PRIOR_EVENTS"
+                }
+              ],
+              "rows_truncated": false,
+              "total": 19
+            },
+            "images_complete": false,
+            "native_home_heading": true,
+            "native_resource_completed": {
+              "/api/v7/shop/home": true,
+              "/api/v7/shop/me": true,
+              "/api/v7/shop/tree": true
+            }
+          },
+          "native_gateway_completed_200": {
+            "/api/v7/shop/me": 1,
+            "/api/v7/shop/tree": 1,
+            "/api/v7/shop/home": 1
+          },
+          "php_inflight": 0,
+          "observed_after_probe_pending_network_requests": 0,
+          "gateway_error_count": 0
+        }
+      }
+    ],
+    "receipt": "evidence/run-003/favicon/QA7410-FAVICON.json"
+  },
+  "metrics": [
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "status": "PASS",
+      "step_count": 11,
+      "database": "qa7410_m_act_positive_f724c3643621",
+      "separate_mysql_instance": true,
+      "cleanup": {
+        "database_created": true,
+        "database_drop_verified": true,
+        "php_stopped": true,
+        "mysql_stopped": true,
+        "private_ownership_established": true,
+        "owned_datadir_private_tree_removed": true,
+        "completed": true
+      },
+      "started_moscow": "2026-12-06T02:47:36+03:00",
+      "finished_moscow": "2026-12-06T02:47:37+03:00",
+      "source_after_exact": true,
+      "native_receipt": {
+        "path": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json",
+        "bytes": 8295,
+        "sha256": "689e3f7f4377ad7dbd396a0659a5115ee4b5a40e1a6178a6ac21ec85de8ff0da"
+      }
+    },
+    {
+      "case": "ACT-01",
+      "variant": "bot",
+      "status": "PASS",
+      "step_count": 7,
+      "database": "qa7410_m_act_bot_d9b74873a1cd",
+      "separate_mysql_instance": true,
+      "cleanup": {
+        "database_created": true,
+        "database_drop_verified": true,
+        "php_stopped": true,
+        "mysql_stopped": true,
+        "private_ownership_established": true,
+        "owned_datadir_private_tree_removed": true,
+        "completed": true
+      },
+      "started_moscow": "2026-12-06T02:47:40+03:00",
+      "finished_moscow": "2026-12-06T02:47:40+03:00",
+      "source_after_exact": true,
+      "native_receipt": {
+        "path": "evidence/run-001/act-01-bot/NATIVE-METRIC-CASE.json",
+        "bytes": 6415,
+        "sha256": "76557523e98328be27ff0cfcf1a92f6e282d7fc88cf7c691e81c2857827633ff"
+      }
+    },
+    {
+      "case": "ACT-01",
+      "variant": "no_session",
+      "status": "PASS",
+      "step_count": 7,
+      "database": "qa7410_m_act_no_session_0ecc96e441e8",
+      "separate_mysql_instance": true,
+      "cleanup": {
+        "database_created": true,
+        "database_drop_verified": true,
+        "php_stopped": true,
+        "mysql_stopped": true,
+        "private_ownership_established": true,
+        "owned_datadir_private_tree_removed": true,
+        "completed": true
+      },
+      "started_moscow": "2026-12-06T02:47:44+03:00",
+      "finished_moscow": "2026-12-06T02:47:44+03:00",
+      "source_after_exact": true,
+      "native_receipt": {
+        "path": "evidence/run-001/act-01-no_session/NATIVE-METRIC-CASE.json",
+        "bytes": 6443,
+        "sha256": "b0f22e7f05ff66d4d931d5c25392d07a1e561af18637fa897dfc9974d7263943"
+      }
+    },
+    {
+      "case": "ACT-01",
+      "variant": "absent",
+      "status": "PASS",
+      "step_count": 7,
+      "database": "qa7410_m_act_absent_a00e5b03a589",
+      "separate_mysql_instance": true,
+      "cleanup": {
+        "database_created": true,
+        "database_drop_verified": true,
+        "php_stopped": true,
+        "mysql_stopped": true,
+        "private_ownership_established": true,
+        "owned_datadir_private_tree_removed": true,
+        "completed": true
+      },
+      "started_moscow": "2026-12-06T02:47:48+03:00",
+      "finished_moscow": "2026-12-06T02:47:48+03:00",
+      "source_after_exact": true,
+      "native_receipt": {
+        "path": "evidence/run-001/act-01-absent/NATIVE-METRIC-CASE.json",
+        "bytes": 5965,
+        "sha256": "b911a712c9b01af67ee2661b72612d12a3e447be6ff8afb8594f8d340dd5e71c"
+      }
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "status": "PASS",
+      "step_count": 10,
+      "database": "qa7410_m_adsrc_positive_2fedc5a54150",
+      "separate_mysql_instance": true,
+      "cleanup": {
+        "database_created": true,
+        "database_drop_verified": true,
+        "php_stopped": true,
+        "mysql_stopped": true,
+        "private_ownership_established": true,
+        "owned_datadir_private_tree_removed": true,
+        "completed": true
+      },
+      "started_moscow": "2026-12-06T02:47:52+03:00",
+      "finished_moscow": "2026-12-06T02:47:52+03:00",
+      "source_after_exact": true,
+      "native_receipt": {
+        "path": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json",
+        "bytes": 7549,
+        "sha256": "5f54a7bfa44c1d47c4365365cd146b7251ec97c061b5442dcd1de1c78947979e"
+      }
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "status": "PASS",
+      "step_count": 10,
+      "database": "qa7410_m_growth_positive_ebd136db58e6",
+      "separate_mysql_instance": true,
+      "cleanup": {
+        "database_created": true,
+        "database_drop_verified": true,
+        "php_stopped": true,
+        "mysql_stopped": true,
+        "private_ownership_established": true,
+        "owned_datadir_private_tree_removed": true,
+        "completed": true
+      },
+      "started_moscow": "2026-12-06T02:47:55+03:00",
+      "finished_moscow": "2026-12-06T02:47:55+03:00",
+      "source_after_exact": true,
+      "native_receipt": {
+        "path": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json",
+        "bytes": 10187,
+        "sha256": "5824bd3b2e495c6514f7a53bd4c79d7b72f664426bcd3e4fb991005ccc56bbae"
+      }
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "legacy_only",
+      "status": "PASS",
+      "step_count": 9,
+      "database": "qa7410_m_growth_legacy_only_d79161cb8a6a",
+      "separate_mysql_instance": true,
+      "cleanup": {
+        "database_created": true,
+        "database_drop_verified": true,
+        "php_stopped": true,
+        "mysql_stopped": true,
+        "private_ownership_established": true,
+        "owned_datadir_private_tree_removed": true,
+        "completed": true
+      },
+      "started_moscow": "2026-12-06T02:47:59+03:00",
+      "finished_moscow": "2026-12-06T02:47:59+03:00",
+      "source_after_exact": true,
+      "native_receipt": {
+        "path": "evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json",
+        "bytes": 9318,
+        "sha256": "48f912a881849fda536bffcaecf143f00914f9a971ca11ae5306525431c373d1"
+      }
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "anonymous_only",
+      "status": "PASS",
+      "step_count": 9,
+      "database": "qa7410_m_growth_anonymous_only_3f414d945bc7",
+      "separate_mysql_instance": true,
+      "cleanup": {
+        "database_created": true,
+        "database_drop_verified": true,
+        "php_stopped": true,
+        "mysql_stopped": true,
+        "private_ownership_established": true,
+        "owned_datadir_private_tree_removed": true,
+        "completed": true
+      },
+      "started_moscow": "2026-12-06T02:48:03+03:00",
+      "finished_moscow": "2026-12-06T02:48:03+03:00",
+      "source_after_exact": true,
+      "native_receipt": {
+        "path": "evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json",
+        "bytes": 9479,
+        "sha256": "2a73302fd5386cc82eeb34f223f883a6a3a90864e99cea6e6c84e31278b910a0"
+      }
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "time_flag_off",
+      "status": "PASS",
+      "step_count": 9,
+      "database": "qa7410_m_growth_time_flag_off_d78632fd5c2d",
+      "separate_mysql_instance": true,
+      "cleanup": {
+        "database_created": true,
+        "database_drop_verified": true,
+        "php_stopped": true,
+        "mysql_stopped": true,
+        "private_ownership_established": true,
+        "owned_datadir_private_tree_removed": true,
+        "completed": true
+      },
+      "started_moscow": "2026-12-06T02:48:07+03:00",
+      "finished_moscow": "2026-12-06T02:48:07+03:00",
+      "source_after_exact": true,
+      "native_receipt": {
+        "path": "evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json",
+        "bytes": 9561,
+        "sha256": "148eb20ca99b15a6ec13f16012c7e2bfbd164a4abb5e889787f374c86f024813"
+      }
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "valid_zero",
+      "status": "PASS",
+      "step_count": 9,
+      "database": "qa7410_m_growth_valid_zero_4ba03727ec49",
+      "separate_mysql_instance": true,
+      "cleanup": {
+        "database_created": true,
+        "database_drop_verified": true,
+        "php_stopped": true,
+        "mysql_stopped": true,
+        "private_ownership_established": true,
+        "owned_datadir_private_tree_removed": true,
+        "completed": true
+      },
+      "started_moscow": "2026-12-06T02:48:10+03:00",
+      "finished_moscow": "2026-12-06T02:48:10+03:00",
+      "source_after_exact": true,
+      "native_receipt": {
+        "path": "evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json",
+        "bytes": 9223,
+        "sha256": "c696c2a740724c93301fb1d4782bb3839da8f55281a373929c6f389fe5461f63"
+      }
+    }
+  ],
+  "metric_steps": [
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "step": "PINNED_INPUTS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "step": "RUNTIME_CAPABILITY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "step": "EXACT_UNIX_SOCKET_EMPTY_DATABASE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "step": "EXACT_SELECTED_NATIVE_CREATE_BLOCKS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "step": "LOAD_EXACT_NATIVE_FUNCTIONS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "step": "ACT_GUEST_NATIVE_TOUCH",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "step": "ACT_IDENTITY_CHANGE_NATIVE_TOUCH",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "step": "ACT_REPEAT_NATIVE_TOUCH",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "step": "ACT_SECOND_SESSION_NATIVE_TOUCH",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "step": "ACT_FINAL_NATIVE_SELECT",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "positive",
+      "step": "FINAL_MODULE_BOUNDARY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "bot",
+      "step": "PINNED_INPUTS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-bot/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "bot",
+      "step": "RUNTIME_CAPABILITY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-bot/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "bot",
+      "step": "EXACT_UNIX_SOCKET_EMPTY_DATABASE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-bot/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "bot",
+      "step": "EXACT_SELECTED_NATIVE_CREATE_BLOCKS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-bot/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "bot",
+      "step": "LOAD_EXACT_NATIVE_FUNCTIONS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-bot/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "bot",
+      "step": "ACT_BOT_NATIVE_GUARD",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-bot/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "bot",
+      "step": "FINAL_MODULE_BOUNDARY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-bot/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "no_session",
+      "step": "PINNED_INPUTS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-no_session/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "no_session",
+      "step": "RUNTIME_CAPABILITY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-no_session/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "no_session",
+      "step": "EXACT_UNIX_SOCKET_EMPTY_DATABASE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-no_session/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "no_session",
+      "step": "EXACT_SELECTED_NATIVE_CREATE_BLOCKS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-no_session/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "no_session",
+      "step": "LOAD_EXACT_NATIVE_FUNCTIONS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-no_session/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "no_session",
+      "step": "ACT_NO_SESSION_NATIVE_GUARD",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-no_session/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "no_session",
+      "step": "FINAL_MODULE_BOUNDARY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-no_session/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "absent",
+      "step": "PINNED_INPUTS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-absent/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "absent",
+      "step": "RUNTIME_CAPABILITY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-absent/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "absent",
+      "step": "EXACT_UNIX_SOCKET_EMPTY_DATABASE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-absent/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "absent",
+      "step": "EXACT_SELECTED_NATIVE_CREATE_BLOCKS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-absent/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "absent",
+      "step": "LOAD_EXACT_NATIVE_FUNCTIONS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-absent/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "absent",
+      "step": "ACT_ABSENT_NATIVE_CONSUMER",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-absent/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ACT-01",
+      "variant": "absent",
+      "step": "FINAL_MODULE_BOUNDARY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/act-01-absent/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "step": "PINNED_INPUTS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "step": "RUNTIME_CAPABILITY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "step": "EXACT_UNIX_SOCKET_EMPTY_DATABASE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "step": "EXACT_SELECTED_NATIVE_CREATE_BLOCKS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "step": "LOAD_EXACT_NATIVE_FUNCTIONS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "step": "ADSOURCE_FIRST_FOUR_NATIVE_WRITES",
+      "status": "PASS",
+      "evidence": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "step": "ADSOURCE_BELOW_THRESHOLD_NATIVE_READ",
+      "status": "PASS",
+      "evidence": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "step": "ADSOURCE_FIFTH_NATIVE_WRITE_AND_READ",
+      "status": "PASS",
+      "evidence": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "step": "ADSOURCE_DUPLICATE_NATIVE_WRITE_AND_READ",
+      "status": "PASS",
+      "evidence": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "ADSRC-01",
+      "variant": "positive",
+      "step": "FINAL_MODULE_BOUNDARY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "step": "PINNED_INPUTS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "step": "RUNTIME_CAPABILITY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "step": "EXACT_UNIX_SOCKET_EMPTY_DATABASE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "step": "EXACT_SELECTED_NATIVE_CREATE_BLOCKS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "step": "LOAD_EXACT_NATIVE_FUNCTIONS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "step": "GROWTH_STAGE_EXACT_SYNTHETIC_SPOOL",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "step": "GROWTH_NATIVE_AGGREGATE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "step": "GROWTH_NATIVE_AVERAGE_CONSUMER",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "step": "GROWTH_NATIVE_REPLAY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "positive",
+      "step": "FINAL_MODULE_BOUNDARY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "legacy_only",
+      "step": "PINNED_INPUTS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "legacy_only",
+      "step": "RUNTIME_CAPABILITY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "legacy_only",
+      "step": "EXACT_UNIX_SOCKET_EMPTY_DATABASE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "legacy_only",
+      "step": "EXACT_SELECTED_NATIVE_CREATE_BLOCKS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "legacy_only",
+      "step": "LOAD_EXACT_NATIVE_FUNCTIONS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "legacy_only",
+      "step": "GROWTH_STAGE_EXACT_SYNTHETIC_SPOOL",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "legacy_only",
+      "step": "GROWTH_NATIVE_AGGREGATE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "legacy_only",
+      "step": "GROWTH_NATIVE_AVERAGE_CONSUMER",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "legacy_only",
+      "step": "FINAL_MODULE_BOUNDARY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "anonymous_only",
+      "step": "PINNED_INPUTS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "anonymous_only",
+      "step": "RUNTIME_CAPABILITY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "anonymous_only",
+      "step": "EXACT_UNIX_SOCKET_EMPTY_DATABASE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "anonymous_only",
+      "step": "EXACT_SELECTED_NATIVE_CREATE_BLOCKS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "anonymous_only",
+      "step": "LOAD_EXACT_NATIVE_FUNCTIONS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "anonymous_only",
+      "step": "GROWTH_STAGE_EXACT_SYNTHETIC_SPOOL",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "anonymous_only",
+      "step": "GROWTH_NATIVE_AGGREGATE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "anonymous_only",
+      "step": "GROWTH_NATIVE_AVERAGE_CONSUMER",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "anonymous_only",
+      "step": "FINAL_MODULE_BOUNDARY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "time_flag_off",
+      "step": "PINNED_INPUTS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "time_flag_off",
+      "step": "RUNTIME_CAPABILITY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "time_flag_off",
+      "step": "EXACT_UNIX_SOCKET_EMPTY_DATABASE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "time_flag_off",
+      "step": "EXACT_SELECTED_NATIVE_CREATE_BLOCKS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "time_flag_off",
+      "step": "LOAD_EXACT_NATIVE_FUNCTIONS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "time_flag_off",
+      "step": "GROWTH_STAGE_EXACT_SYNTHETIC_SPOOL",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "time_flag_off",
+      "step": "GROWTH_NATIVE_AGGREGATE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "time_flag_off",
+      "step": "GROWTH_NATIVE_AVERAGE_CONSUMER",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "time_flag_off",
+      "step": "FINAL_MODULE_BOUNDARY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "valid_zero",
+      "step": "PINNED_INPUTS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "valid_zero",
+      "step": "RUNTIME_CAPABILITY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "valid_zero",
+      "step": "EXACT_UNIX_SOCKET_EMPTY_DATABASE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "valid_zero",
+      "step": "EXACT_SELECTED_NATIVE_CREATE_BLOCKS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "valid_zero",
+      "step": "LOAD_EXACT_NATIVE_FUNCTIONS",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "valid_zero",
+      "step": "GROWTH_STAGE_EXACT_SYNTHETIC_SPOOL",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "valid_zero",
+      "step": "GROWTH_NATIVE_AGGREGATE",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "valid_zero",
+      "step": "GROWTH_NATIVE_AVERAGE_CONSUMER",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json"
+    },
+    {
+      "case": "GROWTH-01",
+      "variant": "valid_zero",
+      "step": "FINAL_MODULE_BOUNDARY",
+      "status": "PASS",
+      "evidence": "evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json"
+    }
+  ],
+  "accepted_step_count": 93,
+  "unique_metric_databases": 10,
+  "metric_DDL_applications": 47,
+  "unique_exact_metric_DDL_blocks": 11,
+  "native_metric_source_after_hash_checks": 40,
+  "historical_aggregates": {
+    "001": "BLOCKED",
+    "002": "BLOCKED",
+    "003": "PASS"
+  },
+  "application_metrics_unavailable": [
+    "ads_today",
+    "ads_moder",
+    "orders_today",
+    "online",
+    "ads_by_hour",
+    "clicks",
+    "avg_time_sec",
+    "users_in_today",
+    "suspicious",
+    "problems"
+  ],
+  "metric_source_tests_promote_application_availability": false,
+  "full_candidate_admission": "BLOCKED",
+  "Timeweb": "HOLD"
+}

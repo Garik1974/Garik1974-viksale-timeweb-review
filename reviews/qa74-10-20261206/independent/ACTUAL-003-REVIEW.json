@@ -1,0 +1,309 @@
+{
+  "schema": "viksale.qa7410.independent-actual-review/v1",
+  "revision": "003",
+  "review_status": "PASS",
+  "execution_status": "PASS",
+  "full_admission": "BLOCKED",
+  "timeweb": "HOLD_UNCHANGED",
+  "reviewer": "/root/device",
+  "reviewed_at_utc": "2026-12-06T00:04:06.287229+00:00",
+  "reviewed_at_moscow": "2026-12-06T03:04:06.287229+03:00",
+  "input_commit": "2bb089fc47d6448cafa8e420dd23d43a14ef2619",
+  "execution_commit": "b9f7bc7ae763212d6ddb869426238825ed6fc057",
+  "result_commit": "07e89d181fbfa69e0dce74642b6124841328fd8f",
+  "run_id": 47585517070,
+  "primary_integrity": {
+    "remote_files_exact": 9,
+    "manifest_files_exact": 6,
+    "primary_readback": {
+      "path": "independent/PRIMARY-003-READBACK.json",
+      "bytes": 3754,
+      "sha256": "ed81b464f65c0571ca07a1de0dc80c79509d212e1b7122d5089f4b18bde841ea"
+    },
+    "aggregate": {
+      "path": "evidence/run-003/QA7410-EXECUTION.json",
+      "bytes": 3093,
+      "sha256": "3a985fdd7fe728935017eb89dd10d15b9404ce018ae895f08796c2d37bb11acd"
+    },
+    "wrapper": {
+      "path": "evidence/run-003/favicon/QA7410-FAVICON.json",
+      "bytes": 48618,
+      "sha256": "fe73dc6d349cd71c6a64a9e6be98206427cae481307647dc76c3b1bcbdcea417"
+    },
+    "browser": {
+      "path": "evidence/run-003/favicon/FAVICON-BROWSER-RECEIPT.json",
+      "bytes": 6754,
+      "sha256": "1e7e693b9af240ab285915aed321f2b1264e32413b040be1f1a0d1e7d2a47c9b"
+    }
+  },
+  "scope": {
+    "favicon_only": true,
+    "metrics_repeated": false,
+    "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "candidate_delta_from_001": 0,
+    "native_plus_fixture_pins_exact": 142
+  },
+  "proved": {
+    "steps": [
+      {
+        "step": "FAVICON_NATIVE_HTML_LINK",
+        "status": "PASS",
+        "reason": "NATIVE_HTML_200_AND_SAME_DOM_LINK"
+      },
+      {
+        "step": "FAVICON_AUTOMATIC_BROWSER_REQUEST",
+        "status": "PASS",
+        "reason": "AUTOMATIC_LINKED_ICON_NETWORK_COMPLETE"
+      },
+      {
+        "step": "FAVICON_BROWSER_RESPONSE_BYTES",
+        "status": "PASS",
+        "reason": "AUTOMATIC_REQUEST_CDP_BYTES_EXACT"
+      },
+      {
+        "step": "FAVICON_GATEWAY_CORRELATION",
+        "status": "PASS",
+        "reason": "GATEWAY_PINNED_STATIC_BYTES_AND_MIME_EXACT"
+      },
+      {
+        "step": "GUEST_NATIVE_BOOT_SETTLED_BEFORE_TEARDOWN",
+        "status": "PASS",
+        "started_utc": "2026-12-06T00:01:58.777750+00:00",
+        "finished_utc": "2026-12-06T00:01:59.000491+00:00",
+        "facts": {
+          "dom": {
+            "feed_error_present": false,
+            "feed_settled": true,
+            "fonts_loaded": true,
+            "image_audit": {
+              "acceptance_gate": false,
+              "eager_or_auto_pending": 0,
+              "lazy_pending": 1,
+              "missing_resource_timing_means": "UNKNOWN_NOT_PROOF_OF_NO_REQUEST",
+              "pending": 1,
+              "pending_rows": [
+                {
+                  "complete": false,
+                  "completed_resource_timing_entries": 0,
+                  "declared_source_present": true,
+                  "loading": "lazy",
+                  "natural_width_positive": false,
+                  "path": "/assets/img/logo-text-light.webp",
+                  "same_origin": true,
+                  "source_selected": false,
+                  "request_start_observed_after_probe": false,
+                  "request_start_before_probe": "UNKNOWN_THIS_PHASE_DOES_NOT_RECONSTRUCT_PRIOR_EVENTS"
+                }
+              ],
+              "rows_truncated": false,
+              "total": 19
+            },
+            "images_complete": false,
+            "native_home_heading": true,
+            "native_resource_completed": {
+              "/api/v7/shop/home": true,
+              "/api/v7/shop/me": true,
+              "/api/v7/shop/tree": true
+            }
+          },
+          "native_gateway_completed_200": {
+            "/api/v7/shop/me": 1,
+            "/api/v7/shop/tree": 1,
+            "/api/v7/shop/home": 1
+          },
+          "php_inflight": 0,
+          "observed_after_probe_pending_network_requests": 0,
+          "gateway_error_count": 0
+        }
+      }
+    ],
+    "automatic_response": {
+      "request_id": "2498.87",
+      "path": "/assets/img/favicon/favicon.ico",
+      "status": 200,
+      "content_type": "image/vnd.microsoft.icon",
+      "mime_type": "image/vnd.microsoft.icon",
+      "body_bytes": 7522,
+      "body_sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+      "capture": "CDP_NETWORK_GET_RESPONSE_BODY",
+      "base64_encoded_in_CDP": true
+    },
+    "diagnostic_fetch_performed": false,
+    "teardown_observation": {
+      "status": "PASS",
+      "started_utc": "2026-12-06T00:01:58.777750+00:00",
+      "finished_utc": "2026-12-06T00:01:59.000469+00:00",
+      "deadline_seconds": 25,
+      "elapsed_ms": 222.725,
+      "polls": 4,
+      "observations": {
+        "dom": {
+          "feed_error_present": false,
+          "feed_settled": true,
+          "fonts_loaded": true,
+          "image_audit": {
+            "acceptance_gate": false,
+            "eager_or_auto_pending": 0,
+            "lazy_pending": 1,
+            "missing_resource_timing_means": "UNKNOWN_NOT_PROOF_OF_NO_REQUEST",
+            "pending": 1,
+            "pending_rows": [
+              {
+                "complete": false,
+                "completed_resource_timing_entries": 0,
+                "declared_source_present": true,
+                "loading": "lazy",
+                "natural_width_positive": false,
+                "path": "/assets/img/logo-text-light.webp",
+                "same_origin": true,
+                "source_selected": false,
+                "request_start_observed_after_probe": false,
+                "request_start_before_probe": "UNKNOWN_THIS_PHASE_DOES_NOT_RECONSTRUCT_PRIOR_EVENTS"
+              }
+            ],
+            "rows_truncated": false,
+            "total": 19
+          },
+          "images_complete": false,
+          "native_home_heading": true,
+          "native_resource_completed": {
+            "/api/v7/shop/home": true,
+            "/api/v7/shop/me": true,
+            "/api/v7/shop/tree": true
+          }
+        },
+        "native_gateway_completed_200": {
+          "/api/v7/shop/me": 1,
+          "/api/v7/shop/tree": 1,
+          "/api/v7/shop/home": 1
+        },
+        "php_inflight": 0,
+        "observed_after_probe_pending_network_requests": 0,
+        "gateway_error_count": 0
+      },
+      "extra_application_requests": 0,
+      "dom_mutations": 0,
+      "fixed_sleep_before_probe": false,
+      "all_DOM_images_complete_is_acceptance_gate": false,
+      "image_observation_scope": "Diagnostic only; no full visual acceptance and no inferred lazy cause for prior002.",
+      "scope": "Only observe the original guest boot and completed writes before closing the browser; not full storefront acceptance."
+    },
+    "browser_close_started_utc": "2026-12-06T00:01:59.009375+00:00",
+    "browser_close_finished_utc": "2026-12-06T00:01:59.478493+00:00",
+    "gateway_requests": 51,
+    "gateway_errors": [],
+    "native_fatal_requests": 0,
+    "guest_postconditions": {
+      "users": 0,
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0,
+      "mail_accepted": 0,
+      "expected_prebrowser_denials": 2,
+      "new_browser_mail_events": 0,
+      "auth_policy_fixture": false,
+      "guard_access_table_families_absent": true,
+      "accepted_commerce_table_exceptions": [
+        "vs_dash_shop_case",
+        "vs_dash_shop_note"
+      ]
+    },
+    "cleanup": {
+      "native": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      },
+      "browser_closed": true,
+      "browser_details": {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      },
+      "staging_removed": true,
+      "completed": true
+    },
+    "namespace_cleanup": {
+      "residual_processes_before_cleanup": 0,
+      "forced_kill_count": 0,
+      "remaining_processes": 0
+    }
+  },
+  "diagnostic_image_observation": {
+    "observed_in_003": {
+      "complete": false,
+      "completed_resource_timing_entries": 0,
+      "declared_source_present": true,
+      "loading": "lazy",
+      "natural_width_positive": false,
+      "path": "/assets/img/logo-text-light.webp",
+      "same_origin": true,
+      "source_selected": false,
+      "request_start_observed_after_probe": false,
+      "request_start_before_probe": "UNKNOWN_THIS_PHASE_DOES_NOT_RECONSTRUCT_PRIOR_EVENTS"
+    },
+    "image_counts": {
+      "total": 19,
+      "pending_lazy": 1,
+      "pending_eager_or_auto": 0
+    },
+    "interpretation": "One native lazy image has no selected currentSrc, no completed timing entry and no request-start observed after the favicon probe. Earlier request-start is UNKNOWN; no failure/absence/002cause is inferred.",
+    "full_visual_acceptance": false
+  },
+  "environment": {
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "php": "8.3.6",
+    "network_namespace": {
+      "status": "PASS",
+      "different_from_dispatcher": true,
+      "interfaces": [
+        "lo"
+      ],
+      "loopback_up": true,
+      "non_loopback_interfaces": 0,
+      "default_routes": 0,
+      "routes_loopback_only": true,
+      "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+      "namespace_fingerprint": "9e4016245c30d30bd16f962d2b175805c6468f5d906961c661c66c4f57cece31",
+      "inherited_environment_keys": [
+        "LANG",
+        "LC_ALL",
+        "PATH",
+        "PYTHONDONTWRITEBYTECODE"
+      ]
+    },
+    "started_utc": "2026-12-06T00:01:44.942832+00:00",
+    "finished_utc": "2026-12-06T00:02:00.221759+00:00"
+  },
+  "combined_evidence": {
+    "metric_proof": "001:10variants88stepsPASS",
+    "favicon_proof": "003:4targetsteps+1teardownstepPASS",
+    "selected_total_steps": 93,
+    "historical001_status": "BLOCKED_PRESERVED",
+    "historical002_status": "BLOCKED_PRESERVED",
+    "named_metric_databases": 10,
+    "guest_databases_distinct_fingerprints": 3,
+    "total_fresh_workloads": 13,
+    "one_full_application_integration_run_claimed": false
+  },
+  "remaining_runtime_work_in_requested_scope": [],
+  "limitations": [
+    "Full application metrics remain UNAVAILABLE_UNCHANGED; module source contracts do not prove installed P59 producer integration.",
+    "Original access policy, green theme, visual references and Timeweb admission remain open; no new tests of these were performed.",
+    "Historical QA747/8 order/login regressions were not repeated."
+  ],
+  "actions_by_reviewer": {
+    "application_or_runtime_executions": 0,
+    "remote_dispatches": 0,
+    "installs": 0,
+    "timeweb_actions": 0,
+    "external_delivery": 0
+  }
+}

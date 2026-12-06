@@ -1,0 +1,241 @@
+{
+  "schema": "qa7422.auth-static-review/v1",
+  "direction": 6,
+  "agent": "/root/qa22_auth",
+  "status": "PASS",
+  "scope": "STATIC_AUTH_AND_SESSION_ONLY",
+  "runtime_status": "NOT_OBSERVED",
+  "execution_gate": "BLOCKED_NEW_CALLER_AV_REQUIRED",
+  "started_utc": "2026-12-06T09:58:48Z",
+  "reviewed_utc": "2026-12-06T10:05:27Z",
+  "reviewed_msk": "2026-12-06 13:05:27 MSK",
+  "environment": "Private GitHub connector, full blob reads and independent UTF-8/SHA256/Git-blob calculations in memory; no local filesystem or source execution",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_private_observed": true,
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "caller_source_commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
+  "caller_files_sha256": "fefe83938cde813f97df48fa8ce30d5b33d8fd4985b3df098ecc166fab86cd56",
+  "full_read_input_count": 40,
+  "checks": [
+    {
+      "id": "AUTH-01",
+      "status": "PASS",
+      "claim": "Accepted package/manifest/candidate/auth source pins preserved; forty full files read and hashed without execution.",
+      "evidence": [
+        "package/MANIFEST.json",
+        "package/baseline/candidate/CANDIDATE-PINS.json",
+        "INPUT-PINS.json"
+      ]
+    },
+    {
+      "id": "AUTH-02",
+      "status": "PASS",
+      "claim": "Exactly one publication actor: users.id32002, role=user, account_type=private, active, verified contact. Staff32003 moderator is a separate native P59 viewer after publication, not a second publisher.",
+      "evidence": [
+        "package/CURRENT-SCENARIO-CONTRACT.json",
+        "package/overlay/qa20/schema/schema_runtime.py:183-250",
+        "package/runtime/adsrc_worker.py:316-326"
+      ]
+    },
+    {
+      "id": "AUTH-03",
+      "status": "PASS",
+      "claim": "Accepted synthetic fixture retains setup_mode=0, sec_dev_code=0, sec_sms=off, dash.iso=true; worker hashes policy before/after schema and after scenario. No new role/access change introduced. Default new-device owner challenge remains outside this accepted fixture.",
+      "evidence": [
+        "package/baseline/environment/synthetic-fixture-supplement.sql",
+        "package/baseline/environment/linux_flow.py:300-338",
+        "package/runtime/adsrc_worker.py:67-73,280-284"
+      ]
+    },
+    {
+      "id": "AUTH-04",
+      "status": "PASS",
+      "claim": "Both profile/session directories are fresh; native customer form -> privacy checkbox -> own six-digit local OTP -> /market/ -> authenticated /shop/me. No preseeded sessions or injected uid.",
+      "evidence": [
+        "package/baseline/qa748_case_helpers.py:46-65",
+        "package/baseline/environment/linux_flow.py:315-327"
+      ]
+    },
+    {
+      "id": "AUTH-05",
+      "status": "PASS",
+      "claim": "Native guest-auth POST uses same-session CSRF and same-origin; email OTP is HMAC-bound to session and target, one-time, expires and attempts limited; login rotates session and CSRF. Adapter byte identity credited from independently decoded pinned archive, with direct excerpts reviewed.",
+      "evidence": [
+        "COPY/api/v7/lk-enter.php:19-45",
+        "COPY/api/v7/lk-enter-lib.php:39-98,124-145",
+        "archive-credit:VsPublicAuthAdapter.php"
+      ]
+    },
+    {
+      "id": "AUTH-06",
+      "status": "PASS",
+      "claim": "Photo/draft/publish all use the same customer Browser object and credentials=same-origin. Current DOM CSRF token is required as64 lower-hex chars; exact HTTPS Origin and native csrfCheck remain enforced.",
+      "evidence": [
+        "package/overlay/qa20/browser_probe.py:184-236",
+        "package/baseline/sources/api/v7/lk-addad.php:17-29",
+        "COPY/bootstrap.php:128-162"
+      ]
+    },
+    {
+      "id": "AUTH-07",
+      "status": "PASS",
+      "claim": "Native vslUid derives identity from session. Active user lock, verified email and publication consent remain required; photo/draft/listing SQL ownership checks use that uid. P/D/A are not caller-selected owner IDs.",
+      "evidence": [
+        "COPY/api/v7/_lk_common.php:249-257",
+        "package/baseline/sources/lib/listings/VsListingForm.php:26-35,204-214,263-304",
+        "package/baseline/sources/lib/listings/VsListingPublish.php:111-180"
+      ]
+    },
+    {
+      "id": "AUTH-08",
+      "status": "PASS",
+      "claim": "Moderator uses separate fresh browser, actual random password + native own OTP through /admin2/api/login. Fresh synthetic pass and policy acknowledgement are existing fixture inputs; today retains native guard/role/2FA checks.",
+      "evidence": [
+        "package/baseline/qa748_case_helpers.py:67-85",
+        "COPY/api/v7/admin-login.php",
+        "COPY/lib/dash/VsDashAccess.php:72-107,211-228",
+        "archive-credit:qa72-synthetic.sql",
+        "COPY/lib/dash/VsDash.php:65-83"
+      ]
+    },
+    {
+      "id": "AUTH-09",
+      "status": "PASS",
+      "claim": "Native site cookie vssid and admin cookie vs_adm use distinct session storage and browser profiles. Actual admin cookie Path=/, Secure/HttpOnly/SameSite=Strict; bridge permits / or /admin2. Do not copy stale header comment Path=/admin2 as a runtime observation.",
+      "evidence": [
+        "COPY/bootstrap.php:128-162",
+        "COPY/lib/dash/VsAdminGuard.php:74-104",
+        "COPY/lib/dash/VsAdminSessionBridge.php:81-130",
+        "package/baseline/environment/linux_flow.py:315-327"
+      ]
+    },
+    {
+      "id": "AUTH-10",
+      "status": "PASS",
+      "claim": "Local FIFO allows exactly auth_code/customer and login_code/staff, owns paths, no TCP relay/spool. OTP resides in RAM and is consumed; PASS requires exactly one completed native login delivery per actor.",
+      "evidence": [
+        "package/baseline/environment/mail_receiver.py:1-35,74-95",
+        "package/baseline/environment/native-observer.php:29-114",
+        "package/runtime/adsrc_worker.py:76-88"
+      ]
+    },
+    {
+      "id": "AUTH-11",
+      "status": "PASS",
+      "claim": "Helper and caller reject secret-bearing report fields; Browser drains metadata without cookie/headers/POST bodies, errors are bounded categories; observer records auth booleans and pinned include paths, not sessions/OTP. Screenshots are restricted to synthetic source card.",
+      "evidence": [
+        "package/baseline/qa748_case_helpers.py:204-213",
+        "package/baseline/webdriver.py:150-164,203-231",
+        "package/baseline/environment/native-observer.php:124-147",
+        "caller/caller.py:29-34,84-88,281-290"
+      ]
+    },
+    {
+      "id": "AUTH-12",
+      "status": "PASS",
+      "claim": "Caller token stays in outer GitHub control plane; token is absent from scenario child_env. No run, auth request, role change or secret was created/read during this static review.",
+      "evidence": [
+        "caller/caller.py:260-267",
+        "this_review_method"
+      ]
+    }
+  ],
+  "actors": {
+    "publication": {
+      "id": 32002,
+      "role": "user",
+      "account_type": "private",
+      "status": "active",
+      "email_verified": true,
+      "session": "native_customer",
+      "requests": [
+        "photo",
+        "draft",
+        "publish"
+      ],
+      "count_each": 1
+    },
+    "p59_viewer": {
+      "id": 32003,
+      "role": "moderator",
+      "active": true,
+      "session": "separate_native_staff",
+      "native_password_and_own_otp": true,
+      "publication_requests": 0
+    },
+    "background_fixture_identity32001": "Existing synthetic company/shop data retained; not ADSRC actor"
+  },
+  "roles_and_policy": {
+    "native_sources_changed": 0,
+    "qa22_role_changes": 0,
+    "fixture_policy": {
+      "setup_mode": "0",
+      "sec_dev_code": "0",
+      "sec_sms": "off",
+      "feature.dash.iso": true
+    },
+    "default_device_owner_challenge_accepted": false,
+    "pass": {
+      "synthetic": true,
+      "seconds_from_fixture_creation": 3600,
+      "sections": [
+        "shop_orders"
+      ],
+      "today_native_guard_exception": true
+    },
+    "ack_version": "pol-2026-10-17"
+  },
+  "session_and_csrf": {
+    "same_customer_profile_for_all_three_mutations": true,
+    "session_seeded": false,
+    "site_cookie": "vssid",
+    "admin_cookie": "vs_adm",
+    "actual_admin_cookie_path": "/",
+    "cookie_secure": true,
+    "cookie_httponly": true,
+    "cookie_samesite": "Strict",
+    "admin_cookie_gc_maxlifetime_seconds": 43200,
+    "staff_login_code_ttl_seconds": 600,
+    "staff_pending_password_ttl_seconds": 900,
+    "staff_login_scope_hours": 12,
+    "csrf": "native random32bytes lowerhex, session bound and login rotated; current DOM value only",
+    "origin": "exact https://HTTP_HOST",
+    "staff_profile_not_shared_with_customer": true
+  },
+  "preserved_boundaries": [
+    "No active workflow/activation/claim authored",
+    "No SQL or native application request executed",
+    "No auth sessions seeded",
+    "No real data, real secrets, external delivery or payments",
+    "ACT and GROWTH not executed",
+    "Timeweb HOLD"
+  ],
+  "coverage_limits": [
+    "This review does not prove a future native login succeeded.",
+    "No negative-auth requests were made; guard preservation is static evidence.",
+    "No accepted CGI/browser probe repeated.",
+    "Archive adapter full-byte decoding is credited to direction2; this direction reviewed the supplied exact contract excerpts and rehashed its immutable inventory record.",
+    "Actual log secrecy and receipt counts must be verified from the one future attempt."
+  ],
+  "blockers": [],
+  "future_block_conditions": [
+    "Native form/CSRF/origin/session mismatch: stop once, preserve bounded cause; no manual session injection.",
+    "Unexpected sender/recipient/OTP count or output privacy failure: BLOCKED, no retry.",
+    "P59 guard/role failure: preserve native refusal; do not broaden role or change sec_dev_code/setup_mode.",
+    "New caller scan or other root gates incomplete: do not activate."
+  ],
+  "base_av": "Accepted owner attestation for unchanged355 files; local raw Kaspersky log not read by this reviewer.",
+  "new_caller_av": "Pending; no launch authorized by this static PASS",
+  "next_owner": "/root, then controlling Codex for exact final caller AV",
+  "next_action": "Credit this exact package auth review; if caller changes, compare token/child-env/privacy blocks; await final new-file AV before one allowed activation.",
+  "new_runs": 0,
+  "source_execution": 0,
+  "sql_execution": 0,
+  "ref_updates": 0,
+  "Timeweb": "HOLD"
+}

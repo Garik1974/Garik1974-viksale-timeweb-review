@@ -1,0 +1,315 @@
+{
+  "schema": "qa7422.postrun-outcome/v1",
+  "status": "BLOCKED",
+  "reason": "INSTALLED_COMPONENT_UNTRUSTED",
+  "scope": "INDEPENDENT_PRIMARY_ARTIFACT_CLASSIFICATION",
+  "reviewer": "/root/qa22_outcome",
+  "reviewed_utc": "2026-12-06T10:36:22Z",
+  "reviewed_msk": "2026-12-06T13:36:22.000+03:00",
+  "review_environment": "PRIVATE_GITHUB_READS_AND_IN_MEMORY_HASHING_NO_EXECUTION",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_private": true,
+  "branch": "qa74-22-adsrc-20261206-001",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "caller_source_commit": "61346436d844a32c8375da3a960635206acd89de",
+  "caller_files_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+  "run": {
+    "id": 47638566450,
+    "run_attempt": 1,
+    "event": "push",
+    "head_sha": "7c3a112f07ef2053a140a1910f075498dda404a8",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-12-06T10:27:48Z",
+    "run_started_at": "2026-12-06T10:27:48Z",
+    "updated_at": "2026-12-06T10:28:06Z",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47638566450",
+    "created_started_msk": "2026-12-06T13:27:48+03:00",
+    "updated_msk": "2026-12-06T13:28:06+03:00",
+    "updated_at_is_not_a_separate_run_completed_at_field": true
+  },
+  "job": {
+    "id": 146047406008,
+    "status": "completed",
+    "conclusion": "failure",
+    "started_at": "2026-12-06T10:27:51Z",
+    "completed_at": "2026-12-06T10:28:05Z",
+    "started_msk": "2026-12-06T13:27:51+03:00",
+    "completed_msk": "2026-12-06T13:28:05+03:00",
+    "runner_labels": [
+      "ubuntu-24.04"
+    ],
+    "exit_code": 2,
+    "exit_proof": "Decoded actual job log and bootstrap caller_exit2"
+  },
+  "safe_actual_log_excerpt": [
+    "2026-12-06T10:28:04.2008199Z {\"schema\": \"qa7422.bootstrap/v1\", \"status\": \"BLOCKED\", \"entry_calls\": 1, \"checkout_created\": true, \"installations\": 0, \"dependency_downloads\": 0, \"Timeweb\": \"HOLD\", \"reason\": \"INSTALLED_COMPONENT_UNTRUSTED\", \"published_commit\": \"e9a7cbbbfab8fcd466d6bfe36d5b39987bb07064\", \"cleanup_confirmed\": true, \"caller_exit\": 2, \"owned_checkout_removed\": true, \"bootstrap_receipt_commit\": \"6eabfed015fbd2bfc9bb6cae13fc425edff36e33\"}",
+    "2026-12-06T10:28:04.2136184Z ##[error]Process completed with exit code 2."
+  ],
+  "actual_image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "expected_image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "image_fields_match": true,
+  "commit_chain": {
+    "activation": "7c3a112f07ef2053a140a1910f075498dda404a8",
+    "claim": "a84cfaa9b2c344dbe9d9a35f2a98b3e9c18adb95",
+    "caller_result": "e9a7cbbbfab8fcd466d6bfe36d5b39987bb07064",
+    "bootstrap_receipt": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+    "parents_independently_read_and_exact": true
+  },
+  "attempt": {
+    "run_count_in_execution_branch": 1,
+    "claim": {
+      "attempt": 1,
+      "checkout_commit": "7c3a112f07ef2053a140a1910f075498dda404a8",
+      "claimed_utc": "2026-12-06T10:27:56.759792+00:00",
+      "consumed_even_if_blocked": true,
+      "request_id": "qa7421-adsrc-qa7422-001",
+      "run_id": "47638566450",
+      "schema": "qa7422.single-attempt-claim/v1"
+    },
+    "attempt_consumed": true,
+    "entry_calls": 1,
+    "entry_exit": 2,
+    "runtime_launches": 0,
+    "new_diagnostic_runs": 0,
+    "retry_permitted": false
+  },
+  "classification": {
+    "application_business_result": "NOT_OBSERVED",
+    "not_a_measured_product_FAIL": true,
+    "phase": "ENTRY.component_paths BEFORE OUTPUT_ROOT_AND_COORDINATOR_LAUNCH",
+    "failure_is_installed_component_trust_guard": true,
+    "failed_component_name": null,
+    "failed_ancestor_path": null,
+    "actual_uid": null,
+    "actual_mode": null,
+    "which_trust_predicate_failed": "NOT_RECORDED",
+    "source": "The exact guard only emits INSTALLED_COMPONENT_UNTRUSTED; neither safe log nor caller/boot receipts disclose failing name/path/UID/mode."
+  },
+  "guard_contract": {
+    "components": [
+      {
+        "name": "php_cli",
+        "source_path": "/usr/bin/php8.3"
+      },
+      {
+        "name": "php_cgi",
+        "source_path": "/usr/bin/php-cgi8.3"
+      },
+      {
+        "name": "mysql",
+        "source_path": "/usr/bin/mysql"
+      },
+      {
+        "name": "mysqld",
+        "source_path": "/usr/sbin/mysqld"
+      },
+      {
+        "name": "openssl",
+        "source_path": "/usr/bin/openssl"
+      },
+      {
+        "name": "chrome",
+        "source_path": "/usr/bin/google-chrome"
+      },
+      {
+        "name": "chromedriver",
+        "source_path": "/usr/bin/chromedriver"
+      },
+      {
+        "name": "python",
+        "source_path": "/usr/bin/python3"
+      },
+      {
+        "name": "sudo",
+        "source_path": "/usr/bin/sudo"
+      },
+      {
+        "name": "unshare",
+        "source_path": "/usr/bin/unshare"
+      },
+      {
+        "name": "Xvfb",
+        "source_path": "/usr/bin/Xvfb"
+      },
+      {
+        "name": "xvfb-run",
+        "source_path": "/usr/bin/xvfb-run"
+      },
+      {
+        "name": "xauth",
+        "source_path": "/usr/bin/xauth"
+      },
+      {
+        "name": "ip",
+        "source_path": "shutil.which('ip', path=entry.ENV['PATH']); actual selected path not recorded"
+      }
+    ],
+    "target_count": 14,
+    "existence_required": "nonempty absolute existing executable file",
+    "alternatives_symlinks_allowed_at_supplied_path": true,
+    "canonical_target_and_ancestors": "lstat: no symlink, uid0, mode &0o022 ==0",
+    "source_entry_sha256": "269c06123ac9e329b77e46ec3fffd89e23299c20a576dd987f00600f05151322",
+    "entry_at_activation_byte_equal_accepted": true,
+    "component_version_commands_not_reached": true,
+    "CGI_module_runtime_gate_not_reached": true
+  },
+  "early_missing_receipts": {
+    "observed_run_files": [
+      "QA7422-CALLER.json",
+      "QA7422-BOOTSTRAP.json"
+    ],
+    "primary_files_array": [],
+    "missing": [
+      "QA7421-ENTRY.json",
+      "QA7421-EXECUTION.json",
+      "adsrc/QA7417-ADSRC.json",
+      "adsrc/ADSRC-NATIVE-RESULT.json",
+      "adsrc/ADSRC-source-card-before.png",
+      "adsrc/ADSRC-source-card-after.png"
+    ],
+    "explanation": "entry sets out=None; component_paths() at line186 precedes output allocation lines213–220 and coordinator Popen231. Finally writes QA7421-ENTRY only if out exists. Thus failure at this guard produces bounded stdout only; caller preserves it and result remains BLOCKED.",
+    "unexpected_loss_of_completed_native_measurement": false
+  },
+  "native_operations": {
+    "multipart": 0,
+    "draft": 0,
+    "publish": 0,
+    "native_login": 0,
+    "SQL": 0,
+    "API_P59": 0,
+    "DOM_P59": 0,
+    "browser_launch": 0,
+    "basis": "NOT_REACHED by immutable entry control flow plus measured runtime_launches0; not fabricated SQL row measurements."
+  },
+  "cleanup": {
+    "original_request_restored": true,
+    "caller_runtime_cleanup_confirmed": true,
+    "bootstrap_cleanup_confirmed": true,
+    "owned_checkout_created": true,
+    "owned_checkout_removed": true,
+    "inner_runtime": "NOT_ALLOCATED",
+    "own_DB_browser_profiles_CGI_temp": "NOT_ALLOCATED_NOT_TORN_DOWN",
+    "limits": "This proves outer checkout cleanup; does not claim measured shutdown of nonexistent inner DB/CGI/browser processes."
+  },
+  "antivirus": {
+    "new_receipt_commit": "2dec93ec7921f4010dc5533b99f7037e90ae6868",
+    "new_receipt_sha256": "6bc14be103b28977ea3ad241ae205e5d8ae2831e9430bf3326273dc51811df19",
+    "status": "CLEAN",
+    "scanner": {
+      "name": "Kaspersky CLI",
+      "version": "21.27.6.532",
+      "installed": true,
+      "signature": "Valid Kaspersky signature (reported)",
+      "definitions": "2026-12-06 08:55 MSK (reported)"
+    },
+    "scope": "NEW_CALLER_FILES_ONLY",
+    "scan_started_utc": "2026-12-06T10:20:10Z",
+    "scan_finished_utc": "2026-12-06T10:20:12Z",
+    "processed": 10,
+    "ok": 10,
+    "exit_code": 0,
+    "threats": 0,
+    "suspicious": 0,
+    "skipped": 0,
+    "errors": 0,
+    "owner_attestation": true,
+    "raw_local_log_independently_read": false,
+    "installed_runtime_binaries_scanned": false,
+    "previous_NEW_AV_missing_status": "HISTORICAL_SUPERSEDED_BY_CONFIRMED_NEW_SCAN",
+    "current_blocker": "INSTALLED_COMPONENT_UNTRUSTED"
+  },
+  "source_integrity": {
+    "old_blobs": 2086,
+    "old_unchanged": true,
+    "caller10_unchanged": true,
+    "workflow_alias_blob": "209fa3925e62e9e0b460cc79d9e72908d2a6bb8e",
+    "expected_workflow_alias_blob": "209fa3925e62e9e0b460cc79d9e72908d2a6bb8e"
+  },
+  "primary_pins": [
+    {
+      "path": "reviews/qa74-22-20261206/execution/ATTEMPT-CLAIM.json",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 273,
+      "sha256": "8853196f8888e079b07c161aa60a3306ce2f5460c944d805a4700f94e7a34efc",
+      "git_blob": "45a37645f1be8a28f97a67086dda5e04a089dc04",
+      "blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/execution/run-47638566450-attempt-1/QA7422-CALLER.json",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 1609,
+      "sha256": "feaad853a8d28c1f2776d83455f3c1fd92d536c96dea408e64640754e7c42aa2",
+      "git_blob": "ed496adbe4d7aaf178457d02a1307a6e9c191ce1",
+      "blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/execution/run-47638566450-attempt-1/QA7422-BOOTSTRAP.json",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 375,
+      "sha256": "f9c5beeb662eb08dd88d022602bf27b522c4334de7de585e44bad958d103b915",
+      "git_blob": "87ed94a7ee36ccddfb2f7fc8f8cdbe522c5eddb8",
+      "blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/entry.py",
+      "revision": "7c3a112f07ef2053a140a1910f075498dda404a8",
+      "bytes": 18797,
+      "sha256": "269c06123ac9e329b77e46ec3fffd89e23299c20a576dd987f00600f05151322",
+      "git_blob": "10d4cd8f3c44b16b185151b01fca83b477eee138",
+      "blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/antivirus/AV-RECEIPT.json",
+      "revision": "2dec93ec7921f4010dc5533b99f7037e90ae6868",
+      "bytes": 3394,
+      "sha256": "6bc14be103b28977ea3ad241ae205e5d8ae2831e9430bf3326273dc51811df19",
+      "git_blob": "5530c01f6aaa1a7ccb7d7cefed081a0407427c70",
+      "blob_exact": true
+    }
+  ],
+  "next_input": {
+    "type": "SEPARATE_READ_ONLY_INSTALLED_COMPONENT_METADATA_RECEIPT",
+    "owner": "Root integrator in separately specified read-only diagnostic scope",
+    "requested_for_each_target": [
+      "component name and literal configured path",
+      "actual ip resolution using same fixed PATH",
+      "canonical resolved path and existence/executable status",
+      "lstat kind/UID/GID/mode and symlink flag for canonical target and every checked ancestor",
+      "exact failing predicate, phase, actual image metadata and timestamp",
+      "ownership and cleanup receipt only for diagnostic-owned output resources"
+    ],
+    "excluded": [
+      "ADSRC retry",
+      "SQL",
+      "multipart/draft/publish",
+      "browser/CGI execution",
+      "installs/downloads",
+      "substitution",
+      "chmod/chown or relaxed owner/path guards",
+      "Timeweb writes"
+    ],
+    "execution_by_this_review": false
+  },
+  "reviewer_actions": {
+    "reads_only_plus_two_report_files": true,
+    "project_execution": 0,
+    "new_diagnostic_runs": 0,
+    "refs_updated": 0,
+    "write_scope": "reviews/qa74-22-20261206/outcome-review/POSTRUN-OUTCOME.md/json",
+    "raw_logs_published": false
+  },
+  "Timeweb": "HOLD"
+}

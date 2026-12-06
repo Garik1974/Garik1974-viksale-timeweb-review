@@ -1,0 +1,23 @@
+{
+  "schema": "qa7422.activation/v1",
+  "execution_authorized": true,
+  "owner_authorization": "Разрешаю ADSRC",
+  "branch": "qa74-22-adsrc-20261206-001",
+  "caller_source_commit": "61346436d844a32c8375da3a960635206acd89de",
+  "caller_files_sha256": "78efb548e49f16f34b45af0a5fda3aa801e147aba30ad1aece1b42df605b468e",
+  "caller_acceptance_commit": "14cf5cd68a089c8549b7f910657e59e7a58b45a0",
+  "caller_acceptance_path": "reviews/qa74-22-20261206/integration/CALLER-ACCEPTANCE.json",
+  "caller_acceptance_sha256": "e9c95b06d367f494a2164f4b8a54bca5c8dd44cbff5acb076bfc53680e4ca75a",
+  "antivirus_receipt_commit": "2dec93ec7921f4010dc5533b99f7037e90ae6868",
+  "antivirus_receipt_path": "reviews/qa74-22-20261206/antivirus/AV-RECEIPT.json",
+  "antivirus_receipt_sha256": "6bc14be103b28977ea3ad241ae205e5d8ae2831e9430bf3326273dc51811df19",
+  "antivirus_inventory": {
+    "commit": "72feadeafb6ac8bcf9dde7939ef89f14126c3ffc",
+    "path": "reviews/qa74-22-20261206/inventory-review/NEW-CALLER-SCAN-SCOPE.json",
+    "sha256": "b44b1d87f4062fd77d8bec4fd860b30eab3ab7fd738f8893f1ed00f5190b442b"
+  },
+  "request_id": "qa7421-adsrc-qa7422-001",
+  "one_attempt": true,
+  "template_only": false,
+  "note": "Root activates exactly one owner-authorized ADSRC after all12 static directions and both installed-antivirus receipts. No repeat. Immutable source/caller/workflow bytes unchanged."
+}

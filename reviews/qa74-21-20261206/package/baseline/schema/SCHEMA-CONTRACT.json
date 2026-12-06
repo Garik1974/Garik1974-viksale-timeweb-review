@@ -1,0 +1,1363 @@
+{
+  "schema": "viksale.qa7417.ads-source-schema-contract/v1",
+  "prepared_utc": "2026-12-06T05:13:07.763763+00:00",
+  "status": "PREPARED_NOT_EXECUTED",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "qa7415_full_raw_text_available": false,
+  "contract_basis": "Pinned source reconstruction plus parent-approved QA74-15 parameters; not a current production DDL claim",
+  "sql_files": [
+    {
+      "path": "00-users-account-type.sql",
+      "bytes": 287,
+      "sha256": "05eb97dc960bf119420367ac18739dd9109f8e71257997be07f8117391148cf6"
+    },
+    {
+      "path": "01-ads-historical.sql",
+      "bytes": 2599,
+      "sha256": "14b6fea66d000ab91dca4d00df905873853d72fa0ec1f4e7da7548a152ef6aed"
+    },
+    {
+      "path": "02-lookups-test-fixture.sql",
+      "bytes": 1385,
+      "sha256": "e50dc99e4d426d024f70154ec18e85dd60a0d150b3ab209eb857a01146fa2444"
+    },
+    {
+      "path": "03-native-publication-tables.sql",
+      "bytes": 3075,
+      "sha256": "58d98dffcb83b206d6368528e4749df02e895cdd352a4c4c1f5c8e50daed73e2"
+    },
+    {
+      "path": "04-legal-editions.sql",
+      "bytes": 2050,
+      "sha256": "1a6b6805e41f63038ccabc46452b385a772bb4854128a95a0313d06709ccbb78"
+    },
+    {
+      "path": "05-synthetic-inputs.sql",
+      "bytes": 815,
+      "sha256": "52ad51d920a0581fe133c696579b4a16740c5bd90e63cba53662c78d07453437"
+    }
+  ],
+  "fixture_file": {
+    "path": "FIXTURE-INPUTS.json",
+    "bytes": 2409,
+    "sha256": "7a8adf93595dbcf788fcdd14cb6afd93166bb35a3162dc002ceb12dcb41cd5c1"
+  },
+  "new_tables": {
+    "ads": {
+      "columns": [
+        "id",
+        "user_id",
+        "category_id",
+        "city_id",
+        "title",
+        "description",
+        "price",
+        "status",
+        "hidden",
+        "views",
+        "created_at",
+        "updated_at",
+        "published_at",
+        "expires_at",
+        "social_ok",
+        "social_ok_at",
+        "unpublished_at",
+        "loc_city_id",
+        "loc_city",
+        "loc_address",
+        "loc_street",
+        "loc_house",
+        "loc_district",
+        "loc_metro",
+        "loc_lat",
+        "loc_lng",
+        "loc_pub_lat",
+        "loc_pub_lng",
+        "loc_visibility",
+        "loc_service",
+        "loc_zones",
+        "loc_address_id"
+      ],
+      "basis": "HISTORICAL_EXACT_CREATE_WITH_NEXT_ID_OPTION_OMITTED"
+    },
+    "categories": {
+      "columns": [
+        "id",
+        "parent_id",
+        "name",
+        "slug",
+        "sort",
+        "active"
+      ],
+      "basis": "TEST_FIXTURE_ONLY; names/DATA_TYPE/nullability/key existence supported by AP008; lengths/defaults/unsigned proposed"
+    },
+    "cities": {
+      "columns": [
+        "id",
+        "name",
+        "lat",
+        "lng"
+      ],
+      "basis": "TEST_FIXTURE_ONLY; selected vsLocCity query"
+    },
+    "geo_cities": {
+      "columns": [
+        "id",
+        "country_id",
+        "name",
+        "status",
+        "suggest_off"
+      ],
+      "basis": "TEST_FIXTURE_ONLY; selected vsLocBindCity query"
+    },
+    "geo_countries": {
+      "columns": [
+        "id",
+        "status"
+      ],
+      "basis": "TEST_FIXTURE_ONLY; selected vsLocBindCity join"
+    },
+    "vs_addad_drafts": {
+      "columns": [
+        "id",
+        "user_id",
+        "listing_id",
+        "kind",
+        "data",
+        "created_at",
+        "updated_at"
+      ],
+      "basis": "EXACT_NATIVE_CREATE"
+    },
+    "vs_listing_ext": {
+      "columns": [
+        "listing_id",
+        "user_id",
+        "seller_kind",
+        "limit_key",
+        "item_kind",
+        "price_group",
+        "biz_group",
+        "launch_group",
+        "vehicle_key_hash",
+        "realty_key_hash",
+        "photos_limit",
+        "video_slots_paid",
+        "published_in_launch",
+        "placement_source",
+        "first_published_at",
+        "updated_at"
+      ],
+      "basis": "EXACT_ACCEPTED_NATIVE_CREATE"
+    },
+    "vs_dash_ad_src": {
+      "columns": [
+        "ad_id",
+        "user_id",
+        "net_h",
+        "created_at"
+      ],
+      "basis": "EXACT_NATIVE_CREATE"
+    }
+  },
+  "baseline": {
+    "commerce_archive_sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+    "commerce_ddl_files": 27,
+    "customer_auth_ddl_sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2",
+    "synthetic_supplement_sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b",
+    "reuse_function": "environment/linux_flow.py::bootstrap",
+    "must_run_before_any_auth_or_application_request": true,
+    "no_role_or_security_policy_mutations_by_this_supplement": true
+  },
+  "native_semantics": {
+    "sus_min_feature_key": "feature.dash.sus_min",
+    "required_row_absent": true,
+    "feature_return_type": "bool",
+    "expected_today_effective_min": 0,
+    "historical_function_default_retained": 5,
+    "problems_explicit_min": 6,
+    "native_effective_value_measured_by_schema_helper": false,
+    "vs_dash_cache_required_absent": true,
+    "cache_behavior": "native SELECT/UPSERT exceptions caught; uncached calculation",
+    "cache_ttl_seconds_source_only": 15,
+    "no_cache_flush_wait_or_retry": true
+  },
+  "absent_unselected_tables": [
+    "vs_dash_cache",
+    "vs_addad_photos",
+    "vs_dash_online",
+    "vs_dash_seen_day"
+  ],
+  "event_tables_initially_empty": [
+    "ads",
+    "vs_addad_drafts",
+    "vs_listing_ext",
+    "vs_dash_ad_src"
+  ],
+  "publication_consents_initially_empty": true,
+  "ddl_scope": {
+    "new_tables": 8,
+    "users_new_columns": [
+      "account_type"
+    ],
+    "legal_new_columns": [
+      "effective_at",
+      "summary",
+      "accept_mode",
+      "audience",
+      "notify_started"
+    ],
+    "legal_triggers": [
+      "vs_legal_versions_bu",
+      "vs_legal_versions_bd"
+    ],
+    "new_foreign_keys": 0,
+    "new_checks": 0,
+    "new_act_tables": 0,
+    "no_vspmRelease_execution": true,
+    "no_seeded_ads_drafts_consents_or_source_events": true
+  },
+  "source_readback": [
+    {
+      "file": "AP008_SCHEMA_TARGETED.json",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/schema_targeted/runtime/AP008_SCHEMA_TARGETED.json",
+      "git_blob": "fefe474f5c8b88c7a9c422338f5d44f73e4be7b6",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/schema_targeted/runtime/AP008_SCHEMA_TARGETED.json",
+      "bytes": 37869,
+      "sha256": "5d03fa4d3ab30c38a24077c8bc98af75399e2c5f69662b0a785cb1729d2ec945"
+    },
+    {
+      "file": "VsCitySuggest.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/VsCitySuggest.php",
+      "git_blob": "42f144c34446bbe0cb2bd58d86815eb1cda6201b",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/VsCitySuggest.php",
+      "bytes": 41212,
+      "sha256": "b1deabfcaa005d637e1b41cb434ca29c5e54e63a43e69ec940de100e389d75b7"
+    },
+    {
+      "file": "VsListingForm.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/listings/VsListingForm.php",
+      "git_blob": "e97c071d51e304a3f53f30f4f3be066854256435",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingForm.php",
+      "bytes": 30637,
+      "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366"
+    },
+    {
+      "file": "VsListingPublicationMigration.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/listings/VsListingPublicationMigration.php",
+      "git_blob": "717fec1196fdcf98f1363278b344e44d0ef5c714",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingPublicationMigration.php",
+      "bytes": 5647,
+      "sha256": "c6f3834ba5b9b6d26b5a1cb93f517b6be8a137b4f480960b269fcf5055ab731d"
+    },
+    {
+      "file": "VsListingPublish.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/listings/VsListingPublish.php",
+      "git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingPublish.php",
+      "bytes": 15508,
+      "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c"
+    },
+    {
+      "file": "VsListingRuntime.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/listings/VsListingRuntime.php",
+      "git_blob": "a2a8ede60061837f8a4ad770ce9cf515efc3c41e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingRuntime.php",
+      "bytes": 2494,
+      "sha256": "f342b9e86bddbfbb1f70d940df084f478deeee69642872e17a5e611a6ab8b326"
+    },
+    {
+      "file": "addad_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "29_Форма подачи объявления/1_Файлы_для_сайта/sql/addad_install.sql",
+      "git_blob": "6559536272f4c81533117e4a42c929fca043e75d",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/29_%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%87%D0%B8%20%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/addad_install.sql",
+      "bytes": 4060,
+      "sha256": "8ed037d55566afff2c8181cd30f4f472941d0061b6c4b7d007e78839addccc6e"
+    },
+    {
+      "file": "board_listing_ext.sql",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "revision": "faa78a3097c5f0344766952befcdf0f6eee362c1",
+      "path": "reviews/qa73-main33-continuation-20261205/sources/ddl/release/board_listing_ext.sql",
+      "git_blob": "2d0de3fb34ecad8488e8d4a7d4adbb3df4085fc8",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/faa78a3097c5f0344766952befcdf0f6eee362c1/reviews/qa73-main33-continuation-20261205/sources/ddl/release/board_listing_ext.sql",
+      "bytes": 1934,
+      "sha256": "5c06567e4f5e01518827d38face2d4207b75c4334ccd8ad46e8b441e2f5cdd8b"
+    },
+    {
+      "file": "bootstrap.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "bootstrap.php",
+      "git_blob": "daaea61933308bf40f21d3256cb847e5a0804ded",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3"
+    },
+    {
+      "file": "candidate_pins.json",
+      "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+      "revision": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "path": "candidates/qa74-10-20261206/CANDIDATE-PINS.json",
+      "git_blob": "e3ed430f7ddf88c97885e241458121f0ace09805",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/869d56919c50f5c4c6a6ab443ed977cff8d6d767/candidates/qa74-10-20261206/CANDIDATE-PINS.json",
+      "bytes": 29863,
+      "sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45"
+    },
+    {
+      "file": "common.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "api/v7/_lk_common.php",
+      "git_blob": "52528a40045e8aa420cb4a76d39900747a84f11a",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/_lk_common.php",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e"
+    },
+    {
+      "file": "config59.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/dash/config59.php",
+      "git_blob": "f077ae18a3d0b8a9f6de7d686db0bc3eae64afd0",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/config59.php",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204"
+    },
+    {
+      "file": "dash.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/dash/VsDash.php",
+      "git_blob": "b6998cabc6fc577008be5667b84661fbb4acc5e7",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571"
+    },
+    {
+      "file": "dash59_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+      "git_blob": "cc34305f54416b603d3b0113f5174ae1a52263cd",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/59_%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B4%D0%B0%D1%88%D0%B1%D0%BE%D1%80%D0%B4%20%D0%92%D0%B8%D0%BA%D0%A1%D0%B5%D0%B9%D0%BB%20Admin/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/dash59_install.sql",
+      "bytes": 15805,
+      "sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4"
+    },
+    {
+      "file": "historical-schema-metadata.json",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/preflight/runtime/SCHEMA_METADATA.json",
+      "git_blob": "341dc67ec9963e3bc5e0f827a3f7faa546255fe1",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/AP008_SYNTHETIC_CREATION_20261201/preflight/runtime/SCHEMA_METADATA.json",
+      "bytes": 3532,
+      "sha256": "64d559693e83a83f2bca254d5b84c709a703996e0ab871895d68adc78484b97e"
+    },
+    {
+      "file": "legal_editions_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "49_Согласия при регистрации и рассылки/3_Файлы для сайта/sql/legal_editions_install.sql",
+      "git_blob": "b1f5af2715d8a62707b3e3c6ac96eb8b6600b8af",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/49_%D0%A1%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F%20%D0%BF%D1%80%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B8%20%D1%80%D0%B0%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8/3_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/legal_editions_install.sql",
+      "bytes": 3642,
+      "sha256": "d5ead654096ac860bd901ce56d7bc0e5243f35b358aea067f3884dae2498ec08"
+    },
+    {
+      "file": "lk-addad.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "api/v7/lk-addad.php",
+      "git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-addad.php",
+      "bytes": 6429,
+      "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223"
+    },
+    {
+      "file": "lk-location.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "api/v7/lk-location.php",
+      "git_blob": "c32c8148e86f7aaf7ece5cb23b1c252956b68b76",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-location.php",
+      "bytes": 33851,
+      "sha256": "10c9cf9ddbf8da82c52663c7b701357d2fadbfa3db160adc392cd6e2f0c0b58f"
+    },
+    {
+      "file": "publication-consent.2026-10-10.txt",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/listings/publication-consent.2026-10-10.txt",
+      "git_blob": "9bb054bf3115cdf1fb30f48b95bc0572530c8934",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/publication-consent.2026-10-10.txt",
+      "bytes": 7288,
+      "sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25"
+    },
+    {
+      "file": "registration_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "47_Регистрация — промокод друга и «Бизнес»/1_Файлы_для_сайта/sql/registration_install.sql",
+      "git_blob": "0e9b4b2d07e452994b2ddf24d292633e30d3e696",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/47_%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%E2%80%94%20%D0%BF%D1%80%D0%BE%D0%BC%D0%BE%D0%BA%D0%BE%D0%B4%20%D0%B4%D1%80%D1%83%D0%B3%D0%B0%20%D0%B8%20%C2%AB%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%C2%BB/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/registration_install.sql",
+      "bytes": 5496,
+      "sha256": "ae0df7981ec3d51ad3df7fe1fd9e38f5daf55adecfacbf25a2b90fd06871537a"
+    }
+  ],
+  "runtime_contract": {
+    "api": "schema_runtime.prepare(runtime,database,report,*,legal_reference=Path(...)); schema_runtime.verify(runtime,database)",
+    "database_name_patterns": [
+      "qa746_[0-9a-f]{14}",
+      "qa7417_[0-9a-f]{14}"
+    ],
+    "owned_root_env": "QA7417_OWNED_ROOT",
+    "owned_root_mode": "0700",
+    "runtime_private_dir_must_be_descendant": true,
+    "private_config_and_credentials_never_exported": true,
+    "native_city_flush_cache_under_owned_root": true,
+    "database_transport": "127.0.0.1 only",
+    "no_installs": true,
+    "no_production_data": true,
+    "no_timeweb": true,
+    "cleanup": "worker finally closes all owned browsers/PHP/mail/HTTP/MySQL processes and removes its owned temporary tree; receipts confirm before publish; no cleanup outside owned root",
+    "owned_root_path_pattern": "/tmp/qa743-shop-qa7417-owned-[A-Za-z0-9_-]+/runtime",
+    "owned_outer_mode": "0700",
+    "legal_reference": "Explicit private file under owned outer root, outside runtime.app_root, realpath/no symlinks, owner 0400 (preferred) or 0600; verified then inserted only from memory"
+  },
+  "open_scope": [
+    "GROWTH remains OPEN; no GROWTH schema, event or cron execution",
+    "ACT is not rerun and no ACT table DDL is imported",
+    "No browser listing form or media/upload claim",
+    "Historical ads CREATE does not establish a complete current production schema"
+  ],
+  "source_readback_packaging": "ANALYSIS_ONLY_EXCLUDED_FROM_EXECUTABLE_BUNDLE",
+  "legal_reference": {
+    "type": "ORIGINAL_STATIC_LEGAL_REFERENCE",
+    "bundle_path": "reference/publication-consent.2026-10-10.txt",
+    "repository": "Garik1974/COPY-VikSale",
+    "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "path": "lib/listings/publication-consent.2026-10-10.txt",
+    "git_blob": "9bb054bf3115cdf1fb30f48b95bc0572530c8934",
+    "bytes": 7288,
+    "sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25",
+    "source_analysis_copy": "source-readback/publication-consent.2026-10-10.txt",
+    "copy_to_webroot": false,
+    "included_in_native_product_source_count": false,
+    "receipt_exports": [
+      "type",
+      "version",
+      "bytes",
+      "sha256",
+      "memory_only_statement_sha256"
+    ],
+    "body_may_contain_original_operator_contact_constants": true,
+    "all_source_constants_fictional_claim": false,
+    "approved_parent_resolution": "Preserve QA74-15 canonical edition and its guards; no substitute text, hash, new edition, or body in reports/SQL files",
+    "allowed_file_modes": [
+      "0400",
+      "0600"
+    ]
+  },
+  "expected_column_metadata": {
+    "ads": {
+      "id": {
+        "type": "bigint unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      "user_id": {
+        "type": "bigint unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "category_id": {
+        "type": "int unsigned",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "city_id": {
+        "type": "int unsigned",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "title": {
+        "type": "varchar(200)",
+        "nullable": "NO",
+        "default": "",
+        "extra": ""
+      },
+      "description": {
+        "type": "text",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "price": {
+        "type": "bigint",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "status": {
+        "type": "varchar(16)",
+        "nullable": "NO",
+        "default": "draft",
+        "extra": ""
+      },
+      "hidden": {
+        "type": "tinyint(1)",
+        "nullable": "NO",
+        "default": "0",
+        "extra": ""
+      },
+      "views": {
+        "type": "int unsigned",
+        "nullable": "NO",
+        "default": "0",
+        "extra": ""
+      },
+      "created_at": {
+        "type": "datetime",
+        "nullable": "NO",
+        "default": "CURRENT_TIMESTAMP",
+        "extra": "default_generated"
+      },
+      "updated_at": {
+        "type": "datetime",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "published_at": {
+        "type": "datetime",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "expires_at": {
+        "type": "datetime",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "social_ok": {
+        "type": "tinyint(1)",
+        "nullable": "NO",
+        "default": "0",
+        "extra": ""
+      },
+      "social_ok_at": {
+        "type": "datetime",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "unpublished_at": {
+        "type": "datetime",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_city_id": {
+        "type": "int unsigned",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_city": {
+        "type": "varchar(80)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_address": {
+        "type": "varchar(160)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_street": {
+        "type": "varchar(100)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_house": {
+        "type": "varchar(12)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_district": {
+        "type": "varchar(80)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_metro": {
+        "type": "varchar(80)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_lat": {
+        "type": "decimal(9,6)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_lng": {
+        "type": "decimal(9,6)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_pub_lat": {
+        "type": "decimal(8,5)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_pub_lng": {
+        "type": "decimal(8,5)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_visibility": {
+        "type": "enum('area','street','exact')",
+        "nullable": "NO",
+        "default": "area",
+        "extra": ""
+      },
+      "loc_service": {
+        "type": "enum('none','at_me','city','districts')",
+        "nullable": "NO",
+        "default": "none",
+        "extra": ""
+      },
+      "loc_zones": {
+        "type": "varchar(1200)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "loc_address_id": {
+        "type": "int unsigned",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      }
+    },
+    "categories": {
+      "id": {
+        "type": "int unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      "parent_id": {
+        "type": "int unsigned",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "name": {
+        "type": "varchar(255)",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "slug": {
+        "type": "varchar(255)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "sort": {
+        "type": "int",
+        "nullable": "NO",
+        "default": "0",
+        "extra": ""
+      },
+      "active": {
+        "type": "tinyint",
+        "nullable": "NO",
+        "default": "1",
+        "extra": ""
+      }
+    },
+    "cities": {
+      "id": {
+        "type": "int unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "name": {
+        "type": "varchar(80)",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "lat": {
+        "type": "decimal(9,6)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "lng": {
+        "type": "decimal(9,6)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      }
+    },
+    "geo_cities": {
+      "id": {
+        "type": "int unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "country_id": {
+        "type": "int unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "name": {
+        "type": "varchar(80)",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "status": {
+        "type": "tinyint",
+        "nullable": "NO",
+        "default": "0",
+        "extra": ""
+      },
+      "suggest_off": {
+        "type": "tinyint",
+        "nullable": "NO",
+        "default": "0",
+        "extra": ""
+      }
+    },
+    "geo_countries": {
+      "id": {
+        "type": "int unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "status": {
+        "type": "varchar(16)",
+        "nullable": "NO",
+        "default": "inactive",
+        "extra": ""
+      }
+    },
+    "vs_addad_drafts": {
+      "id": {
+        "type": "bigint unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      "user_id": {
+        "type": "bigint unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "listing_id": {
+        "type": "bigint unsigned",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "kind": {
+        "type": "enum('draft','wholesale_tpl')",
+        "nullable": "NO",
+        "default": "draft",
+        "extra": ""
+      },
+      "data": {
+        "type": "mediumtext",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "created_at": {
+        "type": "datetime",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "updated_at": {
+        "type": "datetime",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      }
+    },
+    "vs_listing_ext": {
+      "listing_id": {
+        "type": "bigint unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "user_id": {
+        "type": "bigint unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "seller_kind": {
+        "type": "enum('own','resale','manufacturer')",
+        "nullable": "NO",
+        "default": "own",
+        "extra": ""
+      },
+      "limit_key": {
+        "type": "varchar(120)",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "item_kind": {
+        "type": "varchar(120)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "price_group": {
+        "type": "varchar(32)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "biz_group": {
+        "type": "varchar(32)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "launch_group": {
+        "type": "varchar(32)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "vehicle_key_hash": {
+        "type": "char(64)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "realty_key_hash": {
+        "type": "char(64)",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "photos_limit": {
+        "type": "tinyint unsigned",
+        "nullable": "NO",
+        "default": "10",
+        "extra": ""
+      },
+      "video_slots_paid": {
+        "type": "tinyint unsigned",
+        "nullable": "NO",
+        "default": "1",
+        "extra": ""
+      },
+      "published_in_launch": {
+        "type": "tinyint(1)",
+        "nullable": "NO",
+        "default": "0",
+        "extra": ""
+      },
+      "placement_source": {
+        "type": "enum('free','launch_private','launch_biz','vip_extra','ultra_extra','slot','single','ppr','lost_found','resume')",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "first_published_at": {
+        "type": "datetime",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "updated_at": {
+        "type": "datetime",
+        "nullable": "NO",
+        "default": "CURRENT_TIMESTAMP",
+        "extra": "default_generated on update current_timestamp"
+      }
+    },
+    "vs_dash_ad_src": {
+      "ad_id": {
+        "type": "bigint unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "user_id": {
+        "type": "bigint unsigned",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "net_h": {
+        "type": "binary(8)",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "created_at": {
+        "type": "datetime",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      }
+    },
+    "users": {
+      "account_type": {
+        "type": "enum('private','business')",
+        "nullable": "NO",
+        "default": "private",
+        "extra": ""
+      }
+    },
+    "vs_legal_versions": {
+      "slug": {
+        "type": "varchar(48)",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "version": {
+        "type": "varchar(20)",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "sha256": {
+        "type": "char(64)",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "title": {
+        "type": "varchar(160)",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "body": {
+        "type": "mediumtext",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "published_at": {
+        "type": "datetime",
+        "nullable": "NO",
+        "default": null,
+        "extra": ""
+      },
+      "created_by": {
+        "type": "int unsigned",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "effective_at": {
+        "type": "datetime",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "summary": {
+        "type": "text",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      },
+      "accept_mode": {
+        "type": "enum('accept','ack','none')",
+        "nullable": "NO",
+        "default": "none",
+        "extra": ""
+      },
+      "audience": {
+        "type": "enum('all','business')",
+        "nullable": "NO",
+        "default": "all",
+        "extra": ""
+      },
+      "notify_started": {
+        "type": "datetime",
+        "nullable": "YES",
+        "default": null,
+        "extra": ""
+      }
+    }
+  },
+  "expected_index_metadata": {
+    "ads": [
+      {
+        "name": "PRIMARY",
+        "non_unique": 0,
+        "position": 1,
+        "column": "id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_loc_city_district",
+        "non_unique": 1,
+        "position": 1,
+        "column": "loc_city",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_loc_city_district",
+        "non_unique": 1,
+        "position": 2,
+        "column": "loc_district",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_loc_pub",
+        "non_unique": 1,
+        "position": 1,
+        "column": "loc_pub_lat",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_loc_pub",
+        "non_unique": 1,
+        "position": 2,
+        "column": "loc_pub_lng",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "ix_ads_cat",
+        "non_unique": 1,
+        "position": 1,
+        "column": "category_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "ix_ads_cat",
+        "non_unique": 1,
+        "position": 2,
+        "column": "status",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "ix_ads_user",
+        "non_unique": 1,
+        "position": 1,
+        "column": "user_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "ix_ads_user",
+        "non_unique": 1,
+        "position": 2,
+        "column": "status",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      }
+    ],
+    "categories": [
+      {
+        "name": "PRIMARY",
+        "non_unique": 0,
+        "position": 1,
+        "column": "id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "by_parent",
+        "non_unique": 1,
+        "position": 1,
+        "column": "parent_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      }
+    ],
+    "cities": [
+      {
+        "name": "PRIMARY",
+        "non_unique": 0,
+        "position": 1,
+        "column": "id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      }
+    ],
+    "geo_cities": [
+      {
+        "name": "PRIMARY",
+        "non_unique": 0,
+        "position": 1,
+        "column": "id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      }
+    ],
+    "geo_countries": [
+      {
+        "name": "PRIMARY",
+        "non_unique": 0,
+        "position": 1,
+        "column": "id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      }
+    ],
+    "vs_addad_drafts": [
+      {
+        "name": "PRIMARY",
+        "non_unique": 0,
+        "position": 1,
+        "column": "id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_listing",
+        "non_unique": 1,
+        "position": 1,
+        "column": "listing_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_user",
+        "non_unique": 1,
+        "position": 1,
+        "column": "user_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_user",
+        "non_unique": 1,
+        "position": 2,
+        "column": "kind",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "idx_user",
+        "non_unique": 1,
+        "position": 3,
+        "column": "updated_at",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      }
+    ],
+    "vs_listing_ext": [
+      {
+        "name": "PRIMARY",
+        "non_unique": 0,
+        "position": 1,
+        "column": "listing_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "realty_key_hash",
+        "non_unique": 1,
+        "position": 1,
+        "column": "realty_key_hash",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "user_id",
+        "non_unique": 1,
+        "position": 1,
+        "column": "user_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "vehicle_key_hash",
+        "non_unique": 1,
+        "position": 1,
+        "column": "vehicle_key_hash",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      }
+    ],
+    "vs_dash_ad_src": [
+      {
+        "name": "PRIMARY",
+        "non_unique": 0,
+        "position": 1,
+        "column": "ad_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "ix_net",
+        "non_unique": 1,
+        "position": 1,
+        "column": "created_at",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "ix_net",
+        "non_unique": 1,
+        "position": 2,
+        "column": "net_h",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "ix_user",
+        "non_unique": 1,
+        "position": 1,
+        "column": "created_at",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "ix_user",
+        "non_unique": 1,
+        "position": 2,
+        "column": "user_id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      }
+    ],
+    "users": [
+      {
+        "name": "PRIMARY",
+        "non_unique": 0,
+        "position": 1,
+        "column": "id",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "email",
+        "non_unique": 0,
+        "position": 1,
+        "column": "email",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "username",
+        "non_unique": 0,
+        "position": 1,
+        "column": "username",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      }
+    ],
+    "vs_legal_versions": [
+      {
+        "name": "PRIMARY",
+        "non_unique": 0,
+        "position": 1,
+        "column": "slug",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      },
+      {
+        "name": "PRIMARY",
+        "non_unique": 0,
+        "position": 2,
+        "column": "version",
+        "prefix_length": null,
+        "type": "BTREE",
+        "visible": "YES"
+      }
+    ]
+  },
+  "metadata_comparison_rules": {
+    "column_type": "Exact MySQL 8 COLUMN_TYPE; no integer-width or enum widening",
+    "nullable": "Exact YES/NO",
+    "default": "Exact NULL or text; only CURRENT_TIMESTAMP and CURRENT_TIMESTAMP() case/spelling normalize to the same SQL function",
+    "extra": "Whitespace/case and empty-parentheses spelling of CURRENT_TIMESTAMP only; all semantic attributes retained",
+    "indexes": "Exact named complete list; uniqueness, column order, prefix length, BTREE type and visibility",
+    "users_columns_scope": "Only new account_type; base users schema pinned separately. Complete baseline users index list compared.",
+    "legal_columns_scope": "All twelve columns, including unchanged baseline seven",
+    "collation": "Original DDL explicit clauses retained and actual metadata fingerprinted; expected semantic column gate does not invent an unspecified board_listing_ext collation"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "schema": "qa7421.growth-policy-choice/v1",
+  "status": "OPEN",
+  "comparison_status": "PASS",
+  "GROWTH_01": "BLOCKED",
+  "decision": null,
+  "reviewed_at_utc": "2026-12-06T08:28:00Z",
+  "reviewed_at_msk": "2026-12-06T11:28:00+03:00",
+  "agent": "/root/qa21_growth",
+  "environment": "CHAT_PRIVATE_GITHUB_STATIC_IN_MEMORY_ONLY",
+  "base_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "copy_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "owner_question": "Какой режим принимаем до согласия и после отзыва: A — сохранять pv/tm с c=0 и точно описать сохраняемые данные в UI, или B — загружать счётчик только после согласия и реально останавливать новые события/запросы при отзыве?",
+  "policies": {
+    "A": {
+      "default_analytics": false,
+      "before_consent": "Tracker can load and send native pv/tm c0.",
+      "after_withdrawal": "New sends c0, timers/time accumulation continue unless later lifecycle integration changes this.",
+      "data": "Empty vh does not mean no collection: permitted events/path/ref/UTM and daily salted device hash may be retained. _all can increase; no new consented contribution. Zero consented coverage row possible.",
+      "UI": "Conflicts with current no-load promise. Requires truthful accepted wording."
+    },
+    "B": {
+      "default_analytics": false,
+      "before_consent": "No tracker load/execution, new analytics HTTP or analytics storage access.",
+      "after_withdrawal": "Actual stop of new event production/requests/timers/listeners and old time segment.",
+      "data": "No new analytics events after agreed local-off boundary; historical accepted data and prior in-flight requests remain separately accounted.",
+      "UI": "Matches stated no-load and immediate-disable intention, but existing tracker lacks stop/reset."
+    }
+  },
+  "confirmed_UI_quotes": [
+    "Без согласия он не загружается.",
+    "Аналитика и рекламные cookie выключатся сразу."
+  ],
+  "source_claim_scope": "QA21 independently re-read eight private inputs, including one original Stat.php. Tracker/receiver/UI findings are inherited from byte-exact QA20 private source review (12 source bodies at 11:04:03MSK), not claimed as 12 fresh original reads.",
+  "pin_checks": [
+    {
+      "path": "GROWTH-POLICY.md",
+      "sha256_exact": true,
+      "bytes_exact": true,
+      "git_blob_exact": true
+    },
+    {
+      "path": "GROWTH-POLICY.json",
+      "sha256_exact": true,
+      "bytes_exact": true,
+      "git_blob_exact": true
+    },
+    {
+      "path": "SOURCE-PINS.json",
+      "sha256_exact": true,
+      "bytes_exact": true,
+      "git_blob_exact": true
+    },
+    {
+      "path": "READBACK-VERIFICATION.json",
+      "sha256_exact": true,
+      "bytes_exact": true,
+      "git_blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/src/lib/growth/Stat.php",
+      "sha256_exact": true,
+      "bytes_exact": true,
+      "git_blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-19-20261206/growth/SEARCH-SCOPE.json",
+      "sha256_exact": true,
+      "bytes_exact": true,
+      "git_blob_exact": true
+    }
+  ],
+  "fresh_input_files": 8,
+  "fresh_original_source_bodies": 1,
+  "criteria": [
+    {
+      "id": "COMMON-1",
+      "requirement": "Explicit default=false before any tracker read. Absent/unknown/error/stale true cannot revive consent through cookie fallback. New true only after successful native confirmation.",
+      "implemented_now": false
+    },
+    {
+      "id": "COMMON-2",
+      "requirement": "Keep native authentication, own uid, CSRF, rates, transaction, audit, append-only consent journal and document semantics. Settings and My Consents withdrawals, tabs/account switches/focus/reload converge.",
+      "implemented_now": false
+    },
+    {
+      "id": "COMMON-3",
+      "requirement": "Agree local off boundary separately from native server ACK and prior in-flight requests. Proposed local fail-closed off at confirmed withdrawal intent; failed server persistence must remain visibly unconfirmed.",
+      "implemented_now": false
+    },
+    {
+      "id": "COMMON-4",
+      "requirement": "Remove only own vs_st_m and invalidate only agreed analytics part of consent store. Do not blanket-delete vs_cc/auth/CSRF. No pre-consent or remaining old-segment seconds relabelled c1; historical aggregates unchanged.",
+      "implemented_now": false
+    },
+    {
+      "id": "A-1",
+      "requirement": "After off, newly initiated native sends c0; receiver vh empty; no new tracker vs_st_m access; no increase of consented pv/sec/visitors. _all/page/source collection can continue. Zero _consented coverage row allowed.",
+      "implemented_now": false
+    },
+    {
+      "id": "A-2",
+      "requirement": "Owner-approved UI accurately states ongoing c0 event/page/ref/UTM and daily salted device-hash collection; remove no-load promise only through separately accepted product change.",
+      "implemented_now": false
+    },
+    {
+      "id": "B-1",
+      "requirement": "Before grant: no tracker load/execution, analytics HTTP or analytics storage use. After off: stop producing/queuing events, timers/listeners and new HTTP, including heartbeat/visibilitychange/pagehide; discard old time.",
+      "implemented_now": false
+    },
+    {
+      "id": "B-2",
+      "requirement": "Real stop/lifecycle capability is required: false, script removal or reload alone does not establish B. Existing already-sent requests handled as in-flight evidence, not retrospectively cancelled.",
+      "implemented_now": false
+    }
+  ],
+  "open_inputs": [
+    {
+      "id": "POLICY_A_OR_B",
+      "owner": "Product owner",
+      "required": "One explicit choice, truthful UI and agreed local-off/server-ACK semantics."
+    },
+    {
+      "id": "GUEST_SOURCE_STORE",
+      "owner": "Product owner and integrator",
+      "required": "Pinned real guest choice/withdrawal source or separately approved implementation; exact store format/key/domain/path, initial read and account boundaries.",
+      "negative_scope": "Not found only within preserved QA19 search scope; no global absence claim."
+    },
+    {
+      "id": "TWO_UI_BRIDGE",
+      "owner": "Integrator after policy decision",
+      "required": "Bridge successful native Settings and My Consents journal paths to same initial state and tabs/lifecycle; authenticated server producer is already found."
+    },
+    {
+      "id": "B_LIFECYCLE",
+      "owner": "Integrator after policy B choice",
+      "required": "Real stop/reset semantics for already-running counter; existing byte-exact tracker has no public stop/reset."
+    },
+    {
+      "id": "FINITE_CHAIN_AND_BROWSER",
+      "owner": "Integrator",
+      "required": "Pinned template/bootstrap/token/receiver/private spool/key/cron/schema/P59 manifest and a genuine compatible browser path retaining navigator.webdriver and bot/headless filters. No direct event seed or transport mock."
+    }
+  ],
+  "existing_diagnostics": {
+    "browser_PASS_47621420411": "accepted, not repeated; does not satisfy native GROWTH browser filter",
+    "CGI_PASS_47625804628": "accepted, not repeated; no GROWTH inference",
+    "old_module_run_47584248654": "preserved module-only evidence; not repeated and not whole candidate chain"
+  },
+  "next_owner": "Product owner",
+  "minimum_next_action": "Choose A or B; then separately agree finite consent/store/lifecycle delta for a subsequent candidate.",
+  "operations": {
+    "CGI": 0,
+    "browser": 0,
+    "SQL": 0,
+    "GROWTH": 0,
+    "aggregator": 0,
+    "ACT": 0,
+    "ADSRC": 0,
+    "product_changes": 0,
+    "Timeweb_calls": 0,
+    "external_messages": 0,
+    "installs": 0,
+    "local_sandbox": 0,
+    "DeepSeek": 0,
+    "public_repository_calls": 0
+  },
+  "publication": {
+    "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+    "prefix": "reviews/qa74-21-20261206/growth/",
+    "detached_only": true,
+    "ref_updates": 0,
+    "workflow_changes": 0
+  },
+  "Timeweb": "HOLD"
+}

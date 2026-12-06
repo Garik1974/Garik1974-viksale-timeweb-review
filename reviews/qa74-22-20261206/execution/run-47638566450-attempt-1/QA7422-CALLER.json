@@ -1,0 +1,46 @@
+{
+  "schema": "qa7422.caller-result/v1",
+  "status": "BLOCKED",
+  "started_utc": "2026-12-06T10:27:55.778504+00:00",
+  "entry_calls": 1,
+  "claim_created": true,
+  "original_request_restored": true,
+  "runtime_cleanup_confirmed": true,
+  "installations": 0,
+  "diagnostics_repeated": false,
+  "Timeweb": "HOLD",
+  "antivirus": {
+    "receipt_sha256": "6bc14be103b28977ea3ad241ae205e5d8ae2831e9430bf3326273dc51811df19",
+    "scope": "FIXED_EXECUTABLE_SOURCE_AND_ARCHIVE_MEMBERS",
+    "installed_runtime_binaries_scanned": false,
+    "no_broad_runtime_scan_claim": true
+  },
+  "actual_image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "expected_image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "claim_commit": "a84cfaa9b2c344dbe9d9a35f2a98b3e9c18adb95",
+  "entry_exit": 2,
+  "bounded_entry_diagnostic": {
+    "status": "BLOCKED",
+    "reason": "INSTALLED_COMPONENT_UNTRUSTED",
+    "runtime_launches": 0,
+    "new_diagnostic_runs": 0
+  },
+  "reason": "INSTALLED_COMPONENT_UNTRUSTED",
+  "finished_utc": "2026-12-06T10:27:59.113384+00:00",
+  "request_id": "qa7421-adsrc-qa7422-001",
+  "checkout_commit": "7c3a112f07ef2053a140a1910f075498dda404a8",
+  "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "primary_files": [],
+  "control_checkout_cleanup": "bootstrap verifies and removes only its owned checkout after publication; separate receipt"
+}

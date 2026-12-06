@@ -1,0 +1,296 @@
+{
+  "schema": "qa7421.independent-safety-review/v1",
+  "status": "PASS",
+  "scope": "STATIC_PACKAGE_ONLY",
+  "checked_utc": "2026-12-06T08:53:11Z",
+  "checked_msk": "2026-12-06T11:53:11.000+03:00",
+  "reviewer": "/root/qa21_safety",
+  "environment": "Ordinary Chat; private GitHub connector; in-memory text/JSON/SHA analysis only",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_visibility": {
+    "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+    "private": true,
+    "visibility": "private",
+    "default_branch": "main",
+    "archived": false,
+    "disabled": false
+  },
+  "base_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "accepted_package": {
+    "commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+    "tree": "f51291ce934232344fcbf6a245582b047f8da34b",
+    "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+    "manifest_bytes": 47059,
+    "manifest_git_blob": "3e15413961decc753de78fae3dfe14f015f21fd7",
+    "manifest_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/7e81ebe21901c57f88ad105d83c39564930d59bd/reviews/qa74-21-20261206/package/MANIFEST.json"
+  },
+  "counts": {
+    "package_files": 65,
+    "manifest_inputs": 61,
+    "all_input_body_hashes_pass": 61,
+    "runtime_members": 50,
+    "preexisting_blobs_preserved": 1978,
+    "workflows_unchanged": 18
+  },
+  "contract_comparison": [
+    {
+      "id": "GIT_BASE_PRESERVED",
+      "status": "PASS",
+      "base_blobs": 1978,
+      "added_blobs": 65,
+      "all_additions_in_package": true
+    },
+    {
+      "id": "RUNTIME_IMAGE_CONTRACT",
+      "status": "PASS"
+    },
+    {
+      "id": "RUNTIME_CGI_GD_PROFILE",
+      "status": "PASS"
+    },
+    {
+      "id": "CGI_MODULE_HASHES",
+      "status": "PASS"
+    },
+    {
+      "id": "BROWSER_CONTRACT",
+      "status": "PASS"
+    },
+    {
+      "id": "ROLE_CONTRACT",
+      "status": "PASS"
+    },
+    {
+      "id": "PHOTO_AND_MULTIPART_LIMITS",
+      "status": "PASS"
+    },
+    {
+      "id": "P59_CONTRACT",
+      "status": "PASS"
+    }
+  ],
+  "source_checks": [
+    {
+      "id": "FULL_NEW_SOURCE_READ",
+      "status": "PASS",
+      "method": "Read all new entry/coordinator/worker/short-helper/resource-guard source; compare exact revision deltas in memory. No Python parser/compiler executed."
+    },
+    {
+      "id": "EXACT_ACCEPTANCE_BINDING",
+      "status": "PASS",
+      "evidence": "entry.py reads accepted package MANIFEST and independent ACCEPTANCE via pinned Git commits, verifies ancestors and exact fields/hash. Parked request remains false."
+    },
+    {
+      "id": "ACTUAL_IMAGE_FORWARDING",
+      "status": "PASS",
+      "evidence": "Entry reads actual image environment; coordinator requires exact agreement and forwards actual values to worker. Missing metadata is not replaced with constants."
+    },
+    {
+      "id": "CGI_GATE_BEFORE_SQL",
+      "status": "PASS",
+      "evidence": "validate_photo_gate runs before NativeRuntime and SQL. Exact CGI/GD/seven module hashes, profile and security settings retained. Prior diagnostic accepted without repeat."
+    },
+    {
+      "id": "OWNED_NAMESPACE_AND_PATHS",
+      "status": "PASS",
+      "evidence": "Root fresh network namespace must differ and start empty; loopback-only before/after. Caller-owned canonical checkout inputs; owned0700 roots/staged0600; short browser32/40-byte bounds; original PHP guards retained."
+    },
+    {
+      "id": "PROCESS_IDENTITY_CLEANUP",
+      "status": "PASS",
+      "evidence": "Inner namespace/worker/native cleanup use PID/start/UID/PGRP/SID/netns and process-bound pidfd. Incomplete scan yields explicit unknown and blocks rmtree. Entry outer sudo group has separately labelled PID/start/PGRP/SID/UID scope."
+    },
+    {
+      "id": "NATIVE_CLOSE_GUARD",
+      "status": "PASS",
+      "evidence": "Guard installed before __enter__; stops owned gateway/handlers/processes before unchanged baseline removal; cleared reaped refs avoid repeat signals. Unknown identity retains private tree and BLOCKED."
+    },
+    {
+      "id": "XVFB_RESOURCE_RECEIPT",
+      "status": "PASS",
+      "evidence": "Before SQL capture actual DISPLAY, Xvfb identity, own lock/socket dev/inode/UID. After wrapper bounded3s read-only exit observation, both exact paths absent; existing shared1777 parent unchanged; no global unlink."
+    },
+    {
+      "id": "OUTPUT_ALLOWLIST_AND_PRIVACY",
+      "status": "PASS",
+      "evidence": "Only two expected JSON/four redacted source-card PNG files survive. Secrets/raw requests/cookies/CSRF/OTP/logs excluded. Credential environment keys not inherited. No auto publisher."
+    },
+    {
+      "id": "ONE_NATIVE_SCENARIO",
+      "status": "PASS",
+      "evidence": "QA20 eight overlays exact. One photo, draft and publish; no fixture source event. Seller/staff roles, native authentication, CSRF, Origin, legal and ownership unchanged. Real publish A joins; D numeric equality allowed."
+    },
+    {
+      "id": "STRICT_SQL_API_DOM",
+      "status": "PASS",
+      "evidence": "Source hash8 bytes and one source; native SQL/API/DOM P59 equality, strict label/value/caption and original0.25CSSpx geometry tolerance retained. sus_min absent→false→0; no assumption5."
+    },
+    {
+      "id": "PRIVATE_FINITE_PACKAGE_AND_NO_TRIGGER",
+      "status": "PASS",
+      "evidence": "65 package files/61 pinned inputs/50 unique runtime members. Existing1978 blobs unchanged; all65 additions package-only.18 workflows read/hash-checked and unchanged; review prefix matches no push trigger; no dispatch."
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-SAF-01",
+      "severity": "BLOCKER_FOR_STATIC_ACCEPTANCE",
+      "first_commit": "561a736e7215ff8098cf1d0908103b050c57b691",
+      "area": "CURRENT-SCENARIO-CONTRACT.json",
+      "problem": "SQL network hash width was described as32 although native probe/contracts require8; historical payload field names were inaccurate.",
+      "required": "Width8; explicitly supersede only historical descriptive examples; no change to native source/SQL acceptance.",
+      "status": "RESOLVED_STATIC",
+      "resolved_in_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+      "execution_evidence_claimed": false
+    },
+    {
+      "id": "F-SAF-02",
+      "severity": "BLOCKER_FOR_STATIC_ACCEPTANCE",
+      "first_commit": "561a736e7215ff8098cf1d0908103b050c57b691",
+      "area": "coordinator.py, entry.py, runtime/resource_guard.py",
+      "problem": "Cleanup did not consistently bind every signal to owned process identity; failures/leader-exit boundaries required explicit evidence.",
+      "required": "Guard PID/start/UID/group/session/netns; pidfd where appropriate; bounded unknown BLOCKED; do not remove owned resources before coverage and stop are proven.",
+      "status": "RESOLVED_STATIC",
+      "resolved_in_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+      "execution_evidence_claimed": false
+    },
+    {
+      "id": "F-SAF-03",
+      "severity": "EVIDENCE_CORRECTNESS",
+      "first_commit": "561a736e7215ff8098cf1d0908103b050c57b691",
+      "area": "coordinator.py",
+      "problem": "Removed-root count included roots not actually deleted.",
+      "required": "Count only actual verified removals; retain accurate remaining count.",
+      "status": "RESOLVED_STATIC",
+      "resolved_in_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+      "execution_evidence_claimed": false
+    },
+    {
+      "id": "F-SAF-04",
+      "severity": "BLOCKER_FOR_STATIC_ACCEPTANCE",
+      "first_commit": "561a736e7215ff8098cf1d0908103b050c57b691",
+      "area": "runtime/resource_guard.py, coordinator.py",
+      "problem": "Xvfb exact shared-/tmp display lock/socket were not covered by owned cleanup receipt.",
+      "required": "Capture actual DISPLAY and Xvfb identity/owned two resource metadata beforeSQL; bounded own-server exit wait; exact paths absent; shared parent unchanged; no global deletion.",
+      "status": "RESOLVED_STATIC",
+      "resolved_in_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+      "execution_evidence_claimed": false
+    },
+    {
+      "id": "F-SAF-05",
+      "severity": "BLOCKER_FOR_STATIC_ACCEPTANCE",
+      "first_commit": "cc67e322b78956a5d904ccfcf8635bed27be1e24",
+      "area": "coordinator.py namespace_members; resource_guard.py own_group; entry.py group_receipt",
+      "problem": "PermissionError could be silently treated as no matching process; exceptions during finally could lose bounded evidence.",
+      "required": "Only FileNotFound/ProcessLookup mean gone; unknown coverage explicitly BLOCKED/retain; safe cleanup wrappers preserve receipt.",
+      "status": "RESOLVED_STATIC",
+      "resolved_in_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+      "execution_evidence_claimed": false
+    },
+    {
+      "id": "F-SAF-06",
+      "severity": "BLOCKER_FOR_STATIC_ACCEPTANCE",
+      "first_commit": "561a736e7215ff8098cf1d0908103b050c57b691",
+      "area": "entry.py, coordinator.py",
+      "problem": "Acceptance ancestry did not bind accepted commit contents, and privileged input reading lacked complete caller/ancestor ownership checks.",
+      "required": "Exact accepted manifest and safety ACCEPTANCE from pinned Git objects; no writable/unowned/symlink checkout ancestors; explicit caller-owned files.",
+      "status": "RESOLVED_STATIC",
+      "resolved_in_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+      "execution_evidence_claimed": false
+    }
+  ],
+  "unresolved_static_findings": [],
+  "accepted_diagnostics": [
+    {
+      "path": "persistent-results/47621420411/QA7419-BROWSER.json",
+      "revision": "278f19f41588522ce85da10ac56d43cb6b7b3c88",
+      "run_id": 47621420411,
+      "status": "PASS",
+      "bytes": 22018,
+      "sha256": "5fc20f34e5fb39e7d0af9d50fdee6dc1d55d89bd95df5b8890d62e806ee7f3a8",
+      "git_blob": "88325563d1be8df7702fcb1f391289f4d5e260b5",
+      "full_body_hash_verified": true,
+      "started_msk": "2026-12-06T10:09:22.544200+03:00",
+      "finished_msk": "2026-12-06T10:09:25.941375+03:00",
+      "new_execution": false
+    },
+    {
+      "path": "reviews/qa74-20-20261206/integration/primary/CGI-CAPABILITY.json",
+      "revision": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "run_id": 47625804628,
+      "status": "PASS",
+      "bytes": 11719,
+      "sha256": "e006217acdcc34afb97b3c4881354134648e6a59fd80a514a327677ff659533b",
+      "git_blob": "88739ae9fa26d8aebd330eac76be712fc9137747",
+      "full_body_hash_verified": true,
+      "started_msk": "2026-12-06T11:02:36.074088+03:00",
+      "finished_msk": "2026-12-06T11:02:36.671641+03:00",
+      "new_execution": false
+    }
+  ],
+  "browser_network_semantics": {
+    "accepted_denied_other_connections": 4,
+    "accepted_forwarded_nonloopback": 0,
+    "zero_denied_attempts_claim": false,
+    "future_delivery_boundary": "fresh loopback-only namespace and unchanged allowlisted CONNECT proxy"
+  },
+  "current_request": {
+    "execution_authorized": false,
+    "owner_approved": false,
+    "accepted_package_commit": null,
+    "independent_review_commit": null,
+    "request_is_trigger": false
+  },
+  "before_future_run": {
+    "PASS": [
+      "Fresh private isolated caller only after separate owner authorization and exact acceptance commits.",
+      "All pins and actual installed image/binary/module/version/security requirements match.",
+      "Fresh empty own namespace, own paths, roles/schema/photo/consent/CSRF guards and cleanup evidence remain strict."
+    ],
+    "FAIL": [
+      "A measured native publication/source/SQL/API/DOM semantic mismatch in the future single scenario. Preserve measured evidence even if later cleanup makes overall status BLOCKED."
+    ],
+    "BLOCKED": [
+      "No separate authorization; missing accepted Git objects; hash/image/role/schema/ownership/security mismatch; unavailable installed capability.",
+      "Any runtime timeout, unavailable receipt, scan identity/coverage uncertainty, process/path residue, output sanitization failure or isolation mismatch.",
+      "Stop without installation, product changes, substituted event, retry or second scenario."
+    ]
+  },
+  "limits": {
+    "python_parser_or_compiler_executions": 0,
+    "shell_calls": 0,
+    "local_filesystem_calls": 0,
+    "local_sandbox_calls": 0,
+    "SQL_executions": 0,
+    "CGI_executions": 0,
+    "browser_executions": 0,
+    "full_ADSRC_executions": 0,
+    "ACT_repeats": 0,
+    "GROWTH_executions": 0,
+    "DeepSeek_calls": 0,
+    "public_repository_calls": 0,
+    "Timeweb_calls": 0,
+    "workflow_dispatches": 0,
+    "ref_updates": 0,
+    "product_file_edits": 0,
+    "external_delivery": 0
+  },
+  "syntax_validation": "Manual/static source and exact-hash review only; no Python syntax/runtime acceptance claim.",
+  "actions_checkpoint": {
+    "observed_utc": "2026-12-06T08:51:18Z",
+    "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+    "event": "push",
+    "workflow_runs": 0,
+    "final_main_publication_requires_root_readback": true
+  },
+  "write_scope": "reviews/qa74-21-20261206/safety-review/",
+  "package_edited_by_reviewer": false,
+  "execution_authorized": false,
+  "runtime_executions": 0,
+  "future_ADSRC_status": "OPEN_NOT_EXECUTED",
+  "Timeweb": "HOLD",
+  "next_owner": "Root integrator, then owner of a separately authorized future ADSRC phase",
+  "next_step": "Merge exact accepted package and acceptance/report blobs into private repository, verify final main tree/Actions. Keep future request disabled in QA74-21."
+}

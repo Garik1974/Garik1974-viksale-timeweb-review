@@ -1,0 +1,298 @@
+{
+  "schema": "qa7422.postrun-runtime-review/v1",
+  "review_status": "PASS_PRIMARY_MATCH_AND_LIMITS",
+  "scenario_status": "BLOCKED",
+  "reason": "INSTALLED_COMPONENT_UNTRUSTED",
+  "reviewer": "/root/qa22_runtime",
+  "reviewed_utc": "2026-12-06T10:34:00Z",
+  "reviewed_msk": "2026-12-06T13:34:00+03:00",
+  "environment": "Private GitHub primary receipts, completed Actions log and accepted source read-only; in-memory hashes",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "result_head": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+  "run": {
+    "id": 47638566450,
+    "attempt": 1,
+    "branch": "qa74-22-adsrc-20261206-001",
+    "activation_commit": "7c3a112f07ef2053a140a1910f075498dda404a8",
+    "status": "completed",
+    "conclusion": "failure",
+    "started_utc": "2026-12-06T10:27:48Z",
+    "finished_utc": "2026-12-06T10:28:06Z",
+    "window_msk": [
+      "2026-12-06T13:27:48+03:00",
+      "2026-12-06T13:28:06+03:00"
+    ]
+  },
+  "primary_pins": [
+    {
+      "name": "caller",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "path": "reviews/qa74-22-20261206/execution/run-47638566450-attempt-1/QA7422-CALLER.json",
+      "bytes": 1609,
+      "sha256": "feaad853a8d28c1f2776d83455f3c1fd92d536c96dea408e64640754e7c42aa2",
+      "git_blob": "ed496adbe4d7aaf178457d02a1307a6e9c191ce1",
+      "blob_exact": true,
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6eabfed015fbd2bfc9bb6cae13fc425edff36e33/reviews/qa74-22-20261206/execution/run-47638566450-attempt-1/QA7422-CALLER.json"
+    },
+    {
+      "name": "bootstrap",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "path": "reviews/qa74-22-20261206/execution/run-47638566450-attempt-1/QA7422-BOOTSTRAP.json",
+      "bytes": 375,
+      "sha256": "f9c5beeb662eb08dd88d022602bf27b522c4334de7de585e44bad958d103b915",
+      "git_blob": "87ed94a7ee36ccddfb2f7fc8f8cdbe522c5eddb8",
+      "blob_exact": true,
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6eabfed015fbd2bfc9bb6cae13fc425edff36e33/reviews/qa74-22-20261206/execution/run-47638566450-attempt-1/QA7422-BOOTSTRAP.json"
+    },
+    {
+      "name": "claim",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "path": "reviews/qa74-22-20261206/execution/ATTEMPT-CLAIM.json",
+      "bytes": 273,
+      "sha256": "8853196f8888e079b07c161aa60a3306ce2f5460c944d805a4700f94e7a34efc",
+      "git_blob": "45a37645f1be8a28f97a67086dda5e04a089dc04",
+      "blob_exact": true,
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6eabfed015fbd2bfc9bb6cae13fc425edff36e33/reviews/qa74-22-20261206/execution/ATTEMPT-CLAIM.json"
+    },
+    {
+      "name": "av",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "path": "reviews/qa74-22-20261206/antivirus/AV-RECEIPT.json",
+      "bytes": 3394,
+      "sha256": "6bc14be103b28977ea3ad241ae205e5d8ae2831e9430bf3326273dc51811df19",
+      "git_blob": "5530c01f6aaa1a7ccb7d7cefed081a0407427c70",
+      "blob_exact": true,
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6eabfed015fbd2bfc9bb6cae13fc425edff36e33/reviews/qa74-22-20261206/antivirus/AV-RECEIPT.json"
+    },
+    {
+      "name": "entry",
+      "revision": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+      "path": "reviews/qa74-21-20261206/package/entry.py",
+      "bytes": 18797,
+      "sha256": "269c06123ac9e329b77e46ec3fffd89e23299c20a576dd987f00600f05151322",
+      "git_blob": "10d4cd8f3c44b16b185151b01fca83b477eee138",
+      "blob_exact": true,
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/7e81ebe21901c57f88ad105d83c39564930d59bd/reviews/qa74-21-20261206/package/entry.py"
+    }
+  ],
+  "log": {
+    "source": "GitHub job146047406008 decoded log via connector",
+    "bytes": 19221,
+    "sha256": "bf436dda64e38e80102ab6e7cd221b47f5324d292aaf7181578eff6b4e0c5b51",
+    "raw_log_republished": false,
+    "observations": {
+      "runner_version": "2.338.2",
+      "os": "Ubuntu24.04.5",
+      "image": "ubuntu-24.04",
+      "ImageVersion": "20261129.29.1",
+      "exit_code": 2,
+      "bootstrap_receipt_commit": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33"
+    }
+  },
+  "checks": {
+    "primary_run_attempt": true,
+    "checkout_exact": true,
+    "reason_exact": true,
+    "entry_one_runtime_zero": true,
+    "image_exact": true,
+    "cleanup": true,
+    "attempt_consumed": true,
+    "AV_receipt_bound": true,
+    "unchanged_entry": true
+  },
+  "confirmed": {
+    "entry_calls": 1,
+    "entry_exit": 2,
+    "runtime_launches": 0,
+    "new_diagnostic_runs": 0,
+    "actual_image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "expected_image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "claim_consumed_even_if_blocked": true,
+    "original_request_restored": true,
+    "owned_checkout_removed": true,
+    "bootstrap_cleanup_confirmed": true,
+    "caller_runtime_cleanup_confirmed": true,
+    "primary_runtime_files": []
+  },
+  "failure_phase": {
+    "function": "component_paths",
+    "file": "reviews/qa74-21-20261206/package/entry.py",
+    "accepted_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+    "source_lines": [
+      99,
+      117
+    ],
+    "condition": "For every resolved component target and every canonical ancestor: not is_symlink AND st_uid==0 AND (stat.S_IMODE(st_mode)&0o022)==0",
+    "component_count": 14,
+    "missing_executable_has_different_label": "EXISTING_COMPONENT_MISSING",
+    "original_alias_symlink_may_be_allowed": true,
+    "phase_before_component_version_loop": true,
+    "phase_before_coordinator_namespace_SQL_browser": true
+  },
+  "not_reached_inference": {
+    "method": "runtime_launches=0 plus source ordering before coordinator spawn",
+    "stages": [
+      "isolated runtime construction",
+      "SQL/database bootstrap",
+      "customer/staff browser login",
+      "multipart",
+      "draft",
+      "publish",
+      "source event",
+      "SQL/API/DOM P59"
+    ],
+    "not_a_measured_product_FAIL": true
+  },
+  "antivirus": {
+    "failure_is_antivirus": false,
+    "accepted_receipt_status": "CLEAN",
+    "receipt_sha256": "6bc14be103b28977ea3ad241ae205e5d8ae2831e9430bf3326273dc51811df19",
+    "receipt_matches_primary": true,
+    "scope": "FIXED_EXECUTABLE_SOURCE_AND_ARCHIVE_MEMBERS",
+    "installed_runtime_binaries_scanned": false,
+    "raw_local_AV_log_independently_read": false,
+    "prior_AV_BLOCKED_is_historical_preparation_state": true
+  },
+  "unknowns": [
+    "Exact component that failed",
+    "Exact canonical target or ancestor that failed",
+    "Which subcondition failed: symlink/UID/mode",
+    "Actual UID/GID/mode/dev/inode/readlink chain for installed component paths",
+    "Version loop results after component_paths; not reached"
+  ],
+  "next_input": {
+    "type": "READ_ONLY_INSTALLED_PATH_METADATA_RECEIPT",
+    "same_required_image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "no_ADSRC_replay": true,
+    "no_current_execution_requested": true,
+    "component_paths": [
+      {
+        "component": "php_cli",
+        "input_path": "/usr/bin/php8.3"
+      },
+      {
+        "component": "php_cgi",
+        "input_path": "/usr/bin/php-cgi8.3"
+      },
+      {
+        "component": "mysql",
+        "input_path": "/usr/bin/mysql"
+      },
+      {
+        "component": "mysqld",
+        "input_path": "/usr/sbin/mysqld"
+      },
+      {
+        "component": "openssl",
+        "input_path": "/usr/bin/openssl"
+      },
+      {
+        "component": "chrome",
+        "input_path": "/usr/bin/google-chrome"
+      },
+      {
+        "component": "chromedriver",
+        "input_path": "/usr/bin/chromedriver"
+      },
+      {
+        "component": "python",
+        "input_path": "/usr/bin/python3"
+      },
+      {
+        "component": "sudo",
+        "input_path": "/usr/bin/sudo"
+      },
+      {
+        "component": "unshare",
+        "input_path": "/usr/bin/unshare"
+      },
+      {
+        "component": "Xvfb",
+        "input_path": "/usr/bin/Xvfb"
+      },
+      {
+        "component": "xvfb-run",
+        "input_path": "/usr/bin/xvfb-run"
+      },
+      {
+        "component": "xauth",
+        "input_path": "/usr/bin/xauth"
+      },
+      {
+        "component": "ip",
+        "input_path": "shutil.which('ip', path=ENV['PATH']); actual selected path not recorded"
+      }
+    ],
+    "fields_for_each_alias_and_resolved_target": [
+      "component",
+      "input_path",
+      "exists",
+      "file_type",
+      "is_executable",
+      "is_symlink",
+      "readlink_target_if_any",
+      "resolved_path",
+      "uid",
+      "gid",
+      "mode_octal",
+      "device",
+      "inode"
+    ],
+    "ancestor_rows_required": true,
+    "ancestor_fields": [
+      "canonical_path",
+      "file_type",
+      "is_symlink",
+      "uid",
+      "gid",
+      "mode_octal",
+      "device",
+      "inode",
+      "guard_subconditions"
+    ],
+    "exception_fields": [
+      "operation",
+      "component",
+      "path",
+      "bounded_error_type",
+      "scan_complete"
+    ],
+    "identity_note": "Metadata must come from the specified image; the historical job's ephemeral filesystem is not reconstructed or guessed. If that image/coverage is unavailable, state BLOCKED without substituting.",
+    "prohibited": [
+      "new ADSRC attempt",
+      "chmod/chown or binary relocation",
+      "package/entry/caller edits",
+      "software installation",
+      "additional components",
+      "new SQL/browser/CGI diagnostics during this review"
+    ]
+  },
+  "scope": {
+    "new_runs": 0,
+    "workflow_mutations": 0,
+    "refs_changed": 0,
+    "executables_edited": 0,
+    "SQL": 0,
+    "commands": 0,
+    "diagnostics": 0,
+    "local_filesystem": false,
+    "public_repository": false,
+    "Timeweb_calls": 0
+  },
+  "Timeweb": "HOLD"
+}

@@ -1,0 +1,568 @@
+{
+  "schema": "qa7422.executable-scope-analysis/v1",
+  "status": "PASS_STATIC_SCOPE",
+  "active_embedded_code_points": [
+    {
+      "logical_path": "reviews/qa74-21-20261206/package/baseline/environment/baseline_shop_runtime.py",
+      "sha256": "f930388d9413cc9180b733900fd90f285400b4856a9732874582ced9ada78561",
+      "matches": [
+        {
+          "line": 94,
+          "text": "caps = json.loads(self._run([self.php_cli, *self.php_flags, '-r', code]).stdout)"
+        },
+        {
+          "line": 115,
+          "text": "self._root_cnf.write_text('[client]\\nprotocol=SOCKET\\nuser=root\\nsocket=' + self.mysql_socket + '\\n')"
+        },
+        {
+          "line": 142,
+          "text": "self._root_cnf.write_text('[client]\\nprotocol=SOCKET\\nuser=root\\nsocket=' + self.mysql_socket"
+        },
+        {
+          "line": 176,
+          "text": "cfg.write_text(json.dumps(observer_cfg)); cfg.chmod(0o600)"
+        },
+        {
+          "line": 185,
+          "text": "wrapper.write_text('#!/bin/sh\\nexec ' + shlex.join([self.php_cgi, *self.php_flags,"
+        },
+        {
+          "line": 191,
+          "text": "text = (self.routing / 'lighttpd.conf.in').read_text()"
+        },
+        {
+          "line": 196,
+          "text": "config.write_text(text); config.chmod(0o600)"
+        }
+      ]
+    },
+    {
+      "logical_path": "reviews/qa74-21-20261206/package/baseline/environment/linux_flow.py",
+      "sha256": "b9aa933a0ca8e579f30163cc8a177f7b33cc7e83b9229d865c0bb0c6393d85ac",
+      "matches": [
+        {
+          "line": 323,
+          "text": "h=runtime._run([runtime.php_cli,*runtime.php_flags,'-r','echo password_hash(stream_get_contents(STDIN),PASSWORD_DEFAULT);'],data=staff_password.encode()).stdout.decode('ascii').strip()"
+        }
+      ]
+    },
+    {
+      "logical_path": "reviews/qa74-21-20261206/package/baseline/qa748_case_helpers.py",
+      "sha256": "184e7a80c25f03576bd559c427280b83c83aa0962c5190d56f64a41aa25a3dcf",
+      "matches": [
+        {
+          "line": 44,
+          "text": "return browser.async_js('''const done=arguments[arguments.length-1],m=arguments[1];const opt={method:m,credentials:'same-origin',headers:{Accept:'application/json'}};if(m==='POST'){opt.body='{}';opt.headers['Content-Type']='application/json';}fetch(arguments[0],opt).then(async r=>{let j={};try{j=await r.json();}catch{}done({http:r.status,cache:r.headers.get('cache-control'),allow:r.headers.get('allow'),counts:j.counts||null,authenticated:j.me?j.me.auth:null,error_code:j.error&&typeof j.error==='object'?j.error.code:null,top_keys:Object.keys(j).sort()});}).catch(()=>done({http:0,transport_failed:true}));''',path,method)"
+        },
+        {
+          "line": 71,
+          "text": "need(browser.js('return document.querySelector(\"[data-vd-root][data-login]\").getAttribute(\"data-login-api\");')=='/admin2/api/login','STAFF_NATIVE_LOGIN_API')"
+        }
+      ]
+    },
+    {
+      "logical_path": "reviews/qa74-21-20261206/package/baseline/webdriver.py",
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+      "matches": [
+        {
+          "line": 172,
+          "text": "def js(self,script,*args):return self.command('POST','/execute/sync',{'script':script,'args':list(args)})"
+        },
+        {
+          "line": 173,
+          "text": "def async_js(self,script,*args):return self.command('POST','/execute/async',{'script':script,'args':list(args)})"
+        },
+        {
+          "line": 181,
+          "text": "val=self.js(script)"
+        },
+        {
+          "line": 196,
+          "text": "points=self.js('return Array.from(arguments).map(e=>{const r=e.getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2,visible:r.width>0&&r.height>0&&r.x+r.width/2>=0&&r.x+r.width/2<innerWidth&&r.y+r.height/2>=0&&r.y+r.height/2<innerHeight};});', {ELEMENT:a},{ELEMENT:b})"
+        },
+        {
+          "line": 246,
+          "text": "obs=self.js('return window.__qa748||{rows:[],errors:[]};')"
+        }
+      ]
+    },
+    {
+      "logical_path": "reviews/qa74-21-20261206/package/coordinator.py",
+      "sha256": "d9ee78cc2bc4eb96f31b0884a622b25992bbb889b2413375233477331b194731",
+      "matches": [
+        {
+          "line": 38,
+          "text": "raw=(path/'stat').read_text()"
+        },
+        {
+          "line": 43,
+          "text": "again=(path/'stat').read_text().split(') ',1)[1].split()"
+        },
+        {
+          "line": 509,
+          "text": "output.write_text(json.dumps(report,ensure_ascii=True,indent=2)+'\\n')"
+        }
+      ]
+    },
+    {
+      "logical_path": "reviews/qa74-21-20261206/package/entry.py",
+      "sha256": "269c06123ac9e329b77e46ec3fffd89e23299c20a576dd987f00600f05151322",
+      "matches": [
+        {
+          "line": 60,
+          "text": "fields=(path/'stat').read_text().split(') ',1)[1].split()"
+        },
+        {
+          "line": 119,
+          "text": "raw=(Path('/proc')/str(pid)/'stat').read_text()"
+        },
+        {
+          "line": 134,
+          "text": "'/usr/bin/python3','-I','-B','-c',code,str(process.pid),identity['start_ticks'],str(int(sig)),str(identity['uid'])]"
+        }
+      ]
+    },
+    {
+      "logical_path": "reviews/qa74-21-20261206/package/overlay/qa20/browser_probe.py",
+      "sha256": "e90c4af913005ef961baaf4118fdd718bcf829fec413877d35ab09b794aa1540",
+      "matches": [
+        {
+          "line": 184,
+          "text": "HTTP_ACTION = r\"\"\""
+        },
+        {
+          "line": 224,
+          "text": "value = browser.async_js(HTTP_ACTION, path, payload)"
+        },
+        {
+          "line": 227,
+          "text": "and value.get('no_store') is True and not value.get('reason'), 'ADSRC_NATIVE_HTTP_ACTION_FAILED')"
+        },
+        {
+          "line": 305,
+          "text": "state = staff.js(r'''const a=document.querySelector('a.vd-item[data-key=\"today\"]'),g=a?.closest('.vd-grp');return {api:document.querySelector('[data-vd-root]')?.getAttribute('data-api'),role:document.querySelector('[data-vd-root]')?.getAttribute('data-role'),closed:!!g&&g.classList.contains('is-closed'),group:g?.getAttribute('data-g')};''')"
+        },
+        {
+          "line": 318,
+          "text": "_need(staff.js(CLICK_OBSERVER) is True, 'ADSRC_NATIVE_CLICK_OBSERVER')"
+        },
+        {
+          "line": 568,
+          "text": "begin = staff.js(CAPTURE_BEGIN, TILES, key, refresh)"
+        },
+        {
+          "line": 596,
+          "text": "end = staff.js(CAPTURE_END, TILES)"
+        },
+        {
+          "line": 829,
+          "text": "dom = staff.js(DOM_SOURCE_CARD, expected)"
+        },
+        {
+          "line": 833,
+          "text": "_need(staff.js(r'''if(Object.prototype.hasOwnProperty.call(window,'__qa7417ExpectedCard'))return false;"
+        },
+        {
+          "line": 839,
+          "text": "readiness = staff.async_js(LAYOUT_READY, TILES, ready_expected)"
+        }
+      ]
+    },
+    {
+      "logical_path": "reviews/qa74-21-20261206/package/overlay/qa20/schema/schema_runtime.py",
+      "sha256": "7f94c8e45b53dbba65b1994c208cc02439d54b87cc3ea670d3caa6430c7adfb8",
+      "matches": [
+        {
+          "line": 335,
+          "text": "text = (folder / item['path']).read_text()"
+        }
+      ]
+    },
+    {
+      "logical_path": "reviews/qa74-21-20261206/package/runtime/adsrc_worker.py",
+      "sha256": "d99db2508ce4ce00729faff72abe45a007c052d96d600bb3ec17c3a000579900",
+      "matches": [
+        {
+          "line": 308,
+          "text": "identity = b.js('return {ua:navigator.userAgent,webdriver:navigator.webdriver};')"
+        }
+      ]
+    },
+    {
+      "logical_path": "reviews/qa74-21-20261206/package/runtime/resource_guard.py",
+      "sha256": "52596600172a396f2de2bb6fe460bd3e1f3284df4547adf9b735ec451c29c271",
+      "matches": [
+        {
+          "line": 20,
+          "text": "fields=(path/'stat').read_text().split(') ',1)[1].split()"
+        },
+        {
+          "line": 23,
+          "text": "again=(path/'stat').read_text().split(') ',1)[1].split()"
+        }
+      ]
+    },
+    {
+      "logical_path": "reviews/qa74-21-20261206/package/inputs/commerce.zip!runtime/native_runtime.py",
+      "sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80",
+      "matches": [
+        {
+          "line": 260,
+          "text": "raw = json.loads(Path(raw).read_text(encoding=\"utf-8\"))"
+        },
+        {
+          "line": 310,
+          "text": "self.php_cli, *self.php_flags, \"-r\","
+        },
+        {
+          "line": 334,
+          "text": "self._root_cnf.write_text(\"[client]\\nprotocol=SOCKET\\nuser=root\\nsocket=\" + self.mysql_socket + \"\\n\", encoding=\"utf-8\")"
+        },
+        {
+          "line": 369,
+          "text": "self._root_cnf.write_text(\"[client]\\nprotocol=SOCKET\\nuser=root\\nsocket=\" + self.mysql_socket"
+        },
+        {
+          "line": 435,
+          "text": "wrapper.write_text(\"#!/bin/sh\\nexec \" + shlex.join(args) + \"\\n\", encoding=\"utf-8\")"
+        },
+        {
+          "line": 440,
+          "text": "config.write_text("
+        }
+      ]
+    }
+  ],
+  "installed_system_dependencies": [
+    {
+      "path": "/usr/bin/php-cgi8.3",
+      "role": "CGI",
+      "version": "8.3.6",
+      "sha256": "01ab71dd9167c05d9dd7ae807f5be944bc8627592d712956b4d2be61d25844a7",
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/lib/php/20230831/gd.so",
+      "role": "GD module",
+      "version": "2.3.3",
+      "sha256": "914b602acbdf73b123f86f6e30abb1c8815c56651efd8c9c1a13a93d1e82b050",
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/lib/php/20230831/pdo.so",
+      "role": "PHP extension pdo",
+      "version": null,
+      "sha256": "9eee4b51bff4be81a5f4d3badbcdf31ef598523d8d7a134732ee2290e225e72d",
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/lib/php/20230831/mysqlnd.so",
+      "role": "PHP extension mysqlnd",
+      "version": null,
+      "sha256": "b8e17a572b230d6c69fd2c8908f23070b42d7f25c61981faace255f8dcc1aab6",
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/lib/php/20230831/pdo_mysql.so",
+      "role": "PHP extension pdo_mysql",
+      "version": null,
+      "sha256": "293c611384d48b9e23b94fcd10bd7ca15c8bee289a8a0a08d6eacf19b3969b31",
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/lib/php/20230831/mbstring.so",
+      "role": "PHP extension mbstring",
+      "version": null,
+      "sha256": "1fe211ca27da139f40265233b1a5cce6d9810a963a106570be9f998733b4150d",
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/lib/php/20230831/ctype.so",
+      "role": "PHP extension ctype",
+      "version": null,
+      "sha256": "9cb283b0c817911f204b5fda6e34f1c45cc97f829f6f4c1e055f2829f0d0bf31",
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/lib/php/20230831/fileinfo.so",
+      "role": "PHP extension fileinfo",
+      "version": null,
+      "sha256": "4cf7b5fd86cbd56029cc3fc1566f246184e2f5e5c31b47035ad57a9843b50327",
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/lib/php/20230831/iconv.so",
+      "role": "PHP extension iconv",
+      "version": null,
+      "sha256": "1c73adca86cb052d1ced1a2c037cbbd311d482c754bfe139aef14b711f6ae634",
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/bin/php8.3",
+      "role": "PHP CLI",
+      "version": "8.3.6",
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/bin/google-chrome",
+      "role": "Browser",
+      "version": "158.0.8127.88",
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/bin/chromedriver",
+      "role": "WebDriver",
+      "version": "158.0.8127.88",
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/bin/mysql",
+      "role": "MySQL client",
+      "version": "8.0.46-0ubuntu0.24.04.5",
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/sbin/mysqld",
+      "role": "Own MySQL server",
+      "version": "8.0.46-0ubuntu0.24.04.5",
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/bin/openssl",
+      "role": "Own synthetic TLS",
+      "version": "3.0.13",
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "path": "/usr/bin/python3",
+      "role": "Installed interpreter and stdlib",
+      "version": "3.12.3",
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "component": "git",
+      "role": "Installed system dependency; actual canonical path must be checked",
+      "version": null,
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "component": "sudo",
+      "role": "Installed system dependency; actual canonical path must be checked",
+      "version": null,
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "component": "env",
+      "role": "Installed system dependency; actual canonical path must be checked",
+      "version": null,
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "component": "unshare",
+      "role": "Installed system dependency; actual canonical path must be checked",
+      "version": null,
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "component": "ip",
+      "role": "Installed system dependency; actual canonical path must be checked",
+      "version": null,
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "component": "xvfb-run",
+      "role": "Installed system dependency; actual canonical path must be checked",
+      "version": null,
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "component": "Xvfb",
+      "role": "Installed system dependency; actual canonical path must be checked",
+      "version": null,
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "component": "xauth",
+      "role": "Installed system dependency; actual canonical path must be checked",
+      "version": null,
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "component": "bash",
+      "role": "Installed system dependency; actual canonical path must be checked",
+      "version": null,
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "component": "sh",
+      "role": "Installed system dependency; actual canonical path must be checked",
+      "version": null,
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    },
+    {
+      "component": "false",
+      "role": "Installed system dependency; actual canonical path must be checked",
+      "version": null,
+      "sha256": null,
+      "source": "accepted manifest/gate and source argv; NOT freshly measured",
+      "current_av_status": "NOT_OBSERVED",
+      "current_actual_match": "NOT_MEASURED_BECAUSE_NO_EXECUTION",
+      "local_source_scan_covers_installed_binary": false
+    }
+  ],
+  "inactive_generated_scripts": [
+    {
+      "generator": "reviews/qa74-21-20261206/package/baseline/environment/baseline_shop_runtime.py",
+      "function": "ShopRuntime.start_site",
+      "line": 185,
+      "generated": "php-cgi-wrapper",
+      "actual_runtime_sha256": null,
+      "selected_case_calls_generator": false,
+      "reason": "ADSRC uses Environment.start_gateway and Environment.cgi directly; ShopRuntime.__enter__ never calls start_site"
+    },
+    {
+      "generator": "reviews/qa74-21-20261206/package/inputs/commerce.zip!runtime/native_runtime.py",
+      "function": "NativeRuntime.start_site",
+      "line": 435,
+      "generated": "php-cgi-wrapper",
+      "actual_runtime_sha256": null,
+      "selected_case_calls_generator": false,
+      "reason": "Same inactive inherited start_site path"
+    }
+  ],
+  "active_generated_data": {
+    "kinds": [
+      "owned configuration JSON",
+      "synthetic vs.env and credentials",
+      "MySQL admin.cnf",
+      "synthetic runtime SQL commands",
+      "TLS key/certificate",
+      "request/output data",
+      "WebP from one synthetic PNG"
+    ],
+    "separate_fixed_file_hash_before_run": null,
+    "source_recipes_pinned": true,
+    "no_raw_secret_export": true,
+    "new_unknown_executable_source_introduced": false
+  },
+  "archive_excluded_executables": [
+    "inputs/commerce.zip!runtime/linux_provision.py",
+    "inputs/commerce.zip!harness/concurrency.py",
+    "inputs/qa65.zip!review/assemble_site_v2.py",
+    "inputs/qa65.zip!review/p55-p59/assemble_native_pinned.py"
+  ],
+  "all_archived_files_still_in_AV_scope": true,
+  "native_source_assembly": {
+    "candidate141_count": 141,
+    "candidate141_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "candidate141_exact": true,
+    "extended149_count": 149,
+    "extended149_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9",
+    "extended149_exact": true,
+    "synthetic_media": {
+      "path": "public_html/uploads/biz/p/qa32-sample.webp",
+      "bytes": 448,
+      "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+      "origin": "reviews/qa74-21-20261206/package/baseline/fixture/uploads/biz/p/qa32-sample.webp"
+    },
+    "full_future_file_count": 150,
+    "source_code_executed": false
+  },
+  "local_source_AV_not_a_runtime_probe": true,
+  "new_execution_count": 0
+}

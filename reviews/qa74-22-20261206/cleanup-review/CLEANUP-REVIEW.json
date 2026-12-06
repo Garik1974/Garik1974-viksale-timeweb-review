@@ -1,0 +1,222 @@
+{
+  "schema": "qa7422.cleanup-static-review/v1",
+  "status": "PASS",
+  "scope": "STATIC_CLEANUP_BRANCHES_ONLY",
+  "readiness": "OPEN_CALLER_AV_METHOD_FIX_AND_NEW_SCAN",
+  "checked_utc": "2026-12-06T10:01:36Z",
+  "checked_msk": "2026-12-06 13:01:36 МСК",
+  "review_started_msk": "2026-12-06 12:57:51 МСК",
+  "environment": "Chat private GitHub connector; in-memory source/hash review only",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_private_observed": true,
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "accepted_package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "caller_commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
+  "caller_files_sha256": "fefe83938cde813f97df48fa8ce30d5b33d8fd4985b3df098ecc166fab86cd56",
+  "package_manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "base_av": "ACCEPTED_OWNER_ATTESTATION; no independent raw-log read or scan by reviewer",
+  "new_caller_av": "MISSING",
+  "execution_authorized": false,
+  "runtime_executions": 0,
+  "cleanup_observed": "NOT_APPLICABLE_NO_RUNTIME_ALLOCATED",
+  "inputs_read_and_hashed": 24,
+  "all_input_api_git_blobs_exact": true,
+  "all_applicable_manifest_pins_exact": true,
+  "embedded_bootstrap": {
+    "bootstrap_byte_exact": true,
+    "bootstrap_sha256": "96198674c802c27511a1d4890ec247e61b4d051b593a63babd15e8a6082691ba",
+    "workflow_sha256": "b875470aa27ba37421daeb78f948e0122b2b9e1996cb8444ac513c57f4784f40",
+    "remote_uses": 0
+  },
+  "cases": [
+    {
+      "id": "CLN-01",
+      "status": "PASS",
+      "scope": "STATIC",
+      "topic": "Outer control directory",
+      "evidence": [
+        "caller/bootstrap.py:main"
+      ],
+      "facts": [
+        "Non-root caller owns canonical GITHUB_WORKSPACE; all ancestors are root/caller owned and not group/world writable.",
+        "New qa7422-owned-<run_id>-a1 directory mode0700; captured dev/ino/uid/gid/mode rechecked before fd-safe rmtree.",
+        "Fixed askpass bytes in owned path, mode0700, O_EXCL|O_NOFOLLOW, removed after git fetch; token only control-plane environment."
+      ]
+    },
+    {
+      "id": "CLN-02",
+      "status": "PASS",
+      "scope": "STATIC",
+      "topic": "Accepted request preservation",
+      "evidence": [
+        "caller/caller.py:replace_request,main"
+      ],
+      "facts": [
+        "Only disposable checkout FUTURE-REQUEST is materialized; old Git blob stays immutable.",
+        "O_EXCL|O_NOFOLLOW temp, fsync, expected-before and readback-after; finally restores exact original bytes.",
+        "Restoration uncertainty yields BLOCKED and prevents outer checkout removal."
+      ]
+    },
+    {
+      "id": "CLN-03",
+      "status": "PASS",
+      "scope": "STATIC",
+      "topic": "Entry bounded stop",
+      "evidence": [
+        "package/entry.py:stop_group,main"
+      ],
+      "facts": [
+        "Own sudo/unshare wrapper starts a new session; PID/start_ticks/PGRP/SID/UID guards before group signal.",
+        "720s execution timeout, TERM with45s wait, KILL with10s wait; final child reaped and created group absent checks.",
+        "Does not claim wrapper group covers detached browser/DB groups; separately requires namespace cleanup receipt."
+      ]
+    },
+    {
+      "id": "CLN-04",
+      "status": "PASS",
+      "scope": "STATIC",
+      "topic": "Coordinator and namespace cleanup",
+      "evidence": [
+        "package/coordinator.py:run_worker,signal_verified,drain_namespace,main"
+      ],
+      "facts": [
+        "Fresh network namespace different from dispatcher and initially empty; only loopback, no default route.",
+        "Worker480s timeout, TERM35s/KILL5s; own namespace scans and pidfd-bound PID/start/UID/group identities.",
+        "Unknown coverage, identity change, forced residual cleanup or retained paths sets BLOCKED; only verified own roots removed after zero live namespace processes."
+      ]
+    },
+    {
+      "id": "CLN-05",
+      "status": "PASS",
+      "scope": "STATIC",
+      "topic": "MySQL, CGI and local FIFO resources",
+      "evidence": [
+        "package/runtime/resource_guard.py:install_close_guard,stop_owned",
+        "package/baseline/environment/baseline_shop_runtime.py:__enter__",
+        "package/baseline/environment/linux_flow.py:Environment",
+        "package/baseline/environment/mail_receiver.py:close"
+      ],
+      "facts": [
+        "Fresh private datadir, own loopback port/socket/admin.cnf/log/temp under run-owned runtime root; no cleanup against an existing database.",
+        "Close gateway/threads and owned DB/CGI process groups before baseline private-tree removal; pidfd-bound guard, retained on uncertainty.",
+        "FIFO receiver stores OTP in RAM/kernel pipe buffers, clears RAM on close; runtime tree cleanup removes owned FIFO directories and temporary configuration."
+      ]
+    },
+    {
+      "id": "CLN-06",
+      "status": "PASS",
+      "scope": "STATIC",
+      "topic": "Browser profile and photo cleanup",
+      "evidence": [
+        "package/runtime/short_browser_paths.py:close",
+        "package/runtime/adsrc_worker.py:finally",
+        "package/overlay/qa20/photo_support.py:cleanup_receipt"
+      ],
+      "facts": [
+        "Customer/staff allocations each in short own0700 directories; root/child identities and no-symlink chain checked.",
+        "Browser close success and failed-constructor cleanup receipt required before profile paths can be removed.",
+        "Input PNG, upload temp, staging and final WebP absence checked after own runtime teardown; unknown residue becomes BLOCKED."
+      ]
+    },
+    {
+      "id": "CLN-07",
+      "status": "PASS",
+      "scope": "STATIC",
+      "topic": "Owned Xvfb files in shared parent",
+      "evidence": [
+        "package/runtime/resource_guard.py:capture_xvfb",
+        "package/coordinator.py:await_owned_xvfb_exit,verify_xvfb_absence,x11_parent_identity"
+      ],
+      "facts": [
+        "Exact /tmp/.X<number>-lock and /tmp/.X11-unix/X<number> bound to owned Xvfb PID/UID/inodes/fresh netns before SQL.",
+        "Existing /tmp/.X11-unix must already be root-owned1777; harness does not create/remove/change shared parent.",
+        "Observe Xvfb exit and require both own paths absent; no broad deletion of shared X11 files."
+      ]
+    },
+    {
+      "id": "CLN-08",
+      "status": "PASS",
+      "scope": "STATIC",
+      "topic": "Bounded evidence and private publication",
+      "evidence": [
+        "package/coordinator.py:audit_output",
+        "package/baseline/qa748_case_helpers.py:safe_report",
+        "caller/caller.py:main,publish",
+        "caller/bootstrap.py:main"
+      ],
+      "facts": [
+        "Only two coordinator/entry JSON plus two native JSON and four known redacted PNG names allowed.",
+        "No raw process stderr/log export; projected JSON rejects secret-bearing keys; accepted worker/coordinator also reject email strings.",
+        "Unknown outputs withheld/removed by accepted sanitizer; root must use sanitized receipt, never reinterpret missing evidence as successful cleanup.",
+        "Private result commit precedes outer own-checkout deletion; separate bootstrap receipt records deletion outcome."
+      ]
+    },
+    {
+      "id": "CLN-09",
+      "status": "PASS",
+      "scope": "STATIC",
+      "topic": "No implicit retry and hard cancellation",
+      "evidence": [
+        "caller/caller.py:main",
+        "caller/workflow-template.yml",
+        "caller/bootstrap.py:main"
+      ],
+      "facts": [
+        "Entry called at most once; create-only claim consumed even on later BLOCKED, never reset.",
+        "Job30min hard timeout is outside reliable graceful-finally guarantees; if primary/cleanup receipt missing, result BLOCKED.",
+        "Root must not launch again or claim resources cleaned after cancel merely because the hosted job ended."
+      ]
+    },
+    {
+      "id": "CLN-10",
+      "status": "PASS",
+      "scope": "STATIC",
+      "topic": "Exact nested bootstrap",
+      "evidence": [
+        "caller/workflow-template.yml",
+        "caller/bootstrap.py"
+      ],
+      "facts": [
+        "Embedded bootstrap exactly equals standalone bootstrap bytes.",
+        "No remote uses steps; no new install/download component command in new caller."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "CLN-AV-01",
+      "status": "OPEN",
+      "severity": "PRE_ACTIVATION_GATE_FIX_REQUIRED",
+      "file": "reviews/qa74-22-20261206/caller/caller.py",
+      "caller_commit": "f1ac3406b37cf6a62db35a4d62404acfeaa01642",
+      "symbol": "main scan.command_argv gate",
+      "fact": "v2 requires a nonempty command_argv list even when the owner can provide a valid installed-scanner GUI scan with a primary log.",
+      "impact": "Unnecessary incompatibility with a truthful GUI receipt; never invent argv or demand repeated accepted BASE scan.",
+      "required_change": "Sole caller author may accept an explicitly documented CLI or GUI scan method while retaining installed scanner, exact inventory, primary report pin, times, zero detection/suspicion/skip/error counters and full coverage.",
+      "owner": "/root/qa22_caller",
+      "root_notified": true,
+      "caller_notified": true
+    }
+  ],
+  "limitations": [
+    "Static cleanup readiness does not establish actual process/file absence; future primary receipts are mandatory.",
+    "Existing accepted webdriver.py uses its own created process group via killpg; it does not use pidfd for every Chrome signal. New resource_guard/coordinator separately bind CGI/DB/namespace cleanup by pidfd. Preserved webdriver is unchanged.",
+    "Fresh network namespace and owned paths are not a PID namespace, mount namespace or chroot claim.",
+    "Transient owned Xvfb lock/socket exist in shared /tmp parent while running; acceptance requires exact own paths absent and parent identity unchanged.",
+    "GitHub hard cancellation can prevent final receipts. Never infer cleanup PASS from job termination.",
+    "Raw secret-bearing logs stay unexported, including after failure; sanitized failure evidence takes precedence."
+  ],
+  "next_step": "Author-only fix CLN-AV-01; short independent diff review of final caller, then exact NEW AV scope. Root alone may activate one attempt after all gates.",
+  "prohibitions_preserved": [
+    "No local filesystem or shell execution",
+    "No product or accepted package changes",
+    "No SQL/browser/CGI run",
+    "No workflow activation or branch-ref update by reviewer",
+    "No Timeweb change",
+    "No ACT/GROWTH",
+    "No external messages"
+  ],
+  "Timeweb": "HOLD"
+}

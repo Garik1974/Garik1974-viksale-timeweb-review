@@ -1,0 +1,1244 @@
+{
+  "schema": "viksale.qa7418.growth-next-candidate-delta/v1",
+  "status": "OPEN",
+  "runtime_readiness": "BLOCKED",
+  "static_pin_verification": "PASS",
+  "environment": "READ_ONLY_GITHUB_PINNED_SOURCES_AND_LOCAL_VERIFIED_ARTIFACTS; NO PRODUCT RUNTIME",
+  "checked_at_utc": "2026-12-06T06:39:36.930830+00:00",
+  "checked_at_moscow": "2026-12-06T09:39:36.930830+03:00",
+  "author_agent": "/root/qa18_growth",
+  "base_candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "base_candidate_file_count": 141,
+  "base_candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "base_candidate_manifest": {
+    "path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/qa7412-bundle/candidate/CANDIDATE-PINS.json",
+    "bytes": 29863,
+    "sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45",
+    "git_blob_sha1_computed": "e3ed430f7ddf88c97885e241458121f0ace09805"
+  },
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "qa7417_report_commit": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+  "candidate_scan": {
+    "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+    "manifest_sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45",
+    "exact_files": 141,
+    "mismatches": [],
+    "literal_matches": {
+      "VS_CONSENT": [
+        "api/v7/lk-register-lib.php"
+      ],
+      "vs_cc": [],
+      "vs-st": [
+        "admin2/assets/vs-dash-business.min.css",
+        "admin2/assets/vs-dash-docs.min.css",
+        "admin2/assets/vs-dash-docs.min.js",
+        "admin2/assets/vs-dash-promo.min.js",
+        "admin2/assets/vs-dash-rates-expiry.css",
+        "admin2/assets/vs-dash-shopmoney.css",
+        "admin2/assets/vs-dash.min.css",
+        "admin2/assets/vs-dash.min.js",
+        "assets/auth-original/vs-ui-original.js",
+        "assets/home-a.min.css",
+        "assets/vs-lk-core.min.css",
+        "assets/vs-ui.min.css",
+        "assets/vs-ui.min.js",
+        "css/vs-lk-core.min.css",
+        "js/vs-lk-core.min.js",
+        "templates/_footer.html"
+      ],
+      "vsgStatToken": [],
+      "growth.stat": [
+        "lib/dash/VsDash.php"
+      ],
+      "public/st.php": []
+    },
+    "precise_binding_patterns": {
+      "consent_global_producer": [],
+      "consent_analytics_assignment": [],
+      "analytics_cookie": [],
+      "tracker_meta": [],
+      "tracker_load": [],
+      "token_function": [],
+      "receiver_path": []
+    },
+    "notes": [
+      "Literal VS_CONSENT in lk-register-lib.php is VS_CONSENT_IP_MASKED, not the analytics global.",
+      "Literal vs-st hits are unrelated style names; precise meta/tracker/token patterns return no candidate binding.",
+      "Base manifest contains 141 files, not QA7417 expanded149."
+    ]
+  },
+  "proposed_exact_additions": [
+    {
+      "path": "assets/js/vs-stat.min.js",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/assets/js/vs-stat.min.js",
+      "github_git_blob_sha1": "e3a7b17a85f9427e4fcec72646439cccaa875989",
+      "bytes": 2986,
+      "sha256": "924736ce6b1553a901ee264b4b535c54de66a7671c2b65fe3702bde617a69b99",
+      "git_blob_sha1_computed": "e3a7b17a85f9427e4fcec72646439cccaa875989",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/assets/js/vs-stat.min.js",
+      "proposed_operation": "ADD_EXACT_ORIGINAL_TO_NEXT_CANDIDATE",
+      "present_in_base141": false,
+      "role": "Native deferred browser tracker; retain webdriver and consent checks",
+      "applied": false
+    },
+    {
+      "path": "public/st.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/public/st.php",
+      "github_git_blob_sha1": "2062a9fbbf7368e61383b9be3ef9bdeae399f160",
+      "bytes": 8753,
+      "sha256": "e99629ea20f3f97eb49bdd376e93be1ea6525fe8da1611145713037057333b35",
+      "git_blob_sha1_computed": "2062a9fbbf7368e61383b9be3ef9bdeae399f160",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/public/st.php",
+      "proposed_operation": "ADD_EXACT_ORIGINAL_TO_NEXT_CANDIDATE",
+      "present_in_base141": false,
+      "role": "No-bootstrap HTTP receiver, same-origin POST /st",
+      "applied": false
+    },
+    {
+      "path": "lib/growth/Core.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Core.php",
+      "github_git_blob_sha1": "020174acd982780b377117161533df22ad056c50",
+      "bytes": 21010,
+      "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+      "git_blob_sha1_computed": "020174acd982780b377117161533df22ad056c50",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/growth/Core.php",
+      "proposed_operation": "ADD_EXACT_ORIGINAL_TO_NEXT_CANDIDATE",
+      "present_in_base141": false,
+      "role": "Settings, flags, DB helpers and cron lock",
+      "applied": false
+    },
+    {
+      "path": "lib/growth/Stat.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Stat.php",
+      "github_git_blob_sha1": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948",
+      "bytes": 36060,
+      "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+      "git_blob_sha1_computed": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/growth/Stat.php",
+      "proposed_operation": "ADD_EXACT_ORIGINAL_TO_NEXT_CANDIDATE",
+      "present_in_base141": false,
+      "role": "Native aggregate/cohort/cleanup implementation",
+      "applied": false
+    },
+    {
+      "path": "lib/growth/Social.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Social.php",
+      "github_git_blob_sha1": "384196582fbe96ada4851477aa0094474f7f6711",
+      "bytes": 24156,
+      "sha256": "bef8828114ae30341677946d8fea8f352583088ecdcf7c629af10ce2444cbf3c",
+      "git_blob_sha1_computed": "384196582fbe96ada4851477aa0094474f7f6711",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/growth/Social.php",
+      "proposed_operation": "ADD_EXACT_ORIGINAL_TO_NEXT_CANDIDATE",
+      "present_in_base141": false,
+      "role": "Mandatory _boot include; only definitions in selected stat flow",
+      "applied": false
+    },
+    {
+      "path": "lib/growth/Yandex.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Yandex.php",
+      "github_git_blob_sha1": "4392a190ac9bc71dcdbfdf257d715d307451cdf8",
+      "bytes": 21218,
+      "sha256": "dea59a336141b818fa353d10865a00ce9f01dd96055e657ecb6d6a77cadd44e2",
+      "git_blob_sha1_computed": "4392a190ac9bc71dcdbfdf257d715d307451cdf8",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/growth/Yandex.php",
+      "proposed_operation": "ADD_EXACT_ORIGINAL_TO_NEXT_CANDIDATE",
+      "present_in_base141": false,
+      "role": "Mandatory _boot include; only definitions in selected stat flow",
+      "applied": false
+    },
+    {
+      "path": "cron/_boot.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/cron/_boot.php",
+      "github_git_blob_sha1": "455e517d7e00f832d7a9e55da00a622789543a3d",
+      "bytes": 1027,
+      "sha256": "3e5a40f106c2e2a0114e048c3299b6b7c73ef14f3e201530971c9a924eb1904f",
+      "git_blob_sha1_computed": "455e517d7e00f832d7a9e55da00a622789543a3d",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/cron/_boot.php",
+      "proposed_operation": "ADD_EXACT_ORIGINAL_TO_NEXT_CANDIDATE",
+      "present_in_base141": false,
+      "role": "Native CLI entry dependencies",
+      "applied": false
+    },
+    {
+      "path": "cron/growth-stat.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/cron/growth-stat.php",
+      "github_git_blob_sha1": "9f4a9a4ff3b6a169f21b0959d0baa2798042504c",
+      "bytes": 2934,
+      "sha256": "ba612da2abf683586d232129e9cb1be75ade1caaa124fec5b418ac9ebf85b347",
+      "git_blob_sha1_computed": "9f4a9a4ff3b6a169f21b0959d0baa2798042504c",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/cron/growth-stat.php",
+      "proposed_operation": "ADD_EXACT_ORIGINAL_TO_NEXT_CANDIDATE",
+      "present_in_base141": false,
+      "role": "Native stat cron control/aggregation and time-dependent cleanup",
+      "applied": false
+    }
+  ],
+  "retained_dependencies": [
+    {
+      "path": "admin2/assets/vs-dash.min.js",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/admin2/assets/vs-dash.min.js",
+      "bytes": 196083,
+      "sha256": "c9382ff4980ac7e5cd8d06a637bb8fe7a4c3411a8372da4cc7d6b79016961d23",
+      "git_blob_sha1_computed": "df9c16c62f207a2cd630da39e1c1e4b475094e4e",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": true,
+      "upstream_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/admin2/assets/vs-dash.min.js",
+      "treatment": "retain unchanged"
+    },
+    {
+      "path": "api/v7/_lk_common.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/api/v7/_lk_common.php",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e",
+      "git_blob_sha1_computed": "52528a40045e8aa420cb4a76d39900747a84f11a",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": true,
+      "upstream_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/_lk_common.php",
+      "treatment": "retain unchanged"
+    },
+    {
+      "path": "api/v7/admin-dash.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/qa7412-bundle/candidate/api/v7/admin-dash.php",
+      "bytes": 29974,
+      "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0",
+      "git_blob_sha1_computed": "afd7fc8bfa129eefa58179cf2c444f66a2e5813e",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": true,
+      "upstream_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/admin-dash.php",
+      "treatment": "retain unchanged"
+    },
+    {
+      "path": "bootstrap.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "git_blob_sha1_computed": "daaea61933308bf40f21d3256cb847e5a0804ded",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": true,
+      "upstream_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/bootstrap.php",
+      "treatment": "retain; narrow future integration patch only"
+    },
+    {
+      "path": "index.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/index.php",
+      "bytes": 59654,
+      "sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a",
+      "git_blob_sha1_computed": "a748d9cb63aa31eab731ccc1aad5e0c35c574619",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": true,
+      "upstream_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/index.php",
+      "treatment": "retain; narrow future integration patch only"
+    },
+    {
+      "path": "lib/VsMailSystem.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/lib/VsMailSystem.php",
+      "bytes": 9683,
+      "sha256": "6948d2822334ebddfb300a24d88a96c6040ec3268d41dadd5d21a1c6e90097f7",
+      "git_blob_sha1_computed": "1533648b1186747fbf637f63fe537e3e29406ad4",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": null,
+      "upstream_url": null,
+      "treatment": "retain unchanged"
+    },
+    {
+      "path": "lib/VsOwnerCfg.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/lib/VsOwnerCfg.php",
+      "bytes": 9539,
+      "sha256": "671618465b3b9d1dd46d79a75516beaaa9aff1bc6a036762aec5986866b2ee07",
+      "git_blob_sha1_computed": "67a30c58642b9160b6f9367077d2b94c479c6dd3",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": null,
+      "upstream_url": null,
+      "treatment": "retain unchanged"
+    },
+    {
+      "path": "lib/VsPublicBrowse.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/qa7412-bundle/candidate/lib/VsPublicBrowse.php",
+      "bytes": 8187,
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4",
+      "git_blob_sha1_computed": "206b7b45521d311751b4b70d80fe51a61917e9fa",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": null,
+      "upstream_url": null,
+      "treatment": "retain unchanged"
+    },
+    {
+      "path": "lib/VsPublicShell.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/lib/VsPublicShell.php",
+      "bytes": 2802,
+      "sha256": "be39631fe8679f7a65e9952803920969e8115874d2adc4d067730a52cb79e45f",
+      "git_blob_sha1_computed": "87498f7cc03683867732ad50637cb600ce137338",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": null,
+      "upstream_url": null,
+      "treatment": "retain unchanged"
+    },
+    {
+      "path": "lib/bonus/VsBonusRead.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/lib/bonus/VsBonusRead.php",
+      "bytes": 8350,
+      "sha256": "2d1c394b39639190abd13291ea0ea8fd1631f47e046a2c15466c5ce6276b89c3",
+      "git_blob_sha1_computed": "8abff04f02d47b6f1ea01a20b7ac829e25cd4506",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": null,
+      "upstream_url": null,
+      "treatment": "retain unchanged"
+    },
+    {
+      "path": "lib/dash/VsDash.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "git_blob_sha1_computed": "b6998cabc6fc577008be5667b84661fbb4acc5e7",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": true,
+      "upstream_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsDash.php",
+      "treatment": "retain unchanged"
+    },
+    {
+      "path": "lib/dash/config59.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/lib/dash/config59.php",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+      "git_blob_sha1_computed": "f077ae18a3d0b8a9f6de7d686db0bc3eae64afd0",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": true,
+      "upstream_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/config59.php",
+      "treatment": "retain unchanged"
+    },
+    {
+      "path": "lib/prices-tariff.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/lib/prices-tariff.php",
+      "bytes": 8412,
+      "sha256": "600e23ac94d5510335ae97c93c19204c2d4cacc3b1fbc5c6a5e9a4384ea17c9d",
+      "git_blob_sha1_computed": "e2cc4380f9007a1314747b9c8e4624c441327b80",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": null,
+      "upstream_url": null,
+      "treatment": "retain unchanged"
+    },
+    {
+      "path": "lib_layout.php",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/lib_layout.php",
+      "bytes": 13787,
+      "sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579",
+      "git_blob_sha1_computed": "6190f425861e890acc56632ecfea255e39c1602b",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": false,
+      "upstream_url": null,
+      "treatment": "retain; narrow future integration patch only"
+    },
+    {
+      "path": "templates/_header.html",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/integration/readback/native136/templates/_header.html",
+      "bytes": 1771,
+      "sha256": "729afe96e54dd383c0caf8eaf9799ab2233a30dd50d8f0df53d1297c8dc93da0",
+      "git_blob_sha1_computed": "bfec8dc94a1990f0b1ba80f363ba0bc4e8586582",
+      "candidate_manifest_match": true,
+      "upstream_fresh_readback_match": true,
+      "upstream_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/templates/_header.html",
+      "treatment": "retain unchanged"
+    }
+  ],
+  "integration_inputs": [
+    {
+      "id": "BOOTSTRAP",
+      "status": "OPEN",
+      "file": "bootstrap.php",
+      "before_sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "required": "Reviewed narrow next-candidate require_once Core.php and Stat.php after the native db/feature environment is available; preserve ACT touch, access and existing context branches.",
+      "source": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/patch/EDITS_hooks.txt",
+      "source_section": "4"
+    },
+    {
+      "id": "HEAD",
+      "status": "OPEN",
+      "file": "lib_layout.php",
+      "before_sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579",
+      "required": "For approved finite native public page e.g. /market/, add guarded meta[name=vs-st] using native vsgStatToken(), original deferred tracker after head_extra. Optional heartbeat meta must use same native stat_hb_sec as cron.",
+      "actual_location": "vsPage head after head_extra; templates/_header.html is body header, not head",
+      "original_layout_sha256": "407927a4be9f92131b7353667056adca058ae1f0afae124f3cf39d35a8762bbe",
+      "whole_original_replacement_forbidden": true,
+      "coverage_gap": "Home index.php emits a hydrated HTML template directly, outside vsPage; one lib_layout edit cannot claim all-public-page coverage."
+    },
+    {
+      "id": "CONSENT",
+      "status": "BLOCKED",
+      "file": null,
+      "hash": null,
+      "reason": "Real analytics consent producer/bridge not found in reviewed candidate or deployed top-level original templates. No guessed file.",
+      "observed_original_storage": [
+        "api/v7/lk-settings.php POST consent stores cookie_analytics given/withdrawn with native auth/CSRF/rate and audit",
+        "lib/VsConsents.php stores/read consent state"
+      ],
+      "storage_to_browser_binding": "Neither reviewed file sets window.VS_CONSENT.analytics or the vs_cc cookie; both are absent in base141.",
+      "required": "Pinned actual UI choice and storage -> honest boolean bridge (default false; withdrawal effective before next event), with CSP and retention semantics retained. Native settings module must not be blindly added without full route/schema dependencies.",
+      "demo_not_evidence": "Package57 demo replaces navigator.sendBeacon and uses .demo token, therefore is not receiver/consent evidence."
+    },
+    {
+      "id": "ST_ROUTE",
+      "status": "OPEN",
+      "file": ".htaccess or explicitly accepted isolated native router",
+      "before_sha256": null,
+      "required": "Same-origin POST /st reaches exact public/st.php without bootstrap/session/DB. Original receiver documents RewriteRule ^st$ /public/st.php [L]. Current original .htaccess lacks rule; base141 has no .htaccess; index.php lacks /st.",
+      "canonical_origin": "https://cc131013.tw1.ru",
+      "constraint": "Bind that hostname only to private isolated fixture, preserving source Origin/Sec-Fetch-Site checks and no exterior reachability; do not use production hostname requests over external network."
+    },
+    {
+      "id": "PRIVATE_ENV",
+      "status": "OPEN",
+      "file": "future owned isolated environment receipt",
+      "hash": null,
+      "required": "Pre-create unique owned out-of-webroot VS_STAT_DIR; receiver and application/cron share same >=32-byte ephemeral VS_STAT_KEY, attested by boolean equality/length only, never raw values.",
+      "lock_order": "vsgCronLock is before mkdir in original cron; missing directory may produce exit0 before setup. Existence/ownership must be preflighted.",
+      "receiver_conditions": [
+        "collect.on exists and mtime within1800s",
+        "no full flag",
+        "cap.mb bounded by cron1..200MiB; default20",
+        "closed UTC minute log names; receipt cohort day in Europe/Moscow",
+        "native salt files32bytes; source creates mode0600"
+      ],
+      "files_to_own_and_clean": [
+        "collect.on",
+        "cap.mb",
+        "full",
+        "salt-*",
+        "ev-*.log",
+        "ev-*.log.work",
+        "vsg-stat.lock",
+        "vsg-stat-spool.lock",
+        "vsg-stat-aggregate.lock",
+        "native session/cache paths",
+        "fresh DB and native replay markers"
+      ]
+    },
+    {
+      "id": "FULL_CRON",
+      "status": "OPEN",
+      "file": "cron/growth-stat.php",
+      "hash": "ba612da2abf683586d232129e9cb1be75ade1caaa124fec5b418ac9ebf85b347",
+      "required": "Pin CLI dependency closure and actual time branch/schema, native feature/settings snapshot, spool lock result, aggregate result and cleanup receipt. Do not equate direct vsgStatAggregate call with full cron."
+    },
+    {
+      "id": "BROWSER",
+      "status": "BLOCKED",
+      "file": "assets/js/vs-stat.min.js + public/st.php",
+      "required": "One legitimate browser path compatible with original navigator.webdriver, UA and consent checks. Existing ChromeDriver automation cannot be assumed a positive collector input.",
+      "constraints": [
+        "tracker immediately returns when navigator.webdriver is truthy",
+        "receiver rejects empty/short/long UA and bot/headless/python/curl etc.",
+        "204 is used both on acceptance and silent rejection",
+        "do not override webdriver, UA, consent flag, token, native event payload or any filter to force acceptance"
+      ],
+      "possible_next_owner": "Owner/integrator chooses a permitted genuine browser/manual interaction in isolated environment after binding; agent can statically verify gates."
+    },
+    {
+      "id": "E2E",
+      "status": "OPEN",
+      "file": "future primary receipt",
+      "required": "Same native pageview+heartbeat -> receiver append with server cv=1 and actual-consent vh -> native cron -> current Moscow day _consented SQL -> native authenticated API today -> DOM tile/data_status and safe cleanup; no module event substitution."
+    }
+  ],
+  "cron_dependency_contract": {
+    "entry": "cron/growth-stat.php -> cron/_boot.php; PHP_SAPI must be cli",
+    "mandatory_include_chain": [
+      "api/v7/_lk_common.php -> bootstrap.php",
+      "bootstrap.php -> lib/VsPublicBrowse.php",
+      "api/v7/_lk_common.php -> lib/prices-tariff.php when tariff undefined",
+      "api/v7/_lk_common.php -> lib/bonus/VsBonusRead.php when bonusBalanceKop undefined",
+      "cron/_boot.php -> lib/growth/Core.php, Social.php, Yandex.php, Stat.php"
+    ],
+    "present_conditional_common": [
+      "lib/VsOwnerCfg.php",
+      "lib/VsMailSystem.php"
+    ],
+    "base141_absent_optional": [
+      "lib/bots/VsBots.php",
+      "lib/bots/VsBotReport.php",
+      "lib/bots/registry.php"
+    ],
+    "conditional_bot_closure": [
+      "VsBots.php requires registry.php and VsBotReport.php",
+      "VsBotReport can load VsBots on failure and writes reports at shutdown; adding these expands schema/execution scope"
+    ],
+    "not_called_by_stat_flow": [
+      "social publish HTTP",
+      "Yandex HTTP",
+      "mailer delivery"
+    ],
+    "policy": "Source modules declare unrelated HTTP/mail functions; future environment must still prove no external egress/delivery. No integrations keys or provider tokens are required for pure stat flow.",
+    "cron_branch": "normal stat flow every invocation; cleanup + optional users only00:00..00:14MSK",
+    "collector_lifecycle": "preexisting private directory -> stat lock -> collect.on/cap/full -> closed-minute aggregate lock/claim -> MySQL transaction includes marker -> commit -> retire .work -> optional cleanup -> bot beat if installed",
+    "marker_idempotence": "vsg_settings spool marker keyed to filename+digest, transaction commits aggregates and marker together; replay retires file without double count",
+    "coverage_status": "Known code closure described; no full-cron/runtime receipt created"
+  },
+  "schema_contract": {
+    "status": "STATIC_EXACT_DDL_MATCH; NO SQL EXECUTED",
+    "aggregation_tables": [
+      "vsg_settings",
+      "vsg_stat_day",
+      "vsg_stat_vis",
+      "vsg_stat_pv",
+      "vsg_stat_game",
+      "vsg_stat_src",
+      "vsg_stat_pages",
+      "vsg_stat_health"
+    ],
+    "eight_prior_create_blocks_verified_exact": true,
+    "all_source_create_blocks": [
+      {
+        "table": "vsg_settings",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "853a24f6f5a3f32843af2641b2d5df1b6bbc70c75e2ca6211e53d7e9ae722569",
+        "bytes": 282,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_settings (\n  k          VARCHAR(64)  NOT NULL PRIMARY KEY,\n  v          TEXT         NOT NULL,               -- JSON\n  updated_by INT UNSIGNED NULL,\n  updated_at DATETIME     NOT NULL\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_secrets",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "840aff8c44b89d47d6ba1537e9345cddfe16acd6e0db4cf5ca2fc2537ba037fd",
+        "bytes": 632,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_secrets (\n  code       VARCHAR(40)    NOT NULL PRIMARY KEY,  -- tg_token | vk_token | ya_client_secret | ya_access | ya_refresh\n  blob_enc   VARBINARY(4096) NOT NULL,             -- nonce(24) + XChaCha20-Poly1305 (доп. данные = code)\n  mask       VARCHAR(16)    NOT NULL,              -- «••••1234» — единственное, что видит админка\n  expires_at DATETIME       NULL,                  -- для токенов OAuth\n  updated_by INT UNSIGNED   NULL,\n  updated_at DATETIME       NOT NULL\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_log",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "690626cb310370dc7abad3d6ea835031b5b2b75800cfc275cba7cf742cf74c7c",
+        "bytes": 562,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_log (\n  id         BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  area       VARCHAR(12)  NOT NULL,                -- social | yandex | stat | secret | bot\n  action     VARCHAR(48)  NOT NULL,\n  object     VARCHAR(64)  NULL,\n  info       VARCHAR(1000) NULL,                   -- JSON без секретов и ПДн\n  ok         TINYINT(1)   NOT NULL DEFAULT 1,\n  admin_id   INT UNSIGNED NULL,\n  created_at DATETIME     NOT NULL,\n  KEY ix_area (area, id)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_social_channels",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "10218d3e4da075a0a69c8e394c2993852f7dc80a4004a71f7258aa5a4f91306a",
+        "bytes": 950,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_social_channels (\n  code        VARCHAR(8)   NOT NULL PRIMARY KEY,   -- tg | vk\n  enabled     TINYINT(1)   NOT NULL DEFAULT 0,\n  chat_ref    VARCHAR(64)  NOT NULL DEFAULT '',    -- tg: -100… или @имя_канала; vk: id сообщества (цифры)\n  title       VARCHAR(120) NOT NULL DEFAULT '',    -- имя канала/бота после «Проверить»\n  daily_limit SMALLINT UNSIGNED NOT NULL DEFAULT 12,\n  win_from    TINYINT UNSIGNED NOT NULL DEFAULT 9, -- окно публикаций, часы МСК\n  win_to      TINYINT UNSIGNED NOT NULL DEFAULT 21,\n  gap_min     SMALLINT UNSIGNED NOT NULL DEFAULT 40,\n  template    VARCHAR(1200) NOT NULL DEFAULT '',\n  check_at    DATETIME     NULL,\n  check_ok    TINYINT(1)   NULL,\n  check_msg   VARCHAR(255) NULL,\n  updated_by  INT UNSIGNED NULL,\n  updated_at  DATETIME     NULL\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_social_queue",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "b532651319349814e1aef16d83bd9cf733ab371bdb61a917c5c394e109ea93e1",
+        "bytes": 1106,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_social_queue (\n  id          BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  listing_id  BIGINT UNSIGNED NOT NULL,\n  channel     VARCHAR(8)   NOT NULL,\n  kind        ENUM('free','paid') NOT NULL DEFAULT 'free',\n  status      ENUM('queued','wait_erid','sending','sent','error','failed','skipped','to_remove','removed') NOT NULL DEFAULT 'queued',\n  erid        VARCHAR(64)  NULL,\n  text_snap   VARCHAR(2000) NULL,                  -- готовый текст поста (без ПДн), для журнала и «Снять пост»\n  attempts    TINYINT UNSIGNED NOT NULL DEFAULT 0,\n  next_try_at DATETIME     NOT NULL,\n  last_code   VARCHAR(40)  NULL,\n  last_msg    VARCHAR(255) NULL,\n  remote_id   VARCHAR(64)  NULL,                   -- message_id / post_id\n  created_at  DATETIME     NOT NULL,\n  sent_at     DATETIME     NULL,\n  removed_at  DATETIME     NULL,\n  UNIQUE KEY uq_listing_channel (listing_id, channel),\n  KEY ix_pick (status, channel, next_try_at),\n  KEY ix_sent (channel, sent_at)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_ya_recrawl",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "d29ecd74dd988014d18583bf603080c3003025def25117bc24506596b59b5f43",
+        "bytes": 691,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_ya_recrawl (\n  id         BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  path       VARCHAR(255) NOT NULL,\n  kind       ENUM('listing','game','page') NOT NULL DEFAULT 'listing',\n  prio       TINYINT UNSIGNED NOT NULL DEFAULT 5,  -- 1 — первым (платные, игры дня), 9 — последним\n  status     ENUM('queued','sent','error','skipped') NOT NULL DEFAULT 'queued',\n  task_id    VARCHAR(64)  NULL,\n  last_code  SMALLINT     NULL,\n  created_at DATETIME     NOT NULL,\n  sent_at    DATETIME     NULL,\n  UNIQUE KEY uq_path (path),\n  KEY ix_pick (status, prio, id)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_metrika_src",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "0d8d260932e804fb34cc2c8d6a1ee4ceaa43b59ccf3a3f5eb7886597ebc147e5",
+        "bytes": 591,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_metrika_src (\n  day        DATE         NOT NULL,\n  source     VARCHAR(48)  NOT NULL,                -- тип источника из Метрики: Прямые заходы, Переходы из поисковых систем…\n  visits     INT UNSIGNED NOT NULL DEFAULT 0,\n  users      INT UNSIGNED NOT NULL DEFAULT 0,\n  pageviews  INT UNSIGNED NOT NULL DEFAULT 0,\n  bounce_pct DECIMAL(5,2) NOT NULL DEFAULT 0,\n  avg_sec    INT UNSIGNED NOT NULL DEFAULT 0,\n  PRIMARY KEY (day, source)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_metrika_goals",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "ee308169a075a86425a4a10433faeb8e5e9bcc1949616a7f7a086373550dfd12",
+        "bytes": 300,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_metrika_goals (\n  day        DATE         NOT NULL,\n  goal_id    BIGINT UNSIGNED NOT NULL,\n  goal_name  VARCHAR(120) NOT NULL,\n  reaches    INT UNSIGNED NOT NULL DEFAULT 0,\n  PRIMARY KEY (day, goal_id)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_direct_daily",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "d8450b4d382e493d7cd3b46c02a3f005db91e21d76b2b507a817e59927c7304f",
+        "bytes": 573,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_direct_daily (\n  day         DATE         NOT NULL,\n  campaign_id BIGINT UNSIGNED NOT NULL,\n  name        VARCHAR(255) NOT NULL,\n  impressions INT UNSIGNED NOT NULL DEFAULT 0,\n  clicks      INT UNSIGNED NOT NULL DEFAULT 0,\n  cost_kop    BIGINT UNSIGNED NOT NULL DEFAULT 0,  -- в копейках, с НДС как отдаёт API (returnMoneyInMicros=false → рубли; переводим)\n  conversions INT UNSIGNED NOT NULL DEFAULT 0,\n  PRIMARY KEY (day, campaign_id)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_direct_rules",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "e907a1ce49f7e5c6ad4e3ace5b76661051f867cb285fb14fc6ea833686c72b4a",
+        "bytes": 743,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_direct_rules (\n  id         INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  name       VARCHAR(120) NOT NULL,\n  metric     ENUM('cpc','ctr','cpa','cost_no_conv') NOT NULL,\n  op         ENUM('gt','lt') NOT NULL,\n  threshold  DECIMAL(12,2) NOT NULL,\n  days       TINYINT UNSIGNED NOT NULL DEFAULT 7,\n  min_clicks INT UNSIGNED NOT NULL DEFAULT 50,     -- меньше данных — правило не срабатывает (не судим по 3 кликам)\n  action     ENUM('propose','pause') NOT NULL DEFAULT 'propose',\n  enabled    TINYINT(1)   NOT NULL DEFAULT 1,\n  updated_by INT UNSIGNED NULL,\n  updated_at DATETIME     NOT NULL\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_direct_actions",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "f3b965fb60cfb69647dcb9ecae38742c64ff590983d1eb0d5552d593cf7e67b8",
+        "bytes": 549,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_direct_actions (\n  id          BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  campaign_id BIGINT UNSIGNED NOT NULL,\n  rule_id     INT UNSIGNED NULL,\n  action      ENUM('pause','resume') NOT NULL,\n  status      ENUM('proposed','done','error','declined') NOT NULL DEFAULT 'proposed',\n  reason      VARCHAR(255) NOT NULL,\n  admin_id    INT UNSIGNED NULL,\n  created_at  DATETIME NOT NULL,\n  done_at     DATETIME NULL,\n  KEY ix_status (status, id)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_stat_day",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "7810634155c1c9371b19929fd4bcfccfd43ac14d349da3c06eca2d9c8187cd10",
+        "bytes": 812,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_day (\n  day      DATE        NOT NULL,\n  section  VARCHAR(24) NOT NULL,                   -- _all | home | listing | catalog | games | lk | blog | business | help | pay | other\n  pv       INT UNSIGNED NOT NULL DEFAULT 0,\n  visitors INT UNSIGNED NOT NULL DEFAULT 0,        -- уникальные за сутки — только у разрешивших аналитику (cookie_analytics)\n  ret      INT UNSIGNED NOT NULL DEFAULT 0,        -- из них «уже были раньше» (метка месяца в браузере, без идентификатора)\n  sec      BIGINT UNSIGNED NOT NULL DEFAULT 0,     -- секунды видимости страницы\n  PRIMARY KEY (day, section)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_stat_vis",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "f2517cc2b40d58f7e571ce5af4a4060a9b850553b53e66a71a64e524cb9c6978",
+        "bytes": 375,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_vis (            -- суточные множества для подсчёта уникальных; чистится через 2 суток\n  day     DATE        NOT NULL,\n  section VARCHAR(24) NOT NULL,\n  vh      BINARY(8)   NOT NULL,\n  PRIMARY KEY (day, section, vh)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_stat_pv",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "7d949919589e5612f2834fbf78fea7561b86bd8e30ac194075be06dd4c321f65",
+        "bytes": 594,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_pv (             -- просмотры страниц за последние сутки: защита от подделки времени; чистится каждые сутки\n  pvid     BINARY(8)   NOT NULL PRIMARY KEY,\n  day      DATE        NOT NULL,\n  section  VARCHAR(24) NOT NULL,\n  game     VARCHAR(16) NULL,\n  t0       INT UNSIGNED NOT NULL,                  -- время прихода просмотра (unix)\n  sec_used INT UNSIGNED NOT NULL DEFAULT 0,\n  KEY ix_day (day)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_stat_game",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "4bc82d77f061ca1e0bc165b76e9ce4e2c4134ced09e576a3d9050550e78b5b57",
+        "bytes": 337,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_game (\n  day      DATE        NOT NULL,\n  game     VARCHAR(16) NOT NULL,\n  sessions INT UNSIGNED NOT NULL DEFAULT 0,\n  players  INT UNSIGNED NOT NULL DEFAULT 0,\n  sec      BIGINT UNSIGNED NOT NULL DEFAULT 0,\n  PRIMARY KEY (day, game)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_stat_src",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "bfcf3aa6924eca875bddc9596335a6739b3a291a76ed00c056b8c139a55c1a3f",
+        "bytes": 339,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_src (\n  day    DATE        NOT NULL,\n  kind   ENUM('direct','search','social','ref','ads','email','internal') NOT NULL,\n  host   VARCHAR(64) NOT NULL DEFAULT '',\n  visits INT UNSIGNED NOT NULL DEFAULT 0,\n  PRIMARY KEY (day, kind, host)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_stat_pages",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "bef914302d256a26198468c4fe09ab537ec198eceb019bc7c30223e25552d2e1",
+        "bytes": 435,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_pages (\n  day  DATE         NOT NULL,\n  path VARCHAR(160) NOT NULL,                      -- номера в адресе заменены на «*» (/ad/*/) — без отдельных объявлений и людей\n  pv   INT UNSIGNED NOT NULL DEFAULT 0,\n  sec  BIGINT UNSIGNED NOT NULL DEFAULT 0,\n  PRIMARY KEY (day, path)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_stat_users",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "0019c74eeb323466eef49ab663358f74f1df0ab4bc1581176dbe31b4b20e66b9",
+        "bytes": 641,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_users (\n  day     DATE NOT NULL,\n  seg     ENUM('all','regular','vip','business') NOT NULL,\n  total   INT UNSIGNED NOT NULL DEFAULT 0,\n  new_cnt INT UNSIGNED NOT NULL DEFAULT 0,\n  gone    INT UNSIGNED NOT NULL DEFAULT 0,          -- удалили аккаунт / VIP или «Бизнес» не продлён\n  active  INT UNSIGNED NOT NULL DEFAULT 0,          -- заходили за сутки\n  sleep30 INT UNSIGNED NOT NULL DEFAULT 0,          -- не заходили 30+ дней (риск ухода)\n  PRIMARY KEY (day, seg)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_stat_subs",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "d87d7b04f664641ec856c6545f30ccc4bff53256d988f2348d78693d092b6f5c",
+        "bytes": 452,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_subs (\n  day   DATE        NOT NULL,\n  kind  VARCHAR(24) NOT NULL,                       -- sellers (подписки на продавцов) | mailing (согласие на рассылки, пакет 49) | vip | business | saved_search\n  plus  INT UNSIGNED NOT NULL DEFAULT 0,\n  minus INT UNSIGNED NOT NULL DEFAULT 0,\n  PRIMARY KEY (day, kind)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      },
+      {
+        "table": "vsg_stat_health",
+        "source_url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+        "source_sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+        "statement_sha256": "3650d2258ca07f2b8ebb5fdf302cc063acb29c34ec21aaad625b17c17e97eed3",
+        "bytes": 668,
+        "statement": "CREATE TABLE IF NOT EXISTS vsg_stat_health (\n  day          DATE NOT NULL PRIMARY KEY,\n  received     INT UNSIGNED NOT NULL DEFAULT 0,\n  accepted     INT UNSIGNED NOT NULL DEFAULT 0,\n  drop_bot     INT UNSIGNED NOT NULL DEFAULT 0,\n  drop_flood   INT UNSIGNED NOT NULL DEFAULT 0,\n  drop_bad     INT UNSIGNED NOT NULL DEFAULT 0,\n  drop_time    INT UNSIGNED NOT NULL DEFAULT 0,     -- отброшенные/урезанные сигналы времени (подделка, «вечная вкладка»)\n  batches      INT UNSIGNED NOT NULL DEFAULT 0,\n  max_batch_ms INT UNSIGNED NOT NULL DEFAULT 0\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;",
+        "executed": false
+      }
+    ],
+    "native_current_day_contract": {
+      "vsg_stat_day": "day DATE + section VARCHAR(24), PK(day,section); pv/visitors/ret unsigned int default0; sec unsigned bigint default0",
+      "vsg_stat_vis": "day + section + vh BINARY(8), composite PK; source of unique day/cohort denominator",
+      "vsg_stat_pv": "pvid BINARY(8) PK, day,section,game nullable,t0 unsigned int,sec_used unsigned int default0; KEY ix_day",
+      "vsg_settings": "k VARCHAR(64) PK, v TEXT JSON, updated_by nullable unsigned int, updated_at DATETIME; native spool replay markers and settings"
+    },
+    "outside_prior_fixture": {
+      "real_feature_backend": "bootstrap feature() reads vs_settings WHERE k LIKE feature.%; actual synthetic vs_settings rows feature.growth.stat/stat_collect/stat_time required; package flags_growth.php is not read by this bootstrap",
+      "real_tariff_backend": "existing lib/prices-tariff.php reads native tariff state; do not substitute the prior module default-only tariff adapter in a full application chain",
+      "cleanup_branch": "Native cron runs cleanup when Moscow hour=0 and minute<15; it requires listed extra tables even when stat_users is false",
+      "cleanup_additional_original_tables": [
+        "vsg_stat_users",
+        "vsg_stat_subs",
+        "vsg_metrika_src",
+        "vsg_metrika_goals",
+        "vsg_direct_daily",
+        "vsg_log",
+        "vsg_social_queue"
+      ],
+      "optional_users_branch": {
+        "flag": "growth.stat_users",
+        "time": "same 00:00..00:14 MSK branch",
+        "reads": {
+          "users": [
+            "deleted_at",
+            "created_at",
+            "last_seen_at",
+            "account_type",
+            "business_since"
+          ],
+          "vs_vip_subscriptions": [
+            "id",
+            "user_id",
+            "starts_at",
+            "ends_at",
+            "is_renewal"
+          ],
+          "vs_follows": [
+            "created_at"
+          ],
+          "vs_follows_log": [
+            "action",
+            "created_at"
+          ],
+          "vs_consents": [
+            "type",
+            "action",
+            "created_at"
+          ]
+        },
+        "writes": [
+          "vsg_stat_users",
+          "vsg_stat_subs"
+        ],
+        "native_missing_query_behavior": "vsgStatUsersDay catches per-query failures and reports missing, not proof of complete successful rollup"
+      },
+      "bot_tables": "Only if optional VsBots/VsBotReport/registry are added; absent in base141. Full package56 dispatcher/report scope not part of minimal counter ADD8."
+    },
+    "deployment_rule": "No whole growth57_install.sql import: file also contains unrelated provider/queue/secrets DDL and seeds. Select bounded exact CREATE blocks only after future scope is approved."
+  },
+  "existing_fixture_compatibility": {
+    "status": "PASS_EXISTING_MODULE_ONLY; BLOCKED_FOR_BROWSER_REUSE",
+    "run_id": 47584248654,
+    "time_utc": "2026-12-05T23:47:55Z",
+    "time_msk": "2026-12-06T02:47:55+03:00",
+    "environment": {
+      "php": "8.3.6 CLI",
+      "mysql": "8.0.46-0ubuntu0.24.04.5",
+      "transport": "UNIX_SOCKET",
+      "scope": "fresh private module DB and synthetic JSONL spool"
+    },
+    "source_match": {
+      "lib/growth/Core.php": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+      "lib/growth/Stat.php": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+      "lib/dash/VsDash.php": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "lib/dash/config59.php": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204"
+    },
+    "confirmed": {
+      "files": 3,
+      "pv": 5,
+      "tm": 5,
+      "cohort": {
+        "pv": 3,
+        "visitors": 2,
+        "sec": 180
+      },
+      "all": {
+        "pv": 5,
+        "visitors": 3,
+        "sec": 390
+      },
+      "average_seconds": 90,
+      "replay_files": 3,
+      "replay_changed_aggregate": false
+    },
+    "synthetic_format": "JSONL fields t,cv=1,vh16hex or empty,ip16hex,ev[{k:pv|tm,id16hex,p,d}]; fixed timestamps 2026-12-05T21:10..21:12Z (MSK day2026-12-06). Explicitly fabricated module inputs, never browser consent evidence.",
+    "covers": [
+      "exact8native CREATE blocks",
+      "native Core/Stat aggregator",
+      "_consented separation from anonymous/legacy/revoked-request data",
+      "native P59 average reader",
+      "replay marker behavior"
+    ],
+    "does_not_cover": [
+      "bootstrap",
+      "rendered token/meta/tracker",
+      "actual choice/consent producer",
+      "legitimate browser acceptance",
+      "public/st.php",
+      "full cron entry/time branches",
+      "native SQL/API/DOM across same event",
+      "external boundaries of a full app fixture"
+    ],
+    "reuse_rule": "Keep prior PASS and expected180/2=90 only for its module scope. Do not copy its synthetic cv/vh/events into a full browser run. Future observed duration must derive from native accepted events; do not promise90seconds.",
+    "day_rule": "Current P59 today reads current Moscow day; old fixed-date module fixture cannot be a future today-event substitute."
+  },
+  "p59_connection": {
+    "retained_exact_files": [
+      "lib/dash/VsDash.php",
+      "lib/dash/config59.php",
+      "api/v7/admin-dash.php",
+      "admin2/assets/vs-dash.min.js"
+    ],
+    "sql": "SELECT sec, visitors FROM vsg_stat_day WHERE day = :day AND section = '_consented'",
+    "math": "round(sec/visitors), visitors>=1, sec>=0; growth.stat/stat_collect/stat_time must all be true; otherwise null/unavailable, not zero",
+    "api": "GET native dashboard route /admin2/api/dash?action=today -> api/v7/admin-dash.php -> vsdToday($A); normal authentication, isolated admin gate and existing role retained",
+    "cache": "vsdToday role+employee cache15seconds; evidence must identify actual response and Moscow day and avoid comparing stale cache to later SQL",
+    "fields": [
+      "avg_time_sec",
+      "avg_note",
+      "data_status.avg_time_sec"
+    ],
+    "dom": {
+      "label": "Среднее время на сайте",
+      "value": "<floor(sec/60)> мин <zero-padded(sec%60)> с",
+      "caption": "avg_note",
+      "unavailable": "— and native availability note"
+    },
+    "pass": "One accepted native cohort receipt with nonzero visitors; SQL-derived value equals API avg_time_sec and DOM duration, data_status=ok. Snapshot fields before/after and geometry preserved by future approved capture harness.",
+    "no_reimplementation": true
+  },
+  "all_fetched_source_pins": [
+    {
+      "path": "assets/js/vs-stat.min.js",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/assets/js/vs-stat.min.js",
+      "github_git_blob_sha1": "e3a7b17a85f9427e4fcec72646439cccaa875989",
+      "bytes": 2986,
+      "sha256": "924736ce6b1553a901ee264b4b535c54de66a7671c2b65fe3702bde617a69b99",
+      "git_blob_sha1_computed": "e3a7b17a85f9427e4fcec72646439cccaa875989",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/assets/js/vs-stat.min.js"
+    },
+    {
+      "path": "public/st.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/public/st.php",
+      "github_git_blob_sha1": "2062a9fbbf7368e61383b9be3ef9bdeae399f160",
+      "bytes": 8753,
+      "sha256": "e99629ea20f3f97eb49bdd376e93be1ea6525fe8da1611145713037057333b35",
+      "git_blob_sha1_computed": "2062a9fbbf7368e61383b9be3ef9bdeae399f160",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/public/st.php"
+    },
+    {
+      "path": "lib/growth/Core.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Core.php",
+      "github_git_blob_sha1": "020174acd982780b377117161533df22ad056c50",
+      "bytes": 21010,
+      "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+      "git_blob_sha1_computed": "020174acd982780b377117161533df22ad056c50",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/growth/Core.php"
+    },
+    {
+      "path": "lib/growth/Stat.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Stat.php",
+      "github_git_blob_sha1": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948",
+      "bytes": 36060,
+      "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+      "git_blob_sha1_computed": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/growth/Stat.php"
+    },
+    {
+      "path": "lib/growth/Social.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Social.php",
+      "github_git_blob_sha1": "384196582fbe96ada4851477aa0094474f7f6711",
+      "bytes": 24156,
+      "sha256": "bef8828114ae30341677946d8fea8f352583088ecdcf7c629af10ce2444cbf3c",
+      "git_blob_sha1_computed": "384196582fbe96ada4851477aa0094474f7f6711",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/growth/Social.php"
+    },
+    {
+      "path": "lib/growth/Yandex.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Yandex.php",
+      "github_git_blob_sha1": "4392a190ac9bc71dcdbfdf257d715d307451cdf8",
+      "bytes": 21218,
+      "sha256": "dea59a336141b818fa353d10865a00ce9f01dd96055e657ecb6d6a77cadd44e2",
+      "git_blob_sha1_computed": "4392a190ac9bc71dcdbfdf257d715d307451cdf8",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/growth/Yandex.php"
+    },
+    {
+      "path": "cron/_boot.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/cron/_boot.php",
+      "github_git_blob_sha1": "455e517d7e00f832d7a9e55da00a622789543a3d",
+      "bytes": 1027,
+      "sha256": "3e5a40f106c2e2a0114e048c3299b6b7c73ef14f3e201530971c9a924eb1904f",
+      "git_blob_sha1_computed": "455e517d7e00f832d7a9e55da00a622789543a3d",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/cron/_boot.php"
+    },
+    {
+      "path": "cron/growth-stat.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/cron/growth-stat.php",
+      "github_git_blob_sha1": "9f4a9a4ff3b6a169f21b0959d0baa2798042504c",
+      "bytes": 2934,
+      "sha256": "ba612da2abf683586d232129e9cb1be75ade1caaa124fec5b418ac9ebf85b347",
+      "git_blob_sha1_computed": "9f4a9a4ff3b6a169f21b0959d0baa2798042504c",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/cron/growth-stat.php"
+    },
+    {
+      "path": "bootstrap.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/bootstrap.php",
+      "github_git_blob_sha1": "daaea61933308bf40f21d3256cb847e5a0804ded",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "git_blob_sha1_computed": "daaea61933308bf40f21d3256cb847e5a0804ded",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/bootstrap.php"
+    },
+    {
+      "path": "templates/_header.html",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/templates/_header.html",
+      "github_git_blob_sha1": "bfec8dc94a1990f0b1ba80f363ba0bc4e8586582",
+      "bytes": 1771,
+      "sha256": "729afe96e54dd383c0caf8eaf9799ab2233a30dd50d8f0df53d1297c8dc93da0",
+      "git_blob_sha1_computed": "bfec8dc94a1990f0b1ba80f363ba0bc4e8586582",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/templates/_header.html"
+    },
+    {
+      "path": ".htaccess",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/.htaccess",
+      "github_git_blob_sha1": "0eae572e65e30103477e2ade14b5adebb518938c",
+      "bytes": 1188,
+      "sha256": "3671c3b382e34f008f878431b7aa3289b8177da7e521759c42c50b0e12bd2ed8",
+      "git_blob_sha1_computed": "0eae572e65e30103477e2ade14b5adebb518938c",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/.htaccess"
+    },
+    {
+      "path": "api/v7/_lk_common.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/_lk_common.php",
+      "github_git_blob_sha1": "52528a40045e8aa420cb4a76d39900747a84f11a",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e",
+      "git_blob_sha1_computed": "52528a40045e8aa420cb4a76d39900747a84f11a",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/api/v7/_lk_common.php"
+    },
+    {
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/patch/EDITS_hooks.txt",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/patch/EDITS_hooks.txt",
+      "github_git_blob_sha1": "9de9d23412a9585c1e01937d674f8c1a3b9b0c40",
+      "bytes": 4517,
+      "sha256": "1febe382d1d1e91f8a7914234f7a4e0481d85d9124c53b2e82ed9fead8e92d1d",
+      "git_blob_sha1_computed": "9de9d23412a9585c1e01937d674f8c1a3b9b0c40",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/patch/EDITS_hooks.txt"
+    },
+    {
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/config/flags_growth.php.txt",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/config/flags_growth.php.txt",
+      "github_git_blob_sha1": "e1f2e524fc3a122e240be7b8ecb319f0ca4563e6",
+      "bytes": 6385,
+      "sha256": "b46ae95e751649728035585d2cafe028495ba1ab6665ff24e819e94d0567fa86",
+      "git_blob_sha1_computed": "e1f2e524fc3a122e240be7b8ecb319f0ca4563e6",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/config/flags_growth.php.txt"
+    },
+    {
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "github_git_blob_sha1": "4379d2a0134d326322402c8481633e9c293ddc5d",
+      "bytes": 13866,
+      "sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "git_blob_sha1_computed": "4379d2a0134d326322402c8481633e9c293ddc5d",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql"
+    },
+    {
+      "path": "docs/project/checks/RECOMMENDATIONS_IMPLEMENTED_2026-11-24.md",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/docs/project/checks/RECOMMENDATIONS_IMPLEMENTED_2026-11-24.md",
+      "github_git_blob_sha1": "c73175b546c9c46f6e002edfed3a44e12de4523c",
+      "bytes": 86323,
+      "sha256": "40f57e7612a4dfb96d805bb3338ce6462a10e58ed3318639f756f71571ef8640",
+      "git_blob_sha1_computed": "c73175b546c9c46f6e002edfed3a44e12de4523c",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/docs/project/checks/RECOMMENDATIONS_IMPLEMENTED_2026-11-24.md"
+    },
+    {
+      "path": "index.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/index.php",
+      "github_git_blob_sha1": "a748d9cb63aa31eab731ccc1aad5e0c35c574619",
+      "bytes": 59654,
+      "sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a",
+      "git_blob_sha1_computed": "a748d9cb63aa31eab731ccc1aad5e0c35c574619",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/index.php"
+    },
+    {
+      "path": "lib_layout.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib_layout.php",
+      "github_git_blob_sha1": "9518fb877c092fb1fdd49c79825f40011a4fc2b9",
+      "bytes": 13669,
+      "sha256": "407927a4be9f92131b7353667056adca058ae1f0afae124f3cf39d35a8762bbe",
+      "git_blob_sha1_computed": "9518fb877c092fb1fdd49c79825f40011a4fc2b9",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib_layout.php"
+    },
+    {
+      "path": "lib/VsConsents.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/VsConsents.php",
+      "github_git_blob_sha1": "f249ea280c951c06dac776c1ca4567cf0c91aeb4",
+      "bytes": 25693,
+      "sha256": "87fa2999fd756cc1a61a9df51195de0f8fc836f9328b752862dad2b86b54d875",
+      "git_blob_sha1_computed": "f249ea280c951c06dac776c1ca4567cf0c91aeb4",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/VsConsents.php"
+    },
+    {
+      "path": "api/v7/lk-settings.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-settings.php",
+      "github_git_blob_sha1": "eaa6c577328163fd4133d15f1746141b330da87e",
+      "bytes": 25699,
+      "sha256": "460fc1e698de7f1e2aa6122cb7323d1e8b6f1a9f3738818e4ea51c3fc0a2364c",
+      "git_blob_sha1_computed": "eaa6c577328163fd4133d15f1746141b330da87e",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/api/v7/lk-settings.php"
+    },
+    {
+      "path": "lib/dash/VsDash.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsDash.php",
+      "github_git_blob_sha1": "b6998cabc6fc577008be5667b84661fbb4acc5e7",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "git_blob_sha1_computed": "b6998cabc6fc577008be5667b84661fbb4acc5e7",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/dash/VsDash.php"
+    },
+    {
+      "path": "lib/dash/config59.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/config59.php",
+      "github_git_blob_sha1": "f077ae18a3d0b8a9f6de7d686db0bc3eae64afd0",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+      "git_blob_sha1_computed": "f077ae18a3d0b8a9f6de7d686db0bc3eae64afd0",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/dash/config59.php"
+    },
+    {
+      "path": "admin2/assets/vs-dash.min.js",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/admin2/assets/vs-dash.min.js",
+      "github_git_blob_sha1": "df9c16c62f207a2cd630da39e1c1e4b475094e4e",
+      "bytes": 196083,
+      "sha256": "c9382ff4980ac7e5cd8d06a637bb8fe7a4c3411a8372da4cc7d6b79016961d23",
+      "git_blob_sha1_computed": "df9c16c62f207a2cd630da39e1c1e4b475094e4e",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/admin2/assets/vs-dash.min.js"
+    },
+    {
+      "path": "api/v7/admin-dash.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/admin-dash.php",
+      "github_git_blob_sha1": "afd7fc8bfa129eefa58179cf2c444f66a2e5813e",
+      "bytes": 29974,
+      "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0",
+      "git_blob_sha1_computed": "afd7fc8bfa129eefa58179cf2c444f66a2e5813e",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/api/v7/admin-dash.php"
+    },
+    {
+      "path": "lib/bots/VsBots.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/bots/VsBots.php",
+      "github_git_blob_sha1": "f896f0f998d415f4e885ef34d3bb68bae0219f9f",
+      "bytes": 46752,
+      "sha256": "ca1db81a0c986e24fcea16ef144380c72c4835409206f2aa45aa651750fe8bd7",
+      "git_blob_sha1_computed": "f896f0f998d415f4e885ef34d3bb68bae0219f9f",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/bots/VsBots.php"
+    },
+    {
+      "path": "lib/bots/VsBotReport.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/bots/VsBotReport.php",
+      "github_git_blob_sha1": "eef93fcff0426e49f7fdb5b4d20165a684962906",
+      "bytes": 22379,
+      "sha256": "97cda39edbb0a98113ff6450d110b7e0a61fcf273a0df1ca43229bdd3d58268a",
+      "git_blob_sha1_computed": "eef93fcff0426e49f7fdb5b4d20165a684962906",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/bots/VsBotReport.php"
+    },
+    {
+      "path": "lib/bots/registry.php",
+      "source_repository": "Garik1974/COPY-VikSale",
+      "source_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/bots/registry.php",
+      "github_git_blob_sha1": "856e46ac4a40e8777ceca2a53def67ddfc5cf1ac",
+      "bytes": 23852,
+      "sha256": "a21b30a674fd7f0c315a6648451c37f3aa425ad9680db63c6d82a7e70d692b40",
+      "git_blob_sha1_computed": "856e46ac4a40e8777ceca2a53def67ddfc5cf1ac",
+      "github_blob_match": true,
+      "local_readback": "/workspace/scratch/a84e34a90eeb/qa74-18/growth/source-readback/lib/bots/registry.php"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "id": "primary",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-positive/NATIVE-METRIC-CASE.json",
+      "revision": "c98be3bc81e245471d2b907b3efc5f6215db4e60",
+      "bytes": 10187,
+      "sha256": "5824bd3b2e495c6514f7a53bd4c79d7b72f664426bcd3e4fb991005ccc56bbae",
+      "git_blob_sha1_computed": "ee72f0c71f26162815e9313c858777d205f4fb44"
+    },
+    {
+      "id": "plan",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c29b64f74c22d48e76c36bba3b5cb381f42616b5/reviews/qa74-9-20261206/metrics/ISOLATED-TEST-PLAN.json",
+      "revision": "c29b64f74c22d48e76c36bba3b5cb381f42616b5",
+      "bytes": 34215,
+      "sha256": "5a16580452ed16a8acd5389552dfd8e1231bf451478978393368e3bdc8fbc689",
+      "git_blob_sha1_computed": "1a12ed158ca78fc14b6c4213a36d22e8a8084247"
+    },
+    {
+      "id": "schema",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/faa78a3097c5f0344766952befcdf0f6eee362c1/reviews/qa74-10-20261206/metrics/inputs/SCHEMA-BLOCKS.json",
+      "revision": "faa78a3097c5f0344766952befcdf0f6eee362c1",
+      "bytes": 10843,
+      "sha256": "54c1c234aef432c395b2c24982c4f48d9c303c01ccf941e783ba2fbc2e3fd7d1",
+      "git_blob_sha1_computed": "f66c03ca8d2bdfd29c5bb0b5c6dfd2de7096beb2"
+    },
+    {
+      "id": "qa7417_preserved",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-17-20261206/GROWTH-READONLY.json",
+      "local_path": "/workspace/scratch/a84e34a90eeb/qa74-17/schema/GROWTH-READONLY.json",
+      "sha256": "308167c647a6f0fe89f0ef1203426ca45c6940004882e9f82866aeedf507d56b"
+    },
+    {
+      "id": "qa7417_primary",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/QA7417-EXECUTION.json",
+      "scope": "Parent baseline reference; no GROWTH runtime in that run"
+    },
+    {
+      "id": "qa7412_open_inputs",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/faa78a3097c5f0344766952befcdf0f6eee362c1/reviews/qa74-12-20261206/QA7411-OPEN-INPUTS-SOURCE.json",
+      "historical_checked_at_utc": "2026-12-06T00:35:53.846627+00:00",
+      "historical_checked_at_msk": "2026-12-06T03:35:53.846627+03:00"
+    }
+  ],
+  "next_step": {
+    "owner": "Integrator + owner for genuine consent/browser scope",
+    "action": "Accept finite next-candidate diff:8 exact additions + narrow bootstrap/head/receiver binding; first supply a real pinned consent UI/bridge and choose a native-compatible private browser path. Then freeze SHA/schema/environment/roles before separately authorizing its one full GROWTH test."
+  },
+  "operations": {
+    "new_growth_runs": 0,
+    "new_act_runs": 0,
+    "new_adsrc_runs": 0,
+    "sql_executions": 0,
+    "browser_actions": 0,
+    "candidate_changes": 0,
+    "github_writes": 0,
+    "timeweb_requests": 0,
+    "installs": 0,
+    "external_notifications": 0,
+    "payments": 0
+  },
+  "limitations": [
+    "Repository-wide recursive tree GET failed twice with Transport closed; original-file bodies were retrieved independently with fetch_file and verified Git blobs. Candidate141 scan is complete; upstream repository-wide negative search is not claimed.",
+    "One additional historical baseline report fetch failed RemoteProtocolError; existing verified141 manifest plus fresh core/source bodies used instead.",
+    "Proposed delta is an inventory for acceptance, not an assembled or accepted next candidate. No new candidate SHA exists."
+  ],
+  "Timeweb": "HOLD",
+  "ACT01": "ACCEPTED_PRESERVED_NOT_REPEATED",
+  "GROWTH01": "OPEN"
+}

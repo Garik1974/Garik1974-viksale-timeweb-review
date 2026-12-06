@@ -1,0 +1,49 @@
+{
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "manifest_sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45",
+  "exact_files": 141,
+  "mismatches": [],
+  "literal_matches": {
+    "VS_CONSENT": [
+      "api/v7/lk-register-lib.php"
+    ],
+    "vs_cc": [],
+    "vs-st": [
+      "admin2/assets/vs-dash-business.min.css",
+      "admin2/assets/vs-dash-docs.min.css",
+      "admin2/assets/vs-dash-docs.min.js",
+      "admin2/assets/vs-dash-promo.min.js",
+      "admin2/assets/vs-dash-rates-expiry.css",
+      "admin2/assets/vs-dash-shopmoney.css",
+      "admin2/assets/vs-dash.min.css",
+      "admin2/assets/vs-dash.min.js",
+      "assets/auth-original/vs-ui-original.js",
+      "assets/home-a.min.css",
+      "assets/vs-lk-core.min.css",
+      "assets/vs-ui.min.css",
+      "assets/vs-ui.min.js",
+      "css/vs-lk-core.min.css",
+      "js/vs-lk-core.min.js",
+      "templates/_footer.html"
+    ],
+    "vsgStatToken": [],
+    "growth.stat": [
+      "lib/dash/VsDash.php"
+    ],
+    "public/st.php": []
+  },
+  "precise_binding_patterns": {
+    "consent_global_producer": [],
+    "consent_analytics_assignment": [],
+    "analytics_cookie": [],
+    "tracker_meta": [],
+    "tracker_load": [],
+    "token_function": [],
+    "receiver_path": []
+  },
+  "notes": [
+    "Literal VS_CONSENT in lk-register-lib.php is VS_CONSENT_IP_MASKED, not the analytics global.",
+    "Literal vs-st hits are unrelated style names; precise meta/tracker/token patterns return no candidate binding.",
+    "Base manifest contains 141 files, not QA7417 expanded149."
+  ]
+}

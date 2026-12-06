@@ -1,0 +1,113 @@
+{
+  "schema": "viksale.qa7418.trigger-decision/v1",
+  "status": "APPROVED_WITHIN_QA74_18_USER_AUTHORIZATION",
+  "preparation_commit": "d075da854109c21cbc5eb6abaf80d02f63d6a36f",
+  "workflow_id": 442735486,
+  "independent_preexecution_review": "PASS_STATIC_ONLY",
+  "remote_readback_files": [
+    {
+      "path": ".github/workflows/qa7418-browser-no-install.yml",
+      "expected_blob": "4573b21fdde855077fcd866afdc2c39a61699a53",
+      "observed_blob": "4573b21fdde855077fcd866afdc2c39a61699a53",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "uploads/qa7418-browser-20261206-001/dispatch.py",
+      "expected_blob": "1efd49a57732e8c28e06f4eb12ee686dcc4ded05",
+      "observed_blob": "1efd49a57732e8c28e06f4eb12ee686dcc4ded05",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "uploads/qa7418-browser-20261206-001/diagnostic.py",
+      "expected_blob": "b1fc5eea9aa425d42d941ea6f901090cfb1c633c",
+      "observed_blob": "b1fc5eea9aa425d42d941ea6f901090cfb1c633c",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "uploads/qa7418-browser-20261206-001/driver_launch.py",
+      "expected_blob": "c507accd612920e0b8ea503a4f33c63364ceb53d",
+      "observed_blob": "c507accd612920e0b8ea503a4f33c63364ceb53d",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "uploads/qa7418-browser-20261206-001/webdriver.py",
+      "expected_blob": "2735eab0835e72bf88a350ca0d93e77867d96f1a",
+      "observed_blob": "2735eab0835e72bf88a350ca0d93e77867d96f1a",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "reviews/qa74-18-20261206/browser/MANIFEST.json",
+      "expected_blob": "5d7c4b3c6edc64829f0198b491b2d3868d93f31c",
+      "observed_blob": "5d7c4b3c6edc64829f0198b491b2d3868d93f31c",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "reviews/qa74-18-20261206/browser/INPUT-OUTPUT.md",
+      "expected_blob": "a1c8b45433bbb7424cef370f146fc7b69095148d",
+      "observed_blob": "a1c8b45433bbb7424cef370f146fc7b69095148d",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "reviews/qa74-18-20261206/browser/READ-ONLY-FINDINGS.md",
+      "expected_blob": "f2bf453b1848070b7a5fb12e107ea6022cc08906",
+      "observed_blob": "f2bf453b1848070b7a5fb12e107ea6022cc08906",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "reviews/qa74-18-20261206/preparation/FILE-OWNERSHIP.json",
+      "expected_blob": "8fe67f37ad55457d1cfc795334a764fc2517be0c",
+      "observed_blob": "8fe67f37ad55457d1cfc795334a764fc2517be0c",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "reviews/qa74-18-20261206/preparation/SURFACE-CAPABILITIES.json",
+      "expected_blob": "25000816b516b05248536847105d231d57925a53",
+      "observed_blob": "25000816b516b05248536847105d231d57925a53",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "reviews/qa74-18-20261206/preparation/EXECUTION-PLAN.json",
+      "expected_blob": "f9a4bf8ac9004c991c76c93c56d44a4d11e31d8c",
+      "observed_blob": "f9a4bf8ac9004c991c76c93c56d44a4d11e31d8c",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "reviews/qa74-18-20261206/preparation/WORKFLOW-TRIGGER-AUDIT.json",
+      "expected_blob": "268cea6429f3320b404c941d9999c40dfe1a5cdd",
+      "observed_blob": "268cea6429f3320b404c941d9999c40dfe1a5cdd",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "reviews/qa74-18-20261206/independent/PREEXECUTION-REVIEW.json",
+      "expected_blob": "0c33612dbc448d7093799086c88e314ba4947f05",
+      "observed_blob": "0c33612dbc448d7093799086c88e314ba4947f05",
+      "content_equal": true,
+      "read_ok": true
+    },
+    {
+      "path": "reviews/qa74-18-20261206/independent/PREEXECUTION-REVIEW.md",
+      "expected_blob": "6f25a5d51b56e5ea4376b80dab47bda268a303c5",
+      "observed_blob": "6f25a5d51b56e5ea4376b80dab47bda268a303c5",
+      "content_equal": true,
+      "read_ok": true
+    }
+  ],
+  "preparation_push_runs": [],
+  "single_request_path": "qa7418-requests/qa7418-browser-20261206-001.json",
+  "candidate_changes": 0,
+  "product_tests": 0,
+  "Timeweb": "HOLD",
+  "owner": "/root"
+}

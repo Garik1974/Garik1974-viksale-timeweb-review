@@ -1,0 +1,59 @@
+{
+  "schema": "viksale.qa7418.independent-remote-preparation/v1",
+  "status": "PASS",
+  "observed_utc": "2026-12-06T06:43:34.539392+00:00",
+  "observed_msk": "2026-12-06T09:43:34.539392+03:00",
+  "preparation_commit": "d075da854109c21cbc5eb6abaf80d02f63d6a36f",
+  "execution_commit": "6e2dc311522e8305cd711ef172ac9b3177df3975",
+  "files": [
+    {
+      "remote_path": "uploads/qa7418-browser-20261206-001/dispatch.py",
+      "bytes": 10256,
+      "sha256": "90457c05f70b195e10afcd31cabc045573aa3a7e15094195ca1a1bbe84544302",
+      "git_blob_sha": "1efd49a57732e8c28e06f4eb12ee686dcc4ded05",
+      "api_blob_matches": true,
+      "local_bytes_exact": true
+    },
+    {
+      "remote_path": "uploads/qa7418-browser-20261206-001/diagnostic.py",
+      "bytes": 33953,
+      "sha256": "c559efa13c3ed8624030b9b6774c504b40164a3588d684cd6fbc1f19edee5ebe",
+      "git_blob_sha": "b1fc5eea9aa425d42d941ea6f901090cfb1c633c",
+      "api_blob_matches": true,
+      "local_bytes_exact": true
+    },
+    {
+      "remote_path": "uploads/qa7418-browser-20261206-001/driver_launch.py",
+      "bytes": 1002,
+      "sha256": "cc44b8722b67dd71494718d1fdba78e654b374b21bf13ffe4e064004040f6cf1",
+      "git_blob_sha": "c507accd612920e0b8ea503a4f33c63364ceb53d",
+      "api_blob_matches": true,
+      "local_bytes_exact": true
+    },
+    {
+      "remote_path": "uploads/qa7418-browser-20261206-001/webdriver.py",
+      "bytes": 18998,
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+      "git_blob_sha": "2735eab0835e72bf88a350ca0d93e77867d96f1a",
+      "api_blob_matches": true,
+      "local_bytes_exact": true
+    },
+    {
+      "remote_path": ".github/workflows/qa7418-browser-no-install.yml",
+      "bytes": 1269,
+      "sha256": "f67c86bed19dcd0b2e101735b99fdba049e285a933e04fef0595a16ebdf44823",
+      "git_blob_sha": "4573b21fdde855077fcd866afdc2c39a61699a53",
+      "api_blob_matches": true,
+      "local_bytes_exact": true
+    }
+  ],
+  "request_inputs_exact": true,
+  "request_task": [
+    "BROWSER-EMPTY-PAGE-01"
+  ],
+  "independently_seen_run_id": 47619294827,
+  "run_status_at_observation": "in_progress",
+  "new_run_executed_by_reviewer": false,
+  "github_mutations_by_reviewer": 0,
+  "timeweb_requests_by_reviewer": 0
+}

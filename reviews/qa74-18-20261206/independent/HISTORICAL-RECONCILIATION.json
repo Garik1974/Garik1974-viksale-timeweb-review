@@ -1,0 +1,345 @@
+{
+  "schema": "viksale.qa7418.independent-historical-reconciliation/v1",
+  "status": "PASS_RECONCILIATION_TARGET_GATES_BLOCKED",
+  "reviewed_utc": "2026-12-06T06:44:11.421555+00:00",
+  "reviewed_msk": "2026-12-06T09:44:11.421555+03:00",
+  "environment": "READ_ONLY_GITHUB_IMMUTABLE_ARTIFACTS_AND_LOCAL_HASH_RECOMPUTATION",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "current_report_base_commit": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+  "historical_primaries": [
+    {
+      "tag": "QA11",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/32b96349b3347dbe5dbddfa05fefaa7f9a1af3ce/persistent-results/47589083488/QA7411-EXECUTION.json",
+      "result_revision": "32b96349b3347dbe5dbddfa05fefaa7f9a1af3ce",
+      "path": "persistent-results/47589083488/QA7411-EXECUTION.json",
+      "bytes": 3673,
+      "sha256": "38424737398019e22b90b672d59117ab784f917fddc1b48a211c0d28472fc464",
+      "git_blob_sha": "6fbaac6514d7c6ad7eefaf61a3c473127f897c1e",
+      "api_blob_matches": true,
+      "status": "BLOCKED",
+      "execution_commit": "0da6f8ff96954a9d24dc26cac17f4ff93180e5b3",
+      "candidate_commit": null,
+      "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+      "observed_from_utc": "2026-12-06T00:41:34.113173+00:00",
+      "observed_through_utc": "2026-12-06T00:41:57.282573+00:00",
+      "observed_from_msk": "2026-12-06T03:41:34.113173+03:00",
+      "observed_through_msk": "2026-12-06T03:41:57.282573+03:00",
+      "case_statuses": [
+        {
+          "case": "ACT-01",
+          "status": "BLOCKED",
+          "reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+          "exit_code": 2
+        }
+      ]
+    },
+    {
+      "tag": "QA12",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/QA7411-EXECUTION.json",
+      "result_revision": "c3749d27758bce7a4e99c730b710dc6ee28d2b73",
+      "path": "persistent-results/47595589351/QA7411-EXECUTION.json",
+      "bytes": 3750,
+      "sha256": "755cfdb31338b79ea62ef0445252899ffcf0de519fadec7b5d1eadaf35a2e6cc",
+      "git_blob_sha": "43750ffa531139255e615966f3b23c247ee88759",
+      "api_blob_matches": true,
+      "status": "PASS",
+      "execution_commit": "3bb98914ff8271b7efd2b5c6df382d1adfb23034",
+      "candidate_commit": null,
+      "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+      "observed_from_utc": "2026-12-06T01:56:09.492876+00:00",
+      "observed_through_utc": "2026-12-06T01:56:32.516098+00:00",
+      "observed_from_msk": "2026-12-06T04:56:09.492876+03:00",
+      "observed_through_msk": "2026-12-06T04:56:32.516098+03:00",
+      "case_statuses": [
+        {
+          "case": "ACT-01",
+          "status": "PASS",
+          "reason": null,
+          "exit_code": 0
+        }
+      ]
+    },
+    {
+      "tag": "QA12_ACT",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/act/ACT-NATIVE-RESULT.json",
+      "result_revision": "c3749d27758bce7a4e99c730b710dc6ee28d2b73",
+      "path": "persistent-results/47595589351/act/ACT-NATIVE-RESULT.json",
+      "bytes": 117884,
+      "sha256": "641637eb90198cf87f9dc4ab2efd60d4bb986d1b07c9aa721cb4bc660ae1b61b",
+      "git_blob_sha": "d7cb2f37cbbd8d2d3801f1ccce26461f7b47c52c",
+      "api_blob_matches": true,
+      "status": "PASS_NATIVE_ACT_TO_P59_SYNTHETIC_ONLY",
+      "execution_commit": null,
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+      "observed_from_utc": "2026-12-06T01:56:30.041025+00:00",
+      "observed_through_utc": "2026-12-06T01:56:30.882104+00:00",
+      "observed_from_msk": "2026-12-06T04:56:30.041025+03:00",
+      "observed_through_msk": "2026-12-06T04:56:30.882104+03:00",
+      "case_statuses": []
+    },
+    {
+      "tag": "QA17",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/QA7417-EXECUTION.json",
+      "result_revision": "2d391a367e331149f18fb9677e4abf989e967465",
+      "path": "persistent-results/47613284132/QA7417-EXECUTION.json",
+      "bytes": 3549,
+      "sha256": "4bf69e9c8c2fe5c68ede1904bd423a81c31f2fd0dd143c54cbce25cc3cc64c20",
+      "git_blob_sha": "753b6586aa58dacac478a9676ed5594661d32a5d",
+      "api_blob_matches": true,
+      "status": "BLOCKED",
+      "execution_commit": "bd2965e9009e79192bbe2863d47a20a228ecf404",
+      "candidate_commit": null,
+      "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+      "observed_from_utc": "2026-12-06T05:29:21.716556+00:00",
+      "observed_through_utc": "2026-12-06T05:30:20.735295+00:00",
+      "observed_from_msk": "2026-12-06T08:29:21.716556+03:00",
+      "observed_through_msk": "2026-12-06T08:30:20.735295+03:00",
+      "case_statuses": [
+        {
+          "case": "ADSRC-01",
+          "status": "BLOCKED",
+          "reason": "BOUNDED_SCENARIO_FAILURE",
+          "exit_code": 2
+        }
+      ]
+    }
+  ],
+  "candidate_integrity_file": "CANDIDATE-INTEGRITY.json",
+  "new_runs_by_reviewer": 0,
+  "database_statements_by_reviewer": 0,
+  "github_or_timeweb_writes_by_reviewer": 0,
+  "ACT_01": "ACCEPTED_QA7412_NOT_REPEATED",
+  "QA7411_original_BLOCKED_preserved": true,
+  "QA7417_original_BLOCKED_preserved": true,
+  "timeweb": {
+    "status": "HOLD_UNCHANGED",
+    "gates_closed": 0,
+    "gates_required": 6,
+    "matrix_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json",
+    "matrix_git_blob_sha": "5a60590f6e71315d1f1f462b7eb20ffac0619c7c",
+    "matrix_sha256": "91e671a3b6bdfa1df02f64b2f979151ecb268165ef0e6ad93fae5fd9b00e13c6",
+    "matrix_compiled_msk": "2026-12-06T02:02:45.838167+03:00",
+    "fresh_target_observations_in_QA7418": 0,
+    "rows": [
+      {
+        "id": "TW-01",
+        "gate_id": "TARGET_EFFECTIVE_WEB_PHP",
+        "status": "BLOCKED",
+        "documentation_reconciliation": "PASS",
+        "depends_on": [],
+        "observations": [
+          {
+            "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/19d21143d6f97b720732bd04b94f79b848591639/reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+            "observed_at_moscow": "2026-12-05T22:37:38.748000+03:00",
+            "observed_window_moscow": null,
+            "context": "Timeweb site settings UI; configured values only",
+            "new_Timeweb_measurement": false
+          },
+          {
+            "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/19d21143d6f97b720732bd04b94f79b848591639/reviews/qa74-5-20261205/live/SITE-PHP-SETTINGS-READONLY.json",
+            "observed_at_moscow": "2026-12-05T22:38:14.483000+03:00",
+            "observed_window_moscow": null,
+            "context": "Timeweb site settings UI; configured values only",
+            "new_Timeweb_measurement": false
+          }
+        ],
+        "missing_confirmation": [
+          "Для каждого exact vhost: фактическая полная версия web-PHP, SAPI и extension/feature booleans из того же web worker.",
+          "Связь vhost → worker/pool → runtime identity/root/isolation policy с датой и областью охвата; FPM N/A только при подтверждённой альтернативе."
+        ]
+      },
+      {
+        "id": "TW-02",
+        "gate_id": "BOARD_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+        "status": "BLOCKED",
+        "documentation_reconciliation": "PASS",
+        "depends_on": [
+          "TW-01"
+        ],
+        "observations": [
+          {
+            "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/baseline/qa74/web-bindings/QA74-LIVE-BOARD-DB-METADATA.json",
+            "observed_at_moscow": "2026-12-05T19:16:25.892500+03:00",
+            "observed_window_moscow": null,
+            "context": "Timeweb static config and separately collected own CLI metadata",
+            "new_Timeweb_measurement": false
+          },
+          {
+            "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/DATABASE_PANEL-READONLY.json",
+            "observed_at_moscow": "2026-12-05T22:09:13.695000+03:00",
+            "observed_window_moscow": null,
+            "context": "Timeweb database list UI; row counts are not database binding proof",
+            "new_Timeweb_measurement": false
+          }
+        ],
+        "missing_confirmation": [
+          "Фактическая web→loader→role→principal→literal test schema цепь для всех нужных ролей Доски.",
+          "Полные own direct grants, active/default/available roles, транзитивные DEFINER/object scopes и grant option; известный underscore wildcard не закрывает literal schema boundary."
+        ]
+      },
+      {
+        "id": "TW-03",
+        "gate_id": "SHOP_EFFECTIVE_WEB_BINDING_AND_RIGHTS",
+        "status": "BLOCKED",
+        "documentation_reconciliation": "PASS",
+        "depends_on": [
+          "TW-01"
+        ],
+        "observations": [
+          {
+            "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-STATIC-DB-INPUT-002.json",
+            "observed_at_moscow": "2026-12-05T20:16:18.671954+03:00",
+            "observed_window_moscow": null,
+            "context": "Static installed native Shop DB input; values withheld",
+            "new_Timeweb_measurement": false
+          },
+          {
+            "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/b6a0dd66855619a27188d5a808480c294fdaa397/reviews/qa74-1-20261205/environment/QA741-LIVE-NATIVE-SHOP-FACTORY-003.json",
+            "observed_at_moscow": "2026-12-05T20:10:41.886816+03:00",
+            "observed_window_moscow": null,
+            "context": "Existing native Shop source shape receipt",
+            "new_Timeweb_measurement": false
+          },
+          {
+            "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/SITES-READONLY.json",
+            "observed_at_moscow": "2026-12-05T22:12:35.145000+03:00",
+            "observed_window_moscow": null,
+            "context": "Timeweb Sites UI; Board, separate installed native Shop and proposed P55/P59 remain different contexts",
+            "new_Timeweb_measurement": false
+          }
+        ],
+        "missing_confirmation": [
+          "Подтверждённое назначение предлагаемого P55/P59 vhost и актуальный installed source context отдельно от неизменного QA748 кандидата.",
+          "Source-bound factory/loaders, test schema/principal/rights, конечные маршруты и root/include/link closure; target manifest сопоставлен со 140 native hashes кандидата."
+        ]
+      },
+      {
+        "id": "TW-04",
+        "gate_id": "BACKGROUND_COMPLETE_REGISTRY_AND_ENVIRONMENT",
+        "status": "BLOCKED",
+        "documentation_reconciliation": "PASS",
+        "depends_on": [
+          "TW-01",
+          "TW-02",
+          "TW-03"
+        ],
+        "observations": [
+          {
+            "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/CRON_PANEL-READONLY.json",
+            "observed_at_moscow": "2026-12-05T22:09:40.558000+03:00",
+            "observed_window_moscow": null,
+            "context": "Visible Timeweb Crontab table only",
+            "new_Timeweb_measurement": false
+          },
+          {
+            "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/19d21143d6f97b720732bd04b94f79b848591639/reviews/qa74-5-20261205/background/CONSUMER-REGISTRY.json",
+            "observed_at_moscow": null,
+            "observed_window_moscow": null,
+            "context": "QA745 historical source inventory",
+            "new_Timeweb_measurement": false
+          },
+          {
+            "url": null,
+            "observed_at_moscow": null,
+            "observed_window_moscow": [
+              "2026-12-06T01:59:32+03:00",
+              "2026-12-06T02:00:04+03:00"
+            ],
+            "context": "One approved repository; source tree bff6ec29263d3b819b5e03ed52cf945566749e01",
+            "new_Timeweb_measurement": false
+          }
+        ],
+        "missing_confirmation": [
+          "Авторитетный полный или нулевой scope для account/system cron, service/process managers, DB events, ручных заданий, внешних actors и очередей.",
+          "Для каждого active consumer: trigger/last observed run, source version, runtime/root/identity/test DB/mail binding; известный owner/instance очереди без её запуска."
+        ]
+      },
+      {
+        "id": "TW-05",
+        "gate_id": "TARGET_CLOSED_MAIL_ROUTE_AND_EXTERNAL_DENIAL",
+        "status": "BLOCKED",
+        "documentation_reconciliation": "PASS",
+        "depends_on": [
+          "TW-01",
+          "TW-04"
+        ],
+        "observations": [
+          {
+            "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/MAIL_PANEL-READONLY.json",
+            "observed_at_moscow": "2026-12-05T22:11:25.209000+03:00",
+            "observed_window_moscow": null,
+            "context": "Timeweb mail panel metadata only",
+            "new_Timeweb_measurement": false
+          }
+        ],
+        "missing_confirmation": [
+          "Датированная effective customer/staff caller→purpose→adapter→policy→closed receiver привязка для выбранного target.",
+          "Точное synthetic allowlist equality и deny до транспорта; явное закрытие relay/forward/queue/retry/bounce/fallback, alert/chief/SMS paths. Owner-device остаётся отдельной неподтверждённой веткой."
+        ]
+      },
+      {
+        "id": "TW-06",
+        "gate_id": "TARGET_RELEASE_AND_ROLLBACK_READINESS",
+        "status": "BLOCKED",
+        "documentation_reconciliation": "PASS",
+        "depends_on": [
+          "TW-01",
+          "TW-02",
+          "TW-03",
+          "TW-04",
+          "TW-05"
+        ],
+        "observations": [
+          {
+            "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/BACKUP_PANEL-READONLY.json",
+            "observed_at_moscow": "2026-12-05T22:10:30.433000+03:00",
+            "observed_window_moscow": null,
+            "context": "Timeweb account backup list only",
+            "new_Timeweb_measurement": false
+          },
+          {
+            "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/6605b71b1f503947cce58b74ce118f7e4495f1ab/reviews/qa74-4-20261205/live/BACKUP_VISIBLE_DATES-READONLY.json",
+            "observed_at_moscow": "2026-12-05T22:10:54.749000+03:00",
+            "observed_window_moscow": null,
+            "context": "Timeweb account backup list date observation only",
+            "new_Timeweb_measurement": false
+          }
+        ],
+        "missing_confirmation": [
+          "Свежая полная объектная before-опись code/config/media/DB/rights/links/runtime/mail/consumers с безопасными версиями private carriers.",
+          "ID, время, согласованность, доступность и 100% coverage уже существующей закрытой копии; конечный after manifest, полный обратный порядок и согласованная смена worker/OPcache без смешанной ревизии."
+        ]
+      }
+    ]
+  },
+  "version_boundaries": [
+    "TW-03 historical matrix pins old140-file candidate34fd008722d29e4439fcf76f853f04951302b502/tree62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3; no target installation proven. New admission must pin current141 manifest and explicitly accepted deltas.",
+    "TW-04 observed13 GitHub workflows belongs to historical scope at2026-12-06T01:59:32–02:00:04MSK; current16 pre-QA7418 workflows plus newdiagnostic is a later private sandbox inventory, not Timeweb consumer completeness.",
+    "QA7417 expanded149 native files is a test attachment to unchanged141 base, plus1 syntheticmedia; this is not deployment or ACT retest.",
+    "No separate QA7413–QA7416 report directories were present in pinned reviews listing; recovered planning context is not silently promoted to an immutable report."
+  ],
+  "parallel_read_only_checks_without_shared_writing_db": [
+    "Source/hash/dependency/route audits on separate read-only snapshots and unique report directories.",
+    "Browser-only diagnostic with no SQL or product loader can run alongside immutable artifact reconciliation.",
+    "Read-only Timeweb existing panel receipts and explicit hoster answers can be reconciled in parallel; current Chat read capability is unavailable.",
+    "Photo schema/role/owner contract design and growth consent/cron/fixture design remain independent static tasks."
+  ],
+  "future_execution_separation": [
+    "A future ADSRC run needs its own fresh synthetic DB/datadir/media/profile/receiver namespace.",
+    "A future GROWTH run needs a different synthetic DB plus private spool/lock and native consent-compatible browser; never share writing test DB or spool.",
+    "Do not run Timeweb mutation, delivery, payments or deployed-site tests under this stage."
+  ],
+  "evidence_gaps": [
+    "QA17 has no completed browser receipt or native publication/source/SQL/API/DOM evidence.",
+    "Target actual web runtime and all TW01–TW06 acceptance receipts remain incomplete.",
+    "QA18 did not reach subsequent harness CDP, empty-page navigation or DOM. Shorter owned TMPDIR correction remains untested."
+  ],
+  "new_diagnostic_run_id": 47619294827,
+  "new_diagnostic_execution_commit": "6e2dc311522e8305cd711ef172ac9b3177df3975",
+  "new_diagnostic_outcome": "BLOCKED_WEBDRIVER_NEW_SESSION",
+  "postrun_verification_status": "PASS",
+  "postrun_verified_msk": "2026-12-06T09:46:08.443311+03:00",
+  "postrun_reference": "POSTRUN-REVIEW.json"
+}

@@ -1,0 +1,90 @@
+{
+  "run": {
+    "id": 47619294827,
+    "status": "completed",
+    "conclusion": "failure",
+    "run_attempt": 1,
+    "event": "push",
+    "head_sha": "6e2dc311522e8305cd711ef172ac9b3177df3975",
+    "created_at": "2026-12-06T06:43:01Z",
+    "run_started_at": "2026-12-06T06:43:01Z",
+    "updated_at": "2026-12-06T06:44:12Z",
+    "workflow_id": 442735486,
+    "html_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47619294827"
+  },
+  "jobs": [
+    {
+      "id": 145986490601,
+      "name": "QA74-18 one browser-only diagnostic",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_id": 47619294827,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Check out the exact diagnostic request revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Check installed tools and run one isolated empty-page diagnostic",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 3
+        },
+        {
+          "name": "Publish only safe diagnostic results to a private result branch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Retain safe diagnostic artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Post Check out the exact diagnostic request revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 15974439119,
+      "name": "cloud-sandbox-task-results-47619294827",
+      "size_in_bytes": 6978,
+      "url": "https://api.github.com/repos/Garik1974/Garik1974-viksale-timeweb-review/actions/artifacts/15974439119",
+      "archive_download_url": "https://api.github.com/repos/Garik1974/Garik1974-viksale-timeweb-review/actions/artifacts/15974439119/zip",
+      "expired": false,
+      "created_at": "2026-12-06T06:44:10Z",
+      "expires_at": "2027-03-06T06:43:01Z",
+      "updated_at": "2026-12-06T06:44:10Z",
+      "digest": "sha256:33967ee20e709c785b0a7fb2a0c01b022028b01433ad68e197b015e7be661d00",
+      "workflow_run": {
+        "id": 47619294827,
+        "repository_id": 1483451534,
+        "head_repository_id": 1483451534,
+        "head_branch": "main",
+        "head_sha": "6e2dc311522e8305cd711ef172ac9b3177df3975"
+      }
+    }
+  ]
+}

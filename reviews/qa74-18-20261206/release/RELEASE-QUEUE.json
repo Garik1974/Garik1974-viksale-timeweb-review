@@ -1,0 +1,488 @@
+{
+  "schema": "viksale.qa7418.release-queue/v1",
+  "status": "OPEN",
+  "production_admission": "BLOCKED",
+  "Timeweb": "HOLD_UNCHANGED",
+  "checked_at_utc": "2026-12-06T06:47:55.347042+00:00",
+  "checked_at_moscow": "2026-12-06T09:47:55.347042+03:00",
+  "environment": "PINNED_GITHUB_AND_LOCAL_READ_ONLY_SOURCES_NO_RUNTIME",
+  "author_agent": "/root/qa18_release",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "copy_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "review_reference_commit": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+  "current_candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "candidate_equivalence": {
+    "qa748_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "current_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "same_prior_files": 140,
+    "changed_prior_files": [],
+    "added_files": [
+      "public_html/assets/img/favicon/favicon.ico"
+    ],
+    "scope": "Manifest size/SHA equality of 140 source files; no runtime repeated"
+  },
+  "historical_evidence": [
+    {
+      "id": "QA72_LOGIN",
+      "run": 47531345524,
+      "status": "PASS_LOGIN_SUBCHAIN_OVERALL_FAIL",
+      "environment": "Windows/WSL1 Apache PHP8.3.6 CGI MySQL8.0.46 Chrome158.0.8127.89",
+      "execution_commit": "c524a215b3f031a803eb875f35098c7dbef7ee6c",
+      "evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/57a852f32406a33f623d0c80cde4bd8d07509e43/persistent-results/47531345524/tasks/qa72-candidate-native-20261205-005/artifacts/QA72-NATIVE-CANDIDATE.json",
+      "facts": [
+        "form/send/check200",
+        "one successful login event and session",
+        "exact /account/ reached",
+        "later NATIVE_ACCOUNT_WIDGET failed"
+      ],
+      "time": {
+        "run_id": 47531345524,
+        "head_sha": "c524a215b3f031a803eb875f35098c7dbef7ee6c",
+        "run_attempt": 1,
+        "conclusion": "failure",
+        "run_started_at": "2026-12-05T14:35:01Z",
+        "updated_at": "2026-12-05T14:39:31Z",
+        "run_started_msk": "2026-12-05T17:35:01+03:00",
+        "updated_msk": "2026-12-05T17:39:31+03:00",
+        "time_scope": "ACTIONS_RUN_ENVELOPE_NOT_EXACT_SCENARIO_DURATION"
+      }
+    },
+    {
+      "id": "QA73_ACCOUNT",
+      "run": 47532889516,
+      "status": "PASS_SYNTHETIC_OLD_PACKAGE",
+      "environment": "Windows/WSL1 Apache2.4.58 PHP8.3.6 CGI MySQL8.0.46 Chrome158.0.8127.89 Playwright1.65.3",
+      "execution_commit": "8fdfdae7a395a3ce2434dbebb403476e75ed9911",
+      "evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/43c675f3e71b9ae8beb1120f47658a4205167211/persistent-results/47532889516/tasks/qa73-native-account-20261205-001/artifacts/QA73-NATIVE-CONTINUATION.json",
+      "facts": [
+        "account DOM owner",
+        "native logout303",
+        "guest account303",
+        "guest overview401",
+        "CSP unchanged; locator-only harness correction"
+      ],
+      "time": {
+        "run_id": 47532889516,
+        "head_sha": "8fdfdae7a395a3ce2434dbebb403476e75ed9911",
+        "run_attempt": 1,
+        "status": "completed",
+        "conclusion": "success",
+        "run_started_at": "2026-12-05T14:51:41Z",
+        "created_at": "2026-12-05T14:51:41Z",
+        "updated_at": "2026-12-05T14:56:00Z",
+        "html_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47532889516",
+        "run_started_msk": "2026-12-05T17:51:41+03:00",
+        "updated_msk": "2026-12-05T17:56:00+03:00",
+        "time_scope": "ACTIONS_RUN_ENVELOPE_NOT_EXACT_SCENARIO_DURATION"
+      }
+    },
+    {
+      "id": "QA73_BOARD",
+      "run": 47535676570,
+      "status": "PASS_NATIVE_HTTP_AND_SQL_OLD_BOARD_PACKAGE",
+      "environment": "Windows/WSL1 Lighttpd PHP8.3.6 CGI MySQL8.0.46 GD/WebP loopbackTLS",
+      "execution_commit": "f7f2fb0ded61477d814a69a7f8c9c497da832e58",
+      "evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c7304059fae4776388eec947c445fc0ed2b8cd4b/persistent-results/47535676570/tasks/qa73-board-20261205-003/artifacts/qa73-board.json",
+      "facts": [
+        "draft/photo/ad ID1",
+        "pending public card/photo404",
+        "approve303",
+        "active public card/photo200",
+        "no native login in this Board run",
+        "synthetic DML principals and exact public view grants; not Timeweb effective privileges"
+      ],
+      "time": {
+        "run_id": 47535676570,
+        "head_sha": "f7f2fb0ded61477d814a69a7f8c9c497da832e58",
+        "run_attempt": 1,
+        "status": "completed",
+        "conclusion": "success",
+        "run_started_at": "2026-12-05T15:20:55Z",
+        "created_at": "2026-12-05T15:20:55Z",
+        "updated_at": "2026-12-05T15:24:32Z",
+        "html_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47535676570",
+        "run_started_msk": "2026-12-05T18:20:55+03:00",
+        "updated_msk": "2026-12-05T18:24:32+03:00",
+        "time_scope": "ACTIONS_RUN_ENVELOPE_NOT_EXACT_SCENARIO_DURATION"
+      }
+    },
+    {
+      "id": "QA73_CONCURRENCY",
+      "run": 47534103555,
+      "status": "PASS_NATIVE_HTTP_AND_SQL",
+      "environment": "Windows/WSL1 Lighttpd PHP8.3.6 CGI MySQL8.0.46 separate app sessions/processes",
+      "execution_commit": "7846cbc8fd396e9ec6976e241adb48584e86564e",
+      "evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/0a478b50235b1ceeb2e1332ba7abc154efa6cedf/persistent-results/47534103555/tasks/qa73-commerce-concurrency-20261205-002/artifacts/qa72-commerce-shop.json",
+      "facts": [
+        "overlapping same-key checkout200/409 IN_PROGRESS",
+        "one order/item/checkout",
+        "reserved2units",
+        "P55/P59 SQL number/status match; API not full UI"
+      ],
+      "time": {
+        "run_id": 47534103555,
+        "head_sha": "7846cbc8fd396e9ec6976e241adb48584e86564e",
+        "run_attempt": 1,
+        "status": "completed",
+        "conclusion": "success",
+        "run_started_at": "2026-12-05T15:04:50Z",
+        "created_at": "2026-12-05T15:04:50Z",
+        "updated_at": "2026-12-05T15:08:27Z",
+        "html_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47534103555",
+        "run_started_msk": "2026-12-05T18:04:50+03:00",
+        "updated_msk": "2026-12-05T18:08:27+03:00",
+        "time_scope": "ACTIONS_RUN_ENVELOPE_NOT_EXACT_SCENARIO_DURATION"
+      }
+    },
+    {
+      "id": "QA747_ORDER",
+      "run": 47571565958,
+      "status": "PASS_NATIVE_UI_COD_CHAIN",
+      "environment": "Windows10.0.26100 ownedWSL1 PHP8.3.6 cgi-fcgi MySQL8.0.46 Chrome158.0.8127.89 Playwright1.65.3",
+      "execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+      "evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/9c1135d5dbb6211358ec243a162a8fc953e042ef/persistent-results/47571565958/tasks/qa747-shop-browser-candidate-20261205-003/artifacts/QA747-EXECUTOR-RESULT.json",
+      "started_msk": "2026-12-06T00:31:01.124280+03:00",
+      "finished_msk": "2026-12-06T00:34:40.216361+03:00",
+      "facts": [
+        "16PASS",
+        "native customer and moderator password/ownOTP",
+        "one UI COD order VS-261205-19058 new",
+        "same P55/P59/SQL",
+        "one item/checkout/reservedunit",
+        "base tree8f5550…; fast race unresolved then"
+      ]
+    },
+    {
+      "id": "QA748_FAST",
+      "run": 47576743571,
+      "status": "PASS_SCOPED_CASE_OVERALL_RUN_BLOCKED",
+      "environment": "GitHub Ubuntu24 image20261129.29.1 PHP8.3.6 CGI MySQL8.0.46 headedChrome/driver158.0.8127.88 Xvfb freshprivateDB",
+      "execution_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+      "evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/31dcc4785823ee4faabbd157b32e829148c6b627/persistent-results/47576743571/candidate-race/QA748-SCENARIO.json",
+      "started_msk": "2026-12-06T01:25:29.782457+03:00",
+      "finished_msk": "2026-12-06T01:25:42.643941+03:00",
+      "facts": [
+        "one real W3C add/cart pointer pair without wait",
+        "cart click before native callback",
+        "cart remains; stale_product_renderfalse",
+        "quote1599 qty1",
+        "checkout_attemptedfalse,ordercounts0"
+      ]
+    },
+    {
+      "id": "QA748_SUMMARY",
+      "run": 47576743571,
+      "status": "PASS_ROUTE_AND_ROLE_SCOPE",
+      "environment": "same Ubuntu no-install synthetic environment",
+      "execution_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+      "evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/31dcc4785823ee4faabbd157b32e829148c6b627/persistent-results/47576743571/summary/QA748-SCENARIO.json",
+      "started_msk": "2026-12-06T01:25:42.728860+03:00",
+      "finished_msk": "2026-12-06T01:26:00.568096+03:00",
+      "facts": [
+        "guest/staff-only refused",
+        "another uid query ignored",
+        "POST refused",
+        "own native account counters",
+        "Cache-Control no-store; private missing remains BLOCKED_NATIVE_HEADER_CONTRACT_GAP"
+      ]
+    },
+    {
+      "id": "QA748_P59",
+      "run": 47577647072,
+      "status": "PASS_SETTLED_GEOMETRY_SCOPE",
+      "environment": "same Ubuntu no-install; CDP1280x900 and390x844 not physical phone",
+      "execution_commit": "0c88e0b929276375ef79cabc36ffdfdc88fce84e",
+      "evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/4ebf5cf5a66b35fcd1b5b60aab60883a215a827b/persistent-results/47577647072/p59/QA748-SCENARIO.json",
+      "started_msk": "2026-12-06T01:34:30.097388+03:00",
+      "finished_msk": "2026-12-06T01:34:46.606665+03:00",
+      "facts": [
+        "orders loaded",
+        "CSS finished",
+        "closed menu no overlay after stable frames",
+        "approved visual/green theme remains unpinned"
+      ]
+    },
+    {
+      "id": "QA72_ROLLBACK",
+      "status": "PASS_SIX_FILE_FIXTURE_CASES",
+      "environment": "isolated Linux file fixtures; PHP8.4.28 CLI -n source integrity",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa72-main32-20261205/candidate/FILE-TRANSACTION-CHECKS.json",
+      "integrity_evidence": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa72-main32-20261205/candidate/INTEGRITY-CHECKS.json",
+      "exact_execution_timestamp": "NOT_RECORDED_IN_PRIMARY",
+      "record_date": "2026-12-05",
+      "facts": [
+        "4files",
+        "apply+rollback and partialprefix1/2/3",
+        "rejectunknownbytes/wrongorder",
+        "0HTTP/DB/mail/Timeweb",
+        "does not cover current141-file release or DB rollback"
+      ]
+    }
+  ],
+  "queue": [
+    {
+      "id": "REL-AUTH",
+      "status": "OPEN",
+      "priority": "P1_AFTER_TW_GATES",
+      "screen_action": "/login or package-native /account/login → code → /account/; /admin2/login.php → password+ownOTP; native logout and guest denial",
+      "accepted": [
+        "QA72_LOGIN",
+        "QA73_ACCOUNT",
+        "QA747_ORDER",
+        "QA748_SUMMARY"
+      ],
+      "blockers": [
+        "Timeweb web identity/DB/mail receiver and owner new-device policy remain unaccepted"
+      ],
+      "remaining": [
+        "Preserve native OTP/session/CSRF/owner rules; verify only deployment-specific binding after admission, no wholesale replay now"
+      ],
+      "owner": "root integrator; owner/hoster for TW evidence",
+      "next": "Close target execution/closed-mail receipts and device-policy input, keep ordinary user and moderator; no borrowed/preseeded session"
+    },
+    {
+      "id": "REL-ADSRC-PHOTO",
+      "status": "BLOCKED",
+      "priority": "P0_SANDBOX_NEXT",
+      "screen_action": "Native multipart /api/v7/lk/addad/photo → draft/publish → source → P59 suspicious tile",
+      "accepted": [
+        "QA73_BOARD is old separate chain; QA17 preflight only"
+      ],
+      "blockers": [
+        "Browser stage receipt",
+        "vs_addad_photos originalCREATE+position/rotation contract",
+        "installed CGI GD/WebP proof",
+        "owned upload/temp + narrow media transport",
+        "QA17 native photo path not exercised"
+      ],
+      "remaining": [
+        "One future synthetic publication, no inserted source event, exact SQL/API/DOM and same photo/ad owner"
+      ],
+      "owner": "root and assigned schema/harness executors",
+      "next": "Accept minimal photo delta after browser diagnostic; current QA18 does not rerun ADSRC"
+    },
+    {
+      "id": "REL-FORM-MODERATION",
+      "status": "BLOCKED",
+      "priority": "P1_CANDIDATE_CLOSURE",
+      "screen_action": "/account/add-ad → /account/edit-ad? id ownership; /admin2/?s=ads or accepted Board review/approve → public /ad/{id}/ and photo",
+      "accepted": [
+        "QA73_BOARD pending404→approve303→public200 sameIDs only on its pinned Board package"
+      ],
+      "blockers": [
+        "Full native form template/JS/CSS/cats closure absent in141",
+        "VsCatTree reads categories.icon absent QA17 fixture",
+        "no equivalence of QA73 Board255 source package to current141 established",
+        "full photo safety pipeline not proven by GD fallback"
+      ],
+      "remaining": [
+        "Actor separation, unapproved hidden, approval audit and same ID, foreign-owner refusal, unchanged legal/media checks"
+      ],
+      "owner": "product integration owner and root",
+      "next": "Pin full UI/moderation dependency manifest and explicit isolated schema before any new full-screen claim"
+    },
+    {
+      "id": "REL-SHOP-ORDER",
+      "status": "OPEN",
+      "priority": "P1_PRESERVE_PASS",
+      "screen_action": "/market/p/qa32-32055/ add → /market/cart/ quote/checkout → /market/done/{id}/ → /account/purchases/ and P59 shop_orders",
+      "accepted": [
+        "QA73_CONCURRENCY",
+        "QA747_ORDER",
+        "QA748_FAST",
+        "QA748_SUMMARY"
+      ],
+      "blockers": [
+        "Timeweb native Shop root/factory/DB isolation and closed delivery unproved",
+        "summary private header contract unresolved"
+      ],
+      "remaining": [
+        "Deployment source/binding verification; genuine COD semantics; no inference that P59 paid orders_today equals this COD order"
+      ],
+      "owner": "root; host owner for target binding",
+      "next": "Preserve passes and140→141 equivalence; do not repeat whole order/concurrency suite to close unrelated browser issue"
+    },
+    {
+      "id": "REL-SITE-ADMINS",
+      "status": "OPEN",
+      "priority": "P1_AFTER_TARGET_BINDING",
+      "screen_action": "/admin/shop.php, /admin2/?s=shop_orders, /admin2/?s=today; matching /admin2/api/dash and dash-shop readers",
+      "accepted": [
+        "QA747_ORDER same native P55/P59/SQL ID/status",
+        "QA748_P59 settled geometry",
+        "ACT01 QA12 only specified metrics"
+      ],
+      "blockers": [
+        "Live /shop source is static reference, separate nativeP55 root not bound",
+        "GROWTH and ADSRC are open",
+        "unaccepted exact desktop/mobile/green theme reference"
+      ],
+      "remaining": [
+        "Same entity across actual site/admin dispatch; all unavailable metrics stay null/unavailable; role menu/API refusal; physical-phone scope separate"
+      ],
+      "owner": "root integration; owner for accepted visual reference",
+      "next": "Close target request→entry→factory evidence and separate metric input gaps; no re-run ACT"
+    },
+    {
+      "id": "REL-BOTS",
+      "status": "BLOCKED",
+      "priority": "P2_MODULE_CLOSURE",
+      "screen_action": "/admin2/?s=bots|botsdir|botsbeat|modbots|shop_bots; /api/v7/admin/bots and /api/v7/admin/botsdir",
+      "accepted": [
+        "Menu/role/source contracts read only; no end-to-end bot receipt in selected evidence"
+      ],
+      "blockers": [
+        "No botruntime/cron files in141",
+        "missing native API/JS/registry/schema/config/scheduler mapping and generated heartbeat→P59 receipt",
+        "TW background roles/mail boundaries open"
+      ],
+      "remaining": [
+        "Native registry, allowlisted executable and genuine report; support read-only; critical toggles owner-only with confirmation, accountant heartbeat read-only"
+      ],
+      "owner": "assigned bot integration executor; hoster for scheduler coverage",
+      "next": "Inventory pinned endpoint/registry/cron/schema/consumers and isolated non-delivering fixture; do not toggle or run live bots"
+    },
+    {
+      "id": "REL-TRAVEL-TICKETS",
+      "status": "BLOCKED",
+      "priority": "P2_MODULE_CLOSURE_LEGAL_GATE",
+      "screen_action": "Current /travel alias→/; /account/travel/ requires template; /admin2/?s=travel_home|travel_mod|travel_partners|travel_stats; native /api/v7/travel cfg/search/partner/go/contact",
+      "accepted": [
+        "Original route/API/menu read only; no runtime acceptance"
+      ],
+      "blockers": [
+        "Only css/vs-travel.min.css is in141; native travelAPI/JS/libs/schema absent",
+        "public view/template binding not pinned; templates/travel.php exact path404",
+        "native flags/legal readiness and partner accepted fixture not pinned"
+      ],
+      "remaining": [
+        "Off→404 remains valid protection; approved offers only; owner confirmed partner changes; rate/CSRF/redirect-host validation; no outbound partner call/payment or notification"
+      ],
+      "owner": "product integration owner; owner for legal/partner scope",
+      "next": "Accept separate native module manifest and public route; keep existing flags; local synthetic provider fixture may cover contract only, not real provider acceptance"
+    },
+    {
+      "id": "REL-ROLLBACK",
+      "status": "BLOCKED",
+      "priority": "P0_BEFORE_ANY_DEPLOYMENT",
+      "screen_action": "Exact current release file manifest→owned staging/closed backup→atomic publication→verified restoration on mismatch",
+      "accepted": [
+        "QA72_ROLLBACK 6/6 for older4file package"
+      ],
+      "blockers": [
+        "No admitted current141/fullrelease install+rollback manifest",
+        "host exactbeforepins/closedbackup/pathowner and DB rollback scope unavailable"
+      ],
+      "remaining": [
+        "Keep source guards, reject unknownbytes; do not infer DB rollback from file-only6/6; prove no action on main domain until admitted"
+      ],
+      "owner": "root release integrator; owner for target admission",
+      "next": "Prepare fresh package-specific forward/rollback manifest after final candidate accepted; no Timeweb install in QA18"
+    }
+  ],
+  "extra_source_reads": [
+    {
+      "path": "admin2/assets/vs-dash-travel.min.js",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/admin2/assets/vs-dash-travel.min.js",
+      "found": true,
+      "git_blob": "2b2d6ab4a93e69312b04fe719935d517b9c30e3e",
+      "sha256": "52e8f582f23bcbe076e51e08f514ceba65cc2da61b06aa3747833b9ddd8c2cd0",
+      "present_in_current141": false
+    },
+    {
+      "path": "api/v7/admin-travel.php",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/admin-travel.php",
+      "found": true,
+      "git_blob": "74ab300e92bc6f97c630bf624b50366d3cccd1a8",
+      "sha256": "4d076cdf962c7e586968a03bbb42575e5c7623d0a401197ad8bb37819a0f91e2",
+      "present_in_current141": false
+    },
+    {
+      "path": "api/v7/_bots_admin.php",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/_bots_admin.php",
+      "found": true,
+      "git_blob": "df30721999f7eb11506c3741ce2aea8ff44d9572",
+      "sha256": "d3a3bc7b200aaf0d836fe1d1b57b1ad788483a014ac1d0d2d82f9e8c878b7430",
+      "present_in_current141": false
+    },
+    {
+      "path": "admin2/assets/vs-dash-botsdir.min.js",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/admin2/assets/vs-dash-botsdir.min.js",
+      "found": true,
+      "git_blob": "fbd8b7ccc6effa0de0bd89d809b1baff470cb9d5",
+      "sha256": "91bd3e94ae736d4dc3ab197e6d5306a2ddd010c5d13d0c2801f3fb979cfd74b3",
+      "present_in_current141": false
+    },
+    {
+      "path": "templates/travel.php",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/templates/travel.php",
+      "found": false,
+      "git_blob": null,
+      "sha256": null,
+      "present_in_current141": false
+    },
+    {
+      "path": "api/v7/travel.php",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/travel.php",
+      "found": true,
+      "git_blob": "bfb4958a5df4a39a30268f4694437c3d0354119a",
+      "sha256": "c9161ab52501785d7ca8fbace560ac5632804e166261f88a742516899cd6fc23",
+      "present_in_current141": false
+    }
+  ],
+  "primary_links": {
+    "qa72_login": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/57a852f32406a33f623d0c80cde4bd8d07509e43/persistent-results/47531345524/tasks/qa72-candidate-native-20261205-005/artifacts/QA72-NATIVE-CANDIDATE.json",
+    "qa73_account": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/43c675f3e71b9ae8beb1120f47658a4205167211/persistent-results/47532889516/tasks/qa73-native-account-20261205-001/artifacts/QA73-NATIVE-CONTINUATION.json",
+    "qa73_board": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c7304059fae4776388eec947c445fc0ed2b8cd4b/persistent-results/47535676570/tasks/qa73-board-20261205-003/artifacts/qa73-board.json",
+    "qa73_concurrency": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/0a478b50235b1ceeb2e1332ba7abc154efa6cedf/persistent-results/47534103555/tasks/qa73-commerce-concurrency-20261205-002/artifacts/qa72-commerce-shop.json",
+    "qa747_order": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/9c1135d5dbb6211358ec243a162a8fc953e042ef/persistent-results/47571565958/tasks/qa747-shop-browser-candidate-20261205-003/artifacts/QA747-EXECUTOR-RESULT.json",
+    "qa748_race": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/31dcc4785823ee4faabbd157b32e829148c6b627/persistent-results/47576743571/candidate-race/QA748-SCENARIO.json",
+    "qa748_summary": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/31dcc4785823ee4faabbd157b32e829148c6b627/persistent-results/47576743571/summary/QA748-SCENARIO.json",
+    "qa748_p59": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/4ebf5cf5a66b35fcd1b5b60aab60883a215a827b/persistent-results/47577647072/p59/QA748-SCENARIO.json",
+    "qa72_rollback": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa72-main32-20261205/candidate/FILE-TRANSACTION-CHECKS.json",
+    "qa72_integrity": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa72-main32-20261205/candidate/INTEGRITY-CHECKS.json",
+    "qa17": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/QA7417-EXECUTION.json",
+    "act": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/act/ACT-NATIVE-RESULT.json"
+  },
+  "initial_priority": [
+    "TW01 request→root→SAPI→process/DB identity and boundary",
+    "Browser-only diagnostic→ADSRC photo schema/harness",
+    "Release-specific rollback before any deployment",
+    "GROWTH consent/native-browser integration",
+    "Bots/Travel/Tickets native module closure"
+  ],
+  "shared_safety": {
+    "runtime_tests": 0,
+    "SQL_statements": 0,
+    "browser_actions": 0,
+    "GitHub_mutations": 0,
+    "Timeweb_requests": 0,
+    "Timeweb_writes": 0,
+    "installations": 0,
+    "product_edits": 0,
+    "notifications_sent": 0,
+    "payments": 0,
+    "working_data_read": false,
+    "fixtures": "Only future fictional inputs; native owner/CSRF/access/legal/rate filters preserved",
+    "file_cleanup": "Future own0700 root, explicit upload input and PHP tmp/media stage; regular/no symlink paths; remove only owned processes/files and verify zero residuals"
+  },
+  "parallel_read_only_work": [
+    "Source and dependency manifests",
+    "Old artifact/hash equivalence",
+    "Role and route static contracts",
+    "Read-only target evidence when available",
+    "No shared writable DB between later scenarios"
+  ],
+  "time_limits": [
+    "QA72 rollback primary has no exact execution timestamp; date/revision only",
+    "QA72/73 run envelope times are not invented as exact scenario timestamps",
+    "No current live Timeweb observation is made by this direction"
+  ]
+}

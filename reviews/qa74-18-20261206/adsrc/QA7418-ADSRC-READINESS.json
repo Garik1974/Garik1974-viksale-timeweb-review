@@ -1,0 +1,793 @@
+{
+  "schema": "viksale.qa7418.adsrc-readiness/v1",
+  "direction": 2,
+  "agent": "/root/qa18_adsrc",
+  "status": "BLOCKED",
+  "static_review_status": "PASS",
+  "runtime_verification_status": "NOT_EXECUTED",
+  "timeweb": "HOLD",
+  "observed_at_utc": "2026-12-06T06:40:44Z",
+  "observed_at_msk": "2026-12-06T09:40:44+03:00",
+  "environment": {
+    "review": "Chat shared scratch; local pinned QA74-17 inputs + read-only GitHub connector fetch_file at immutable upstream ref",
+    "historical": "GitHub Actions ubuntu-24.04 image 20261129.29.1; isolated network namespace lo only; private MySQL datadir; loopback HTTPS/CGI",
+    "planned": "same installed sandbox capability class, fresh one-use runtime and synthetic DB only; never share writing DB with GROWTH"
+  },
+  "revisions": {
+    "candidate": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+    "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "upstream_repository": "Garik1974/COPY-VikSale",
+    "upstream": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "qa17_preparation": "deb57e9d3f1506446f93e24454520a903b705f45",
+    "qa17_execution": "bd2965e9009e79192bbe2863d47a20a228ecf404",
+    "qa17_results": "2d391a367e331149f18fb9677e4abf989e967465",
+    "qa17_summary": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+    "extended_149_tree_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9"
+  },
+  "historical_run": {
+    "id": 47613284132,
+    "attempt": 1,
+    "status": "BLOCKED",
+    "coordinator_start_msk": "2026-12-06T08:29:21.716556+03:00",
+    "coordinator_finish_msk": "2026-12-06T08:30:20.735295+03:00",
+    "reason": "BOUNDED_SCENARIO_FAILURE",
+    "error_type": "TimeoutError",
+    "stopped_boundary": "first customer browser constructor; before customer/staff login, schema HTTP GET, draft, publication, source correlation, or P59 UI",
+    "gateway_requests": 0,
+    "browser_receipts": [],
+    "schema_and_cgi_preflight": "PASS only; sole HTTP trace /__qa746_preflight.php",
+    "photo_path_selected": false,
+    "publication_form_claim": false,
+    "moderation_approval_claim": false,
+    "cleanup": "completed=true; private tree, staging, package removed and namespace remaining processes=0",
+    "primary": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/QA7417-EXECUTION.json",
+    "adsrc_primary": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/2d391a367e331149f18fb9677e4abf989e967465/persistent-results/47613284132/adsrc/QA7417-ADSRC.json",
+    "execution_sha256": "4bf69e9c8c2fe5c68ede1904bd423a81c31f2fd0dd143c54cbce25cc3cc64c20",
+    "adsrc_sha256": "17373e700611c9662de49a4ba09e53c6dcc9c1d5362f65d0d2a28d9b11ffaba3"
+  },
+  "conclusions": [
+    "Цепь исходников native publication → единственный уже существующий postcommit vsdAdSource → SQL → Today API → P59 DOM найдена. Runtime PASS по ADSRC-01 отсутствует.",
+    "Новая обязательная фотография расширяет прежний QA17 маршрут photos=[]: нужны таблица фото с миграцией, capability GD/штатного pipeline, одно multipart-действие, приватные пути и учёт созданного WebP.",
+    "Полный экран /account/add-ad дополнительно требует подключения неизменных template/JS/CSS/cats originals и поля categories.icon. Его нельзя заявлять проверенным через API-подачу.",
+    "Новый ADSRC-прогон в QA74-18 не выполнялся. Принятый ACT-01, исторический BLOCKED и GROWTH-01 OPEN сохраняются."
+  ],
+  "checkpoints": [
+    {
+      "id": "A0",
+      "path": "SOURCE-MAP.json; CANDIDATE-PINS.json; SCHEMA-CONTRACT.json",
+      "expected": "candidate141 bytes unchanged; exact eight native upstream additions; declared isolated schema; zero ads/drafts/ext/source/publication-consent/photo events initially",
+      "proof": "hashes + schema metadata + role/feature fingerprints before/after; separate package SHA",
+      "status": "PASS_STATIC; new photo schema not prepared",
+      "owner": "integrator + assigned schema/harness editors"
+    },
+    {
+      "id": "A1",
+      "path": "native customer login; users.id=32002",
+      "expected": "ordinary role user, account_type=private, status=active, email_verified_at set, native session/CSRF/Origin; no prepared session; contact=chat without confirmed phone",
+      "proof": "native included sources and safe authentication receipt, own local OTP only if native flow requires",
+      "status": "OPEN_RUNTIME",
+      "owner": "test integrator"
+    },
+    {
+      "id": "A2",
+      "path": "POST /api/v7/lk/addad/photo → VsListingForm::vsfPhotoUpload → _lk_common::vslImage",
+      "expected": "one multipart field photo carrying small fictional PNG; HTTP200; native id/url; new photo row user_id=32002, listing_id=NULL; generated non-symlink WebP within exact owned uploads/ads/new; no stage residue",
+      "proof": "native request/CGI include chain, file byte length/hash/dimensions/MIME, row ID/owner, protected path receipt; never INSERT photo row manually",
+      "status": "BLOCKED_PREPARATION",
+      "owner": "schema + harness executors"
+    },
+    {
+      "id": "A3",
+      "path": "GET /api/v7/lk/addad/schema?category_id=741302; POST /api/v7/lk/addad/draft",
+      "expected": "native goods schema with zero extra dictionary fields; own saved draft includes exactly [{id:returned_photo_id,rot:0}], fictional text/price100/category741302/area city741502/consent=true",
+      "proof": "native request success and SELECT-only draft checks; photo ID obtained from upload",
+      "status": "OPEN_RUNTIME",
+      "owner": "test integrator"
+    },
+    {
+      "id": "A4",
+      "path": "POST /api/v7/lk/addad/publish → vspPublish → vsfAtomic commit",
+      "expected": "exactly one new ad: status=moderation,hidden=1,published_at=NULL,expires_at=NULL,social_ok=0; returned edited=false,term_starts=after_approval,consent_version=2026-10-10; own photo linked to same ad position0 rotation0; own submitted draft and standard/free ext",
+      "proof": "response + row correlation ads/draft/photo/ext/consent; no admin approval action",
+      "status": "OPEN_RUNTIME",
+      "owner": "test integrator"
+    },
+    {
+      "id": "A5",
+      "path": "api/v7/lk-addad.php:88–95 → lib/dash/VsDash.php:248–254",
+      "expected": "dash.enabled unchanged true; nonduplicate nonedited native publication invokes sole existing hook; exactly one vs_dash_ad_src row links same ad.id,user_id32002; net_h length8,server UTC created_at",
+      "proof": "included source hashes + observed publish request + SQL correlation; no direct hook call/event seed",
+      "status": "PASS_STATIC; OPEN_RUNTIME",
+      "owner": "independent evidence reviewer"
+    },
+    {
+      "id": "A6",
+      "path": "lib/dash/VsDash.php::vsdSuspicious/Today; /admin2/api/dash",
+      "expected": "native moderator32003 login with password + own OTP; data_status.suspicious=ok; current fixture absent feature.dash.sus_min gives effective0 from boolean feature(), not numerical default5; sus_uid one uid32002 n1 masked name; sus_ip one masked network n1 accounts1",
+      "proof": "SQL group membership equals API groups and native effective flag contract; exact Moscow day preserved",
+      "status": "PASS_STATIC; OPEN_RUNTIME",
+      "owner": "test integrator + reviewer"
+    },
+    {
+      "id": "A7",
+      "path": "admin2/assets/vs-dash.min.js suspicious source card",
+      "expected": "Много объявлений с одной сети или одного аккаунта; one account row Покупатель Т. / 1 and one masked network row / 1 / 1 account; SQL/API/DOM same IDs/masks/counts",
+      "proof": "redacted card snapshot + tile key/label/value/caption/geometry before and after snapshot; exact changed field if unstable; no DOM rewriting",
+      "status": "OPEN_RUNTIME",
+      "owner": "independent reviewer"
+    },
+    {
+      "id": "A8",
+      "path": "owned sandbox/processes/temp/DB/media cleanup",
+      "expected": "no owned Chrome/driver/PHP/MySQL/gateway processes; private DB datadir, input photo, PHP temp, generated WebP/stage, cache, profile/package removed; original pinned sources unchanged; zero nonloopback routes",
+      "proof": "bounded owned PID/path receipts, no symlink traversal, final remaining process/path counts zero",
+      "status": "HISTORICAL_PASS_ONLY; NEXT_OPEN",
+      "owner": "integrator + independent cleanup reviewer"
+    }
+  ],
+  "blockers": [
+    {
+      "id": "BROWSER",
+      "status": "BLOCKED",
+      "scope": "all browser-based ADSRC",
+      "finding": "QA17 stopped before login during first browser construction. Exact WebDriver phase not in historical artifact; root diagnostic task resolves it.",
+      "minimum_action": "Review one staged browser diagnostic result. Do not retry ADSRC in QA18.",
+      "owner": "qa18_browser + root"
+    },
+    {
+      "id": "PHOTO_SCHEMA",
+      "status": "BLOCKED",
+      "scope": "photo-inclusive native API and full UI",
+      "finding": "vs_addad_photos intentionally absent from QA17 SCHEMA-CONTRACT. New route queries/inserts it and publication updates position/rotation.",
+      "minimum_action": "Prepare future fresh-DB contract from exact original CREATE + original migration; do not modify current DB or seed event/photo rows.",
+      "owner": "next assigned schema executor"
+    },
+    {
+      "id": "PHOTO_RUNTIME",
+      "status": "BLOCKED",
+      "scope": "photo-inclusive native API and full UI",
+      "finding": "Retained149 source closure has no vslPhotoPipeline definition. _lk_common uses unchanged GD fallback. PHP -n explicitly loaded modules exclude gd; required extension receipt never checks image functions/WebP. Installed GD availability is unproven.",
+      "minimum_action": "Installed-only CGI capability read for imagecreatefrompng/imagecreatetruecolor/imagecopyresampled/imagewebp/getimagesize and actual chosen native branch. Enable already installed module only within isolated harness if allowed; missing installation/source/product change remains stop condition. Do not substitute fake image processor.",
+      "owner": "next assigned harness executor"
+    },
+    {
+      "id": "PHOTO_TRANSPORT",
+      "status": "BLOCKED",
+      "scope": "photo-inclusive native API and full UI",
+      "finding": "Old HTTP_ACTION allows schema/draft/publish only, JSON only; trace expects2 mutations. Gateway request body bound65536, generated upload WebP not in pinned static list, uploads/ads/new not created by old bundle.",
+      "minimum_action": "Future harness adds exactly one multipart photo action and3 mutation assertions, owned upload/temp paths and strict media-reader allowlist for native-generated IDs/files only. Preserve65536 via tiny PNG; no generic static/PHP escape. No product edits.",
+      "owner": "next assigned harness executor"
+    },
+    {
+      "id": "FULL_UI_CLOSURE",
+      "status": "BLOCKED",
+      "scope": "full /account/add-ad screen, separate from API+photo proof",
+      "finding": "Native template/cats helper/UI assets absent. Pinned template requires VsCatTree; vscatBuild SELECT includes categories.icon absent from QA17 CREATE. Native full UI config/location/cats/draft autosave is wider than prior3-route allowlist.",
+      "minimum_action": "Accept exact unchanged full UI file manifest and expanded synthetic read contract before claiming full UI acceptance; categories.icon proposal must be explicit test-only. Do not suppress native requests or replace originals with mocks.",
+      "owner": "root release integration"
+    },
+    {
+      "id": "PHOTO_SECURITY_PIPELINE_COVERAGE",
+      "status": "OPEN",
+      "scope": "production photo acceptance",
+      "finding": "Native _lk_common explicitly describes GD fallback without watermark/pHash. Current source-only audit cannot prove full v1.1 photo pipeline or acceptance of production content protections.",
+      "minimum_action": "Report actual native branch. Source/path for a connected vslPhotoPipeline is not found within retained149; full upstream absence is not claimed. A new original or product change requires separately pinned package, not workaround.",
+      "owner": "product integration owner"
+    }
+  ],
+  "photo_schema": {
+    "source_create": "29_Форма подачи объявления/1_Файлы_для_сайта/sql/addad_install.sql",
+    "source_create_blob": "6559536272f4c81533117e4a42c929fca043e75d",
+    "source_create_sha256": "8ed037d55566afff2c8181cd30f4f472941d0061b6c4b7d007e78839addccc6e",
+    "source_migration": "lib/listings/VsListingPublicationMigration.php",
+    "source_migration_blob": "717fec1196fdcf98f1363278b344e44d0ef5c714",
+    "source_migration_sha256": "c6f3834ba5b9b6d26b5a1cb93f517b6be8a137b4f480960b269fcf5055ab731d",
+    "table": "vs_addad_photos",
+    "fields": [
+      "id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT",
+      "user_id BIGINT UNSIGNED NOT NULL",
+      "file VARCHAR(64) NOT NULL",
+      "listing_id BIGINT UNSIGNED NULL",
+      "created_at DATETIME NOT NULL",
+      "position SMALLINT UNSIGNED NOT NULL DEFAULT 0 [native migration]",
+      "rotation SMALLINT UNSIGNED NOT NULL DEFAULT 0 [native migration]"
+    ],
+    "indexes": [
+      "PRIMARY KEY(id)",
+      "KEY idx_user(user_id,listing_id)",
+      "KEY idx_orphan(listing_id,created_at)",
+      "KEY idx_listing_position(listing_id,position,id) [native migration]"
+    ],
+    "engine": "InnoDB",
+    "charset": "utf8mb4",
+    "collation": "utf8mb4_unicode_ci",
+    "invented_checks_fks_or_unique_constraints": 0,
+    "sql_executed": false
+  },
+  "photo_constraints": [
+    "Original vslImage: uploaded-file identity required; error UPLOAD_ERR_OK; bytes<=10*1024*1024; sides1..6000,area<=24000000; native GD fallback supports JPEG/PNG/WebP; output longest side<=1600, WebP quality82.",
+    "Original vsfPhotoUpload: addad_photo rate60/hour and unbound photos<100; fallback additionally native photo rate60/hour. One synthetic PNG stays below existing65536B test gateway body bound.",
+    "Publication validates native photo maximum via vsAddMaxPhotos; default10 only if listing.max_photos absent and no connected media43 override. Future preflight must preserve and record actual branch, no limit edits.",
+    "Files must be real regular files under canonical DOCUMENT_ROOT/uploads/ads/new; uploads/ads/new parents cannot be symlinks. Native stage .stage-32hex is cleaned on finally and shutdown; final32hex.webp. DB owner/association checks remain unchanged.",
+    "Private fixture input outside webroot owner0400/0600; PHP upload temporary dir bound within own runtime0700; generated WebP may be public only on owned loopback host; no external image serving. No generated name/hash is an authentication secret; never export tokens/cookies/credentials or full network HMAC."
+  ],
+  "minimal_next_plan": [
+    "Do not dispatch ADSRC now. Read successful browser-stage receipt first; retain old BLOCKED.",
+    "Freeze a new test-input manifest over candidate141 unchanged + eight native originals unchanged; attach only future approved photo schema and harness deltas. For full-screen variant first close FULL_UI_CLOSURE. Do not silently call API proof full UI.",
+    "Run fresh one-use DB preflight including native photo table/index/default metadata, ordinary seller and moderator roles, no event rows, unchanged legal source and feature flags, exact current sus_min behavior; existing no-egress namespace and owned process/file boundaries.",
+    "Create one tiny metadata-free fictional PNG in private input path. Native seller login, one multipart /photo POST, record owned native WebP/id, one schema GET, one draft POST using returned photo ID, one publish POST. No manually inserted source, photo association, replay or moderation approval.",
+    "SELECT-only correlation across ads/draft/photo/ext/consent/source; ordinary moderator login; one Today/API/DOM source-card check with safe before/after capture invariants. Require exact agreement; any unavailable data/changed field is FAIL or BLOCKED by actual cause.",
+    "Record timeMSK, checkout/input/candidate/upstream hashes, browser phase/exit, bounded request evidence, primary JSON and redacted source-card/media evidence, owned cleanup receipt. Stop on first unmet capability/schema/ownership/security prerequisite; no installs, product changes or weakened guards."
+  ],
+  "out_of_scope_preserved": {
+    "ACT_01": "accepted QA74-12; not repeated",
+    "GROWTH_01": "OPEN separate read-only direction; no shared writing DB",
+    "Timeweb": "HOLD; no read/write by this agent",
+    "moderation_approval": "not part of ADSRC source event proof; remains separate release acceptance",
+    "other_metrics": "Do not require ads_today=1: new native listing is hidden moderation with published_at=NULL. Problems uses separate explicit6, not proven by this one-event Today source card."
+  },
+  "actions_performed": {
+    "source_reads": true,
+    "local_hash_comparisons": true,
+    "report_files_only": true,
+    "sql": 0,
+    "runtime_or_browser_runs": 0,
+    "github_writes": 0,
+    "timeweb_requests": 0,
+    "installs": 0,
+    "product_changes": 0,
+    "source_event_seeds": 0
+  },
+  "next_owner": "root integration; then isolated-schema and harness executors with independent evidence reviewer",
+  "next_action": "Use browser diagnostic result; approve and pin the photo-specific schema/harness closure before one later native ADSRC scenario.",
+  "native_source_files": [
+    {
+      "path": "lib/listings/VsListingRuntime.php",
+      "git_blob": "a2a8ede60061837f8a4ad770ce9cf515efc3c41e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingRuntime.php",
+      "bytes": 2494,
+      "sha256": "f342b9e86bddbfbb1f70d940df084f478deeee69642872e17a5e611a6ab8b326",
+      "runtime_destination": "public_html/lib/listings/VsListingRuntime.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Bootstrap conditional tariff/location helpers before native handler",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    },
+    {
+      "path": "api/v7/lk-addad.php",
+      "git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-addad.php",
+      "bytes": 6429,
+      "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223",
+      "runtime_destination": "public_html/api/v7/lk-addad.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Native dispatcher, Origin/CSRF/owner gates, existing postcommit vsdAdSource call at93",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    },
+    {
+      "path": "lib/listings/VsListingForm.php",
+      "git_blob": "e97c071d51e304a3f53f30f4f3be066854256435",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingForm.php",
+      "bytes": 30637,
+      "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366",
+      "runtime_destination": "public_html/lib/listings/VsListingForm.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Owned draft transaction, category and profile/schema reads",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    },
+    {
+      "path": "lib/listings/VsListingPublish.php",
+      "git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingPublish.php",
+      "bytes": 15508,
+      "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c",
+      "runtime_destination": "public_html/lib/listings/VsListingPublish.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Owned draft publication transaction, consent, moderation and location",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    },
+    {
+      "path": "api/v7/lk-addad-legacy-lib.php",
+      "git_blob": "c4c8f919e38385508b51c11593b32c1ffe486d4d",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-addad-legacy-lib.php",
+      "bytes": 52677,
+      "sha256": "1c00ac4a236f1e2ed357a86c0f767688b4cf064457d8f903d9c1782c245887f1",
+      "runtime_destination": "public_html/api/v7/lk-addad-legacy-lib.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Existing vsAddClean goods validation; LIB_ONLY",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    },
+    {
+      "path": "api/v7/lk-location.php",
+      "git_blob": "c32c8148e86f7aaf7ece5cb23b1c252956b68b76",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/lk-location.php",
+      "bytes": 33851,
+      "sha256": "10c9cf9ddbf8da82c52663c7b701357d2fadbfa3db160adc392cd6e2f0c0b58f",
+      "runtime_destination": "public_html/api/v7/lk-location.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Native goods location normalization and owned ads update; LIB_ONLY",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    },
+    {
+      "path": "lib/VsCitySuggest.php",
+      "git_blob": "42f144c34446bbe0cb2bd58d86815eb1cda6201b",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/VsCitySuggest.php",
+      "bytes": 41212,
+      "sha256": "b1deabfcaa005d637e1b41cb434ca29c5e54e63a43e69ec940de100e389d75b7",
+      "runtime_destination": "public_html/lib/VsCitySuggest.php",
+      "candidate_presence": "ABSENT",
+      "reason": "Mandatory load and postcommit private-cache flush; no suggestion network path",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    },
+    {
+      "path": "api/v7/addad_schemas.json",
+      "git_blob": "6a20bf23d31403bb6b9c081b5b0bd0ee957d09ec",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/addad_schemas.json",
+      "bytes": 17441,
+      "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914",
+      "runtime_destination": "public_html/api/v7/addad_schemas.json",
+      "candidate_presence": "ABSENT",
+      "reason": "Exact native goods schema with zero extra dictionary fields",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    }
+  ],
+  "ui_upstream_source_reads": [
+    {
+      "path": "templates/account-addad.php",
+      "git_blob": "1ccafbd47d1e0638686418625b1368fe2fc6b3e2",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/templates/account-addad.php",
+      "isError": false,
+      "characters": 4914,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "lib/VsCatTree.php",
+      "git_blob": "75ecf6db2a0e2ba2059053819dcac033e95d669e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/VsCatTree.php",
+      "isError": false,
+      "characters": 12422,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "js/vs-lk-addad.min.js",
+      "git_blob": "920434a7b9d73b2ce0c7f6cbb673900e69c37e45",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-lk-addad.min.js",
+      "isError": false,
+      "characters": 45901,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "js/vs-lk-addad-extra.min.js",
+      "git_blob": "82101872f1952b1ad7220c26a14c03fd20aeedad",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-lk-addad-extra.min.js",
+      "isError": false,
+      "characters": 26230,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "js/vs-lk-location.min.js",
+      "git_blob": "e1b9630f7225ed8d04f7c206f469539a9f502736",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-lk-location.min.js",
+      "isError": false,
+      "characters": 26386,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "css/vs-lk-core.min.css",
+      "git_blob": "456654c78ddd77a067d7ce25829aef5a89f6869a",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/css/vs-lk-core.min.css",
+      "isError": false,
+      "characters": 47264,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": true,
+      "base_native136_sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5",
+      "base_native136_git_blob": "456654c78ddd77a067d7ce25829aef5a89f6869a",
+      "base_blob_matches_fetched_original": true,
+      "present_in_candidate141": true,
+      "candidate_sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5"
+    },
+    {
+      "path": "css/vs-lk-location.min.css",
+      "git_blob": "7d9ab96d02758650e2e352a28b2ab109fd0e7e6e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/css/vs-lk-location.min.css",
+      "isError": false,
+      "characters": 3384,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "css/vs-lk-addad.min.css",
+      "git_blob": "807fff87a0ea9ed995da8e1768174d5e3f5bd792",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/css/vs-lk-addad.min.css",
+      "isError": false,
+      "characters": 14464,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "css/vs-lk-contact.min.css",
+      "git_blob": "1853b9c5d999cbdcee5c8cda7d5997d9adf8ff1a",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/css/vs-lk-contact.min.css",
+      "isError": false,
+      "characters": 1318,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "css/vs-lk-video.min.css",
+      "git_blob": "96478a405d01e35144d8a248703b0982fd7558f1",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/css/vs-lk-video.min.css",
+      "isError": false,
+      "characters": 5963,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "css/vs-suggest.min.css",
+      "git_blob": "5daf0811ecdfdeb0b3715ef1e1d223da3cd4c87e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/css/vs-suggest.min.css",
+      "isError": false,
+      "characters": 11139,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": true,
+      "base_native136_sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df",
+      "base_native136_git_blob": "5daf0811ecdfdeb0b3715ef1e1d223da3cd4c87e",
+      "base_blob_matches_fetched_original": true,
+      "present_in_candidate141": true,
+      "candidate_sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df"
+    },
+    {
+      "path": "css/vs-pick.min.css",
+      "git_blob": "e5f719d73fc6c1c5c24e464038478c4f90bf7c81",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/css/vs-pick.min.css",
+      "isError": false,
+      "characters": 2647,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": true,
+      "base_native136_sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae",
+      "base_native136_git_blob": "e5f719d73fc6c1c5c24e464038478c4f90bf7c81",
+      "base_blob_matches_fetched_original": true,
+      "present_in_candidate141": true,
+      "candidate_sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae"
+    },
+    {
+      "path": "css/vs-catpick.min.css",
+      "git_blob": "97837da52d164a7330115b70a2bc3b31ff217574",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/css/vs-catpick.min.css",
+      "isError": false,
+      "characters": 7838,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": true,
+      "base_native136_sha256": "3d9f423699aaec5dfc5eb131f3a45a3132df9b0422e6543bbc826d8ea659779a",
+      "base_native136_git_blob": "97837da52d164a7330115b70a2bc3b31ff217574",
+      "base_blob_matches_fetched_original": true,
+      "present_in_candidate141": true,
+      "candidate_sha256": "3d9f423699aaec5dfc5eb131f3a45a3132df9b0422e6543bbc826d8ea659779a"
+    },
+    {
+      "path": "lib/media/VsMediaRules.php",
+      "git_blob": "b1cf7d709c7f20788e3dd7da7b0084f63b610c59",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/media/VsMediaRules.php",
+      "isError": false,
+      "characters": 7470,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "css/vs-support.min.css",
+      "git_blob": "c82a64aa078dfb8fd2a0200c738d73ceb1e11a98",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/css/vs-support.min.css",
+      "isError": false,
+      "characters": 11945,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "js/vs-support.min.js",
+      "git_blob": "8663aaf5c61b2d0c6e50d1c80792ada26b3f206e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-support.min.js",
+      "isError": false,
+      "characters": 5810,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "js/vs-lk-core.min.js",
+      "git_blob": "7afa4f68ff64b5f25f9360b8abbd978e6b381c82",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-lk-core.min.js",
+      "isError": false,
+      "characters": 67981,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": true,
+      "base_native136_sha256": "d9429c3df11796991ba9006185144557c99ae9ef132a90fd59a2be06fca77848",
+      "base_native136_git_blob": "7afa4f68ff64b5f25f9360b8abbd978e6b381c82",
+      "base_blob_matches_fetched_original": true,
+      "present_in_candidate141": true,
+      "candidate_sha256": "d9429c3df11796991ba9006185144557c99ae9ef132a90fd59a2be06fca77848"
+    },
+    {
+      "path": "js/vs-lk-contact.min.js",
+      "git_blob": "341c8067cdcfe19e9f8caa091b515bce1afa1bfc",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-lk-contact.min.js",
+      "isError": false,
+      "characters": 7098,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "js/vs-lk-video.min.js",
+      "git_blob": "f38c7567d79f7f9d7aa7afe64f857b9e466ec9b0",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-lk-video.min.js",
+      "isError": false,
+      "characters": 20150,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "js/vs-suggest.min.js",
+      "git_blob": "5ab8d83deb6d0edba0894919bece18228d0fa509",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-suggest.min.js",
+      "isError": false,
+      "characters": 57625,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": true,
+      "base_native136_sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4",
+      "base_native136_git_blob": "5ab8d83deb6d0edba0894919bece18228d0fa509",
+      "base_blob_matches_fetched_original": true,
+      "present_in_candidate141": true,
+      "candidate_sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4"
+    },
+    {
+      "path": "js/vs-pick.min.js",
+      "git_blob": "6c2c903f4458acbc7fb5f5423cb3e808e3d9bce6",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-pick.min.js",
+      "isError": false,
+      "characters": 14058,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": true,
+      "base_native136_sha256": "3d4e199552c343cd4892824e82582b3f53c9bb2ae5041f972a5e7e70dfdaadad",
+      "base_native136_git_blob": "6c2c903f4458acbc7fb5f5423cb3e808e3d9bce6",
+      "base_blob_matches_fetched_original": true,
+      "present_in_candidate141": true,
+      "candidate_sha256": "3d4e199552c343cd4892824e82582b3f53c9bb2ae5041f972a5e7e70dfdaadad"
+    },
+    {
+      "path": "js/vs-veh.min.js",
+      "git_blob": "61c2ff9849f02f87c1cac5c390e54e7ca6073ba4",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-veh.min.js",
+      "isError": false,
+      "characters": 3122,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "js/vs-catpick.min.js",
+      "git_blob": "3a7d3c00f56716df185f5fa893f08af7ca59f52a",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-catpick.min.js",
+      "isError": false,
+      "characters": 30432,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": true,
+      "base_native136_sha256": "2b04db0322e9b58813f1e9198241e435c0b04dd051a1ad1f0e679b93090cd7c4",
+      "base_native136_git_blob": "3a7d3c00f56716df185f5fa893f08af7ca59f52a",
+      "base_blob_matches_fetched_original": true,
+      "present_in_candidate141": true,
+      "candidate_sha256": "2b04db0322e9b58813f1e9198241e435c0b04dd051a1ad1f0e679b93090cd7c4"
+    },
+    {
+      "path": "js/vs-lk-draft-select.js",
+      "git_blob": "c3e0e6e2882812d0d2fae03ffef4e9215506f864",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/js/vs-lk-draft-select.js",
+      "isError": false,
+      "characters": 2817,
+      "hash_type": "git_blob_sha1",
+      "full_content_read": true,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "api/v7/cats.php",
+      "git_blob": "7458329baba045699dadee2c32f7d75db3f3033e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/cats.php",
+      "hash_type": "git_blob_sha1",
+      "characters": 2744,
+      "full_content_read": true,
+      "isError": false,
+      "error_code": null,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "api/v7/addad_hints.json",
+      "git_blob": null,
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/addad_hints.json",
+      "hash_type": null,
+      "characters": null,
+      "full_content_read": false,
+      "isError": true,
+      "error_code": "NOT_FOUND",
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    },
+    {
+      "path": "content/cat-synonyms.json",
+      "git_blob": "7f6030086142445ee73a40ecaea86b5a61a0602e",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/content/cat-synonyms.json",
+      "hash_type": "git_blob_sha1",
+      "characters": 15629,
+      "full_content_read": true,
+      "isError": false,
+      "error_code": null,
+      "present_in_base_native136": false,
+      "present_in_candidate141": false,
+      "candidate_sha256": null
+    }
+  ],
+  "ui_read_summary": {
+    "pinned_reads": 27,
+    "originals_found": 26,
+    "found_absent_from_candidate": 18,
+    "matching_existing_base_blobs": 8,
+    "optional_hints_404": "api/v7/addad_hints.json; native handler supplies []"
+  },
+  "additional_local_source_checks": [
+    {
+      "file": "common.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "api/v7/_lk_common.php",
+      "git_blob": "52528a40045e8aa420cb4a76d39900747a84f11a",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/api/v7/_lk_common.php",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    },
+    {
+      "file": "VsListingPublicationMigration.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/listings/VsListingPublicationMigration.php",
+      "git_blob": "717fec1196fdcf98f1363278b344e44d0ef5c714",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/listings/VsListingPublicationMigration.php",
+      "bytes": 5647,
+      "sha256": "c6f3834ba5b9b6d26b5a1cb93f517b6be8a137b4f480960b269fcf5055ab731d",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    },
+    {
+      "file": "addad_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "29_Форма подачи объявления/1_Файлы_для_сайта/sql/addad_install.sql",
+      "git_blob": "6559536272f4c81533117e4a42c929fca043e75d",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/29_%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%87%D0%B8%20%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/1_%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B_%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0/sql/addad_install.sql",
+      "bytes": 4060,
+      "sha256": "8ed037d55566afff2c8181cd30f4f472941d0061b6c4b7d007e78839addccc6e",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    },
+    {
+      "file": "bootstrap.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "bootstrap.php",
+      "git_blob": "daaea61933308bf40f21d3256cb847e5a0804ded",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    },
+    {
+      "file": "dash.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/dash/VsDash.php",
+      "git_blob": "b6998cabc6fc577008be5667b84661fbb4acc5e7",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    },
+    {
+      "file": "config59.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "path": "lib/dash/config59.php",
+      "git_blob": "f077ae18a3d0b8a9f6de7d686db0bc3eae64afd0",
+      "url": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/dash/config59.php",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+      "local_sha256_match": true,
+      "local_git_blob_match": true
+    }
+  ],
+  "primary_local_sha256_checks": [
+    {
+      "path": "QA7417-EXECUTION.json",
+      "bytes": 3549,
+      "sha256": "4bf69e9c8c2fe5c68ede1904bd423a81c31f2fd0dd143c54cbce25cc3cc64c20",
+      "match": true
+    },
+    {
+      "path": "adsrc/QA7417-ADSRC.json",
+      "bytes": 33746,
+      "sha256": "17373e700611c9662de49a4ba09e53c6dcc9c1d5362f65d0d2a28d9b11ffaba3",
+      "match": true
+    }
+  ],
+  "observation_window_msk": {
+    "start": "2026-12-06T09:34:27+03:00",
+    "finish": "2026-12-06T09:40:44+03:00"
+  }
+}

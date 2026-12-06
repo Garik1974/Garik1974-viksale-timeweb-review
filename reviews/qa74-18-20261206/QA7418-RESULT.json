@@ -1,0 +1,184 @@
+{
+  "schema": "viksale.qa7418.result/v1",
+  "status": "BLOCKED",
+  "report_completed_utc": "2026-12-06T06:51:21.288345+00:00",
+  "report_completed_msk": "2026-12-06T09:51:21.288345+03:00",
+  "root_evidence_verification": "PASS",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "original_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "reference_summary_commit": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "extended149_tree_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9",
+  "preparation_commit": "d075da854109c21cbc5eb6abaf80d02f63d6a36f",
+  "execution_commit": "6e2dc311522e8305cd711ef172ac9b3177df3975",
+  "result_commit": "c53c182875c8bd8c999e2400a143ebfd22b81919",
+  "run_id": 47619294827,
+  "run_attempt": 1,
+  "workflow_id": 442735486,
+  "job_id": 145986490601,
+  "coordinator_started_msk": "2026-12-06T09:43:15.651346+03:00",
+  "coordinator_finished_msk": "2026-12-06T09:44:07.738945+03:00",
+  "browser_result": {
+    "status": "BLOCKED",
+    "phase": "WEBDRIVER_NEW_SESSION",
+    "error_type": "TimeoutError",
+    "session_attempts": 1,
+    "session_duration_ms": 50049.439,
+    "safe_log_event": "UNIX_DOMAIN_SOCKET_PATH_TOO_LONG",
+    "safe_log_line": 91,
+    "safe_log_sha256": "59e620084f429b09ea3c0747969499e3ecfbf99f1f1b4e32c3b66a93e4c2492d",
+    "worker_exit": 2,
+    "driver_exit": -15,
+    "cleanup_status": "PASS",
+    "inputs_exact_after": true,
+    "subsequent_harness_CDP_navigation_DOM_reached": false,
+    "fix_verified": false
+  },
+  "directions": [
+    {
+      "number": 1,
+      "name": "browser",
+      "status": "BLOCKED",
+      "observed_or_reviewed_msk": "2026-12-06 09:43:15.651346–09:44:07.738945",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "environment": "EXISTING_UBUNTU_XVFB_LOOPBACK_NAMESPACE",
+      "report": "browser/BROWSER-NEXT-STEP.md",
+      "next_owner": "root/harness executor",
+      "next_action": "Shorten owned TMPDIR/profile and verify in a separately authorized next diagnostic"
+    },
+    {
+      "number": 2,
+      "name": "ADSRC-01",
+      "status": "BLOCKED",
+      "observed_or_reviewed_msk": "2026-12-06 09:40:44",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "environment": "READ_ONLY_PINNED_SOURCES",
+      "report": "adsrc/QA7418-ADSRC-READINESS.md",
+      "next_owner": "root/schema/harness",
+      "next_action": "Accept native photo schema, installed image capability and multipart/owned-media delta after browser fix"
+    },
+    {
+      "number": 3,
+      "name": "GROWTH-01",
+      "status": "OPEN",
+      "observed_or_reviewed_msk": "2026-12-06 09:39:36",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "environment": "READ_ONLY_PINNED_SOURCES_AND_PRIMARY",
+      "report": "growth/GROWTH-REPORT.md",
+      "next_owner": "integrator/owner",
+      "next_action": "Resolve real consent bridge and compatible native browser; accept finite next-candidate delta"
+    },
+    {
+      "number": 4,
+      "name": "TW-01",
+      "status": "BLOCKED",
+      "observed_or_reviewed_msk": "2026-12-06 09:45:12",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "environment": "RETAINED_TARGET_RECEIPTS_NO_LIVE_REFRESH",
+      "report": "timeweb/TW01-REPORT.md",
+      "next_owner": "owner/hoster",
+      "next_action": "Dated effective vhost→runtime→worker→root/identity receipt for Board and Shop"
+    },
+    {
+      "number": 5,
+      "name": "release_queue",
+      "status": "OPEN",
+      "observed_or_reviewed_msk": "2026-12-06 09:47:55",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "environment": "READ_ONLY_PRIMARY_SOURCE_RECONCILIATION",
+      "report": "release/RELEASE-QUEUE.md",
+      "next_owner": "integrator/owner/hoster",
+      "next_action": "Finite source/role/route package and target/rollback admission"
+    },
+    {
+      "number": 6,
+      "name": "independent_verification",
+      "status": "PASS",
+      "observed_or_reviewed_msk": "2026-12-06 09:46:08",
+      "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+      "environment": "READ_ONLY_REMOTE_BYTES_HASHES",
+      "report": "independent/REPORT.md",
+      "next_owner": "root",
+      "next_action": "Preserve primary scopes and require missing target receipts"
+    }
+  ],
+  "subagents": [
+    {
+      "name": "/root/qa18_browser",
+      "wave": 1,
+      "exclusive_path": "qa74-18/browser/",
+      "actually_started": true,
+      "returned": true
+    },
+    {
+      "name": "/root/qa18_adsrc",
+      "wave": 1,
+      "exclusive_path": "qa74-18/adsrc/",
+      "actually_started": true,
+      "returned": true
+    },
+    {
+      "name": "/root/qa18_growth",
+      "wave": 1,
+      "exclusive_path": "qa74-18/growth/",
+      "actually_started": true,
+      "returned": true
+    },
+    {
+      "name": "/root/qa18_timeweb",
+      "wave": 2,
+      "exclusive_path": "qa74-18/timeweb/",
+      "actually_started": true,
+      "returned": true
+    },
+    {
+      "name": "/root/qa18_release",
+      "wave": 2,
+      "exclusive_path": "qa74-18/release/",
+      "actually_started": true,
+      "returned": true
+    },
+    {
+      "name": "/root/qa18_verify",
+      "wave": 2,
+      "exclusive_path": "qa74-18/verify/",
+      "actually_started": true,
+      "returned": true
+    }
+  ],
+  "max_concurrent_subagents": 3,
+  "historical": {
+    "QA7411": "BLOCKED_PRESERVED",
+    "QA7412_ACT": "PASS_PRESERVED_NOT_REPEATED",
+    "QA7417_ADSRC": "BLOCKED_PRESERVED",
+    "GROWTH_module_90sec": "MODULE_ONLY_NOT_CURRENT_CANDIDATE_ACCEPTANCE"
+  },
+  "timeweb": {
+    "status": "HOLD_UNCHANGED",
+    "gates_closed": 0,
+    "gates_required": 6,
+    "all_TW01_to_TW06": "BLOCKED",
+    "live_refresh": "BLOCKED_TOOL_CAPABILITY_CHAT_READ_TOOLS_NOT_EXPOSED",
+    "requests": 0,
+    "writes": 0,
+    "provider_message_sent": false
+  },
+  "operations": {
+    "browser_diagnostic_runs": 1,
+    "automatic_retries": 0,
+    "ACT_runs": 0,
+    "ADSRC_runs": 0,
+    "GROWTH_runs": 0,
+    "SQL_statements": 0,
+    "product_code_loaded_by_diagnostic": false,
+    "candidate_code_changes": 0,
+    "installations": 0,
+    "external_notifications": 0,
+    "payments": 0,
+    "production_data_used": false,
+    "main_domain_changes": 0
+  },
+  "root_primary_verification": "PRIMARY-VERIFICATION.json",
+  "independent_postrun": "independent/POSTRUN-REVIEW.json",
+  "report": "QA7418-RESULT.md"
+}

@@ -1,0 +1,77 @@
+{
+  "schema": "viksale.qa7418.root-primary-verification/v1",
+  "verified_utc": "2026-12-06T06:46:22.465771+00:00",
+  "status": "PASS_VERIFICATION_OF_BLOCKED_DIAGNOSTIC",
+  "run_id": 47619294827,
+  "run_attempt": 1,
+  "result_commit": "c53c182875c8bd8c999e2400a143ebfd22b81919",
+  "execution_commit": "6e2dc311522e8305cd711ef172ac9b3177df3975",
+  "persisted_files": [
+    {
+      "path": "QA7418-BROWSER-EXECUTION.json",
+      "bytes": 2873,
+      "sha256": "dcc1e0187f3c013632aa64f2a80f61f3451c42c22aae346bab7e4b4aff6bbfb3",
+      "size_matches": true,
+      "sha_matches": true,
+      "git_blob_sha1": "80a212065594a9558875aef69779619291d23c3c"
+    },
+    {
+      "path": "QA7418-BROWSER-PHASES.json",
+      "bytes": 3629,
+      "sha256": "dfb836f15d8167c9ac7e0fdc06ac4bcec50337012f676afe3c05639f08602bc8",
+      "size_matches": true,
+      "sha_matches": true,
+      "git_blob_sha1": "d906b89bb5e1391f36f5fd3b5f455fedd8785555"
+    },
+    {
+      "path": "QA7418-BROWSER.json",
+      "bytes": 7837,
+      "sha256": "0e792f4d1fb75c83b79e21e6854b425a8365911a3e13f921980661e9cd89f684",
+      "size_matches": true,
+      "sha_matches": true,
+      "git_blob_sha1": "874b421f0413030b9a8a796fc1787097d900be8c"
+    },
+    {
+      "path": "QA7418-NO-INSTALL-CAPABILITIES.json",
+      "bytes": 3775,
+      "sha256": "301c8caec3904003db69b22814ecbafbb28d1e72187695308e83df1fedd38932",
+      "size_matches": true,
+      "sha_matches": true,
+      "git_blob_sha1": "dd68bf5ec844e5afe74cc667391a7da8ed5a5917"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 78,
+      "sha256": "5b26e807b3bd0bd4064fb0c9f6e51919856ceac9996d93374dc2084f109e605f",
+      "size_matches": true,
+      "sha_matches": true,
+      "git_blob_sha1": "50ab605e200fd1d7d6ec7247c296ca3b8773ee83"
+    },
+    {
+      "path": "summary.md",
+      "bytes": 43,
+      "sha256": "ebfb74fec53cdb07c391b112dc43d603095a32928b3f3e7b9e3eb8d05e52a7dc",
+      "size_matches": true,
+      "sha_matches": true,
+      "git_blob_sha1": "02fbe76708c31b1f1e6bf3478900e729c256fb7a"
+    }
+  ],
+  "all_exact": true,
+  "file_count": 6,
+  "total_bytes": 18235,
+  "candidate_revision_consistent": true,
+  "execution_revision_consistent": true,
+  "status_consistent": true,
+  "phase_consistent": true,
+  "one_session": true,
+  "one_worker": true,
+  "one_diagnostic": true,
+  "cleanup_PASS": true,
+  "all_versions_image_exact": true,
+  "unchanged_inputs": true,
+  "safe_log_event": "UNIX_DOMAIN_SOCKET_PATH_TOO_LONG",
+  "safe_log_scanned_sha256": "59e620084f429b09ea3c0747969499e3ecfbf99f1f1b4e32c3b66a93e4c2492d",
+  "historical_qa17_exact_cause_remains_unknown": true,
+  "second_diagnostic_executed": false,
+  "Timeweb": "HOLD_UNCHANGED"
+}

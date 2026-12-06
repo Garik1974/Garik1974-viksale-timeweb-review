@@ -1,0 +1,191 @@
+{
+  "schema": "viksale.qa7418.independent-postrun/v1",
+  "verification_status": "PASS",
+  "execution_status": "BLOCKED",
+  "reviewer": "/root/qa18_verify",
+  "verified_utc": "2026-12-06T06:46:08.443311+00:00",
+  "verified_msk": "2026-12-06T09:46:08.443311+03:00",
+  "run_id": 47619294827,
+  "attempt": 1,
+  "execution_commit": "6e2dc311522e8305cd711ef172ac9b3177df3975",
+  "result_commit": "c53c182875c8bd8c999e2400a143ebfd22b81919",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "environment": "EXISTING_UBUNTU_NATIVE_HEADED_CHROME_XVFB_LOOPBACK_NAMESPACE",
+  "image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "versions": {
+    "chrome": "Google Chrome 158.0.8127.88",
+    "chromedriver": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})",
+    "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+    "python": "Python 3.12.3"
+  },
+  "coordinator_from_msk": "2026-12-06T09:43:15.651346+03:00",
+  "coordinator_through_msk": "2026-12-06T09:44:07.738945+03:00",
+  "worker_from_msk": "2026-12-06T09:43:16.424126+03:00",
+  "worker_through_msk": "2026-12-06T09:44:07.681401+03:00",
+  "checks": {
+    "six_persisted_files_exact": true,
+    "persisted_total_bytes": true,
+    "execution_commit_all_equal": true,
+    "candidate_pin_all_equal": true,
+    "worker_primary_binding": true,
+    "coordinator_primary_binding": true,
+    "phase_checkpoint_exact": true,
+    "input_hashes_exact": true,
+    "one_diagnostic_one_worker_one_session_attempt": true,
+    "status_and_exit_blocked2": true,
+    "not_outer_timeout": true,
+    "failure_phase_exact": true,
+    "existing_versions_match_QA17": true,
+    "no_sql_or_application": true,
+    "no_other_scenarios": true,
+    "cleanup_worker_coordinator_PASS": true,
+    "namespace_residual_forced_remaining_zero": true,
+    "owned_runtime_and_Xvfb_removed": true,
+    "raw_log_not_published": true,
+    "socket_path_signal_present": true,
+    "Timeweb_HOLD": true
+  },
+  "files": [
+    {
+      "path": "QA7418-BROWSER-EXECUTION.json",
+      "bytes": 2873,
+      "sha256": "dcc1e0187f3c013632aa64f2a80f61f3451c42c22aae346bab7e4b4aff6bbfb3",
+      "git_blob_sha": "80a212065594a9558875aef69779619291d23c3c",
+      "manifest_bytes_exact": true,
+      "manifest_sha256_exact": true,
+      "api_git_blob_exact": true,
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c53c182875c8bd8c999e2400a143ebfd22b81919/persistent-results/47619294827/QA7418-BROWSER-EXECUTION.json"
+    },
+    {
+      "path": "QA7418-BROWSER-PHASES.json",
+      "bytes": 3629,
+      "sha256": "dfb836f15d8167c9ac7e0fdc06ac4bcec50337012f676afe3c05639f08602bc8",
+      "git_blob_sha": "d906b89bb5e1391f36f5fd3b5f455fedd8785555",
+      "manifest_bytes_exact": true,
+      "manifest_sha256_exact": true,
+      "api_git_blob_exact": true,
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c53c182875c8bd8c999e2400a143ebfd22b81919/persistent-results/47619294827/QA7418-BROWSER-PHASES.json"
+    },
+    {
+      "path": "QA7418-BROWSER.json",
+      "bytes": 7837,
+      "sha256": "0e792f4d1fb75c83b79e21e6854b425a8365911a3e13f921980661e9cd89f684",
+      "git_blob_sha": "874b421f0413030b9a8a796fc1787097d900be8c",
+      "manifest_bytes_exact": true,
+      "manifest_sha256_exact": true,
+      "api_git_blob_exact": true,
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c53c182875c8bd8c999e2400a143ebfd22b81919/persistent-results/47619294827/QA7418-BROWSER.json"
+    },
+    {
+      "path": "QA7418-NO-INSTALL-CAPABILITIES.json",
+      "bytes": 3775,
+      "sha256": "301c8caec3904003db69b22814ecbafbb28d1e72187695308e83df1fedd38932",
+      "git_blob_sha": "dd68bf5ec844e5afe74cc667391a7da8ed5a5917",
+      "manifest_bytes_exact": true,
+      "manifest_sha256_exact": true,
+      "api_git_blob_exact": true,
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c53c182875c8bd8c999e2400a143ebfd22b81919/persistent-results/47619294827/QA7418-NO-INSTALL-CAPABILITIES.json"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 78,
+      "sha256": "5b26e807b3bd0bd4064fb0c9f6e51919856ceac9996d93374dc2084f109e605f",
+      "git_blob_sha": "50ab605e200fd1d7d6ec7247c296ca3b8773ee83",
+      "manifest_bytes_exact": true,
+      "manifest_sha256_exact": true,
+      "api_git_blob_exact": true,
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c53c182875c8bd8c999e2400a143ebfd22b81919/persistent-results/47619294827/summary.json"
+    },
+    {
+      "path": "summary.md",
+      "bytes": 43,
+      "sha256": "ebfb74fec53cdb07c391b112dc43d603095a32928b3f3e7b9e3eb8d05e52a7dc",
+      "git_blob_sha": "02fbe76708c31b1f1e6bf3478900e729c256fb7a",
+      "manifest_bytes_exact": true,
+      "manifest_sha256_exact": true,
+      "api_git_blob_exact": true,
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c53c182875c8bd8c999e2400a143ebfd22b81919/persistent-results/47619294827/summary.md"
+    }
+  ],
+  "exact_failure": {
+    "phase": "WEBDRIVER_NEW_SESSION",
+    "error_type": "TimeoutError",
+    "transport_timeout_seconds": 50,
+    "observed_command_ms": 50049.439,
+    "driver_exit_code": -15,
+    "worker_exit_code": 2,
+    "coordinator_exit_code": 2,
+    "safe_log_signal": "UNIX_DOMAIN_SOCKET_PATH_TOO_LONG",
+    "safe_log_line": 91,
+    "safe_log_bytes": 5270,
+    "safe_log_sha256": "59e620084f429b09ea3c0747969499e3ecfbf99f1f1b4e32c3b66a93e4c2492d",
+    "tmpdir_path_bytes": 86,
+    "profile_path_bytes": 94
+  },
+  "reached": [
+    "Own loopback TLS empty page server created",
+    "ChromeDriver spawn and readiness",
+    "One POST /session request",
+    "Chrome launch and internal driver DevTools command in safe log"
+  ],
+  "not_reached": [
+    "Successful W3C session creation response",
+    "Five following harness CDP setup commands",
+    "Navigation to own empty page",
+    "Empty-page DOM check",
+    "Any application, SQL, login or publication operation"
+  ],
+  "cleanup": {
+    "worker": {
+      "browser_close_completed": true,
+      "tls_server_stopped": true,
+      "owned_runtime_removed": true,
+      "browser_details": {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      },
+      "owned_descendants_before_removal": 26,
+      "owned_descendants_after_removal": 0,
+      "raw_log_tls_key_browser_profile_removed": true,
+      "status": "PASS"
+    },
+    "namespace": {
+      "residual_processes_before_cleanup": 0,
+      "forced_kill_count": 0,
+      "remaining_processes": 0
+    },
+    "Xvfb": {
+      "lock_absent": true,
+      "socket_absent": true,
+      "only_owned_display_checked": true
+    },
+    "runtime_paths_remaining_before_outer_cleanup": 0,
+    "package_and_runtime_removed": true
+  },
+  "minimum_next_action": {
+    "owner": "test harness maintainer / root",
+    "action": "Prepare a separate shorter owned TMPDIR used only by Chrome/ChromeDriver while preserving source bytes, browser flags, native automation signal, network boundary and exact cleanup; validate correction in a separately authorized diagnostic attempt before ADSRC.",
+    "executed_now": false,
+    "second_attempt": false,
+    "no_application_or_protection_change": true
+  },
+  "evidence_limits": [
+    "Safe log records a matching socket-path error label; full raw error message is intentionally not exported.",
+    "This new failure is localized to POST/session; QA17 had no raw driver log, so exact QA17 cause is not retrospectively proven.",
+    "Chrome was launched; the failure is not proof that ChromeDriver did not start.",
+    "Driver internal DevTools initialization occurred; only following harness CDP commands were not reached.",
+    "GitHub workflow failure corresponds to expected diagnostic BLOCKED exit2, not application FAIL.",
+    "Browser capabilities browser_launched=false belongs to preflight scope; actual launch count is separately1."
+  ],
+  "Timeweb": "HOLD_UNCHANGED",
+  "ACT_01": "ACCEPTED_NOT_REPEATED",
+  "ADSRC_01": "OPEN_NOT_EXECUTED",
+  "GROWTH_01": "OPEN_NOT_EXECUTED"
+}

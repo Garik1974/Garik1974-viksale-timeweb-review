@@ -1,0 +1,20 @@
+{
+  "schema": "qa7421.accepted-browser-time-scope/v1",
+  "run_id": 47621420411,
+  "result_commit": "278f19f41588522ce85da10ac56d43cb6b7b3c88",
+  "outer": {
+    "path": "persistent-results/47621420411/QA7419-BROWSER-EXECUTION.json",
+    "sha256": "baa1a495138f33bd291d82bc52974230859bbe17a092ba5f3f0136077b497f81",
+    "git_blob": "8516b573c859cb37771e4c239f9fa7bdeef7e458",
+    "started_utc": "2026-12-06T07:09:22.327000+00:00",
+    "finished_utc": "2026-12-06T07:09:26.015255+00:00"
+  },
+  "worker": {
+    "path": "persistent-results/47621420411/QA7419-BROWSER.json",
+    "sha256": "5fc20f34e5fb39e7d0af9d50fdee6dc1d55d89bd95df5b8890d62e806ee7f3a8",
+    "started_utc": "2026-12-06T07:09:22.544200+00:00",
+    "finished_utc": "2026-12-06T07:09:25.941375+00:00"
+  },
+  "clarification": "Source runtime contract uses outer window; browser worker receipt is a narrower nested observation, not a second run.",
+  "diagnostic_reruns": 0
+}

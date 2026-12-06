@@ -1,0 +1,292 @@
+{
+  "schema": "qa7421.result/v1",
+  "status": "PASS",
+  "scope": "STATIC_PRIVATE_PACKAGE_ACCEPTED_NO_EXECUTION",
+  "reviewed_utc": "2026-12-06T08:55:14Z",
+  "reviewed_msk": "2026-12-06T11:55:14+03:00",
+  "environment": "ordinary Chat; connected private GitHub; in-memory text/hash processing only",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_visibility": "private",
+  "base_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "package_tree": "f51291ce934232344fcbf6a245582b047f8da34b",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "independent_review_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "independent_acceptance": {
+    "schema": "qa7421.independent-acceptance/v1",
+    "status": "PASS",
+    "scope": "STATIC_PACKAGE_ONLY",
+    "accepted_package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+    "accepted_manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+    "execution_authorized": false,
+    "runtime_executions": 0
+  },
+  "package_files": 65,
+  "manifest_inputs": 61,
+  "runtime_files": 50,
+  "product_bytes_changed": 0,
+  "full_ADSRC_status": "OPEN_NOT_EXECUTED",
+  "Timeweb": "HOLD",
+  "TW01_to_TW06_closed": 0,
+  "directions": [
+    {
+      "n": 1,
+      "agent": "qa21_integrator",
+      "dir": "package",
+      "md": "README.md",
+      "commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+      "status": "PASS",
+      "scope": "STATIC_PACKAGE_ONLY",
+      "time": "2026-12-06T11:49:48+03:00",
+      "environment": "Закрытый GitHub; сборка текстов/архивов в памяти, без локальной песочницы",
+      "report_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/7e81ebe21901c57f88ad105d83c39564930d59bd/reviews/qa74-21-20261206/package/README.md",
+      "next_owner": "владелец / будущий независимый исполнитель ADSRC",
+      "next": "Отдельно принять точный package+acceptance для будущего разрешённого caller; текущий request оставить выключенным."
+    },
+    {
+      "n": 2,
+      "agent": "qa21_photo",
+      "dir": "photo-review",
+      "file": "PHOTO-REVIEW.json",
+      "md": "PHOTO-REVIEW.md",
+      "commit": "abb19456a007ec9cc0005fb13d3262c6baf60dc3",
+      "status": "PASS",
+      "environment": "Закрытый GitHub; статическое чтение исходников, SQL-шаблонов и fixtures",
+      "scope": "STATIC_PHOTO_CONTRACT",
+      "time": "2026-12-06T11:24:52+03:00",
+      "next_owner": "root / будущий независимый исполнитель ADSRC",
+      "next": "Использовать принятый пакет без seed фото/источника; при отдельном разрешении проверить нулевое состояние и один P→D→A.",
+      "report_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/abb19456a007ec9cc0005fb13d3262c6baf60dc3/reviews/qa74-21-20261206/photo-review/PHOTO-REVIEW.md"
+    },
+    {
+      "n": 3,
+      "agent": "qa21_runtime",
+      "dir": "runtime-review",
+      "file": "REVIEW.json",
+      "md": "RUNTIME-REVIEW.md",
+      "commit": "d40ca0b1e7792538efc6f4f7d6ced72a88ff7831",
+      "status": "PASS",
+      "reviewed_utc": "2026-12-06T08:23:32Z",
+      "reviewed_msk": "2026-12-06T11:23:32+03:00",
+      "scope": "STATIC_RUNTIME_MANIFEST_ALIGNMENT",
+      "time": "2026-12-06T11:23:32+03:00",
+      "environment": "Закрытый GitHub; первичные CGI/browser receipts и manifest",
+      "next_owner": "будущий исполнитель ADSRC",
+      "next": "Считать фактические версии/хеши/образ/владельцев на будущем частном runner; при отличии BLOCKED, без замены среды и повторения диагностик.",
+      "report_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/d40ca0b1e7792538efc6f4f7d6ced72a88ff7831/reviews/qa74-21-20261206/runtime-review/RUNTIME-REVIEW.md"
+    },
+    {
+      "n": 4,
+      "agent": "qa21_safety",
+      "dir": "safety-review",
+      "md": "SAFETY-REVIEW.md",
+      "commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+      "status": "PASS",
+      "scope": "STATIC_PACKAGE_ONLY",
+      "time": "2026-12-06T11:53:11+03:00",
+      "environment": "Закрытый GitHub; независимое чтение финального пакета и хеширование",
+      "report_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/306853ce38cafbdbe42bf1355637f7e191c701b5/reviews/qa74-21-20261206/safety-review/SAFETY-REVIEW.md",
+      "next_owner": "root, затем будущий независимый исполнитель",
+      "next": "Публиковать только принятые blobs; при будущем preflight соблюдать PASS/FAIL/BLOCKED gates без ослаблений."
+    },
+    {
+      "n": 5,
+      "agent": "qa21_growth",
+      "dir": "growth",
+      "file": "GROWTH-CHOICE.json",
+      "md": "GROWTH-CHOICE.md",
+      "commit": "01340fe70f50e9442a217c306686e7e276e458ad",
+      "status": "OPEN",
+      "environment": "Закрытый GitHub; оригинальный счётчик/consent/UI и прошлые pins",
+      "scope": "OWNER_POLICY_DECISION; CHAIN_BLOCKED",
+      "time": "2026-12-06T11:28:00+03:00",
+      "next_owner": "владелец продукта",
+      "next": "Выбрать A с точным раскрытием c=0 или B с запуском после согласия и остановкой при отзыве; затем согласовать настоящий consent source и lifecycle.",
+      "report_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/01340fe70f50e9442a217c306686e7e276e458ad/reviews/qa74-21-20261206/growth/GROWTH-CHOICE.md"
+    },
+    {
+      "n": 6,
+      "agent": "qa21_tw_board",
+      "dir": "timeweb-board",
+      "file": "TW01-BOARD.json",
+      "md": "TW01-BOARD.md",
+      "commit": "f8a1444971a27a474e8741a2fa724b24fe35ec21",
+      "status": "BLOCKED",
+      "environment": "Сохранённые первичные данные Timeweb только из закрытого GitHub; живое чтение панели не выполнялось",
+      "reviewed_utc": "2026-12-06T08:30:12Z",
+      "reviewed_msk": "2026-12-06T11:30:12.000+03:00",
+      "scope": "TW01_BOARD_RUNTIME",
+      "time": "2026-12-06T11:30:12+03:00",
+      "next_owner": "владелец / хостер",
+      "next": "Дать датированную привязку Board-vhost→фактические web-PHP/SAPI/модули→root/entry→worker/UID→границы изоляции.",
+      "report_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/f8a1444971a27a474e8741a2fa724b24fe35ec21/reviews/qa74-21-20261206/timeweb-board/TW01-BOARD.md"
+    },
+    {
+      "n": 7,
+      "agent": "qa21_tw_shop",
+      "dir": "timeweb-shop",
+      "file": "TW01-SHOP.json",
+      "md": "TW01-SHOP.md",
+      "commit": "d417271ca73587d0c995477e6a3125a71e7a8452",
+      "status": "BLOCKED",
+      "environment": "Отдельные сохранённые квитанции Shop из закрытого GitHub; доказательства Board не переносятся",
+      "reviewed_utc": "2026-12-06T08:30:22Z",
+      "reviewed_msk": "2026-12-06T11:30:22.000+03:00",
+      "scope": "TW01_SHOP_RUNTIME; MAPPING_OPEN",
+      "time": "2026-12-06T11:30:22+03:00",
+      "next_owner": "владелец, затем хостер",
+      "next": "Выбрать привязку Shop к П55/П59; отдельно подтвердить её web-runtime, root/bootstrap, worker и изоляцию.",
+      "report_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/d417271ca73587d0c995477e6a3125a71e7a8452/reviews/qa74-21-20261206/timeweb-shop/TW01-SHOP.md"
+    },
+    {
+      "n": 8,
+      "agent": "qa21_release",
+      "dir": "release",
+      "file": "RELEASE-QUEUE.json",
+      "md": "RELEASE-QUEUE.md",
+      "commit": "aecde52541f2e8f8279ca7ea52f29569010dac2d",
+      "status": "PASS",
+      "environment": "Закрытый GitHub; закреплённые первичные приёмочные отчёты и манифесты",
+      "reviewed_utc": "2026-12-06T08:37:12Z",
+      "reviewed_msk": "2026-12-06T11:37:12.000+03:00",
+      "scope": "STATIC_RELEASE_QUEUE; EXECUTION_OPEN",
+      "time": "2026-12-06T11:37:12+03:00",
+      "next_owner": "root / владелец продукта / хостер по пунктам",
+      "next": "После отдельного ADSRC-прогона выполнять очередь по конечным входам и собственным изолированным средам; TW-gates и полный откат до установки.",
+      "report_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/aecde52541f2e8f8279ca7ea52f29569010dac2d/reviews/qa74-21-20261206/release/RELEASE-QUEUE.md"
+    }
+  ],
+  "preserved_diagnostics": [
+    {
+      "run_id": 47625804628,
+      "status": "PASS",
+      "kind": "CGI_GD_PNG_WEBP",
+      "revision": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "path": "reviews/qa74-20-20261206/integration/primary/CGI-CAPABILITY.json",
+      "window_msk": [
+        "2026-12-06T11:02:36.074088+03:00",
+        "2026-12-06T11:02:36.671641+03:00"
+      ],
+      "sha256": "e006217acdcc34afb97b3c4881354134648e6a59fd80a514a327677ff659533b",
+      "repeated": false
+    },
+    {
+      "run_id": 47621420411,
+      "status": "PASS",
+      "kind": "BROWSER",
+      "revision": "278f19f41588522ce85da10ac56d43cb6b7b3c88",
+      "path": "persistent-results/47621420411/QA7419-BROWSER.json",
+      "window_msk": [
+        "2026-12-06T10:09:22.544200+03:00",
+        "2026-12-06T10:09:25.941375+03:00"
+      ],
+      "sha256": "5fc20f34e5fb39e7d0af9d50fdee6dc1d55d89bd95df5b8890d62e806ee7f3a8",
+      "repeated": false
+    }
+  ],
+  "ACT": {
+    "run_id": 47595589351,
+    "status": "PASS_PRESERVED",
+    "repeated": false
+  },
+  "historical_BLOCKED_preserved": [
+    47589083488,
+    47613284132,
+    47619294827
+  ],
+  "GROWTH": {
+    "status": "OPEN",
+    "policy": "OWNER_DECISION_REQUIRED_A_OR_B",
+    "chain": "BLOCKED_CONSENT_SOURCE_AND_LIFECYCLE",
+    "executed": false
+  },
+  "new_executions": {
+    "ADSRC": 0,
+    "ACT": 0,
+    "CGI": 0,
+    "browser": 0,
+    "GROWTH": 0,
+    "SQL": 0,
+    "Python_parser": 0,
+    "workflow_dispatch": 0
+  },
+  "forbidden_resources_used": {
+    "local_sandbox": false,
+    "DeepSeek": false,
+    "public_repository": false,
+    "Timeweb": false,
+    "installations": false,
+    "real_data": false,
+    "secrets": false,
+    "external_messages": false,
+    "payments": false,
+    "external_delivery": false
+  },
+  "runtime_alignment": {
+    "image": true,
+    "cgi": true,
+    "gd": true,
+    "gate": true,
+    "profile": true,
+    "chrome": true,
+    "chromedriver": true,
+    "webdriver": true,
+    "timeout50": true,
+    "tmp32": true,
+    "profile40": true,
+    "samevmclaim": true
+  },
+  "initial_actions_count": 57,
+  "prepublication_actions": {
+    "schema": "qa7421.no-run-prepublication/v1",
+    "observed_utc": "2026-12-06T08:51:28Z",
+    "observed_msk": "2026-12-06T11:51:28+03:00",
+    "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+    "private": true,
+    "main_before": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+    "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+    "package_push_runs": 0,
+    "private_actions_count": 57,
+    "all_ids_equal_baseline": true,
+    "active_runs": 0,
+    "latest_private_run": 47621420411,
+    "workflow_blobs_reviewed": 18,
+    "workflow_files_changed": 0,
+    "planned_paths_only": "reviews/qa74-21-20261206/",
+    "review_prefix_matches_push_filters": false,
+    "manual_dispatches": 0,
+    "scenario_runs": 0,
+    "browser_runs": 0,
+    "CGI_runs": 0,
+    "SQL_runs": 0,
+    "postpublication_check": "Root must reread main, commit push-runs and complete Actions list after the single ref update; exact observed outcome will be reported in the final chat."
+  },
+  "agents": {
+    "actually_started": 8,
+    "maximum_concurrent": 3,
+    "model_overrides": 0,
+    "package_writer": "/root/qa21_integrator",
+    "publisher": "/root",
+    "rolling_waves": [
+      [
+        "qa21_integrator",
+        "qa21_photo",
+        "qa21_runtime"
+      ],
+      [
+        "qa21_growth",
+        "qa21_tw_board",
+        "qa21_tw_shop"
+      ],
+      [
+        "qa21_safety",
+        "qa21_release"
+      ]
+    ],
+    "rolling_wave_note": "Вторые и последующие исполнители занимали освободившиеся места; одновременно работало не более трёх субагентов."
+  },
+  "next_step": "Следующий отдельный этап — разрешённый private caller по exact package/review commits с фактическим preflight; в QA74-21 caller/trigger не создан, request disabled.",
+  "result_commit": "The containing immutable Git commit; no self-referential SHA is embedded."
+}

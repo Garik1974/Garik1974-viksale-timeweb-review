@@ -1,0 +1,77 @@
+{
+  "schema": "qa7421.write-areas/v1",
+  "reviewed_utc": "2026-12-06 08:28:44 UTC",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "publication_owner": "/root",
+  "maximum_concurrent_subagents": 3,
+  "areas": [
+    {
+      "owner": "/root/qa21_integrator",
+      "prefix": "reviews/qa74-21-20261206/package/",
+      "exclusive": true
+    },
+    {
+      "owner": "/root/qa21_photo",
+      "prefix": "reviews/qa74-21-20261206/photo-review/",
+      "exclusive": true
+    },
+    {
+      "owner": "/root/qa21_runtime",
+      "prefix": "reviews/qa74-21-20261206/runtime-review/",
+      "exclusive": true
+    },
+    {
+      "owner": "/root/qa21_safety",
+      "prefix": "reviews/qa74-21-20261206/safety-review/",
+      "exclusive": true
+    },
+    {
+      "owner": "/root/qa21_growth",
+      "prefix": "reviews/qa74-21-20261206/growth/",
+      "exclusive": true
+    },
+    {
+      "owner": "/root/qa21_tw_board",
+      "prefix": "reviews/qa74-21-20261206/timeweb-board/",
+      "exclusive": true
+    },
+    {
+      "owner": "/root/qa21_tw_shop",
+      "prefix": "reviews/qa74-21-20261206/timeweb-shop/",
+      "exclusive": true
+    },
+    {
+      "owner": "/root/qa21_release",
+      "prefix": "reviews/qa74-21-20261206/release/",
+      "exclusive": true
+    },
+    {
+      "owner": "/root",
+      "prefix": "reviews/qa74-21-20261206/integration/",
+      "exclusive": true
+    }
+  ],
+  "mutations": "Each author creates detached private commit; root assembles exact blobs and alone updates main after review.",
+  "local_filesystem_used": false,
+  "public_repository_used": false,
+  "deepseek_used": false,
+  "product_editors": [],
+  "timeweb_admission": "HOLD",
+  "finalized_utc": "2026-12-06T08:55:14Z",
+  "root_summary_files": [
+    "reviews/qa74-21-20261206/QA7421-RESULT.md",
+    "reviews/qa74-21-20261206/QA7421-RESULT.json"
+  ],
+  "actual_agents": [
+    "/root/qa21_integrator",
+    "/root/qa21_photo",
+    "/root/qa21_runtime",
+    "/root/qa21_safety",
+    "/root/qa21_growth",
+    "/root/qa21_tw_board",
+    "/root/qa21_tw_shop",
+    "/root/qa21_release"
+  ],
+  "package_frozen_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "independent_acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5"
+}

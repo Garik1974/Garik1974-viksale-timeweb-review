@@ -1,0 +1,26 @@
+{
+  "schema": "qa7421.release-manifest-equivalence/v1",
+  "status": "PASS",
+  "current_manifest_sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45",
+  "old_manifest_sha256": "1b10df0cf61031d0d350b2a62bf33915c9f73ee71656148f5553dc24bf2ac404",
+  "old_files": 140,
+  "current_files": 141,
+  "same_files": 140,
+  "changed": [],
+  "removed": [],
+  "added": [
+    {
+      "path": "public_html/assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684"
+    }
+  ],
+  "old_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+  "current_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "scope": "Independent path/size/SHA equality of two pinned manifests; not fresh runtime or whole QA73 Board equivalence.",
+  "QA73_full_Board_equivalence": false,
+  "travel_paths": [
+    "public_html/css/vs-travel.min.css"
+  ],
+  "bots_paths": []
+}

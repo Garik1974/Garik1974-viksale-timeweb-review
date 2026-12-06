@@ -1,0 +1,190 @@
+{
+  "schema": "qa7421.runtime-contract/v1",
+  "status": "PASS_SOURCE_CONTRACT_PENDING_ASSEMBLED_MANIFEST_REVIEW",
+  "environment": "CHAT_PRIVATE_GITHUB_READ_AND_IN_MEMORY_STATIC_REVIEW_ONLY",
+  "reviewed_utc": "2026-12-06T08:23:32Z",
+  "reviewed_msk": "2026-12-06T11:23:32+03:00",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "baseline_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "accepted_diagnostics": {
+    "cgi": {
+      "run_id": 47625804628,
+      "receipt_private_path": "reviews/qa74-20-20261206/integration/primary/CGI-CAPABILITY.json",
+      "receipt_revision": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "sha256": "e006217acdcc34afb97b3c4881354134648e6a59fd80a514a327677ff659533b",
+      "bytes": 11719,
+      "observed_started_msk": "2026-12-06T11:02:36.074088+03:00",
+      "observed_finished_msk": "2026-12-06T11:02:36.671641+03:00",
+      "execution_commit": "9a8a2f2bf466e6d69a3ceac5c8a57ea279f1fff6"
+    },
+    "browser": {
+      "run_id": 47621420411,
+      "receipt_revision": "278f19f41588522ce85da10ac56d43cb6b7b3c88",
+      "receipt_path": "persistent-results/47621420411/QA7419-BROWSER.json",
+      "sha256": "5fc20f34e5fb39e7d0af9d50fdee6dc1d55d89bd95df5b8890d62e806ee7f3a8",
+      "bytes": 22018,
+      "execution_commit": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31",
+      "observed_started_msk": "2026-12-06T10:09:22.327000+03:00",
+      "observed_finished_msk": "2026-12-06T10:09:26.015255+03:00"
+    }
+  },
+  "image": {
+    "runner_label": "ubuntu-24.04",
+    "required_observed_metadata": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "policy": "Read actual values before environment cleaning and propagate exact values through namespace coordinator to worker; missing/mismatch is BLOCKED. Never synthesize expected values into absent environment.",
+    "same_physical_vm_claim": false
+  },
+  "cgi": {
+    "binary": "/usr/bin/php-cgi8.3",
+    "php": "8.3.6",
+    "sapi": "cgi-fcgi",
+    "binary_sha256": "01ab71dd9167c05d9dd7ae807f5be944bc8627592d712956b4d2be61d25844a7",
+    "no_ini": true,
+    "host_ini_scanned": false,
+    "baseline_extensions": [
+      "pdo",
+      "mysqlnd",
+      "pdo_mysql",
+      "mbstring",
+      "ctype",
+      "fileinfo",
+      "iconv"
+    ],
+    "baseline_module_sha256": {
+      "pdo": "9eee4b51bff4be81a5f4d3badbcdf31ef598523d8d7a134732ee2290e225e72d",
+      "mysqlnd": "b8e17a572b230d6c69fd2c8908f23070b42d7f25c61981faace255f8dcc1aab6",
+      "pdo_mysql": "293c611384d48b9e23b94fcd10bd7ca15c8bee289a8a0a08d6eacf19b3969b31",
+      "mbstring": "1fe211ca27da139f40265233b1a5cce6d9810a963a106570be9f998733b4150d",
+      "ctype": "9cb283b0c817911f204b5fda6e34f1c45cc97f829f6f4c1e055f2829f0d0bf31",
+      "fileinfo": "4cf7b5fd86cbd56029cc3fc1566f246184e2f5e5c31b47035ad57a9843b50327",
+      "iconv": "1c73adca86cb052d1ced1a2c037cbbd311d482c754bfe139aef14b711f6ae634"
+    },
+    "extension_dir": "/usr/lib/php/20230831",
+    "gd_module": "/usr/lib/php/20230831/gd.so",
+    "gd_module_sha256": "914b602acbdf73b123f86f6e30abb1c8815c56651efd8c9c1a13a93d1e82b050",
+    "gd_version": "2.3.3",
+    "profile_sha256": "b2bc7681d4a80f5de4cd130792f13ddb331c849c06a248b2abc34ba11066e7a7",
+    "gate_sha256": "ab553aa2d07b76fec112ec381d80fd6dfacd5d44fa0a48e322d573829944d31d",
+    "disable_functions": "mail,mb_send_mail,fsockopen,pfsockopen,stream_socket_client,stream_socket_server,stream_socket_accept,socket_create,socket_create_listen,socket_connect,socket_send,socket_sendto,socket_sendmsg,curl_exec,curl_multi_exec,exec,passthru,shell_exec,system,popen,proc_open,pcntl_exec,dl",
+    "disable_functions_sha256": "9edae805c23c1c0974a483fb79d3ce336f146bd1e7732b5a2ac5212810cb9b02",
+    "cgi_timeout_seconds": 22,
+    "security_ini": {
+      "allow_url_fopen": "0",
+      "allow_url_include": "0",
+      "sendmail_path": "/bin/false",
+      "display_errors": "0",
+      "log_errors": "1"
+    },
+    "native_http_additions": "Unchanged native observer and narrow open_basedir of owned private PHP runtime plus verified environment directory; photo support adds exact installed gd.so/extension_dir and own u/t. Does not claim CGI diagnostic argv identical to full app argv.",
+    "measured_upload_max_bytes": 2097152,
+    "measured_post_max_bytes": 8388608,
+    "measured_max_file_uploads": 20,
+    "unknown_historical_pre_QA20_binary_sha256": null,
+    "scope": "CAPABILITY_ONLY_NOT_ADSRC_ACCEPTANCE; PNG decode/resample/WebP encode/header readback, not WebP decode or HTTP multipart proof"
+  },
+  "browser": {
+    "chrome_path": "/usr/bin/google-chrome",
+    "chromedriver_path": "/usr/bin/chromedriver",
+    "chrome_version": "158.0.8127.88",
+    "chromedriver_version": "158.0.8127.88",
+    "chromedriver_build": "0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32}",
+    "historical_chrome_binary_sha256": null,
+    "historical_chromedriver_binary_sha256": null,
+    "binary_sha_unknown_reason": "Accepted primary receipts capture paths and versions, not installed browser binary hashes.",
+    "webdriver_sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+    "webdriver_git_blob": "2735eab0835e72bf88a350ca0d93e77867d96f1a",
+    "webdriver_bytes": 18998,
+    "webdriver_transport_timeout_seconds": 50,
+    "headed": true,
+    "webdriver_signal": true,
+    "user_agent_override": false,
+    "chrome_flags_unchanged": true,
+    "maximum_tmpdir_utf8_bytes": 32,
+    "maximum_profile_utf8_bytes": 40,
+    "distinct_actor_profiles": true,
+    "accepted_diagnostic_shape": "/tmp/q19-<8>/r/w-<8>/b; profile suffix /profile",
+    "future_shape": "Separate short owned subtree, same byte bounds, no rename of PHP root; exact new prefix/guards/cleanup must be reviewed together.",
+    "diagnostic_driver_adapter_required": false,
+    "driver_log_policy": "Keep unchanged webdriver OFF and /dev/null; no need to import QA19 diagnostic ALL-log exec adapter."
+  },
+  "support_versions": {
+    "python": "Python 3.12.3",
+    "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+    "components": [
+      "/usr/bin/unshare",
+      "/usr/sbin/ip",
+      "/usr/bin/xvfb-run",
+      "/usr/bin/Xvfb",
+      "/usr/bin/xauth",
+      "/usr/bin/sudo"
+    ]
+  },
+  "ownership": {
+    "future_adsrc_effective_uid": 0,
+    "capability_diagnostic_effective_uid": 1001,
+    "browser_diagnostic_effective_uid": 0,
+    "identity_not_transferred_between_diagnostics": true,
+    "php_owned_root_regex": "/tmp/qa743-shop-qa7417-owned-[A-Za-z0-9_-]+/runtime",
+    "php_private_child_prefix": "qa7417-runtime-",
+    "native_observer_config_prefix": "/tmp/qa743-shop-",
+    "native_observer_config_suffix": "/qa746.json",
+    "xauthority": "Canonical non-symlink root-owned 0600 regular file under unchanged PHP runtime root; parent 0700. Do not move to unrelated browser subtree unless all original worker guards remain satisfied without relaxation.",
+    "package_directory_mode": "0700",
+    "preflight_and_fixture_modes": "directories0700/files0600",
+    "browser_modes": "own directory chain0700; only own new profiles; no preexisting path/profile; lstat canonical no-symlink owner before launch and after session",
+    "system_files": "CGI/GD/seven .so files and ancestors root-owned/canonical/no symlink/non-group/world-writable; exact observed SHA required",
+    "cleanup": "Stop/reap only owned groups/new namespace, verify no live processes, recheck owner/dev/inode/canonical/mode, fd-safe rmtree only owned scope; unknown identity or survivors => BLOCKED, never false PASS"
+  },
+  "assembly_findings": [
+    {
+      "id": "F01",
+      "condition": "Old coordinator drops ImageOS/ImageVersion/RUNNER_OS/RUNNER_ARCH in clean env",
+      "required_fix": "Pass real validated metadata outer→namespace→worker",
+      "classification": "HARNESS_ONLY"
+    },
+    {
+      "id": "F02",
+      "condition": "Old extraction uses file0400 and implicit directory modes",
+      "required_fix": "Package/private parents0700 and exact gate/profile/fixtures0600 before QA20 validate_gate",
+      "classification": "HARNESS_ONLY"
+    },
+    {
+      "id": "F03",
+      "condition": "Old browser paths under long nested PHP private_dir",
+      "required_fix": "Separate short owned root and unique actor slots; matching guards and cleanup; retain PHP/schema/observer roots",
+      "classification": "HARNESS_ONLY"
+    },
+    {
+      "id": "F04",
+      "condition": "QA19 diagnostic exec adapter only accepts q19 shape and enables ALL raw log",
+      "required_fix": "Use unchanged webdriver direct installed driver plus narrow path wrapper; no automatic diagnostic replay",
+      "classification": "HARNESS_ONLY"
+    }
+  ],
+  "prelaunch_rules": {
+    "PASS": "Exact pinned package/source/runtime metadata and resource ownership accepted; future execution only after separate authorization and independent final bundle acceptance.",
+    "FAIL": "Measured future functional outcomes disagree (native publication/source/SQL/API/DOM); unavailable infrastructure must not be called semantic FAIL.",
+    "BLOCKED": "Missing/wrong image/version/hash, CGI/module unavailable, profile/security mismatch, no isolated namespace/ownership/cleanup proof, absent final private package acceptance or execution authorization.",
+    "no_fallback": true,
+    "no_installs": true,
+    "no_download_dependencies": true,
+    "no_repeat_accepted_diagnostics": true
+  },
+  "new_runtime_executions": 0,
+  "local_sandbox_used": false,
+  "public_repository_used": false,
+  "deepseek_used": false,
+  "sql_statements": 0,
+  "timeweb_admission": "HOLD",
+  "manifest_review": {
+    "status": "OPEN",
+    "reason": "Integrator package not yet provided at source-contract freeze; subsequent review must bind exact assembled commit and manifest hash."
+  }
+}

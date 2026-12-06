@@ -1,0 +1,869 @@
+{
+  "schema": "qa7421.root-final-package-static-review/v1",
+  "commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "tree": "f51291ce934232344fcbf6a245582b047f8da34b",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "manifest_git_blob": "3e15413961decc753de78fae3dfe14f015f21fd7",
+  "package_physical_files": 65,
+  "package_inputs": [
+    {
+      "path": "baseline/MANIFEST.json",
+      "git_blob": "9c1dca5c4976c293703ef8a729db79e818744ca1",
+      "bytes": 9933,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/SOURCE-MAP.json",
+      "git_blob": "ff00cf3d39632832448aa2a697fb5f59e9e3781d",
+      "bytes": 7803,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/adsrc_worker.py",
+      "git_blob": "a17d206e553a0b594e3bb137a0cf550ab036efa4",
+      "bytes": 22041,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/browser_probe.py",
+      "git_blob": "813dba3889b1ad06a440a81f308beb1717a50d73",
+      "bytes": 58104,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/CANDIDATE-PINS.json",
+      "git_blob": "e3ed430f7ddf88c97885e241458121f0ace09805",
+      "bytes": 29863,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+      "git_blob": "a32430df906b92c17c247c2527ed8d128cc6ad16",
+      "bytes": 21173,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/admin2/assets/viksale-logo-text-293x88.png",
+      "git_blob": "5bd1b634001542c55cca6e59e7c8df4ffd654a08",
+      "bytes": 28332,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/api/v7/admin-dash.php",
+      "git_blob": "afd7fc8bfa129eefa58179cf2c444f66a2e5813e",
+      "bytes": 29974,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/assets/img/favicon/favicon.ico",
+      "git_blob": "7de9cb3ff98de76a6ff374386a2e977e66898b6e",
+      "bytes": 7522,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/js/vs-shop.min.js",
+      "git_blob": "d801884ebf3f9b57ba6a15d5d28afbb9879df4fb",
+      "bytes": 138610,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/lib/VsPublicBrowse.php",
+      "git_blob": "206b7b45521d311751b4b70d80fe51a61917e9fa",
+      "bytes": 8187,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/candidate/lib/dash/VsDashLegacy.php",
+      "git_blob": "e2faa836cc40ab965593ba8a354aabec5117215a",
+      "bytes": 5808,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/FULL-SOURCE-PINS.json",
+      "git_blob": "0b3063ba9a0bf966899d46f0f68069ad5c294110",
+      "bytes": 23768,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/baseline_shop_runtime.py",
+      "git_blob": "9d1abd3a2b9b4928ca270fe4f86e0d89a54e53e7",
+      "bytes": 12344,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/customer-auth-ddl.sql",
+      "git_blob": "90986cfce6b15d297add6ca92e7010df1827e0a6",
+      "bytes": 4319,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/linux_flow.py",
+      "git_blob": "5c8751bdb647331d1384f3983ee11fb5c0008235",
+      "bytes": 37547,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/mail_preflight.php",
+      "git_blob": "9d5159b55c0ad5fa2be2df48e691844f2169ee2b",
+      "bytes": 2493,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/mail_receiver.py",
+      "git_blob": "f0170ce29e8e14653c31d015bbc570db14150673",
+      "bytes": 5544,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/native-observer.php",
+      "git_blob": "c181aebc620959d35b025117f5ec889cb5059244",
+      "bytes": 8860,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/environment/synthetic-fixture-supplement.sql",
+      "git_blob": "0f2f46adbd4f26aab9795697d0f4d8e96775cc88",
+      "bytes": 1774,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/fixture/uploads/biz/p/qa32-sample.webp",
+      "git_blob": "32640f1b88edc628b9c6dd3c2a803aa1264f9991",
+      "bytes": 448,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/qa748_case_helpers.py",
+      "git_blob": "cf231c153c1eb120def242a40c6d27336553d270",
+      "bytes": 21455,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/reference/publication-consent.2026-10-10.txt",
+      "git_blob": "9bb054bf3115cdf1fb30f48b95bc0572530c8934",
+      "bytes": 7288,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/00-users-account-type.sql",
+      "git_blob": "06e4320684fc5fdb36c9d8b005f764487f322d0e",
+      "bytes": 287,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/01-ads-historical.sql",
+      "git_blob": "e06ac42eac84e92a23162d170599d76fb4fba3ba",
+      "bytes": 2599,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/02-lookups-test-fixture.sql",
+      "git_blob": "5b6b1c05f26da8f7c14b581763053026e8ffbc23",
+      "bytes": 1385,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/03-native-publication-tables.sql",
+      "git_blob": "5500f01f16f0e5653304fbd508e2b85dba7ed8be",
+      "bytes": 3075,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/04-legal-editions.sql",
+      "git_blob": "387603ae9c98fc3348963b7b9fee9379f9b2cf05",
+      "bytes": 2050,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/05-synthetic-inputs.sql",
+      "git_blob": "6b2f72bdbca847b7de46a18f087487b846f45a5f",
+      "bytes": 815,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/FIXTURE-INPUTS.json",
+      "git_blob": "950ce46d66ecd04dc78deb9c00dc3d19dcac1daa",
+      "bytes": 2409,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/INPUT-PRIVACY-CONTRACT.json",
+      "git_blob": "976c53054b5b12ede5761e32424f49fe342ea204",
+      "bytes": 2274,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/SCHEMA-CONTRACT.json",
+      "git_blob": "d9aac57d90b5fe82a1c106d5f8f815e122a598f0",
+      "bytes": 41034,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/schema/schema_runtime.py",
+      "git_blob": "22e1311b5aa15ca3c176cfb3081fe2f691ff2ebd",
+      "bytes": 23750,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/api/v7/addad_schemas.json",
+      "git_blob": "6a20bf23d31403bb6b9c081b5b0bd0ee957d09ec",
+      "bytes": 17441,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/api/v7/lk-addad-legacy-lib.php",
+      "git_blob": "c4c8f919e38385508b51c11593b32c1ffe486d4d",
+      "bytes": 52677,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/api/v7/lk-addad.php",
+      "git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "bytes": 6429,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/api/v7/lk-location.php",
+      "git_blob": "c32c8148e86f7aaf7ece5cb23b1c252956b68b76",
+      "bytes": 33851,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/lib/VsCitySuggest.php",
+      "git_blob": "42f144c34446bbe0cb2bd58d86815eb1cda6201b",
+      "bytes": 41212,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/lib/listings/VsListingForm.php",
+      "git_blob": "e97c071d51e304a3f53f30f4f3be066854256435",
+      "bytes": 30637,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/lib/listings/VsListingPublish.php",
+      "git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "bytes": 15508,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/sources/lib/listings/VsListingRuntime.php",
+      "git_blob": "a2a8ede60061837f8a4ad770ce9cf515efc3c41e",
+      "bytes": 2494,
+      "tree_exact": true
+    },
+    {
+      "path": "baseline/webdriver.py",
+      "git_blob": "2735eab0835e72bf88a350ca0d93e77867d96f1a",
+      "bytes": 18998,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/adsrc_worker.py",
+      "git_blob": "f09e0efc3bc6ca2c451b00e6f3a6d504e5eab225",
+      "bytes": 23362,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/browser_probe.py",
+      "git_blob": "98a8eef1e6868b7edb0d181fa2104955311dfcf4",
+      "bytes": 61746,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/fixtures/qa7419-photo-multipart.bin",
+      "git_blob": "a9d1dc8a5811d1b7bcfadd965394ffbb31c6a373",
+      "bytes": 263,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/fixtures/qa7419-photo.png",
+      "git_blob": "bf3bd93daa3042cd1922db5309f8c47e575544d2",
+      "bytes": 99,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/photo_support.py",
+      "git_blob": "86890b6f813fcbe8a448fa3a4b692b4fcdc377a9",
+      "bytes": 14150,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/schema/06-native-photo-table.sql",
+      "git_blob": "86db02d71eacac9e265fefe8aa210bff4d625d63",
+      "bytes": 943,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/schema/SCHEMA-CONTRACT.json",
+      "git_blob": "43f4911029aebb23f8bf8b0358fb4ea95944ab4e",
+      "bytes": 44603,
+      "tree_exact": true
+    },
+    {
+      "path": "overlay/qa20/schema/schema_runtime.py",
+      "git_blob": "8c7d8eee4fc11ce36eaf352b83b72a32bcfcfa07",
+      "bytes": 24018,
+      "tree_exact": true
+    },
+    {
+      "path": "preflight/CGI-GATE.json",
+      "git_blob": "d735621cef303ebcf21d72f597ee2dbbca9580c3",
+      "bytes": 2444,
+      "tree_exact": true
+    },
+    {
+      "path": "preflight/CGI-PROFILE.json",
+      "git_blob": "9e8d4d07d271167346c5c02822c45fa71b957f62",
+      "bytes": 1737,
+      "tree_exact": true
+    },
+    {
+      "path": "inputs/commerce.zip",
+      "git_blob": "2f26695f1bcd5b1843369055b03ee66ad90622a3",
+      "bytes": 1362514,
+      "tree_exact": true
+    },
+    {
+      "path": "inputs/qa65.zip",
+      "git_blob": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+      "bytes": 2849929,
+      "tree_exact": true
+    },
+    {
+      "path": "runtime/adsrc_worker.py",
+      "git_blob": "5cf2e8efc68213e28f7f7307791f6b859f7a92d1",
+      "bytes": 23923,
+      "tree_exact": true
+    },
+    {
+      "path": "runtime/short_browser_paths.py",
+      "git_blob": "b0725b6db84702d650b429067a6b94110a74a821",
+      "bytes": 4984,
+      "tree_exact": true
+    },
+    {
+      "path": "coordinator.py",
+      "git_blob": "0bd92a43983df72d74fd229f3034aa71cb7cd29b",
+      "bytes": 32432,
+      "tree_exact": true
+    },
+    {
+      "path": "entry.py",
+      "git_blob": "10d4cd8f3c44b16b185151b01fca83b477eee138",
+      "bytes": 18797,
+      "tree_exact": true
+    },
+    {
+      "path": "CURRENT-SCENARIO-CONTRACT.json",
+      "git_blob": "2e441c8389a6fa1fb660661afa002eba9c14431f",
+      "bytes": 6041,
+      "tree_exact": true
+    },
+    {
+      "path": "runtime/resource_guard.py",
+      "git_blob": "4722f15ad3c31099f883192bcba6bea0e2f31c37",
+      "bytes": 10422,
+      "tree_exact": true
+    },
+    {
+      "path": "source-inspection/runtime/native_runtime.py",
+      "git_blob": "9d63c338103f1853730a80526f906aaa35d191cc",
+      "bytes": 23917,
+      "tree_exact": true
+    }
+  ],
+  "runtime_mapping": [
+    {
+      "path": "SOURCE-MAP.json",
+      "source": "baseline/SOURCE-MAP.json",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/CANDIDATE-PINS.json",
+      "source": "baseline/candidate/CANDIDATE-PINS.json",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+      "source": "baseline/candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/admin2/assets/viksale-logo-text-293x88.png",
+      "source": "baseline/candidate/admin2/assets/viksale-logo-text-293x88.png",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/api/v7/admin-dash.php",
+      "source": "baseline/candidate/api/v7/admin-dash.php",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/assets/img/favicon/favicon.ico",
+      "source": "baseline/candidate/assets/img/favicon/favicon.ico",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/js/vs-shop.min.js",
+      "source": "baseline/candidate/js/vs-shop.min.js",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/lib/VsPublicBrowse.php",
+      "source": "baseline/candidate/lib/VsPublicBrowse.php",
+      "pin_exact": true
+    },
+    {
+      "path": "candidate/lib/dash/VsDashLegacy.php",
+      "source": "baseline/candidate/lib/dash/VsDashLegacy.php",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/FULL-SOURCE-PINS.json",
+      "source": "baseline/environment/FULL-SOURCE-PINS.json",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/baseline_shop_runtime.py",
+      "source": "baseline/environment/baseline_shop_runtime.py",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/customer-auth-ddl.sql",
+      "source": "baseline/environment/customer-auth-ddl.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/linux_flow.py",
+      "source": "baseline/environment/linux_flow.py",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/mail_preflight.php",
+      "source": "baseline/environment/mail_preflight.php",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/mail_receiver.py",
+      "source": "baseline/environment/mail_receiver.py",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/native-observer.php",
+      "source": "baseline/environment/native-observer.php",
+      "pin_exact": true
+    },
+    {
+      "path": "environment/synthetic-fixture-supplement.sql",
+      "source": "baseline/environment/synthetic-fixture-supplement.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "fixture/uploads/biz/p/qa32-sample.webp",
+      "source": "baseline/fixture/uploads/biz/p/qa32-sample.webp",
+      "pin_exact": true
+    },
+    {
+      "path": "qa748_case_helpers.py",
+      "source": "baseline/qa748_case_helpers.py",
+      "pin_exact": true
+    },
+    {
+      "path": "reference/publication-consent.2026-10-10.txt",
+      "source": "baseline/reference/publication-consent.2026-10-10.txt",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/00-users-account-type.sql",
+      "source": "baseline/schema/00-users-account-type.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/01-ads-historical.sql",
+      "source": "baseline/schema/01-ads-historical.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/02-lookups-test-fixture.sql",
+      "source": "baseline/schema/02-lookups-test-fixture.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/03-native-publication-tables.sql",
+      "source": "baseline/schema/03-native-publication-tables.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/04-legal-editions.sql",
+      "source": "baseline/schema/04-legal-editions.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/05-synthetic-inputs.sql",
+      "source": "baseline/schema/05-synthetic-inputs.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/FIXTURE-INPUTS.json",
+      "source": "baseline/schema/FIXTURE-INPUTS.json",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/INPUT-PRIVACY-CONTRACT.json",
+      "source": "baseline/schema/INPUT-PRIVACY-CONTRACT.json",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/api/v7/addad_schemas.json",
+      "source": "baseline/sources/api/v7/addad_schemas.json",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/api/v7/lk-addad-legacy-lib.php",
+      "source": "baseline/sources/api/v7/lk-addad-legacy-lib.php",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/api/v7/lk-addad.php",
+      "source": "baseline/sources/api/v7/lk-addad.php",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/api/v7/lk-location.php",
+      "source": "baseline/sources/api/v7/lk-location.php",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/lib/VsCitySuggest.php",
+      "source": "baseline/sources/lib/VsCitySuggest.php",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/lib/listings/VsListingForm.php",
+      "source": "baseline/sources/lib/listings/VsListingForm.php",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/lib/listings/VsListingPublish.php",
+      "source": "baseline/sources/lib/listings/VsListingPublish.php",
+      "pin_exact": true
+    },
+    {
+      "path": "sources/lib/listings/VsListingRuntime.php",
+      "source": "baseline/sources/lib/listings/VsListingRuntime.php",
+      "pin_exact": true
+    },
+    {
+      "path": "webdriver.py",
+      "source": "baseline/webdriver.py",
+      "pin_exact": true
+    },
+    {
+      "path": "browser_probe.py",
+      "source": "overlay/qa20/browser_probe.py",
+      "pin_exact": true
+    },
+    {
+      "path": "fixtures/qa7419-photo-multipart.bin",
+      "source": "overlay/qa20/fixtures/qa7419-photo-multipart.bin",
+      "pin_exact": true
+    },
+    {
+      "path": "fixtures/qa7419-photo.png",
+      "source": "overlay/qa20/fixtures/qa7419-photo.png",
+      "pin_exact": true
+    },
+    {
+      "path": "photo_support.py",
+      "source": "overlay/qa20/photo_support.py",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/06-native-photo-table.sql",
+      "source": "overlay/qa20/schema/06-native-photo-table.sql",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/SCHEMA-CONTRACT.json",
+      "source": "overlay/qa20/schema/SCHEMA-CONTRACT.json",
+      "pin_exact": true
+    },
+    {
+      "path": "schema/schema_runtime.py",
+      "source": "overlay/qa20/schema/schema_runtime.py",
+      "pin_exact": true
+    },
+    {
+      "path": "preflight/CGI-GATE.json",
+      "source": "preflight/CGI-GATE.json",
+      "pin_exact": true
+    },
+    {
+      "path": "preflight/CGI-PROFILE.json",
+      "source": "preflight/CGI-PROFILE.json",
+      "pin_exact": true
+    },
+    {
+      "path": "adsrc_worker.py",
+      "source": "runtime/adsrc_worker.py",
+      "pin_exact": true
+    },
+    {
+      "path": "short_browser_paths.py",
+      "source": "runtime/short_browser_paths.py",
+      "pin_exact": true
+    },
+    {
+      "path": "CURRENT-SCENARIO-CONTRACT.json",
+      "source": "CURRENT-SCENARIO-CONTRACT.json",
+      "pin_exact": true
+    },
+    {
+      "path": "resource_guard.py",
+      "source": "runtime/resource_guard.py",
+      "pin_exact": true
+    }
+  ],
+  "review_metadata_files": [
+    "BUILD-RECEIPT.json",
+    "FUTURE-REQUEST.json",
+    "MANIFEST.json",
+    "README.md"
+  ],
+  "required_runtime_paths_exact": true,
+  "unique_runtime_paths": true,
+  "source_paths_safe": true,
+  "original_files_preserved": true,
+  "original_file_count": 1978,
+  "overlay8": [
+    {
+      "path": "overlay/qa20/adsrc_worker.py",
+      "exact": true
+    },
+    {
+      "path": "overlay/qa20/browser_probe.py",
+      "exact": true
+    },
+    {
+      "path": "overlay/qa20/fixtures/qa7419-photo-multipart.bin",
+      "exact": true
+    },
+    {
+      "path": "overlay/qa20/fixtures/qa7419-photo.png",
+      "exact": true
+    },
+    {
+      "path": "overlay/qa20/photo_support.py",
+      "exact": true
+    },
+    {
+      "path": "overlay/qa20/schema/06-native-photo-table.sql",
+      "exact": true
+    },
+    {
+      "path": "overlay/qa20/schema/SCHEMA-CONTRACT.json",
+      "exact": true
+    },
+    {
+      "path": "overlay/qa20/schema/schema_runtime.py",
+      "exact": true
+    }
+  ],
+  "request_disabled": true,
+  "request_manifest_exact": true,
+  "all_input_tree_pins_exact": true,
+  "all_runtime_source_pins_exact": true,
+  "product_candidate": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "product_bytes_changed": 0,
+  "source_native_originals": [
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/lib/listings/VsListingRuntime.php",
+      "original_path": "lib/listings/VsListingRuntime.php",
+      "git_blob": "a2a8ede60061837f8a4ad770ce9cf515efc3c41e",
+      "sha256": "f342b9e86bddbfbb1f70d940df084f478deeee69642872e17a5e611a6ab8b326",
+      "bytes": 2494,
+      "blob_exact": true,
+      "sha256_exact": true,
+      "bytes_exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/api/v7/lk-addad.php",
+      "original_path": "api/v7/lk-addad.php",
+      "git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223",
+      "bytes": 6429,
+      "blob_exact": true,
+      "sha256_exact": true,
+      "bytes_exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/lib/listings/VsListingForm.php",
+      "original_path": "lib/listings/VsListingForm.php",
+      "git_blob": "e97c071d51e304a3f53f30f4f3be066854256435",
+      "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366",
+      "bytes": 30637,
+      "blob_exact": true,
+      "sha256_exact": true,
+      "bytes_exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/lib/listings/VsListingPublish.php",
+      "original_path": "lib/listings/VsListingPublish.php",
+      "git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c",
+      "bytes": 15508,
+      "blob_exact": true,
+      "sha256_exact": true,
+      "bytes_exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/api/v7/lk-addad-legacy-lib.php",
+      "original_path": "api/v7/lk-addad-legacy-lib.php",
+      "git_blob": "c4c8f919e38385508b51c11593b32c1ffe486d4d",
+      "sha256": "1c00ac4a236f1e2ed357a86c0f767688b4cf064457d8f903d9c1782c245887f1",
+      "bytes": 52677,
+      "blob_exact": true,
+      "sha256_exact": true,
+      "bytes_exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/api/v7/lk-location.php",
+      "original_path": "api/v7/lk-location.php",
+      "git_blob": "c32c8148e86f7aaf7ece5cb23b1c252956b68b76",
+      "sha256": "10c9cf9ddbf8da82c52663c7b701357d2fadbfa3db160adc392cd6e2f0c0b58f",
+      "bytes": 33851,
+      "blob_exact": true,
+      "sha256_exact": true,
+      "bytes_exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/lib/VsCitySuggest.php",
+      "original_path": "lib/VsCitySuggest.php",
+      "git_blob": "42f144c34446bbe0cb2bd58d86815eb1cda6201b",
+      "sha256": "b1deabfcaa005d637e1b41cb434ca29c5e54e63a43e69ec940de100e389d75b7",
+      "bytes": 41212,
+      "blob_exact": true,
+      "sha256_exact": true,
+      "bytes_exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/baseline/sources/api/v7/addad_schemas.json",
+      "original_path": "api/v7/addad_schemas.json",
+      "git_blob": "6a20bf23d31403bb6b9c081b5b0bd0ee957d09ec",
+      "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914",
+      "bytes": 17441,
+      "blob_exact": true,
+      "sha256_exact": true,
+      "bytes_exact": true
+    }
+  ],
+  "root_archive_readback": [
+    {
+      "path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+      "ref": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "status": "PASS",
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "git_blob": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+      "api_git_blob": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+      "full_body_recomputed": true
+    },
+    {
+      "path": "uploads/qa743-shop-http-20261205-002/qa73-commerce-concurrency-input-002.zip",
+      "ref": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+      "status": "PASS",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "git_blob": "2f26695f1bcd5b1843369055b03ee66ad90622a3",
+      "api_git_blob": "2f26695f1bcd5b1843369055b03ee66ad90622a3",
+      "full_body_recomputed": true
+    }
+  ],
+  "prior_root_findings": [
+    {
+      "id": "R01",
+      "file": "CURRENT-SCENARIO-CONTRACT.json",
+      "field": "p59.SQL.source_hash_bytes",
+      "actual": 32,
+      "required": 8,
+      "reason": "native source stores 8-byte net_h; independent PHOTO review exact",
+      "resolved_in": "cc67e322b78956a5d904ccfcf8635bed27be1e24",
+      "retained_in_final": true
+    },
+    {
+      "id": "R02",
+      "file": "CURRENT-SCENARIO-CONTRACT.json",
+      "field": "supersedes_descriptive_examples_only.fields",
+      "reason": "Use real historical paths draft_request.data and excluded_branches",
+      "resolved_in": "cc67e322b78956a5d904ccfcf8635bed27be1e24",
+      "retained_in_final": true
+    },
+    {
+      "id": "R03",
+      "file": "entry.py",
+      "reason": "Ancestry alone does not bind accepted package/review contents to executed manifest; require git object readback + exact acceptance artifact binding",
+      "resolved_in": "cc67e322b78956a5d904ccfcf8635bed27be1e24",
+      "retained_in_final": true
+    }
+  ],
+  "no_runtime_validation": true,
+  "local_sandbox_used": false,
+  "Timeweb": "HOLD",
+  "independent_acceptance": {
+    "commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+    "schema": "qa7421.independent-acceptance/v1",
+    "status": "PASS",
+    "scope": "STATIC_PACKAGE_ONLY",
+    "accepted_package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+    "accepted_manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+    "execution_authorized": false,
+    "runtime_executions": 0,
+    "sha256": "8d85a1cc2df530cf2628985e13a1822823fd7e5d24fd30f0d2920541feda38bd",
+    "checks": {
+      "schema": true,
+      "status": true,
+      "scope": true,
+      "commit": true,
+      "manifest": true,
+      "execution_disabled": true,
+      "runtime_executions_zero": true,
+      "unresolved_findings_zero": true
+    }
+  },
+  "status": "PASS",
+  "scope": "STATIC_PACKAGE_ONLY",
+  "independent_full_input_readback": {
+    "package_files": 65,
+    "manifest_inputs": 61,
+    "all_input_body_hashes_pass": 61,
+    "runtime_members": 50,
+    "preexisting_blobs_preserved": 1978,
+    "workflows_unchanged": 18
+  },
+  "runtime_final_alignment": {
+    "image": true,
+    "cgi": true,
+    "gd": true,
+    "gate": true,
+    "profile": true,
+    "chrome": true,
+    "chromedriver": true,
+    "webdriver": true,
+    "timeout50": true,
+    "tmp32": true,
+    "profile40": true,
+    "samevmclaim": true
+  },
+  "root_verification_scope": {
+    "all_manifest_tree_git_blob_and_size": 61,
+    "all_runtime_map_pins": 50,
+    "all_native8_full_bytes_sha256": true,
+    "two_archives_full_bytes_sha256": true,
+    "changed_final_files_full_readback": 7,
+    "safety_full_input_sha256_count": 61,
+    "interpreter_execution": false
+  },
+  "root_reviewed_utc": "2026-12-06 08:55:14 UTC"
+}

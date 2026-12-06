@@ -1,0 +1,29 @@
+{
+  "schema": "qa7421.final-runtime-alignment/v1",
+  "status": "PASS",
+  "scope": "STATIC_MANIFEST",
+  "checked_utc": "2026-12-06T08:55:14Z",
+  "checked_msk": "2026-12-06T11:55:14+03:00",
+  "source_review_commit": "d40ca0b1e7792538efc6f4f7d6ced72a88ff7831",
+  "accepted_package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "accepted_manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "independent_review_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "checks": {
+    "image": true,
+    "cgi": true,
+    "gd": true,
+    "gate": true,
+    "profile": true,
+    "chrome": true,
+    "chromedriver": true,
+    "webdriver": true,
+    "timeout50": true,
+    "tmp32": true,
+    "profile40": true,
+    "samevmclaim": true
+  },
+  "runtime_executions": 0,
+  "future_runtime_availability": "MUST_BE_MEASURED_DURING_SEPARATELY_AUTHORIZED_PREFLIGHT",
+  "same_physical_VM_proven": false,
+  "Timeweb": "HOLD"
+}

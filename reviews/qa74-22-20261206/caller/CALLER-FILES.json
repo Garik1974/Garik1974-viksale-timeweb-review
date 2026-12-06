@@ -1,0 +1,77 @@
+{
+  "schema": "qa7422.caller-files/v1",
+  "status": "INERT_REQUIRES_REVIEW_AND_NEW_CALLER_AV",
+  "scope": "all caller files except this self-manifest",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "files": [
+    {
+      "path": "reviews/qa74-22-20261206/caller/bootstrap.py",
+      "role": "workflow_embedded_control_plane",
+      "bytes": 9902,
+      "sha256": "8e61d3a40c6386debdb89b250824d21c2bae83537612be1720236bfee02346cb",
+      "git_blob": "30dad9c2143e67abdbe837f1666dea31a2020083"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/caller.py",
+      "role": "single_entry_control_plane",
+      "bytes": 20273,
+      "sha256": "c1824be63c7660946125ec04b76463daedbc59b22f9dbd873e41adb3ce4d4615",
+      "git_blob": "e383e9e3eb7b5ad315a27d3e1ea84413ef0eac61"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/git-askpass.py",
+      "role": "fixed_generated_checkout_auth_helper_no_stored_token",
+      "bytes": 122,
+      "sha256": "1a94ce34e17c603e0d09222be4ea402ddf53d3bd0e45b1771ef41acc0fbc2297",
+      "git_blob": "902d2b9b33e94f5d181f67bcbb5f523fe69eed86"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/workflow-template.yml",
+      "role": "inert_workflow_template",
+      "bytes": 12438,
+      "sha256": "acbc38860635b149c25a257de5a79d8d3dda481e33d5f93727e6906784a3cac0",
+      "git_blob": "3ebd5161ae34b7df10355604953070beb5e4e7b7"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/REQUEST.json",
+      "role": "new_authorized_scenario_request_inert",
+      "bytes": 801,
+      "sha256": "8d0edcf188d19993e97ada720c4fe64513f251ca12060317dfc5978fd194fd87",
+      "git_blob": "f3d8dd88d7520828dca6b8159f4b1b6e47b96fa2"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/ACTIVATE-TEMPLATE.json",
+      "role": "disabled_activation_evidence_template",
+      "bytes": 944,
+      "sha256": "65baaa14474becac8dfa2d58c2817f98d47569d7a2cb38e0b359a35d89988fcd",
+      "git_blob": "9bbbdcdd07cb01e85b10a9d41d9e2f471faca151"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/AV-RECEIPT-TEMPLATE.json",
+      "role": "unfilled_scan_receipt_template",
+      "bytes": 2119,
+      "sha256": "403fcfb84b36677097067f969b4d404fe78524eaab90fedc105386aeba8cd5b1",
+      "git_blob": "0cf7c7e5dfc7cad96fb1cfbf2fc7d125af713bae"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/CALLER-CONTRACT.json",
+      "role": "scope_and_guards",
+      "bytes": 5001,
+      "sha256": "7c54ddd535f816bad488e4e7011235f6c04e01510ba12d0b8bb926f96e733c23",
+      "git_blob": "567d2a230468b0b44e3adb638c6c938fe0da9a75"
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/README.md",
+      "role": "instructions",
+      "bytes": 7068,
+      "sha256": "3a7a1b64cf2cf71d3b36af5c440cd32d4a8577f20ff43ec38df8d65712fdca21",
+      "git_blob": "82226d987c3780684da498c3efced3b2f5ebe7f0"
+    }
+  ],
+  "workflow_embedded_bootstrap_sha256": "8e61d3a40c6386debdb89b250824d21c2bae83537612be1720236bfee02346cb",
+  "generated_askpass_sha256": "1a94ce34e17c603e0d09222be4ea402ddf53d3bd0e45b1771ef41acc0fbc2297",
+  "remote_actions": 0,
+  "current_execution_count": 0,
+  "Timeweb": "HOLD"
+}

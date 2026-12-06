@@ -1,0 +1,118 @@
+{
+  "schema": "qa7422.caller-contract/v1",
+  "status": "PREPARED_INERT_REQUIRES_INDEPENDENT_REVIEW_AND_NEW_CALLER_AV",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_visibility": "private",
+  "base_commit": "d934e304c0d1443e8f12bfe553c3606ac7bd3d9b",
+  "branch": "qa74-22-adsrc-20261206-001",
+  "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "acceptance_commit": "306853ce38cafbdbe42bf1355637f7e191c701b5",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "user_authorization": "Разрешаю ADSRC",
+  "case": "ADSRC-01",
+  "variant": "native-publication-to-p59",
+  "actual_run_id": null,
+  "attempts_used": 0,
+  "scenario_limit": 1,
+  "multipart_limit": 1,
+  "draft_limit": 1,
+  "publication_limit": 1,
+  "retry_count": 0,
+  "internal_request_id": "qa7421-adsrc-qa7422-001",
+  "internal_output_path": "reviews/qa74-21-20261206/future-results/qa7421-adsrc-qa7422-001",
+  "permanent_output_path": "reviews/qa74-22-20261206/execution/run-<GITHUB_RUN_ID>-attempt-1/",
+  "current_trigger": "NONE; template is under reviews, not .github/workflows; no ACTIVATE.json",
+  "future_activation": {
+    "workflow_path": ".github/workflows/qa7422-adsrc.yml",
+    "activation_path": "reviews/qa74-22-20261206/activation/ACTIVATE.json",
+    "event": "push",
+    "branch": "qa74-22-adsrc-20261206-001",
+    "manual_dispatch": false,
+    "default_branch_write": false,
+    "owner_checks_before_activation": [
+      "exact final frozen caller files",
+      "independent caller acceptance",
+      "accepted unchanged BASE_AV evidence",
+      "clean NEW_CALLER_AV receipt",
+      "no prior branch attempt or claim"
+    ]
+  },
+  "once": {
+    "atomic_claim": "create-only GitHub Contents API on execution/ATTEMPT-CLAIM.json in the same execution branch; no sha field; conflict/network uncertainty stops",
+    "claim_consumed_even_if_blocked": true,
+    "run_attempt_required": 1,
+    "branch_history_total_required": 1,
+    "concurrency_cancel_in_progress": false,
+    "token_permissions": [
+      "contents:write",
+      "actions:read"
+    ],
+    "tokens_in_scenario_env": false
+  },
+  "dependencies": {
+    "remote_actions": 0,
+    "downloads_of_additional_components": 0,
+    "source_checkout": "private GitHub via installed git; no tags/submodules; disabled hooks and global/system git config",
+    "source_checkout_root": "GITHUB_WORKSPACE/qa7422-owned-<run_id>-a1/repo",
+    "installed_tools": [
+      "/usr/bin/python3",
+      "git"
+    ],
+    "scenario_components": "unchanged accepted entry component_paths + CGI gate",
+    "embedded_bootstrap_sha256": "8e61d3a40c6386debdb89b250824d21c2bae83537612be1720236bfee02346cb",
+    "fixed_git_askpass_sha256": "1a94ce34e17c603e0d09222be4ea402ddf53d3bd0e45b1771ef41acc0fbc2297"
+  },
+  "actual_image_metadata_forwarded": true,
+  "image_constants_not_injected": true,
+  "pinned_image": {
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64"
+  },
+  "request_materialization": {
+    "Git_QA21_request_unchanged": true,
+    "Git_manifest_unchanged": true,
+    "owned_runtime_copy_only": true,
+    "source_new_request": "reviews/qa74-22-20261206/caller/REQUEST.json",
+    "temporary_target": "reviews/qa74-21-20261206/package/FUTURE-REQUEST.json",
+    "original_sha256": "7ab7887b6ab2c4da5be5220459c744976f7f40906ec6542c20d30adb4ba63065",
+    "restoration_required": true,
+    "restoration_failure": "BLOCKED, retain own checkout"
+  },
+  "antivirus": {
+    "BASE_AV": "owner attestation supplied 06Dec2026 12:45:16–12:45:20 MSK; unchanged355input scope",
+    "NEW_CALLER_AV": "MISSING; no execution permitted",
+    "coverage_mode": "union; no automatic rescan of unchanged base",
+    "installed_runtime_binary_antivirus_claim": false,
+    "legacy_CGI_shell_wrappers": "inactive selected route; archive members still in base scan",
+    "active_embedded_PHP_JS": "covered via immutable parent sources",
+    "filled_receipt_is_not_an_executable_input": true
+  },
+  "output_privacy": {
+    "allowlisted_JSON_PNG": true,
+    "raw_logs": false,
+    "raw_secrets": false,
+    "publisher": "private GitHub API, exact execution branch; no outbound scenario network"
+  },
+  "cleanup": {
+    "scenario": "unchanged entry/coordinator own cleanup and receipts",
+    "caller": "restore source request; publish sanitized proofs; bootstrap reaps caller and removes only own checkout if confirmed",
+    "outer_hard_cancel": "BLOCKED if receipts absent; never claim process/file cleanup without evidence",
+    "shared_directories_modified": false
+  },
+  "non_goals": [
+    "ACT",
+    "GROWTH",
+    "Timeweb writes",
+    "production DB",
+    "main branch changes",
+    "payments",
+    "external mail",
+    "repeated accepted CGI/browser diagnostics"
+  ],
+  "current_execution_count": 0,
+  "Timeweb": "HOLD"
+}

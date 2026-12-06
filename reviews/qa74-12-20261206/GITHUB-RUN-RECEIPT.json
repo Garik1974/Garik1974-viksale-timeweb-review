@@ -1,0 +1,88 @@
+{
+  "schema": "viksale.qa7412.github-run-receipt/v1",
+  "run": {
+    "id": 47595589351,
+    "number": 2,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "event": "push",
+    "head_sha": "3bb98914ff8271b7efd2b5c6df382d1adfb23034",
+    "created_at": "2026-12-06T01:55:58Z",
+    "run_started_at": "2026-12-06T01:55:58Z",
+    "updated_at": "2026-12-06T01:56:37Z",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47595589351"
+  },
+  "jobs": [
+    {
+      "id": 145911689465,
+      "name": "QA74-11 existing tools only",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 47595589351,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Check out the exact request revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Verify existing tools and run bounded isolated checks",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Publish only sanitized results on a separate branch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Retain sanitized result artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Post Check out the exact request revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11
+        }
+      ]
+    }
+  ],
+  "result_commit": "c3749d27758bce7a4e99c730b710dc6ee28d2b73",
+  "results_branch": "refs/heads/sandbox-results/run-47595589351-attempt-1",
+  "environment_log_excerpt": [
+    "2026-12-06T01:56:02.4098187Z Version: 20261111.635",
+    "2026-12-06T01:56:02.4108734Z ##[group]Operating System",
+    "2026-12-06T01:56:02.4109849Z Ubuntu",
+    "2026-12-06T01:56:02.4110698Z 24.04.5",
+    "2026-12-06T01:56:02.4135822Z Image: ubuntu-24.04",
+    "2026-12-06T01:56:02.4136955Z Version: 20261129.29.1",
+    "2026-12-06T01:56:02.4139114Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md",
+    "2026-12-06T01:56:34.2738763Z PERSISTENT_RESULTS_BRANCH=sandbox-results/run-47595589351-attempt-1",
+    "2026-12-06T01:56:34.2739956Z PERSISTENT_RESULTS_PATH=persistent-results/47595589351/",
+    "2026-12-06T01:56:34.2897300Z   name: cloud-sandbox-task-results-47595589351",
+    "2026-12-06T01:56:34.6913950Z Uploading artifact: cloud-sandbox-task-results-47595589351.zip",
+    "2026-12-06T01:56:35.1485058Z Artifact cloud-sandbox-task-results-47595589351 successfully finalized. Artifact ID 15964173688",
+    "2026-12-06T01:56:35.1487006Z Artifact cloud-sandbox-task-results-47595589351 has been successfully uploaded! Final size is 73001 bytes. Artifact ID is 15964173688",
+    "2026-12-06T01:56:35.1490053Z Artifact download URL: https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47595589351/artifacts/15964173688"
+  ]
+}

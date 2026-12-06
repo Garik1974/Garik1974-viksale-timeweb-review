@@ -1,0 +1,185 @@
+{
+  "schema": "qa7412-independent-publication-verification/v1",
+  "status": "GO_ONE_AUTHORIZED_ACT_RUN",
+  "checked_at_utc": "2026-12-06T01:55:44.707292+00:00",
+  "preparation_commit": "98bd928ea7fa2b67cf9e46b02998b86448074bfc",
+  "parent_commit": "0da6f8ff96954a9d24dc26cac17f4ff93180e5b3",
+  "commit_paths": [
+    {
+      "path": "reviews/qa74-12-20261206/EXECUTION-PLAN.json",
+      "status": "added",
+      "sha": "8d4071d54b275a091b4e82bc1f9cfa238da03c31",
+      "additions": 132,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/INPUT-MANIFEST.json",
+      "status": "added",
+      "sha": "ca88c84b0f34d8aebb8f62a32a8c60db8f2921e2",
+      "additions": 139,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/PREPARATION-MANIFEST.json",
+      "status": "added",
+      "sha": "ed54d714fbf08085e9a8764cd737ada6218e8cae",
+      "additions": 78,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/REQUEST-001.json",
+      "status": "added",
+      "sha": "aed246476aedd97b20979282c86040306b2b5278",
+      "additions": 7,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/harness/HELPER-VERIFICATION.json",
+      "status": "added",
+      "sha": "8ae84a166dfc38768e5bf6d702f3869a8c0dedb1",
+      "additions": 216,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/harness/PATCH-REVIEW.json",
+      "status": "added",
+      "sha": "04878c02a3262df4efd737cc55f73047d8491d68",
+      "additions": 95,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/harness/PATCH-REVIEW.md",
+      "status": "added",
+      "sha": "702bc4fdef7725fb670a9ad27cdd1f5e15381655",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/harness/browser_probe.patch",
+      "status": "added",
+      "sha": "4abf9c154a4884f516e4bfdf94c506bc1189249d",
+      "additions": 383,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/harness/browser_probe.py",
+      "status": "added",
+      "sha": "686a44e178f289bd5ae1ae5931db019855014bd7",
+      "additions": 636,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/independent-artifacts/PREEXEC-REVIEW.json",
+      "status": "added",
+      "sha": "93faf7acda9cf1aa42c737161951f4f786e39a76",
+      "additions": 126,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/independent-artifacts/PREEXEC-REVIEW.md",
+      "status": "added",
+      "sha": "1fdc4e2dcf07d66f1c244f839a70104b63c234a5",
+      "additions": 29,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/independent-candidate/CANDIDATE-BASELINE-VERIFICATION.json",
+      "status": "added",
+      "sha": "d61effcad8b08c54cbe3b40a102b673207afd587",
+      "additions": 970,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/independent-candidate/CANDIDATE-BASELINE-VERIFICATION.md",
+      "status": "added",
+      "sha": "fba00b0e1a7807d84be79b7b1edb848d2d0d0795",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/independent-candidate/PREEXEC-BOUNDARIES.json",
+      "status": "added",
+      "sha": "9761075f494a37cfda6da738c581a9029a47d29a",
+      "additions": 384,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-12-20261206/independent-candidate/PREEXEC-BOUNDARIES.md",
+      "status": "added",
+      "sha": "efcea801f6b6583560394351a953324fd3e1f29e",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "path": "uploads/qa7411-checks-20261206-002/qa7411-input.zip",
+      "status": "added",
+      "sha": "99d3b75c3e1a3a95b2d27dd025554d3062d1eb77",
+      "additions": 0,
+      "deletions": 0
+    }
+  ],
+  "added_paths": 16,
+  "modified_paths": 0,
+  "deleted_paths": 0,
+  "trigger_request_not_in_preparation_commit": true,
+  "existing_orchestration": [
+    {
+      "key": "workflow",
+      "git_blob_sha": "a0432c19474580484a67877a4bfa5506da61e7aa",
+      "bytes": 1217,
+      "sha256": "a80eb5a6b8b7549de2bb23f306fdb10eecae5e26184747cf052226149a62bea3",
+      "byte_identical": true
+    },
+    {
+      "key": "dispatcher",
+      "git_blob_sha": "7b09b20b6ffea04007b88a88476cd81d839db52e",
+      "bytes": 8129,
+      "sha256": "a2d5dce3a2c915f11a2a4ef618834efb90604a4527fcb90918536e793e3d85a3",
+      "byte_identical": true
+    },
+    {
+      "key": "coordinator",
+      "git_blob_sha": "cb1bc38c9a8d856783b6c76ad552637ea3d03af2",
+      "bytes": 11654,
+      "sha256": "8d63652e1d4fe55289f3c3878bdf6b5e7d211681e28cae7bb809f68928c6e53a",
+      "byte_identical": true
+    },
+    {
+      "key": "publisher",
+      "git_blob_sha": "86759eb554fcef99bd1e7e564ff45dd5bbf813cd",
+      "bytes": 9045,
+      "sha256": "c7e234a6e1c337bc5834ac3dd3925da6cc62135048d18cfe8ffe4567e34ebdee",
+      "byte_identical": true
+    }
+  ],
+  "published_bundle": {
+    "path": "uploads/qa7411-checks-20261206-002/qa7411-input.zip",
+    "bytes": 193364,
+    "sha256": "c62d15df2946817581a77565748d90e3437120a23bff70f533e674a4dfed8cf3",
+    "git_blob_sha": "99d3b75c3e1a3a95b2d27dd025554d3062d1eb77",
+    "byte_identical_to_reviewed_local_zip": true
+  },
+  "changed_zip_members": [
+    "MANIFEST.json",
+    "browser_probe.py"
+  ],
+  "unchanged_payload_members": 21,
+  "worker_unchanged": true,
+  "candidate_manifest_native_overlay_fixture_policy_schema_webdriver_mail_unchanged": true,
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "candidate_delta_files": 0,
+  "only_one_ACT_case": [
+    {
+      "case": "ACT-01",
+      "variant": "native-event-to-p59"
+    }
+  ],
+  "policy": "EXACT_QA748_SYNTHETIC_FIXTURE_REUSE_NO_NEW_ACCESS_POLICY",
+  "old_QA7411_status": "BLOCKED_UNCHANGED",
+  "old_reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+  "Timeweb": "HOLD_UNCHANGED",
+  "application_runs_by_reviewer": 0,
+  "github_writes_by_reviewer": 0,
+  "scope": "GO for root to create the already authorized single request; not runtime PASS."
+}

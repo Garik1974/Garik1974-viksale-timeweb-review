@@ -1,0 +1,529 @@
+{
+  "schema": "qa7412-independent-candidate-postrun/v1",
+  "status": "PASS_BOUNDED_ACT_CANDIDATE_POLICY_ISOLATION_AND_SINGLE_RUN_VERIFIED",
+  "checked_at_utc": "2026-12-06T01:59:56.968960+00:00",
+  "run": {
+    "id": 47595589351,
+    "head_sha": "3bb98914ff8271b7efd2b5c6df382d1adfb23034",
+    "head_branch": "main",
+    "status": "completed",
+    "conclusion": "success",
+    "run_attempt": 1,
+    "workflow_id": 442522421,
+    "created_at": "2026-12-06T01:55:58Z",
+    "run_started_at": "2026-12-06T01:55:58Z",
+    "updated_at": "2026-12-06T01:56:37Z",
+    "path": ".github/workflows/qa7411-no-install.yml",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47595589351"
+  },
+  "result_commit": "c3749d27758bce7a4e99c730b710dc6ee28d2b73",
+  "one_run_for_execution_commit": {
+    "query_commit": "3bb98914ff8271b7efd2b5c6df382d1adfb23034",
+    "event": "push",
+    "returned_run_ids": [
+      47595589351
+    ],
+    "attempt": 1
+  },
+  "execution_window": {
+    "started_utc": "2026-12-06T01:56:09.492876+00:00",
+    "finished_utc": "2026-12-06T01:56:32.516098+00:00",
+    "started_msk": "2026-12-06T04:56:09.492876+03:00",
+    "finished_msk": "2026-12-06T04:56:32.516098+03:00"
+  },
+  "primaries": [
+    {
+      "path": "persistent-results/47595589351/QA7411-EXECUTION.json",
+      "bytes": 3750,
+      "sha256": "755cfdb31338b79ea62ef0445252899ffcf0de519fadec7b5d1eadaf35a2e6cc",
+      "git_blob_sha": "43750ffa531139255e615966f3b23c247ee88759",
+      "fresh_remote_equals_local": true
+    },
+    {
+      "path": "persistent-results/47595589351/act/QA7411-ACT.json",
+      "bytes": 472763,
+      "sha256": "c9e46f857206c4e82fbd5f1ea8f0835a32769e4dbf2ca486864e2b2ca53be1c0",
+      "git_blob_sha": "c1b054dba46e3bbb54931186453d735b84bc4813",
+      "fresh_remote_equals_local": true
+    },
+    {
+      "path": "persistent-results/47595589351/QA7411-NO-INSTALL-CAPABILITIES.json",
+      "bytes": 3322,
+      "sha256": "cfd228a4134bb4faab911aa1944b5d399cdee69e435810767bd7fb13b63b550b",
+      "git_blob_sha": "60e1ff70b3ba663873d3ee3f7ea678d4ce160c4a",
+      "fresh_remote_equals_local": true
+    }
+  ],
+  "input_bundle": {
+    "bytes": 193364,
+    "sha256": "c62d15df2946817581a77565748d90e3437120a23bff70f533e674a4dfed8cf3",
+    "path": "uploads/qa7411-checks-20261206-002/qa7411-input.zip"
+  },
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_native_files": 141,
+  "candidate_native_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "candidate_delta_files": 0,
+  "native_before_byte_verification": "CANDIDATE-BASELINE-VERIFICATION.json",
+  "native_after_runtime_receipt": {
+    "files": 142,
+    "all_exact": true,
+    "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+  },
+  "native_after_scope": "141 pinned native files plus one unchanged synthetic media fixture; post-run equality comes from primary runtime receipt, not a second application execution.",
+  "policy_preservation": {
+    "status": "PASS",
+    "before": {
+      "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+      "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+      "feature_policy": "16ac748dcea75ba32351173d79db33f93d30da8f68726561f8bc5b36eb987e8e"
+    },
+    "after": {
+      "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+      "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+      "feature_policy": "16ac748dcea75ba32351173d79db33f93d30da8f68726561f8bc5b36eb987e8e"
+    },
+    "exact_QA748_fixture_reused": true,
+    "staff_role": "moderator",
+    "original_owner_device_claim": false
+  },
+  "policy_equal_to_QA7411": true,
+  "original_owner_device_policy": "BLOCKED_UNCHANGED",
+  "network_namespace": {
+    "status": "PASS",
+    "different_from_dispatcher": true,
+    "interfaces": [
+      "lo"
+    ],
+    "loopback_up": true,
+    "non_loopback_interfaces": 0,
+    "default_routes": 0,
+    "routes_loopback_only": true,
+    "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+    "namespace_fingerprint": "8a9b47e21755ee19aea8e38032875bbeb176175b4388e27ab818cac54634e3ee",
+    "inherited_environment_keys": [
+      "LANG",
+      "LC_ALL",
+      "PATH",
+      "PYTHONDONTWRITEBYTECODE"
+    ]
+  },
+  "database_isolation": {
+    "fresh_private_datadir": true,
+    "database_fingerprint": "41d7cbda95498e758d46b1b434711659c8b2fc58d2b4c9f96f2a1c7622b6783b",
+    "shared_with_other_scenario": false
+  },
+  "act_schema": {
+    "status": "PASS",
+    "added_tables": [
+      "vs_dash_online",
+      "vs_dash_seen_day"
+    ],
+    "blocks": [
+      {
+        "table": "vs_dash_online",
+        "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+        "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+        "start_line": 7,
+        "end_line": 12,
+        "bytes": 512,
+        "sha256": "4f71b52e10db06f9df63fd4cbdcb7450f49512a18e87e8bbb126406866c59800"
+      },
+      {
+        "table": "vs_dash_seen_day",
+        "path": "59_Новый дашборд ВикСейл Admin/1_Файлы_для_сайта/sql/dash59_install.sql",
+        "source_sha256": "01cdc1216f22f24b9591c456e7d88407891ca972f10666a3298c9c28d28405b4",
+        "start_line": 15,
+        "end_line": 19,
+        "bytes": 218,
+        "sha256": "c67affff3cb9f91a0fc23c2c7cf4e65fe7fc6b4ec4a2389fd89512f0838bacd7"
+      }
+    ],
+    "bundle_schema_sha256": "b6cf1f131ebbb1e095cef8ead80450dfc9ada11c739ab827e2f101c3a0cb924d",
+    "schema_preexisted": false,
+    "baseline_counts": {
+      "online": 0,
+      "seen_day": 0
+    },
+    "metric_rows_seeded": 0,
+    "direct_writer_calls": 0,
+    "policy_alterations": 0,
+    "target_migration_claimed": false
+  },
+  "local_mail": {
+    "preflight": "PASS",
+    "customer_and_staff_external_denied_before_transport": true,
+    "outbound_transport_calls": 0,
+    "receiver": {
+      "transport": "LOCAL_FIFO_RECEIVER",
+      "address_family": "NONE",
+      "tcp_listener": false,
+      "relay": false,
+      "forwarding": false,
+      "queue_or_spool": false,
+      "persistent_message_storage": false,
+      "directory_owner_matches_runtime": true,
+      "directory_mode_private": true,
+      "private_fifo_pairs_verified": true,
+      "channels_created": 25,
+      "accepted_by_purpose": {
+        "auth_code": 1,
+        "login_code": 1
+      },
+      "rejected": 0,
+      "protocol_errors": 0,
+      "native_calls": [
+        {
+          "purpose": "auth_code",
+          "native_callers": [
+            "vsMailSystem",
+            "vseMailSend",
+            "vsaoNativeMailCodeSend",
+            "vsaoWithMailLocks",
+            "vseMailCodeSend",
+            "require"
+          ],
+          "accepted": true
+        },
+        {
+          "purpose": "login_code",
+          "native_callers": [
+            "vsMailSystem",
+            "vsdMailSystem",
+            "vsdCodeSend",
+            "require"
+          ],
+          "accepted": true
+        }
+      ],
+      "otp_storage": "RAM_ONLY",
+      "raw_mail_or_otp_exported": false
+    }
+  },
+  "environment": {
+    "kind": "EXISTING_UBUNTU_NATIVE_CGI_HEADED_CHROME_XVFB_LOOPBACK_NAMESPACE",
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "python": "3.12.3",
+    "php_cli": "PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)",
+    "php_cgi": "PHP 8.3.6 (cgi-fcgi) (built: Nov 18 2026 23:42:07)",
+    "mysql": "/usr/bin/mysql  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))",
+    "chrome": "Google Chrome 158.0.8127.88",
+    "chromedriver": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})",
+    "browser_identities": [
+      {
+        "actor": "customer",
+        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "navigator_webdriver": true,
+        "user_agent_override": false,
+        "webdriver_signal_hidden": false,
+        "headless": false
+      },
+      {
+        "actor": "staff",
+        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "navigator_webdriver": true,
+        "user_agent_override": false,
+        "webdriver_signal_hidden": false,
+        "headless": false
+      }
+    ]
+  },
+  "steps": {
+    "ACT_EXACT_NATIVE_SCHEMA_AND_ZERO_BASELINE": "PASS",
+    "CUSTOMER_NATIVE_FORM": "PASS",
+    "CUSTOMER_NATIVE_LOGIN_AND_STOREFRONT": "PASS",
+    "STAFF_NATIVE_FORM": "PASS",
+    "STAFF_NATIVE_PASSWORD_OTP_AND_SESSION": "PASS",
+    "ACT_PINNED_SOURCES_AND_NATIVE_BROWSER_INPUTS": "PASS",
+    "ACT_NATIVE_PUBLIC_EVENT_AND_SOURCE_ROWS": "PASS",
+    "ACT_NATIVE_P59_TODAY_REQUEST": "PASS",
+    "ACT_SQL_API_NATIVE_WIDGET_CONSISTENCY": "PASS",
+    "ACT_SAFE_NATIVE_METRIC_CAPTURE": "PASS",
+    "ACT_CHAIN_AND_ACCESS_FIXTURE_PRESERVED": "PASS",
+    "NATIVE_REQUESTS_SETTLED_BEFORE_TEARDOWN": "PASS"
+  },
+  "sql_api_dom": {
+    "status": "PASS",
+    "counts": {
+      "server_unix": 1796522190,
+      "moscow_day": "2026-12-06",
+      "total": 3,
+      "guests": 2,
+      "users": 1,
+      "seen_today": 1,
+      "seen_customer": 1,
+      "seen_other": 0,
+      "all_online_rows": 3,
+      "all_seen_rows": 1
+    },
+    "api_projection": {
+      "online": {
+        "total": 3,
+        "guests": 2,
+        "users": 1
+      },
+      "users_in_today": 1,
+      "data_status": {
+        "online": "ok",
+        "users_in_today": "ok",
+        "reg_today": "ok",
+        "ads_today": "unavailable",
+        "ads_moder": "unavailable",
+        "orders_today": "unavailable",
+        "ads_by_hour": "unavailable",
+        "clicks": "unavailable",
+        "avg_time_sec": "unavailable",
+        "suspicious": "unavailable",
+        "problems": "unavailable"
+      },
+      "other_unavailable_count": 8,
+      "other_numeric_nulls_preserved": true
+    },
+    "native_request": {
+      "request_id": "2851.116",
+      "path": "/admin2/api/dash",
+      "action": "today",
+      "method": "GET",
+      "http": 200,
+      "mime_type": "application/json",
+      "bytes": 1202,
+      "sha256": "a5c45ade63a700ad4f685c60ea0beee830f640a1c975af20290078d343c562cd",
+      "native_ui_request": true
+    }
+  },
+  "capture": {
+    "diagnostic_rows": 6,
+    "png_count": 6,
+    "png_pairs": 3,
+    "tiles": [
+      "online",
+      "guests",
+      "users_in_today"
+    ],
+    "field_state_equality_verified_per_capture": true,
+    "pixel_equality_claimed": false,
+    "captures": [
+      {
+        "tile": "guests",
+        "phase": "before",
+        "status": "PASS",
+        "label_value_caption_rect_before_after_equal": true,
+        "field_differences": [],
+        "png": {
+          "file": "ACT-P59-guests-before.png",
+          "bytes": 4978,
+          "sha256": "41f8db692f4e602ce5690c6d4c8396433658af22f3f22f045b42bee534fa14af",
+          "metric": "guests",
+          "phase": "before",
+          "native_clip_only": true,
+          "full_page_written": false,
+          "contains_only_validated_metric_tile": true,
+          "capture_beyond_viewport": false,
+          "diagnostic_only": false
+        }
+      },
+      {
+        "tile": "guests",
+        "phase": "after",
+        "status": "PASS",
+        "label_value_caption_rect_before_after_equal": true,
+        "field_differences": [],
+        "png": {
+          "file": "ACT-P59-guests-after.png",
+          "bytes": 4978,
+          "sha256": "9af977300d2a3b4ebf77e6df988c1313074c365ea21208712bdd93d35ccb2d5d",
+          "metric": "guests",
+          "phase": "after",
+          "native_clip_only": true,
+          "full_page_written": false,
+          "contains_only_validated_metric_tile": true,
+          "capture_beyond_viewport": false,
+          "diagnostic_only": false
+        }
+      },
+      {
+        "tile": "online",
+        "phase": "before",
+        "status": "PASS",
+        "label_value_caption_rect_before_after_equal": true,
+        "field_differences": [],
+        "png": {
+          "file": "ACT-P59-online-before.png",
+          "bytes": 4477,
+          "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+          "metric": "online",
+          "phase": "before",
+          "native_clip_only": true,
+          "full_page_written": false,
+          "contains_only_validated_metric_tile": true,
+          "capture_beyond_viewport": false,
+          "diagnostic_only": false
+        }
+      },
+      {
+        "tile": "online",
+        "phase": "after",
+        "status": "PASS",
+        "label_value_caption_rect_before_after_equal": true,
+        "field_differences": [],
+        "png": {
+          "file": "ACT-P59-online-after.png",
+          "bytes": 4477,
+          "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+          "metric": "online",
+          "phase": "after",
+          "native_clip_only": true,
+          "full_page_written": false,
+          "contains_only_validated_metric_tile": true,
+          "capture_beyond_viewport": false,
+          "diagnostic_only": false
+        }
+      },
+      {
+        "tile": "users_in_today",
+        "phase": "before",
+        "status": "PASS",
+        "label_value_caption_rect_before_after_equal": true,
+        "field_differences": [],
+        "png": {
+          "file": "ACT-P59-users_in_today-before.png",
+          "bytes": 4676,
+          "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+          "metric": "users_in_today",
+          "phase": "before",
+          "native_clip_only": true,
+          "full_page_written": false,
+          "contains_only_validated_metric_tile": true,
+          "capture_beyond_viewport": false,
+          "diagnostic_only": false
+        }
+      },
+      {
+        "tile": "users_in_today",
+        "phase": "after",
+        "status": "PASS",
+        "label_value_caption_rect_before_after_equal": true,
+        "field_differences": [],
+        "png": {
+          "file": "ACT-P59-users_in_today-after.png",
+          "bytes": 4676,
+          "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+          "metric": "users_in_today",
+          "phase": "after",
+          "native_clip_only": true,
+          "full_page_written": false,
+          "contains_only_validated_metric_tile": true,
+          "capture_beyond_viewport": false,
+          "diagnostic_only": false
+        }
+      }
+    ],
+    "readiness": {
+      "elapsed_ms": 37.60000000000582,
+      "failure_fields": [],
+      "fixed_sleep_used": false,
+      "geometry_transition_observations": 0,
+      "observations": 3,
+      "reason": null,
+      "required_stable_frames": 3,
+      "stable_frames": 3,
+      "status": "PASS",
+      "tolerance_css_px": 0.25
+    }
+  },
+  "old_result_preserved": {
+    "ref": "refs/heads/sandbox-results/run-47589083488-attempt-1",
+    "commit": "32b96349b3347dbe5dbddfa05fefaa7f9a1af3ce",
+    "status": "BLOCKED",
+    "reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+    "old_failure_cause_retroactively_proven": false
+  },
+  "source_after_native_http": {
+    "all_source_pins_match": true,
+    "unknown_includes": 0,
+    "fatal_requests": 0,
+    "gateway_errors": 0
+  },
+  "cleanup": {
+    "native": {
+      "attempted": true,
+      "processes_stopped": true,
+      "private_tree_removed": true,
+      "otp_ram_cleared": true
+    },
+    "browsers_closed": true,
+    "browser_details": [
+      {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      },
+      {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      }
+    ],
+    "staging_removed": true,
+    "completed": true
+  },
+  "namespace_cleanup": {
+    "residual_processes_before_cleanup": 0,
+    "forced_kill_count": 0,
+    "remaining_processes": 0
+  },
+  "owned_package_removed": true,
+  "teardown": {
+    "status": "PASS",
+    "polls": 1,
+    "elapsed_ms": 22.944,
+    "observation_only": true,
+    "new_application_requests": 0,
+    "snapshot": {
+      "pending_observed_requests_by_actor": {
+        "customer": 0,
+        "staff": 0
+      },
+      "php_inflight": 0,
+      "gateway_errors": 0
+    }
+  },
+  "preserved_limits": {
+    "installations": 0,
+    "timeweb_requests": 0,
+    "external_mail_sent": 0,
+    "real_payments": 0,
+    "commerce_counts": {
+      "orders": 0,
+      "items": 0,
+      "checkouts": 0,
+      "reserved_units": 0
+    },
+    "production_data_used": false,
+    "full_order_chain_repeated": false,
+    "ADSRC_01": "BLOCKED_UNCHANGED",
+    "GROWTH_01": "BLOCKED_UNCHANGED",
+    "Timeweb": "HOLD_UNCHANGED"
+  },
+  "reviewer_application_runs": 0,
+  "reviewer_github_writes": 0,
+  "scope": "Only online and users_in_today in the owned synthetic fixture are proven. Other eight metrics and full candidate/Timeweb admission are not promoted.",
+  "historical_assembly_flag": {
+    "reported_application_bytes_modified": true,
+    "meaning": "Inherited source_inputs() always reconstructs the already pinned 141-file candidate from FULL136 plus seven cumulative historical changes and sets application_bytes_modified=True after that assembly. This is not a QA74-12 candidate change.",
+    "source_file": "environment/linux_flow.py",
+    "source_sha256": "b9aa933a0ca8e579f30163cc8a177f7b33cc7e83b9229d865c0bb0c6393d85ac",
+    "source_unchanged_from_QA7411": true,
+    "worker_file": "act_worker.py",
+    "worker_sha256": "2f4f187cc08487cd5e4e0b408d45fd70c574798f0722cc6ad49eb96767574904",
+    "worker_unchanged_from_QA7411": true,
+    "separate_worker_statement": "modified_relative_to_pinned_QA7410_candidate=False after the exact candidate tree hash check",
+    "runtime_candidate_delta_files": 0,
+    "runtime_candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "runtime_after_exact_files": 142
+  }
+}

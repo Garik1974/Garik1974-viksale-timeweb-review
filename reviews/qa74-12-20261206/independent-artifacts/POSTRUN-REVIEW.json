@@ -1,0 +1,1119 @@
+{
+  "schema": "viksale.qa7412.independent-postrun-review/v1",
+  "status": "PASS_NARROW_ACT_NATIVE_CAPTURE",
+  "reviewer": "growth_chain / independent strictness and artifact review",
+  "reviewed_at_utc": "2026-12-06T02:02:04.814882+00:00",
+  "review_method": {
+    "github_read_only": true,
+    "local_source_and_artifact_read_only": true,
+    "application_scenarios_launched": 0,
+    "workflows_launched": 0,
+    "github_writes": 0,
+    "timeweb_requests": 0,
+    "image_edits": 0,
+    "note": "Independent artifact arithmetic/hash/PNG decoding and source review only; no repeated runtime test."
+  },
+  "run": {
+    "id": 47595589351,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "3bb98914ff8271b7efd2b5c6df382d1adfb23034",
+    "created_at": "2026-12-06T01:55:58Z",
+    "run_started_at": "2026-12-06T01:55:58Z",
+    "updated_at": "2026-12-06T01:56:37Z",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47595589351",
+    "execution_started_utc": "2026-12-06T01:56:09.492876+00:00",
+    "execution_finished_utc": "2026-12-06T01:56:32.516098+00:00",
+    "execution_time_moscow": "2026-12-06 04:56:09–04:56:32 UTC+03:00",
+    "result_commit": "c3749d27758bce7a4e99c730b710dc6ee28d2b73",
+    "result_branch": "sandbox-results/run-47595589351-attempt-1",
+    "published_at_utc": "2026-12-06T01:56:32.963700+00:00"
+  },
+  "pins": {
+    "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+    "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "execution_commit": "3bb98914ff8271b7efd2b5c6df382d1adfb23034",
+    "browser_probe_bytes": 42001,
+    "browser_probe_sha256": "29d3fbaacb5a4219d8a165818511764821fba7348472394cf6d5175ba5f32ff6",
+    "input_bundle": {
+      "bytes": 193364,
+      "sha256": "c62d15df2946817581a77565748d90e3437120a23bff70f533e674a4dfed8cf3",
+      "path": "uploads/qa7411-checks-20261206-002/qa7411-input.zip"
+    }
+  },
+  "environment": {
+    "kind": "EXISTING_UBUNTU_NATIVE_CGI_HEADED_CHROME_XVFB_LOOPBACK_NAMESPACE",
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "python": "3.12.3",
+    "php": "8.3.6",
+    "mysql": "8.0.46-0ubuntu0.24.04.5",
+    "chrome": "Google Chrome 158.0.8127.88",
+    "chromedriver": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})",
+    "network_namespace_interfaces": [
+      "lo"
+    ],
+    "synthetic_only": true,
+    "existing_components_only": true
+  },
+  "integrity": {
+    "github_size_and_git_blob_checks": "15/15 PASS",
+    "persisted_sha256_checks": "12/12 PASS",
+    "native_json_embedded_copies_equal": true,
+    "screenshot_receipts_hashes": "6/6 PASS",
+    "persisted_bytes": 626093,
+    "artifact_only_file_count": 0,
+    "excluded_sensitive_file_count": 0,
+    "files": [
+      {
+        "path": "PERSISTENCE_MANIFEST.json",
+        "bytes": 2666,
+        "sha256": "a49d6c321f59b4f13ded236d925209e54f8c22855c9e0466bfa824efe25802a9",
+        "git_blob": "61a925502a49d5f7529f66fc8f827cd45b0ab1b5"
+      },
+      {
+        "path": "QA7411-EXECUTION.json",
+        "bytes": 3750,
+        "sha256": "755cfdb31338b79ea62ef0445252899ffcf0de519fadec7b5d1eadaf35a2e6cc",
+        "git_blob": "43750ffa531139255e615966f3b23c247ee88759"
+      },
+      {
+        "path": "QA7411-NO-INSTALL-CAPABILITIES.json",
+        "bytes": 3322,
+        "sha256": "cfd228a4134bb4faab911aa1944b5d399cdee69e435810767bd7fb13b63b550b",
+        "git_blob": "60e1ff70b3ba663873d3ee3f7ea678d4ce160c4a"
+      },
+      {
+        "path": "README.md",
+        "bytes": 684,
+        "sha256": "d756426603b129d2abb289f55a3f091a7652ad7717b9faaee3f319c08139fd4c",
+        "git_blob": "46ca6e81ddc01d4f619889068c4b1c19fc7099b9"
+      },
+      {
+        "path": "RUN_STATE.json",
+        "bytes": 284,
+        "sha256": "115fb246152c02577cfe42875268e076dd9ace2394531b5cbc2a6bf4d5646cf6",
+        "git_blob": "29d042e4a04a1be2ac7b3c33227464216eaec449"
+      },
+      {
+        "path": "summary.json",
+        "bytes": 75,
+        "sha256": "9b8b2f8ab16fd3ce84068f5ed53ee3ef30fc2ae5d5fb9bda38675a1992a1af01",
+        "git_blob": "38e0677a941e6943ca4cfaf835c34775d07e3667"
+      },
+      {
+        "path": "summary.md",
+        "bytes": 37,
+        "sha256": "961a6eea2c9f4ae6782094896c181c0c0ef6fe0d9d7a91da023e4fe9bd7d2469",
+        "git_blob": "2a4edc99a273c518e0fdfd9cc234d4d129c50f70"
+      },
+      {
+        "path": "act/ACT-NATIVE-RESULT.json",
+        "bytes": 117884,
+        "sha256": "641637eb90198cf87f9dc4ab2efd60d4bb986d1b07c9aa721cb4bc660ae1b61b",
+        "git_blob": "d7cb2f37cbbd8d2d3801f1ccce26461f7b47c52c"
+      },
+      {
+        "path": "act/ACT-P59-guests-after.png",
+        "bytes": 4978,
+        "sha256": "9af977300d2a3b4ebf77e6df988c1313074c365ea21208712bdd93d35ccb2d5d",
+        "git_blob": "f3642420171475d0d4a91ea36cf34bc3157bd87d"
+      },
+      {
+        "path": "act/ACT-P59-guests-before.png",
+        "bytes": 4978,
+        "sha256": "41f8db692f4e602ce5690c6d4c8396433658af22f3f22f045b42bee534fa14af",
+        "git_blob": "0954d117642347c90798a83677b58f6259ec419c"
+      },
+      {
+        "path": "act/ACT-P59-online-after.png",
+        "bytes": 4477,
+        "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+        "git_blob": "76ecb990857589acf7095604bf3af634686cf942"
+      },
+      {
+        "path": "act/ACT-P59-online-before.png",
+        "bytes": 4477,
+        "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+        "git_blob": "76ecb990857589acf7095604bf3af634686cf942"
+      },
+      {
+        "path": "act/ACT-P59-users_in_today-after.png",
+        "bytes": 4676,
+        "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+        "git_blob": "40ccfadaf4436bebc2c38e3fbd1a713f27d1ce8f"
+      },
+      {
+        "path": "act/ACT-P59-users_in_today-before.png",
+        "bytes": 4676,
+        "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+        "git_blob": "40ccfadaf4436bebc2c38e3fbd1a713f27d1ce8f"
+      },
+      {
+        "path": "act/QA7411-ACT.json",
+        "bytes": 472763,
+        "sha256": "c9e46f857206c4e82fbd5f1ea8f0835a32769e4dbf2ca486864e2b2ca53be1c0",
+        "git_blob": "c1b054dba46e3bbb54931186453d735b84bc4813"
+      }
+    ]
+  },
+  "runtime_statuses": {
+    "execution": "PASS",
+    "worker": "PASS",
+    "native": "PASS_NATIVE_ACT_TO_P59_SYNTHETIC_ONLY",
+    "worker_steps": {
+      "ACT_EXACT_NATIVE_SCHEMA_AND_ZERO_BASELINE": "PASS",
+      "CUSTOMER_NATIVE_FORM": "PASS",
+      "CUSTOMER_NATIVE_LOGIN_AND_STOREFRONT": "PASS",
+      "STAFF_NATIVE_FORM": "PASS",
+      "STAFF_NATIVE_PASSWORD_OTP_AND_SESSION": "PASS",
+      "ACT_PINNED_SOURCES_AND_NATIVE_BROWSER_INPUTS": "PASS",
+      "ACT_NATIVE_PUBLIC_EVENT_AND_SOURCE_ROWS": "PASS",
+      "ACT_NATIVE_P59_TODAY_REQUEST": "PASS",
+      "ACT_SQL_API_NATIVE_WIDGET_CONSISTENCY": "PASS",
+      "ACT_SAFE_NATIVE_METRIC_CAPTURE": "PASS",
+      "ACT_CHAIN_AND_ACCESS_FIXTURE_PRESERVED": "PASS",
+      "NATIVE_REQUESTS_SETTLED_BEFORE_TEARDOWN": "PASS"
+    }
+  },
+  "measured": {
+    "sql_before_equals_after": true,
+    "sql": {
+      "server_unix": 1796522190,
+      "moscow_day": "2026-12-06",
+      "total": 3,
+      "guests": 2,
+      "users": 1,
+      "seen_today": 1,
+      "seen_customer": 1,
+      "seen_other": 0,
+      "all_online_rows": 3,
+      "all_seen_rows": 1
+    },
+    "api": {
+      "request_id": "2851.116",
+      "path": "/admin2/api/dash",
+      "action": "today",
+      "method": "GET",
+      "http": 200,
+      "mime_type": "application/json",
+      "bytes": 1202,
+      "sha256": "a5c45ade63a700ad4f685c60ea0beee830f640a1c975af20290078d343c562cd",
+      "native_ui_request": true,
+      "projection": {
+        "online": {
+          "total": 3,
+          "guests": 2,
+          "users": 1
+        },
+        "users_in_today": 1,
+        "data_status": {
+          "online": "ok",
+          "users_in_today": "ok",
+          "reg_today": "ok",
+          "ads_today": "unavailable",
+          "ads_moder": "unavailable",
+          "orders_today": "unavailable",
+          "ads_by_hour": "unavailable",
+          "clicks": "unavailable",
+          "avg_time_sec": "unavailable",
+          "suspicious": "unavailable",
+          "problems": "unavailable"
+        },
+        "other_unavailable_count": 8,
+        "other_numeric_nulls_preserved": true
+      }
+    },
+    "dom_tiles": {
+      "guests": {
+        "caption": "за последние 5 минут",
+        "label": "Гостей без регистрации",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 489.390625,
+          "y": 296.1875
+        },
+        "value": "2",
+        "numeric_value": 2
+      },
+      "online": {
+        "caption": "гостей 2 · вошедших 1",
+        "label": "Сейчас на сайте",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.390625,
+          "x": 298,
+          "y": 296.1875
+        },
+        "value": "3",
+        "numeric_value": 3
+      },
+      "users_in_today": {
+        "caption": "зарегистрированные, сегодня",
+        "label": "Зашли в кабинет",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 872.1875,
+          "y": 296.1875
+        },
+        "value": "1",
+        "numeric_value": 1
+      }
+    },
+    "trusted_menu_click": {
+      "count": 1,
+      "t": 810.0999999999985,
+      "trusted": true
+    },
+    "root_role": "moderator",
+    "readiness": {
+      "status": "PASS",
+      "elapsed_ms": 37.60000000000582,
+      "observations": 3,
+      "stable_frames": 3,
+      "required_stable_frames": 3,
+      "geometry_transition_observations": 0,
+      "failure_fields": [],
+      "tolerance_css_px": 0.25,
+      "fixed_sleep_used": false
+    }
+  },
+  "captures": {
+    "count": 6,
+    "dimensions_each": {
+      "width": 175,
+      "height": 133
+    },
+    "all_changed_fields_empty": true,
+    "all_label_value_caption_rect_equal_to_reference": true,
+    "rect_strict_tolerance_css_px": 0.25,
+    "all_guarded_native_clips": true,
+    "capture_beyond_viewport": false,
+    "all_image_validations_passed": true,
+    "all_privacy_guards_safe": true,
+    "synthetic_redraw_used": false,
+    "visual_review": {
+      "reviewed_original_files": [
+        "ACT-P59-online-before.png",
+        "ACT-P59-guests-before.png",
+        "ACT-P59-guests-after.png",
+        "ACT-P59-users_in_today-before.png"
+      ],
+      "remaining_two_files_byte_identical_to_reviewed": true,
+      "observed": "Only expected metric label, value, caption and decorative icon/background; no account, mail, OTP, URL, navigation or personal data visible.",
+      "images_modified": false
+    },
+    "pairs": [
+      {
+        "metric": "online",
+        "before_bytes": 4477,
+        "after_bytes": 4477,
+        "before_sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+        "after_sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+        "file_bytes_equal": true,
+        "width": 175,
+        "height": 133,
+        "pixel_mode": "RGBA",
+        "decoded_pixels_equal": true,
+        "before_pixels_sha256": "44f07d1158a72b5f832263b179a894db353754dd0fa1cc688cc6517a87dfa37a",
+        "after_pixels_sha256": "44f07d1158a72b5f832263b179a894db353754dd0fa1cc688cc6517a87dfa37a",
+        "different_channel_bytes": 0,
+        "max_channel_delta": 0,
+        "changed_pixel_bbox": null,
+        "changed_pixels": 0,
+        "total_pixels": 23275,
+        "changed_pixel_coordinates": [],
+        "alpha_equal": true
+      },
+      {
+        "metric": "guests",
+        "before_bytes": 4978,
+        "after_bytes": 4978,
+        "before_sha256": "41f8db692f4e602ce5690c6d4c8396433658af22f3f22f045b42bee534fa14af",
+        "after_sha256": "9af977300d2a3b4ebf77e6df988c1313074c365ea21208712bdd93d35ccb2d5d",
+        "file_bytes_equal": false,
+        "width": 175,
+        "height": 133,
+        "pixel_mode": "RGBA",
+        "decoded_pixels_equal": false,
+        "before_pixels_sha256": "c7dbdf896201940b3800622c1a9cc05a31876155fac738bac4e824432c540a41",
+        "after_pixels_sha256": "090f9a7edbd4e21309bdc7823d9f259915201a61bb34cde529b2188d3c0fbbca",
+        "different_channel_bytes": 22,
+        "max_channel_delta": 1,
+        "changed_pixel_bbox": [
+          0,
+          0,
+          175,
+          133
+        ],
+        "changed_pixels": 10,
+        "total_pixels": 23275,
+        "changed_pixel_coordinates": [
+          {
+            "x": 4,
+            "y": 0,
+            "before_rgba": [
+              49,
+              49,
+              72,
+              255
+            ],
+            "after_rgba": [
+              49,
+              48,
+              72,
+              255
+            ]
+          },
+          {
+            "x": 174,
+            "y": 0,
+            "before_rgba": [
+              22,
+              22,
+              41,
+              255
+            ],
+            "after_rgba": [
+              21,
+              21,
+              40,
+              255
+            ]
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "before_rgba": [
+              44,
+              44,
+              70,
+              255
+            ],
+            "after_rgba": [
+              43,
+              43,
+              69,
+              255
+            ]
+          },
+          {
+            "x": 174,
+            "y": 1,
+            "before_rgba": [
+              22,
+              22,
+              41,
+              255
+            ],
+            "after_rgba": [
+              21,
+              21,
+              40,
+              255
+            ]
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "before_rgba": [
+              48,
+              48,
+              72,
+              255
+            ],
+            "after_rgba": [
+              48,
+              47,
+              72,
+              255
+            ]
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "before_rgba": [
+              48,
+              48,
+              73,
+              255
+            ],
+            "after_rgba": [
+              48,
+              47,
+              73,
+              255
+            ]
+          },
+          {
+            "x": 174,
+            "y": 130,
+            "before_rgba": [
+              27,
+              27,
+              45,
+              255
+            ],
+            "after_rgba": [
+              27,
+              27,
+              46,
+              255
+            ]
+          },
+          {
+            "x": 174,
+            "y": 131,
+            "before_rgba": [
+              18,
+              18,
+              35,
+              255
+            ],
+            "after_rgba": [
+              17,
+              17,
+              34,
+              255
+            ]
+          },
+          {
+            "x": 173,
+            "y": 132,
+            "before_rgba": [
+              18,
+              18,
+              35,
+              255
+            ],
+            "after_rgba": [
+              17,
+              17,
+              34,
+              255
+            ]
+          },
+          {
+            "x": 174,
+            "y": 132,
+            "before_rgba": [
+              20,
+              20,
+              37,
+              255
+            ],
+            "after_rgba": [
+              19,
+              19,
+              36,
+              255
+            ]
+          }
+        ],
+        "alpha_equal": true
+      },
+      {
+        "metric": "users_in_today",
+        "before_bytes": 4676,
+        "after_bytes": 4676,
+        "before_sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+        "after_sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+        "file_bytes_equal": true,
+        "width": 175,
+        "height": 133,
+        "pixel_mode": "RGBA",
+        "decoded_pixels_equal": true,
+        "before_pixels_sha256": "cc7f843aba66fa8495a2b4a0bcef3d933a261754ff13f5d3e58fafd5619946f4",
+        "after_pixels_sha256": "cc7f843aba66fa8495a2b4a0bcef3d933a261754ff13f5d3e58fafd5619946f4",
+        "different_channel_bytes": 0,
+        "max_channel_delta": 0,
+        "changed_pixel_bbox": null,
+        "changed_pixels": 0,
+        "total_pixels": 23275,
+        "changed_pixel_coordinates": [],
+        "alpha_equal": true
+      }
+    ]
+  },
+  "safety_and_preservation": {
+    "candidate_delta_files": 0,
+    "source_after_run": {
+      "files": 142,
+      "all_exact": true,
+      "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+    },
+    "native_file_count": 141,
+    "unchanged_synthetic_media_files": 1,
+    "input_members_verified": 22,
+    "input_members_after_run_exact": true,
+    "policy_preservation": {
+      "status": "PASS",
+      "before": {
+        "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+        "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+        "feature_policy": "16ac748dcea75ba32351173d79db33f93d30da8f68726561f8bc5b36eb987e8e"
+      },
+      "after": {
+        "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+        "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+        "feature_policy": "16ac748dcea75ba32351173d79db33f93d30da8f68726561f8bc5b36eb987e8e"
+      },
+      "exact_QA748_fixture_reused": true,
+      "staff_role": "moderator",
+      "original_owner_device_claim": false
+    },
+    "timeweb_admission": "HOLD_UNCHANGED",
+    "installations": 0,
+    "external_mail_sent": 0,
+    "real_payments": 0,
+    "production_data_used": false,
+    "source_writes_by_probe": 0,
+    "session_injection": false,
+    "teardown_boundary": {
+      "status": "PASS",
+      "polls": 1,
+      "elapsed_ms": 22.944,
+      "observation_only": true,
+      "new_application_requests": 0,
+      "snapshot": {
+        "pending_observed_requests_by_actor": {
+          "customer": 0,
+          "staff": 0
+        },
+        "php_inflight": 0,
+        "gateway_errors": 0
+      }
+    },
+    "cleanup": {
+      "native": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      },
+      "browsers_closed": true,
+      "browser_details": [
+        {
+          "driver_stopped": true,
+          "owned_process_group_absent": true,
+          "completed": true
+        },
+        {
+          "driver_stopped": true,
+          "owned_process_group_absent": true,
+          "completed": true
+        }
+      ],
+      "staging_removed": true,
+      "completed": true
+    },
+    "final_namespace_cleanup": {
+      "residual_processes_before_cleanup": 0,
+      "forced_kill_count": 0,
+      "remaining_processes": 0
+    },
+    "owned_package_removed": true,
+    "database_postconditions": {
+      "orders": [],
+      "counts": {
+        "orders": 0,
+        "items": 0,
+        "checkouts": 0,
+        "reserved_units": 0
+      },
+      "concurrency_test_repeated": false,
+      "scope": "ONLY_THIS_FRESH_SYNTHETIC_DATABASE"
+    }
+  },
+  "limitations_and_nonblocking_findings": [
+    {
+      "id": "PNG_GUESTS_TINY_PIXEL_DIFFERENCE",
+      "severity": "observation",
+      "fact": "Guests before/after differ at 10 of 23275 pixels, 22 RGB channel bytes, maximum absolute delta 1; alpha unchanged. The differences are in IDAT pixel content, not solely metadata. Coordinates are recorded.",
+      "implication": "Do not claim all six PNGs are byte-identical or pixel-identical. Pixel identity was not the original SQL/API/DOM/rect acceptance gate; that gate was retained. No cause inferred."
+    },
+    {
+      "id": "NARROW_SYNTHETIC_SCOPE",
+      "severity": "scope_limit",
+      "fact": "Only ACT-01 native-event-to-p59 with synthetic data; online total/guests/users plus users_in_today. Other eight metrics remain unavailable.",
+      "implication": "No general production, all-metrics, full visual, new-device-owner or commerce acceptance."
+    },
+    {
+      "id": "OLD_BLOCKED_PRESERVED",
+      "severity": "scope_limit",
+      "fact": "Prior run 47589083488, result commit 32b96349b3347dbe5dbddfa05fefaa7f9a1af3ce, remains BLOCKED / ACT_METRIC_CHANGED_DURING_CAPTURE.",
+      "implication": "New run is separate evidence. Old failure cause was not established and old artifacts are not rewritten."
+    },
+    {
+      "id": "ADSRC_GROWTH_STILL_OPEN",
+      "severity": "scope_limit",
+      "fact": "ADSRC-01 and GROWTH-01 were not run in QA74-12; prior source-chain gaps and required inputs remain open.",
+      "implication": "Their acceptance is not implied by ACT PASS."
+    }
+  ],
+  "verification_checks": [
+    {
+      "check": "remote_manifest_equals_local",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:PERSISTENCE_MANIFEST.json",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:QA7411-EXECUTION.json",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:QA7411-NO-INSTALL-CAPABILITIES.json",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:README.md",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:RUN_STATE.json",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:summary.json",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:summary.md",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:act/ACT-NATIVE-RESULT.json",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:act/ACT-P59-guests-after.png",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:act/ACT-P59-guests-before.png",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:act/ACT-P59-online-after.png",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:act/ACT-P59-online-before.png",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:act/ACT-P59-users_in_today-after.png",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:act/ACT-P59-users_in_today-before.png",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "github_blob:act/QA7411-ACT.json",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "persistence_sha256:QA7411-EXECUTION.json",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "persistence_sha256:QA7411-NO-INSTALL-CAPABILITIES.json",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "persistence_sha256:act/ACT-NATIVE-RESULT.json",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "persistence_sha256:act/ACT-P59-guests-after.png",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "persistence_sha256:act/ACT-P59-guests-before.png",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "persistence_sha256:act/ACT-P59-online-after.png",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "persistence_sha256:act/ACT-P59-online-before.png",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "persistence_sha256:act/ACT-P59-users_in_today-after.png",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "persistence_sha256:act/ACT-P59-users_in_today-before.png",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "persistence_sha256:act/QA7411-ACT.json",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "persistence_sha256:summary.json",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "persistence_sha256:summary.md",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "native_copies_identical",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "execution_primary_worker_hash",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capability_receipt_primary_hash",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "status_consistency",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "only_act_selected",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "sql_before_after_identical",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "sql_api_dom_values",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "eight_metrics_unavailable",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "twelve_worker_steps_pass",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "three_observed_stable_frames",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "six_paired_receipts",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_strict:guests:before",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_privacy:guests:before",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_file:guests:before",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:guests:before:label",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:guests:before:value",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:guests:before:caption",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:guests:before:rect",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_strict:guests:after",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_privacy:guests:after",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_file:guests:after",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:guests:after:label",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:guests:after:value",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:guests:after:caption",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:guests:after:rect",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_strict:online:before",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_privacy:online:before",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_file:online:before",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:online:before:label",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:online:before:value",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:online:before:caption",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:online:before:rect",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_strict:online:after",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_privacy:online:after",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_file:online:after",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:online:after:label",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:online:after:value",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:online:after:caption",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:online:after:rect",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_strict:users_in_today:before",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_privacy:users_in_today:before",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_file:users_in_today:before",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:users_in_today:before:label",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:users_in_today:before:value",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:users_in_today:before:caption",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:users_in_today:before:rect",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_strict:users_in_today:after",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_privacy:users_in_today:after",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_file:users_in_today:after",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:users_in_today:after:label",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:users_in_today:after:value",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:users_in_today:after:caption",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "capture_field:users_in_today:after:rect",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "policy_preserved",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "sources_input_preserved",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "no_probe_mutation_or_injection",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "side_effect_limits",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "namespace_isolation",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "cleanup_complete",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "no_commerce_replay",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "no_unrelated_suite_replay",
+      "status": "PASS",
+      "details": null
+    }
+  ],
+  "sources": {
+    "primary": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/QA7411-EXECUTION.json",
+    "worker": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/act/QA7411-ACT.json",
+    "native": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/act/ACT-NATIVE-RESULT.json",
+    "manifest": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/PERSISTENCE_MANIFEST.json",
+    "capabilities": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/QA7411-NO-INSTALL-CAPABILITIES.json",
+    "run": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47595589351",
+    "preexec_review": "PREEXEC-REVIEW.json",
+    "remote_readback": "POSTRUN-REMOTE-READBACK.json",
+    "png_analysis": "PNG-PAIR-VERIFICATION.json"
+  }
+}

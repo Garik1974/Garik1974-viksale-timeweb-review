@@ -1,0 +1,181 @@
+{
+  "schema": "viksale.qa7412.root-artifact-verification/v1",
+  "status": "PASS_ROOT_ARTIFACT_READBACK",
+  "checked_at_utc": "2026-12-06T02:00:25.649954+00:00",
+  "source_result_commit": "c3749d27758bce7a4e99c730b710dc6ee28d2b73",
+  "run_id": 47595589351,
+  "checks": {
+    "persisted_12_exact": true,
+    "nested_native_reports_equal": true,
+    "all_12_steps_pass": true,
+    "six_captures_three_pairs": true,
+    "strict_fields_unchanged": true,
+    "candidate_pin_expected": true,
+    "all_safety_zero": true,
+    "cleanup_complete": true
+  },
+  "persisted_file_checks": [
+    {
+      "path": "QA7411-EXECUTION.json",
+      "bytes": 3750,
+      "sha256": "755cfdb31338b79ea62ef0445252899ffcf0de519fadec7b5d1eadaf35a2e6cc",
+      "pass": true
+    },
+    {
+      "path": "QA7411-NO-INSTALL-CAPABILITIES.json",
+      "bytes": 3322,
+      "sha256": "cfd228a4134bb4faab911aa1944b5d399cdee69e435810767bd7fb13b63b550b",
+      "pass": true
+    },
+    {
+      "path": "act/ACT-NATIVE-RESULT.json",
+      "bytes": 117884,
+      "sha256": "641637eb90198cf87f9dc4ab2efd60d4bb986d1b07c9aa721cb4bc660ae1b61b",
+      "pass": true
+    },
+    {
+      "path": "act/ACT-P59-guests-after.png",
+      "bytes": 4978,
+      "sha256": "9af977300d2a3b4ebf77e6df988c1313074c365ea21208712bdd93d35ccb2d5d",
+      "pass": true
+    },
+    {
+      "path": "act/ACT-P59-guests-before.png",
+      "bytes": 4978,
+      "sha256": "41f8db692f4e602ce5690c6d4c8396433658af22f3f22f045b42bee534fa14af",
+      "pass": true
+    },
+    {
+      "path": "act/ACT-P59-online-after.png",
+      "bytes": 4477,
+      "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+      "pass": true
+    },
+    {
+      "path": "act/ACT-P59-online-before.png",
+      "bytes": 4477,
+      "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+      "pass": true
+    },
+    {
+      "path": "act/ACT-P59-users_in_today-after.png",
+      "bytes": 4676,
+      "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+      "pass": true
+    },
+    {
+      "path": "act/ACT-P59-users_in_today-before.png",
+      "bytes": 4676,
+      "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+      "pass": true
+    },
+    {
+      "path": "act/QA7411-ACT.json",
+      "bytes": 472763,
+      "sha256": "c9e46f857206c4e82fbd5f1ea8f0835a32769e4dbf2ca486864e2b2ca53be1c0",
+      "pass": true
+    },
+    {
+      "path": "summary.json",
+      "bytes": 75,
+      "sha256": "9b8b2f8ab16fd3ce84068f5ed53ee3ef30fc2ae5d5fb9bda38675a1992a1af01",
+      "pass": true
+    },
+    {
+      "path": "summary.md",
+      "bytes": 37,
+      "sha256": "961a6eea2c9f4ae6782094896c181c0c0ef6fe0d9d7a91da023e4fe9bd7d2469",
+      "pass": true
+    }
+  ],
+  "capture_field_checks": [
+    {
+      "metric": "guests",
+      "phase": "before",
+      "label_value_caption_rect_equal": true,
+      "changed_fields": [],
+      "mutation_count": 0,
+      "geometry_changed": false,
+      "image_validation_passed": true,
+      "pixel_dimensions": {
+        "width": 175,
+        "height": 133
+      }
+    },
+    {
+      "metric": "guests",
+      "phase": "after",
+      "label_value_caption_rect_equal": true,
+      "changed_fields": [],
+      "mutation_count": 0,
+      "geometry_changed": false,
+      "image_validation_passed": true,
+      "pixel_dimensions": {
+        "width": 175,
+        "height": 133
+      }
+    },
+    {
+      "metric": "online",
+      "phase": "before",
+      "label_value_caption_rect_equal": true,
+      "changed_fields": [],
+      "mutation_count": 0,
+      "geometry_changed": false,
+      "image_validation_passed": true,
+      "pixel_dimensions": {
+        "width": 175,
+        "height": 133
+      }
+    },
+    {
+      "metric": "online",
+      "phase": "after",
+      "label_value_caption_rect_equal": true,
+      "changed_fields": [],
+      "mutation_count": 0,
+      "geometry_changed": false,
+      "image_validation_passed": true,
+      "pixel_dimensions": {
+        "width": 175,
+        "height": 133
+      }
+    },
+    {
+      "metric": "users_in_today",
+      "phase": "before",
+      "label_value_caption_rect_equal": true,
+      "changed_fields": [],
+      "mutation_count": 0,
+      "geometry_changed": false,
+      "image_validation_passed": true,
+      "pixel_dimensions": {
+        "width": 175,
+        "height": 133
+      }
+    },
+    {
+      "metric": "users_in_today",
+      "phase": "after",
+      "label_value_caption_rect_equal": true,
+      "changed_fields": [],
+      "mutation_count": 0,
+      "geometry_changed": false,
+      "image_validation_passed": true,
+      "pixel_dimensions": {
+        "width": 175,
+        "height": 133
+      }
+    }
+  ],
+  "visual_inspection": {
+    "native_pngs_viewed_by_root": [
+      "ACT-P59-guests-before.png",
+      "ACT-P59-guests-after.png",
+      "ACT-P59-online-before.png",
+      "ACT-P59-users_in_today-before.png"
+    ],
+    "finding": "Actual metric-only native tiles with expected labels, values and captions; no personal identifiers visible."
+  },
+  "pixel_equality_scope": "See independent-artifacts/PNG-PAIR-VERIFICATION.json. Guest PNG pair has a factual small raster difference; no all-PNG byte/pixel-equality claim."
+}

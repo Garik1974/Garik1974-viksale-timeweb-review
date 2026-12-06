@@ -1,0 +1,565 @@
+{
+  "schema": "viksale.qa7412.consolidated-result/v1",
+  "task": "QA74-12",
+  "status": "PASS",
+  "closed_item": "ACT-01_REPRODUCIBLE_SAFE_NATIVE_SNAPSHOT_CAPTURE",
+  "scope": "ONE_BOUNDED_NATIVE_ACT_RUN_ON_UNCHANGED_CANDIDATE_WITH_FRESH_SYNTHETIC_DATA",
+  "candidate": {
+    "commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+    "native_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "native_files": 141,
+    "candidate_delta_files": 0,
+    "source_after_run": {
+      "files": 142,
+      "all_exact": true,
+      "compared_to": "DECLARED_CASE_CANDIDATE_PLUS_UNCHANGED_SYNTHETIC_MEDIA"
+    },
+    "historical_assembly_flag": {
+      "application_bytes_modified": true,
+      "modified_relative_to_pinned_candidate": false,
+      "explanation": {
+        "reported_application_bytes_modified": true,
+        "meaning": "Inherited source_inputs() always reconstructs the already pinned 141-file candidate from FULL136 plus seven cumulative historical changes and sets application_bytes_modified=True after that assembly. This is not a QA74-12 candidate change.",
+        "source_file": "environment/linux_flow.py",
+        "source_sha256": "b9aa933a0ca8e579f30163cc8a177f7b33cc7e83b9229d865c0bb0c6393d85ac",
+        "source_unchanged_from_QA7411": true,
+        "worker_file": "act_worker.py",
+        "worker_sha256": "2f4f187cc08487cd5e4e0b408d45fd70c574798f0722cc6ad49eb96767574904",
+        "worker_unchanged_from_QA7411": true,
+        "separate_worker_statement": "modified_relative_to_pinned_QA7410_candidate=False after the exact candidate tree hash check",
+        "runtime_candidate_delta_files": 0,
+        "runtime_candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+        "runtime_after_exact_files": 142
+      }
+    }
+  },
+  "commits": {
+    "baseline_checker": "0da6f8ff96954a9d24dc26cac17f4ff93180e5b3",
+    "capture_harness_preparation": "98bd928ea7fa2b67cf9e46b02998b86448074bfc",
+    "execution": "3bb98914ff8271b7efd2b5c6df382d1adfb23034",
+    "results": "c3749d27758bce7a4e99c730b710dc6ee28d2b73"
+  },
+  "run": {
+    "id": 47595589351,
+    "attempt": 1,
+    "event": "push",
+    "github_status": "completed",
+    "github_conclusion": "success",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47595589351",
+    "request": "qa7411-requests/qa7411-act-qa7412-20261206-001.json",
+    "started_utc": "2026-12-06T01:56:09.492876+00:00",
+    "finished_utc": "2026-12-06T01:56:32.516098+00:00",
+    "moscow_time": "2026-12-06 04:56:09.492876–04:56:32.516098 +03:00",
+    "application_scenario_count": 1,
+    "automatic_reruns": 0,
+    "steps_pass": 12,
+    "steps_total": 12,
+    "native_status": "PASS_NATIVE_ACT_TO_P59_SYNTHETIC_ONLY"
+  },
+  "environment": {
+    "os": "Ubuntu 24.04.5",
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "python": "3.12.3",
+    "php": "8.3.6",
+    "mysql": "8.0.46",
+    "chrome": "158.0.8127.88",
+    "chromedriver": "158.0.8127.88",
+    "browser_mode": "headed Chrome via Xvfb",
+    "database_isolation": {
+      "fresh_private_datadir": true,
+      "database_fingerprint": "41d7cbda95498e758d46b1b434711659c8b2fc58d2b4c9f96f2a1c7622b6783b",
+      "shared_with_other_scenario": false
+    },
+    "network_namespace": {
+      "status": "PASS",
+      "different_from_dispatcher": true,
+      "interfaces": [
+        "lo"
+      ],
+      "loopback_up": true,
+      "non_loopback_interfaces": 0,
+      "default_routes": 0,
+      "routes_loopback_only": true,
+      "external_connectivity_before_workload": "KERNEL_NAMESPACE_HAS_NO_EXTERNAL_INTERFACE_OR_ROUTE",
+      "namespace_fingerprint": "8a9b47e21755ee19aea8e38032875bbeb176175b4388e27ab818cac54634e3ee",
+      "inherited_environment_keys": [
+        "LANG",
+        "LC_ALL",
+        "PATH",
+        "PYTHONDONTWRITEBYTECODE"
+      ]
+    }
+  },
+  "bundle": {
+    "bytes": 193364,
+    "sha256": "c62d15df2946817581a77565748d90e3437120a23bff70f533e674a4dfed8cf3",
+    "path": "uploads/qa7411-checks-20261206-002/qa7411-input.zip"
+  },
+  "harness_change": {
+    "only_changed_payload": "browser_probe.py",
+    "sha256": "29d3fbaacb5a4219d8a165818511764821fba7348472394cf6d5175ba5f32ff6",
+    "unchanged_payloads": 21,
+    "original_workflow_dispatcher_coordinator_worker_publisher_unchanged": true,
+    "original_SQL_API_DOM_conditions_preserved": true,
+    "original_geometry_tolerance_css_px": 0.25,
+    "geometry_rule": "absolute delta strictly less than 0.25; actual capture deltas zero"
+  },
+  "act": {
+    "sql_before": {
+      "server_unix": 1796522190,
+      "moscow_day": "2026-12-06",
+      "total": 3,
+      "guests": 2,
+      "users": 1,
+      "seen_today": 1,
+      "seen_customer": 1,
+      "seen_other": 0,
+      "all_online_rows": 3,
+      "all_seen_rows": 1
+    },
+    "sql_after": {
+      "server_unix": 1796522190,
+      "moscow_day": "2026-12-06",
+      "total": 3,
+      "guests": 2,
+      "users": 1,
+      "seen_today": 1,
+      "seen_customer": 1,
+      "seen_other": 0,
+      "all_online_rows": 3,
+      "all_seen_rows": 1
+    },
+    "api_projection": {
+      "online": {
+        "total": 3,
+        "guests": 2,
+        "users": 1
+      },
+      "users_in_today": 1,
+      "data_status": {
+        "online": "ok",
+        "users_in_today": "ok",
+        "reg_today": "ok",
+        "ads_today": "unavailable",
+        "ads_moder": "unavailable",
+        "orders_today": "unavailable",
+        "ads_by_hour": "unavailable",
+        "clicks": "unavailable",
+        "avg_time_sec": "unavailable",
+        "suspicious": "unavailable",
+        "problems": "unavailable"
+      },
+      "other_unavailable_count": 8,
+      "other_numeric_nulls_preserved": true
+    },
+    "dom_tiles": {
+      "guests": {
+        "caption": "за последние 5 минут",
+        "label": "Гостей без регистрации",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 489.390625,
+          "y": 296.1875
+        },
+        "value": "2",
+        "numeric_value": 2
+      },
+      "online": {
+        "caption": "гостей 2 · вошедших 1",
+        "label": "Сейчас на сайте",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.390625,
+          "x": 298,
+          "y": 296.1875
+        },
+        "value": "3",
+        "numeric_value": 3
+      },
+      "users_in_today": {
+        "caption": "зарегистрированные, сегодня",
+        "label": "Зашли в кабинет",
+        "rect": {
+          "height": 136.796875,
+          "width": 179.40625,
+          "x": 872.1875,
+          "y": 296.1875
+        },
+        "value": "1",
+        "numeric_value": 1
+      }
+    },
+    "consistency": "PASS_SQL_API_DOM_EQUAL",
+    "positive_metric_scope": [
+      "online",
+      "users_in_today"
+    ],
+    "eight_other_metrics": "UNAVAILABLE_UNCHANGED",
+    "reg_today": "OK_INHERITED_NOT_NEW_PROOF"
+  },
+  "capture": {
+    "status": "PASS",
+    "count": 6,
+    "png_pairs": 3,
+    "each_png_dimensions": {
+      "width": 175,
+      "height": 133
+    },
+    "readiness": {
+      "status": "PASS",
+      "observations": 3,
+      "stable_frames": 3,
+      "elapsed_ms": 37.60000000000582,
+      "fixed_sleep_used": false
+    },
+    "before_after_fields": [
+      "label",
+      "value",
+      "caption",
+      "rect.x",
+      "rect.y",
+      "rect.width",
+      "rect.height"
+    ],
+    "all_changed_fields_empty": true,
+    "all_mutation_counts_zero": true,
+    "screenshots": [
+      {
+        "file": "ACT-P59-guests-before.png",
+        "bytes": 4978,
+        "sha256": "41f8db692f4e602ce5690c6d4c8396433658af22f3f22f045b42bee534fa14af",
+        "metric": "guests",
+        "phase": "before",
+        "native_clip_only": true,
+        "full_page_written": false,
+        "contains_only_validated_metric_tile": true,
+        "capture_beyond_viewport": false,
+        "diagnostic_only": false
+      },
+      {
+        "file": "ACT-P59-guests-after.png",
+        "bytes": 4978,
+        "sha256": "9af977300d2a3b4ebf77e6df988c1313074c365ea21208712bdd93d35ccb2d5d",
+        "metric": "guests",
+        "phase": "after",
+        "native_clip_only": true,
+        "full_page_written": false,
+        "contains_only_validated_metric_tile": true,
+        "capture_beyond_viewport": false,
+        "diagnostic_only": false
+      },
+      {
+        "file": "ACT-P59-online-before.png",
+        "bytes": 4477,
+        "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+        "metric": "online",
+        "phase": "before",
+        "native_clip_only": true,
+        "full_page_written": false,
+        "contains_only_validated_metric_tile": true,
+        "capture_beyond_viewport": false,
+        "diagnostic_only": false
+      },
+      {
+        "file": "ACT-P59-online-after.png",
+        "bytes": 4477,
+        "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+        "metric": "online",
+        "phase": "after",
+        "native_clip_only": true,
+        "full_page_written": false,
+        "contains_only_validated_metric_tile": true,
+        "capture_beyond_viewport": false,
+        "diagnostic_only": false
+      },
+      {
+        "file": "ACT-P59-users_in_today-before.png",
+        "bytes": 4676,
+        "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+        "metric": "users_in_today",
+        "phase": "before",
+        "native_clip_only": true,
+        "full_page_written": false,
+        "contains_only_validated_metric_tile": true,
+        "capture_beyond_viewport": false,
+        "diagnostic_only": false
+      },
+      {
+        "file": "ACT-P59-users_in_today-after.png",
+        "bytes": 4676,
+        "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+        "metric": "users_in_today",
+        "phase": "after",
+        "native_clip_only": true,
+        "full_page_written": false,
+        "contains_only_validated_metric_tile": true,
+        "capture_beyond_viewport": false,
+        "diagnostic_only": false
+      }
+    ],
+    "png_pair_comparison": [
+      {
+        "metric": "online",
+        "file_bytes_equal": true,
+        "decoded_pixels_equal": true,
+        "different_channel_bytes": 0,
+        "max_channel_delta": 0,
+        "before_sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+        "after_sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236"
+      },
+      {
+        "metric": "guests",
+        "file_bytes_equal": false,
+        "decoded_pixels_equal": false,
+        "different_channel_bytes": 22,
+        "max_channel_delta": 1,
+        "before_sha256": "41f8db692f4e602ce5690c6d4c8396433658af22f3f22f045b42bee534fa14af",
+        "after_sha256": "9af977300d2a3b4ebf77e6df988c1313074c365ea21208712bdd93d35ccb2d5d"
+      },
+      {
+        "metric": "users_in_today",
+        "file_bytes_equal": true,
+        "decoded_pixels_equal": true,
+        "different_channel_bytes": 0,
+        "max_channel_delta": 0,
+        "before_sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+        "after_sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c"
+      }
+    ],
+    "raster_note": "Guest pair: 10 of 23,275 pixels differ in 22 RGB channels by 1/255 at crop periphery; alpha unchanged. No cause attributed. Other two pairs are byte/pixel identical. Pixel identity was not an original runtime acceptance condition; no SQL/API/DOM or geometry condition relaxed.",
+    "failure_path": "Safe before/after fields and exact deltas retained; validated metric-only PNG retained for a safe failure; unsafe/invalid image explicitly withheld. First failure cannot recover to PASS.",
+    "historical_error_cause": "NOT_RETROSPECTIVELY_DETERMINED"
+  },
+  "preservation": {
+    "policy": {
+      "status": "PASS",
+      "before": {
+        "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+        "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+        "feature_policy": "16ac748dcea75ba32351173d79db33f93d30da8f68726561f8bc5b36eb987e8e"
+      },
+      "after": {
+        "staff_policy": "c9f49c5368f31bf9c8696c7b76f9aa34db30c0693225172d79d393f9607539a4",
+        "roles": "219640da50efa5ff9838dc59dbabc6872cce90a6284982f27f78115396b73657",
+        "feature_policy": "16ac748dcea75ba32351173d79db33f93d30da8f68726561f8bc5b36eb987e8e"
+      },
+      "exact_QA748_fixture_reused": true,
+      "staff_role": "moderator",
+      "original_owner_device_claim": false
+    },
+    "original_owner_device_policy": "BLOCKED_UNCHANGED",
+    "cleanup": {
+      "native": {
+        "attempted": true,
+        "processes_stopped": true,
+        "private_tree_removed": true,
+        "otp_ram_cleared": true
+      },
+      "browsers_closed": true,
+      "browser_details": [
+        {
+          "driver_stopped": true,
+          "owned_process_group_absent": true,
+          "completed": true
+        },
+        {
+          "driver_stopped": true,
+          "owned_process_group_absent": true,
+          "completed": true
+        }
+      ],
+      "staging_removed": true,
+      "completed": true
+    },
+    "namespace_cleanup": {
+      "residual_processes_before_cleanup": 0,
+      "forced_kill_count": 0,
+      "remaining_processes": 0
+    },
+    "installations": 0,
+    "timeweb_requests": 0,
+    "external_mail_sent": 0,
+    "real_payments": 0,
+    "production_data_used": false,
+    "timeweb": "HOLD_UNCHANGED"
+  },
+  "old_QA7411": {
+    "id": 47589083488,
+    "attempt": 1,
+    "result_commit": "32b96349b3347dbe5dbddfa05fefaa7f9a1af3ce",
+    "status": "BLOCKED",
+    "reason": "ACT_METRIC_CHANGED_DURING_CAPTURE",
+    "primary_path": "persistent-results/47589083488/QA7411-EXECUTION.json",
+    "primary_sha256": "38424737398019e22b90b672d59117ab784f917fddc1b48a211c0d28472fc464",
+    "act_primary_sha256": "a5bfabac9a0b53a41e6762a0ac14c11f0b1ed549a2d420b086f293f096e3ede3"
+  },
+  "open_chains": {
+    "ADSRC-01": {
+      "status": "OPEN_BLOCKED_UNCHANGED",
+      "previous_record": {
+        "id": "ADSRC-01",
+        "status": "BLOCKED",
+        "source_chain_complete": false,
+        "first_break": "bootstrap.php:189 requires absent lib/listings/VsListingRuntime.php before dispatcher; candidate also lacks api/v7/lk-addad.php and publication dependencies",
+        "native_writer_reader_widget": "Present and statically linked; only vsdAdSource definition in full candidate, no call site",
+        "required_inputs": "Approved next publication package with finite dependency closure and source-compatible synthetic schema, not a resubmission of already found writer/widget originals.",
+        "new_runtime": "NOT_RUN"
+      },
+      "missing_nodes": [
+        "lib/listings/VsListingRuntime.php",
+        "api/v7/lk-addad.php",
+        "lib/listings/VsListingForm.php",
+        "lib/listings/VsListingPublish.php",
+        "api/v7/lk-addad-legacy-lib.php",
+        "api/v7/lk-location.php"
+      ],
+      "carried_forward_inputs": [
+        "approved publication dependency closure",
+        "native post-commit source call already exists in original lk-addad.php",
+        "source-compatible synthetic schema"
+      ],
+      "new_runtime": "NOT_RUN"
+    },
+    "GROWTH-01": {
+      "status": "OPEN_BLOCKED_UNCHANGED",
+      "previous_record": {
+        "id": "GROWTH-01",
+        "status": "BLOCKED",
+        "source_chain_complete": false,
+        "first_break": "No tracker/meta/consent wiring on candidate page; eight upstream files and route absent",
+        "native_reader_widget": "Present for vsg_stat_day/_consented -> avg_time_sec",
+        "required_inputs": "Exact accepted template/router/consent binding, schema/feature/shared-private-spool receipts, full native cron dependency/config scope, legitimate browser evidence compatible with unchanged bot filters.",
+        "new_runtime": "NOT_RUN"
+      },
+      "missing_nodes": [
+        "assets/js/vs-stat.min.js",
+        "public/st.php",
+        "lib/growth/Core.php",
+        "lib/growth/Stat.php",
+        "lib/growth/Social.php",
+        "lib/growth/Yandex.php",
+        "cron/_boot.php",
+        "cron/growth-stat.php"
+      ],
+      "carried_forward_inputs": [
+        "accepted template/meta/consent binding",
+        "POST /st route and isolated origin binding",
+        "eight exact CREATE blocks and growth.stat/stat_collect/stat_time flags",
+        "shared private spool and HMAC context receipts",
+        "full native cron dependency/config scope",
+        "legitimate browser event accepted by unchanged filters and receiver spool proof"
+      ],
+      "new_runtime": "NOT_RUN"
+    }
+  },
+  "open_inputs_source": {
+    "commit": "0da6f8ff96954a9d24dc26cac17f4ff93180e5b3",
+    "path": "reviews/qa74-11-20261206/independent/SOURCE-CHAINS-REVIEW.json",
+    "sha256": "b5ce94a7a505668f80bcf88e7ee9f601109f88fe9ddc7f6b294a37d7f0518237",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/0da6f8ff96954a9d24dc26cac17f4ff93180e5b3/reviews/qa74-11-20261206/independent/SOURCE-CHAINS-REVIEW.json"
+  },
+  "independent_reviews": [
+    {
+      "role": "candidate, policy, environment and one-run verification",
+      "status": "PASS_BOUNDED_ACT_CANDIDATE_POLICY_ISOLATION_AND_SINGLE_RUN_VERIFIED",
+      "path": "independent-candidate/POSTRUN-VERIFICATION.json"
+    },
+    {
+      "role": "primary artifacts, strictness, hashes and native PNG review",
+      "status": "PASS_NARROW_ACT_NATIVE_CAPTURE",
+      "path": "independent-artifacts/POSTRUN-REVIEW.json"
+    },
+    {
+      "role": "capture harness author",
+      "path": "harness/PATCH-REVIEW.json"
+    }
+  ],
+  "primary_artifacts": [
+    {
+      "path": "QA7411-EXECUTION.json",
+      "size_bytes": 3750,
+      "sha256": "755cfdb31338b79ea62ef0445252899ffcf0de519fadec7b5d1eadaf35a2e6cc",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/QA7411-EXECUTION.json"
+    },
+    {
+      "path": "QA7411-NO-INSTALL-CAPABILITIES.json",
+      "size_bytes": 3322,
+      "sha256": "cfd228a4134bb4faab911aa1944b5d399cdee69e435810767bd7fb13b63b550b",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/QA7411-NO-INSTALL-CAPABILITIES.json"
+    },
+    {
+      "path": "act/ACT-NATIVE-RESULT.json",
+      "size_bytes": 117884,
+      "sha256": "641637eb90198cf87f9dc4ab2efd60d4bb986d1b07c9aa721cb4bc660ae1b61b",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/act/ACT-NATIVE-RESULT.json"
+    },
+    {
+      "path": "act/ACT-P59-guests-after.png",
+      "size_bytes": 4978,
+      "sha256": "9af977300d2a3b4ebf77e6df988c1313074c365ea21208712bdd93d35ccb2d5d",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/act/ACT-P59-guests-after.png"
+    },
+    {
+      "path": "act/ACT-P59-guests-before.png",
+      "size_bytes": 4978,
+      "sha256": "41f8db692f4e602ce5690c6d4c8396433658af22f3f22f045b42bee534fa14af",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/act/ACT-P59-guests-before.png"
+    },
+    {
+      "path": "act/ACT-P59-online-after.png",
+      "size_bytes": 4477,
+      "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/act/ACT-P59-online-after.png"
+    },
+    {
+      "path": "act/ACT-P59-online-before.png",
+      "size_bytes": 4477,
+      "sha256": "1b2881852359332c4107271a3b058d74d89b2dd39c434a1b32ea4ea8b022f236",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/act/ACT-P59-online-before.png"
+    },
+    {
+      "path": "act/ACT-P59-users_in_today-after.png",
+      "size_bytes": 4676,
+      "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/act/ACT-P59-users_in_today-after.png"
+    },
+    {
+      "path": "act/ACT-P59-users_in_today-before.png",
+      "size_bytes": 4676,
+      "sha256": "0ba622374dc5f90035c1a76b7f68d30676dc0d952f5749504b01ac21daad070c",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/act/ACT-P59-users_in_today-before.png"
+    },
+    {
+      "path": "act/QA7411-ACT.json",
+      "size_bytes": 472763,
+      "sha256": "c9e46f857206c4e82fbd5f1ea8f0835a32769e4dbf2ca486864e2b2ca53be1c0",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/act/QA7411-ACT.json"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 75,
+      "sha256": "9b8b2f8ab16fd3ce84068f5ed53ee3ef30fc2ae5d5fb9bda38675a1992a1af01",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/summary.json"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 37,
+      "sha256": "961a6eea2c9f4ae6782094896c181c0c0ef6fe0d9d7a91da023e4fe9bd7d2469",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/summary.md"
+    }
+  ],
+  "persistence_manifest_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/PERSISTENCE_MANIFEST.json",
+  "all_12_persisted_files_readback_verified": true,
+  "limits": [
+    "Only the ACT snapshot point is closed in the synthetic isolated environment.",
+    "Old QA74-11 BLOCKED remains immutable; no retrospective cause invented.",
+    "ADSRC-01, GROWTH-01, eight unproven metrics and owner-device policy remain open/unchanged.",
+    "No broad candidate acceptance or Timeweb admission is claimed."
+  ]
+}

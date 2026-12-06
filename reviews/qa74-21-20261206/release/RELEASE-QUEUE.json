@@ -1,0 +1,198 @@
+{
+  "schema": "qa7421.release-acceptance-queue/v1",
+  "status": "PASS_STATIC_RECONCILIATION",
+  "future_acceptance": "OPEN_WITH_BLOCKED_INPUTS",
+  "Timeweb": "HOLD",
+  "target_admission": "BLOCKED",
+  "reviewed_utc": "2026-12-06T08:37:12Z",
+  "reviewed_msk": "2026-12-06T11:37:12.000+03:00",
+  "environment": "CHAT_PRIVATE_GITHUB_AND_IN_MEMORY_STATIC_REVIEW_ONLY",
+  "agent": "/root/qa21_release",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "base_commit": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "candidate_equivalence": {
+    "schema": "qa7421.release-manifest-equivalence/v1",
+    "status": "PASS",
+    "current_manifest_sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45",
+    "old_manifest_sha256": "1b10df0cf61031d0d350b2a62bf33915c9f73ee71656148f5553dc24bf2ac404",
+    "old_files": 140,
+    "current_files": 141,
+    "same_files": 140,
+    "changed": [],
+    "removed": [],
+    "added": [
+      {
+        "path": "public_html/assets/img/favicon/favicon.ico",
+        "bytes": 7522,
+        "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684"
+      }
+    ],
+    "old_tree_sha256": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "current_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "scope": "Independent path/size/SHA equality of two pinned manifests; not fresh runtime or whole QA73 Board equivalence.",
+    "QA73_full_Board_equivalence": false,
+    "travel_paths": [
+      "public_html/css/vs-travel.min.css"
+    ],
+    "bots_paths": []
+  },
+  "ADSRC_01": {
+    "status": "NOT_EXECUTED_IN_QA7421",
+    "precondition_for_this_following_queue": "Future native ADSRC proof is not replaced by package readiness or prior diagnostics."
+  },
+  "accepted_preserved": {
+    "CGI": 47625804628,
+    "browser": 47621420411,
+    "ACT": 47595589351,
+    "QA747": 47571565958,
+    "QA748_scoped": [
+      47576743571,
+      47577647072
+    ],
+    "historical_QA11_QA17_QA18_BLOCKED": "PRESERVED"
+  },
+  "queue": [
+    {
+      "id": "R0",
+      "order": "Параллельные входы; до допуска целевой среды",
+      "title": "Привязка цели и полный before/rollback",
+      "status": "BLOCKED",
+      "environment": "Timeweb: Доска и Магазин отдельно; сейчас только чтение сохранённых квитанций.",
+      "route": "Каждый vhost → actual web-PHP/SAPI → root/entrypoint → worker/OS identity. Для Shop — выбранная владельцем привязка П55/П59 к manifest, principal и literal test-schema.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json"
+      ],
+      "confirmed": "Матрица: закрыто 0/6, TW-01–TW-06 BLOCKED. Принятые CGI/browser PASS в GitHub не подтверждают runtime Timeweb.",
+      "required": "Сначала TW-01 для каждого vhost и выбор владельца Shop. Далее TW-02/03 — права и loader, TW-04 — потребители, TW-05 — закрытая почта, TW-06 — полный before и существующая согласованная закрытая копия.",
+      "owner": "Владелец/хостер предоставляют target-квитанции; root сверяет связь с конечным пакетом.",
+      "next": "Получить две раздельные датированные runtime/root/worker квитанции и назначение Shop. Обращения этим этапом не отправляются.",
+      "rollback_gate": "Без 100% покрытия планируемых code/config/media/DB/roles/links/runtime/mail/consumer изменений единым before и доступной закрытой копией deployment BLOCKED/HOLD. Timeweb в QA21 не изменяется."
+    },
+    {
+      "id": "R1",
+      "order": 1,
+      "title": "Полная форма объявления и модерация",
+      "status": "BLOCKED",
+      "environment": "Новый отдельный закрытый синтетический стенд следующего конечного кандидата; своя DB/datadir/media/profiles",
+      "route": "/account/add-ad → /account/edit-ad → /admin2/?s=ads либо закреплённый native review/approve → public /ad/{id}/ и owned photo.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c7304059fae4776388eec947c445fc0ed2b8cd4b/persistent-results/47535676570/tasks/qa73-board-20261205-003/artifacts/qa73-board.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/529fb291db956c50b9224a376fd049ed77b1b5e1/reviews/qa74-18-20261206/release/RELEASE-QUEUE.json"
+      ],
+      "confirmed": "QA73 Board: native HTTP/SQL, одинаковые ID, pending card/photo 404 → approve 303 → public 200; native login в этом прогоне false. Эквивалентность старого 255-file Board и current141 не установлена. Будущий ADSRC принимает выбранную native API-цепь из браузера, а полная форма и approval остаются отдельными проверками.",
+      "required": "Принять конечные template/JS/CSS/routes/media/schema; categories.icon добавить в тестовый контракт только если выбранный путь читает это поле. Проверить штатное создание/редактирование владельцем, отказ чужому, legal/CSRF/Origin, скрытость до approval, штатную роль модератора, audit и тот же ID/фото после approval. Сохранить auth/OTP/session; owner-new-device policy остаётся отдельным неподтверждённым входом.",
+      "owner": "Интегратор продукта и исполнитель сценария модератора; владелец подтверждает device-policy и визуальный эталон при необходимости.",
+      "next": "Закрепить конечный пакет полной формы и совместимую изолированную схему, затем провести отдельно разрешённую приёмку.",
+      "rollback_gate": "Остановить дальнейшие мутации при отказе gate, сохранить обезличенные факты и очистить только свою DB/datadir/media/profiles/процессы. Нарушение ownership, согласия или публичной видимости — функциональный FAIL; защиты для получения PASS не ослаблять."
+    },
+    {
+      "id": "R2",
+      "order": 2,
+      "title": "Вход, заказ и связь сайта с П55/П59",
+      "status": "OPEN",
+      "environment": "Отдельный синтетический стенд принятого Shop-кандидата. Timeweb — после TW-gates и отдельного допуска.",
+      "route": "/login либо /account/login → /account/; /admin2/login.php → password + own OTP; /market/p/qa32-32055/ → cart/done/purchases → /admin/shop.php → /admin2/?s=shop_orders.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/9c1135d5dbb6211358ec243a162a8fc953e042ef/persistent-results/47571565958/tasks/qa747-shop-browser-candidate-20261205-003/artifacts/QA747-EXECUTOR-RESULT.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/31dcc4785823ee4faabbd157b32e829148c6b627/persistent-results/47576743571/candidate-race/QA748-SCENARIO.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/31dcc4785823ee4faabbd157b32e829148c6b627/persistent-results/47576743571/summary/QA748-SCENARIO.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/4ebf5cf5a66b35fcd1b5b60aab60883a215a827b/persistent-results/47577647072/p59/QA748-SCENARIO.json"
+      ],
+      "confirmed": "QA747: 16 PASS, native UI COD, одинаковый заказ в П55/П59/SQL. QA748: scoped PASS быстрого перехода, сводки и устойчивой геометрии. Текущий141 сохраняет размеры/SHA прежних140, добавлен favicon. У account summary no-store=true, private=false — отдельный открытый gap. Owner-new-device и полный визуальный эталон этими PASS не принимаются.",
+      "required": "Сначала сравнить кодовую, маршрутную и target-binding дельту. Сохранённые PASS не повторять автоматически. Проверять только изменённую цепь или новую фактическую привязку; одна новая COD-цепь нужна лишь при соответствующей дельте и отдельном разрешении. Сверить order ID/owner/status в site, П55, П59 и SQL, logout/guest/role API-отказы. Обычные user/moderator и native OTP; без подготовленных или заимствованных сессий. COD on_receipt не приравнивать к paid vs_orders.",
+      "owner": "Root/Shop-интегратор; владелец выбирает цель П55/П59; хостер подтверждает runtime и закрытую почту.",
+      "next": "Принять target mapping и сопоставить новый manifest с сохранёнными PASS, выделив только необходимые новые проверки.",
+      "rollback_gate": "При несовпадении остановить сценарий, сохранить фактический результат и очистить свой стенд. Реальные платежи/доставка и внешняя почта исключены; auth-доставка — только в свой закрытый receiver. Не повторять мутацию автоматически."
+    },
+    {
+      "id": "R3",
+      "order": 3,
+      "title": "GROWTH и отдельная связь с П59",
+      "status": "BLOCKED",
+      "environment": "Отдельный следующий кандидат и собственная синтетическая DB/spool/cron/profile, отдельно от среды ADSRC.",
+      "route": "Native consent/UI → tracker → /st → owned spool → native cron/aggregator → SQL/API/DOM П59.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/529fb291db956c50b9224a376fd049ed77b1b5e1/reviews/qa74-20-20261206/growth/GROWTH-POLICY.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/529fb291db956c50b9224a376fd049ed77b1b5e1/reviews/qa74-20-20261206/QA7420-RESULT.json"
+      ],
+      "confirmed": "A/B владельцем не выбран; default=false. A сохраняет c=0 и требует точного текста UI. B требует настоящего stop/lifecycle. Полной первичной квитанции цепи нет.",
+      "required": "Принять политику, реальный guest consent source, формат store, bridge обоих UI/вкладок и отзыв. Закрепить bootstrap/template/token/route/private storage/key/cron/schema/П59. Сохранить native webdriver/bot-фильтры. Старый модуль агрегатора и ACT не повторять. При c=0 допустима нулевая _consented coverage-строка; проверяется отсутствие нового прироста согласованных показателей.",
+      "owner": "Владелец выбирает A/B; отдельный GROWTH-интегратор готовит конечную дельту.",
+      "next": "Получить A/B и закрепить реальные consent/lifecycle-входы. Решение OPEN, цепь BLOCKED.",
+      "rollback_gate": "До принятия новой цепи сохранять её недоступность. При отказе остановить и очистить только свой стенд; не подставлять события, UA, consent или готовые сессии."
+    },
+    {
+      "id": "R4",
+      "order": 4,
+      "title": "Боты и фоновые потребители",
+      "status": "BLOCKED",
+      "environment": "Отдельный закрытый синтетический bot-стенд: свои storage/DB/locks и локальный транспорт. Target cron требует TW-04.",
+      "route": "/admin2/?s=bots|botsdir|botsbeat|modbots|shop_bots → /api/v7/admin/bots и /api/v7/admin/botsdir → native generated heartbeat → П59.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/529fb291db956c50b9224a376fd049ed77b1b5e1/reviews/qa74-18-20261206/release/RELEASE-QUEUE.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json"
+      ],
+      "confirmed": "В проверенном manifest141 пути bots/botruntime/cron отсутствуют. Исходные menu/role/source contracts читались в QA18; первичной сквозной bot-квитанции в выбранных доказательствах нет.",
+      "required": "Закрепить endpoint/JS/registry/schema/config/executable/cron/consumer manifest. Сохранить native auth, 2FA и роли: support — просмотр; критические apply/keys/rules — владелец со штатным подтверждением. Нужна настоящая синтетическая heartbeat при закрытом транспорте.",
+      "owner": "Назначенный интегратор ботов; владелец/хостер полного scheduler/consumer registry.",
+      "next": "Принять конечный состав исходников и вымышленную фикстуру без внешней доставки до отдельного теста.",
+      "rollback_gate": "Неизвестный consumer/runner/transport scope сохраняет BLOCKED. При отказе очистить только собственные процессы/locks/DB. Действующие боты и cron не переключать."
+    },
+    {
+      "id": "R5",
+      "order": 5,
+      "title": "Путешествия и Билеты",
+      "status": "BLOCKED",
+      "environment": "Отдельный закрытый синтетический модуль следующего кандидата и локальный provider contract. Реальный партнёр этим тестом не принимается.",
+      "route": "/travel → /; /account/travel/; /admin2/?s=travel_home|travel_mod|travel_partners|travel_stats; native /api/v7/travel cfg/search/partner/go/contact.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/529fb291db956c50b9224a376fd049ed77b1b5e1/reviews/qa74-18-20261206/release/RELEASE-QUEUE.json"
+      ],
+      "confirmed": "В current141 есть только css/vs-travel.min.css. По закреплённой сверке QA18 точный templates/travel.php не найден. Исходный /travel redirect на / сам по себе не является отличием. Сквозной приёмки путешествий/билетов нет.",
+      "required": "Закрепить public/admin routes/templates/JS/libs/schema и legal/partner fixture. Сохранить feature-off404, CSRF/rate, роли, подтверждение владельцем партнёрских изменений, redirect-host validation и только approved offers. Точный ticket-route/партнёрский контракт остаётся отдельным необходимым входом.",
+      "owner": "Интегратор модуля; владелец legal/partner scope.",
+      "next": "Принять конечный native module/public route и вымышленный локальный provider contract.",
+      "rollback_gate": "Непринятый legal/redirect scope — BLOCKED. Не открывать реальную partner URL, не выполнять платёж, бронирование или уведомление. Остановка и очистка — только в собственном стенде."
+    },
+    {
+      "id": "R6",
+      "order": "Обязательный gate до любой установки",
+      "title": "Полный откат, переключение ревизии и очистка",
+      "status": "BLOCKED",
+      "environment": "Сначала отдельный синтетический стенд конечного пакета. Timeweb inverse — после TW-06 и отдельного разрешения.",
+      "route": "Finite before/after → closed consistent copy → owned staging → activation → exact inverse с согласованным worker/OPcache.",
+      "evidence": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa72-main32-20261205/candidate/FILE-TRANSACTION-CHECKS.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/29be55d76bd8f7ee756483194b1b7047f17d1522/reviews/qa74-9-20261206/hosting/TW-EVIDENCE-MATRIX.json"
+      ],
+      "confirmed": "Исторические 6/6 проверок касаются четырёх файлов; HTTP/DB/mail=0; точного времени исполнения в primary нет. Это не приёмка текущего полного пакета141/149 и не откат БД.",
+      "required": "100% изменяемых code/config/media/DB/rights/roles/DEFINER/links/runtime/mail/consumer объектов: before type/size/hash либо ABSENT, owner/mode/ACL/link closure; ID/время/согласованность/coverage закрытой копии; точный after и полный inverse; worker/OPcache без смешанной ревизии. Каждый сценарий использует собственные DB/datadir/profile/tmp/media/spool/lock/process ownership и квитанцию очистки.",
+      "owner": "Root release-интегратор; владелец/хостер target copy и runtime.",
+      "next": "После freeze конечного кандидата подготовить полный forward/inverse manifest и квитанцию уже существующей target-копии. До этого HOLD.",
+      "rollback_gate": "Synthetic FAIL/BLOCKED: сохранить факты, остановить дальнейшие шаги, очистить только свои объекты. Неизвестная принадлежность или остатки сохраняют BLOCKED. На Timeweb до допуска изменений нет; после будущего разрешённого отказа применяется только заранее принятый полный inverse."
+    }
+  ],
+  "execution_counts": {
+    "new_runs": 0,
+    "sql": 0,
+    "browser": 0,
+    "cgi": 0,
+    "Timeweb": 0,
+    "local_filesystem": 0,
+    "DeepSeek": 0,
+    "public_repository": 0,
+    "external_messages": 0,
+    "installations": 0
+  },
+  "parallel_allowed": "Independent source/hash/role/receipt reviews. Future mutation scenarios require distinct owned DB/datadir/profile/media/spool/locks; do not share ADSRC environment.",
+  "next_owner": "Root integrator for exact package review and release ordering; owner for GROWTH policy and Shop mapping; hoster for missing Timeweb runtime proofs.",
+  "evidence_read": {
+    "files": 18,
+    "full_git_blobs_exact": true,
+    "published_reference_pin_matches": 6,
+    "source_originals_outside_private_repo_read": 0,
+    "bot_travel_original_findings_scope": "Reused pinned private QA18 source review and source hashes; no new COPY repository access."
+  }
+}

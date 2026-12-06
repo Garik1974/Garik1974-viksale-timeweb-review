@@ -1,0 +1,98 @@
+{
+  "schema": "viksale.qa7417.routes-static-review/v1",
+  "status": "PASS",
+  "checked_utc": "2026-12-06T05:22:03.326005+00:00",
+  "runtime_executed": false,
+  "application_executed": false,
+  "database_started": false,
+  "browser_started": false,
+  "new_installations": 0,
+  "check_script_sha256": "353a3059ec48b40d41b35f756d862e286c3bd27ec978c3c13640bcb632cf2e69",
+  "checks": [
+    {
+      "check": "PYTHON_AST",
+      "path": "adsrc_worker.py",
+      "status": "PASS",
+      "sha256": "0ddaea39cbf7094f82c115372fcfeb818c47befb38b1e78cc4f87613d2b043d4"
+    },
+    {
+      "check": "PYTHON_AST",
+      "path": "browser_probe.py",
+      "status": "PASS",
+      "sha256": "248928722ce98683caf925ca5d7ae9bf6e14e1db80a18b445178b18b44db22ce"
+    },
+    {
+      "check": "PYTHON_AST",
+      "path": "environment/baseline_shop_runtime.py",
+      "status": "PASS",
+      "sha256": "f930388d9413cc9180b733900fd90f285400b4856a9732874582ced9ada78561"
+    },
+    {
+      "check": "JAVASCRIPT_PARSE_ONLY",
+      "status": "PASS",
+      "compiled": [
+        "HTTP_ACTION",
+        "CLICK_OBSERVER",
+        "TODAY_READY",
+        "DOM_SOURCE_CARD",
+        "CAPTURE_READ_HELPERS",
+        "LAYOUT_READY",
+        "CAPTURE_BEGIN",
+        "CAPTURE_END"
+      ],
+      "execution": false
+    },
+    {
+      "check": "CAPTURE_STRICT_BOUNDARY",
+      "status": "PASS",
+      "accepted_delta": 0.249,
+      "rejected_delta": 0.25,
+      "text_change_rejected": true
+    },
+    {
+      "check": "PNG_DIMENSION_FAILURE_WITHHOLDS_BYTES",
+      "status": "PASS",
+      "published_png_count": 0
+    },
+    {
+      "check": "SAFE_IMAGE_PERSISTED_BEFORE_STRICT_FAILURE",
+      "status": "PASS",
+      "blocking_reason_preserved": true,
+      "changed_field": "value",
+      "mock_browser_only": true
+    },
+    {
+      "check": "MOCKED_SELECT_ONLY_CORRELATION_AND_FAIL",
+      "status": "PASS",
+      "columns": 38,
+      "exact_owner_failure": true,
+      "unknown_text_redacted": true,
+      "database_started": false
+    },
+    {
+      "check": "TYPED_OUTCOME_AND_SAFE_API_DIAGNOSTICS",
+      "status": "PASS",
+      "semantic_mismatch": "FAIL_EXIT_1",
+      "infrastructure_capture_privacy": "BLOCKED_EXIT_2",
+      "full_network_value_withheld": true
+    },
+    {
+      "check": "COMPLETED_LOGIN_BOUNDARY_PRESERVES_EARLY_FAIL",
+      "status": "PASS",
+      "early_business_FAIL_requires_customer_one_staff_zero": true,
+      "PASS_requires_two_completed_logins_and_one_delivery_each": true,
+      "unexpected_or_duplicate_delivery_still_blocks": true
+    },
+    {
+      "check": "UNCHANGED_NATIVE_MAIL_OBSERVER",
+      "status": "PASS",
+      "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482"
+    },
+    {
+      "check": "EXACT_EIGHT_UPSTREAM_BYTES",
+      "status": "PASS",
+      "files": 8,
+      "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48"
+    }
+  ]
+}

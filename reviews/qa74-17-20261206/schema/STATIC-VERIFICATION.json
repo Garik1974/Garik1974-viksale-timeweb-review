@@ -1,0 +1,115 @@
+{
+  "schema": "viksale.qa7417.schema-static-verification/v1",
+  "status": "PASS",
+  "checked_utc": "2026-12-06T05:20:20.430607+00:00",
+  "checks": [
+    {
+      "name": "PYTHON_AST_PARSE_NO_IMPORT_OR_EXECUTION",
+      "status": "PASS"
+    },
+    {
+      "name": "HASH_00-users-account-type.sql",
+      "status": "PASS"
+    },
+    {
+      "name": "HASH_01-ads-historical.sql",
+      "status": "PASS"
+    },
+    {
+      "name": "HASH_02-lookups-test-fixture.sql",
+      "status": "PASS"
+    },
+    {
+      "name": "HASH_03-native-publication-tables.sql",
+      "status": "PASS"
+    },
+    {
+      "name": "HASH_04-legal-editions.sql",
+      "status": "PASS"
+    },
+    {
+      "name": "HASH_05-synthetic-inputs.sql",
+      "status": "PASS"
+    },
+    {
+      "name": "HASH_FIXTURE-INPUTS.json",
+      "status": "PASS"
+    },
+    {
+      "name": "EXACT_EIGHT_CREATE_TABLE_SCOPE",
+      "status": "PASS"
+    },
+    {
+      "name": "NO_ACT_OR_GROWTH_CREATE",
+      "status": "PASS"
+    },
+    {
+      "name": "NO_PRESEEDED_EVENT_INSERTS",
+      "status": "PASS"
+    },
+    {
+      "name": "EXACT_ORIGINAL_LEGAL_REFERENCE",
+      "status": "PASS"
+    },
+    {
+      "name": "LEGAL_BODY_NOT_DUPLICATED_IN_PACKAGE_SQL_OR_REPORTS",
+      "status": "PASS"
+    },
+    {
+      "name": "ADS_ONLY_HISTORICAL_NEXT_ID_OPTION_OMITTED",
+      "status": "PASS"
+    },
+    {
+      "name": "EXACT_P49_FIVE_COLUMNS_AND_TWO_TRIGGERS",
+      "status": "PASS"
+    },
+    {
+      "name": "EXACT_NATIVE_CREATE_vs_addad_drafts",
+      "status": "PASS"
+    },
+    {
+      "name": "EXACT_NATIVE_CREATE_vs_listing_ext",
+      "status": "PASS"
+    },
+    {
+      "name": "EXACT_NATIVE_CREATE_vs_dash_ad_src",
+      "status": "PASS"
+    },
+    {
+      "name": "MISSING_THRESHOLD_AND_CACHE_NOT_SEEDED",
+      "status": "PASS"
+    },
+    {
+      "name": "TERM_JSON_NUMBER_30",
+      "status": "PASS"
+    },
+    {
+      "name": "NO_USER_ROLE_OR_AUTH_POLICY_MUTATION",
+      "status": "PASS"
+    },
+    {
+      "name": "NATIVE_SCHEMA_IS_NOT_EXECUTED_IN_REVIEW",
+      "status": "PASS"
+    },
+    {
+      "name": "EXPECTED_METADATA_COLUMNS_MATCH_STATIC_DDL_89",
+      "status": "PASS"
+    },
+    {
+      "name": "EXPECTED_METADATA_INDEX_ENTRIES_MATCH_STATIC_DDL_33",
+      "status": "PASS"
+    }
+  ],
+  "sql_executed": false,
+  "application_executed": false,
+  "module_imported": false,
+  "servers_started": false,
+  "runtime_approval": "Root only; exactly one separately authorized ADSRC scenario",
+  "helper_sha256": "3e2f79bbc3ac31f083aabf95f63bacd608bbc5da1c3a3794be77cf1ada148546",
+  "expected_metadata_static_comparison": {
+    "column_records": 89,
+    "index_records": 33,
+    "mismatches": [],
+    "method": "Independent lexical parsing of pinned CREATE/ALTER declarations; no database or application execution"
+  }
+}

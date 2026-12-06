@@ -1,0 +1,108 @@
+{
+  "schema": "viksale.qa7417.prior-environment-reference/v1",
+  "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c3749d27758bce7a4e99c730b710dc6ee28d2b73/persistent-results/47595589351/QA7411-NO-INSTALL-CAPABILITIES.json",
+  "run_id": 47595589351,
+  "observed_started_utc": "2026-12-06T01:56:05.477015+00:00",
+  "observed_finished_utc": "2026-12-06T01:56:32.525434+00:00",
+  "capabilities": {
+    "status": "PASS",
+    "scope": "READ_ONLY_EXISTING_COMPONENTS_AND_PHP_CLI_ONLY",
+    "components": {
+      "php_cli": {
+        "path": "/usr/bin/php8.3",
+        "exists": true,
+        "version": "PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)"
+      },
+      "php_cgi": {
+        "path": "/usr/bin/php-cgi8.3",
+        "exists": true,
+        "version": "PHP 8.3.6 (cgi-fcgi) (built: Nov 18 2026 23:42:07)"
+      },
+      "mysql": {
+        "path": "/usr/bin/mysql",
+        "exists": true,
+        "version": "/usr/bin/mysql  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+      },
+      "mysqld": {
+        "path": "/usr/sbin/mysqld",
+        "exists": true,
+        "version": "/usr/sbin/mysqld  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))"
+      },
+      "openssl": {
+        "path": "/usr/bin/openssl",
+        "exists": true,
+        "version": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)"
+      },
+      "python": {
+        "path": "/usr/bin/python3",
+        "exists": true
+      },
+      "unshare": {
+        "path": "/usr/bin/unshare",
+        "exists": true
+      },
+      "ip": {
+        "path": "/usr/sbin/ip",
+        "exists": true
+      },
+      "chrome": {
+        "path": "/usr/bin/google-chrome",
+        "exists": true,
+        "version": "Google Chrome 158.0.8127.88"
+      },
+      "chromedriver": {
+        "path": "/usr/bin/chromedriver",
+        "exists": true,
+        "version": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})"
+      },
+      "Xvfb": {
+        "path": "/usr/bin/Xvfb",
+        "exists": true
+      },
+      "xvfb-run": {
+        "path": "/usr/bin/xvfb-run",
+        "exists": true
+      },
+      "xauth": {
+        "path": "/usr/bin/xauth",
+        "exists": true
+      }
+    },
+    "installations": 0,
+    "downloads": 0,
+    "services_started": 0,
+    "database_writes": 0,
+    "browser_launched": false,
+    "web_cgi_profile_tested": false,
+    "chrome_driver_session_tested": false,
+    "stage": "COMPLETE",
+    "php_explicit_ini_profile": {
+      "version": "8.3.6",
+      "sapi": "cli",
+      "required": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "sodium_secretbox": true
+    },
+    "image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    },
+    "python_version": "3.12.3"
+  },
+  "read_only_reference": true,
+  "new_run": false
+}

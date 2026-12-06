@@ -1,0 +1,282 @@
+{
+  "schema": "viksale.qa7417.frozen-package/v1",
+  "status": "ASSEMBLED_PENDING_INDEPENDENT_FINAL_REVIEW",
+  "package_path": "uploads/qa7417-checks-20261206-001/qa7417-input.zip",
+  "package_bytes": 294134,
+  "package_sha256": "2f8f816257efc366235a4d33e62401f6b7a6f6ae402c76af7ab39ec30eb9bf82",
+  "payload_members": 41,
+  "files": [
+    {
+      "path": "SOURCE-MAP.json",
+      "bytes": 7803,
+      "sha256": "db43ebc2b672bc26a30c98d3fdaf07a45cef73223110264668b64e8d9496c2c9",
+      "assigned_owner": "adsrc_chain"
+    },
+    {
+      "path": "adsrc_worker.py",
+      "bytes": 22041,
+      "sha256": "0ddaea39cbf7094f82c115372fcfeb818c47befb38b1e78cc4f87613d2b043d4",
+      "assigned_owner": "adsrc_chain"
+    },
+    {
+      "path": "browser_probe.py",
+      "bytes": 58104,
+      "sha256": "248928722ce98683caf925ca5d7ae9bf6e14e1db80a18b445178b18b44db22ce",
+      "assigned_owner": "adsrc_chain"
+    },
+    {
+      "path": "candidate/CANDIDATE-PINS.json",
+      "bytes": 29863,
+      "sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "candidate/admin2/assets/viksale-logo-text-293x88-light.png",
+      "bytes": 21173,
+      "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "candidate/admin2/assets/viksale-logo-text-293x88.png",
+      "bytes": 28332,
+      "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "candidate/api/v7/admin-dash.php",
+      "bytes": 29974,
+      "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "candidate/assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "candidate/js/vs-shop.min.js",
+      "bytes": 138610,
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "candidate/lib/VsPublicBrowse.php",
+      "bytes": 8187,
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "candidate/lib/dash/VsDashLegacy.php",
+      "bytes": 5808,
+      "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "environment/FULL-SOURCE-PINS.json",
+      "bytes": 23768,
+      "sha256": "5558bdbf697ff398159cdd987e814ca85a250524434c69f3ce7aa5cd62166417",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "environment/baseline_shop_runtime.py",
+      "bytes": 12344,
+      "sha256": "f930388d9413cc9180b733900fd90f285400b4856a9732874582ced9ada78561",
+      "assigned_owner": "adsrc_chain"
+    },
+    {
+      "path": "environment/customer-auth-ddl.sql",
+      "bytes": 4319,
+      "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "environment/linux_flow.py",
+      "bytes": 37547,
+      "sha256": "b9aa933a0ca8e579f30163cc8a177f7b33cc7e83b9229d865c0bb0c6393d85ac",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "environment/mail_preflight.php",
+      "bytes": 2493,
+      "sha256": "1be839cd66885cba6fd566fb25740f58544726ae10634afe43ee81871f345980",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "environment/mail_receiver.py",
+      "bytes": 5544,
+      "sha256": "a234a807912c02809bee295c2e62649f4c4e5a4c1b612ee5e12434610aca8b6a",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "environment/native-observer.php",
+      "bytes": 8860,
+      "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "environment/synthetic-fixture-supplement.sql",
+      "bytes": 1774,
+      "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "fixture/uploads/biz/p/qa32-sample.webp",
+      "bytes": 448,
+      "sha256": "9a63bb15d1775f2e25857a86b2daa8c0842f10c51eaf397149c28f76f3ae15d3",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "qa748_case_helpers.py",
+      "bytes": 21455,
+      "sha256": "184e7a80c25f03576bd559c427280b83c83aa0962c5190d56f64a41aa25a3dcf",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    },
+    {
+      "path": "reference/publication-consent.2026-10-10.txt",
+      "bytes": 7288,
+      "sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25",
+      "assigned_owner": "ORIGINAL_STATIC_LEGAL_REFERENCE"
+    },
+    {
+      "path": "schema/00-users-account-type.sql",
+      "bytes": 287,
+      "sha256": "05eb97dc960bf119420367ac18739dd9109f8e71257997be07f8117391148cf6",
+      "assigned_owner": "growth_chain"
+    },
+    {
+      "path": "schema/01-ads-historical.sql",
+      "bytes": 2599,
+      "sha256": "14b6fea66d000ab91dca4d00df905873853d72fa0ec1f4e7da7548a152ef6aed",
+      "assigned_owner": "growth_chain"
+    },
+    {
+      "path": "schema/02-lookups-test-fixture.sql",
+      "bytes": 1385,
+      "sha256": "e50dc99e4d426d024f70154ec18e85dd60a0d150b3ab209eb857a01146fa2444",
+      "assigned_owner": "growth_chain"
+    },
+    {
+      "path": "schema/03-native-publication-tables.sql",
+      "bytes": 3075,
+      "sha256": "58d98dffcb83b206d6368528e4749df02e895cdd352a4c4c1f5c8e50daed73e2",
+      "assigned_owner": "growth_chain"
+    },
+    {
+      "path": "schema/04-legal-editions.sql",
+      "bytes": 2050,
+      "sha256": "1a6b6805e41f63038ccabc46452b385a772bb4854128a95a0313d06709ccbb78",
+      "assigned_owner": "growth_chain"
+    },
+    {
+      "path": "schema/05-synthetic-inputs.sql",
+      "bytes": 815,
+      "sha256": "52ad51d920a0581fe133c696579b4a16740c5bd90e63cba53662c78d07453437",
+      "assigned_owner": "growth_chain"
+    },
+    {
+      "path": "schema/FIXTURE-INPUTS.json",
+      "bytes": 2409,
+      "sha256": "7a8adf93595dbcf788fcdd14cb6afd93166bb35a3162dc002ceb12dcb41cd5c1",
+      "assigned_owner": "growth_chain"
+    },
+    {
+      "path": "schema/INPUT-PRIVACY-CONTRACT.json",
+      "bytes": 2274,
+      "sha256": "cd81dc530e4ba382ad457f0078d8045c9b000fd50cd9e9f6cc1b453a7fe2c7ae",
+      "assigned_owner": "growth_chain"
+    },
+    {
+      "path": "schema/SCHEMA-CONTRACT.json",
+      "bytes": 41034,
+      "sha256": "1924d77e3ac375a20227d5771c55170dd63ae04ef0954ae039d90fff0de4fa38",
+      "assigned_owner": "growth_chain"
+    },
+    {
+      "path": "schema/schema_runtime.py",
+      "bytes": 23750,
+      "sha256": "3e2f79bbc3ac31f083aabf95f63bacd608bbc5da1c3a3794be77cf1ada148546",
+      "assigned_owner": "growth_chain"
+    },
+    {
+      "path": "sources/api/v7/addad_schemas.json",
+      "bytes": 17441,
+      "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914",
+      "assigned_owner": "adsrc_chain_EXACT_ORIGINAL"
+    },
+    {
+      "path": "sources/api/v7/lk-addad-legacy-lib.php",
+      "bytes": 52677,
+      "sha256": "1c00ac4a236f1e2ed357a86c0f767688b4cf064457d8f903d9c1782c245887f1",
+      "assigned_owner": "adsrc_chain_EXACT_ORIGINAL"
+    },
+    {
+      "path": "sources/api/v7/lk-addad.php",
+      "bytes": 6429,
+      "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223",
+      "assigned_owner": "adsrc_chain_EXACT_ORIGINAL"
+    },
+    {
+      "path": "sources/api/v7/lk-location.php",
+      "bytes": 33851,
+      "sha256": "10c9cf9ddbf8da82c52663c7b701357d2fadbfa3db160adc392cd6e2f0c0b58f",
+      "assigned_owner": "adsrc_chain_EXACT_ORIGINAL"
+    },
+    {
+      "path": "sources/lib/VsCitySuggest.php",
+      "bytes": 41212,
+      "sha256": "b1deabfcaa005d637e1b41cb434ca29c5e54e63a43e69ec940de100e389d75b7",
+      "assigned_owner": "adsrc_chain_EXACT_ORIGINAL"
+    },
+    {
+      "path": "sources/lib/listings/VsListingForm.php",
+      "bytes": 30637,
+      "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366",
+      "assigned_owner": "adsrc_chain_EXACT_ORIGINAL"
+    },
+    {
+      "path": "sources/lib/listings/VsListingPublish.php",
+      "bytes": 15508,
+      "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c",
+      "assigned_owner": "adsrc_chain_EXACT_ORIGINAL"
+    },
+    {
+      "path": "sources/lib/listings/VsListingRuntime.php",
+      "bytes": 2494,
+      "sha256": "f342b9e86bddbfbb1f70d940df084f478deeee69642872e17a5e611a6ab8b326",
+      "assigned_owner": "adsrc_chain_EXACT_ORIGINAL"
+    },
+    {
+      "path": "webdriver.py",
+      "bytes": 18998,
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+      "assigned_owner": "IMMUTABLE_QA7412_BASELINE"
+    }
+  ],
+  "root_files": [
+    {
+      "path": "uploads/qa7417-runtime-20261206-001/dispatch.py",
+      "bytes": 10065,
+      "sha256": "1af040ed6be509bd0e68f5dff971ef8539d603adb6bb13ab76df8d088681d95b"
+    },
+    {
+      "path": "uploads/qa7417-runtime-20261206-001/run_cases.py",
+      "bytes": 16834,
+      "sha256": "e7a09b7213c09642b7f973b53ced9f45cc1b8540d56e7e340a77341ff3ff68b0"
+    },
+    {
+      "path": ".github/workflows/qa7417-no-install.yml",
+      "bytes": 1235,
+      "sha256": "53abab9d05883105bf1c3d8e83e4d1b929d50b8d97df79ee9c79d891227ffc6c"
+    }
+  ],
+  "source_candidate": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "original_reference": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "base_141_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "extended_149_tree_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9",
+  "preparation_application_runs": 0,
+  "preparation_sql_executions": 0,
+  "new_product_edits": 0,
+  "installations": 0,
+  "Timeweb": "HOLD"
+}

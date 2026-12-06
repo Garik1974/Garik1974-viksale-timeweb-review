@@ -1,0 +1,132 @@
+{
+  "schema": "viksale.qa7417.schema-package-manifest/v1",
+  "status": "FROZEN_PREEXECUTION",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "files": [
+    {
+      "path": "00-users-account-type.sql",
+      "bytes": 287,
+      "sha256": "05eb97dc960bf119420367ac18739dd9109f8e71257997be07f8117391148cf6",
+      "scope": "RUNTIME_INPUT"
+    },
+    {
+      "path": "01-ads-historical.sql",
+      "bytes": 2599,
+      "sha256": "14b6fea66d000ab91dca4d00df905873853d72fa0ec1f4e7da7548a152ef6aed",
+      "scope": "RUNTIME_INPUT"
+    },
+    {
+      "path": "02-lookups-test-fixture.sql",
+      "bytes": 1385,
+      "sha256": "e50dc99e4d426d024f70154ec18e85dd60a0d150b3ab209eb857a01146fa2444",
+      "scope": "RUNTIME_INPUT"
+    },
+    {
+      "path": "03-native-publication-tables.sql",
+      "bytes": 3075,
+      "sha256": "58d98dffcb83b206d6368528e4749df02e895cdd352a4c4c1f5c8e50daed73e2",
+      "scope": "RUNTIME_INPUT"
+    },
+    {
+      "path": "04-legal-editions.sql",
+      "bytes": 2050,
+      "sha256": "1a6b6805e41f63038ccabc46452b385a772bb4854128a95a0313d06709ccbb78",
+      "scope": "RUNTIME_INPUT"
+    },
+    {
+      "path": "05-synthetic-inputs.sql",
+      "bytes": 815,
+      "sha256": "52ad51d920a0581fe133c696579b4a16740c5bd90e63cba53662c78d07453437",
+      "scope": "RUNTIME_INPUT"
+    },
+    {
+      "path": "FIXTURE-INPUTS.json",
+      "bytes": 2409,
+      "sha256": "7a8adf93595dbcf788fcdd14cb6afd93166bb35a3162dc002ceb12dcb41cd5c1",
+      "scope": "RUNTIME_INPUT"
+    },
+    {
+      "path": "GROWTH-READONLY.json",
+      "bytes": 6338,
+      "sha256": "308167c647a6f0fe89f0ef1203426ca45c6940004882e9f82866aeedf507d56b",
+      "scope": "REVIEW_ONLY"
+    },
+    {
+      "path": "INPUT-PRIVACY-CONTRACT.json",
+      "bytes": 2274,
+      "sha256": "cd81dc530e4ba382ad457f0078d8045c9b000fd50cd9e9f6cc1b453a7fe2c7ae",
+      "scope": "RUNTIME_INPUT"
+    },
+    {
+      "path": "README.md",
+      "bytes": 17690,
+      "sha256": "ddaccf05c101fac11254db52ad6fcdd6aa02445f268f7331be2ab01f7f50c8c9",
+      "scope": "REVIEW_ONLY"
+    },
+    {
+      "path": "SCHEMA-CONTRACT.json",
+      "bytes": 41034,
+      "sha256": "1924d77e3ac375a20227d5771c55170dd63ae04ef0954ae039d90fff0de4fa38",
+      "scope": "RUNTIME_INPUT"
+    },
+    {
+      "path": "STATIC-VERIFICATION.json",
+      "bytes": 2789,
+      "sha256": "0e66a4cae176f5948cf43c8893df6bce2c3a40f366623649bff6b1a13cffb6e2",
+      "scope": "REVIEW_ONLY"
+    },
+    {
+      "path": "schema_runtime.py",
+      "bytes": 23750,
+      "sha256": "3e2f79bbc3ac31f083aabf95f63bacd608bbc5da1c3a3794be77cf1ada148546",
+      "scope": "RUNTIME_INPUT"
+    }
+  ],
+  "runtime_files": [
+    "00-users-account-type.sql",
+    "01-ads-historical.sql",
+    "02-lookups-test-fixture.sql",
+    "03-native-publication-tables.sql",
+    "04-legal-editions.sql",
+    "05-synthetic-inputs.sql",
+    "SCHEMA-CONTRACT.json",
+    "FIXTURE-INPUTS.json",
+    "INPUT-PRIVACY-CONTRACT.json",
+    "schema_runtime.py"
+  ],
+  "review_only_files": [
+    "README.md",
+    "STATIC-VERIFICATION.json",
+    "GROWTH-READONLY.json"
+  ],
+  "excluded_analysis_directory": "source-readback/",
+  "separate_private_input": {
+    "type": "ORIGINAL_STATIC_LEGAL_REFERENCE",
+    "bundle_path": "reference/publication-consent.2026-10-10.txt",
+    "repository": "Garik1974/COPY-VikSale",
+    "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "path": "lib/listings/publication-consent.2026-10-10.txt",
+    "git_blob": "9bb054bf3115cdf1fb30f48b95bc0572530c8934",
+    "bytes": 7288,
+    "sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25",
+    "source_analysis_copy": "source-readback/publication-consent.2026-10-10.txt",
+    "copy_to_webroot": false,
+    "included_in_native_product_source_count": false,
+    "receipt_exports": [
+      "type",
+      "version",
+      "bytes",
+      "sha256",
+      "memory_only_statement_sha256"
+    ],
+    "body_may_contain_original_operator_contact_constants": true,
+    "all_source_constants_fictional_claim": false,
+    "approved_parent_resolution": "Preserve QA74-15 canonical edition and its guards; no substitute text, hash, new edition, or body in reports/SQL files",
+    "allowed_file_modes": [
+      "0400",
+      "0600"
+    ]
+  },
+  "prepared_without_sql_or_application_execution": true
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "viksale.qa7417.file-ownership/v1",
+  "root": "qa74-17",
+  "owners": {
+    "schema/": "growth_chain",
+    "routes/": "adsrc_chain",
+    "review/": "act_chain",
+    "integration/": "root"
+  },
+  "product_source_modification_allowed": false,
+  "original_candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "integration_policy": "Root copies frozen assigned-owner outputs into integration package; only assigned owner edits originals."
+}

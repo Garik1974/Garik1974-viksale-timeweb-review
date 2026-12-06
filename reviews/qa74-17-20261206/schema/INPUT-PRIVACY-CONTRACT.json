@@ -1,0 +1,61 @@
+{
+  "schema": "viksale.qa7417.input-privacy-contract/v1",
+  "source_readback": "Analysis only; exclude entire schema/source-readback from executable/review publication",
+  "synthetic_runtime_records": [
+    "accounts",
+    "categories",
+    "geography",
+    "draft",
+    "publication",
+    "consent event",
+    "source event"
+  ],
+  "static_reference": {
+    "type": "ORIGINAL_STATIC_LEGAL_REFERENCE",
+    "bundle_path": "reference/publication-consent.2026-10-10.txt",
+    "repository": "Garik1974/COPY-VikSale",
+    "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+    "path": "lib/listings/publication-consent.2026-10-10.txt",
+    "git_blob": "9bb054bf3115cdf1fb30f48b95bc0572530c8934",
+    "bytes": 7288,
+    "sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25",
+    "source_analysis_copy": "source-readback/publication-consent.2026-10-10.txt",
+    "copy_to_webroot": false,
+    "included_in_native_product_source_count": false,
+    "receipt_exports": [
+      "type",
+      "version",
+      "bytes",
+      "sha256",
+      "memory_only_statement_sha256"
+    ],
+    "body_may_contain_original_operator_contact_constants": true,
+    "all_source_constants_fictional_claim": false,
+    "approved_parent_resolution": "Preserve QA74-15 canonical edition and its guards; no substitute text, hash, new edition, or body in reports/SQL files",
+    "allowed_file_modes": [
+      "0400",
+      "0600"
+    ]
+  },
+  "public_report_allowlist": [
+    "revision/path/hash/bytes of source",
+    "synthetic approved IDs",
+    "bounded aggregate counts",
+    "strict comparison/status receipts",
+    "native masked synthetic display name and one-use masked network prefix in selected crop"
+  ],
+  "never_export": [
+    "password",
+    "OTP",
+    "cookie",
+    "CSRF token",
+    "session ID",
+    "salt",
+    "DB credential",
+    "full network HMAC",
+    "raw IP",
+    "private legal body or its hex/base64",
+    "whole page screenshots or database dumps"
+  ],
+  "static_constant_exception": "Canonical publication-consent text may contain real original operator details. It is an unchanged legal source constant, not fictional customer data. It is supplied once as an explicitly typed private input reference and never copied to webroot or result artifacts."
+}

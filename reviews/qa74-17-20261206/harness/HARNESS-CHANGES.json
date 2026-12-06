@@ -1,0 +1,146 @@
+{
+  "schema": "viksale.qa7417.routes-harness-changes/v1",
+  "status": "FROZEN_STATIC_REVIEW_ONLY_NOT_EXECUTED",
+  "application_execution": false,
+  "database_started": false,
+  "browser_started": false,
+  "installations": 0,
+  "timeweb_requests": 0,
+  "base_candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "base_141_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "extended_149_native_tree_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9",
+  "base_native_files_changed": 0,
+  "exact_original_files_added_to_disposable_runtime": 8,
+  "runtime_source_count_with_unchanged_synthetic_media": 150,
+  "runtime_bundle_files": [
+    {
+      "path": "adsrc_worker.py",
+      "bytes": 22041,
+      "sha256": "0ddaea39cbf7094f82c115372fcfeb818c47befb38b1e78cc4f87613d2b043d4"
+    },
+    {
+      "path": "browser_probe.py",
+      "bytes": 58104,
+      "sha256": "248928722ce98683caf925ca5d7ae9bf6e14e1db80a18b445178b18b44db22ce"
+    },
+    {
+      "path": "environment/baseline_shop_runtime.py",
+      "bytes": 12344,
+      "sha256": "f930388d9413cc9180b733900fd90f285400b4856a9732874582ced9ada78561"
+    },
+    {
+      "path": "SOURCE-MAP.json",
+      "bytes": 7803,
+      "sha256": "db43ebc2b672bc26a30c98d3fdaf07a45cef73223110264668b64e8d9496c2c9"
+    }
+  ],
+  "review_only_files": [
+    {
+      "path": "STATIC-CHECKS.py",
+      "bytes": 10863,
+      "sha256": "353a3059ec48b40d41b35f756d862e286c3bd27ec978c3c13640bcb632cf2e69"
+    },
+    {
+      "path": "STATIC-REVIEW.json",
+      "bytes": 2883,
+      "sha256": "fee40c2782a7fbae580b42a2fabe78046ca55d6aa01143126d0db18eac76da1f"
+    }
+  ],
+  "baseline_harness_delta": {
+    "path": "environment/baseline_shop_runtime.py",
+    "old_sha256": "d3284bb2580705fa358516edb040f054c2c35b1d37f09e687e5113023e8ecf97",
+    "new_sha256": "f930388d9413cc9180b733900fd90f285400b4856a9732874582ced9ada78561",
+    "change": "Only __enter__ allocation: validate owned canonical uid0 mode0700 root and allocate qa7417-runtime-* below it.",
+    "unchanged_methods_except_allocation": "all; selected linux_flow.start_gateway unchanged; unused old lighttpd start_site is not called",
+    "unified_diff": [
+      "--- accepted-baseline",
+      "+++ qa7417-owned-allocation",
+      "@@ -65,7 +65,15 @@",
+      "     def __enter__(self):",
+      "         if os.name != 'posix' or not Path('/proc').is_dir() or os.geteuid() != 0:",
+      "             raise RuntimeFailure('DISPOSABLE_LINUX_ROOT_REQUIRED')",
+      "-        self.private_dir = Path(tempfile.mkdtemp(prefix='qa743-shop-', dir='/tmp')).resolve()",
+      "+        owned_text = os.environ.get('QA7417_OWNED_ROOT', '')",
+      "+        owned = Path(owned_text)",
+      "+        if (not owned.is_absolute() or owned.is_symlink() or not owned.is_dir()",
+      "+                or owned.resolve() != owned or owned.name != 'runtime'",
+      "+                or not re.fullmatch(r'qa743-shop-qa7417-owned-[A-Za-z0-9_-]+', owned.parent.name)",
+      "+                or owned.parent.parent != Path('/tmp') or owned.parent.is_symlink()",
+      "+                or owned.stat().st_uid != os.geteuid() or owned.stat().st_mode & 0o777 != 0o700):",
+      "+            raise RuntimeFailure('QA7417_OWNED_RUNTIME_ROOT_REQUIRED')",
+      "+        self.private_dir = Path(tempfile.mkdtemp(prefix='qa7417-runtime-', dir=owned)).resolve()",
+      "         self.private_dir.chmod(0o700)",
+      "         self.app_root = self.private_dir / 'app'",
+      "         self.app_root.mkdir(mode=0o700)"
+    ]
+  },
+  "native_observer": {
+    "sha256": "1697a879c65b3e47302f158da9161440c9cc5289e12e5ed5c4160aaa4370e482",
+    "unchanged": true,
+    "copy_override_required": false
+  },
+  "new_harness": {
+    "adsrc_worker.py": [
+      "owned root/XAUTHORITY gates",
+      "exact141+8 source attachment",
+      "private VS_CACHE_DIR in config and CGI/CLI environment",
+      "accepted seller login then staff login after source correlation",
+      "prepare/verify schema contract",
+      "source/policy/mail postconditions",
+      "safe export and owned cleanup",
+      "typed FAIL/BLOCKED exit mapping",
+      "exact safe PRE_RECEIPT reason without raw exceptions",
+      "completed-login delivery boundary keeps early semantic FAIL; PASS still requires exact1+1",
+      "legal reference used boolean follows actual assembly receipt"
+    ],
+    "browser_probe.py": [
+      "one native schema GET",
+      "one browser native draft POST",
+      "one browser native publish POST",
+      "SELECT-only exact event/owner/consent/location correlation",
+      "existing writer include trace",
+      "first natural P59 Today request",
+      "separate UID and network SQL/API/DOM comparison",
+      "safe native card crop with strict 0.25px guard",
+      "diagnostic image persistence before failure",
+      "no retry or writer substitution"
+    ]
+  },
+  "outcomes": {
+    "PASS": "completed single native chain plus postconditions and cleanup",
+    "FAIL": "successful native operations with factual semantic mismatch",
+    "BLOCKED": "infrastructure, schema, auth, source integrity, privacy, capture or cleanup boundary failure",
+    "exit": {
+      "PASS": 0,
+      "FAIL": 1,
+      "BLOCKED": 2
+    }
+  },
+  "canonical_reference": {
+    "classification": "ORIGINAL_STATIC_LEGAL_REFERENCE",
+    "path": "reference/publication-consent.2026-10-10.txt",
+    "bytes": 7288,
+    "sha256": "9753c61cc44817ef6c1a4fad7fa4a473ee884d1194001c3875275ac830506f25",
+    "runtime_webroot": false,
+    "result_body_export": false,
+    "fictional": false
+  },
+  "output_allowlist": [
+    "QA7417-ADSRC.json",
+    "ADSRC-NATIVE-RESULT.json",
+    "ADSRC-source-card-before.png",
+    "ADSRC-source-card-after.png",
+    "ADSRC-source-card-readiness-before.png",
+    "ADSRC-source-card-readiness-after.png"
+  ],
+  "static_checks_receipt": "STATIC-REVIEW.json",
+  "non_claims": [
+    "No runtime result yet",
+    "No native UI add-ad form exercised",
+    "No moderation approval",
+    "No Timeweb acceptance",
+    "No ACT or GROWTH repetition",
+    "No missing QA74-15 standalone report invented"
+  ],
+  "freeze_revision": "2_POST_REVIEW_PRE_RECEIPT_AND_EARLY_FAIL_BOUNDARY"
+}

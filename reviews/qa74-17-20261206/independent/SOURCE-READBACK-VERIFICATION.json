@@ -1,0 +1,88 @@
+{
+  "schema": "qa7417-independent-source-readback/v1",
+  "status": "PASS_SOURCE_BYTES_ONLY",
+  "checked_at_utc": "2026-12-06T05:12:27.911203+00:00",
+  "upstream_ref": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "base_ref": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "base_files": 141,
+  "base_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "additions": [
+    {
+      "source": "lib/listings/VsListingRuntime.php",
+      "runtime_destination": "public_html/lib/listings/VsListingRuntime.php",
+      "bytes": 2494,
+      "sha256": "f342b9e86bddbfbb1f70d940df084f478deeee69642872e17a5e611a6ab8b326",
+      "git_blob_sha": "a2a8ede60061837f8a4ad770ce9cf515efc3c41e",
+      "fresh_remote_blob_matches": true,
+      "absent_in_base141": true
+    },
+    {
+      "source": "api/v7/lk-addad.php",
+      "runtime_destination": "public_html/api/v7/lk-addad.php",
+      "bytes": 6429,
+      "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223",
+      "git_blob_sha": "a4db8241a49453f6ec3dfad28ed25928f3f0de68",
+      "fresh_remote_blob_matches": true,
+      "absent_in_base141": true
+    },
+    {
+      "source": "lib/listings/VsListingForm.php",
+      "runtime_destination": "public_html/lib/listings/VsListingForm.php",
+      "bytes": 30637,
+      "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366",
+      "git_blob_sha": "e97c071d51e304a3f53f30f4f3be066854256435",
+      "fresh_remote_blob_matches": true,
+      "absent_in_base141": true
+    },
+    {
+      "source": "lib/listings/VsListingPublish.php",
+      "runtime_destination": "public_html/lib/listings/VsListingPublish.php",
+      "bytes": 15508,
+      "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c",
+      "git_blob_sha": "717726dadff788bce90693bd53e20c35fef0f8aa",
+      "fresh_remote_blob_matches": true,
+      "absent_in_base141": true
+    },
+    {
+      "source": "api/v7/lk-addad-legacy-lib.php",
+      "runtime_destination": "public_html/api/v7/lk-addad-legacy-lib.php",
+      "bytes": 52677,
+      "sha256": "1c00ac4a236f1e2ed357a86c0f767688b4cf064457d8f903d9c1782c245887f1",
+      "git_blob_sha": "c4c8f919e38385508b51c11593b32c1ffe486d4d",
+      "fresh_remote_blob_matches": true,
+      "absent_in_base141": true
+    },
+    {
+      "source": "api/v7/lk-location.php",
+      "runtime_destination": "public_html/api/v7/lk-location.php",
+      "bytes": 33851,
+      "sha256": "10c9cf9ddbf8da82c52663c7b701357d2fadbfa3db160adc392cd6e2f0c0b58f",
+      "git_blob_sha": "c32c8148e86f7aaf7ece5cb23b1c252956b68b76",
+      "fresh_remote_blob_matches": true,
+      "absent_in_base141": true
+    },
+    {
+      "source": "lib/VsCitySuggest.php",
+      "runtime_destination": "public_html/lib/VsCitySuggest.php",
+      "bytes": 41212,
+      "sha256": "b1deabfcaa005d637e1b41cb434ca29c5e54e63a43e69ec940de100e389d75b7",
+      "git_blob_sha": "42f144c34446bbe0cb2bd58d86815eb1cda6201b",
+      "fresh_remote_blob_matches": true,
+      "absent_in_base141": true
+    },
+    {
+      "source": "api/v7/addad_schemas.json",
+      "runtime_destination": "public_html/api/v7/addad_schemas.json",
+      "bytes": 17441,
+      "sha256": "04c5a8650ff1a1c2ac89457d03bd9169a8bc2d86ce08399ac46af9708fa40914",
+      "git_blob_sha": "6a20bf23d31403bb6b9c081b5b0bd0ee957d09ec",
+      "fresh_remote_blob_matches": true,
+      "absent_in_base141": true
+    }
+  ],
+  "extended_native_files": 149,
+  "extended_native_tree_sha256": "c82f3017d66bb0592977221d8a80f93d9de7849354ffffec3d6257992bd137f9",
+  "synthetic_media_outside_native_tree": 1,
+  "runtime_invocations": 0,
+  "limit": "Static source bytes and manifest composition only; source route/DDL/runtime outcome requires the sole authorized run."
+}

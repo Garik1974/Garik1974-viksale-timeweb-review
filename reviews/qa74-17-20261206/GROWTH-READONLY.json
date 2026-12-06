@@ -1,0 +1,116 @@
+{
+  "schema": "viksale.qa7417.growth-readonly-preservation/v1",
+  "status": "BLOCKED",
+  "task_scope": "Known artifacts and unchanged pinned source only; no GROWTH scenario authorized or executed",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "source_chain_evidence": {
+    "checked_at_utc": "2026-12-06T00:35:53.846627+00:00",
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/faa78a3097c5f0344766952befcdf0f6eee362c1/reviews/qa74-12-20261206/QA7411-OPEN-INPUTS-SOURCE.json",
+    "status": "GROWTH-01 BLOCKED / new_runtime NOT_RUN",
+    "raw_reviewed_chain_names_are_index_entries_not_new_runtime_evidence": [
+      {
+        "path": "qa74-11/growth/CHAIN.json",
+        "bytes": 26155,
+        "sha256": "9ba6166803bf2296a12f666abd1e8c4669f6915f2e339e8e79dd907da9f2d149"
+      },
+      {
+        "path": "qa74-11/growth/CANDIDATE-SCAN.json",
+        "bytes": 10714,
+        "sha256": "ec556220691667bb1b6451d022f7592548665dac25f5c1c573023c9d1aa6fc96"
+      }
+    ]
+  },
+  "current_candidate_missing_originals": [
+    {
+      "path": "assets/js/vs-stat.min.js",
+      "present_in_candidate": false,
+      "original_available_at": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/assets/js/vs-stat.min.js"
+    },
+    {
+      "path": "public/st.php",
+      "present_in_candidate": false,
+      "original_available_at": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/public/st.php"
+    },
+    {
+      "path": "lib/growth/Core.php",
+      "present_in_candidate": false,
+      "original_available_at": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Core.php"
+    },
+    {
+      "path": "lib/growth/Stat.php",
+      "present_in_candidate": false,
+      "original_available_at": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Stat.php"
+    },
+    {
+      "path": "lib/growth/Social.php",
+      "present_in_candidate": false,
+      "original_available_at": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Social.php"
+    },
+    {
+      "path": "lib/growth/Yandex.php",
+      "present_in_candidate": false,
+      "original_available_at": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/lib/growth/Yandex.php"
+    },
+    {
+      "path": "cron/_boot.php",
+      "present_in_candidate": false,
+      "original_available_at": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/cron/_boot.php"
+    },
+    {
+      "path": "cron/growth-stat.php",
+      "present_in_candidate": false,
+      "original_available_at": "https://github.com/Garik1974/COPY-VikSale/blob/00d76fdd0c078e675ad673cdfffe02339e819c48/cron/growth-stat.php"
+    }
+  ],
+  "required_inputs": [
+    {
+      "id": "NATIVE_BINDING",
+      "required": "Accepted bootstrap/library load + rendered meta[name=vs-st] and native tracker + actual analytics consent producer + same-origin POST /st route to public/st.php. Current candidate binding absent."
+    },
+    {
+      "id": "LEGITIMATE_BROWSER_RECEIVER",
+      "required": "Evidence using unchanged navigator.webdriver/UA/bot filters, canonical exact Origin https://cc131013.tw1.ru bound only to a private fixture. No already accepted such binding is established by known module receipts. 204 alone does not prove append."
+    },
+    {
+      "id": "PRIVATE_SPOOL_AND_SETTINGS",
+      "required": "Shared existing owned out-of-webroot VS_STAT_DIR; matching >=32-byte VS_STAT_KEY in the separate HTTP receiver and application/cron environments; exact fresh native token, collect.on/full/cap conditions; feature.growth.stat/stat_collect/stat_time; accepted cv:1 event append receipt with consent-derived vh, not a forged browser c flag."
+    },
+    {
+      "id": "NATIVE_FULL_CRON_SCOPE",
+      "required": "Finite native _boot/Core/Social/Yandex/Stat dependencies and DB/config, CLI/spool lock/closed-minute lifecycle, cleanup/optional user-rollup branches and schema receipts; eight aggregation CREATE blocks alone do not prove full cron."
+    },
+    {
+      "id": "END_TO_END_RECEIPT",
+      "required": "Same native event -> receiver append -> native aggregate vsg_stat_day/_consented -> configured P59 avg_time_sec SQL/API/DOM and data_status, with privacy/cleanup receipts."
+    }
+  ],
+  "existing_reusable_module_evidence": {
+    "run_id": 47584248654,
+    "positive_native_time_utc": "2026-12-05T23:47:55Z",
+    "primary_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-positive/NATIVE-METRIC-CASE.json",
+    "wrapper_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/QA7410-EXECUTION.json",
+    "fixture_plan_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c29b64f74c22d48e76c36bba3b5cb381f42616b5/reviews/qa74-9-20261206/metrics/ISOLATED-TEST-PLAN.json",
+    "schema_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/faa78a3097c5f0344766952befcdf0f6eee362c1/reviews/qa74-10-20261206/metrics/inputs/SCHEMA-BLOCKS.json",
+    "schema_sha256": "54c1c234aef432c395b2c24982c4f48d9c303c01ccf941e783ba2fbc2e3fd7d1",
+    "scope": "Synthetic JSONL spool -> unchanged vsgStatAggregate -> unchanged vsdAverageTime; not browser, consent, public receiver, full cron, API or DOM",
+    "positive_expected_observed": {
+      "cohort_seconds": 180,
+      "cohort_visitors": 2,
+      "average_seconds": 90
+    },
+    "module_primary_candidate_tree": "62e6393008120c15c99452a866ebab237f3404714229ed76ba2d2001ffc4abf3",
+    "current_candidate_acceptance": false,
+    "static_reuse_basis": "Native Core/Stat and downstream reader pins match prior module sources; this does not add their missing deployment/binding to candidate869d"
+  },
+  "operations": {
+    "new_growth_runs": 0,
+    "new_act_runs": 0,
+    "growth_schema_executions": 0,
+    "growth_events": 0,
+    "cron_executions": 0,
+    "timeweb_requests": 0,
+    "installations": 0
+  },
+  "Timeweb": "HOLD"
+}

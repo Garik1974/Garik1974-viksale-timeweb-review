@@ -1,0 +1,51 @@
+{
+  "schema": "qa7421.package-build-receipt/v1",
+  "status": "PREPARED_FOR_INDEPENDENT_ACCEPTANCE",
+  "observed_utc": "2026-12-06T08:41:58Z",
+  "environment": "ordinary Chat; GitHub private connector and in-memory JS only",
+  "base": "529fb291db956c50b9224a376fd049ed77b1b5e1",
+  "previous_review_commit": "561a736e7215ff8098cf1d0908103b050c57b691",
+  "manifest_sha256": "4d9dd12fce6f2a9d24834b6468494b0a4be50d29b852517d3eef09e88397d319",
+  "request_sha256": "ae40d1d1127eec8ba7d33847fefc55d099b4797c2787f35cd028c80edae083c6",
+  "inputs": 61,
+  "runtime_members": 50,
+  "source_extraction": {
+    "qa17_zip_bytes": 294134,
+    "qa17_zip_sha256": "2f8f816257efc366235a4d33e62401f6b7a6f6ae402c76af7ab39ec30eb9bf82",
+    "qa17_members": 42,
+    "manifest_members_verified": 41,
+    "commerce_members": 83,
+    "native_runtime_bytes": 23917,
+    "native_runtime_sha256": "e7cc2d252c699f13ac432beb4a324184a20c058a8a5a750184ad1dc92cfcee80",
+    "method": "in-memory JS raw-deflate decoding and SHA256; no filesystem or code execution"
+  },
+  "current_fix_list": [
+    "source_hash_bytes8",
+    "exact stale descriptor supersession paths",
+    "immutable Git package+independent acceptance contents bound to manifest",
+    "PID/start/netns/PGRP/SID/UID and pidfd namespace signal guards",
+    "actual removal counts, no claimed deletion when blocked",
+    "private checkout/package ancestor and caller ownership checks",
+    "bounded pre-receipt failure projection",
+    "Xvfb own global-path metadata/absence receipt and unchanged shared parent",
+    "guard baseline close before own filesystem deletion",
+    "source package inputs readback after future workload"
+  ],
+  "limits": {
+    "Python_parser_executions": 0,
+    "SQL_executions": 0,
+    "browser_executions": 0,
+    "CGI_executions": 0,
+    "shell_calls": 0,
+    "local_sandbox_calls": 0,
+    "DeepSeek_calls": 0,
+    "public_repository_calls": 0,
+    "workflow_dispatches": 0,
+    "branch_updates": 0,
+    "product_file_edits": 0,
+    "Timeweb_calls": 0
+  },
+  "future_request_execution_authorized": false,
+  "independent_final_acceptance": "PENDING_NEW_REVIEW",
+  "timeweb": "HOLD"
+}

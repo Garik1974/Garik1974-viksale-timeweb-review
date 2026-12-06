@@ -1,0 +1,453 @@
+{
+  "schema": "viksale.qa7419.independent-postrun-review/v1",
+  "status": "PASS",
+  "diagnostic_outcome": "PASS",
+  "reviewed_msk": "2026-12-06T10:11:42.538591+03:00",
+  "reviewer": "/root/qa19_verify",
+  "run": {
+    "id": 47621420411,
+    "head_sha": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31",
+    "status": "completed",
+    "conclusion": "success",
+    "run_attempt": 1,
+    "workflow_id": 442753067,
+    "created_at": "2026-12-06T07:09:13Z",
+    "run_started_at": "2026-12-06T07:09:13Z",
+    "updated_at": "2026-12-06T07:09:32Z",
+    "html_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47621420411"
+  },
+  "result_commit": "278f19f41588522ce85da10ac56d43cb6b7b3c88",
+  "preparation_commit": "82548abddf4549292bdc46b7cbaec9dd94eaac0b",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "environment": "EXISTING_UBUNTU_NATIVE_HEADED_CHROME_XVFB_LOOPBACK_NAMESPACE",
+  "observed_started_msk": "2026-12-06T10:09:22.327000+03:00",
+  "observed_finished_msk": "2026-12-06T10:09:26.015255+03:00",
+  "checks": {
+    "all_nine_git_blobs_exact": true,
+    "manifest_six_files_and_34076_bytes": true,
+    "all_manifest_bytes_and_sha256_exact": true,
+    "manifest_no_artifact_only_or_excluded": true,
+    "single_workflow_attempt_with_exact_head": true,
+    "all_worker_coordinator_dispatch_summary_agree_pass": true,
+    "all_checkout_candidate_pins_exact": true,
+    "input_hashes_exact_before_after": true,
+    "one_invocation_worker_session": true,
+    "exit_codes_zero_no_overall_timeout": true,
+    "installed_image_and_versions_exact": true,
+    "phase_checkpoint_matches_primary": true,
+    "one_successful_new_session": true,
+    "five_native_cdp_commands_pass": true,
+    "navigation_dom_delete_pass": true,
+    "dom_exact_own_blank_with_native_automation": true,
+    "short_paths_measured_and_owned": true,
+    "external_routes_and_forwarding_zero": true,
+    "credential_free_environment": true,
+    "product_sql_timeweb_notifications_payments_installs_zero": true,
+    "other_acceptance_tests_not_repeated": true,
+    "safe_log_not_raw_exported": true,
+    "worker_cleanup_pass": true,
+    "coordinator_cleanup_pass": true,
+    "output_owner_returned_and_primary_chain_exact": true,
+    "timeweb_hold_preserved": true
+  },
+  "files": [
+    {
+      "name": "README.md",
+      "path": "persistent-results/47621420411/README.md",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/278f19f41588522ce85da10ac56d43cb6b7b3c88/persistent-results/47621420411/README.md",
+      "bytes": 682,
+      "sha256": "9db8606938b7daf864e11a34e1007363cd99e0892ed3b2a4b771801e20e9f80d",
+      "git_blob": "1266b65b7dc4b0c0294c2e99fd37efd3b9c38f5c",
+      "git_blob_exact": true
+    },
+    {
+      "name": "RUN_STATE.json",
+      "path": "persistent-results/47621420411/RUN_STATE.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/278f19f41588522ce85da10ac56d43cb6b7b3c88/persistent-results/47621420411/RUN_STATE.json",
+      "bytes": 284,
+      "sha256": "6809487eff4f233227d1bc3e855157d6848d15ca51339bca189d2795baf221c9",
+      "git_blob": "da34b34d18d085cf514f24667363f7307a3808e4",
+      "git_blob_exact": true
+    },
+    {
+      "name": "summary.md",
+      "path": "persistent-results/47621420411/summary.md",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/278f19f41588522ce85da10ac56d43cb6b7b3c88/persistent-results/47621420411/summary.md",
+      "bytes": 40,
+      "sha256": "ec660513a9fd3ab9d0555fd02c75dce6c8b3aadaacd652b4a1f9cfc9a9f6836b",
+      "git_blob": "54be1354ad59bdc7a07f4fe7ca8b9b9ad5980fcb",
+      "git_blob_exact": true
+    },
+    {
+      "name": "summary.json",
+      "path": "persistent-results/47621420411/summary.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/278f19f41588522ce85da10ac56d43cb6b7b3c88/persistent-results/47621420411/summary.json",
+      "bytes": 75,
+      "sha256": "b0a9f72491fc913205118b4624219ed873d5b86c7469c17fb11d72e0f8901dda",
+      "git_blob": "7373fe38757a82a2f3bee83e4183dad36de737ab",
+      "git_blob_exact": true
+    },
+    {
+      "name": "PERSISTENCE_MANIFEST.json",
+      "path": "persistent-results/47621420411/PERSISTENCE_MANIFEST.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/278f19f41588522ce85da10ac56d43cb6b7b3c88/persistent-results/47621420411/PERSISTENCE_MANIFEST.json",
+      "bytes": 1642,
+      "sha256": "0e4372cb1d3efb2f08c5b8c43c0f946c4cc010272ad94bfa3ae5533346cfa73e",
+      "git_blob": "e6e02f748030a63c73c262a4c6e966494dbb4647",
+      "git_blob_exact": true
+    },
+    {
+      "name": "QA7419-BROWSER.json",
+      "path": "persistent-results/47621420411/QA7419-BROWSER.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/278f19f41588522ce85da10ac56d43cb6b7b3c88/persistent-results/47621420411/QA7419-BROWSER.json",
+      "bytes": 22018,
+      "sha256": "5fc20f34e5fb39e7d0af9d50fdee6dc1d55d89bd95df5b8890d62e806ee7f3a8",
+      "git_blob": "88325563d1be8df7702fcb1f391289f4d5e260b5",
+      "git_blob_exact": true
+    },
+    {
+      "name": "QA7419-BROWSER-EXECUTION.json",
+      "path": "persistent-results/47621420411/QA7419-BROWSER-EXECUTION.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/278f19f41588522ce85da10ac56d43cb6b7b3c88/persistent-results/47621420411/QA7419-BROWSER-EXECUTION.json",
+      "bytes": 3833,
+      "sha256": "baa1a495138f33bd291d82bc52974230859bbe17a092ba5f3f0136077b497f81",
+      "git_blob": "8516b573c859cb37771e4c239f9fa7bdeef7e458",
+      "git_blob_exact": true
+    },
+    {
+      "name": "QA7419-BROWSER-PHASES.json",
+      "path": "persistent-results/47621420411/QA7419-BROWSER-PHASES.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/278f19f41588522ce85da10ac56d43cb6b7b3c88/persistent-results/47621420411/QA7419-BROWSER-PHASES.json",
+      "bytes": 4379,
+      "sha256": "b76d8330c7a44b362a4daea6eb3b035b8d4199586c0478f93930c6b586808263",
+      "git_blob": "d66d57e297a3cc495fe18cbf5f1704cb45f4ef05",
+      "git_blob_exact": true
+    },
+    {
+      "name": "QA7419-NO-INSTALL-CAPABILITIES.json",
+      "path": "persistent-results/47621420411/QA7419-NO-INSTALL-CAPABILITIES.json",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/278f19f41588522ce85da10ac56d43cb6b7b3c88/persistent-results/47621420411/QA7419-NO-INSTALL-CAPABILITIES.json",
+      "bytes": 3731,
+      "sha256": "3a8cc91d57c907f7a66c4a339819e79c3c698612e572ca24f6bd4164aab518f2",
+      "git_blob": "c2bb0bb495e04b52b1f8208482e70373a066924f",
+      "git_blob_exact": true
+    }
+  ],
+  "manifest_checks": [
+    {
+      "path": "QA7419-BROWSER-EXECUTION.json",
+      "bytes_exact": true,
+      "sha256_exact": true
+    },
+    {
+      "path": "QA7419-BROWSER-PHASES.json",
+      "bytes_exact": true,
+      "sha256_exact": true
+    },
+    {
+      "path": "QA7419-BROWSER.json",
+      "bytes_exact": true,
+      "sha256_exact": true
+    },
+    {
+      "path": "QA7419-NO-INSTALL-CAPABILITIES.json",
+      "bytes_exact": true,
+      "sha256_exact": true
+    },
+    {
+      "path": "summary.json",
+      "bytes_exact": true,
+      "sha256_exact": true
+    },
+    {
+      "path": "summary.md",
+      "bytes_exact": true,
+      "sha256_exact": true
+    }
+  ],
+  "phases": [
+    {
+      "phase": "CHROMEDRIVER_SPAWN",
+      "started_utc": "2026-12-06T07:09:22.792562+00:00",
+      "status": "PASS",
+      "observation": "Constructor entered; PID/readiness independently confirmed below",
+      "process_created": true,
+      "finished_utc": "2026-12-06T07:09:22.811260+00:00",
+      "duration_ms": 18.698
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T07:09:22.811279+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T07:09:22.812326+00:00",
+      "duration_ms": 0.735
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T07:09:22.852812+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "reason": "BOUNDED_DIAGNOSTIC_FAILURE",
+      "finished_utc": "2026-12-06T07:09:22.853748+00:00",
+      "duration_ms": 0.466
+    },
+    {
+      "phase": "CHROMEDRIVER_READINESS",
+      "started_utc": "2026-12-06T07:09:22.894192+00:00",
+      "method": "GET",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "ready": true,
+      "finished_utc": "2026-12-06T07:09:22.895655+00:00",
+      "duration_ms": 1.053
+    },
+    {
+      "phase": "WEBDRIVER_NEW_SESSION",
+      "started_utc": "2026-12-06T07:09:22.896446+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.456871+00:00",
+      "duration_ms": 1560.227
+    },
+    {
+      "phase": "CDP_Network_enable",
+      "started_utc": "2026-12-06T07:09:24.457357+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.570096+00:00",
+      "duration_ms": 112.26
+    },
+    {
+      "phase": "CDP_Network_setCacheDisabled",
+      "started_utc": "2026-12-06T07:09:24.573697+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.588560+00:00",
+      "duration_ms": 12.702
+    },
+    {
+      "phase": "CDP_Network_setBypassServiceWorker",
+      "started_utc": "2026-12-06T07:09:24.591501+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.606052+00:00",
+      "duration_ms": 12.685
+    },
+    {
+      "phase": "CDP_Page_addScriptToEvaluateOnNewDocument",
+      "started_utc": "2026-12-06T07:09:24.606582+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.616490+00:00",
+      "duration_ms": 7.101
+    },
+    {
+      "phase": "CDP_Emulation_setDeviceMetricsOverride",
+      "started_utc": "2026-12-06T07:09:24.617056+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.823964+00:00",
+      "duration_ms": 206.411
+    },
+    {
+      "phase": "OWN_EMPTY_PAGE_NAVIGATION",
+      "started_utc": "2026-12-06T07:09:24.826191+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.929784+00:00",
+      "duration_ms": 103.26
+    },
+    {
+      "phase": "OWN_EMPTY_PAGE_DOM",
+      "started_utc": "2026-12-06T07:09:24.930553+00:00",
+      "method": "POST",
+      "transport_timeout_seconds": 50,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:24.959108+00:00",
+      "duration_ms": 24.413
+    },
+    {
+      "phase": "WEBDRIVER_DELETE_SESSION",
+      "started_utc": "2026-12-06T07:09:25.094739+00:00",
+      "method": "DELETE",
+      "transport_timeout_seconds": 3,
+      "status": "PASS",
+      "finished_utc": "2026-12-06T07:09:25.193745+00:00",
+      "duration_ms": 98.253
+    }
+  ],
+  "path_observations": {
+    "owned_root_shape": "/tmp/q19-<8>/r",
+    "runtime_shape": "<owned-root>/w-<8>",
+    "browser_shape": "<runtime>/b",
+    "browser_tmpdir_equals_private": true,
+    "runtime_bytes": 30,
+    "browser_tmpdir_bytes": 32,
+    "profile_bytes": 40,
+    "path_length_failure_claimed_without_log": false,
+    "runtime_ownership": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0700",
+      "no_symlink_in_owned_chain": true,
+      "canonical": true,
+      "checked_owned_components": 3,
+      "path_bytes": 30
+    },
+    "fresh_browser_directory_before_constructor": true,
+    "maximum_browser_tmpdir_bytes": 32,
+    "maximum_profile_bytes": 40,
+    "browser_ownership_before_session": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0700",
+      "no_symlink_in_owned_chain": true,
+      "canonical": true,
+      "checked_owned_components": 4,
+      "path_bytes": 32
+    },
+    "profile_ownership_after_session": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0700",
+      "no_symlink_in_owned_chain": true,
+      "canonical": true,
+      "checked_owned_components": 5,
+      "path_bytes": 40
+    }
+  },
+  "own_page_dom": {
+    "status": "PASS",
+    "expected": {
+      "title": "QA7418_EMPTY",
+      "bodyChildren": 0,
+      "bodyTextLength": 0,
+      "host": "qa746-shop.example.test",
+      "path": "/__qa7418_blank.html",
+      "webdriver": true,
+      "chromeUA": true,
+      "headlessUA": false
+    },
+    "observed": {
+      "bodyChildren": 0,
+      "bodyTextLength": 0,
+      "chromeUA": true,
+      "headlessUA": false,
+      "host": "qa746-shop.example.test",
+      "path": "/__qa7418_blank.html",
+      "title": "QA7418_EMPTY",
+      "webdriver": true
+    }
+  },
+  "proxy": {
+    "allowed_target": "qa746-shop.example.test:443",
+    "accepted": 2,
+    "denied_other_connections": 4,
+    "forwarded_nonloopback": 0
+  },
+  "cleanup": {
+    "worker": {
+      "browser_close_completed": true,
+      "tls_server_stopped": true,
+      "owned_runtime_removed": true,
+      "browser_details": {
+        "driver_stopped": true,
+        "owned_process_group_absent": true,
+        "completed": true
+      },
+      "runtime_scope_rechecked_before_removal": {
+        "uid": 0,
+        "gid": 0,
+        "mode": "0700",
+        "no_symlink_in_owned_chain": true,
+        "canonical": true,
+        "checked_owned_components": 3,
+        "path_bytes": 30
+      },
+      "fd_safe_rmtree": true,
+      "owned_descendants_before_removal": 206,
+      "owned_descendants_after_removal": 0,
+      "raw_log_tls_key_browser_profile_removed": true,
+      "status": "PASS"
+    },
+    "coordinator": {
+      "cleanup_status": "PASS",
+      "namespace_cleanup": {
+        "residual_processes_before_cleanup": 0,
+        "forced_kill_count": 0,
+        "remaining_processes": 0
+      },
+      "runtime_paths_before_outer_cleanup": 0,
+      "owned_package_and_runtime_removed": true,
+      "xvfb_endpoints_after_exit": {
+        "lock_absent": true,
+        "socket_absent": true,
+        "only_owned_display_checked": true
+      },
+      "output_audit": {
+        "status": "PASS",
+        "files": [
+          "QA7419-BROWSER-EXECUTION.json",
+          "QA7419-BROWSER-PHASES.json",
+          "QA7419-BROWSER.json"
+        ],
+        "file_owner_returned_to_output_directory_owner": true,
+        "output_directory_owner_changed": false
+      }
+    }
+  },
+  "artifacts_metadata": {
+    "artifacts": [
+      {
+        "id": 15975498010,
+        "name": "cloud-sandbox-task-results-47621420411",
+        "size_in_bytes": 8669,
+        "url": "https://api.github.com/repos/Garik1974/Garik1974-viksale-timeweb-review/actions/artifacts/15975498010",
+        "archive_download_url": "https://api.github.com/repos/Garik1974/Garik1974-viksale-timeweb-review/actions/artifacts/15975498010/zip",
+        "expired": false,
+        "created_at": "2026-12-06T07:09:29Z",
+        "expires_at": "2027-03-06T07:09:13Z",
+        "updated_at": "2026-12-06T07:09:29Z",
+        "digest": "sha256:d197532badff4c81b8f1eb60b4dea7f7654b2d1e7f06e394753151d99cd645c6",
+        "workflow_run": {
+          "id": 47621420411,
+          "repository_id": 1483451534,
+          "head_repository_id": 1483451534,
+          "head_branch": "main",
+          "head_sha": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31"
+        }
+      }
+    ]
+  },
+  "artifact_archive_independently_downloaded": false,
+  "qualifications": [
+    "Four non-allowed proxy connection attempts were denied; forwarded_nonloopback=0 and namespace onlylo. Do not claim zero connection attempts.",
+    "Raw log222300B scanned without byte truncation; event projection reached cap80, so it is bounded and not a complete list of all log events.",
+    "Two initial readiness URLError polls preceded ready=true; final session and every later functional command passed.",
+    "Final active phase DELETE_SESSION is normal cleanup; last functional phase OWN_EMPTY_PAGE_DOM. Driver exit-15 is owned SIGTERM cleanup, worker/coordinator exit0.",
+    "capabilities.browser_launched=false describes prelaunch installed-tool inspection; actual invocation/worker/session count is1.",
+    "RUN_STATE.dispatch_report_available=false refers to generic publisher filename; custom primary is present and hash-verified.",
+    "PASS scope is only session/own blank page, not ADSRC, GROWTH or production admission."
+  ],
+  "historical_outcomes_preserved": {
+    "QA7418_run47619294827": "BLOCKED",
+    "QA7417_run47613284132": "BLOCKED",
+    "ACT01_QA7412": "ACCEPTED_NOT_REPEATED"
+  },
+  "reviewer_runtime_executions": 0,
+  "timeweb_admission": "HOLD_UNCHANGED"
+}

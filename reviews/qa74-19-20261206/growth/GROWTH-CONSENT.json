@@ -1,0 +1,179 @@
+{
+  "schema": "viksale.qa7419.growth-consent/v1",
+  "status": "BLOCKED",
+  "static_source_verification": "PASS",
+  "GROWTH_01": "OPEN",
+  "checked_utc": "2026-12-06T07:14:53.299428+00:00",
+  "checked_msk": "2026-12-06T10:14:53.299428+03:00",
+  "source_pin_verification_msk": "2026-12-06T10:12:42.632404+03:00",
+  "environment": "CHAT_READ_ONLY_GITHUB_AND_PINNED_LOCAL_SOURCES_NO_RUNTIME",
+  "agent": "/root/qa19_growth",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "reference_summary_commit": "bd6051c75488d3ebeac6e4f2aa791387661ce0ba",
+  "candidate_exact_files": 141,
+  "candidate_mismatches": [],
+  "source_bodies_verified": 39,
+  "source_manifest": "SOURCE-PINS.json",
+  "search_scope": "SEARCH-SCOPE.json",
+  "candidate_scan": "CANDIDATE-CONSENT-SCAN.json",
+  "auth_choice_producer": {
+    "status": "FOUND_IN_ORIGINAL_ABSENT_FROM_CURRENT_CANDIDATE",
+    "ui_path": "/account/settings/",
+    "template": "templates/account-settings.php",
+    "javascript": "js/vs-lk-settings.min.js",
+    "javascript_sha256": "7af9c7d29a3c254169deaf22a70f6ce47cf4c30eb500bb9ce05e6cef43ed1aad",
+    "selector": "input[data-consent=\"cookie_analytics\"]",
+    "native_api": "POST /api/v7/lk/settings/consent",
+    "native_input": {
+      "type": "cookie_analytics",
+      "action": [
+        "given",
+        "withdrawn"
+      ]
+    },
+    "server_source": "api/v7/lk-settings.php",
+    "server_source_git_blob": "eaa6c577328163fd4133d15f1746141b330da87e",
+    "success_hooks": [
+      "optional window.vsCookieConsentSet(!!give)",
+      "document event vs:cookie-consent with detail.analytics boolean"
+    ],
+    "hooks_only_after_r_ok": true,
+    "storage": "append-only vs_consents; latest per type by MAX(id)",
+    "preserved_guards": [
+      "authenticated own uid",
+      "CSRF",
+      "native30/600 rate",
+      "DB transaction",
+      "audit",
+      "native document version"
+    ]
+  },
+  "withdraw_other_screen": {
+    "ui_path": "/account/settings/consents/",
+    "api": "POST /api/v7/lk/consents/withdraw",
+    "api_source": "api/v7/lk-consents.php",
+    "library": "lib/VsConsents.php",
+    "required_confirmation": true,
+    "own_uid": true,
+    "native_rate": "10 per3600s",
+    "cookie_type_mode": "instant",
+    "js_source": "49_Согласия при регистрации и рассылки/3_Файлы для сайта/js/vs-lk-consents.min.js",
+    "source_sha256": "0d9c382178c628a0e2f8c6106aeb3b9fe1de3df03431a7d6a872db5fa2bd41e5",
+    "browser_cookie_hook_emitted": false,
+    "browser_analytics_global_changed": false,
+    "browser_reload_implemented": false,
+    "top_level_js_path": "js/vs-lk-consents.min.js",
+    "top_level_js_http_status": 404,
+    "closed_notification_transport_required_in_future": true
+  },
+  "missing_inputs": [
+    {
+      "id": "CONSENT_BRIDGE",
+      "status": "BLOCKED",
+      "native_source_path": null,
+      "sha256": null,
+      "needed": "Real vsCookieConsentSet/event consumer and authoritative initial analytics boolean; joins both native successful write paths and state changes."
+    },
+    {
+      "id": "GUEST_CHOICE",
+      "status": "BLOCKED",
+      "native_source_path": null,
+      "sha256": null,
+      "needed": "Native guest choice/withdrawal UI and persistence, with origin/account boundaries; no guessed fixture choice."
+    },
+    {
+      "id": "ANONYMOUS_MODE_CONTRACT",
+      "status": "OPEN",
+      "needed": "Resolve UI18 no-load promise versus native57 c0 anonymous sending, without silently changing existing semantics."
+    },
+    {
+      "id": "NEXT_CANDIDATE_CLOSURE",
+      "status": "OPEN",
+      "needed": "Finite consent/settings routes, assets, dependencies, schema, native journal, growth8 files and wiring, private spool and cron contract."
+    },
+    {
+      "id": "NATIVE_POSITIVE_BROWSER",
+      "status": "BLOCKED_FOR_CHROMEDRIVER",
+      "needed": "Genuine compatible isolated browser interaction preserving navigator.webdriver and native UA filters."
+    }
+  ],
+  "native_tracker_semantics": {
+    "first_guard": "if(w.__vsStat||navigator.webdriver)return",
+    "consent_precedence": [
+      "boolean window.VS_CONSENT.analytics",
+      "vs_cc cookie regex containing a",
+      "exception=false"
+    ],
+    "explicit_boolean_false_overrides_cookie": true,
+    "false_stops_http_requests": false,
+    "false_payload_c": 0,
+    "false_receiver_vh": "",
+    "local_storage_key": "vs_st_m",
+    "local_storage_written_only_on_consented_pageview": true,
+    "withdraw_deletes_existing_key": false,
+    "consent_checked_at_send": true,
+    "time_accumulator_resets_on_consent_change": false,
+    "public_stop_reset_api": false,
+    "reload_required_for_byte_exact_document_segmentation": true,
+    "old_document_must_remain_false_when_granting_before_reload": true
+  },
+  "receiver_semantics": {
+    "source": "public/st.php",
+    "raw_payload_not_exported": true,
+    "cv_produced_by_receiver": 1,
+    "vh_only_if_c_truthy": true,
+    "empty_origin_and_sec_fetch_site_are_allowed_by_existing_source": true,
+    "nonempty_origin_must_equal": "https://cc131013.tw1.ru",
+    "nonempty_sec_fetch_site_must_equal": "same-origin",
+    "204_proves_append": false,
+    "filters_modified": false
+  },
+  "proposed_next_candidate_plan": {
+    "applied": false,
+    "default_analytics": false,
+    "true_requires_confirmed_native_state": true,
+    "unknown_or_stale_or_read_failure_false": true,
+    "old_cookie_must_not_revive_false": true,
+    "withdraw_effective_before_next_send_after_native_success": true,
+    "remove_only_own_month_marker": true,
+    "do_not_modify_consent_history": true,
+    "document_segmentation": "On granting, keep old page false while native state is persisted; reload; only new document gets true. On withdrawal, false before pagehide and next send, then close old document. No forged event/reset of automation signal.",
+    "multi_document_gap": "Both UI success paths, focus/account changes and cross-tab withdrawal need one reviewed bridge. Mechanism/expiry not yet implemented.",
+    "mode_gap": "Full no-HTTP-before/after-consent cannot be claimed from c0; it requires a separately agreed lifecycle integration if selected.",
+    "auth_module_dependencies": "Not just JS: native settings/contact closure and consent journal/archive schema remain to be accepted."
+  },
+  "old_aggregate_evidence": {
+    "run_id": 47584248654,
+    "result_commit": "c98be3bc81e245471d2b907b3efc5f6215db4e60",
+    "observed_msk": "2026-12-06T02:47:55+03:00",
+    "environment": "PHP8.3.6CLI/MySQL8.0.46 UNIX_SOCKET separate synthetic DB",
+    "status": "PASS_MODULE_ONLY",
+    "seconds": 180,
+    "visitors": 2,
+    "average_seconds": 90,
+    "native_http_receiver_executed": false,
+    "application_candidate_acceptance": false,
+    "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/c98be3bc81e245471d2b907b3efc5f6215db4e60/persistent-results/47584248654/growth-01-positive/NATIVE-METRIC-CASE.json"
+  },
+  "next_owner": "Product owner + integrator: accept concrete consent source/bridge and anonymous-mode contract; pin finite next-candidate closure before any test.",
+  "operations": {
+    "browser": 0,
+    "aggregate_runs": 0,
+    "SQL": 0,
+    "CGI": 0,
+    "product_changes": 0,
+    "harness_changes": 0,
+    "GitHub_mutations": 0,
+    "Timeweb_requests": 0,
+    "external_notifications": 0,
+    "installs": 0
+  },
+  "Timeweb": "HOLD",
+  "ACT_01": "accepted unchanged",
+  "limits": [
+    "Not a claim of exhaustive all-repository absence: GitHub search excludes some minified files.",
+    "Current141 candidate fully scanned;39 named original bodies verified; five subtree indexes complete.",
+    "Working raw source envelopes intentionally excluded from publishable package."
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "schema": "viksale.qa7419.result/v1",
+  "recorded_utc": "2026-12-06T07:17:29.461868+00:00",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "reference_summary_commit": "bd6051c75488d3ebeac6e4f2aa791387661ce0ba",
+  "preparation_commit": "82548abddf4549292bdc46b7cbaec9dd94eaac0b",
+  "execution_commit": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31",
+  "result_commit": "278f19f41588522ce85da10ac56d43cb6b7b3c88",
+  "browser_run_id": 47621420411,
+  "run_attempt": 1,
+  "additional_runtime_runs": 0,
+  "timeweb_admission": "HOLD",
+  "directions": [
+    {
+      "id": 1,
+      "agent": "/root/qa19_harness",
+      "wave": 1,
+      "status": "PASS",
+      "environment": "STATIC_CHAT_SCRATCH_PRIVATE_REVIEW_REPOSITORY",
+      "time_msk": "2026-12-06T10:05:34.651560+03:00",
+      "revision": "82548abddf4549292bdc46b7cbaec9dd94eaac0b",
+      "report": "harness/README.md",
+      "sole_harness_editor": true
+    },
+    {
+      "id": 2,
+      "agent": "/root/qa19_verify",
+      "wave": 1,
+      "status": "PASS",
+      "environment": "EXISTING_UBUNTU_NATIVE_HEADED_CHROME_XVFB_LOOPBACK_NAMESPACE",
+      "time_msk": [
+        "2026-12-06T10:09:22.327000+03:00",
+        "2026-12-06T10:09:26.015255+03:00"
+      ],
+      "independent_review_msk": "2026-12-06T10:11:42.538591+03:00",
+      "revision": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31",
+      "report": "independent/POSTRUN-REVIEW.md",
+      "run_id": 47621420411,
+      "primary": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/278f19f41588522ce85da10ac56d43cb6b7b3c88/persistent-results/47621420411/QA7419-BROWSER.json"
+    },
+    {
+      "id": 3,
+      "agent": "/root/qa19_photo",
+      "wave": 1,
+      "static_status": "PASS",
+      "runtime_status": "BLOCKED",
+      "environment": "READ_ONLY_PINNED_SOURCES_SYNTHETIC_PHOTO_DATA_ONLY",
+      "time_msk": "2026-12-06T10:05:24.847883+03:00",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "report": "adsrc/PHOTO-PREFLIGHT.md",
+      "next_owner": "Integrator and designated harness author",
+      "next_action": "Same installed CGI GD/WebP receipt and reviewed photo/temp/multipart additions; no full ADSRC in QA19"
+    },
+    {
+      "id": 4,
+      "agent": "/root/qa19_growth",
+      "wave": 2,
+      "static_status": "PASS",
+      "chain_status": "BLOCKED",
+      "scenario_status": "OPEN",
+      "environment": "READ_ONLY_PINNED_GITHUB_AND_LOCAL_SOURCES",
+      "time_msk": "2026-12-06T10:14:53.299428+03:00",
+      "revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "report": "growth/GROWTH-CONSENT.md",
+      "next_owner": "Product owner and integrator",
+      "next_action": "Accept native auth producer plus real guest source/bridge/revocation and c0 policy for separate candidate"
+    },
+    {
+      "id": 5,
+      "agent": "/root/qa19_release",
+      "wave": 2,
+      "reconciliation_status": "PASS",
+      "queue_status": "OPEN",
+      "target_status": "BLOCKED",
+      "environment": "READ_ONLY_SAVED_TIMEWEB_RECEIPTS_AND_PINNED_GITHUB",
+      "time_msk": "2026-12-06T10:10:27+03:00",
+      "report_finished_msk": "2026-12-06T10:12:52+03:00",
+      "revision": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+      "report": "release/RELEASE-DEPENDENCIES.md",
+      "next_owner": "Owner/hoster for TW01; integrator for finite acceptance package",
+      "next_action": "Separate dated actual vhost/runtime/root/identity receipts for Board and Shop",
+      "new_timeweb_observations": 0
+    }
+  ],
+  "capabilities": {
+    "chrome": "Google Chrome 158.0.8127.88",
+    "chromedriver": "ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})",
+    "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+    "python": "Python 3.12.3"
+  },
+  "path_lengths": {
+    "runtime_bytes": 30,
+    "browser_tmpdir_bytes": 32,
+    "profile_bytes": 40
+  },
+  "session_ms": 1560.227,
+  "own_page_dom": {
+    "status": "PASS",
+    "expected": {
+      "title": "QA7418_EMPTY",
+      "bodyChildren": 0,
+      "bodyTextLength": 0,
+      "host": "qa746-shop.example.test",
+      "path": "/__qa7418_blank.html",
+      "webdriver": true,
+      "chromeUA": true,
+      "headlessUA": false
+    },
+    "observed": {
+      "bodyChildren": 0,
+      "bodyTextLength": 0,
+      "chromeUA": true,
+      "headlessUA": false,
+      "host": "qa746-shop.example.test",
+      "path": "/__qa7418_blank.html",
+      "title": "QA7418_EMPTY",
+      "webdriver": true
+    }
+  },
+  "proxy": {
+    "allowed_target": "qa746-shop.example.test:443",
+    "accepted": 2,
+    "denied_other_connections": 4,
+    "forwarded_nonloopback": 0
+  },
+  "cleanup_status": "PASS",
+  "inputs_after_run_exact": true,
+  "safe_log": {
+    "bytes": 222300,
+    "scanned_bytes": 222300,
+    "scan_truncated": false,
+    "scanned_sha256": "49b8d1b766af04c581851f378ce62a872039b806a65c3e0e1f5ecbb5e1904972",
+    "event_bound": 80,
+    "raw_log_exported": false
+  },
+  "events_projection_at_cap": true,
+  "worker_exit_code": 0,
+  "coordinator_exit_code": 0,
+  "old_QA7418": "BLOCKED_PRESERVED",
+  "old_QA7417": "BLOCKED_PRESERVED",
+  "ACT_01": "ACCEPTED_NOT_REPEATED",
+  "ADSRC_01": "BLOCKED_FULL_RUN_NOT_EXECUTED",
+  "GROWTH_01": "OPEN_NO_RUN",
+  "tw_gates_closed": 0,
+  "tw_gates_required": 6,
+  "timeweb_changed": false,
+  "product_changed": false,
+  "sql_statements": 0,
+  "installations": 0,
+  "external_messages_sent": 0,
+  "maximum_parallel_subagents": 3,
+  "actual_subagents_launched": 5,
+  "primary_verification": "integration/PRIMARY-VERIFICATION.json"
+}

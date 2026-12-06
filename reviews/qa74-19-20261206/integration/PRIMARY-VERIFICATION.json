@@ -1,0 +1,68 @@
+{
+  "schema": "viksale.qa7419.primary-verification/v1",
+  "verified_utc": "2026-12-06T07:10:35.927117+00:00",
+  "status": "PASS",
+  "reviewer": "/root",
+  "run_id": 47621420411,
+  "attempt": 1,
+  "execution_commit": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31",
+  "result_commit": "278f19f41588522ce85da10ac56d43cb6b7b3c88",
+  "primary_files": [
+    {
+      "path": "QA7419-BROWSER-EXECUTION.json",
+      "bytes": 3833,
+      "sha256": "baa1a495138f33bd291d82bc52974230859bbe17a092ba5f3f0136077b497f81",
+      "git_blob": "8516b573c859cb37771e4c239f9fa7bdeef7e458",
+      "exact": true
+    },
+    {
+      "path": "QA7419-BROWSER-PHASES.json",
+      "bytes": 4379,
+      "sha256": "b76d8330c7a44b362a4daea6eb3b035b8d4199586c0478f93930c6b586808263",
+      "git_blob": "d66d57e297a3cc495fe18cbf5f1704cb45f4ef05",
+      "exact": true
+    },
+    {
+      "path": "QA7419-BROWSER.json",
+      "bytes": 22018,
+      "sha256": "5fc20f34e5fb39e7d0af9d50fdee6dc1d55d89bd95df5b8890d62e806ee7f3a8",
+      "git_blob": "88325563d1be8df7702fcb1f391289f4d5e260b5",
+      "exact": true
+    },
+    {
+      "path": "QA7419-NO-INSTALL-CAPABILITIES.json",
+      "bytes": 3731,
+      "sha256": "3a8cc91d57c907f7a66c4a339819e79c3c698612e572ca24f6bd4164aab518f2",
+      "git_blob": "c2bb0bb495e04b52b1f8208482e70373a066924f",
+      "exact": true
+    },
+    {
+      "path": "summary.json",
+      "bytes": 75,
+      "sha256": "b0a9f72491fc913205118b4624219ed873d5b86c7469c17fb11d72e0f8901dda",
+      "git_blob": "7373fe38757a82a2f3bee83e4183dad36de737ab",
+      "exact": true
+    },
+    {
+      "path": "summary.md",
+      "bytes": 40,
+      "sha256": "ec660513a9fd3ab9d0555fd02c75dce6c8b3aadaacd652b4a1f9cfc9a9f6836b",
+      "git_blob": "54be1354ad59bdc7a07f4fe7ca8b9b9ad5980fcb",
+      "exact": true
+    }
+  ],
+  "persisted_file_count": 6,
+  "persisted_bytes": 34076,
+  "functional_status": "PASS",
+  "cleanup_status": "PASS",
+  "proxy": {
+    "allowed_target": "qa746-shop.example.test:443",
+    "accepted": 2,
+    "denied_other_connections": 4,
+    "forwarded_nonloopback": 0
+  },
+  "safe_log_limit": "222300 bytes scanned; events projection limited to first80 matching events. No global zero-error claim.",
+  "historical_qa18_status_preserved": "BLOCKED",
+  "scope": "Session and own empty page only; no product/SQL/ADSRC/GROWTH/ACT",
+  "timeweb": "HOLD"
+}

@@ -1,0 +1,230 @@
+{
+  "schema": "qa7419.photo-preflight-contract.v1",
+  "observed_utc": "2026-12-06T07:05:24.847883+00:00",
+  "observed_msk": "2026-12-06T10:05:24.847883+03:00",
+  "status": "PASS",
+  "meaning": "Static preparation complete; ADSRC runtime remains BLOCKED until all preflight conditions are measured",
+  "runtime_status": "BLOCKED",
+  "environment": "Chat/scratch read-only source review + local synthetic fixture creation; no PHP/SQL/browser execution",
+  "candidate": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "source_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "table": {
+    "name": "vs_addad_photos",
+    "engine": "InnoDB",
+    "charset": "utf8mb4",
+    "collation": "utf8mb4_unicode_ci",
+    "columns": [
+      {
+        "name": "id",
+        "column_type": "bigint unsigned",
+        "nullable": false,
+        "column_default": null,
+        "extra": "auto_increment",
+        "source": "historical CREATE"
+      },
+      {
+        "name": "user_id",
+        "column_type": "bigint unsigned",
+        "nullable": false,
+        "column_default": null,
+        "extra": "",
+        "source": "historical CREATE"
+      },
+      {
+        "name": "file",
+        "column_type": "varchar(64)",
+        "nullable": false,
+        "column_default": null,
+        "extra": "",
+        "source": "historical CREATE"
+      },
+      {
+        "name": "listing_id",
+        "column_type": "bigint unsigned",
+        "nullable": true,
+        "column_default": null,
+        "extra": "",
+        "source": "historical CREATE"
+      },
+      {
+        "name": "created_at",
+        "column_type": "datetime",
+        "nullable": false,
+        "column_default": null,
+        "extra": "",
+        "source": "historical CREATE"
+      },
+      {
+        "name": "position",
+        "column_type": "smallint unsigned",
+        "nullable": false,
+        "column_default": "0",
+        "extra": "",
+        "source": "native migration"
+      },
+      {
+        "name": "rotation",
+        "column_type": "smallint unsigned",
+        "nullable": false,
+        "column_default": "0",
+        "extra": "",
+        "source": "native migration"
+      }
+    ],
+    "defaults_note": "Original id/user_id/file/created_at have no explicit DEFAULT; listing_id is nullable without explicit DEFAULT, so MySQL metadata reports NULL. Only position/rotation explicitly DEFAULT 0. No automatic created_at timestamp.",
+    "indexes": [
+      {
+        "name": "PRIMARY",
+        "unique": true,
+        "columns": [
+          "id"
+        ]
+      },
+      {
+        "name": "idx_user",
+        "unique": false,
+        "columns": [
+          "user_id",
+          "listing_id"
+        ]
+      },
+      {
+        "name": "idx_orphan",
+        "unique": false,
+        "columns": [
+          "listing_id",
+          "created_at"
+        ]
+      },
+      {
+        "name": "idx_listing_position",
+        "unique": false,
+        "columns": [
+          "listing_id",
+          "position",
+          "id"
+        ]
+      }
+    ],
+    "foreign_keys": [],
+    "check_constraints": [],
+    "unique_file_constraint": false,
+    "photo_fixture_insert_allowed": false,
+    "sql_executed": false
+  },
+  "native_image_contract": {
+    "upload_err_ok": true,
+    "is_uploaded_file_required": true,
+    "max_file_bytes": 10485760,
+    "max_side": 6000,
+    "max_pixels": 24000000,
+    "input_types": [
+      "JPEG",
+      "PNG",
+      "WebP"
+    ],
+    "selected_fixture": "PNG",
+    "selected_native_branch_static": "GD fallback; no vslPhotoPipeline definition in retained149 closure",
+    "max_output_side": 1600,
+    "webp_quality": 82,
+    "php_effective_upload_limits_must_be_measured": true,
+    "gateway_body_max_bytes": 65536,
+    "upload_rate": {
+      "addad_photo": [
+        60,
+        3600
+      ],
+      "GD_fallback_photo": [
+        60,
+        3600
+      ]
+    },
+    "unbound_photo_count_strictly_less_than": 100,
+    "native_publication_max_photos_must_be_preserved": true
+  },
+  "cgi_probe": {
+    "executed": false,
+    "expected_binary": "/usr/bin/php-cgi8.3",
+    "required_sapi": "cgi-fcgi",
+    "historical_php_version": "8.3.6",
+    "no_host_ini": true,
+    "explicit_existing_modules": [
+      "pdo",
+      "mysqlnd",
+      "pdo_mysql",
+      "mbstring",
+      "ctype",
+      "fileinfo",
+      "iconv"
+    ],
+    "gd_was_not_explicitly_loaded": true,
+    "required_functions": [
+      "getimagesize",
+      "imagecreatefrompng",
+      "imagecreatetruecolor",
+      "imagealphablending",
+      "imagesavealpha",
+      "imagecopyresampled",
+      "imagewebp",
+      "imagedestroy",
+      "gd_info",
+      "imagetypes"
+    ],
+    "required_gd_features": [
+      "PNG Support",
+      "WebP Support"
+    ],
+    "missing_module_policy": "BLOCKED if installed exact compatible gd cannot be read/loaded; no installs, product substitution or relaxed guards",
+    "no_encode_or_file_write_probe": true,
+    "must_match_eventual_http_wrapper": true
+  },
+  "correlation": {
+    "seller_user_id": 32002,
+    "seller_role": "user",
+    "seller_account_type": "private",
+    "photo_id": "photo response id (dynamic positive integer)",
+    "photo_before_publish_listing_id": null,
+    "draft_id": "draft response id; separate identifier, never assumed equal to ads.id",
+    "listing_id": "publish response id from native ads INSERT; one actual ad",
+    "after_publish_equal_ids": [
+      "ads.id",
+      "photo.listing_id",
+      "draft.listing_id",
+      "vs_listing_ext.listing_id",
+      "vs_dash_ad_src.ad_id",
+      "publish.id"
+    ],
+    "after_publish_photo_position": 0,
+    "after_publish_photo_rotation": 0,
+    "after_publish_photo_owner": 32002,
+    "publication_status": "moderation",
+    "hidden": 1,
+    "published_at": null,
+    "expires_at": null,
+    "source_rows_for_same_ad": 1,
+    "direct_source_event_insertion": false
+  },
+  "pending_harness_only_deltas": [
+    "add one multipart /api/v7/lk/addad/photo operation and assert exactly 3 application mutation POSTs (photo,draft,publish)",
+    "prepare owned regular upload_tmp_dir/sys_temp_dir and canonical uploads/ads/new",
+    "strict native-generated WebP read allowlist tied to response + owned DB row + exact file hash; no arbitrary static routes",
+    "record CGI GD/WebP receipt under same eventual HTTP extension profile; installed-only gd if already present",
+    "preserve all SQL/API/DOM and source snapshot guards"
+  ],
+  "launch_blockers": [
+    "browser diagnostic has not yet been consumed by this direction",
+    "CGI GD/WebP effective capability receipt absent",
+    "new photo table contract not yet materialized in a fresh future DB",
+    "multipart/owned media/temp/readallowlist future harness delta not yet reviewed or executed"
+  ],
+  "cleanup_contract": [
+    "before request: zero owned photo rows and stage/final files",
+    "after successful upload: one native row and final WebP, zero .stage-* residue",
+    "after publication: same row linked to publish.id; no orphan substitution",
+    "after scenario: all owned inputPNG/uploadtmp/stage/final/session/runtime removed, own processes zero, original 141+8 bytes unchanged"
+  ],
+  "timeweb": "HOLD",
+  "full_adsrc_run": false,
+  "act_repeated": false,
+  "growth_status": "OPEN"
+}

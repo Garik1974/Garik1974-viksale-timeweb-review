@@ -1,0 +1,59 @@
+{
+  "schema": "viksale.qa7419.owner-instruction-review/v1",
+  "status": "PASS",
+  "reviewed_msk": "2026-12-06T10:04:57.647065+03:00",
+  "target_revision": "bd6051c75488d3ebeac6e4f2aa791387661ce0ba",
+  "target_documents": [
+    {
+      "path": "docs/TASK_SUBMISSION_PROTOCOL.md",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/bd6051c75488d3ebeac6e4f2aa791387661ce0ba/docs/TASK_SUBMISSION_PROTOCOL.md",
+      "bytes": 15928,
+      "sha256": "feb306e40938c42606a1c26c7848ea0a53997b96363209e982d60f22e01f933e",
+      "git_blob": "3f4124d043c60a3ead7913158bf4ebd0d0b3c872",
+      "git_blob_exact": true
+    },
+    {
+      "path": "docs/SITE_HANDLER_INTEGRATION.md",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/bd6051c75488d3ebeac6e4f2aa791387661ce0ba/docs/SITE_HANDLER_INTEGRATION.md",
+      "bytes": 8596,
+      "sha256": "62781fa442899e71039ffbcf4d2aab351fe6fbd1ab752ad7ea9944f9824c124e",
+      "git_blob": "106ef79b52fe7b06f0bab221855bb1198b851a44",
+      "git_blob_exact": true
+    },
+    {
+      "path": "docs/AI_SITE_OPERATIONS_RU.md",
+      "url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/bd6051c75488d3ebeac6e4f2aa791387661ce0ba/docs/AI_SITE_OPERATIONS_RU.md",
+      "bytes": 19574,
+      "sha256": "261e73359e10548b5ab90d0da78eef50bfc1d597b4a8414642e95e0487a432cd",
+      "git_blob": "13be9e24a7cdd7e889656170908c0ecfc8a9b542",
+      "git_blob_exact": true
+    }
+  ],
+  "setup_check_independently_read": {
+    "id": 47400711572,
+    "workflow_id": 441262557,
+    "head_sha": "8f223bb1e7863765ff812cc8c824deefa31c5240",
+    "status": "completed",
+    "conclusion": "success",
+    "run_attempt": 1,
+    "created_at": "2026-12-04T18:43:15Z",
+    "run_started_at": "2026-12-04T18:43:15Z",
+    "updated_at": "2026-12-04T18:45:04Z",
+    "html_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47400711572"
+  },
+  "scope": "Existing custom Actions browser-only diagnostic; no Site Handler and no Windows Cloud Agent job",
+  "applicable_requirements": [
+    "Fresh unique request after frozen inputs",
+    "Exact checkout and input hashes",
+    "No automatic retries; one first attempt",
+    "Credentials stay outside isolated process environment",
+    "Existing initial setup-check success; no repeated smoke tests",
+    "Await terminal run and verify primary files/manifest",
+    "No site, product, SQL or payment operations"
+  ],
+  "inapplicable_requirements": [
+    "Site Handler API key/preflight: no site endpoint used",
+    "Persisted-profile encryption: run-owned empty profile deleted",
+    "Windows Cloud Agent stream/inbox rules: no local Windows queue job submitted"
+  ]
+}

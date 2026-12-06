@@ -1,0 +1,31 @@
+{
+  "schema": "viksale.qa7419.release-checksums/v1",
+  "status": "PASS",
+  "files": [
+    {
+      "path": "RELEASE-DEPENDENCIES.md",
+      "bytes": 19525,
+      "sha256": "c6802866f42ad3f5836c39d524fb47e1ea7da709b46f92c152b67bb266fea89c",
+      "git_blob": "fac92fe2ba821a5ac68e321ca04d1ee4f540c636"
+    },
+    {
+      "path": "RELEASE-DEPENDENCIES.json",
+      "bytes": 13592,
+      "sha256": "6794b9fb5c4adff038b24d6bd56141b9ef62012cdb205e2b478cd8b5d5d14e19",
+      "git_blob": "8c5ecf71d45ea849a5ef70df25c30b7e3d25e95f"
+    },
+    {
+      "path": "SOURCE-PINS.json",
+      "bytes": 9619,
+      "sha256": "a6a5537470601ef17289c217d51bd5e1d140ca8ff230bd3065ec040596fc1b42",
+      "git_blob": "364b2db7436994eddd25d20fed1a52ec711a4bdc"
+    }
+  ],
+  "publish_only": [
+    "RELEASE-DEPENDENCIES.md",
+    "RELEASE-DEPENDENCIES.json",
+    "SOURCE-PINS.json",
+    "CHECKSUMS.json"
+  ],
+  "source_work_copies_publish": false
+}

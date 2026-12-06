@@ -1,0 +1,236 @@
+{
+  "schema": "viksale.qa7419.remote-preparation-independent-review/v1",
+  "status": "PASS",
+  "reviewed_msk": "2026-12-06T10:08:41.758794+03:00",
+  "reviewer": "/root/qa19_verify",
+  "preparation_commit": "82548abddf4549292bdc46b7cbaec9dd94eaac0b",
+  "preparation_tree": "3ab8a75d00a42f0e728517abfcc8de7a4df91af4",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "checks": {
+    "seven_remote_contents_exact": true,
+    "exact_preparation_parent": true,
+    "exact_preparation_tree": true,
+    "all_seventeen_added_paths_and_blobs_exact": true,
+    "no_request_in_preparation": true,
+    "no_existing_file_modified": true,
+    "no_preparation_runs": true,
+    "publisher_exact": true,
+    "seventeen_existing_workflow_blobs_preserved": true,
+    "concrete_request_only_binds_preparation": true,
+    "request_four_inputs_exact": true,
+    "request_one_attempt_zero_retry": true
+  },
+  "remote_contents": [
+    {
+      "path": "uploads/qa7419-browser-20261206-001/diagnostic.py",
+      "bytes": 37710,
+      "sha256": "c35c3a7934d53ad299b7bd9af2bbf68e6f910ef5231bd0a039d8d874d40782b0",
+      "git_blob": "9857574981a40bf6f8e8fb53db2cc46e35f98efd",
+      "local_exact": true,
+      "manifest_exact": true,
+      "github_blob_exact": true
+    },
+    {
+      "path": "uploads/qa7419-browser-20261206-001/driver_launch.py",
+      "bytes": 1445,
+      "sha256": "0865130563455acaa953f3979640bf547ab9f03daca84e0e4dcf4a4da14d8b36",
+      "git_blob": "fe51460e97e3a19f4f70f86b0bc0beafbca30ed9",
+      "local_exact": true,
+      "manifest_exact": true,
+      "github_blob_exact": true
+    },
+    {
+      "path": "uploads/qa7419-browser-20261206-001/webdriver.py",
+      "bytes": 18998,
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+      "git_blob": "2735eab0835e72bf88a350ca0d93e77867d96f1a",
+      "local_exact": true,
+      "manifest_exact": true,
+      "github_blob_exact": true
+    },
+    {
+      "path": "uploads/qa7419-browser-20261206-001/dispatch.py",
+      "bytes": 10408,
+      "sha256": "222fbe7aac0eea11e98eb00a73c1de1cb50b9db2445f61af04b7cd5a24249486",
+      "git_blob": "8bc11e87386815dfcc9ff71c558e9e877ea6c341",
+      "local_exact": true,
+      "manifest_exact": true,
+      "github_blob_exact": true
+    },
+    {
+      "path": ".github/workflows/qa7419-browser-no-install.yml",
+      "bytes": 1269,
+      "sha256": "66bbc7450f55719d8c681b09fce28fd1a76d19d7f0971b32ca7f8beee9f59d89",
+      "git_blob": "a9fbfd469e47218a228982d1a1e88263a1f37db8",
+      "local_exact": true,
+      "manifest_exact": true,
+      "github_blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-19-20261206/harness/MANIFEST.json",
+      "bytes": 4404,
+      "sha256": "9efb030b58d9a87c97f6a7c58fcda9c0958b6ff7ba73566fde9263f043e3a6b6",
+      "git_blob": "3c6636e5abfcad129c205a37d00be72ee8854da2",
+      "local_exact": true,
+      "manifest_exact": true,
+      "github_blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-19-20261206/integration/WORKFLOW-TRIGGER-AUDIT.json",
+      "bytes": 8634,
+      "sha256": "98333aae8e23921908feee5a9eec827707da4af072045bba9fcf1fcd0ae49b12",
+      "git_blob": "540e825211f019d56c14f95326f87561bd614125",
+      "local_exact": true,
+      "manifest_exact": true,
+      "github_blob_exact": true
+    }
+  ],
+  "remote_commit_files": [
+    {
+      "path": ".github/workflows/qa7419-browser-no-install.yml",
+      "status": "added",
+      "sha": "a9fbfd469e47218a228982d1a1e88263a1f37db8",
+      "additions": 38,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-19-20261206/harness/DELTA.patch",
+      "status": "added",
+      "sha": "18dfc86f76f5be4b44ed122a90d66b25397b0e66",
+      "additions": 462,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-19-20261206/harness/MANIFEST.json",
+      "status": "added",
+      "sha": "3c6636e5abfcad129c205a37d00be72ee8854da2",
+      "additions": 103,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-19-20261206/harness/README.md",
+      "status": "added",
+      "sha": "9e77f1db3eb28bafebf93c2e4b021a1762479391",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-19-20261206/harness/REQUEST-TEMPLATE.json",
+      "status": "added",
+      "sha": "bd703b87efb550d072f58eaff46b82fa35a4e957",
+      "additions": 22,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-19-20261206/harness/STATIC-CHECKS.json",
+      "status": "added",
+      "sha": "350da7d1efa12281b6bae43406768b02806dfb1b",
+      "additions": 83,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-19-20261206/independent/PREEXECUTION-REVIEW.json",
+      "status": "added",
+      "sha": "bb74784b5249a0daf49fb956c9acb93f3d86bf7c",
+      "additions": 225,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-19-20261206/independent/PREEXECUTION-REVIEW.md",
+      "status": "added",
+      "sha": "7718a9a1c0f36ec103de68b04637852b33c5235c",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-19-20261206/independent/QA18-READBACK-VERIFICATION.json",
+      "status": "added",
+      "sha": "014a224caf8ee01828b8797f2ddb15f8d6629b0c",
+      "additions": 59,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-19-20261206/independent/STATIC-REVIEW.json",
+      "status": "added",
+      "sha": "e480224cfba8fa3b5a62d75d6ca44c990b6d7a98",
+      "additions": 181,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-19-20261206/integration/FILE-OWNERSHIP.json",
+      "status": "added",
+      "sha": "23bbb60a8f2892ee66d906a90842686db7e471e5",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-19-20261206/integration/OWNER-INSTRUCTION-REVIEW.json",
+      "status": "added",
+      "sha": "d7d9725b62f93a1706db7496432d5bb99ac5e863",
+      "additions": 79,
+      "deletions": 0
+    },
+    {
+      "path": "reviews/qa74-19-20261206/integration/WORKFLOW-TRIGGER-AUDIT.json",
+      "status": "added",
+      "sha": "540e825211f019d56c14f95326f87561bd614125",
+      "additions": 123,
+      "deletions": 0
+    },
+    {
+      "path": "uploads/qa7419-browser-20261206-001/diagnostic.py",
+      "status": "added",
+      "sha": "9857574981a40bf6f8e8fb53db2cc46e35f98efd",
+      "additions": 674,
+      "deletions": 0
+    },
+    {
+      "path": "uploads/qa7419-browser-20261206-001/dispatch.py",
+      "status": "added",
+      "sha": "8bc11e87386815dfcc9ff71c558e9e877ea6c341",
+      "additions": 166,
+      "deletions": 0
+    },
+    {
+      "path": "uploads/qa7419-browser-20261206-001/driver_launch.py",
+      "status": "added",
+      "sha": "fe51460e97e3a19f4f70f86b0bc0beafbca30ed9",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "path": "uploads/qa7419-browser-20261206-001/webdriver.py",
+      "status": "added",
+      "sha": "2735eab0835e72bf88a350ca0d93e77867d96f1a",
+      "additions": 285,
+      "deletions": 0
+    }
+  ],
+  "request": {
+    "local_path": "qa74-19/harness/qa7419-browser-20261206-001.json",
+    "remote_path": "qa7419-requests/qa7419-browser-20261206-001.json",
+    "bytes": 942,
+    "sha256": "b427d313632d6c57cbe1316f8b8eea19ecd0b742c810b360fb9259406787a8f3",
+    "git_blob": "c5696569f2f23a927fea6aa53d1cda716b0ea34a",
+    "preparation_commit": "82548abddf4549292bdc46b7cbaec9dd94eaac0b",
+    "not_yet_published": true
+  },
+  "security_constraints_rechecked": {
+    "only_run_owned_short_paths_change": true,
+    "webdriver_bytes_unchanged": true,
+    "chrome_flags_versions_timeouts_unchanged": true,
+    "isolated_credential_free_child_environment": true,
+    "lo_only_no_external_routes_gate_unchanged": true,
+    "raw_driver_log_private_only_allowlisted_projection_exported": true,
+    "no_product_sql_site_handler": true,
+    "ownership_no_symlink_cleanup_gates_retained": true,
+    "output_file_owner_returned_to_original_output_directory_owner": true
+  },
+  "runtime_outcome_asserted": false,
+  "reviewer_browser_executions": 0,
+  "installations": 0,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "next_step_owner": "/root",
+  "next_step": "Publish only the reviewed concrete request as the sole new file, then observe exactly one first attempt and verify terminal primary/cleanup. On any failure stop this experiment, no retry."
+}

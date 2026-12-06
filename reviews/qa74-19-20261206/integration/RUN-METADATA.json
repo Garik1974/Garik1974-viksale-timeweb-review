@@ -1,0 +1,66 @@
+{
+  "id": 47621420411,
+  "status": "completed",
+  "conclusion": "success",
+  "run_attempt": 1,
+  "head_sha": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31",
+  "created_at": "2026-12-06T07:09:13Z",
+  "run_started_at": "2026-12-06T07:09:13Z",
+  "updated_at": "2026-12-06T07:09:32Z",
+  "workflow_id": 442753067,
+  "html_url": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/actions/runs/47621420411",
+  "jobs": [
+    {
+      "id": 145993136439,
+      "name": "QA74-19 one browser-only diagnostic",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 47621420411,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Check out the exact diagnostic request revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Check installed tools and run one isolated empty-page diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Publish only safe diagnostic results to a private result branch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Retain safe diagnostic artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Post Check out the exact diagnostic request revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11
+        }
+      ]
+    }
+  ]
+}

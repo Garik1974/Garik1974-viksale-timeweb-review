@@ -1,0 +1,268 @@
+{
+  "schema": "viksale.qa7419.release-dependencies/v1",
+  "status": "OPEN",
+  "evidence_reconciliation": "PASS",
+  "target_admission": "BLOCKED",
+  "Timeweb": "HOLD",
+  "checked_at_moscow": "2026-12-06T10:10:27+03:00",
+  "checked_at_utc": "2026-12-06T07:10:27Z",
+  "environment": "CHAT_READ_ONLY_PINNED_GITHUB_RECEIPTS_AND_LOCAL_SOURCE_REPORTS",
+  "agent": "/root/qa19_release",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "upstream_commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "qa18_summary_commit": "bd6051c75488d3ebeac6e4f2aa791387661ce0ba",
+  "historical_review_commit": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+  "target_deployment_of_candidate_proven": false,
+  "new_target_observations": 0,
+  "new_runtime_tests": 0,
+  "sql_executed": 0,
+  "external_messages_sent": 0,
+  "files_changed_scope": "qa74-19/release/reports only",
+  "fresh_github_files_read": 14,
+  "all_fetched_git_blobs_verified": true,
+  "timeweb_targets": [
+    {
+      "target": "BOARD_TEST",
+      "vhost": "viksale-review-cc131013.tw1.ru",
+      "last_panel_observed_moscow": "2026-12-05T22:37:38.748+03:00",
+      "confirmed": {
+        "configured_php_major_minor": "8.4",
+        "ioncube_label_present": true,
+        "isolation_toggle": true,
+        "static_public_client_security_writer_same_tuple": true,
+        "cli_metadata_observed": "2026-12-05T19:16:25.892500+03:00"
+      },
+      "unknown": [
+        "effective full web PHP version",
+        "effective SAPI and modules/functions",
+        "same-vhost effective web root and entrypoint binding",
+        "web worker/pool and OS execution identity",
+        "actual web roles and principal to literal test schema",
+        "full filesystem/process/DB/mail isolation coverage"
+      ],
+      "required_extensions": [
+        "PDO",
+        "pdo_mysql",
+        "mbstring",
+        "ctype",
+        "json",
+        "session",
+        "hash",
+        "openssl",
+        "filter",
+        "fileinfo",
+        "gd"
+      ],
+      "required_features": [
+        "gd_webp"
+      ],
+      "role_limits": "CLI principal has ALL PRIVILEGES on a schema pattern containing ONE_CHAR wildcard; no proof of literal-schema isolation or of production access. staff/placement assignments unresolved.",
+      "next_owner": "Owner with existing provider metadata access or Timeweb hosting operator; agent reconciles receipt.",
+      "minimum_read": "Dated existing metadata for this exact vhost: full PHP, SAPI, extension booleans, worker/pool/root/identity aliases, equality links, scope and source; no new endpoint or application execution."
+    },
+    {
+      "target": "SHOP_TEST_PROPOSED",
+      "vhost": "viksale-shop-review-cc131013.tw1.ru",
+      "last_panel_observed_moscow": "2026-12-05T22:38:14.483+03:00",
+      "confirmed": {
+        "configured_php_major_minor": "8.4",
+        "ioncube_label_present": true,
+        "isolation_toggle": true,
+        "separate_panel_binding_moscow": "2026-12-05T20:01:00.920+03:00",
+        "known_source_files": [
+          "public_html/shop/index.php",
+          "public_html/shop/lib/Db.php"
+        ],
+        "static_shop_host_port_same_as_board": true,
+        "static_shop_schema_and_principal_same_as_board": false
+      },
+      "unknown": [
+        "effective full web PHP version",
+        "effective SAPI and modules/functions",
+        "effective root/entry/factory and settings constructor resolution",
+        "web worker/pool and OS identity",
+        "actual test principal/schema/roles/grants",
+        "full filesystem/process/DB/mail isolation scope",
+        "owner assignment of proposed P55/P59 to this vhost"
+      ],
+      "required_extensions": [
+        "PDO",
+        "pdo_mysql",
+        "mbstring",
+        "ctype",
+        "json",
+        "session",
+        "hash",
+        "openssl",
+        "filter",
+        "fileinfo",
+        "iconv",
+        "sodium"
+      ],
+      "required_features": [
+        "sodium_crypto_secretbox"
+      ],
+      "next_owner": "Owner confirms proposed P55/P59 target mapping; hoster provides runtime metadata; agent checks source and receipt.",
+      "minimum_read": "Same separate dated runtime receipt for exact Shop vhost plus owner-approved current-native-Shop vs future-P55/P59 mapping; no inferred reuse of Board metadata."
+    }
+  ],
+  "receipt_contract": [
+    "exact_vhost",
+    "observed_at_utc",
+    "source_and_coverage",
+    "effective_full_php_version",
+    "effective_sapi",
+    "worker_pool_alias",
+    "runtime_identity_equality",
+    "root_policy_alias",
+    "site_isolation_scope",
+    "extension_booleans",
+    "feature_booleans"
+  ],
+  "first_target_blocker": "TW-01: actual vhost/runtime/root/identity anchor is required to attribute DB, background, mail and rollback evidence correctly.",
+  "hoster_request_sent": false,
+  "tw_remaining": {
+    "closed": 0,
+    "required": 6,
+    "compiled_moscow": "2026-12-06T02:02:45.838167+03:00",
+    "TW01": "BLOCKED",
+    "TW02": "BLOCKED",
+    "TW03": "BLOCKED",
+    "TW04": "BLOCKED",
+    "TW05": "BLOCKED",
+    "TW06": "BLOCKED",
+    "historical_tw03_candidate": "34fd008722d29e4439fcf76f853f04951302b502",
+    "historical_tw03_files": 140,
+    "historical_tw03_deployment_confirmed": false
+  },
+  "preserved_proofs": [
+    {
+      "id": "ACT-01",
+      "run_id": 47595589351,
+      "result_commit": "c3749d27758bce7a4e99c730b710dc6ee28d2b73",
+      "execution_commit": "3bb98914ff8271b7efd2b5c6df382d1adfb23034",
+      "time_moscow": [
+        "2026-12-06T04:56:09.492876+03:00",
+        "2026-12-06T04:56:32.516098+03:00"
+      ],
+      "scope": "SQL/API/DOM online3, guests2, users_in_today1 and six redacted captures only; preserved, not repeated.",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/faa78a3097c5f0344766952befcdf0f6eee362c1/reviews/qa74-12-20261206/QA7412-RESULT.md"
+    },
+    {
+      "id": "QA747",
+      "run_id": 47571565958,
+      "result_commit": "9c1135d5dbb6211358ec243a162a8fc953e042ef",
+      "execution_commit": "c60a20099bef46688df190f5f56f2f4d3a3b6f37",
+      "time_moscow": [
+        "2026-12-06T00:31:01.124280+03:00",
+        "2026-12-06T00:34:40.216361+03:00"
+      ],
+      "environment": "Fresh owned Windows/WSL1; PHP8.3.6 CGI MySQL8.0.46 Chrome158.0.8127.89 Playwright1.65.3",
+      "scope": "16 PASS, native customer/staff login, synthetic COD order to P55/P59/SQL. Owner-new-device policy not thereby accepted.",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/9c1135d5dbb6211358ec243a162a8fc953e042ef/persistent-results/47571565958/tasks/qa747-shop-browser-candidate-20261205-003/artifacts/QA747-EXECUTOR-RESULT.json"
+    },
+    {
+      "id": "QA748_FAST_AND_SUMMARY",
+      "run_id": 47576743571,
+      "result_commit": "31dcc4785823ee4faabbd157b32e829148c6b627",
+      "execution_commit": "3eea04f0cb0c5c2e76ec492f3ac027b7c1c73a20",
+      "time_moscow": [
+        "2026-12-06T01:25:29.782457+03:00",
+        "2026-12-06T01:26:00.568096+03:00"
+      ],
+      "environment": "Existing Ubuntu24 isolated fresh MySQL/native CGI/Chrome",
+      "scope": "Native fast navigation and scoped counters/denials; no new checkout. no-store observed; private directive gap remains open.",
+      "sources": [
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/31dcc4785823ee4faabbd157b32e829148c6b627/persistent-results/47576743571/candidate-race/QA748-SCENARIO.json",
+        "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/31dcc4785823ee4faabbd157b32e829148c6b627/persistent-results/47576743571/summary/QA748-SCENARIO.json"
+      ]
+    },
+    {
+      "id": "QA748_P59",
+      "run_id": 47577647072,
+      "result_commit": "4ebf5cf5a66b35fcd1b5b60aab60883a215a827b",
+      "execution_commit": "0c88e0b929276375ef79cabc36ffdfdc88fce84e",
+      "time_moscow": [
+        "2026-12-06T01:34:30.097388+03:00",
+        "2026-12-06T01:34:46.606665+03:00"
+      ],
+      "scope": "Settled native orders DOM/CSS and 1280x900 /390x844 viewports; not physical-phone or accepted visual theme proof.",
+      "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/4ebf5cf5a66b35fcd1b5b60aab60883a215a827b/persistent-results/47577647072/p59/QA748-SCENARIO.json"
+    }
+  ],
+  "candidate_equivalence": {
+    "source": "https://github.com/Garik1974/Garik1974-viksale-timeweb-review/blob/bd6051c75488d3ebeac6e4f2aa791387661ce0ba/reviews/qa74-18-20261206/release/CANDIDATE-EQUIVALENCE.json",
+    "same_prior_files": 140,
+    "changed_prior_files": 0,
+    "current_files": 141,
+    "only_added_file": "public_html/assets/img/favicon/favicon.ico",
+    "tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+    "full_qa73_board_package_equivalence": false
+  },
+  "future_minimal_acceptance": [
+    {
+      "id": "PRE-FREEZE",
+      "status": "OPEN",
+      "owner": "Root integrator and product integration owner",
+      "required": "One final candidate manifest/revision plus finite routes, all native dependencies, compatible synthetic schema and actual CGI capabilities. Consume QA19 browser result; browser-only PASS is not ADSRC or hosting acceptance."
+    },
+    {
+      "id": "AUTH-ADSRC",
+      "status": "BLOCKED",
+      "owner": "Root integrator and designated schema/harness executors",
+      "route": "native seller login -> one multipart photo -> draft -> native publish -> source -> SQL/API/DOM P59",
+      "required": "Original photo DDL plus migration, CGI GD/WebP receipt, own temp/media paths and narrow transport, normal private seller and moderator native password/ownOTP. A=publish.id must equal ads.id/photo.listing_id/draft.listing_id/ext.listing_id/source.ad_id. Never seed source or photo row. Keep legal/CSRF/Origin/ownership/rate/sus_min behavior; ACT not repeated."
+    },
+    {
+      "id": "FULL_FORM_MODERATION",
+      "status": "BLOCKED",
+      "owner": "Product integration owner, moderator scenario executor",
+      "route": "/account/add-ad -> /account/edit-ad -> admin2 ads/review/approve -> public same ad/photo",
+      "required": "Full UI/cats/assets/template/media manifest and categories.icon if selected path reads it. One native own draft/publication; pending publicly hidden, another user's mutation refused, staff audit, approved public same IDs. Historical QA73 HTTP/SQL does not close current141 UI."
+    },
+    {
+      "id": "SHOP_SITE_ADMIN",
+      "status": "OPEN",
+      "owner": "Root integrator; owner/hoster for effective target mapping",
+      "route": "native product/cart/done/purchases -> P55 shop -> P59 shop_orders",
+      "required": "Preserve QA747/748 results for matching bytes. Verify changed deployment binding and same order/owner/status across actual native routes; one fresh COD chain only if changed candidate/binding requires it. No payment/delivery transport; COD on_receipt vs paid vs_orders metrics distinguished. Keep native login/logout/guest/role boundaries; owner device and summary private header remain separate inputs."
+    },
+    {
+      "id": "P59_METRICS",
+      "status": "OPEN",
+      "owner": "Root and separate GROWTH integration owner",
+      "route": "ADSRC native event -> suspicious; separate GROWTH accepted native event -> spool/cron -> SQL/API/DOM",
+      "required": "Strict equality, same IDs/day and redacted stable captures; unavailable remains unavailable. GROWTH consent/default-false/withdrawal and native browser filters are separately gated; no aggregator or ACT repeat."
+    },
+    {
+      "id": "BOTS",
+      "status": "BLOCKED",
+      "owner": "Bot product integrator; hoster for scheduler coverage",
+      "route": "admin2 bots/botsdir/botsbeat/modbots and native APIs -> real synthetic heartbeat -> P59",
+      "required": "Missing runtime/cron/API/registry/schema/config/consumer manifest. Normal admin+2fa/role guards, support view-only and owner-only apply/keys/rules. Isolated non-delivering fixture; no live bot toggles."
+    },
+    {
+      "id": "TRAVEL_TICKETS",
+      "status": "BLOCKED",
+      "owner": "Travel product integrator; owner for legal/partner scope",
+      "route": "/travel, /account/travel, admin2 travel_*; native partner/go",
+      "required": "Current141 only travel CSS; pin routes/templates/JS/libs/schema and accepted legal/partner fixture. /travel redirect to / matches original. Preserve feature-off404, CSRF/rate, roles, owner-confirmed partner changes and redirect host validation. Only local synthetic provider contract, no real partner navigation/payment."
+    },
+    {
+      "id": "ROLLBACK_CLEANUP",
+      "status": "BLOCKED",
+      "owner": "Root release integrator; owner/hoster for target copy/runtime scope",
+      "route": "finite before/after -> own staging -> exact inverse -> no leftovers",
+      "required": "Full code/config/media/DB/roles/links/runtime scope, opaque private versions, existing closed-copy ID/time/consistency/100% changed-object coverage, worker/OPcache coherent activation/inverse. Old4-file6/6 is not current full/DB rollback. Each scenario own new DB/datadir, profile, tmp/media/spool/lock and process ownership; cleanup receipt."
+    }
+  ],
+  "parallel_allowed": "Independent read/hash/route/role/receipt work; separate future write scenarios require separate DB/datadir/media/profile/spool/locks.",
+  "shared_prohibitions": [
+    "No live DB/site/Timeweb/settings writes",
+    "No real data or secrets",
+    "No installation",
+    "No outward delivery/notification/payment",
+    "No permission/consent/security/filter weakening",
+    "No duplicate ACT or full ADSRC/GROWTH in this QA19 direction"
+  ]
+}

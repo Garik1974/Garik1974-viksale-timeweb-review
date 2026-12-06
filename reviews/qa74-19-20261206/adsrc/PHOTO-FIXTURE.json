@@ -1,0 +1,68 @@
+{
+  "schema": "qa7419.photo-fixture.v1",
+  "created_utc": "2026-12-06T07:05:24.847883+00:00",
+  "created_msk": "2026-12-06T10:05:24.847883+03:00",
+  "purpose": "Synthetic input data only; never uploaded/executed in QA74-19",
+  "image": {
+    "path": "fixtures/qa7419-photo.png",
+    "bytes": 99,
+    "sha256": "9759a7561b89b9c64c10c419338887baaad02e3742ca14b4ee2427c6b7d4638f",
+    "git_blob": "bf3bd93daa3042cd1922db5309f8c47e575544d2",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAAKklEQVR42mPwzJxIU8QwasGoBaMWjFowasGoBaMWjFowasGoBaMWDBULAHcXDEy5fEoJAAAAAElFTkSuQmCC",
+    "mime": "image/png",
+    "width": 32,
+    "height": 32,
+    "bit_depth": 8,
+    "colour_type": 2,
+    "rgb": [
+      73,
+      105,
+      145
+    ],
+    "interlaced": false,
+    "chunks": [
+      "IHDR",
+      "IDAT",
+      "IEND"
+    ],
+    "metadata_chunks": 0,
+    "exif": false,
+    "synthetic": true,
+    "stdlib_crc_and_decode_verified": true
+  },
+  "multipart": {
+    "path": "fixtures/qa7419-photo-multipart.bin",
+    "method": "POST",
+    "route": "/api/v7/lk/addad/photo",
+    "field": "photo",
+    "filename": "qa7419-photo.png",
+    "content_type": "multipart/form-data; boundary=----qa7419-photo-00000001",
+    "boundary": "----qa7419-photo-00000001",
+    "bytes": 263,
+    "sha256": "2f8dd57c231cea8c46fa61bb624c55ded856fe76ed25b692e9bb83ae96f5bc87",
+    "base64": "LS0tLS0tcWE3NDE5LXBob3RvLTAwMDAwMDAxDQpDb250ZW50LURpc3Bvc2l0aW9uOiBmb3JtLWRhdGE7IG5hbWU9InBob3RvIjsgZmlsZW5hbWU9InFhNzQxOS1waG90by5wbmciDQpDb250ZW50LVR5cGU6IGltYWdlL3BuZw0KDQqJUE5HDQoaCgAAAA1JSERSAAAAIAAAACAIAgAAAPwY7aMAAAAqSURBVHjaY/DMnEhTxDBqwagFoxaMWjBqwagFoxaMWjBqwagFoxYMFQsAdxcMTLl8SgkAAAAASUVORK5CYIINCi0tLS0tLXFhNzQxOS1waG90by0wMDAwMDAwMS0tDQo=",
+    "prefix_bytes": 131,
+    "suffix_bytes": 33,
+    "gateway_limit_bytes": 65536,
+    "fits_gateway": true,
+    "contains_only_one_part": true,
+    "contains_listing_id": false,
+    "contains_authentication_material": false,
+    "retries_allowed": 0
+  },
+  "local_file_guards": {
+    "directory_mode": "0700",
+    "file_mode": "0600",
+    "uid": 1000,
+    "regular_files": true,
+    "no_symlinks": true
+  },
+  "runtime_target_contract": {
+    "input": "<fresh_owned_runtime>/f/qa7419-photo.png",
+    "input_outside_webroot": true,
+    "upload_tmp_dir": "<fresh_owned_runtime>/u",
+    "sys_temp_dir": "<fresh_owned_runtime>/t",
+    "media": "<fresh_owned_runtime>/app/public_html/uploads/ads/new",
+    "no_runtime_allocated": true
+  }
+}

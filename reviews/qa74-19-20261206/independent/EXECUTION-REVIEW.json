@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "Execution request and diff only; wait for runtime primary",
+  "reviewed_msk": "2026-12-06T10:09:46.957019+03:00",
+  "execution_commit": "1e6434f8c8dfd6d5cea61b1628888e766e2afb31",
+  "checks": {
+    "local_bytes_exact": true,
+    "remote_blob_exact": true,
+    "expected_sha256": true,
+    "preparation_parent_exact": true,
+    "one_added_request": true,
+    "tree_exact": true
+  },
+  "request": {
+    "bytes": 942,
+    "sha256": "b427d313632d6c57cbe1316f8b8eea19ecd0b742c810b360fb9259406787a8f3",
+    "git_blob": "c5696569f2f23a927fea6aa53d1cda716b0ea34a"
+  },
+  "runtime_asserted": false
+}

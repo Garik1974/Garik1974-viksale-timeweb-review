@@ -1,0 +1,190 @@
+{
+  "schema": "qa7422.postrun-cleanup-review/v1",
+  "review_status": "PASS",
+  "review_scope": "EARLY_PREFLIGHT_STOP_AND_OWN_WRAPPER_CHECKOUT_ONLY",
+  "scenario_status": "BLOCKED",
+  "reason": "INSTALLED_COMPONENT_UNTRUSTED",
+  "reviewed_utc": "2026-12-06T10:33:11Z",
+  "reviewed_msk": "2026-12-06 13:33:11 МСК",
+  "reviewer": "/root/qa22_cleanup",
+  "environment": "Read-only private GitHub primary receipts and exact pinned source; report-only detached commit",
+  "repository": "Garik1974/Garik1974-viksale-timeweb-review",
+  "repository_private_in_run_metadata": true,
+  "run_id": 47638566450,
+  "run_attempt": 1,
+  "github_status": "completed",
+  "github_conclusion": "failure",
+  "github_started_utc": "2026-12-06T10:27:48Z",
+  "github_updated_utc": "2026-12-06T10:28:06Z",
+  "execution_branch": "qa74-22-adsrc-20261206-001",
+  "execution_commit": "7c3a112f07ef2053a140a1910f075498dda404a8",
+  "result_commit": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "package_commit": "7e81ebe21901c57f88ad105d83c39564930d59bd",
+  "manifest_sha256": "df9a80082e10279792ff2ea055ecc6937d86b322516f7fe71f5e7ebc9cd3c202",
+  "caller_source_commit": "61346436d844a32c8375da3a960635206acd89de",
+  "timing": {
+    "caller_started_msk": "2026-12-06 13:27:55.778504",
+    "claim_msk": "2026-12-06 13:27:56.759792",
+    "caller_finished_msk": "2026-12-06 13:27:59.113384",
+    "github_completed_status_updated_msk": "2026-12-06 13:28:06"
+  },
+  "observed": {
+    "entry_calls": 1,
+    "entry_exit": 2,
+    "caller_exit": 2,
+    "runtime_launches": 0,
+    "new_diagnostic_runs": 0,
+    "claim_created": true,
+    "claim_consumed_even_if_blocked": true,
+    "original_request_restored": true,
+    "runtime_cleanup_confirmed": true,
+    "bootstrap_cleanup_confirmed": true,
+    "owned_checkout_created": true,
+    "owned_checkout_removed": true,
+    "primary_files": [],
+    "installations": 0,
+    "dependency_downloads": 0,
+    "diagnostics_repeated": false,
+    "actual_image": {
+      "ImageOS": "ubuntu24",
+      "ImageVersion": "20261129.29.1",
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64"
+    }
+  },
+  "source_order": {
+    "entry_path": "reviews/qa74-21-20261206/package/entry.py",
+    "entry_sha256": "269c06123ac9e329b77e46ec3fffd89e23299c20a576dd987f00600f05151322",
+    "sequence": [
+      "manifest/package input verification",
+      "actual image/Python/pidfd support guards",
+      "component_paths: root ownership and non-group/world-writable canonical installed targets/ancestors",
+      "installed component version commands (NOT REACHED)",
+      "future-results output allocation (NOT REACHED)",
+      "sudo/unshare coordinator Popen (NOT REACHED)"
+    ],
+    "failure_precedes_runtime_allocation": true,
+    "precise_failing_installed_path": "NOT_RECORDED_BY_BOUNDED_REASON",
+    "exact_failed_owner_or_mode_predicate": "NOT_RECORDED_BY_BOUNDED_REASON"
+  },
+  "cleanup_assessment": [
+    {
+      "scope": "entry wrapper",
+      "status": "CONFIRMED_REAPED",
+      "evidence": "caller subprocess.run completed with entry_exit=2 and bounded stdout"
+    },
+    {
+      "scope": "caller wrapper",
+      "status": "CONFIRMED_REAPED",
+      "evidence": "bootstrap subprocess.run completed with caller_exit=2"
+    },
+    {
+      "scope": "original parked request in disposable checkout",
+      "status": "CONFIRMED_RESTORED",
+      "evidence": "caller original_request_restored=true after exact byte readback"
+    },
+    {
+      "scope": "owned control checkout",
+      "status": "CONFIRMED_REMOVED",
+      "evidence": "bootstrap owned_checkout_removed=true after identity guard and fd-safe rmtree"
+    },
+    {
+      "scope": "coordinator/network namespace",
+      "status": "NOT_CREATED",
+      "evidence": "runtime_launches=0 and component_paths failure before coordinator Popen"
+    },
+    {
+      "scope": "SQL/MySQL database, CGI gateway, Xvfb/browser profiles, upload/media",
+      "status": "NOT_CREATED",
+      "evidence": "all allocation is downstream of coordinator launch; no such launch occurred"
+    },
+    {
+      "scope": "full native functional cleanup",
+      "status": "NOT_APPLICABLE",
+      "evidence": "native resources were not created, so no successful native cleanup run is claimed"
+    }
+  ],
+  "missing_entry_primary": {
+    "path": "QA7421-ENTRY.json",
+    "present": false,
+    "expected_at_this_phase": false,
+    "explanation": "entry sets out=None initially and writes this JSON only after allocating out. component_paths fails earlier. Bounded stdout is captured in QA7422-CALLER.json and preserves the actual reason. primary_files=[] is therefore expected, not a missing native-cleanup receipt.",
+    "not_evidence_of_lost_cleanup": true
+  },
+  "av_status": "Both exact-scope receipts accepted upstream; not rescanned or reopened by this review.",
+  "primary_inputs": [
+    {
+      "path": "reviews/qa74-22-20261206/execution/run-47638566450-attempt-1/QA7422-CALLER.json",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 1609,
+      "sha256": "feaad853a8d28c1f2776d83455f3c1fd92d536c96dea408e64640754e7c42aa2",
+      "git_blob": "ed496adbe4d7aaf178457d02a1307a6e9c191ce1",
+      "api_git_blob": "ed496adbe4d7aaf178457d02a1307a6e9c191ce1",
+      "api_blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/execution/run-47638566450-attempt-1/QA7422-BOOTSTRAP.json",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 375,
+      "sha256": "f9c5beeb662eb08dd88d022602bf27b522c4334de7de585e44bad958d103b915",
+      "git_blob": "87ed94a7ee36ccddfb2f7fc8f8cdbe522c5eddb8",
+      "api_git_blob": "87ed94a7ee36ccddfb2f7fc8f8cdbe522c5eddb8",
+      "api_blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/execution/ATTEMPT-CLAIM.json",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 273,
+      "sha256": "8853196f8888e079b07c161aa60a3306ce2f5460c944d805a4700f94e7a34efc",
+      "git_blob": "45a37645f1be8a28f97a67086dda5e04a089dc04",
+      "api_git_blob": "45a37645f1be8a28f97a67086dda5e04a089dc04",
+      "api_blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-21-20261206/package/entry.py",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 18797,
+      "sha256": "269c06123ac9e329b77e46ec3fffd89e23299c20a576dd987f00600f05151322",
+      "git_blob": "10d4cd8f3c44b16b185151b01fca83b477eee138",
+      "api_git_blob": "10d4cd8f3c44b16b185151b01fca83b477eee138",
+      "api_blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/caller.py",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 23235,
+      "sha256": "9156eb49dd5b57ef65e9b8a7d1e0d9ac04162a001dc968453739e78d2495c532",
+      "git_blob": "aaf60f06831dc38495a6f0a59dc2ca46dab1d1ba",
+      "api_git_blob": "aaf60f06831dc38495a6f0a59dc2ca46dab1d1ba",
+      "api_blob_exact": true
+    },
+    {
+      "path": "reviews/qa74-22-20261206/caller/bootstrap.py",
+      "revision": "6eabfed015fbd2bfc9bb6cae13fc425edff36e33",
+      "bytes": 10216,
+      "sha256": "96198674c802c27511a1d4890ec247e61b4d051b593a63babd15e8a6082691ba",
+      "git_blob": "487e6c6199967916ec56027b67adeafacf0a6662",
+      "api_git_blob": "487e6c6199967916ec56027b67adeafacf0a6662",
+      "api_blob_exact": true
+    }
+  ],
+  "limitations": [
+    "No runtime process scan or new diagnostic was performed by reviewer.",
+    "The component reason proves a failed trust guard, but identifies neither the exact installed file nor whether ownership or mode failed.",
+    "Image metadata equality does not prove component-version checks ran; those commands were not reached.",
+    "runtime_cleanup_confirmed=true means no inner runtime existed for this early stop; it is not a full native teardown PASS."
+  ],
+  "retry_allowed": false,
+  "actions_taken_by_reviewer": {
+    "read_only_evidence": true,
+    "created_report_files": 2,
+    "ref_updates": 0,
+    "runtime_launches": 0,
+    "SQL": 0,
+    "installations": 0,
+    "diagnostic_runs": 0
+  },
+  "next_step": "Preserve consumed attempt and BLOCKED. Root may integrate the receipts and existing-source analysis; no repeat or diagnostic is authorized by this review.",
+  "Timeweb": "HOLD"
+}

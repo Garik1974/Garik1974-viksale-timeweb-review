@@ -1,0 +1,79 @@
+{
+  "schema": "viksale.qa7410.input-publication/v1",
+  "revision": "003",
+  "status": "PASS",
+  "input_commit": "2bb089fc47d6448cafa8e420dd23d43a14ef2619",
+  "tree_sha": "871e28f4bd8acbc8baa2432b7654549f393d3251",
+  "previous_execution": "e4ef7956334e3a1088e5fdaef0b5965110d17233",
+  "candidate_input_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_changed": false,
+  "metric_variants_selected": 0,
+  "files": [
+    {
+      "path": "uploads/qa7410-runtime-20261206-003/dispatch.py",
+      "bytes": 7966,
+      "sha256": "b402b03723f8d33ad35a1d572bbc2b1bbdde5024c5369e28ab891e31725a3bde",
+      "git_blob": "246ce86b5ea79e7e397910b0f3dcbac17bb97919",
+      "pass": true
+    },
+    {
+      "path": "uploads/qa7410-runtime-20261206-003/run_cases.py",
+      "bytes": 12725,
+      "sha256": "5315a4c353e229e0e5d5bf60a5b5055c0a8d52fdf232689897c0cd50417c75b5",
+      "git_blob": "2c39d41304ecb628d4e0dea1ad83a02aa1590b4c",
+      "pass": true
+    },
+    {
+      "path": ".github/workflows/qa7410-no-install.yml",
+      "bytes": 1217,
+      "sha256": "8fe0329c66cf7d5e0abd6fe6df8092b0e2596993ce1336bdece0ea98e2cbdea5",
+      "git_blob": "70b1a10f2104a149674b1b46939e4c5732091a3d",
+      "pass": true
+    },
+    {
+      "path": "uploads/qa7410-checks-20261206-003/qa7410-input.zip",
+      "bytes": 265997,
+      "sha256": "3588fd64a797047518d810501a3a5b17d4f6febf30c8c8fec7425ea7017e50f0",
+      "git_blob": "8de18d593c44849ad2f61880e9b9909a45bfb5e0",
+      "pass": true
+    },
+    {
+      "path": "uploads/qa7410-checks-20261206-003/INPUT-MANIFEST.json",
+      "bytes": 8278,
+      "sha256": "b7bd3ab7e28ebab23b5cb84ef028c60eb71a7322f6e831f65619a86165970e4e",
+      "git_blob": "ce084736e974e5dfec2477ee09a9a361efce1bb7",
+      "pass": true
+    },
+    {
+      "path": "uploads/qa7410-checks-20261206-003/RUNTIME-FREEZE.json",
+      "bytes": 1454,
+      "sha256": "b922d91d63ecc29e660595b2c82b935a444fa81c8183dfebfe7b7caee305d530",
+      "git_blob": "2371a87079c7c6342ebb25599dd92240370563e1",
+      "pass": true
+    },
+    {
+      "path": "uploads/qa7410-checks-20261206-003/CORRECTION-003.json",
+      "bytes": 3008,
+      "sha256": "532843a49ce532292fe3e236dbe9255a63b07663038ceacfc6ec7eeb4a285c79",
+      "git_blob": "6eacab64a494e2edead5197cb52c89ddbf031ad8",
+      "pass": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PREEXECUTION-002-REVIEW.json",
+      "bytes": 5486,
+      "sha256": "697ca9ab8d62e0b1d976af2623a8920b7777e4c792629123e90d840a62fed2ae",
+      "git_blob": "ee45528a8f59b1ae298e67d5a536b7ab9b315445",
+      "pass": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/REMOTE-READBACK-002.json",
+      "bytes": 3274,
+      "sha256": "416739fc78b890fe1d92e3309be7c0d4a67d115dc2ad70406269c883c4457a10",
+      "git_blob": "920488b8a0d840c87dafa94e6101faadff55073e",
+      "pass": true
+    }
+  ],
+  "full_byte_readback_before_ref_update": true,
+  "force": false,
+  "checked_at_utc": "2026-12-06 00:01:29 UTC"
+}

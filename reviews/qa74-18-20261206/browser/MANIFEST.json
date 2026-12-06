@@ -1,0 +1,42 @@
+{
+  "schema": "viksale.qa7418.browser-package-manifest/v1",
+  "status": "PASS",
+  "validation": "STATIC_AST_HASH_AND_INTEGRATION_CONTRACT_ONLY_NO_DIAGNOSTIC_RUN",
+  "prepared_utc": "2026-12-06T06:38:06+00:00",
+  "prepared_msk": "2026-12-06T09:38:06+03:00",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "reference_run_id": 47613284132,
+  "reference_result_commit": "2d391a367e331149f18fb9677e4abf989e967465",
+  "runtime_inputs": [
+    "diagnostic.py",
+    "driver_launch.py",
+    "webdriver.py"
+  ],
+  "files": [
+    {
+      "path": "diagnostic.py",
+      "bytes": 33953,
+      "sha256": "c559efa13c3ed8624030b9b6774c504b40164a3588d684cd6fbc1f19edee5ebe"
+    },
+    {
+      "path": "driver_launch.py",
+      "bytes": 1002,
+      "sha256": "cc44b8722b67dd71494718d1fdba78e654b374b21bf13ffe4e064004040f6cf1"
+    },
+    {
+      "path": "webdriver.py",
+      "bytes": 18998,
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d"
+    },
+    {
+      "path": "INPUT-OUTPUT.md",
+      "bytes": 10865,
+      "sha256": "d996127b302603925df0d2350525574fe980929dec68e486c43e547b254e40d5"
+    },
+    {
+      "path": "READ-ONLY-FINDINGS.md",
+      "bytes": 6790,
+      "sha256": "3b7908c4c5cf14a6fe39425dacd4fd1d38614927902f24c77a4959ffa48c5688"
+    }
+  ]
+}

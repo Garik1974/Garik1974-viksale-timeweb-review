@@ -1,0 +1,46 @@
+{
+  "task": "QA74-18",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "reference_summary_commit": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+  "writers": [
+    {
+      "agent": "/root/qa18_browser",
+      "wave": 1,
+      "exclusive_path": "qa74-18/browser/"
+    },
+    {
+      "agent": "/root/qa18_adsrc",
+      "wave": 1,
+      "exclusive_path": "qa74-18/adsrc/"
+    },
+    {
+      "agent": "/root/qa18_growth",
+      "wave": 1,
+      "exclusive_path": "qa74-18/growth/"
+    },
+    {
+      "agent": "/root/qa18_timeweb",
+      "wave": 2,
+      "exclusive_path": "qa74-18/timeweb/"
+    },
+    {
+      "agent": "/root/qa18_release",
+      "wave": 2,
+      "exclusive_path": "qa74-18/release/"
+    },
+    {
+      "agent": "/root/qa18_verify",
+      "wave": 2,
+      "exclusive_path": "qa74-18/verify/"
+    },
+    {
+      "agent": "/root",
+      "wave": "integration",
+      "exclusive_path": "qa74-18/integration/"
+    }
+  ],
+  "remote_mutation_owner": "/root",
+  "diagnostic_trigger_owner": "/root",
+  "max_concurrent_subagents": 3,
+  "candidate_product_writes": 0
+}

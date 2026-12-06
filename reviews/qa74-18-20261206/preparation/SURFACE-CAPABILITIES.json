@@ -1,0 +1,28 @@
+{
+  "observed_utc": "2026-12-06T06:38:27.417684+00:00",
+  "mode_requested": "Chat",
+  "local_commands": {
+    "python3": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "chromedriver": null,
+    "google-chrome": null,
+    "chromium": "/usr/bin/chromium",
+    "Xvfb": null,
+    "xvfb-run": null,
+    "unshare": "/usr/bin/unshare",
+    "ip": "/usr/sbin/ip",
+    "sudo": null
+  },
+  "local_diagnostic_executed": false,
+  "browser_plugin_skill": "browser:control-browser",
+  "browser_skill_read": true,
+  "browser_tools_exposed": [
+    "mcp__codex_apps__browser_js"
+  ],
+  "chat_browser_read_tools_exposed": [],
+  "browser_calls_made": 0,
+  "work_mode_enabled": false,
+  "timeweb_live_observation": "UNAVAILABLE_IN_REQUESTED_CHAT_MODE",
+  "limitation": "The connected Browser skill permits only list_tabs/get_tab_context for Chat reads; neither is exposed. Work-only js is not used. No assertion about whether the local extension is paired or a Timeweb session exists.",
+  "cloud_browser_used": false,
+  "timeweb_admission": "HOLD_UNCHANGED"
+}

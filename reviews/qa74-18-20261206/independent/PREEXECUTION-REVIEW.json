@@ -1,0 +1,94 @@
+{
+  "schema": "viksale.qa7418.independent-preexecution/v1",
+  "status": "PASS",
+  "scope": "STATIC_PREPARATION_REVIEW_ONLY_NOT_RUNTIME_ACCEPTANCE",
+  "reviewed_utc": "2026-12-06T06:41:27.405215+00:00",
+  "reviewed_msk": "2026-12-06T09:41:27.405215+03:00",
+  "reviewer": "/root/qa18_verify",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "reference_summary_commit": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+  "reference_run": 47613284132,
+  "files": [
+    {
+      "path": "qa74-18/browser/diagnostic.py",
+      "bytes": 33953,
+      "sha256": "c559efa13c3ed8624030b9b6774c504b40164a3588d684cd6fbc1f19edee5ebe",
+      "git_blob_sha": "b1fc5eea9aa425d42d941ea6f901090cfb1c633c"
+    },
+    {
+      "path": "qa74-18/browser/driver_launch.py",
+      "bytes": 1002,
+      "sha256": "cc44b8722b67dd71494718d1fdba78e654b374b21bf13ffe4e064004040f6cf1",
+      "git_blob_sha": "c507accd612920e0b8ea503a4f33c63364ceb53d"
+    },
+    {
+      "path": "qa74-18/browser/webdriver.py",
+      "bytes": 18998,
+      "sha256": "4e1ee4a812f4341ff1e5ffc2fdc5c39e55efdac37233ddf34b508d59a73ba99d",
+      "git_blob_sha": "2735eab0835e72bf88a350ca0d93e77867d96f1a"
+    },
+    {
+      "path": "qa74-18/integration/dispatch.py",
+      "bytes": 10256,
+      "sha256": "90457c05f70b195e10afcd31cabc045573aa3a7e15094195ca1a1bbe84544302",
+      "git_blob_sha": "1efd49a57732e8c28e06f4eb12ee686dcc4ded05"
+    },
+    {
+      "path": "qa74-18/integration/workflow.yml",
+      "bytes": 1269,
+      "sha256": "f67c86bed19dcd0b2e101735b99fdba049e285a933e04fef0595a16ebdf44823",
+      "git_blob_sha": "4573b21fdde855077fcd866afdc2c39a61699a53"
+    },
+    {
+      "path": "qa74-18/browser/MANIFEST.json",
+      "bytes": 1295,
+      "sha256": "ee622f600ef7437078f0358eecda1aa175c0969e07a4853594042bb45c4a96c6",
+      "git_blob_sha": "5d7c4b3c6edc64829f0198b491b2d3868d93f31c"
+    },
+    {
+      "path": "qa74-18/integration/WORKFLOW-TRIGGER-AUDIT.json",
+      "bytes": 7740,
+      "sha256": "1b07c5ac6045d5c0fb6a6a6812fec410f6cfde5c990ffcad4fbb5cc1690c53ae",
+      "git_blob_sha": "268cea6429f3320b404c941d9999c40dfe1a5cdd"
+    }
+  ],
+  "checks": {
+    "AST_all_four_python_inputs": "PASS",
+    "baseline_webdriver_exact_QA7417_4e1ee4a": "PASS",
+    "Chrome_args_CDP_order_timeout_and_native_automation_identity_unchanged": "PASS",
+    "QA7417_TMPDIR_profile_shape_preserved_in_fresh_owned_root": "PASS",
+    "driver_adapter_only_changes_diagnostic_log_destination_and_level": "PASS",
+    "per_command_start_end_checkpoint_and_primary_failure_preservation": "PASS",
+    "exact_existing_image_versions_fail_closed_before_single_launch": "PASS",
+    "new_kernel_netns_only_lo_no_external_routes_clean_env": "PASS",
+    "one_worker_one_session_no_fallback_or_retries": "PASS",
+    "own_empty_TLS_page_same_origin_proxy_SPKI_only": "PASS",
+    "no_product_PHP_MySQL_or_application_scenarios_loaded": "PASS",
+    "only_three_safe_JSON_outputs_no_raw_driver_messages_or_keys": "PASS",
+    "output_owner_restored_to_dispatch_owner_after_allowlist": "PASS",
+    "owned_process_group_and_namespace_cleanup_bounded": "PASS",
+    "owned_TLS_profile_log_runtime_cleanup_and_Xvfb_endpoint_checks": "PASS",
+    "status_exit_consistency_and_cleanup_can_only_downgrade": "PASS",
+    "new_request_trigger_disjoint_from_16_previous_workflows": "PASS",
+    "pinned_checkout_and_publisher_action_reuse": "PASS"
+  },
+  "diagnostic_executed_by_reviewer": false,
+  "runtime_acceptance": "OPEN_UNTIL_PRIMARY_RECEIPTS",
+  "blocking_findings": [],
+  "remaining_root_gates": [
+    "Remote preparation readback and exact request hashes",
+    "Fresh actual runner capabilities must PASS before diagnostic",
+    "Single run ID/attempt1 and primary persistence readback after execution"
+  ],
+  "scope_limits": [
+    "Inherited --no-sandbox remains scoped to disposable owned GitHub VM; no host sandbox claim",
+    "New_session and CDP outcomes cannot be inferred from AST",
+    "Capability browser_launched=false describes preflight only; launch count comes from coordinator",
+    "Xvfb endpoint check observes absence and never deletes shared endpoints",
+    "If output ownership or safety audit fails, receipt is BLOCKED and unaccepted outputs are removed by outer dispatcher"
+  ],
+  "ACT_01": "ACCEPTED_NOT_REPEATED",
+  "ADSRC_01": "OPEN_NOT_EXECUTED",
+  "GROWTH_01": "OPEN_NOT_EXECUTED",
+  "Timeweb": "HOLD"
+}

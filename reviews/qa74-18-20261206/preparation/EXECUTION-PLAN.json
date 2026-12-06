@@ -1,0 +1,41 @@
+{
+  "schema": "viksale.qa7418.plan/v1",
+  "created_utc": "2026-12-06T06:38:27.417684+00:00",
+  "scope": "BROWSER_EMPTY_PAGE_ONLY_PLUS_FIVE_STATIC_READ_ONLY_DIRECTIONS",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "original_revision": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+  "reference_run": 47613284132,
+  "reference_execution_commit": "bd2965e9009e79192bbe2863d47a20a228ecf404",
+  "reference_result_commit": "2d391a367e331149f18fb9677e4abf989e967465",
+  "maximum_diagnostic_attempts": 1,
+  "automatic_retries": 0,
+  "diagnostics": [
+    "BROWSER-EMPTY-PAGE-01"
+  ],
+  "product_code_loaded": false,
+  "database_statements": 0,
+  "ACT_repeated": false,
+  "ADSRC_repeated": false,
+  "GROWTH_executed": false,
+  "installations": 0,
+  "timeweb_writes": 0,
+  "timeweb_admission": "HOLD_UNCHANGED",
+  "isolation": "Previously used ubuntu24 20261129.29.1; installed Chrome/ChromeDriver158.0.8127.88, Xvfb; fresh net namespace with lo only; clean child environment; own temporary files and TLS loopback empty page.",
+  "required_before_trigger": [
+    "Exact package hashes and baseline webdriver SHA",
+    "Independent static review of phase evidence and cleanup",
+    "Existing runner versions/image match QA17",
+    "Only new QA7418 request path triggers this workflow",
+    "Private repository confirmed",
+    "Single first push attempt; no retries"
+  ],
+  "safe_outputs": [
+    "QA7418-BROWSER-PHASES.json",
+    "QA7418-BROWSER.json",
+    "QA7418-BROWSER-EXECUTION.json",
+    "QA7418-NO-INSTALL-CAPABILITIES.json",
+    "summary.json",
+    "summary.md"
+  ],
+  "Cloud_Agent_Windows_inbox_used": false
+}

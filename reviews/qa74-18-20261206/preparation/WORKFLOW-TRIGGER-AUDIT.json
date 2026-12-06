@@ -1,0 +1,103 @@
+{
+  "schema": "viksale.qa7418.workflow-trigger-audit/v1",
+  "reference_commit": "29be55d76bd8f7ee756483194b1b7047f17d1522",
+  "existing_workflows": [
+    {
+      "path": ".github/workflows/cloud-sandbox-control.yml",
+      "git_blob_sha": "384a33be55ca4f1a1ff1478442eefb8f8d9d5149",
+      "trigger_header": "name: Cloud sandbox - Control running tasks\n\nrun-name: Sandbox control - ${{ github.event.head_commit.message || github.run_id }}\n\non:\n  push:\n    branches:\n      - main\n    paths:\n      - \"controls/**\"\n"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-dispatch.yml",
+      "git_blob_sha": "553f924250ec5aed4ac7eb832ab678e30c4c7526",
+      "trigger_header": "name: Cloud sandbox - GitHub inbox dispatch\n\nrun-name: Sandbox task - ${{ github.event.head_commit.message || github.run_id }}\n\non:\n  push:\n    branches:\n      - main\n    paths:\n      - \"inbox/**\"\n  workflow_dispatch:\n    inputs:\n      manifest_path:\n        description: JSON manifest path inside inbox/\n        type: string\n        required: true\n        default: \"inbox/example-task.json\"\n"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-dynamic-worker.yml",
+      "git_blob_sha": "b140216f86606b716dc39130d247bdfb2097a87f",
+      "trigger_header": "name: Cloud sandbox - Dynamic task execution\n\non:\n  workflow_dispatch:\n    inputs:\n      parallel_workers:\n        description: Number of simultaneous dynamic task processes\n        type: choice\n        options:\n          - \"16\"\n          - \"24\"\n          - \"32\"\n        default: \"32\"\n        required: true\n      task_timeout_seconds:\n        description: Maximum execution time for each task\n        type: choice\n        options:\n          - \"120\"\n          - \"180\"\n          - \"300\"\n        default: \"180\"\n        required: true\n"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-functional-worker.yml",
+      "git_blob_sha": "ce768df0cc0b7ddd9e07d70c28d395f03f57668c",
+      "trigger_header": "name: Cloud sandbox - Functional worker\n\non:\n  workflow_dispatch:\n    inputs:\n      parallel_workers:\n        description: Number of simultaneous task processes\n        type: choice\n        options:\n          - \"4\"\n          - \"8\"\n          - \"12\"\n          - \"16\"\n        default: \"16\"\n        required: true\n      task_timeout_seconds:\n        description: Maximum execution time for each task\n        type: choice\n        options:\n          - \"60\"\n          - \"120\"\n          - \"180\"\n          - \"300\"\n        default: \"180\"\n        required: true\n"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-queue-api.yml",
+      "git_blob_sha": "6bc110014825cc5a8a63d18c301a160e4e34b390",
+      "trigger_header": "name: Cloud sandbox - Queue API\n\non:\n  workflow_dispatch:\n    inputs:\n      parallel_workers:\n        description: Number of concurrent queue workers\n        type: choice\n        options:\n          - \"16\"\n          - \"32\"\n          - \"48\"\n        default: \"32\"\n        required: true\n      task_timeout_seconds:\n        description: Per-task execution timeout\n        type: choice\n        options:\n          - \"120\"\n          - \"180\"\n          - \"300\"\n        default: \"180\"\n        required: true\n      max_wait_seconds:\n        description: Maximum time to wait for the queue to finish\n        type: choice\n        options:\n          - \"180\"\n          - \"300\"\n          - \"600\"\n        default: \"300\"\n        required: true\n"
+    },
+    {
+      "path": ".github/workflows/cloud-sandbox-setup-check.yml",
+      "git_blob_sha": "b4a0f5957293ed5e85183be02f781696d26cccd9",
+      "trigger_header": "name: Cloud sandbox - First install and readiness check\n\nrun-name: Sandbox setup check - ${{ github.event.head_commit.message || github.run_id }}\n\non:\n  push:\n    branches:\n      - main\n    paths:\n      - \".github/workflows/cloud-sandbox-setup-check.yml\"\n      - \".github/workflows/cloud-sandbox-dispatch.yml\"\n      - \".github/workflows/cloud-sandbox-control.yml\"\n      - \"sandbox/**\"\n      - \"site-handler/**\"\n      - \"docs/TEMPLATE_SETUP_RU.md\"\n      - \"README.md\"\n  workflow_dispatch:\n\nconcurrency:\n  group: cloud-sandbox-setup-${{ github.ref }}\n  cancel-in-progress: true\n"
+    },
+    {
+      "path": ".github/workflows/python-chrome-automation-test.yml",
+      "git_blob_sha": "ae068e772b1fd2034acfaecd3ac136dc873b8f66",
+      "trigger_header": "name: Cloud sandbox - Python Chrome automation test\n\non:\n  workflow_dispatch:\n"
+    },
+    {
+      "path": ".github/workflows/qa7410-no-install.yml",
+      "git_blob_sha": "70b1a10f2104a149674b1b46939e4c5732091a3d",
+      "trigger_header": "name: QA74-10 isolated checks without installations\n\non:\n  push:\n    branches: [main]\n    paths: ['qa7410-requests/**']\n"
+    },
+    {
+      "path": ".github/workflows/qa7411-no-install.yml",
+      "git_blob_sha": "a0432c19474580484a67877a4bfa5506da61e7aa",
+      "trigger_header": "name: QA74-11 isolated checks without installations\n\non:\n  push:\n    branches: [main]\n    paths: ['qa7411-requests/**']\n"
+    },
+    {
+      "path": ".github/workflows/qa7417-no-install.yml",
+      "git_blob_sha": "c29b503db387437c587ca40dc6cbeaef68608bb3",
+      "trigger_header": "name: QA74-17 isolated ADSRC without installations\n\non:\n  push:\n    branches: [main]\n    paths: ['qa7417-requests/**']\n"
+    },
+    {
+      "path": ".github/workflows/qa748-no-install.yml",
+      "git_blob_sha": "f4e8d4b3438e36961a41e64a25a8988ec6028377",
+      "trigger_header": "name: QA74-8 isolated checks without installations\n\non:\n  push:\n    branches: [main]\n    paths: ['qa748-requests/**']\n"
+    },
+    {
+      "path": ".github/workflows/runner-smoke-test.yml",
+      "git_blob_sha": "9802a41669e25f60c59368e17e662b037543d5ad",
+      "trigger_header": "name: Cloud sandbox - Windows runner smoke test\n\non:\n  workflow_dispatch:\n"
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-filesystem-matrix.yml",
+      "git_blob_sha": "d786d66e69ca90fb93242ccdd1f4a71b20bd845d",
+      "trigger_header": "name: Cloud sandbox - AppContainer filesystem matrix test\n\non:\n  workflow_dispatch:\n"
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-filesystem-test.yml",
+      "git_blob_sha": "346766d3935d91b9eeb53ce425a6b30db59a7bbf",
+      "trigger_header": "name: Cloud sandbox - AppContainer filesystem isolation test\n\non:\n  workflow_dispatch:\n"
+    },
+    {
+      "path": ".github/workflows/windows-appcontainer-isolation-test.yml",
+      "git_blob_sha": "6732e9f07a56eef06c7d7838f40edeed2eef56db",
+      "trigger_header": "name: Cloud sandbox - Windows AppContainer isolation test\n\non:\n  workflow_dispatch:\n"
+    },
+    {
+      "path": ".github/workflows/windows-job-object-isolation-test.yml",
+      "git_blob_sha": "bf9a0aa50bee7a098243298519dc34b9bbf1b037",
+      "trigger_header": "name: Cloud sandbox - Windows Job Object isolation test\n\non:\n  workflow_dispatch:\n"
+    }
+  ],
+  "preparation_paths": [
+    ".github/workflows/qa7418-browser-no-install.yml",
+    "uploads/qa7418-browser-20261206-001/**",
+    "reviews/qa74-18-20261206/**"
+  ],
+  "request_path": "qa7418-requests/qa7418-browser-20261206-001.json",
+  "existing_trigger_matches": 0,
+  "new_trigger_matches": 1,
+  "preparation_commit_should_trigger_zero_runs": true,
+  "original_windows_inbox_workflows_unchanged": true,
+  "publisher_git_blob_sha": "86759eb554fcef99bd1e7e564ff45dd5bbf813cd",
+  "repository": {
+    "full_name": "Garik1974/Garik1974-viksale-timeweb-review",
+    "private": true,
+    "visibility": "private",
+    "default_branch": "main"
+  }
+}

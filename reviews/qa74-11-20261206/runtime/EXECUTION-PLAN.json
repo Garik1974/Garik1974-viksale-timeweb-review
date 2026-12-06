@@ -1,0 +1,51 @@
+{
+  "schema": "viksale.qa7411.execution-plan/v1",
+  "status": "FROZEN_PENDING_EXECUTION",
+  "prepared_at_utc": "2026-12-06T00:37:42.878986+00:00",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "candidate_delta_files": 0,
+  "scenario_count": 1,
+  "scope": "ACT-01 native public authenticated customer event to authorized P59 Today and three rendered tiles",
+  "native_tables_added_in_owned_synthetic_db": [
+    "vs_dash_online",
+    "vs_dash_seen_day"
+  ],
+  "metric_rows_seeded": 0,
+  "positive_metrics": [
+    "online",
+    "users_in_today"
+  ],
+  "other_eight_unproven_metrics": "unavailable",
+  "authentication": "unchanged accepted QA748 customer OTP and ordinary moderator password plus own OTP; separate fresh browser profiles; no preseeded sessions",
+  "device_policy_scope": "exact previous synthetic fixture sec_dev_code=0 reused; original owner-device policy remains BLOCKED; no native access changes",
+  "browser": "headed Chrome under existing xvfb-run/Xvfb/xauth; no installs/downloads/UA override/webdriver hiding; missing component is BLOCKED",
+  "network": "fresh namespace before application; only loopback; sanitized child env; existing closed FIFO mail receiver and external denial preflight",
+  "acceptance": [
+    "zero ACT rows before browser event",
+    "same candidate hashes",
+    "native public event trace and source include pins",
+    "positive native SQL rows",
+    "trusted Today menu click",
+    "new native HTTP200 JSON response",
+    "SQL/API/three metric DOM tiles agree",
+    "other8unavailable",
+    "unchanged policy/roles",
+    "no commerce writes",
+    "two local login deliveries only",
+    "settled requests before teardown",
+    "owned runtime/browser/Xvfb and private files cleaned"
+  ],
+  "prior_suites_repeated": false,
+  "adsrc": "BLOCKED_STATIC_CHAIN_NOT_EXECUTED",
+  "growth": "BLOCKED_STATIC_CHAIN_NOT_EXECUTED",
+  "timeweb": "HOLD_NO_REQUESTS",
+  "bundle": {
+    "bytes": 187146,
+    "sha256": "ae0b0b0e55b72d9be5b6a79a7d208d9be72b187a56d77df538c62dfbe0547a76",
+    "path": "uploads/qa7411-checks-20261206-001/qa7411-input.zip"
+  },
+  "entry_sha256": "8d63652e1d4fe55289f3c3878bdf6b5e7d211681e28cae7bb809f68928c6e53a",
+  "manifest_sha256": "a01570045f5dcd128dde73fa9ee3f7e4184dda0106d8b69ad7d69767c85c52d7",
+  "package_files": 22
+}

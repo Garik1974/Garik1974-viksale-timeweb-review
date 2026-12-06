@@ -1,0 +1,96 @@
+{
+  "schema": "qa7411-independent-source-chains-review-v1",
+  "status": "PASS_SOURCE_ANALYSIS_NO_RUNTIME_CLAIM",
+  "checked_at_utc": "2026-12-06T00:35:53.846627+00:00",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "candidate_native_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "reviewed_files": [
+    {
+      "path": "qa74-11/act/CHAIN.json",
+      "bytes": 51556,
+      "sha256": "fb3d13a6688d7d79ad4574cef6bfa62b01569a17ea57e0247a658a4bbe566aff"
+    },
+    {
+      "path": "qa74-11/act/SCENARIO-PLAN.json",
+      "bytes": 7075,
+      "sha256": "ac2cf19b97da3ec382ad757025bf5df7aff51e745e920b97ad5de868f2c51a93"
+    },
+    {
+      "path": "qa74-11/adsrc/CHAIN.json",
+      "bytes": 21510,
+      "sha256": "471bba39cb42e5a10689e7466397475a639bb587750c38e67cac22567f0624ea"
+    },
+    {
+      "path": "qa74-11/adsrc/CANDIDATE-SCAN.json",
+      "bytes": 31040,
+      "sha256": "9b2876779489b04f74bdf4266226c304f510f77a4bf05eca25e6b5f59838293e"
+    },
+    {
+      "path": "qa74-11/growth/CHAIN.json",
+      "bytes": 26155,
+      "sha256": "9ba6166803bf2296a12f666abd1e8c4669f6915f2e339e8e79dd907da9f2d149"
+    },
+    {
+      "path": "qa74-11/growth/CANDIDATE-SCAN.json",
+      "bytes": 10714,
+      "sha256": "ec556220691667bb1b6451d022f7592548665dac25f5c1c573023c9d1aa6fc96"
+    }
+  ],
+  "baseline_verification": "BASELINE-VERIFICATION.json",
+  "external_sources": "EXTERNAL-SOURCE-READBACK.json",
+  "directions": [
+    {
+      "id": "ACT-01",
+      "status": "PASS_SOURCE_CHAIN_RUNTIME_REQUIRED",
+      "source_chain_complete": true,
+      "native_event": "public HTML GET via index/bootstrap vsdTouch(currentUserId)",
+      "source_and_schema": "VsDash.php and two exact CREATE statements already tested QA7410",
+      "api": "/admin2/api/dash?action=today with unchanged native gates",
+      "widgets": [
+        "Сейчас на сайте",
+        "Гостей без регистрации",
+        "Зашли в кабинет"
+      ],
+      "authoritative_boundary": "Source completeness only until native browser/SQL/API/DOM run succeeds; external source schema must be installed only in owned synthetic DB.",
+      "accepted_test_policy": "Exact inherited QA746002 -> QA747003 -> QA748 synthetic moderator password+own OTP; original new-device owner challenge remains BLOCKED.",
+      "browser_requirement": "Existing headed Chrome/Xvfb with native UA and webdriver flag retained; missing tool => BLOCKED, no installs/no signal hiding.",
+      "count_semantics": "Session rotation may preserve an earlier guest row for300s; assert actual SQL/API/DOM agreement and authenticated positive source, no hard-coded total1/no truncate/no wait-to-mask-cache."
+    },
+    {
+      "id": "ADSRC-01",
+      "status": "BLOCKED",
+      "source_chain_complete": false,
+      "first_break": "bootstrap.php:189 requires absent lib/listings/VsListingRuntime.php before dispatcher; candidate also lacks api/v7/lk-addad.php and publication dependencies",
+      "native_writer_reader_widget": "Present and statically linked; only vsdAdSource definition in full candidate, no call site",
+      "required_inputs": "Approved next publication package with finite dependency closure and source-compatible synthetic schema, not a resubmission of already found writer/widget originals.",
+      "new_runtime": "NOT_RUN"
+    },
+    {
+      "id": "GROWTH-01",
+      "status": "BLOCKED",
+      "source_chain_complete": false,
+      "first_break": "No tracker/meta/consent wiring on candidate page; eight upstream files and route absent",
+      "native_reader_widget": "Present for vsg_stat_day/_consented -> avg_time_sec",
+      "required_inputs": "Exact accepted template/router/consent binding, schema/feature/shared-private-spool receipts, full native cron dependency/config scope, legitimate browser evidence compatible with unchanged bot filters.",
+      "new_runtime": "NOT_RUN"
+    }
+  ],
+  "preservation": {
+    "candidate_files": 141,
+    "candidate_delta": 0,
+    "previous_QA7410_files_verified": 140,
+    "baseline_repo_blobs_pinned": 1724,
+    "access_policy_changes": 0,
+    "old_scenario_reruns": 0,
+    "timeweb_requests": 0
+  },
+  "remarks": [
+    {
+      "id": "R1",
+      "severity": "documentation_scope",
+      "text": "If ACT runtime succeeds, identify only its two metrics as proven in that synthetic fixture. Branch-only historical ten-unavailable wording must not contradict the consolidated actual matrix."
+    }
+  ],
+  "full_candidate_admission": "BLOCKED",
+  "Timeweb": "HOLD"
+}

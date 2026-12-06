@@ -1,0 +1,2150 @@
+{
+  "schema": "qa7411-independent-baseline-verification-v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-12-06T00:33:47.380990+00:00",
+  "candidate_commit": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+  "baseline_commit": "78d64e6b2f647e009054b45002a82f3e50355afb",
+  "native_tree_sha256": "b20b4192f6fdcee2a430b1bae90165393eb15060b8c100e8d1ad9d4d8a3d1c71",
+  "candidate_files": 141,
+  "candidate_bytes": 4270073,
+  "candidate_delta": 0,
+  "candidate_rows": [
+    {
+      "path": "public_html/admin/shop.php",
+      "bytes": 1815,
+      "sha256": "575eb8b13ca0eaa3481c55688291ec864e5fc35959525224e01b6329c97b1c10"
+    },
+    {
+      "path": "public_html/admin2/_layout.php",
+      "bytes": 17293,
+      "sha256": "db2f089bbcd7d50dbf446c8104f5de2ab4c7e8596f203c046559b9449d25d697"
+    },
+    {
+      "path": "public_html/admin2/assets/viksale-logo-text-293x88-light.png",
+      "bytes": 21173,
+      "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7"
+    },
+    {
+      "path": "public_html/admin2/assets/viksale-logo-text-293x88.png",
+      "bytes": 28332,
+      "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-acc.css",
+      "bytes": 13459,
+      "sha256": "0128ad79acdba41dc6d49607e288ae5ffbe358779787b71317e7ccbf792dc8ad"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-acc.js",
+      "bytes": 189866,
+      "sha256": "0ee0a4c1782491628359f50e21bc1cb8701dafbed03776dd989761f8031c6a64"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-alerts.min.js",
+      "bytes": 31336,
+      "sha256": "b1f1d07d2e1487a15773289677d2c6b6b68beef813c9b36ee92a2a07c48e778a"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-anim.min.css",
+      "bytes": 5968,
+      "sha256": "601136ade17c8a51491da24ca577baa1ff2f83012ae4da19f315834ffb4e5851"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-anim.min.js",
+      "bytes": 143149,
+      "sha256": "769441e4fd34b8af0852852d3f02fdb86fd846b29e1c82f8df8cab76277cd608"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-business.min.css",
+      "bytes": 11493,
+      "sha256": "acd786ccd9d11b305f6969603cced55b116e5de776418003b25fef1caea54d67"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-catpick.min.js",
+      "bytes": 14253,
+      "sha256": "cd1855af75447fe66067111d8e633716c13b4788c8e2456669be7261bf975374"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-chat.min.js",
+      "bytes": 2939,
+      "sha256": "7c88ce916580035c42703045a990b9b40f8855f8edf25f5a9b1e7509c52ecbc5"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-citysuggest.min.css",
+      "bytes": 1690,
+      "sha256": "ed1be1ded8e5a58b2e899861e9e7708b65df176fa4e23d634e3becc066cf435f"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-dicts.min.css",
+      "bytes": 5246,
+      "sha256": "1d069a182488576ab1270b9245b3fa2be99de0d0cd6549a72b5e78f4a57b22c7"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-dicts.min.js",
+      "bytes": 78551,
+      "sha256": "09733a5c1ef0dacfafed9a97e5b7861a2ca6d7a38caee1614f5b97c03c5c34ae"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-docs.min.css",
+      "bytes": 11073,
+      "sha256": "41e3a6401da2ee22dfc2973a3efd47e97b17ae2fba1f8c28e8646e20ee341c9d"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-docs.min.js",
+      "bytes": 111300,
+      "sha256": "6e86438b79e478f52ac596b895a3bfefb7e54e5bd62f5ccdf76fb5d1b045be96"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-kit.min.css",
+      "bytes": 8052,
+      "sha256": "cf62efff58e881cd2875518870832eebf3cc915ca486ce44bde371329ac20130"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-kit.min.js",
+      "bytes": 33297,
+      "sha256": "2f92bd239c939dbf845e54daf9079ce0fe6df3bb5b29ef2d23cecc22cc75ccbe"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-lists.min.js",
+      "bytes": 38588,
+      "sha256": "c1350d4066076bf2fcb0f242dd35c81d0b8897f8cdeb378ba0b824aea28e7a5e"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-mascot.min.js",
+      "bytes": 41496,
+      "sha256": "8f4fac76f7be0bee454c83dfcb1f2bf58b8f67174344e4176ecdf3a1225ca4d7"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-owner.min.js",
+      "bytes": 102429,
+      "sha256": "23890e3a4956dabd4b72ab4cd364aeff2926dfc3b24970130c9522ebd6ac57d7"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-phone.min.js",
+      "bytes": 112838,
+      "sha256": "6110bf52342641cbd66ee8c3ab6b79b4c3350830038d6b67d34cc851c51e8e31"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-promo.min.js",
+      "bytes": 156649,
+      "sha256": "3d99764f71e9b96a987555894121bec72e49d9e3805de8895a8a1720269e1472"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-proposal.js",
+      "bytes": 5717,
+      "sha256": "eae4b20998aaa96b430a6a66c3fa8ef63db3c27c33a1923c3e01ae624e521ff8"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-rates-expiry.css",
+      "bytes": 59351,
+      "sha256": "8316c86bbbd22b1d57a463f5c24f45508941caed8fd89aa5566b66975813c8de"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-rates-expiry.js",
+      "bytes": 128004,
+      "sha256": "938d5cd3f8b5a22419e1e83fc1a6fbed53e5368ba844d75832e3984598f2cf8f"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-receipts.css",
+      "bytes": 3116,
+      "sha256": "d799b09a4a8d8a21c9d371dfa656b9374951da3edd323a8dd19618cf575dec5f"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-receipts.js",
+      "bytes": 80613,
+      "sha256": "bda0ff4e4f85a8541cd7d616328be9f6e8f762c31bc66f9488f3de9eb8841f53"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-sec.min.js",
+      "bytes": 39241,
+      "sha256": "bf489091e966dc2d8b1307493a57944d5a37330cd3c9ab47681159ec43d40551"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-session.js",
+      "bytes": 1668,
+      "sha256": "556a38675900f6692abca984efacf7398557b59e25c6c915edf2d9eba4934770"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-shop.min.css",
+      "bytes": 18361,
+      "sha256": "bd1d33b8238cfe75c4155d2921a90fb10e4ff2dc9b8f085bb25da9a5bff3aa44"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-shop.min.js",
+      "bytes": 181199,
+      "sha256": "91c177b2b006911bb44f84f033089c169125897bad9d1abfb472d7884dcb4b4e"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-shopmoney.css",
+      "bytes": 1490,
+      "sha256": "05474086c57aa311e48d83383ef81472d04efa0ba51ece41101853919eb0b839"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-shopmoney.js",
+      "bytes": 57980,
+      "sha256": "b821565e1cfb07a6a669c1d775b1a14fb64cf3b05ed1d70eef967bbb5bfe3828"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-suggest.min.css",
+      "bytes": 2333,
+      "sha256": "c443d365fabc8101e0522dbb7dbaf2892cbaf6218a2f3bb39f90cd6d3447337c"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-support.min.js",
+      "bytes": 35682,
+      "sha256": "52d093a9c9afc1d4493ec924dc90c7975a06338ad7e7d2b56764bb96372219fe"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-users.min.js",
+      "bytes": 52339,
+      "sha256": "8b2c59cbabc4951b6ddd4fb361e37b773c48795d3d194bad8f2c593f34e6d03a"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-vip.min.css",
+      "bytes": 12815,
+      "sha256": "29ef9643e466b6d0b7daafea79bb67be9fa07355515f4a59339a97a2d47159fa"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash-vip.min.js",
+      "bytes": 76390,
+      "sha256": "3355c64d56e2a0e0441d16e3a0a1badf78510ae27ddffbd1acc22a126932b263"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash.min.css",
+      "bytes": 37392,
+      "sha256": "d66ed819798a872c3180820b3d52bff7f9631dc19bf572238688feeaeb409d8a"
+    },
+    {
+      "path": "public_html/admin2/assets/vs-dash.min.js",
+      "bytes": 196083,
+      "sha256": "c9382ff4980ac7e5cd8d06a637bb8fe7a4c3411a8372da4cc7d6b79016961d23"
+    },
+    {
+      "path": "public_html/admin2/code.php",
+      "bytes": 2084,
+      "sha256": "6e77a3cf46900c304044150a320710314d9eb30c1cc47a3817251387a66ac5a7"
+    },
+    {
+      "path": "public_html/admin2/index.php",
+      "bytes": 9579,
+      "sha256": "8e1259ecb899fa268e46ed30f546e54c3f47299b0e1310f983b0b7b5ca6d23e0"
+    },
+    {
+      "path": "public_html/admin2/login.php",
+      "bytes": 2295,
+      "sha256": "e5ed58f411e7808f6b47432e7297ce2859b6480967f80b1a4508a1d7efeb435f"
+    },
+    {
+      "path": "public_html/api/v7/_biz_lib.php",
+      "bytes": 80104,
+      "sha256": "21026d3c1d2141d54759a05e1d1ba3f425c82fc69c2e79325e6215174d068db6"
+    },
+    {
+      "path": "public_html/api/v7/_lk_common.php",
+      "bytes": 27230,
+      "sha256": "78ac37139fbe22f6cd71710d7811831b1bc0c39b1918e1783df9e1efecdb5b8e"
+    },
+    {
+      "path": "public_html/api/v7/_shop_lib.php",
+      "bytes": 57717,
+      "sha256": "f0c4d3192430e6eb7c372dc8eb26e9dafc606669685d03dba715cc3b4b257076"
+    },
+    {
+      "path": "public_html/api/v7/admin-biz.php",
+      "bytes": 19420,
+      "sha256": "6beac7bf0a99c05df08d7d355623fd5fac460098f40ae0527b4a0a9cc0817fd3"
+    },
+    {
+      "path": "public_html/api/v7/admin-dash-shop.php",
+      "bytes": 8418,
+      "sha256": "341291d490acdd2ba44ed02ee90aa63e846169be97b975f2f847538bb10d52af"
+    },
+    {
+      "path": "public_html/api/v7/admin-dash.php",
+      "bytes": 29974,
+      "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0"
+    },
+    {
+      "path": "public_html/api/v7/admin-login.php",
+      "bytes": 17161,
+      "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02"
+    },
+    {
+      "path": "public_html/api/v7/admin-sec.php",
+      "bytes": 6541,
+      "sha256": "9f779ec6eaafc57e3f9d043cc267f69cf085712f418839259c5803d98d215051"
+    },
+    {
+      "path": "public_html/api/v7/admin-shop.php",
+      "bytes": 29305,
+      "sha256": "4c12824386430053bcfb789815b2190113f6e582c829a0a2fe41fe4b1bcfcfa0"
+    },
+    {
+      "path": "public_html/api/v7/lk-enter-lib.php",
+      "bytes": 13416,
+      "sha256": "bb17b6dcd7ab38a98bdfd4e24096a56701c96c5a8c86246a36d5813a46a7c7cd"
+    },
+    {
+      "path": "public_html/api/v7/lk-enter.php",
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260"
+    },
+    {
+      "path": "public_html/api/v7/lk-pro-sitelink.php",
+      "bytes": 76148,
+      "sha256": "ad3b6fceb02fef6c56dd0d40756cd8d915b01d2581f1d2616307c56d10952248"
+    },
+    {
+      "path": "public_html/api/v7/lk-register-lib.php",
+      "bytes": 50686,
+      "sha256": "0e0ebface7e35e1ee314b4a458d7638e06162f359f07b246865120d3dd6a4228"
+    },
+    {
+      "path": "public_html/api/v7/shop.php",
+      "bytes": 72158,
+      "sha256": "70b3c9e9c57b7c518bbc6ecb3e9ccdf834b7111d11d414b28b830325bd888887"
+    },
+    {
+      "path": "public_html/assets/auth-original/logo-text-light.webp",
+      "bytes": 15130,
+      "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f"
+    },
+    {
+      "path": "public_html/assets/auth-original/logo-text.webp",
+      "bytes": 8816,
+      "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa"
+    },
+    {
+      "path": "public_html/assets/auth-original/mascot/garik_wave-m.webp",
+      "bytes": 5912,
+      "sha256": "86314f19bf767fdc01f42bcf1fc06372db6e6a42f1cd1e0895f7f7bdca04742e"
+    },
+    {
+      "path": "public_html/assets/auth-original/mascot/nika_base-m.webp",
+      "bytes": 5608,
+      "sha256": "81dc9e2e1d2b6563bb0fd789cee2aa9a81eda09df492bdb4f34ec975416bbc24"
+    },
+    {
+      "path": "public_html/assets/auth-original/vs-ui-original.js",
+      "bytes": 25359,
+      "sha256": "268294fb1e02ec02a58466f6ea315b64e028e4242cc367f5f10b6d390b3201d3"
+    },
+    {
+      "path": "public_html/assets/css/vs-site38.min.css",
+      "bytes": 30373,
+      "sha256": "562e2b1e1b0c4ca13cbd83dc2678e58735b0a78a63a5870554f96c549a969845"
+    },
+    {
+      "path": "public_html/assets/css/vs-theme-fix.css",
+      "bytes": 9231,
+      "sha256": "0392373db09ebc9275af039c750e0529ad40587bfac266f34bc639cb84cdcd83"
+    },
+    {
+      "path": "public_html/assets/home-a.min.css",
+      "bytes": 42425,
+      "sha256": "417bba926aee24932e3c408e661240fde90674f1e1bf24b623092684c19eef2e"
+    },
+    {
+      "path": "public_html/assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684"
+    },
+    {
+      "path": "public_html/assets/img/logo-text-light.webp",
+      "bytes": 15130,
+      "sha256": "32da0111a37e05580fbae8dc9ef577e65dfcd6cd6208795db83e190048b9db0f"
+    },
+    {
+      "path": "public_html/assets/img/logo-text.webp",
+      "bytes": 8816,
+      "sha256": "f18ca2a7c29d117756332aa5ac65ac3f35fd28810382982c3f385d4bb6f144aa"
+    },
+    {
+      "path": "public_html/assets/img/rutube-logo.svg",
+      "bytes": 762,
+      "sha256": "d271433e7ef7d4e4675dd6a1f33008254996549861b04d5f7dae4c6ed627174b"
+    },
+    {
+      "path": "public_html/assets/img/stores/store-appgallery.svg",
+      "bytes": 1467,
+      "sha256": "997c9ced55297e71ee1429465685624f9a72302310509bd62d1ba8ab72a02790"
+    },
+    {
+      "path": "public_html/assets/img/stores/store-appstore.svg",
+      "bytes": 3241,
+      "sha256": "830a29325498c8d7a4140f6abc0bc1d91e3693f92321b60a1d267b36271470ea"
+    },
+    {
+      "path": "public_html/assets/img/stores/store-galaxy.webp",
+      "bytes": 2690,
+      "sha256": "dbf3a77d33c8e1def64b46e23e68480d4960a037381c590581b0e4a951ae7a6b"
+    },
+    {
+      "path": "public_html/assets/img/stores/store-googleplay.svg",
+      "bytes": 534,
+      "sha256": "4277a35ec9954283d5537cf069cb142a6933704938b9b33fea2658d85dc08dd4"
+    },
+    {
+      "path": "public_html/assets/img/stores/store-rustore.svg",
+      "bytes": 1239,
+      "sha256": "dfe6b70dfb7ee68b44ac625b92a08311c8ac69c434809e66fd06e23a8ffed610"
+    },
+    {
+      "path": "public_html/assets/img/telegram-logo.svg",
+      "bytes": 1546,
+      "sha256": "8c7ce44ab84c5b5f01b8f116837a5487ca79a1291c03f5e2c52b783d6996375c"
+    },
+    {
+      "path": "public_html/assets/img/vk-logo.svg",
+      "bytes": 759,
+      "sha256": "1811053dc0f3b262fe387618d3497f596aa7caff78f4bf8ea792c16c36a67ac2"
+    },
+    {
+      "path": "public_html/assets/img/vkvideo-logo.svg",
+      "bytes": 762,
+      "sha256": "b4ef19ed1781aaab83534fab1924c8ab3cb245445e3e123dba26fab67fc35bc8"
+    },
+    {
+      "path": "public_html/assets/js/vs-site38.min.js",
+      "bytes": 13654,
+      "sha256": "acd0ff3cc9e0de774c0d40e889db736d6b64fb5b275fe0b5e1044c347e888f04"
+    },
+    {
+      "path": "public_html/assets/theme-boot.min.js",
+      "bytes": 1978,
+      "sha256": "3cb39b293a3ded453ba5db1586d24e19f048c7d749ee09d028343ae001ac7cf9"
+    },
+    {
+      "path": "public_html/assets/vs-acct.min.css",
+      "bytes": 2315,
+      "sha256": "2b0df55c0bf4a2251c6dae74ae99074c09f7037c4f587200c1a15f48691ba56e"
+    },
+    {
+      "path": "public_html/assets/vs-acct.min.js",
+      "bytes": 2768,
+      "sha256": "f73f3c929125de561f1d41c83d6d6bf52d7d0ee90727c293080317eda4a0f083"
+    },
+    {
+      "path": "public_html/assets/vs-fav.min.css",
+      "bytes": 4338,
+      "sha256": "ef0d0f79629c1f451ee8430be95d0ca868b190a318820d136771fc41bfa43d16"
+    },
+    {
+      "path": "public_html/assets/vs-infeed.min.css",
+      "bytes": 1237,
+      "sha256": "e6ffce6a6f36901e9f21f14e6a70207392ce2b32000bc23a41bc5679b75897fd"
+    },
+    {
+      "path": "public_html/assets/vs-lk-core.min.css",
+      "bytes": 50304,
+      "sha256": "6677cbc0dbe1b574c06a5cdc7180446d1989a1bfb35d4f26a579832599ba8707"
+    },
+    {
+      "path": "public_html/assets/vs-ui.min.css",
+      "bytes": 16157,
+      "sha256": "54ce13d394f2f0fe616b83c6437a6d5e2ca8f84114dafbd1f2896616f39ecc8a"
+    },
+    {
+      "path": "public_html/assets/vs-ui.min.js",
+      "bytes": 28174,
+      "sha256": "ccba333234542ae3f46b674a817488724e29b0ad3cc4abece796018824e05864"
+    },
+    {
+      "path": "public_html/assets/vs-unified-style.min.css",
+      "bytes": 12576,
+      "sha256": "86ed472f92090a81cbf18a595dceec6c6e92b88a7b50280fda5967c167eb9f88"
+    },
+    {
+      "path": "public_html/bootstrap.php",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3"
+    },
+    {
+      "path": "public_html/css/vs-call.min.css",
+      "bytes": 2175,
+      "sha256": "2d73dc75b435fd23ad309ba5f18118dbd667e19bd4dfdcf9cd9b23f31b64470c"
+    },
+    {
+      "path": "public_html/css/vs-catpick.min.css",
+      "bytes": 7887,
+      "sha256": "3d9f423699aaec5dfc5eb131f3a45a3132df9b0422e6543bbc826d8ea659779a"
+    },
+    {
+      "path": "public_html/css/vs-enter.min.css",
+      "bytes": 11115,
+      "sha256": "f112d3a2de0d94c0643683eeca6c518e0289be743f27e18ab7d6f6bb534be682"
+    },
+    {
+      "path": "public_html/css/vs-gallery.min.css",
+      "bytes": 2798,
+      "sha256": "eee9d2f4c66a414e206fc78d3e998163660398b65d7a07bab8b6b6a1448d24e2"
+    },
+    {
+      "path": "public_html/css/vs-lk-core.min.css",
+      "bytes": 49262,
+      "sha256": "7b39c9a9188001d7549d6c97efb871e9259098bed84a51a31848641e16de03b5"
+    },
+    {
+      "path": "public_html/css/vs-pick.min.css",
+      "bytes": 2647,
+      "sha256": "93714114b81300c05aeb086c86eb243f468753a12a3cb371cefcfc534fe07cae"
+    },
+    {
+      "path": "public_html/css/vs-shop.min.css",
+      "bytes": 31012,
+      "sha256": "0f25255962dfaa7fff9c74e5273b20dd6b301f3798ef4be0028cd474c1f4fae2"
+    },
+    {
+      "path": "public_html/css/vs-suggest.min.css",
+      "bytes": 11188,
+      "sha256": "64531a13763ce22ec0aae320c1bb1f6e5927b497c99ccdb00652fce8b94da2df"
+    },
+    {
+      "path": "public_html/css/vs-travel.min.css",
+      "bytes": 28787,
+      "sha256": "266ba802c437dedb6cac0c202833bd10fb68756fb28240e4da6fd136ba79a5f4"
+    },
+    {
+      "path": "public_html/index.php",
+      "bytes": 59654,
+      "sha256": "3c5bf4e7507b0663473fa7c6bbae3f634740cfdd5cb884b19dcda9e8c4f0b21a"
+    },
+    {
+      "path": "public_html/js/vs-anim.min.js",
+      "bytes": 28795,
+      "sha256": "6f01cadf9d49c0b94a9f1f96e03edec07bea7e4787989723dc300a45edc7fd51"
+    },
+    {
+      "path": "public_html/js/vs-call.min.js",
+      "bytes": 9385,
+      "sha256": "9cce3d0abe003bb7bebf4e04728e86e7c323ce51cfdf6d7703e936de8cc578f5"
+    },
+    {
+      "path": "public_html/js/vs-catpick.min.js",
+      "bytes": 31113,
+      "sha256": "2b04db0322e9b58813f1e9198241e435c0b04dd051a1ad1f0e679b93090cd7c4"
+    },
+    {
+      "path": "public_html/js/vs-city-boot.min.js",
+      "bytes": 2440,
+      "sha256": "b57e641ea4ed4ba08409f568ef51af348ab7a62a79434d68da65bd5513b69ee0"
+    },
+    {
+      "path": "public_html/js/vs-enter.min.js",
+      "bytes": 36542,
+      "sha256": "aceee0e1b31c352337a3c6c1b01458f64669d6bb32972f338f41cb8c8fb78a16"
+    },
+    {
+      "path": "public_html/js/vs-gallery.min.js",
+      "bytes": 7759,
+      "sha256": "99e9c8c02e61f7dd5b67297038d0e37f9db14ed4acfd11f204696977fe747c02"
+    },
+    {
+      "path": "public_html/js/vs-lk-core.min.js",
+      "bytes": 71026,
+      "sha256": "d9429c3df11796991ba9006185144557c99ae9ef132a90fd59a2be06fca77848"
+    },
+    {
+      "path": "public_html/js/vs-phone.min.js",
+      "bytes": 4522,
+      "sha256": "4b54ab7957c31461cb02b62b7f80f661cf5dd92f549e1192b234876a6434bd24"
+    },
+    {
+      "path": "public_html/js/vs-pick.min.js",
+      "bytes": 14462,
+      "sha256": "3d4e199552c343cd4892824e82582b3f53c9bb2ae5041f972a5e7e70dfdaadad"
+    },
+    {
+      "path": "public_html/js/vs-shop.min.js",
+      "bytes": 138610,
+      "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c"
+    },
+    {
+      "path": "public_html/js/vs-suggest.min.js",
+      "bytes": 63798,
+      "sha256": "3915bfc555558b530cdc4e1f63fcc82642e809a9a62393cc9a36d3626db7bac4"
+    },
+    {
+      "path": "public_html/lib/VsCategoryPage.php",
+      "bytes": 20985,
+      "sha256": "d09341406044a3730312c95fe09fc8e975a1cb690eba63f1aad9339ac86282e2"
+    },
+    {
+      "path": "public_html/lib/VsMailSystem.php",
+      "bytes": 9683,
+      "sha256": "6948d2822334ebddfb300a24d88a96c6040ec3268d41dadd5d21a1c6e90097f7"
+    },
+    {
+      "path": "public_html/lib/VsOwnerCfg.php",
+      "bytes": 9539,
+      "sha256": "671618465b3b9d1dd46d79a75516beaaa9aff1bc6a036762aec5986866b2ee07"
+    },
+    {
+      "path": "public_html/lib/VsPublicBrowse.php",
+      "bytes": 8187,
+      "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4"
+    },
+    {
+      "path": "public_html/lib/VsPublicShell.php",
+      "bytes": 2802,
+      "sha256": "be39631fe8679f7a65e9952803920969e8115874d2adc4d067730a52cb79e45f"
+    },
+    {
+      "path": "public_html/lib/auth/VsAuthOriginalPolicy.php",
+      "bytes": 7299,
+      "sha256": "b614891e3e7eb300f7d2901ae822ece51a5af7c3aa42b0a286f6f6d778af0aba"
+    },
+    {
+      "path": "public_html/lib/auth/VsPublicAuthAdapter.php",
+      "bytes": 12578,
+      "sha256": "000b2fa2bd321fba59f775a97f13cf8b0bbd79b380980d4ac7991e52da2794dd"
+    },
+    {
+      "path": "public_html/lib/bonus/VsBonusRead.php",
+      "bytes": 8350,
+      "sha256": "2d1c394b39639190abd13291ea0ea8fd1631f47e046a2c15466c5ce6276b89c3"
+    },
+    {
+      "path": "public_html/lib/dash/VsAdminGuard.php",
+      "bytes": 84770,
+      "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b"
+    },
+    {
+      "path": "public_html/lib/dash/VsAdminSessionBridge.php",
+      "bytes": 6623,
+      "sha256": "6e6c61db526f6c15930616bd26572fcdeb9a4c00fa1289a47de22b18e5bb48cc"
+    },
+    {
+      "path": "public_html/lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571"
+    },
+    {
+      "path": "public_html/lib/dash/VsDashAccess.php",
+      "bytes": 42969,
+      "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18"
+    },
+    {
+      "path": "public_html/lib/dash/VsDashLegacy.php",
+      "bytes": 5808,
+      "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61"
+    },
+    {
+      "path": "public_html/lib/dash/VsDashShop.php",
+      "bytes": 115023,
+      "sha256": "7439c36a624bb59097c94be56ea35ea3eb575a2e096701046b3ddbb25dc300f6"
+    },
+    {
+      "path": "public_html/lib/dash/config59.php",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204"
+    },
+    {
+      "path": "public_html/lib/dash/menu59.json",
+      "bytes": 77996,
+      "sha256": "9eb93cc917a513f6e408f9129137d07b7ed638c38d9f913be1d539c19ea5ca6d"
+    },
+    {
+      "path": "public_html/lib/prices-tariff.php",
+      "bytes": 8412,
+      "sha256": "600e23ac94d5510335ae97c93c19204c2d4cacc3b1fbc5c6a5e9a4384ea17c9d"
+    },
+    {
+      "path": "public_html/lib/shop/VsVerifiedContacts.php",
+      "bytes": 643,
+      "sha256": "1d287fef03abb476148bea4b0fcbc521c5a017a5af10cbf5f2164f1bf0c59495"
+    },
+    {
+      "path": "public_html/lib_layout.php",
+      "bytes": 13787,
+      "sha256": "6a5ffd04fcf913d986b8cffc618a7e97735cd1806036eee76d3250afdfde5579"
+    },
+    {
+      "path": "public_html/pay/support-gifts.php",
+      "bytes": 43644,
+      "sha256": "3251675d8afe3071c749ad3401d2dbb31bbde34d14630c89312bed93458dfa75"
+    },
+    {
+      "path": "public_html/templates/_footer.html",
+      "bytes": 6562,
+      "sha256": "817d0d184662fc3ee96a45d218a3be670541b3c0a18f42611f17509a89d86caf"
+    },
+    {
+      "path": "public_html/templates/_header.html",
+      "bytes": 1771,
+      "sha256": "729afe96e54dd383c0caf8eaf9799ab2233a30dd50d8f0df53d1297c8dc93da0"
+    },
+    {
+      "path": "public_html/templates/_svg.html",
+      "bytes": 1747,
+      "sha256": "84e48b4ce00d2fd0e9e49ce8cd7e5cc7764b29b8df99f0e3db580700cbf9b348"
+    },
+    {
+      "path": "public_html/templates/account-gifts.php",
+      "bytes": 4500,
+      "sha256": "d57297cea50a271d5448363228f7460b0ae729350332bd6100a34209e973a319"
+    },
+    {
+      "path": "public_html/templates/account-purchases.php",
+      "bytes": 1227,
+      "sha256": "3f565d3cfc59f74987d9a4c23c92587250ee930110befc5c6ec131f8a056426d"
+    },
+    {
+      "path": "public_html/templates/auth-original-page.php",
+      "bytes": 1817,
+      "sha256": "2dfb5262b915bea42133b7b9818efec89b67270eae902f8b2d39c0bf701dca75"
+    },
+    {
+      "path": "public_html/templates/lk-nav.php",
+      "bytes": 5425,
+      "sha256": "265947393065ffbf739f741370c2de02ab9e5047e39023cd97dd4e79224fdd56"
+    },
+    {
+      "path": "public_html/templates/login-page.php",
+      "bytes": 3970,
+      "sha256": "0fabb26d6c370bc408abdadf16a00d24fb0b5ad71657669dd629d79c913d0bfa"
+    },
+    {
+      "path": "public_html/templates/market.php",
+      "bytes": 7844,
+      "sha256": "5c793fcece6b81ff1df9b117742f699044e619acc11e5b6d0f1951e91e83e30a"
+    },
+    {
+      "path": "public_html/templates/shop.php",
+      "bytes": 20786,
+      "sha256": "f3d16b63bb8b305591b327ea23c5b8f219794c9d8d1042f795566f9c2747a6b8"
+    }
+  ],
+  "independent_reconstruction": {
+    "base136": 136,
+    "overlays": [
+      {
+        "path": "candidates/qa74-10-20261206/lib/VsPublicBrowse.php",
+        "sha256": "b6635b9063b705470dd74da63df16d1a22e22206d326ff373332045694d5bfe4",
+        "git_blob": "206b7b45521d311751b4b70d80fe51a61917e9fa"
+      },
+      {
+        "path": "candidates/qa74-10-20261206/api/v7/admin-dash.php",
+        "sha256": "6137750eeba161ea53769ac4a7a90c040645ff1582e320218ad0dca195e5c9f0",
+        "git_blob": "afd7fc8bfa129eefa58179cf2c444f66a2e5813e"
+      },
+      {
+        "path": "candidates/qa74-10-20261206/lib/dash/VsDashLegacy.php",
+        "sha256": "289b5cbee6fda6ea0c45f34be9be7f644b8454abf65c300aa8f6f5fc0d254b61",
+        "git_blob": "e2faa836cc40ab965593ba8a354aabec5117215a"
+      },
+      {
+        "path": "candidates/qa74-10-20261206/admin2/assets/viksale-logo-text-293x88-light.png",
+        "sha256": "54df07d10320b0c4c3ca66f33f1e83d7ec8736e26526371d896a3f108767eae7",
+        "git_blob": "a32430df906b92c17c247c2527ed8d128cc6ad16"
+      },
+      {
+        "path": "candidates/qa74-10-20261206/admin2/assets/viksale-logo-text-293x88.png",
+        "sha256": "84f97df575e3cd466eab8f5732a0564d1aeaa22d2c9f44e52fec742704da2d0e",
+        "git_blob": "5bd1b634001542c55cca6e59e7c8df4ffd654a08"
+      },
+      {
+        "path": "candidates/qa74-10-20261206/js/vs-shop.min.js",
+        "sha256": "1be1e99ff9c0046877e8abd8aa6a05288df7656c31509fa91754e68195b6b20c",
+        "git_blob": "d801884ebf3f9b57ba6a15d5d28afbb9879df4fb"
+      },
+      {
+        "path": "candidates/qa74-10-20261206/assets/img/favicon/favicon.ico",
+        "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+        "git_blob": "7de9cb3ff98de76a6ff374386a2e977e66898b6e"
+      }
+    ],
+    "native_files_after": 141
+  },
+  "source_archives": [
+    {
+      "path": "uploads/qa65-site-build-20261205-002/qa65-inputs-v2.zip",
+      "bytes": 2849929,
+      "sha256": "41f90acdb40dea5c01d164384ff664a95fa227c5059bc8e05b9fd925c7efa4d0",
+      "git_blob": "a72b2d7da45849e2f3d5a298a5eb79a2edb02c0f",
+      "fresh_tree_blob_match": true
+    },
+    {
+      "path": "uploads/qa743-shop-http-20261205-002/qa73-commerce-concurrency-input-002.zip",
+      "bytes": 1362514,
+      "sha256": "7e9165534334285e41d3d7d99bcf2723b29b27a793b79267efe7c8c5f05914b6",
+      "git_blob": "2f26695f1bcd5b1843369055b03ee66ad90622a3",
+      "fresh_tree_blob_match": true
+    }
+  ],
+  "fresh_remote_readback": [
+    {
+      "label": "candidate_pins",
+      "request": {
+        "label": "candidate_pins",
+        "ref": "869d56919c50f5c4c6a6ab443ed977cff8d6d767",
+        "path": "candidates/qa74-10-20261206/CANDIDATE-PINS.json"
+      },
+      "git_blob": "e3ed430f7ddf88c97885e241458121f0ace09805",
+      "bytes": 29863,
+      "sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45",
+      "computed_git_blob": "e3ed430f7ddf88c97885e241458121f0ace09805"
+    },
+    {
+      "label": "baseline_report",
+      "request": {
+        "label": "baseline_report",
+        "ref": "78d64e6b2f647e009054b45002a82f3e50355afb",
+        "path": "reviews/qa74-10-20261206/QA74-10-REPORT.md"
+      },
+      "git_blob": "58654435452bbcef0c13a9d05c4da92f5415db74",
+      "bytes": 13678,
+      "sha256": "080125e1677ac7a3a356604ea9ef166e9e522034e98f1ac82a2f1b3df71595ed",
+      "computed_git_blob": "58654435452bbcef0c13a9d05c4da92f5415db74"
+    },
+    {
+      "label": "baseline_manifest",
+      "request": {
+        "label": "baseline_manifest",
+        "ref": "78d64e6b2f647e009054b45002a82f3e50355afb",
+        "path": "reviews/qa74-10-20261206/ARTIFACT-MANIFEST.json"
+      },
+      "git_blob": "8d8b44323db1ac4904cdfc642439a8a858f4e808",
+      "bytes": 36753,
+      "sha256": "47c923887b7b8114b8b2597c06a7eb4afcf33f080371513ce305d1d1f5acec03",
+      "computed_git_blob": "8d8b44323db1ac4904cdfc642439a8a858f4e808"
+    },
+    {
+      "label": "baseline_journal",
+      "request": {
+        "label": "baseline_journal",
+        "ref": "78d64e6b2f647e009054b45002a82f3e50355afb",
+        "path": "reviews/qa72-main32-20261205/BUILD-JOURNAL-QA72.md"
+      },
+      "git_blob": "ee7999dbb1edd80a27816e81d959fc19f64d5dfb",
+      "bytes": 69646,
+      "sha256": "511e01f8cb0e8c68aa3bbe5a1fdb84257103493f5d3f1266ed65e4a5a252bec3",
+      "computed_git_blob": "ee7999dbb1edd80a27816e81d959fc19f64d5dfb"
+    },
+    {
+      "label": "fixture",
+      "request": {
+        "label": "fixture",
+        "path": "reviews/qa74-8-20261206/runtime/package/environment/synthetic-fixture-supplement.sql",
+        "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08"
+      },
+      "git_blob": "0f2f46adbd4f26aab9795697d0f4d8e96775cc88",
+      "bytes": 1774,
+      "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b",
+      "computed_git_blob": "0f2f46adbd4f26aab9795697d0f4d8e96775cc88"
+    },
+    {
+      "label": "authddl",
+      "request": {
+        "label": "authddl",
+        "path": "reviews/qa74-8-20261206/runtime/package/environment/customer-auth-ddl.sql",
+        "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08"
+      },
+      "git_blob": "90986cfce6b15d297add6ca92e7010df1827e0a6",
+      "bytes": 4319,
+      "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2",
+      "computed_git_blob": "90986cfce6b15d297add6ca92e7010df1827e0a6"
+    },
+    {
+      "label": "baseline_case_worker",
+      "request": {
+        "label": "baseline_case_worker",
+        "path": "reviews/qa74-8-20261206/runtime/package/case_worker.py",
+        "ref": "b0d3d633c57da52902bab0ad54bb9b8e90131f08"
+      },
+      "git_blob": "cf231c153c1eb120def242a40c6d27336553d270",
+      "bytes": 21455,
+      "sha256": "184e7a80c25f03576bd559c427280b83c83aa0962c5190d56f64a41aa25a3dcf",
+      "computed_git_blob": "cf231c153c1eb120def242a40c6d27336553d270"
+    }
+  ],
+  "fresh_baseline_tree_blobs": 1724,
+  "prior_QA7410_manifest_rows_verified": 139,
+  "prior_QA7410_files_including_manifest": 140,
+  "prior_artifacts": [
+    {
+      "path": "reviews/qa72-main32-20261205/BUILD-JOURNAL-QA72.md",
+      "bytes": 69646,
+      "sha256": "511e01f8cb0e8c68aa3bbe5a1fdb84257103493f5d3f1266ed65e4a5a252bec3",
+      "git_blob": "ee7999dbb1edd80a27816e81d959fc19f64d5dfb",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/ASSIGNMENTS.json",
+      "bytes": 1060,
+      "sha256": "019fddee758369d38ca7a2583a563b987cda55552ecb904237468dcc3bebddf8",
+      "git_blob": "3f94c3c5492606d3502ae3dc16cad6f723653412",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/BUILD-JOURNAL-ENTRY.md",
+      "bytes": 3462,
+      "sha256": "fe565723b791ecd51945ed281573dd2842ec14f1d2cc186add07598d8b8501ba",
+      "git_blob": "fa69fafee4c8a29aba41ed989d7de5648d6d9ebe",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/CHECKLIST-QA74-10.json",
+      "bytes": 3350,
+      "sha256": "825e4a03de9d581114025b882963ecb67a861cb00ca2c739b514cbb177c59066",
+      "git_blob": "1813b62380c05acc43cd522e6a01e7d243ac73f4",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/JOURNAL-APPEND.json",
+      "bytes": 634,
+      "sha256": "f778ba52252d0eb5eb6225db63e71110b2490ef24a5bd22398642732f69eedb9",
+      "git_blob": "78be9d720b5c0518ebcf6a5557f63a85b7541ffc",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/MATRIX.json",
+      "bytes": 31267,
+      "sha256": "ef6e4a4f3b21e566e15723cd6ca0b49f77815ba50f4e80728196a21af2c98c87",
+      "git_blob": "dd28a005745c985d48061967781b161e3eb6dd0b",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/NEXT-STEPS.json",
+      "bytes": 4167,
+      "sha256": "effa8fe2b8164f15bad5dcf2c0cd18c41ccf2250f10ec33b16bbae9015c2bbde",
+      "git_blob": "c1175aef74fee0411c46cbb882b5b62c93539721",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/NEXT-STEPS.md",
+      "bytes": 3859,
+      "sha256": "97ed90b497279f30999857c3fadae94bae6ee510f04005482549aa23de711db0",
+      "git_blob": "a61f51de4407292cfeec13062175f9a1218ae39c",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/QA74-10-REPORT.md",
+      "bytes": 13678,
+      "sha256": "080125e1677ac7a3a356604ea9ef166e9e522034e98f1ac82a2f1b3df71595ed",
+      "git_blob": "58654435452bbcef0c13a9d05c4da92f5415db74",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/RUN-INDEX.json",
+      "bytes": 6702,
+      "sha256": "bdbd4b7bda1b23b06ce6789fa68b9393cea9de3cc8223e109d12555168d60a82",
+      "git_blob": "20073070b7d0f1f432e176ac81c818c715357d52",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/SOURCE-AND-INPUT-INDEX.json",
+      "bytes": 8340,
+      "sha256": "c18973ff22f6fb9d77f4206cd18dfc7658a849d69d58789633152a2c25a9283d",
+      "git_blob": "a0fa41ada6255aa436391e80aa8318744617a877",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/environment/ENVIRONMENT.json",
+      "bytes": 3347,
+      "sha256": "d5e65176bc9ae5c52b579a6ddaf9b2a0a5e3d279e09181615fd3c7bc1e6d8c2e",
+      "git_blob": "ad6d51ef0eba4b84e295797c42b920179c7980e4",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/environment/LOCAL-CAPABILITIES.json",
+      "bytes": 728,
+      "sha256": "3d10f04c6c0b8044f24d75ee94108381a90c6629968c3997d86524ee387541c1",
+      "git_blob": "0738c97848acc443ba7a289b74d9633299c46c61",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/REMOTE-READBACK-001.json",
+      "bytes": 11208,
+      "sha256": "ff429c431e97e464b666079dbbf6a1db05025cd77ffe164312f6708500bfb4dd",
+      "git_blob": "3621b0f6990244fa18d5442137c2f76fb36e4dd6",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/REMOTE-READBACK-002.json",
+      "bytes": 3274,
+      "sha256": "416739fc78b890fe1d92e3309be7c0d4a67d115dc2ad70406269c883c4457a10",
+      "git_blob": "920488b8a0d840c87dafa94e6101faadff55073e",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/REMOTE-READBACK-003.json",
+      "bytes": 3274,
+      "sha256": "6a63b35354d7e5be397a5693454a03f788a5830d1d79d55e868dd30f5ca76a60",
+      "git_blob": "78c63e90deb7dedaed9757d12c960909ca0607c3",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/WORKFLOW-ARTIFACTS.json",
+      "bytes": 3715,
+      "sha256": "667c2240ffb4b85955871f6d88c30278eba6c976d27f640a8494e964af2e3a46",
+      "git_blob": "83e887bd04742ac169b817c39657ef5ec1a09f97",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/PERSISTENCE_MANIFEST.json",
+      "bytes": 5322,
+      "sha256": "788e28c22d48fe03923fd1bd797cb231de3a49410e8944133700fa07f83a8ffa",
+      "git_blob": "0b30b92d64f3ab73a94b0090988441512d1e848f",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/QA7410-EXECUTION.json",
+      "bytes": 14541,
+      "sha256": "bc18ea7dee6ac601e99dbd00586bf920aa0611eaba2febde622c18d98c2f6906",
+      "git_blob": "22b06331dde7ae467d438637a951e39a16c80168",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/QA7410-NO-INSTALL-CAPABILITIES.json",
+      "bytes": 3116,
+      "sha256": "ccfc99899dd0d2f8a3a54d9afec73e7f2e5b7b84ec746a3238ad96dac7989c3a",
+      "git_blob": "6501b3d91acf717c0025847f4be0db6072942c69",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/README.md",
+      "bytes": 684,
+      "sha256": "2463b01f663917bd974675d9823b6e13723ed000edf117a38fdc61d6be9a2e03",
+      "git_blob": "50e44ca15105ce9dc38da086a0cb04a71bb92d1e",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/RUN_STATE.json",
+      "bytes": 284,
+      "sha256": "68f57ec8c4d4ce082fc2daf1b3372b031304476ca5583aa1497db3a1404e063f",
+      "git_blob": "26c1373b335d9bc22b58552ab8d7bc12b39df79d",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/act-01-absent/NATIVE-METRIC-CASE.json",
+      "bytes": 5965,
+      "sha256": "b911a712c9b01af67ee2661b72612d12a3e447be6ff8afb8594f8d340dd5e71c",
+      "git_blob": "e32258d5a185ff4ba10f58ec878343fd8a6bd172",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/act-01-absent/QA7410-METRIC-WRAPPER.json",
+      "bytes": 1335,
+      "sha256": "f235ec07be637d9ec2152cd39f841e6c83366c754feb9223272aabeb0740f4d3",
+      "git_blob": "472d2cb704df8eb453b61e4fc1c25e41c73694e5",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/act-01-bot/NATIVE-METRIC-CASE.json",
+      "bytes": 6415,
+      "sha256": "76557523e98328be27ff0cfcf1a92f6e282d7fc88cf7c691e81c2857827633ff",
+      "git_blob": "688d88e513f4540331e9c7f84bef3a245d025b9d",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/act-01-bot/QA7410-METRIC-WRAPPER.json",
+      "bytes": 1329,
+      "sha256": "941399356d5c77633c4f49ed9ddc56f375df87e1a999ae56b5851700f60b90bd",
+      "git_blob": "681e8e72b0fb5d1b7bf920459ef4fadc378f0b4b",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/act-01-no_session/NATIVE-METRIC-CASE.json",
+      "bytes": 6443,
+      "sha256": "b0f22e7f05ff66d4d931d5c25392d07a1e561af18637fa897dfc9974d7263943",
+      "git_blob": "185cf6eee5f4a77b63ddc08eae91401bca95ba2b",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/act-01-no_session/QA7410-METRIC-WRAPPER.json",
+      "bytes": 1343,
+      "sha256": "586443b3711e5903b7faa796ecb507bf9365a44739ecf55d5bba02dd05d58b2e",
+      "git_blob": "715013f252d697b15ef2240baa63195401197920",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/act-01-positive/NATIVE-METRIC-CASE.json",
+      "bytes": 8295,
+      "sha256": "689e3f7f4377ad7dbd396a0659a5115ee4b5a40e1a6178a6ac21ec85de8ff0da",
+      "git_blob": "488c237fde9a09491e0e6302b58fb87a2944768e",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/act-01-positive/QA7410-METRIC-WRAPPER.json",
+      "bytes": 1340,
+      "sha256": "bee035386b6c2d06e4a6c246acef81c6097b45f646ed20416351b168c6241631",
+      "git_blob": "c117eb52eeb27edf776f1f9f2933e702d46f38b0",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/adsrc-01-positive/NATIVE-METRIC-CASE.json",
+      "bytes": 7549,
+      "sha256": "5f54a7bfa44c1d47c4365365cd146b7251ec97c061b5442dcd1de1c78947979e",
+      "git_blob": "e56a05e77793ec2f312e5057ecd52e457d0b35f3",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/adsrc-01-positive/QA7410-METRIC-WRAPPER.json",
+      "bytes": 1344,
+      "sha256": "7d1205c8f284e7e43d30c78458e5309897d48da0de6cf70e33147dc0f668aae5",
+      "git_blob": "384b5f40b2534f1e88683a16c7605ad22f514f29",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/favicon/FAVICON-BROWSER-RECEIPT.json",
+      "bytes": 6752,
+      "sha256": "d89b3bedbe856898f7c3312a50c77aab92701551abaa36568b8a2f2ad2373cf9",
+      "git_blob": "f70c4d86f04d25639c59995ca6a6ccf8afa54f76",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/favicon/QA7410-FAVICON.json",
+      "bytes": 42125,
+      "sha256": "fbf52e9c1253cd0ee521aaf65d40cab05217b6008c66bc49533c1f0b2447ff5a",
+      "git_blob": "6bcdbaf7368b17c1420abda63d6b26470a2296a4",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/growth-01-anonymous_only/NATIVE-METRIC-CASE.json",
+      "bytes": 9479,
+      "sha256": "2a73302fd5386cc82eeb34f223f883a6a3a90864e99cea6e6c84e31278b910a0",
+      "git_blob": "91e74c3ccab21aab3ec732a37e384a06df43be68",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/growth-01-anonymous_only/QA7410-METRIC-WRAPPER.json",
+      "bytes": 1357,
+      "sha256": "f758677876c4c0cba2bb2fba30589574ef27c704de0480015d4a500659b5f794",
+      "git_blob": "e3d1715a12ab2e6540d5899c193f0ad9149d933d",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/growth-01-legacy_only/NATIVE-METRIC-CASE.json",
+      "bytes": 9318,
+      "sha256": "48f912a881849fda536bffcaecf143f00914f9a971ca11ae5306525431c373d1",
+      "git_blob": "abf566fd3b44021bfa2808c9ae3708baaf8e170d",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/growth-01-legacy_only/QA7410-METRIC-WRAPPER.json",
+      "bytes": 1351,
+      "sha256": "abaa5e3aa9c49df1e279d3bebdf42ececb128e56988c07a8292de9e0bb1225ca",
+      "git_blob": "88c8ccd9826be39c1dd3d2052a5ce99c3d9dfcdd",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/growth-01-positive/NATIVE-METRIC-CASE.json",
+      "bytes": 10187,
+      "sha256": "5824bd3b2e495c6514f7a53bd4c79d7b72f664426bcd3e4fb991005ccc56bbae",
+      "git_blob": "ee72f0c71f26162815e9313c858777d205f4fb44",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/growth-01-positive/QA7410-METRIC-WRAPPER.json",
+      "bytes": 1347,
+      "sha256": "0ebc389763fa41d29eea6a9be22b3838b73729401ed3e4ee38645be5fc0e85b6",
+      "git_blob": "4d99cc22cfb51b6929c654e48810f37133734a00",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/growth-01-time_flag_off/NATIVE-METRIC-CASE.json",
+      "bytes": 9561,
+      "sha256": "148eb20ca99b15a6ec13f16012c7e2bfbd164a4abb5e889787f374c86f024813",
+      "git_blob": "7a7feadb1540b4cf886cc9e607e00d852ab53751",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/growth-01-time_flag_off/QA7410-METRIC-WRAPPER.json",
+      "bytes": 1355,
+      "sha256": "9b3d6dd61471b6f50eaba7e07cc019a7182dca67988390eb56754a8e24b74be5",
+      "git_blob": "9bff35c5c0db7281b331befa4d99af83024a1e0d",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/growth-01-valid_zero/NATIVE-METRIC-CASE.json",
+      "bytes": 9223,
+      "sha256": "c696c2a740724c93301fb1d4782bb3839da8f55281a373929c6f389fe5461f63",
+      "git_blob": "140093a298f5b8fbd9f8b0608190da69f9afad4c",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/growth-01-valid_zero/QA7410-METRIC-WRAPPER.json",
+      "bytes": 1349,
+      "sha256": "3cd2dcf79c69ac82b2c64bac9b538774e64075aaf46e0afc870cdc59a7791e7a",
+      "git_blob": "f2ba11f6f0821001dba4d18bd2c999659fdfe708",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/summary.json",
+      "bytes": 78,
+      "sha256": "326544a35392e63f3c7b8f948052f073b2b0c186f0cf759c92bbeda1bfc6c9bd",
+      "git_blob": "0e84e8c6c48ac35ff5117b3885bfe1219a7db579",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-001/summary.md",
+      "bytes": 40,
+      "sha256": "4676d7dbfcd213fa6a7b1d0ca95d04f61fc1e6d04ebefdda889afbc392c624a5",
+      "git_blob": "3d6a24c07171892be247c79ac2f4bc2c042e78f1",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-002/PERSISTENCE_MANIFEST.json",
+      "bytes": 1652,
+      "sha256": "52ab31c8a91cb73fd2a11386b19a3107f2edfe066daa5fdaa01b961934fb8a4e",
+      "git_blob": "e10e00adf60fb0682825c269d92a80e151854521",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-002/QA7410-EXECUTION.json",
+      "bytes": 3145,
+      "sha256": "4ccfa0b0a69aa3a17463a89a1cef0bbfe7a8aaf894674c9c1c4ab54586d9626b",
+      "git_blob": "c1fc4ec6b92666e1858c89c4ef64f21fc217f986",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-002/QA7410-NO-INSTALL-CAPABILITIES.json",
+      "bytes": 3114,
+      "sha256": "fba121574556ee17b03ad428378ee60682e1f788ec2855a76a1353aaa072969a",
+      "git_blob": "f2c87842981a21cd715d4e58e3c55a5f5bbc02fd",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-002/README.md",
+      "bytes": 682,
+      "sha256": "3732eec3dbddeded92a736ad56096c630499eac12720a1ee9dd9d7857935a746",
+      "git_blob": "2ccdbf38820f9766d15d01daad28ecc21efabf9b",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-002/RUN_STATE.json",
+      "bytes": 284,
+      "sha256": "33ae0c14959bbb39468023f23c1781ec1d315ed4e52bd48bd8e51eb59750e65e",
+      "git_blob": "380fe0ca584183ba10386f5cd3a6777ea725b1a3",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-002/favicon/FAVICON-BROWSER-RECEIPT.json",
+      "bytes": 6756,
+      "sha256": "4eb2a170885d79916c8bcc8fae0799a8cc8953cf3eea668a0f1d349d4610c8af",
+      "git_blob": "2a6f2bdf8d29b0f49f405b0a096a3a4dc1d1ecc1",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-002/favicon/QA7410-FAVICON.json",
+      "bytes": 47237,
+      "sha256": "7dc5bc72eb6e509bc5558512c3c0cce37e2d48e3a53a4867a1caeb3357b58690",
+      "git_blob": "7109be788a4b76edb540731bb20a2069fd09f987",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-002/summary.json",
+      "bytes": 78,
+      "sha256": "326544a35392e63f3c7b8f948052f073b2b0c186f0cf759c92bbeda1bfc6c9bd",
+      "git_blob": "0e84e8c6c48ac35ff5117b3885bfe1219a7db579",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-002/summary.md",
+      "bytes": 40,
+      "sha256": "4676d7dbfcd213fa6a7b1d0ca95d04f61fc1e6d04ebefdda889afbc392c624a5",
+      "git_blob": "3d6a24c07171892be247c79ac2f4bc2c042e78f1",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-003/PERSISTENCE_MANIFEST.json",
+      "bytes": 1652,
+      "sha256": "7361ba4bed183400db09bbdf1fada506afba7b95cffbea34df7d8975b500f15a",
+      "git_blob": "350c30c767232f9c8b2ee4b11e72d5ff1c399d2c",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-003/QA7410-EXECUTION.json",
+      "bytes": 3093,
+      "sha256": "3a985fdd7fe728935017eb89dd10d15b9404ce018ae895f08796c2d37bb11acd",
+      "git_blob": "4fd07e9dd4649d02f852a0867a6fda1c4f98a7fc",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-003/QA7410-NO-INSTALL-CAPABILITIES.json",
+      "bytes": 3065,
+      "sha256": "f88e136e942a137cb0dfb3f898cae43dbbc74b388276695a4ff8216896d06141",
+      "git_blob": "29adf20a8cbeae5e3a91f1167a479734f8dfe4d9",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-003/README.md",
+      "bytes": 682,
+      "sha256": "06ce3a6b3bfefdfd997921e65ee9864f0c95c1f2894dc5089c0c450dd5be6d74",
+      "git_blob": "3104e9aa3be7245f552a0fdb089e04619f67d0a1",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-003/RUN_STATE.json",
+      "bytes": 284,
+      "sha256": "70900d030945c82c901600c7b0ccbac09a8b9b001da5196ec69ba19148ceb2d1",
+      "git_blob": "66a0ff9dae113fd9074d0d036c82a52ebcbf7517",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-003/favicon/FAVICON-BROWSER-RECEIPT.json",
+      "bytes": 6754,
+      "sha256": "1e7e693b9af240ab285915aed321f2b1264e32413b040be1f1a0d1e7d2a47c9b",
+      "git_blob": "e58c77c66f0b28d3f5df204ae369d39feec199c5",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-003/favicon/QA7410-FAVICON.json",
+      "bytes": 48618,
+      "sha256": "fe73dc6d349cd71c6a64a9e6be98206427cae481307647dc76c3b1bcbdcea417",
+      "git_blob": "0f326e4fe00c082cc7f08c4f2489a2e2629e7fcc",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-003/summary.json",
+      "bytes": 75,
+      "sha256": "3a65441ce92b6f6eb212972a9f36812c99881649c647293b6faec3a2b6d17b04",
+      "git_blob": "4aa3fd00ec342c532616d800143ab840bc616f37",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/evidence/run-003/summary.md",
+      "bytes": 37,
+      "sha256": "2ba1c6e960aeedee5f9e9cbeb3a8e7f5d2d545f987d911ff0c149b0b3d6d195e",
+      "git_blob": "0bf4834b7ca860aeb78bb066f216f0e827f79d43",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/ACTUAL-001-REVIEW.json",
+      "bytes": 14867,
+      "sha256": "f3aad3fdf61b96632398488117f42e75b16c099e3d38de387205246bce74369e",
+      "git_blob": "820d461b8f30e26b8a65fa71d6456532d23ce88b",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/ACTUAL-001-REVIEW.md",
+      "bytes": 9679,
+      "sha256": "49eb1ea6831e964d31379397b2a1d504df47d6ca3334705af3ffa765a008c2c5",
+      "git_blob": "5c9208e579085da950118d0177c8c6b27143e6a7",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/ACTUAL-002-REVIEW.json",
+      "bytes": 14718,
+      "sha256": "ccacf0784cb2a775d1395cb668c5f3822c69d8a99d69f94f4c0be6199efa89ef",
+      "git_blob": "5276249d49cd617857c610b56726808fa5b38bd1",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/ACTUAL-002-REVIEW.md",
+      "bytes": 9146,
+      "sha256": "c6ef097d0af46d6a981e3886e623b3dbe6a8754033b0ff2256fcd52ab576a600",
+      "git_blob": "7e7d156ba761e9ddbffd31aedee55c91fa06afc9",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/ACTUAL-003-REVIEW.json",
+      "bytes": 12309,
+      "sha256": "736fd245aa9bccf8caab99c2411342f3abc91a798cf3cb5916060c9c89dad24a",
+      "git_blob": "149311437fb709409ed10864d7916d1dae20e8aa",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/ACTUAL-003-REVIEW.md",
+      "bytes": 6527,
+      "sha256": "c7e10feededaa5f19d6a756b013ef012f71f43e728319bf5785d91e3332ef5a9",
+      "git_blob": "83890f5d7b64c8e31aa3a7f753cfa70d5aac8b3e",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/BASELINE-PRESERVATION.json",
+      "bytes": 2447,
+      "sha256": "1313564f0c67374d3ed6814e7ba10dba3ab487310fb9122c7b3b691cb0c7457a",
+      "git_blob": "8cb9dc3746cf20925e2c53c00bb439083f2a8e84",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/DELIVERY-FREEZE.json",
+      "bytes": 2267,
+      "sha256": "c2fae42213a5bdadf8fc2eb7710e44cb6cde5edc0aa61d7ebedc40d8ac3ed52d",
+      "git_blob": "103005b25aa824a88251069a9472edad27853e2f",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/FAVICON-CONTRACT.json",
+      "bytes": 3592,
+      "sha256": "cce2d70b1ddbe5dc3f58e52bfae6f6f4d28aa94eba62c32177d8eb39e98cb879",
+      "git_blob": "88ffee0f0a6189c06bda9c3da88d1870f94fed1a",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/PROBE-CONTRACT.md",
+      "bytes": 7335,
+      "sha256": "1dc18b87fb80e62a6adcf64d461aba5aaa75095f04bd05ae93e049c55db3bc28",
+      "git_blob": "ce0eeb00390087e519702a2eac78abbd314ac92d",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/REPORT.md",
+      "bytes": 6597,
+      "sha256": "c10ef9a7e6122fbd6da5d68b0e90c5a41ca13bc0c20f1e66c86b1893faeef939",
+      "git_blob": "c54cbc3cfe2e265610c04c58f5ee6173226f311e",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/SOURCE-PINS.json",
+      "bytes": 4569,
+      "sha256": "4d1d5b4f5ca07bea3c7ea5207f0e46fef7baaed8911b6ae711b8572438e1d908",
+      "git_blob": "01b73ac4d2ef9063152f2329329732fc59f11183",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/VALIDATION.json",
+      "bytes": 281,
+      "sha256": "a72ad35b27a76ced2d5947ad90c39cf3e3a82190df159d9994e6c9559b9f2542",
+      "git_blob": "f300bb5580c5b309df46d83f44927791011a6862",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/browser_probe.py",
+      "bytes": 24256,
+      "sha256": "67c99830d31985b86330d80306ae1a8b590f5f9cbdd0aaac232a905b790031d2",
+      "git_blob": "0554115a1bd0593cf15f68a74b7a2242da6016e8",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/candidate/CANDIDATE-PINS.json",
+      "bytes": 29863,
+      "sha256": "b330abdd8c744a48c2c15074b64a079429b82aa350a6b46a57cb76c8b67cec45",
+      "git_blob": "e3ed430f7ddf88c97885e241458121f0ace09805",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/favicon/candidate/assets/img/favicon/favicon.ico",
+      "bytes": 7522,
+      "sha256": "f9a081176f7c245f16c6ac63ff03251200c8d2417908968c0bb976018d901684",
+      "git_blob": "7de9cb3ff98de76a6ff374386a2e977e66898b6e",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/ACTUAL-001-REVIEW.json",
+      "bytes": 32784,
+      "sha256": "caf822bff7cd06e95a4e95786ade6e4ec560e67fbb933503143fe884c11c9447",
+      "git_blob": "7d8b542ef9d9f5f0a44bf1a9a1b31aa1b8162cc2",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/ACTUAL-001-REVIEW.md",
+      "bytes": 13315,
+      "sha256": "a83c9fb9e36ead0025a1cbf820bc06130a46dc1cbaa806c996493ac5fa9f5a56",
+      "git_blob": "ff92835a6a35525436e066db3b49734c58b52c29",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/ACTUAL-002-REVIEW.json",
+      "bytes": 7661,
+      "sha256": "badf66523f33a89a14f72dca4391ed3c20c2612c4cf32a262d123663cefabade",
+      "git_blob": "ef663665ba1b8243cf5290aa5c74a64db4b59eb5",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/ACTUAL-002-REVIEW.md",
+      "bytes": 6168,
+      "sha256": "bf810b1d3b592aafdb93ce0d91479357b6c8dbfe48b3fa83ec14a35ce86f7131",
+      "git_blob": "64123b35378cc9c6885c3da8806c11481464c8d0",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/ACTUAL-003-REVIEW.json",
+      "bytes": 10963,
+      "sha256": "d7312e7203f5a2c3b87ac485b5909e095d2661279ae1803b963d738d03a17f51",
+      "git_blob": "46932aae9483bc25aa2458c579e986c9ce8ae935",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/BASELINE-READBACK.json",
+      "bytes": 15267,
+      "sha256": "0913c2afea8422f27095866a41435f02fa674595abc19e2bd9dc00f92ddba371",
+      "git_blob": "caf57855e82256000654451de95013ea8652a3c5",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/CANDIDATE-BASELINE-CHECK.json",
+      "bytes": 2319,
+      "sha256": "a07bb23e5d82fdda3c3ee4d207e81140e91004e7812fa8a64c61e6dfd4cd55b3",
+      "git_blob": "36078b67372c8c160ceb7ed7067e8504bedbf6e4",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/FINAL-REVIEW.json",
+      "bytes": 13526,
+      "sha256": "5664bee4993cf9094bc1d416c1cfc6edf11067f0339d64f9fc19000113ff8145",
+      "git_blob": "2494a03dec6321bb959ab1282e6e9ac5a6ba8f10",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/FINAL-REVIEW.md",
+      "bytes": 5752,
+      "sha256": "eb16e4e00cf9f9967411882d0c746898480e7ac450ce7054aeb09ff7715b6a34",
+      "git_blob": "22457bbeec6a3e171adbe16f6ac992f7afca1cdd",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/FINAL-SOURCE-READBACK.json",
+      "bytes": 1999,
+      "sha256": "b19d19951cbe9da61620ed2271b559d23cbb89ce45382c26fdce95d7b5ae66ef",
+      "git_blob": "8bc5d54e80b2c873932e47e5c53734d8ef0a16db",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/FROZEN-INPUT-VERIFICATION.json",
+      "bytes": 2749,
+      "sha256": "9f6b2afc90af211a1f24adcc0a4bb5fd937c48280e0aae8d06567dd40905e64a",
+      "git_blob": "fde4caef8ec501f00865b98ac2fd84bc63d540f8",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PREEXECUTION-001-REVIEW.json",
+      "bytes": 13658,
+      "sha256": "e1b0ba1312d1cb3136d2edf4c70238f8814db3c3f7d1bed5280864ce3c499591",
+      "git_blob": "13eab926225deca35053be9a7026fe1ee58d1802",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PREEXECUTION-001-REVIEW.md",
+      "bytes": 13041,
+      "sha256": "5dcbe272f8e798028dd3d2a0a570a153cef7d72c9dfda855498f4967130614f4",
+      "git_blob": "145e657f2025fed91a41828682c6f5b038cd99c5",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PREEXECUTION-002-REVIEW.json",
+      "bytes": 5486,
+      "sha256": "697ca9ab8d62e0b1d976af2623a8920b7777e4c792629123e90d840a62fed2ae",
+      "git_blob": "ee45528a8f59b1ae298e67d5a536b7ab9b315445",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PREEXECUTION-003-REVIEW.json",
+      "bytes": 5933,
+      "sha256": "93315b23fc51f8c644d4f79df0b0e51ee79106c54ea058d4b08ff41ca5ba1459",
+      "git_blob": "849aee078252b5e17d625023898872e8ddf3c8eb",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PREEXECUTION-GATES.json",
+      "bytes": 4592,
+      "sha256": "4e8e567b21b757d43208843b572870e9a19060cd03d59fcdc6137e36d26c14e0",
+      "git_blob": "d665fb9492cf87f942eb868c620205afdeadad8d",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PRIMARY-001-READBACK.json",
+      "bytes": 14261,
+      "sha256": "16559e84aa0ba8248ff9d1028c43c19cdb5e533fa1eef590ff5411519478ae92",
+      "git_blob": "a468b47d26f8245f59d8280ef5950ca0debcdb65",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PRIMARY-002-READBACK.json",
+      "bytes": 3766,
+      "sha256": "f57398fc789f4b9d8c476573ac28068e4b6678f5fa70778829fbfdd55d43c3ca",
+      "git_blob": "892664620a105f489107b374b4d233aad0e7e0a8",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PRIMARY-003-READBACK.json",
+      "bytes": 3754,
+      "sha256": "ed81b464f65c0571ca07a1de0dc80c79509d212e1b7122d5089f4b18bde841ea",
+      "git_blob": "c9276548cff620d31b7b3303ad5fe152c2d8b5ba",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PROBE-SOURCE-REVIEW.json",
+      "bytes": 10080,
+      "sha256": "d89338b72f6c386eeeebe5fcfc82ff70dbe559ffc1d5d1a84e4de08d1c21d62f",
+      "git_blob": "d9fe7b48dc002a0f9148a8daa7509b177874ee09",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PUBLISHED-002-INPUT-READBACK.json",
+      "bytes": 3647,
+      "sha256": "86627cbc8aab7ebf1a5343a3babb10db2d92dce7c8c70a04d07713bc1dda0dbc",
+      "git_blob": "13a1ec3cbda7cc53a526c1511198d4d0e9f5a702",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PUBLISHED-003-INPUT-READBACK.json",
+      "bytes": 3646,
+      "sha256": "697ee07944e263b07bcb01ca5d8903143322c90768c078cea62583e144c79159",
+      "git_blob": "ae8f7b82b64ce92b338d4a2109d4652ef9bf06fd",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/PUBLISHED-INPUT-READBACK.json",
+      "bytes": 4659,
+      "sha256": "935b44b2af02acc4359d1fff26ad2dbdca733a9846649c106527eb1043ef18ef",
+      "git_blob": "2dc1586c0a571783fbacdaf3cd2456fdffa555a6",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/independent/verify_actual_001.py",
+      "bytes": 17309,
+      "sha256": "4913b55b271797ad8ba0b32ac1358cf7e9c06102fe57e9570345a48c8fc8fbb0",
+      "git_blob": "17dd12f262b3c1a35170a56e3c78c1e3da8179a1",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/ACTUAL-001-REVIEW.json",
+      "bytes": 37732,
+      "sha256": "0a0ea40131fed895bbfd847718c4dc15978b1f6ea2f4373967971e805dc48c4d",
+      "git_blob": "906d1021723fba143529a86f0b6e3ae083a66a8b",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/ACTUAL-001-REVIEW.md",
+      "bytes": 11582,
+      "sha256": "b3c8d60902d6a6d1d59c358617e6cc238d05bd0d433702f74d5ecfe267adc90e",
+      "git_blob": "2bc28f3f2015caca2b517695a6456af8ba96c19a",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/CASE-MANIFEST.json",
+      "bytes": 7086,
+      "sha256": "a59991be0f63f4e34edbd5e317223b9de5a6b0fff0c569e7b50da21df73b399c",
+      "git_blob": "d33d2ecb63bc042a265f39926e7ca5dc2fc2b186",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/DELIVERY-MANIFEST.json",
+      "bytes": 4687,
+      "sha256": "69a525ab371b562e91b999399cbaf0095f9966d12405d4836adea81ee0e54739",
+      "git_blob": "d9a349a577499894f0144c162f5bbf3f7a64f9b1",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/PREPARATION-CHECK.json",
+      "bytes": 792,
+      "sha256": "652ccd9fb77fe1575ac324226584508fbbea6fd4dc66d32eb6f53e030e716428",
+      "git_blob": "1bb74b9bb9ec2bd033d80431b9a600098ec2e406",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/README.md",
+      "bytes": 5316,
+      "sha256": "e666af1e10e216e7c520ebdadcb77819ed317654091fd705a1156f8d6828e49d",
+      "git_blob": "daeb0e9f9bd23e0e3acf82539e8bb6ae4a9d4ace",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/SOURCE-READBACK.json",
+      "bytes": 5328,
+      "sha256": "6b45de4d00ee8e7bd10581c0d9ab717175b47532e136e0dc0e70f897ebf7ef6b",
+      "git_blob": "6d7098123b7f8dac3ae51efbc12f0fdcbf4eb6d5",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/fixtures/GROWTH-01/anonymous_only/ev-202612052110.log",
+      "bytes": 113,
+      "sha256": "0e73e8af0d6a2dfb06f6d2d8cf3d91558505445bde96d68b033bdfcbd13f1459",
+      "git_blob": "920f50d2d1bd536e9a24666c4731e881b479763d",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/fixtures/GROWTH-01/anonymous_only/ev-202612052111.log",
+      "bytes": 120,
+      "sha256": "a3211275cdab08a74d13c529cdeaf2095a3707818e7e7a08c06c10f1ed11c47c",
+      "git_blob": "236655fac1dd9d5c9845cb7d5e8598e4f7272367",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/fixtures/GROWTH-01/legacy_only/ev-202612052110.log",
+      "bytes": 122,
+      "sha256": "2c3472d9f4efd6742d7e55690ce2960e574d42102afa9bb1fa3e320d3d83703d",
+      "git_blob": "b8c8f50f717a4dfa8f2b505c8d25b4e7925b13fa",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/fixtures/GROWTH-01/legacy_only/ev-202612052112.log",
+      "bytes": 130,
+      "sha256": "9969dfcfae5a376e0539571df0e4f5ef4ea46b589be040bdca34c263380c9552",
+      "git_blob": "2fba9ab8dc227d0d5c4e06f74d9f01a9799dfdbd",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/fixtures/GROWTH-01/positive/ev-202612052110.log",
+      "bytes": 622,
+      "sha256": "0da1120b45644c8950b762677645daf417a7fe01741af5fee4a682c3fdbd83d8",
+      "git_blob": "963547f5ad7783a59296a4fbb27980bba805aafe",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/fixtures/GROWTH-01/positive/ev-202612052111.log",
+      "bytes": 376,
+      "sha256": "afceada637b68b4ebde09c6eaf14f2d3e872fdc88770b5ecf79b03b42bf19490",
+      "git_blob": "531c46e3413489fb5d2135a95bc62dcc8f371f2d",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/fixtures/GROWTH-01/positive/ev-202612052112.log",
+      "bytes": 267,
+      "sha256": "a65978468bcbb508e0bf18d7b1ba3a83d2d9e6d7b911c1b990dd22afed90722c",
+      "git_blob": "221f16080f3f347bb00956ad730519669b027643",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/fixtures/GROWTH-01/time_flag_off/ev-202612052110.log",
+      "bytes": 622,
+      "sha256": "0da1120b45644c8950b762677645daf417a7fe01741af5fee4a682c3fdbd83d8",
+      "git_blob": "963547f5ad7783a59296a4fbb27980bba805aafe",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/fixtures/GROWTH-01/time_flag_off/ev-202612052111.log",
+      "bytes": 376,
+      "sha256": "afceada637b68b4ebde09c6eaf14f2d3e872fdc88770b5ecf79b03b42bf19490",
+      "git_blob": "531c46e3413489fb5d2135a95bc62dcc8f371f2d",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/fixtures/GROWTH-01/time_flag_off/ev-202612052112.log",
+      "bytes": 267,
+      "sha256": "a65978468bcbb508e0bf18d7b1ba3a83d2d9e6d7b911c1b990dd22afed90722c",
+      "git_blob": "221f16080f3f347bb00956ad730519669b027643",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/fixtures/GROWTH-01/valid_zero/ev-202612052110.log",
+      "bytes": 129,
+      "sha256": "2509d6e6ece3fdab4373fead26ed3a863b225e87bfcf0c0934166266c577a516",
+      "git_blob": "f550130ccbf80312c84d68e7bd5ae1fb4dceb121",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/inputs/DELIVERY-FREEZE.json",
+      "bytes": 2985,
+      "sha256": "876900a665a376e6d2be3c0b8eaa0877a4b87992236c133340653d000a3bebc0",
+      "git_blob": "41e62c9d43b0265a62731c47117f410d614f3cc9",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/inputs/ISOLATED-TEST-PLAN.json",
+      "bytes": 34215,
+      "sha256": "5a16580452ed16a8acd5389552dfd8e1231bf451478978393368e3bdc8fbc689",
+      "git_blob": "1a12ed158ca78fc14b6c4213a36d22e8a8084247",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/inputs/SCHEMA-BLOCKS.json",
+      "bytes": 10843,
+      "sha256": "54c1c234aef432c395b2c24982c4f48d9c303c01ccf941e783ba2fbc2e3fd7d1",
+      "git_blob": "f66c03ca8d2bdfd29c5bb0b5c6dfd2de7096beb2",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/run_case.php",
+      "bytes": 28147,
+      "sha256": "4ca1f5a7ec2553b360cba2e8473ff6a801a1d22f095a15df7c7c67ccdfb27412",
+      "git_blob": "2bac814a7462cbb7b152b6825f0ee9ead09a15c8",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/src/lib/dash/VsDash.php",
+      "bytes": 65984,
+      "sha256": "e54b5613f649841abcfcf986155163178a2f4d3f56dd017a0c58068746845571",
+      "git_blob": "b6998cabc6fc577008be5667b84661fbb4acc5e7",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/src/lib/dash/config59.php",
+      "bytes": 29398,
+      "sha256": "c77bb9248add8906940a8069303c1735ab8d33625f1709789ec79a09b5699204",
+      "git_blob": "f077ae18a3d0b8a9f6de7d686db0bc3eae64afd0",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/src/lib/growth/Core.php",
+      "bytes": 21010,
+      "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+      "git_blob": "020174acd982780b377117161533df22ad056c50",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/metrics/src/lib/growth/Stat.php",
+      "bytes": 36060,
+      "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+      "git_blob": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/publication/INPUT-002-PUBLICATION.json",
+      "bytes": 3257,
+      "sha256": "9a666596e972337f35f78e28f0b1f0f9dd543f814b7d29dcf0b5b3714b19b6dc",
+      "git_blob": "0e6c5f7b55c5388ff4c368cb71988b3eb2ba1b85",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/publication/INPUT-003-PUBLICATION.json",
+      "bytes": 2974,
+      "sha256": "25ed2dbd0ac461958c6c0c60564fee21cb3f59d49288d7ffa0d1114e98f00be5",
+      "git_blob": "9016139675e2a60c3317902273ffaefc73316222",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/publication/INPUT-PUBLICATION.json",
+      "bytes": 8030,
+      "sha256": "ce7b2137dcbf9fd8e8be0d3dfc15626ce40d863a241e9d8dd4e92553aa994940",
+      "git_blob": "6d35da07a7e5b8968bcdafd76ed42a735dba5c65",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/runtime/CORRECTION-002.json",
+      "bytes": 3041,
+      "sha256": "1b030652de05c6114ac68bf5ae422de27262b21f43811b4c6a90cfec4eee841d",
+      "git_blob": "26e2dfbe53f07a73b86561bb623edc4561eb63db",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/runtime/CORRECTION-003.json",
+      "bytes": 3008,
+      "sha256": "532843a49ce532292fe3e236dbe9255a63b07663038ceacfc6ec7eeb4a285c79",
+      "git_blob": "6eacab64a494e2edead5197cb52c89ddbf031ad8",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/runtime/revisions/001/favicon_worker.py",
+      "bytes": 11656,
+      "sha256": "a08c513009f20e5e2399ee99e68f874a3a8c6d8e8eafbc25c8ddfb1c4401fed4",
+      "git_blob": "321779efc3bf8dbff09faec1deb19b831d8dcc23",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/runtime/revisions/002/favicon_worker.py",
+      "bytes": 14391,
+      "sha256": "96b3563f5c48e3e355a9f73e095960c53680d6d4e07c3b0be8f48f8f3a541e84",
+      "git_blob": "a60968074a4d037372629b6d77654dac263d350e",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/runtime/revisions/003/favicon_worker.py",
+      "bytes": 16547,
+      "sha256": "1a3c309dd52c2aff2ab89b9943a2834364f2389f7e8c21cdbb297491a450e1a1",
+      "git_blob": "4929416749cb4a8a1213bd9a8eabf1e639b4c776",
+      "matches_fresh_manifest_and_tree": true
+    },
+    {
+      "path": "reviews/qa74-10-20261206/runtime/revisions/003/metrics_worker.py",
+      "bytes": 9766,
+      "sha256": "01f51c545a3dac3bcbe5284953604469bdac4f714780678db24e1b9dbda8ae9c",
+      "git_blob": "2b66b84560972901ceee77d89eb80799441be236",
+      "matches_fresh_manifest_and_tree": true
+    }
+  ],
+  "journal_prefix_bytes": 69646,
+  "fixture": [
+    {
+      "path": "synthetic-fixture-supplement.sql",
+      "sha256": "4c6705b65990ab4649f0d8f624e46779fbe08fdcf3b3ca3f2f2b8da3d29e2f9b",
+      "bytes": 1774,
+      "same_QA747_003_QA748": true
+    },
+    {
+      "path": "customer-auth-ddl.sql",
+      "sha256": "abeae085e1f598ba168902e750059a4f9c018ea7d54c1a47b90316d4661f2ac2",
+      "bytes": 4319,
+      "same_QA747_003_QA748": true
+    }
+  ],
+  "access_source_files": [
+    {
+      "path": "public_html/api/v7/admin-login.php",
+      "bytes": 17161,
+      "sha256": "95695ef6e8a4d90d06272e0ab812962d65b172a54ec68e398a9c5fb3673abb02"
+    },
+    {
+      "path": "public_html/api/v7/admin-sec.php",
+      "bytes": 6541,
+      "sha256": "9f779ec6eaafc57e3f9d043cc267f69cf085712f418839259c5803d98d215051"
+    },
+    {
+      "path": "public_html/api/v7/lk-enter-lib.php",
+      "bytes": 13416,
+      "sha256": "bb17b6dcd7ab38a98bdfd4e24096a56701c96c5a8c86246a36d5813a46a7c7cd"
+    },
+    {
+      "path": "public_html/api/v7/lk-enter.php",
+      "bytes": 18468,
+      "sha256": "e92e03b356f063e8ea9491882341fc86b8a675b7cfd5425fdab2012efb6b2260"
+    },
+    {
+      "path": "public_html/lib/auth/VsAuthOriginalPolicy.php",
+      "bytes": 7299,
+      "sha256": "b614891e3e7eb300f7d2901ae822ece51a5af7c3aa42b0a286f6f6d778af0aba"
+    },
+    {
+      "path": "public_html/lib/auth/VsPublicAuthAdapter.php",
+      "bytes": 12578,
+      "sha256": "000b2fa2bd321fba59f775a97f13cf8b0bbd79b380980d4ac7991e52da2794dd"
+    },
+    {
+      "path": "public_html/lib/dash/VsAdminGuard.php",
+      "bytes": 84770,
+      "sha256": "117fa19e601dec6baa11cd6b8270ba008217dc2bf25d4d9b3dfa03ec5ad4cf6b"
+    },
+    {
+      "path": "public_html/lib/dash/VsAdminSessionBridge.php",
+      "bytes": 6623,
+      "sha256": "6e6c61db526f6c15930616bd26572fcdeb9a4c00fa1289a47de22b18e5bb48cc"
+    },
+    {
+      "path": "public_html/lib/dash/VsDashAccess.php",
+      "bytes": 42969,
+      "sha256": "4ea9e43cf979426e64b31873b3dc0d35a45161e2c84b0982c2335e1543b11b18"
+    }
+  ],
+  "additional_direction_sources_verified": [
+    {
+      "direction": "adsrc",
+      "path": "api/v7/lk-addad-legacy-lib.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 52677,
+      "sha256": "1c00ac4a236f1e2ed357a86c0f767688b4cf064457d8f903d9c1782c245887f1",
+      "git_blob": "c4c8f919e38385508b51c11593b32c1ffe486d4d"
+    },
+    {
+      "direction": "adsrc",
+      "path": "api/v7/lk-addad.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 6429,
+      "sha256": "b7f48e06d3959c4ee829bfb5315072700c0d6350c6caeec0a662d492bc212223",
+      "git_blob": "a4db8241a49453f6ec3dfad28ed25928f3f0de68"
+    },
+    {
+      "direction": "adsrc",
+      "path": "bootstrap.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 11381,
+      "sha256": "bd2e682af2a5d2f3923d5d9a2d6b72b39fadf4e50852eeb18b301ee5306b3ea3",
+      "git_blob": "daaea61933308bf40f21d3256cb847e5a0804ded"
+    },
+    {
+      "direction": "adsrc",
+      "path": "lib/VsHooks.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 7651,
+      "sha256": "98aaa2419715899c7d468c1dc472cda1812de0a9b17bac49dd369b60316efeb0",
+      "git_blob": "ad4e960dfac1d7802795d8afbb1c0ecbee09a945"
+    },
+    {
+      "direction": "adsrc",
+      "path": "lib/hooks/59_modules.hook.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 1242,
+      "sha256": "7e1208671c75ab94df4ddc30015e50931bf7981cc2ce4c7008c2e212182213e5",
+      "git_blob": "18ebe0fc7d2a51b4384931cbae526198b5dcdeda"
+    },
+    {
+      "direction": "adsrc",
+      "path": "lib/listings/VsListingPublish.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 15508,
+      "sha256": "46782cca97f9b14df8200fa011dd5e41211ab4dbb8e8a9aa53ce238f91168d9c",
+      "git_blob": "717726dadff788bce90693bd53e20c35fef0f8aa"
+    },
+    {
+      "direction": "adsrc",
+      "path": "lib/listings/VsListingForm.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 30637,
+      "sha256": "ac5e8979c6f437c9e411b0d4d97d7be94a076c5b1f3be811436eead3ac2aa366",
+      "git_blob": "e97c071d51e304a3f53f30f4f3be066854256435"
+    },
+    {
+      "direction": "adsrc",
+      "path": "lib/listings/VsListingRuntime.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 2494,
+      "sha256": "f342b9e86bddbfbb1f70d940df084f478deeee69642872e17a5e611a6ab8b326",
+      "git_blob": "a2a8ede60061837f8a4ad770ce9cf515efc3c41e"
+    },
+    {
+      "direction": "adsrc",
+      "path": "api/v7/lk-location.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 33851,
+      "sha256": "10c9cf9ddbf8da82c52663c7b701357d2fadbfa3db160adc392cd6e2f0c0b58f",
+      "git_blob": "c32c8148e86f7aaf7ece5cb23b1c252956b68b76"
+    },
+    {
+      "direction": "growth",
+      "path": "AGENTS.md",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 7587,
+      "sha256": "06903002b70e8eed70ccc80a5713107f6b2ea79bdd64a5c5f8ef48459b39def5",
+      "git_blob": "e9993ee67bfb6ce3d705262c7d1727182dcc1f9e"
+    },
+    {
+      "direction": "growth",
+      "path": "public/st.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 8753,
+      "sha256": "e99629ea20f3f97eb49bdd376e93be1ea6525fe8da1611145713037057333b35",
+      "git_blob": "2062a9fbbf7368e61383b9be3ef9bdeae399f160"
+    },
+    {
+      "direction": "growth",
+      "path": "assets/js/vs-stat.min.js",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 2986,
+      "sha256": "924736ce6b1553a901ee264b4b535c54de66a7671c2b65fe3702bde617a69b99",
+      "git_blob": "e3a7b17a85f9427e4fcec72646439cccaa875989"
+    },
+    {
+      "direction": "growth",
+      "path": "lib_layout.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 13669,
+      "sha256": "407927a4be9f92131b7353667056adca058ae1f0afae124f3cf39d35a8762bbe",
+      "git_blob": "9518fb877c092fb1fdd49c79825f40011a4fc2b9"
+    },
+    {
+      "direction": "growth",
+      "path": "cron/growth-stat.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 2934,
+      "sha256": "ba612da2abf683586d232129e9cb1be75ade1caaa124fec5b418ac9ebf85b347",
+      "git_blob": "9f4a9a4ff3b6a169f21b0959d0baa2798042504c"
+    },
+    {
+      "direction": "growth",
+      "path": "cron/_boot.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 1027,
+      "sha256": "3e5a40f106c2e2a0114e048c3299b6b7c73ef14f3e201530971c9a924eb1904f",
+      "git_blob": "455e517d7e00f832d7a9e55da00a622789543a3d"
+    },
+    {
+      "direction": "growth",
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/patch/EDITS_hooks.txt",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 4517,
+      "sha256": "1febe382d1d1e91f8a7914234f7a4e0481d85d9124c53b2e82ed9fead8e92d1d",
+      "git_blob": "9de9d23412a9585c1e01937d674f8c1a3b9b0c40"
+    },
+    {
+      "direction": "growth",
+      "path": "57_Соцсети, Яндекс и счётчик/1_Файлы_для_сайта/sql/growth57_install.sql",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 13866,
+      "sha256": "7efc8420bf4cd0ba814bdf4fcf5b641aa0b7fb4d4e7e8c1813bff5b24c21a5c6",
+      "git_blob": "4379d2a0134d326322402c8481633e9c293ddc5d"
+    },
+    {
+      "direction": "growth",
+      "path": "admin2/assets/vs-dash.min.js",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 196083,
+      "sha256": "c9382ff4980ac7e5cd8d06a637bb8fe7a4c3411a8372da4cc7d6b79016961d23",
+      "git_blob": "df9c16c62f207a2cd630da39e1c1e4b475094e4e"
+    },
+    {
+      "direction": "growth",
+      "path": "lib/growth/Social.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 24156,
+      "sha256": "bef8828114ae30341677946d8fea8f352583088ecdcf7c629af10ce2444cbf3c",
+      "git_blob": "384196582fbe96ada4851477aa0094474f7f6711"
+    },
+    {
+      "direction": "growth",
+      "path": "lib/growth/Yandex.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 21218,
+      "sha256": "dea59a336141b818fa353d10865a00ce9f01dd96055e657ecb6d6a77cadd44e2",
+      "git_blob": "4392a190ac9bc71dcdbfdf257d715d307451cdf8"
+    },
+    {
+      "direction": "growth",
+      "path": "lib/growth/Core.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 21010,
+      "sha256": "6c38186da2ac3117ccfd9c7692c9595547becbaec12e4e2a2df8329112b8703a",
+      "git_blob": "020174acd982780b377117161533df22ad056c50"
+    },
+    {
+      "direction": "growth",
+      "path": "lib/growth/Stat.php",
+      "repository": "Garik1974/COPY-VikSale",
+      "commit": "00d76fdd0c078e675ad673cdfffe02339e819c48",
+      "bytes": 36060,
+      "sha256": "a59ce9bb4ae8e2152f7eeb67c3b6f920d06473d17059a845b70bf67c4eda4f2b",
+      "git_blob": "0b7455c6ab77453f0ab5901b7012e7b8ff8d2948"
+    }
+  ],
+  "text_files_scanned": 91,
+  "native_named_calls": {
+    "vsdTouch": [
+      {
+        "path": "bootstrap.php",
+        "line": 233,
+        "text": "vsdTouch(max(0, (int)(currentUserId() ?? 0)));"
+      },
+      {
+        "path": "api/v7/lk-enter.php",
+        "line": 158,
+        "text": "vsdClientAdd($uid); vsdTouch($uid);"
+      },
+      {
+        "path": "lib/dash/VsDash.php",
+        "line": 230,
+        "text": "function vsdTouch(int $userId = 0): void {                                     // вызывать на КАЖДОЙ странице сайта (patch/EDITS, правка 3). Пишет не чаще раза в 60 с на сессию."
+      }
+    ],
+    "vsdAdSource": [
+      {
+        "path": "lib/dash/VsDash.php",
+        "line": 248,
+        "text": "function vsdAdSource(int $adId, int $userId): void {                         // хук ПОСЛЕ сохранения нового объявления (patch/EDITS, правка 2)"
+      }
+    ]
+  },
+  "ADSRC_missing_candidate_files": [
+    "lib/listings/VsListingRuntime.php",
+    "api/v7/lk-addad.php",
+    "lib/listings/VsListingForm.php",
+    "lib/listings/VsListingPublish.php",
+    "api/v7/lk-addad-legacy-lib.php",
+    "api/v7/lk-location.php"
+  ],
+  "GROWTH_missing_candidate_files": [
+    "assets/js/vs-stat.min.js",
+    "public/st.php",
+    "lib/growth/Core.php",
+    "lib/growth/Stat.php",
+    "lib/growth/Social.php",
+    "lib/growth/Yandex.php",
+    "cron/_boot.php",
+    "cron/growth-stat.php"
+  ],
+  "runtime_executed": false,
+  "access_policy_changed": false,
+  "timeweb_requests": 0,
+  "errors": []
+}
